@@ -14,18 +14,19 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: DarkFlippers/unleashed-firmware
-          ref: dev
+          ref: 789ec24e18b20f4bba9fd0873ce5f668b832bcb0
           path: sources/unleashed
           persist-credentials: false
       - uses: actions/checkout@v4
         with:
           repository: Next-Flip/Momentum-Firmware
-          ref: dev
+          ref: d3f89dfe2ef6b01839201598e9be1590cba80322
           path: sources/momentum
           persist-credentials: false
       - uses: actions/checkout@v4
         with:
           repository: RogueMaster/flipperzero-firmware-wPlugins
+          ref: f2929862cbc469d7b1d46e3b2952fb1093463333
           path: sources/roguemaster
           persist-credentials: false
       - run: python3 -m unittest discover -s tests -p 'test_*.py'
@@ -39,6 +40,13 @@ jobs:
         run: python3 scripts/porting_database.py porting-analysis.json --output porting-candidates.json
       - name: Compare exported API signatures
         run: python3 scripts/validate_api.py --sdk work/sdk/headers --source unleashed sources/unleashed/targets/f7/api_symbols.csv --source momentum sources/momentum/targets/f7/api_symbols.csv --source roguemaster sources/roguemaster/targets/f7/api_symbols.csv
+      - name: Install ARM GCC 13.2
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y gcc-arm-none-eabi binutils-arm-none-eabi libnewlib-arm-none-eabi
+          arm-none-eabi-gcc --version
+      - name: Compile candidate headers
+        run: python3 scripts/test_porting_candidates.py work/sdk porting-candidates.json --output porting-probes.json
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -47,5 +55,6 @@ jobs:
             porting-analysis.json
             api-analysis.json
             porting-candidates.json
+            porting-probes.json
             source-revisions.txt
             work/sdk/verified.json
