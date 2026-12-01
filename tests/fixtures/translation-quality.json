@@ -170,7 +170,8 @@
   {
     "source": "Exit",
     "accepted": [
-      "Ukoncit"
+      "Ukoncit",
+      "Konec"
     ],
     "max_chars": 16,
     "context": "Flipper display label"
@@ -242,7 +243,8 @@
   {
     "source": "Saving",
     "accepted": [
-      "Ukladam"
+      "Ukladam",
+      "Ukladam..."
     ],
     "max_chars": 16,
     "context": "Flipper display label"
@@ -250,7 +252,8 @@
   {
     "source": "Reading",
     "accepted": [
-      "Ctu"
+      "Ctu",
+      "Cteni..."
     ],
     "max_chars": 16,
     "context": "Flipper display label"
@@ -290,7 +293,8 @@
   {
     "source": "Success",
     "accepted": [
-      "Uspech"
+      "Uspech",
+      "Uspesne"
     ],
     "max_chars": 16,
     "context": "Flipper display label"
@@ -562,7 +566,8 @@
   {
     "source": "Unknown",
     "accepted": [
-      "Neznamy"
+      "Neznamy",
+      "Nezname"
     ],
     "max_chars": 16,
     "context": "Flipper display label"
@@ -642,7 +647,8 @@
   {
     "source": "Low battery",
     "accepted": [
-      "Slaba baterie"
+      "Slaba baterie",
+      "Nizka baterie"
     ],
     "max_chars": 16,
     "context": "Flipper display label"
@@ -658,7 +664,8 @@
   {
     "source": "Battery full",
     "accepted": [
-      "Baterie nabita"
+      "Baterie nabita",
+      "Baterie plna"
     ],
     "max_chars": 16,
     "context": "Flipper display label"
@@ -666,7 +673,8 @@
   {
     "source": "Select device",
     "accepted": [
-      "Vyber zarizeni"
+      "Vyber zarizeni",
+      "Vybrat zarizeni"
     ],
     "max_chars": 16,
     "context": "Flipper display label"
@@ -674,7 +682,8 @@
   {
     "source": "Select file",
     "accepted": [
-      "Vyber soubor"
+      "Vyber soubor",
+      "Vyberte soubor"
     ],
     "max_chars": 16,
     "context": "Flipper display label"
@@ -682,7 +691,8 @@
   {
     "source": "Select folder",
     "accepted": [
-      "Vyber slozku"
+      "Vyber slozku",
+      "Vyberte slozku"
     ],
     "max_chars": 16,
     "context": "Flipper display label"
@@ -706,7 +716,8 @@
   {
     "source": "Please wait",
     "accepted": [
-      "Cekej prosim"
+      "Cekej prosim",
+      "Cekejte..."
     ],
     "max_chars": 16,
     "context": "Flipper display label"
@@ -738,7 +749,8 @@
   {
     "source": "Update available",
     "accepted": [
-      "Dostupna aktualizace"
+      "Dostupna aktualizace",
+      "Aktualizace dostupna"
     ],
     "max_chars": 20,
     "context": "Flipper display label"

@@ -9,6 +9,14 @@ on:
       live_ai:
         type: boolean
         default: false
+      failed_only:
+        description: Retry 41 failures from run 46749945178
+        type: boolean
+        default: false
+      hybrid:
+        description: Test production dictionary plus AI instead of raw AI
+        type: boolean
+        default: false
       full_benchmark:
         type: boolean
         default: false
@@ -99,7 +107,10 @@ jobs:
           set -o pipefail
           limit=8
           if [ "${{ inputs.full_benchmark }}" = "true" ]; then limit=0; fi
-          python3 translator/quality_test.py --limit "$limit" --output ai-quality.json | tee ai.log
+          args=()
+          if [ "${{ inputs.failed_only }}" = "true" ]; then args+=(--failed-only); limit=0; fi
+          if [ "${{ inputs.hybrid }}" = "true" ]; then args+=(--hybrid); fi
+          python3 translator/quality_test.py --limit "$limit" "${args[@]}" --output ai-quality.json | tee ai.log
       - uses: actions/upload-artifact@v6
         if: always()
         with:

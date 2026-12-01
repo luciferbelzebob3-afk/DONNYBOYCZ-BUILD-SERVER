@@ -5,7 +5,7 @@ import re
 from pathlib import Path
 from pipeline import extract, propose, apply
 from coverage import classify, summarize
-from model import TOKEN
+from model import TOKEN, glossary_lookup
 from translation_memory import Memory
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -25,11 +25,10 @@ def main():
     from syntax_analysis import analyze
     syntax = analyze(a.source, rows)
     a.report.with_name(a.report.stem + '-syntax.json').write_text(json.dumps(syntax,indent=2))
-    glossary = json.loads((ROOT / "dictionary/cs.json").read_text())
     for row in rows:
-        if row["decision"] == "ui" and row["source"] in glossary:
-            value = glossary[row["source"]]
-            if TOKEN.findall(value) == TOKEN.findall(row["source"]):
+        if row["decision"] == "ui":
+            value = glossary_lookup(row["source"],row.get("max_chars",max(len(row["source"]),16)))
+            if value is not None:
                 row.update(candidate=value, second_candidate=value, review="agreement", origin="glossary")
     memory = Memory(a.report.with_name("translation-memory.json"), ROOT)
     for row in rows:

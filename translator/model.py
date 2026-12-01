@@ -29,7 +29,8 @@ def restore(text,tokens):
 def validate(source,result,max_chars):
     if not isinstance(result,str):
         raise ValueError("Invalid model response")
-    result="".join(c for c in unicodedata.normalize("NFKD",result) if not unicodedata.combining(c))
+    result="".join(c for c in unicodedata.normalize("NFKD",result) if not unicodedata.combining(c)).strip()
+    if "->" in result and "->" not in source:raise ValueError("Unexpected translation explanation")
     if not result.strip() or not result.isascii() or any(ord(c)<32 or ord(c)==127 for c in result):
         raise ValueError("Invalid display text")
     if TOKEN.findall(source)!=TOKEN.findall(result):
@@ -48,6 +49,19 @@ def infer(payload):
         raise ValueError("Invalid translation JSON schema")
     return obj["translation"]
 
+def glossary_lookup(source,max_chars=None):
+    value=json.loads((ROOT/"dictionary/cs.json").read_text()).get(source)
+    if value is None:return None
+    if value==source:
+        if value.isascii() and all(32<=ord(c)<127 for c in value) and (max_chars is None or len(value)<=max_chars):return value
+        return None
+    try:return validate(source,value,max_chars)
+    except ValueError:return None
+
+def hybrid_translate(source,context="",max_chars=None):
+    value=glossary_lookup(source,max_chars)
+    return value if value is not None else translate(source,context,max_chars)
+
 def translate(source: str, context: str = "", max_chars: int | None = None) -> str:
     masked,tokens=protect(source)
     glossary=json.loads((ROOT/"dictionary/cs.json").read_text())
@@ -58,7 +72,9 @@ def translate(source: str, context: str = "", max_chars: int | None = None) -> s
     for attempt in range(3):
         data={"source":masked,"context":context,"glossary":relevant,"max_chars_after_restoring_markers":max_chars}
         prompt="Translate English UI to natural Czech ASCII. Copy each ZXQnumberQXZ marker exactly once in original order. Never translate markers. Example: File ZXQ0QXZ saved -> Soubor ZXQ0QXZ ulozen. Return only JSON with translation. "
+        if not tokens:prompt="Translate the English UI label to Czech ASCII. Return only the translated label in JSON, without examples or explanations. "
         if errors:prompt+="Previous response failed validation: "+errors[-1]+". Correct this error. "
+        if max_chars is not None:prompt+=f"Maximum final length: {max_chars} characters. Use a short Czech label. "
         payload={"model":"donny-cz","stream":False,"format":SCHEMA,"prompt":prompt+json.dumps(data,ensure_ascii=False),"options":{"temperature":0,"seed":42+attempt,"num_predict":512}}
         try:
             return validate(source,restore(infer(payload),tokens),max_chars)
