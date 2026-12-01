@@ -7,6 +7,8 @@ from pathlib import Path
 import re
 import subprocess
 import tempfile
+import shutil
+from porting import repair
 import urllib.request
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -45,7 +47,24 @@ def main():
         subprocess.run(["ufbt","update","--local",str(sdk)],cwd=temp,env=env,check=True)
         if (app / "dist").exists():
             raise SystemExit("Pre-existing dist directory not allowed")
-        subprocess.run(["ufbt"],cwd=app,env=env,check=True,timeout=1200)
+        policy = json.loads((ROOT / "config/porting.json").read_text())
+        history = []
+        report = output.parent / "porting-report.json"
+        for attempt in range(min(3, max(0, int(policy["max_attempts"]))) + 1):
+            result = subprocess.run(["ufbt"],cwd=app,env=env,stdout=subprocess.PIPE,
+                                    stderr=subprocess.STDOUT,text=True,errors="replace",timeout=1200)
+            print(result.stdout)
+            report.write_text(json.dumps({"attempt":attempt+1,"returncode":result.returncode,
+                                         "changes":history,"status":"built" if result.returncode==0 else "failed",
+                                         "publication_allowed":False},indent=2))
+            if result.returncode == 0:
+                break
+            if attempt >= min(3, max(0, int(policy["max_attempts"]))) or not repair(app,result.stdout,sha,history):
+                raise SystemExit("Build failed; no approved porting rule available")
+            if (app / "dist").is_symlink():
+                raise SystemExit("Unexpected dist symlink")
+            if (app / "dist").exists():
+                shutil.rmtree(app / "dist")
         artifacts = list((app / "dist").glob("*.fap"))
         if len(artifacts) != 1 or artifacts[0].is_symlink():
             raise SystemExit("Expected exactly one generated FAP")

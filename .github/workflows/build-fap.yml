@@ -19,6 +19,13 @@ jobs:
         run: python3 -m pip install --user ufbt
       - name: Build with DONNY BOY SDK
         run: python3 scripts/build_fap.py work/source work/output
+      - name: Save porting report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: porting-report
+          path: work/porting-report.json
+          if-no-files-found: ignore
       - uses: actions/upload-artifact@v4
         with:
           name: built-fap

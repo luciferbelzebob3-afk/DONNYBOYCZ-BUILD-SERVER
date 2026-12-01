@@ -1,0 +1,5 @@
+{
+  "max_attempts": 3,
+  "rules": [],
+  "policy": "Only reviewed, SDK-specific exact include substitutions; no automatic behavioral edits."
+}
