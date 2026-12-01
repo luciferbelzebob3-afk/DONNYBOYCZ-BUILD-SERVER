@@ -1,0 +1,4 @@
+# Distribution contract v1
+Only reviewed releases may be exposed to the Android client. Trial artifacts are never releases.
+A catalog entry must include id, source repository and commit, SDK SHA-256, API version, FAP SHA-256, HTTPS download URL, license identifier and license/source links. Client must verify the FAP hash and exact SDK compatibility before installation. No trial artifacts may be installed automatically.
+The trial queue supports offset and batch size (GitHub matrix limit 256). It does not yet persist a cursor or automatically schedule the next batch. Submodules are fetched at gitlink revisions; dependencies outside the application subtree are not automatically copied. Partial translation is diagnostic only; unresolved literals are preserved and reported. Full publication remains blocked pending license, provenance, coverage and ABI review.

@@ -1,6 +1,15 @@
 name: DONNY BOY CZ - catalog build trial
 on:
   workflow_dispatch:
+    inputs:
+      offset:
+        description: Offset in deterministic catalog queue
+        type: number
+        default: 0
+      batch_size:
+        description: Applications per run (1-256)
+        type: number
+        default: 12
 permissions:
   contents: read
 jobs:
@@ -19,9 +28,12 @@ jobs:
         with:
           name: catalog-pending
       - id: select
+        env:
+          OFFSET: ${{ inputs.offset }}
+          BATCH: ${{ inputs.batch_size }}
         run: |
-          python3 scripts/select_catalog_tests.py catalog-pending.json selected.json --per-source 3
-          python3 -c 'import json,os; rows=json.load(open("selected.json"))[:12]; assert rows; print("matrix="+json.dumps({"include":[dict(r,slot=i) for i,r in enumerate(rows)]},separators=(",",":")),file=open(os.environ["GITHUB_OUTPUT"],"a"))'
+          python3 scripts/select_catalog_tests.py catalog-pending.json selected.json
+          python3 -c 'import json,os; o=int(os.environ["OFFSET"]); b=int(os.environ["BATCH"]); assert o>=0 and 1<=b<=256; rows=json.load(open("selected.json"))[o:o+b]; assert rows; print("matrix="+json.dumps({"include":[dict(r,slot=i) for i,r in enumerate(rows)]},separators=(",",":")),file=open(os.environ["GITHUB_OUTPUT"],"a"))'
   build:
     needs: select
     runs-on: ubuntu-24.04
@@ -41,6 +53,10 @@ jobs:
           path: upstream-source
           persist-credentials: false
           submodules: false
+      - name: Fetch pinned submodules
+        working-directory: upstream-source
+        run: |
+          git -c protocol.file.allow=never -c protocol.ext.allow=never -c protocol.ssh.allow=never -c protocol.http.allow=never submodule update --init --recursive --depth 1
       - name: Prepare app
         env:
           SUBDIR: ${{ matrix.subdir }}
@@ -63,7 +79,7 @@ jobs:
           curl -fsS http://127.0.0.1:11434/api/tags
           bash models/setup.sh
       - name: Translate
-        run: python3 translator/automatic.py work/app work/translation-report.json
+        run: python3 translator/automatic.py work/app work/translation-report.json --trial
       - name: Compute exact binary cache identity
         id: identity
         env:

@@ -14,6 +14,7 @@ def main():
     p = argparse.ArgumentParser()
     p.add_argument("source", type=Path)
     p.add_argument("report", type=Path)
+    p.add_argument("--trial", action="store_true", help="Compile partial translations for diagnostics only")
     a = p.parse_args()
     rows = extract(a.source)
     for row in rows:
@@ -35,6 +36,11 @@ def main():
                                    candidate != row["source"] and
                                    len(candidate) <= len(row["source"]))
     a.report.write_text(json.dumps(rows,ensure_ascii=False,indent=2))
+    if a.trial:
+        # Preserve unresolved literals; original report remains the coverage evidence.
+        trial_rows = [dict(r) if r["decision"] == "ui" and r.get("approved") else dict(r, decision="non_ui") for r in rows]
+        apply(a.source, trial_rows)
+        return
     if not any(r["decision"] == "ui" for r in rows):
         raise SystemExit("No recognized UI candidates; coverage not established")
     if any(r["decision"] == "pending" or (r["decision"] == "ui" and not r.get("approved")) for r in rows):
