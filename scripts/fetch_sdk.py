@@ -24,10 +24,15 @@ def main():
     if len(matches)!=1 or not re.fullmatch(r"[a-fA-F0-9]{64}",matches[0]):
         raise SystemExit("Missing or ambiguous checksum")
     archive = a.output / "sdk.zip"
-    with urllib.request.urlopen(cfg["sdk_url"],timeout=120) as response:
-        data = response.read(256*1024*1024+1)
+    cache = Path.home()/".cache/donny-sdk"/(matches[0].lower()+".zip")
+    data = cache.read_bytes() if cache.is_file() and cache.stat().st_size<=256*1024*1024 else b""
+    if hashlib.sha256(data).hexdigest()!=matches[0].lower():
+        with urllib.request.urlopen(cfg["sdk_url"],timeout=120) as response:
+            data = response.read(256*1024*1024+1)
     if len(data)>256*1024*1024 or hashlib.sha256(data).hexdigest()!=matches[0].lower():
         raise SystemExit("SDK size or checksum mismatch")
+    cache.parent.mkdir(parents=True,exist_ok=True)
+    cache.write_bytes(data)
     archive.write_bytes(data)
     with zipfile.ZipFile(archive) as z:
         seen=set()

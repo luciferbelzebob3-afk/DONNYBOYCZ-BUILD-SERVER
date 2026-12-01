@@ -19,7 +19,7 @@ jobs:
           echo "$RUNNER_TEMP/arm-gnu-toolchain-13.2.Rel1-x86_64-arm-none-eabi/bin" >> "$GITHUB_PATH"
       - run: python3 -m unittest discover -s tests
       - run: python3 scripts/reference_test.py --sdk work/sdk --output work/reference
-      - uses: actions/upload-artifact@v5
+      - uses: actions/upload-artifact@v6
         if: always()
         with:
           name: reference-evidence
@@ -59,7 +59,7 @@ jobs:
           tar -xJf "$RUNNER_TEMP/arm.tar.xz" -C "$RUNNER_TEMP"
           echo "$RUNNER_TEMP/arm-gnu-toolchain-13.2.Rel1-x86_64-arm-none-eabi/bin" >> "$GITHUB_PATH"
       - run: python3 scripts/porting_app_test.py --sdk work/sdk --output work/evidence
-      - uses: actions/upload-artifact@v5
+      - uses: actions/upload-artifact@v6
         if: always()
         with:
           name: porting-app-evidence

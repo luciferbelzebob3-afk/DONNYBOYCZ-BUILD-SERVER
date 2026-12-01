@@ -60,13 +60,13 @@ jobs:
         run: python3 translator/automatic.py upstream-source translation-report.json
       - name: Upload report
         if: always()
-        uses: actions/upload-artifact@v5
+        uses: actions/upload-artifact@v6
         with:
           name: translation-report
           path: translation-report.json
           if-no-files-found: warn
       - name: Upload translated source
-        uses: actions/upload-artifact@v5
+        uses: actions/upload-artifact@v6
         with:
           name: translated-source
           path: upstream-source/

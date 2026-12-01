@@ -2,6 +2,10 @@ name: DONNY BOY - staged translation tests
 on:
   workflow_dispatch:
     inputs:
+      ai_only:
+        description: Run only AI benchmark (diagnostic)
+        type: boolean
+        default: false
       live_ai:
         type: boolean
         default: false
@@ -16,6 +20,7 @@ permissions:
   contents: read
 jobs:
   static:
+    if: inputs.ai_only != true
     runs-on: ubuntu-24.04
     timeout-minutes: 5
     steps:
@@ -28,11 +33,15 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v5
+      - uses: actions/cache@v5
+        with:
+          path: ~/.cache/pip
+          key: pip-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('translator/requirements.txt') }}
       - run: python3 -m pip install -r translator/requirements.txt
       - run: |
           set -o pipefail
           python3 -m unittest discover -s tests -v 2>&1 | tee unit.log
-      - uses: actions/upload-artifact@v5
+      - uses: actions/upload-artifact@v6
         if: always()
         with:
           name: translation-unit-log
@@ -43,41 +52,55 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v5
+      - uses: actions/cache@v5
+        with:
+          path: ~/.cache/pip
+          key: pip-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('translator/requirements.txt') }}
       - run: python3 -m pip install -r translator/requirements.txt
       - run: |
           set -o pipefail
           python3 -m unittest discover -s tests -p test_translation_chain.py -v 2>&1 | tee integration.log
-      - uses: actions/upload-artifact@v5
+      - uses: actions/upload-artifact@v6
         if: always()
         with:
           name: translation-integration-log
           path: integration.log
   live-ai:
     needs: integration
-    if: inputs.live_ai == true
+    if: ${{ always() && (inputs.ai_only == true || (inputs.live_ai == true && needs.integration.result == 'success')) }}
     runs-on: ubuntu-24.04
     timeout-minutes: 120
     steps:
       - uses: actions/checkout@v5
+      - uses: actions/cache/restore@v5
+        id: model-cache
+        with:
+          path: ~/.cache/donny-ollama-models
+          key: ollama-models-qwen25-3b-v1-${{ runner.os }}-${{ runner.arch }}
       - name: Install local AI
         run: |
           curl -fsSL https://ollama.com/install.sh -o /tmp/install-ollama.sh
           sh /tmp/install-ollama.sh
-          if ! curl -fsS http://127.0.0.1:11434/api/tags; then
-            OLLAMA_HOST=127.0.0.1:11434 ollama serve > /tmp/ollama.log 2>&1 &
-          fi
+          sudo systemctl stop ollama || true
+          mkdir -p "$HOME/.cache/donny-ollama-models"
+          OLLAMA_MODELS="$HOME/.cache/donny-ollama-models" OLLAMA_HOST=127.0.0.1:11434 ollama serve > /tmp/ollama.log 2>&1 &
           for i in $(seq 1 60); do
             if curl -fsS http://127.0.0.1:11434/api/tags; then break; fi
             sleep 2
           done
           curl -fsS http://127.0.0.1:11434/api/tags
           bash models/setup.sh
+      - uses: actions/cache/save@v5
+        if: steps.model-cache.outputs.cache-hit != 'true'
+        with:
+          path: ~/.cache/donny-ollama-models
+          key: ollama-models-qwen25-3b-v1-${{ runner.os }}-${{ runner.arch }}
       - run: |
           set -o pipefail
           limit=8
           if [ "${{ inputs.full_benchmark }}" = "true" ]; then limit=0; fi
           python3 translator/quality_test.py --limit "$limit" --output ai-quality.json | tee ai.log
-      - uses: actions/upload-artifact@v5
+      - uses: actions/upload-artifact@v6
         if: always()
         with:
           name: translation-ai-log
@@ -91,14 +114,29 @@ jobs:
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v5
+      - uses: actions/cache@v5
+        with:
+          path: ~/.cache/pip
+          key: pip-ufbt-0.2.6-${{ runner.os }}-${{ runner.arch }}
       - run: python3 -m pip install ufbt==0.2.6
+      - uses: actions/cache@v5
+        id: arm-cache
+        with:
+          path: /tmp/arm-gnu-toolchain-13.2.Rel1-x86_64-arm-none-eabi
+          key: arm-13.2-rel1-${{ runner.os }}-${{ runner.arch }}
       - run: |
-          curl -fsSL https://developer.arm.com/-/media/Files/downloads/gnu/13.2.Rel1/binrel/arm-gnu-toolchain-13.2.Rel1-x86_64-arm-none-eabi.tar.xz -o /tmp/arm.tar.xz
-          tar -xf /tmp/arm.tar.xz -C /tmp
+          if [ ! -x /tmp/arm-gnu-toolchain-13.2.Rel1-x86_64-arm-none-eabi/bin/arm-none-eabi-gcc ]; then
+            curl -fsSL https://developer.arm.com/-/media/Files/downloads/gnu/13.2.Rel1/binrel/arm-gnu-toolchain-13.2.Rel1-x86_64-arm-none-eabi.tar.xz -o /tmp/arm.tar.xz
+            tar -xf /tmp/arm.tar.xz -C /tmp
+          fi
           echo /tmp/arm-gnu-toolchain-13.2.Rel1-x86_64-arm-none-eabi/bin >> "$GITHUB_PATH"
+      - uses: actions/cache@v5
+        with:
+          path: ~/.cache/donny-sdk
+          key: sdk-archive-${{ hashFiles('config/sdk.json') }}
       - run: python3 scripts/fetch_sdk.py work/sdk
       - run: python3 scripts/reference_test.py --sdk work/sdk --output work/reference
-      - uses: actions/upload-artifact@v5
+      - uses: actions/upload-artifact@v6
         if: always()
         with:
           name: translation-sdk-reference
