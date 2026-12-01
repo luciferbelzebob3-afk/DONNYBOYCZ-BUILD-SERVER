@@ -5,7 +5,7 @@ permissions:
   contents: read
 jobs:
   analyze:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
@@ -42,9 +42,13 @@ jobs:
         run: python3 scripts/validate_api.py --sdk work/sdk/headers --source unleashed sources/unleashed/targets/f7/api_symbols.csv --source momentum sources/momentum/targets/f7/api_symbols.csv --source roguemaster sources/roguemaster/targets/f7/api_symbols.csv
       - name: Install ARM GCC 13.2
         run: |
-          sudo apt-get update
-          sudo apt-get install -y gcc-arm-none-eabi binutils-arm-none-eabi libnewlib-arm-none-eabi
-          arm-none-eabi-gcc --version
+          set -euo pipefail
+          curl --fail --location --retry 3 https://developer.arm.com/-/media/Files/downloads/gnu/13.2.Rel1/binrel/arm-gnu-toolchain-13.2.Rel1-x86_64-arm-none-eabi.tar.xz -o "$RUNNER_TEMP/arm.tar.xz"
+          tar -xJf "$RUNNER_TEMP/arm.tar.xz" -C "$RUNNER_TEMP"
+          bin="$RUNNER_TEMP/arm-gnu-toolchain-13.2.Rel1-x86_64-arm-none-eabi/bin"
+          "$bin/arm-none-eabi-gcc" --version
+          echo "$bin" >> "$GITHUB_PATH"
+          find work/sdk/headers -name sdk.opts -print
       - name: Compile candidate headers
         run: python3 scripts/test_porting_candidates.py work/sdk porting-candidates.json --output porting-probes.json
       - uses: actions/upload-artifact@v4

@@ -6,12 +6,12 @@ from pathlib import Path
 
 def settings(root):
     matches=[]
-    for p in root.rglob("*.json"):
+    for p in sorted(set(root.rglob("sdk.opts")) | set(root.rglob("*.json"))):
         try: d=json.loads(p.read_text())
         except (ValueError,UnicodeError): continue
         if isinstance(d,dict) and {"cc_args","sdk_symbols","hardware","sdk_path_subst"}<=d.keys():
             matches.append((p,d))
-    if len(matches)!=1: raise ValueError("Expected unique SDK compiler manifest")
+    if len(matches)!=1: raise ValueError("Expected unique SDK compiler manifest; found "+str([str(p) for p,d in matches]))
     p,d=matches[0]
     if str(d["hardware"])!="7": raise ValueError("Wrong SDK target")
     token=d["sdk_path_subst"]
