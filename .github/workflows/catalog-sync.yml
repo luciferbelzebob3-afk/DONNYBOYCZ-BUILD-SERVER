@@ -1,4 +1,4 @@
-name: DONNY BOY CZ - catalog sync
+name: DONNY BOY CZ - official catalog sync
 on:
   workflow_dispatch:
   workflow_call:
@@ -11,9 +11,16 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - run: python3 scripts/catalog_sync.py
-        env:
-          GH_TOKEN: ${{ github.token }}
+      - uses: actions/checkout@v4
+        with:
+          repository: flipperdevices/flipper-application-catalog
+          ref: main
+          path: official-catalog
+          persist-credentials: false
+      - name: Read official manifests
+        run: |
+          python3 -m pip install PyYAML==6.0.2
+          python3 scripts/catalog_sync.py official-catalog --revision "$(git -C official-catalog rev-parse HEAD)"
       - uses: actions/upload-artifact@v4
         with:
           name: catalog-pending

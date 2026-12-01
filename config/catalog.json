@@ -1,3 +1,5 @@
 {
-  "applications": []
+  "repository": "flipperdevices/flipper-application-catalog",
+  "branch": "main",
+  "manifest_glob": "applications/*/*/manifest.yml"
 }
