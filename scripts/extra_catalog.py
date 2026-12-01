@@ -4,14 +4,16 @@ import json
 import os
 import re
 import urllib.request
+import functools
 from pathlib import Path
 from urllib.parse import quote
 
+@functools.lru_cache(maxsize=2048)
 def get(path, raw=False):
     req=urllib.request.Request("https://api.github.com/"+path,headers={
         "Authorization":"Bearer "+os.environ["GH_TOKEN"],
         "Accept":"application/vnd.github.raw+json" if raw else "application/vnd.github+json"})
-    with urllib.request.urlopen(req,timeout=60) as response:
+    with urllib.request.urlopen(req,timeout=20) as response:
         return response.read().decode() if raw else json.load(response)
 
 def external_apps(text):

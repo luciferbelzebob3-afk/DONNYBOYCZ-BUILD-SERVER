@@ -32,7 +32,7 @@ jobs:
           OFFSET: ${{ inputs.offset }}
           BATCH: ${{ inputs.batch_size }}
         run: |
-          python3 scripts/select_catalog_tests.py catalog-pending.json selected.json
+          python3 scripts/select_catalog_tests.py catalog-agent-report.json selected.json
           python3 -c 'import json,os; o=int(os.environ["OFFSET"]); b=int(os.environ["BATCH"]); assert o>=0 and 1<=b<=256; rows=json.load(open("selected.json"))[o:o+b]; assert rows; print("matrix="+json.dumps({"include":[dict(r,slot=i) for i,r in enumerate(rows)]},separators=(",",":")),file=open(os.environ["GITHUB_OUTPUT"],"a"))'
   build:
     needs: select
@@ -53,6 +53,14 @@ jobs:
           path: upstream-source
           persist-credentials: false
           submodules: false
+      - name: License evidence
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SOURCE_REPO: ${{ matrix.repository }}
+          SOURCE_SHA: ${{ matrix.sha }}
+        run: |
+          mkdir -p work
+          python3 scripts/license_evidence.py upstream-source work/license-evidence.json
       - name: Fetch pinned submodules
         working-directory: upstream-source
         run: |
@@ -112,6 +120,7 @@ jobs:
           name: catalog-trial-${{ matrix.slot }}
           path: |
             work/output/
+            work/license-evidence.json
             work/translation-report.json
             work/porting-report.json
             work/sdk-normalization.json
