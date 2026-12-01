@@ -1,4 +1,105 @@
 {
-  "target": "v1.0.6",
-  "candidates": []
+  "sdk_sha256": "d4485c6e919a431b1119a2eec2a196a293961c9e7d9a8d328d27bee55f7d7acc",
+  "run_id": 46724720770,
+  "artifact_id": 15528911627,
+  "candidates": [
+    {
+      "source": "unleashed",
+      "old_header": "applications/debug/subghz_test/protocol/math.h",
+      "new_header": "lib/subghz/blocks/math.h",
+      "status": "header_probe_passed",
+      "activation_allowed": false
+    },
+    {
+      "source": "momentum",
+      "old_header": "applications/debug/subghz_test/protocol/math.h",
+      "new_header": "lib/subghz/blocks/math.h",
+      "status": "header_probe_passed",
+      "activation_allowed": false
+    },
+    {
+      "source": "roguemaster",
+      "old_header": "applications/debug/subghz_test/protocol/math.h",
+      "new_header": "lib/subghz/blocks/math.h",
+      "status": "header_probe_passed",
+      "activation_allowed": false
+    },
+    {
+      "source": "roguemaster",
+      "old_header": "applications/external/emrtd/tests/host/lib/flipper_mbedtls_cfg.h",
+      "new_header": "lib/mbedtls_cfg.h",
+      "status": "header_probe_passed",
+      "activation_allowed": false
+    },
+    {
+      "source": "roguemaster",
+      "old_header": "applications/external/ethernet/ui_hacks_again/u8x8.h",
+      "new_header": "lib/u8g2/u8x8.h",
+      "status": "header_probe_passed",
+      "activation_allowed": false
+    },
+    {
+      "source": "roguemaster",
+      "old_header": "applications/external/flippass/mntminput/validators.h",
+      "new_header": "applications/services/gui/modules/validators.h",
+      "status": "header_probe_passed",
+      "activation_allowed": false
+    },
+    {
+      "source": "roguemaster",
+      "old_header": "applications/external/hard_hat_brigade/mntminput/validators.h",
+      "new_header": "applications/services/gui/modules/validators.h",
+      "status": "header_probe_passed",
+      "activation_allowed": false
+    },
+    {
+      "source": "roguemaster",
+      "old_header": "applications/external/infrared_playback/ui/infrared_signal.h",
+      "new_header": "lib/infrared/signal/infrared_signal.h",
+      "status": "header_probe_passed",
+      "activation_allowed": false
+    },
+    {
+      "source": "roguemaster",
+      "old_header": "applications/external/ir_builder/vendor/infrared_signal.h",
+      "new_header": "lib/infrared/signal/infrared_signal.h",
+      "status": "header_probe_passed",
+      "activation_allowed": false
+    },
+    {
+      "source": "roguemaster",
+      "old_header": "applications/external/music_player/music_worker.h",
+      "new_header": "lib/music_worker/music_worker.h",
+      "status": "header_probe_passed",
+      "activation_allowed": false
+    },
+    {
+      "source": "roguemaster",
+      "old_header": "applications/external/nfcurl/views/validators.h",
+      "new_header": "applications/services/gui/modules/validators.h",
+      "status": "header_probe_passed",
+      "activation_allowed": false
+    },
+    {
+      "source": "roguemaster",
+      "old_header": "applications/external/protopirate/helpers/RemoteAnalyzer/cc1101_regs.h",
+      "new_header": "lib/drivers/cc1101_regs.h",
+      "status": "header_probe_passed",
+      "activation_allowed": false
+    },
+    {
+      "source": "roguemaster",
+      "old_header": "applications/external/timed_remote/signal/infrared_signal.h",
+      "new_header": "lib/infrared/signal/infrared_signal.h",
+      "status": "header_probe_passed",
+      "activation_allowed": false
+    }
+  ],
+  "blocked": [
+    {
+      "source": "roguemaster",
+      "old_header": "applications/external/dap_link/lib/free-dap/platform/rp2040/include/mpu_armv7.h",
+      "reason": "header probe failed"
+    }
+  ]
 }
