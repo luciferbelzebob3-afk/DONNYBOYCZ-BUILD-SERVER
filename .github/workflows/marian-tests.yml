@@ -1,0 +1,33 @@
+name: DONNY BOY - MarianMT benchmark
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  benchmark:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    env:
+      HF_HOME: ${{ github.workspace }}/.hf-cache
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/cache/restore@v5
+        id: weights
+        with:
+          path: .hf-cache
+          key: marian-en-cs-v1-${{ runner.os }}-${{ runner.arch }}
+      - run: |
+          python3 -m pip install torch==2.7.1 --index-url https://download.pytorch.org/whl/cpu
+          python3 -m pip install -r translator/requirements-marian.txt
+      - run: PYTHONPATH=translator python3 -c 'from marian import load; load()'
+      - uses: actions/cache/save@v5
+        if: steps.weights.outputs.cache-hit != 'true'
+        with:
+          path: .hf-cache
+          key: marian-en-cs-v1-${{ runner.os }}-${{ runner.arch }}
+      - run: python3 translator/quality_test.py --marian --output marian-quality.json
+      - uses: actions/upload-artifact@v6
+        if: always()
+        with:
+          name: marian-quality
+          path: marian-quality.json
