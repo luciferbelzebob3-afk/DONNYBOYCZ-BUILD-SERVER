@@ -1,0 +1,103 @@
+name: DONNY BOY CZ - catalog build trial
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  catalog:
+    uses: ./.github/workflows/catalog-sync.yml
+  select:
+    needs: catalog
+    runs-on: ubuntu-24.04
+    outputs:
+      matrix: ${{ steps.select.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v5
+        with:
+          name: catalog-pending
+      - id: select
+        run: |
+          python3 scripts/select_catalog_tests.py catalog-pending.json selected.json --per-source 3
+          python3 -c 'import json,os; rows=json.load(open("selected.json"))[:12]; assert rows; print("matrix="+json.dumps({"include":[dict(r,slot=i) for i,r in enumerate(rows)]},separators=(",",":")),file=open(os.environ["GITHUB_OUTPUT"],"a"))'
+  build:
+    needs: select
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix: ${{ fromJSON(needs.select.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v5
+        with:
+          repository: ${{ matrix.repository }}
+          ref: ${{ matrix.sha }}
+          path: upstream-source
+          persist-credentials: false
+          submodules: false
+      - name: Prepare app
+        env:
+          SUBDIR: ${{ matrix.subdir }}
+          REVISION: ${{ matrix.sha }}
+        run: |
+          mkdir -p work
+          python3 scripts/catalog_build.py prepare upstream-source "$SUBDIR" "$REVISION" work/app
+      - run: python3 scripts/fetch_sdk.py work/sdk
+      - name: Install local AI
+        run: |
+          curl -fsSL https://ollama.com/install.sh -o /tmp/install-ollama.sh
+          sh /tmp/install-ollama.sh
+          if ! curl -fsS http://127.0.0.1:11434/api/tags; then
+            OLLAMA_HOST=127.0.0.1:11434 ollama serve > /tmp/ollama.log 2>&1 &
+          fi
+          for i in $(seq 1 60); do
+            if curl -fsS http://127.0.0.1:11434/api/tags; then break; fi
+            sleep 2
+          done
+          curl -fsS http://127.0.0.1:11434/api/tags
+          bash models/setup.sh
+      - name: Translate
+        run: python3 translator/automatic.py work/app work/translation-report.json
+      - name: Compute exact binary cache identity
+        id: identity
+        env:
+          REPO: ${{ matrix.repository }}
+          REVISION: ${{ matrix.sha }}
+          SUBDIR: ${{ matrix.subdir }}
+          RULES: ${{ github.sha }}
+        run: |
+          python3 -m pip install ufbt==0.2.6
+          export SOURCE_HASH="$(python3 scripts/catalog_build.py fingerprint work/app)"
+          python3 -c 'import os,json,hashlib; r=json.load(open("work/sdk/verified.json")); k=hashlib.sha256(json.dumps([r["sdk_sha256"]]+[os.environ[x] for x in ("REPO","REVISION","SUBDIR","RULES","SOURCE_HASH")]+["ufbt-0.2.6","ubuntu-24.04"],separators=(",",":")).encode()).hexdigest(); print("key=fap-trial-v1-"+k,file=open(os.environ["GITHUB_OUTPUT"],"a"))'
+      - uses: actions/cache/restore@v4
+        id: cache
+        with:
+          path: work/output
+          key: ${{ steps.identity.outputs.key }}
+      - name: Build translated FAP
+        if: steps.cache.outputs.cache-hit != 'true'
+        run: python3 scripts/build_fap.py work/app work/output
+      - name: Validate FAP including cache hits
+        run: python3 scripts/catalog_build.py verify work/output work/sdk
+      - uses: actions/cache/save@v4
+        if: steps.cache.outputs.cache-hit != 'true'
+        with:
+          path: work/output
+          key: ${{ steps.identity.outputs.key }}
+      - uses: actions/upload-artifact@v5
+        if: always()
+        with:
+          name: catalog-trial-${{ matrix.slot }}
+          path: |
+            work/output/
+            work/translation-report.json
+            work/porting-report.json
+            work/sdk-normalization.json
+            work/ufbt-init.log
+          if-no-files-found: warn
