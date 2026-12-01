@@ -30,9 +30,14 @@ jobs:
         run: |
           python3 -m pip install PyYAML==6.0.2
           python3 scripts/catalog_sync.py official-catalog --revision "$(git -C official-catalog rev-parse HEAD)" --community community-catalog
+      - name: Discovery, duplicate and license triage
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/agent_checks.py
       - uses: actions/upload-artifact@v4
         with:
           name: catalog-pending
           path: |
             catalog-pending.json
             catalog-discovery.json
+            catalog-agent-report.json
