@@ -1,0 +1,11 @@
+{
+  "locale": "cs-CZ",
+  "display_ascii": true,
+  "display_width": 128,
+  "display_height": 64,
+  "full_rescan_on_update": true,
+  "block_unreviewed": true,
+  "paid_api": false,
+  "firmware_repository": "luciferbelzebob3-afk/DONNYBOYCZ",
+  "firmware_branch": "dev"
+}
