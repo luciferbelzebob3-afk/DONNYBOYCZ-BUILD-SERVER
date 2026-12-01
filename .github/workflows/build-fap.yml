@@ -1,16 +1,26 @@
-name: DONNY BOY CZ - build-fap
+name: DONNY BOY CZ - build FAP
 on:
-  workflow_dispatch:
   workflow_call:
 permissions:
   contents: read
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - name: Overeni pripravenosti
-        run: python3 scripts/stage.py build
+      - uses: actions/download-artifact@v4
+        with:
+          name: translated-source
+          path: work/source
+      - name: Install uFBT
+        run: python3 -m pip install --user ufbt
+      - name: Build with DONNY BOY SDK
+        run: python3 scripts/build_fap.py work/source work/output
+      - uses: actions/upload-artifact@v4
+        with:
+          name: built-fap
+          path: work/output/
+          if-no-files-found: error

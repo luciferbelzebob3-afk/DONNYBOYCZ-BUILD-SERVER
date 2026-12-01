@@ -1,0 +1,3 @@
+# FAP kompilátor
+
+Používá SDK DONNY BOY CZ v1.0.6, kontroluje SHA256 podle vydání a sestavuje pomocí uFBT. Výsledný FAP a metadata jsou artefakt Actions. Podporuje jednu aplikaci s jedním manifestem; složitější repozitáře vyžadují adaptér. Verze SDK je záměrně pevná. Instalace uFBT zatím není verzovaná. Kontrola ELF není úplná validace ABI. Kompilace cizích zdrojů může spustit kód; před produkcí je nutná silnější izolace a oddělená publikace. Workflow má pouze čtecí oprávnění a neukládá přihlašovací údaje checkoutu. Validace v hlavním pipeline je stále blokující. SDK ani build nebyly spuštěny či otestovány.
