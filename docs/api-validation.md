@@ -1,0 +1,1 @@
+Porovnání aktivních exportů CSV podle názvu, druhu, typu a parametrů. Chybějící nebo nejednoznačný CSV zastaví analýzu. Cílem je výhradně CSV z ověřeného SDK, nikoli dev firmware. Shodné deklarace nejsou důkaz ABI: rozložení struktur, volací konvence a význam funkcí nejsou ověřeny. Workflow generuje report, neaktivuje pravidla. Testy nebyly spuštěny.
