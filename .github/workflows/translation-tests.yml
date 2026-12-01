@@ -1,0 +1,99 @@
+name: DONNY BOY - staged translation tests
+on:
+  workflow_dispatch:
+    inputs:
+      live_ai:
+        type: boolean
+        default: false
+      sdk_build:
+        type: boolean
+        default: false
+  workflow_call:
+permissions:
+  contents: read
+jobs:
+  static:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - run: python3 -m compileall -q translator scripts tests
+      - run: python3 -m json.tool dictionary/cs.json > /dev/null
+  unit:
+    needs: static
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - run: python3 -m pip install -r translator/requirements.txt
+      - run: |
+          set -o pipefail
+          python3 -m unittest discover -s tests -v 2>&1 | tee unit.log
+      - uses: actions/upload-artifact@v5
+        if: always()
+        with:
+          name: translation-unit-log
+          path: unit.log
+  integration:
+    needs: unit
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - run: python3 -m pip install -r translator/requirements.txt
+      - run: |
+          set -o pipefail
+          python3 -m unittest discover -s tests -p test_translation_chain.py -v 2>&1 | tee integration.log
+      - uses: actions/upload-artifact@v5
+        if: always()
+        with:
+          name: translation-integration-log
+          path: integration.log
+  live-ai:
+    needs: integration
+    if: inputs.live_ai == true
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v5
+      - name: Install local AI
+        run: |
+          curl -fsSL https://ollama.com/install.sh -o /tmp/install-ollama.sh
+          sh /tmp/install-ollama.sh
+          if ! curl -fsS http://127.0.0.1:11434/api/tags; then
+            OLLAMA_HOST=127.0.0.1:11434 ollama serve > /tmp/ollama.log 2>&1 &
+          fi
+          for i in $(seq 1 60); do
+            if curl -fsS http://127.0.0.1:11434/api/tags; then break; fi
+            sleep 2
+          done
+          curl -fsS http://127.0.0.1:11434/api/tags
+          bash models/setup.sh
+      - run: |
+          set -o pipefail
+          python3 translator/model.py 'Value: %d' --context 'Display label' --max-chars 20 | tee ai.log
+      - uses: actions/upload-artifact@v5
+        if: always()
+        with:
+          name: translation-ai-log
+          path: ai.log
+  sdk-reference:
+    needs: [integration, live-ai]
+    if: ${{ always() && inputs.sdk_build == true && needs.integration.result == 'success' && (needs.live-ai.result == 'success' || needs.live-ai.result == 'skipped') }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v5
+      - run: python3 -m pip install ufbt==0.2.6
+      - run: |
+          curl -fsSL https://developer.arm.com/-/media/Files/downloads/gnu/13.2.Rel1/binrel/arm-gnu-toolchain-13.2.Rel1-x86_64-arm-none-eabi.tar.xz -o /tmp/arm.tar.xz
+          tar -xf /tmp/arm.tar.xz -C /tmp
+          echo /tmp/arm-gnu-toolchain-13.2.Rel1-x86_64-arm-none-eabi/bin >> "$GITHUB_PATH"
+      - run: python3 scripts/fetch_sdk.py work/sdk
+      - run: python3 scripts/reference_test.py --sdk work/sdk --output work/reference
+      - uses: actions/upload-artifact@v5
+        if: always()
+        with:
+          name: translation-sdk-reference
+          path: work/reference/*.json
+          if-no-files-found: warn

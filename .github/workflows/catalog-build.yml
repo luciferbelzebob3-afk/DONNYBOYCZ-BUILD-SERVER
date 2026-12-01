@@ -13,7 +13,10 @@ on:
 permissions:
   contents: read
 jobs:
+  preflight:
+    uses: ./.github/workflows/translation-tests.yml
   catalog:
+    needs: preflight
     uses: ./.github/workflows/catalog-sync.yml
   select:
     needs: catalog
