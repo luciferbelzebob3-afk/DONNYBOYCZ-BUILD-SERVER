@@ -4,6 +4,9 @@ import json
 import re
 from pathlib import Path
 from pipeline import extract, propose, apply
+from coverage import classify, summarize
+from model import TOKEN
+ROOT = Path(__file__).resolve().parents[1]
 
 # Only direct literal arguments in known UI APIs. Other literals are not
 # silently classified as non-UI: they require future coverage rules.
@@ -17,24 +20,23 @@ def main():
     p.add_argument("--trial", action="store_true", help="Compile partial translations for diagnostics only")
     a = p.parse_args()
     rows = extract(a.source)
+    classify(a.source, rows)
+    glossary = json.loads((ROOT / "dictionary/cs.json").read_text())
     for row in rows:
-        text = (a.source / row["path"]).read_bytes().decode("utf-8")
-        prefix = text[max(0,row["start"]-400):row["start"]]
-        line = prefix.rsplit("\n",1)[-1]
-        if NON_UI.fullmatch(line):
-            row["decision"] = "non_ui"
-        elif UI.search(prefix):
-            row["decision"] = "ui"
-        else:
-            row["decision"] = "pending"
-    propose(rows)
+        if row["decision"] == "ui" and row["source"] in glossary:
+            value = glossary[row["source"]]
+            if TOKEN.findall(value) == TOKEN.findall(row["source"]):
+                row.update(candidate=value, second_candidate=value, review="agreement", origin="glossary")
+    propose([r for r in rows if "candidate" not in r])
     for row in rows:
         if row["decision"] == "ui":
             candidate = row.get("candidate","")
-            # Conservative length heuristic, not actual font measurement.
             row["approved"] = bool(row.get("review") == "agreement" and
-                                   candidate != row["source"] and
-                                   len(candidate) <= len(row["source"]))
+                                   candidate and candidate.isascii() and
+                                   (candidate != row["source"] or row.get("origin") == "glossary") and
+                                   len(candidate) <= row.get("max_chars", max(len(row["source"]), 16)))
+    summary = summarize(a.source, rows)
+    a.report.with_name(a.report.stem + "-coverage.json").write_text(json.dumps(summary,indent=2))
     a.report.write_text(json.dumps(rows,ensure_ascii=False,indent=2))
     if a.trial:
         # Preserve unresolved literals; original report remains the coverage evidence.
@@ -43,7 +45,7 @@ def main():
         return
     if not any(r["decision"] == "ui" for r in rows):
         raise SystemExit("No recognized UI candidates; coverage not established")
-    if any(r["decision"] == "pending" or (r["decision"] == "ui" and not r.get("approved")) for r in rows):
+    if not summary["candidate_coverage_complete"]:
         raise SystemExit("Uncertain candidates: translation blocked")
     apply(a.source, rows)
 
