@@ -1,0 +1,23 @@
+name: DONNY BOY CZ - pipeline
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: donny-catalog-pipeline
+  cancel-in-progress: false
+jobs:
+  catalog:
+    uses: ./.github/workflows/catalog-sync.yml
+  translate:
+    needs: catalog
+    uses: ./.github/workflows/translate.yml
+  validate:
+    needs: translate
+    uses: ./.github/workflows/validate.yml
+  build:
+    needs: validate
+    uses: ./.github/workflows/build-fap.yml
+  publish:
+    needs: build
+    uses: ./.github/workflows/publish.yml
