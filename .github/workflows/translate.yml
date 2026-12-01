@@ -25,7 +25,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 180
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           persist-credentials: false
       - name: Validate source
@@ -34,7 +34,7 @@ jobs:
           SOURCE_SHA: ${{ inputs.source_sha }}
         run: |
           python3 -c 'import os,re; assert re.fullmatch(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+",os.environ["SOURCE_REPO"]); assert re.fullmatch(r"[0-9a-f]{40}",os.environ["SOURCE_SHA"])'
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           repository: ${{ inputs.source_repository }}
           ref: ${{ inputs.source_sha }}
@@ -58,13 +58,13 @@ jobs:
         run: python3 translator/automatic.py upstream-source translation-report.json
       - name: Upload report
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v5
         with:
           name: translation-report
           path: translation-report.json
           if-no-files-found: warn
       - name: Upload translated source
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v5
         with:
           name: translated-source
           path: upstream-source/

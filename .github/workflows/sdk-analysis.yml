@@ -8,22 +8,22 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 20
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           persist-credentials: false
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           repository: DarkFlippers/unleashed-firmware
           ref: 789ec24e18b20f4bba9fd0873ce5f668b832bcb0
           path: sources/unleashed
           persist-credentials: false
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           repository: Next-Flip/Momentum-Firmware
           ref: d3f89dfe2ef6b01839201598e9be1590cba80322
           path: sources/momentum
           persist-credentials: false
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           repository: RogueMaster/flipperzero-firmware-wPlugins
           ref: f2929862cbc469d7b1d46e3b2952fb1093463333
@@ -51,7 +51,7 @@ jobs:
           find work/sdk/headers -name sdk.opts -print
       - name: Compile candidate headers
         run: python3 scripts/test_porting_candidates.py work/sdk porting-candidates.json --output porting-probes.json
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v5
         if: always()
         with:
           name: sdk-porting-candidates

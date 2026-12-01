@@ -8,7 +8,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           persist-credentials: false
       - run: python3 scripts/fetch_sdk.py work/sdk
@@ -19,7 +19,7 @@ jobs:
           echo "$RUNNER_TEMP/arm-gnu-toolchain-13.2.Rel1-x86_64-arm-none-eabi/bin" >> "$GITHUB_PATH"
       - run: python3 -m unittest discover -s tests
       - run: python3 scripts/reference_test.py --sdk work/sdk --output work/reference
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v5
         if: always()
         with:
           name: reference-evidence
@@ -31,22 +31,22 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 120
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           persist-credentials: false
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           repository: DarkFlippers/unleashed-firmware
           ref: 789ec24e18b20f4bba9fd0873ce5f668b832bcb0
           path: sources/unleashed
           persist-credentials: false
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           repository: Next-Flip/Momentum-Firmware
           ref: d3f89dfe2ef6b01839201598e9be1590cba80322
           path: sources/momentum
           persist-credentials: false
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           repository: RogueMaster/flipperzero-firmware-wPlugins
           ref: f2929862cbc469d7b1d46e3b2952fb1093463333
@@ -59,7 +59,7 @@ jobs:
           tar -xJf "$RUNNER_TEMP/arm.tar.xz" -C "$RUNNER_TEMP"
           echo "$RUNNER_TEMP/arm-gnu-toolchain-13.2.Rel1-x86_64-arm-none-eabi/bin" >> "$GITHUB_PATH"
       - run: python3 scripts/porting_app_test.py --sdk work/sdk --output work/evidence
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v5
         if: always()
         with:
           name: porting-app-evidence

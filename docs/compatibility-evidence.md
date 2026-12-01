@@ -1,0 +1,1 @@
+Run 46731152182: ten baseline builds and static validation, no porting, no runtime ABI or translation verification. Original binary files were not exported; this is evidence only, not a binary cache. Catalog selection is a bounded deterministic queue, not yet a build executor. Publication remains blocked.
