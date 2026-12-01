@@ -1,17 +1,24 @@
 name: DONNY BOY CZ - pipeline
 on:
   workflow_dispatch:
+    inputs:
+      source_repository:
+        required: true
+        type: string
+      source_sha:
+        required: true
+        type: string
 permissions:
   contents: read
 concurrency:
   group: donny-catalog-pipeline
   cancel-in-progress: false
 jobs:
-  catalog:
-    uses: ./.github/workflows/catalog-sync.yml
   translate:
-    needs: catalog
     uses: ./.github/workflows/translate.yml
+    with:
+      source_repository: ${{ inputs.source_repository }}
+      source_sha: ${{ inputs.source_sha }}
   validate:
     needs: translate
     uses: ./.github/workflows/validate.yml

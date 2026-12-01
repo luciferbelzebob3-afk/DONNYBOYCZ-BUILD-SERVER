@@ -1,16 +1,71 @@
 name: DONNY BOY CZ - translate
 on:
   workflow_dispatch:
+    inputs:
+      source_repository:
+        description: Verejny GitHub repozitar aplikace (owner/name)
+        required: true
+        type: string
+      source_sha:
+        description: Presny 40znakovy commit zdroje
+        required: true
+        type: string
   workflow_call:
+    inputs:
+      source_repository:
+        required: true
+        type: string
+      source_sha:
+        required: true
+        type: string
 permissions:
   contents: read
 jobs:
   translate:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 180
     steps:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - name: Overeni pripravenosti
-        run: python3 scripts/stage.py translate
+      - name: Validate source
+        env:
+          SOURCE_REPO: ${{ inputs.source_repository }}
+          SOURCE_SHA: ${{ inputs.source_sha }}
+        run: |
+          python3 -c 'import os,re; assert re.fullmatch(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+",os.environ["SOURCE_REPO"]); assert re.fullmatch(r"[0-9a-f]{40}",os.environ["SOURCE_SHA"])'
+      - uses: actions/checkout@v4
+        with:
+          repository: ${{ inputs.source_repository }}
+          ref: ${{ inputs.source_sha }}
+          path: upstream-source
+          persist-credentials: false
+          submodules: false
+      - name: Install local AI
+        run: |
+          curl -fsSL https://ollama.com/install.sh -o /tmp/install-ollama.sh
+          sh /tmp/install-ollama.sh
+          if ! curl -fsS http://127.0.0.1:11434/api/tags; then
+            OLLAMA_HOST=127.0.0.1:11434 ollama serve > /tmp/ollama.log 2>&1 &
+          fi
+          for i in $(seq 1 60); do
+            if curl -fsS http://127.0.0.1:11434/api/tags; then break; fi
+            sleep 2
+          done
+          curl -fsS http://127.0.0.1:11434/api/tags
+          bash models/setup.sh
+      - name: Translate and review
+        run: python3 translator/automatic.py upstream-source translation-report.json
+      - name: Upload report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: translation-report
+          path: translation-report.json
+          if-no-files-found: warn
+      - name: Upload translated source
+        uses: actions/upload-artifact@v4
+        with:
+          name: translated-source
+          path: upstream-source/
+          include-hidden-files: false
