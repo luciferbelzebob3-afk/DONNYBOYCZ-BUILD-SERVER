@@ -1,5 +1,6 @@
 """Measure explicitly selected C types using ARM GCC and ELF symbol sizes."""
 import argparse
+from sdk_compiler import settings
 import json
 import re
 import subprocess
@@ -12,6 +13,7 @@ HEADER=re.compile(r"[A-Za-z0-9_./-]+\.h")
 def main():
     p=argparse.ArgumentParser()
     p.add_argument("spec",type=Path)
+    p.add_argument("--sdk",type=Path,required=True)
     p.add_argument("--include",type=Path,action="append",required=True)
     p.add_argument("--output",type=Path,required=True)
     a=p.parse_args()
@@ -35,7 +37,8 @@ def main():
                    "fields":{f:emit("offsetof("+t+","+f+")") for f in fields}}
     if not layout:
         raise ValueError("No types selected")
-    flags=["-mcpu=cortex-m4","-mthumb","-mfpu=fpv4-sp-d16","-mfloat-abi=hard","-std=gnu11","-fno-common"]
+    flags,version=settings(a.sdk)
+    flags=flags+["-fno-common"]
     with tempfile.TemporaryDirectory() as tmp:
         src=Path(tmp)/"probe.c"; obj=Path(tmp)/"probe.o"
         src.write_text("\n".join(lines)+"\n")

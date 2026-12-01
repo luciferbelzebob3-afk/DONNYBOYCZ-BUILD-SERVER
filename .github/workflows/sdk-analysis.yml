@@ -34,6 +34,8 @@ jobs:
           for source in unleashed momentum roguemaster; do
             echo "$source $(git -C sources/$source rev-parse HEAD)"
           done > source-revisions.txt
+      - name: Populate pending porting database
+        run: python3 scripts/porting_database.py porting-analysis.json --output porting-candidates.json
       - name: Compare exported API signatures
         run: python3 scripts/validate_api.py --sdk work/sdk/headers --source unleashed sources/unleashed/targets/f7/api_symbols.csv --source momentum sources/momentum/targets/f7/api_symbols.csv --source roguemaster sources/roguemaster/targets/f7/api_symbols.csv
       - uses: actions/upload-artifact@v4
@@ -43,5 +45,6 @@ jobs:
           path: |
             porting-analysis.json
             api-analysis.json
+            porting-candidates.json
             source-revisions.txt
             work/sdk/verified.json
