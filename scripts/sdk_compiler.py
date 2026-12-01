@@ -14,8 +14,17 @@ def settings(root):
     if len(matches)!=1: raise ValueError("Expected unique SDK compiler manifest")
     p,d=matches[0]
     if str(d["hardware"])!="7": raise ValueError("Wrong SDK target")
+    token=d["sdk_path_subst"]
+    if not isinstance(token,str) or not token: raise ValueError("Missing SDK placeholder")
     args=shlex.split(d["cc_args"])
-    flags=[x for x in args if x.startswith(("-mcpu=","-march=","-mfpu=","-mfloat-abi=","-mabi=","-std=")) or x in ("-mthumb","-marm","-fshort-enums","-fshort-wchar","-fpack-struct") or x.startswith("-fpack-struct=")]
+    flags=[]
+    for arg in args:
+        arg=arg.replace(token,str(p.parent.resolve()))
+        if arg.startswith(("@","-fplugin","-specs","--specs","-wrapper","-B","-Wp,","-Xpreprocessor")) or arg in ("-o","-c","-E","-S"):
+            raise ValueError("Unsupported SDK compiler argument: "+arg)
+        if "SDK_ROOT_DIR" in arg or "$" in arg:
+            raise ValueError("Unresolved SDK argument")
+        flags.append(arg)
     if "-mcpu=cortex-m4" not in flags or "-mthumb" not in flags or not any(x.startswith("-mfloat-abi=") for x in flags):
         raise ValueError("Incomplete SDK architecture flags")
     version=subprocess.check_output(["arm-none-eabi-gcc","-dumpfullversion"],text=True).strip()

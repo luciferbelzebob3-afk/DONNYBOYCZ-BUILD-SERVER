@@ -14,6 +14,7 @@ jobs:
         with:
           name: built-fap
           path: work/output
+      - run: python3 scripts/fetch_sdk.py work/sdk
       - run: python3 scripts/publish.py work/output
       - uses: actions/upload-artifact@v4
         with:

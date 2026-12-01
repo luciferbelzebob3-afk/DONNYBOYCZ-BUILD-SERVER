@@ -14,7 +14,7 @@ def main():
     p=argparse.ArgumentParser()
     p.add_argument("spec",type=Path)
     p.add_argument("--sdk",type=Path,required=True)
-    p.add_argument("--include",type=Path,action="append",required=True)
+    p.add_argument("--include",type=Path,action="append",default=[])
     p.add_argument("--output",type=Path,required=True)
     a=p.parse_args()
     spec=json.loads(a.spec.read_text())

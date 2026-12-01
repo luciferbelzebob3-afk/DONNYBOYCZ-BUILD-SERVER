@@ -26,7 +26,7 @@ def check(data,exports,api_version,target=7):
         if name in names: raise ValueError("Duplicate section")
         names[name]=i
     meta=payload(sections[names[".fapmeta"]])
-    if len(meta)!=85: raise ValueError("Invalid FAP metadata size")
+    if len(meta)!=struct.calcsize("<IIIhHI32s?32s"): raise ValueError("Invalid FAP metadata size")
     magic,version,api,hw,stack,appver,name,icon,_=struct.unpack("<IIIhHI32s?32s",meta)
     major,minor=map(int,api_version.split("."))
     if magic!=0x52474448 or version!=1 or hw!=target or api!=((major<<16)|minor) or not stack or not name.rstrip(b"\0"):
