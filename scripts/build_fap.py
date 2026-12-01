@@ -52,7 +52,10 @@ def main():
             (output.parent/"compatibility-advisory.json").write_text(json.dumps(evidence,indent=2))
         env = {k:v for k,v in os.environ.items() if k in {"PATH","HOME","LANG","LC_ALL","TMPDIR","SYSTEMROOT"}}
         env["UFBT_HOME"] = str(Path(temp) / "ufbt")
-        subprocess.run(["ufbt","update","--local",str(sdk)],cwd=temp,env=env,check=True)
+        init = subprocess.run(["ufbt","update","--hw-target",config["target"],"--local",str(sdk)],cwd=temp,env=env,capture_output=True,text=True,errors="replace",timeout=300)
+        (output.parent / "ufbt-init.log").write_text(init.stdout+init.stderr)
+        print(init.stdout+init.stderr)
+        init.check_returncode()
         if (app / "dist").exists():
             raise SystemExit("Pre-existing dist directory not allowed")
         policy = json.loads((ROOT / "config/porting.json").read_text())

@@ -18,6 +18,13 @@ def main():
     api,exports=load(next((a.sdk/"headers").rglob("api_symbols.csv")))
     a.output.mkdir(parents=True,exist_ok=True)
     results=[]
+    init_env={k:v for k,v in os.environ.items() if k in {'PATH','HOME','LANG','LC_ALL'}}
+    init_env['UFBT_HOME']=str((a.output/'ufbt-state').resolve())
+    init=subprocess.run(['ufbt','update','--hw-target','f7','--local',str((a.sdk/'sdk.zip').resolve())],env=init_env,capture_output=True,text=True,errors='replace',timeout=300)
+    (a.output/'ufbt-init.log').write_text(init.stdout+init.stderr)
+    if init.returncode:
+        print(init.stdout+init.stderr)
+        raise SystemExit(init.returncode)
     for c in db["candidates"]:
         source=ROOT/"sources"/c["source"]
         old=c["old_header"]
@@ -50,9 +57,9 @@ def main():
         with tempfile.TemporaryDirectory() as tmp:
             t=Path(tmp); env={k:v for k,v in os.environ.items() if k in {"PATH","HOME","LANG","LC_ALL"}}
             env["UFBT_HOME"]=str(t/"ufbt")
+            shutil.copytree(init_env["UFBT_HOME"],env["UFBT_HOME"],symlinks=True)
             sdk=t/"sdk.zip";shutil.copyfile(a.sdk/"sdk.zip",sdk)
             try:
-                subprocess.run(["ufbt","update","--local",str(sdk)],cwd=t,env=env,check=True,timeout=300)
                 def build(label):
                     dest=t/label;shutil.copytree(app,dest)
                     if label=="patched":
@@ -88,4 +95,6 @@ def main():
         cache[key]=row
     (a.output/"compatibility-cache.json").write_text(json.dumps(cache,indent=2))
     (a.output/"activation-queue.json").write_text(json.dumps([r for r in results if r["status"]=="app_build_verified"],indent=2))
+    if not any(r["status"] in {"baseline_compatible","app_build_verified"} for r in results):
+        raise SystemExit("No application passed build and FAP validation")
 if __name__=="__main__":main()

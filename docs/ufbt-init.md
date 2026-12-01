@@ -1,0 +1,1 @@
+Local SDK requires --hw-target f7 (upstream ufbt/bootstrap.py LocalSdkLoader). Initialize once, copy initialized state for each candidate, retain initialization logs, fail workflow when no FAP passes. State excluded from evidence artifact. uFBT version remains unpinned; copied state relocation and actual builds require testing.
