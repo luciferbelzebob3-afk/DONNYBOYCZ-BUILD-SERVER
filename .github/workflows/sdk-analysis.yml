@@ -1,0 +1,43 @@
+name: SDK porting analysis
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: DarkFlippers/unleashed-firmware
+          ref: dev
+          path: sources/unleashed
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: Next-Flip/Momentum-Firmware
+          ref: dev
+          path: sources/momentum
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: RogueMaster/flipperzero-firmware-wPlugins
+          path: sources/roguemaster
+          persist-credentials: false
+      - run: python3 scripts/fetch_sdk.py work/sdk
+      - run: |
+          python3 scripts/analyze_sdk.py --target work/sdk/headers --sdk-archive work/sdk/sdk.zip --source unleashed sources/unleashed --source momentum sources/momentum --source roguemaster sources/roguemaster --output porting-analysis.json
+          for source in unleashed momentum roguemaster; do
+            echo "$source $(git -C sources/$source rev-parse HEAD)"
+          done > source-revisions.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sdk-porting-candidates
+          path: |
+            porting-analysis.json
+            source-revisions.txt
+            work/sdk/verified.json
