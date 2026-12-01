@@ -1,10 +1,33 @@
-name: Porting application tests
+name: DONNY BOY compatibility test suite
 on:
   workflow_dispatch:
 permissions:
   contents: read
 jobs:
+  reference:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 scripts/fetch_sdk.py work/sdk
+      - run: python3 -m pip install ufbt==0.2.6
+      - run: |
+          curl --fail --location --retry 3 https://developer.arm.com/-/media/Files/downloads/gnu/13.2.Rel1/binrel/arm-gnu-toolchain-13.2.Rel1-x86_64-arm-none-eabi.tar.xz -o "$RUNNER_TEMP/arm.tar.xz"
+          tar -xJf "$RUNNER_TEMP/arm.tar.xz" -C "$RUNNER_TEMP"
+          echo "$RUNNER_TEMP/arm-gnu-toolchain-13.2.Rel1-x86_64-arm-none-eabi/bin" >> "$GITHUB_PATH"
+      - run: python3 -m unittest discover -s tests
+      - run: python3 scripts/reference_test.py --sdk work/sdk --output work/reference
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: reference-evidence
+          path: |
+            work/reference/*.json
+            work/reference/*.log
   analyze:
+    needs: reference
     runs-on: ubuntu-24.04
     timeout-minutes: 120
     steps:

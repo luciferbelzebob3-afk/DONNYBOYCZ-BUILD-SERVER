@@ -13,6 +13,7 @@ def main():
     p=argparse.ArgumentParser()
     p.add_argument("--sdk",type=Path,required=True)
     p.add_argument("--output",type=Path,required=True)
+    p.add_argument("--source",choices=["unleashed","momentum","roguemaster"])
     a=p.parse_args()
     db=json.loads((ROOT/"config/porting-candidates.json").read_text())
     sha=digest(a.sdk/"sdk.zip")
@@ -30,6 +31,7 @@ def main():
         raise SystemExit(init.returncode)
     (a.output/"sdk-normalization.json").write_text(json.dumps(normalize(init_env["UFBT_HOME"]),indent=2))
     for c in db["candidates"]:
+        if a.source and c["source"]!=a.source:continue
         source=ROOT/"sources"/c["source"]
         old=c["old_header"]
         header=source/old

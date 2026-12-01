@@ -1,0 +1,37 @@
+{
+  "stages": [
+    {
+      "id": "sdk_health",
+      "required": true
+    },
+    {
+      "id": "reference",
+      "required": true
+    },
+    {
+      "id": "native",
+      "required": true
+    },
+    {
+      "id": "cross_firmware",
+      "required": true
+    },
+    {
+      "id": "porting",
+      "required": true
+    },
+    {
+      "id": "translation",
+      "required": true
+    },
+    {
+      "id": "fap_validation",
+      "required": true
+    },
+    {
+      "id": "publication",
+      "required": true
+    }
+  ],
+  "publication_default": "blocked"
+}

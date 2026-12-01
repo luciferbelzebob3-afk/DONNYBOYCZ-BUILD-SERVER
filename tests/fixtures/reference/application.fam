@@ -1,0 +1,8 @@
+App(
+    appid="donny_reference",
+    name="Donny Reference",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="donny_reference_app",
+    stack_size=1024,
+    fap_category="Tools",
+)
