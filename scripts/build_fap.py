@@ -10,6 +10,7 @@ import tempfile
 import shutil
 from porting import repair
 from validate_abi import inspect
+from compatibility_cache import lookup
 import urllib.request
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -18,6 +19,9 @@ def main():
     p = argparse.ArgumentParser()
     p.add_argument("source", type=Path)
     p.add_argument("output", type=Path)
+    p.add_argument("--compatibility-cache",type=Path)
+    p.add_argument("--source-revision")
+    p.add_argument("--source-app")
     a = p.parse_args()
     source, output = a.source.resolve(), a.output.resolve()
     config = json.loads((ROOT / "config/sdk.json").read_text())
@@ -43,6 +47,9 @@ def main():
         sha = hashlib.sha256(sdk.read_bytes()).hexdigest()
         if sha != matches[0].lower():
             raise SystemExit("SDK checksum mismatch")
+        if a.source_revision and a.source_app:
+            evidence=lookup(a.compatibility_cache,sha,a.source_revision,a.source_app)
+            (output.parent/"compatibility-advisory.json").write_text(json.dumps(evidence,indent=2))
         env = {k:v for k,v in os.environ.items() if k in {"PATH","HOME","LANG","LC_ALL","TMPDIR","SYSTEMROOT"}}
         env["UFBT_HOME"] = str(Path(temp) / "ufbt")
         subprocess.run(["ufbt","update","--local",str(sdk)],cwd=temp,env=env,check=True)

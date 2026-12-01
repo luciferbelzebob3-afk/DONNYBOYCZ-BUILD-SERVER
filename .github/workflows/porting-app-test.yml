@@ -31,6 +31,10 @@ jobs:
           persist-credentials: false
       - run: python3 scripts/fetch_sdk.py work/sdk
       - run: python3 -m pip install ufbt
+      - run: |
+          curl --fail --location --retry 3 https://developer.arm.com/-/media/Files/downloads/gnu/13.2.Rel1/binrel/arm-gnu-toolchain-13.2.Rel1-x86_64-arm-none-eabi.tar.xz -o "$RUNNER_TEMP/arm.tar.xz"
+          tar -xJf "$RUNNER_TEMP/arm.tar.xz" -C "$RUNNER_TEMP"
+          echo "$RUNNER_TEMP/arm-gnu-toolchain-13.2.Rel1-x86_64-arm-none-eabi/bin" >> "$GITHUB_PATH"
       - run: python3 scripts/porting_app_test.py --sdk work/sdk --output work/evidence
       - uses: actions/upload-artifact@v4
         if: always()

@@ -3,6 +3,8 @@ import argparse,hashlib,json,re,shutil,subprocess,tempfile,os
 from pathlib import Path
 from validate_fap import check
 from validate_api import load
+from dependency_resolver import graph, INCLUDE
+from sdk_compiler import settings
 ROOT=Path(__file__).resolve().parents[1]
 def digest(p): return hashlib.sha256(p.read_bytes()).hexdigest()
 def main():
@@ -20,20 +22,29 @@ def main():
         source=ROOT/"sources"/c["source"]
         old=c["old_header"]
         header=source/old
-        row={**c,"status":"blocked","activation_allowed":False}
+        row={**c,"sdk_sha256":sha,"status":"blocked","activation_allowed":False}
         results.append(row)
         app=next((x for x in header.parents if x.is_relative_to(source) and (x/"application.fam").is_file()),None)
         if app is None or not header.is_file():
             row["reason"]="No standalone application manifest or header";continue
         row["revision"]=subprocess.check_output(["git","-C",str(source),"rev-parse","HEAD"],text=True).strip()
         row["app"]=app.relative_to(source).as_posix()
-        # A repo path is not automatically an include spelling.
-        pattern=re.compile(rb'(?m)^([ \t]*#[ \t]*include[ \t]*)([<"])'+re.escape(old.encode())+rb'([>"])')
-        paths=[x for x in app.rglob("*") if x.is_file() and not x.is_symlink() and x.suffix in {".c",".h",".cpp",".hpp",".cc"}]
-        refs=[x.relative_to(app).as_posix() for x in paths if pattern.search(x.read_bytes())]
+        sdkroot=a.sdk/"headers"
+        flags,_=settings(sdkroot)
+        dirs=[]
+        for i,flag in enumerate(flags):
+            if flag in ("-I","-isystem","-iquote") and i+1<len(flags): dirs.append(flags[i+1])
+            elif flag.startswith("-I") and len(flag)>2: dirs.append(flag[2:])
+        dependencies=graph(app,sdkroot,dirs)
+        row["dependency_graph"]=dependencies
+        refs=[]
+        for filename,edges in dependencies.items():
+            f=Path(filename)
+            if not f.is_relative_to(app.resolve()):continue
+            for edge in edges:
+                if edge["resolved"]==str(header.resolve()) and not edge["alternatives"]:
+                    refs.append((f.relative_to(app.resolve()).as_posix(),edge["token"]))
         row["dependencies"]=refs
-        if not refs:
-            row["reason"]="No exact include reference; local header is not a migration rule";continue
         if any(x.is_symlink() for x in app.rglob("*")):
             row["reason"]="Symlink in app";continue
         with tempfile.TemporaryDirectory() as tmp:
@@ -45,24 +56,29 @@ def main():
                 def build(label):
                     dest=t/label;shutil.copytree(app,dest)
                     if label=="patched":
-                        for ref in refs:
+                        for ref,token in refs:
+                            if token not in missing:continue
                             f=dest/ref
-                            f.write_bytes(pattern.sub(lambda m:m[1]+m[2]+c["new_header"].encode()+m[3],f.read_bytes()))
+                            f.write_bytes(INCLUDE.sub(lambda m:m[1]+m[2]+c["new_header"].encode()+m[4] if m[3].decode("utf-8",errors="replace")==token else m[0],f.read_bytes()))
                     result=subprocess.run(["ufbt"],cwd=dest,env=env,capture_output=True,text=True,errors="replace",timeout=600)
                     log=result.stdout+result.stderr
                     row[label+"_log"]=log[-12000:]
                     return result.returncode,dest,log
-                rc,_,log=build("baseline")
-                if rc==0 or not re.search(r"fatal error:\s*"+re.escape(old)+r":\s*No such file",log):
-                    row["reason"]="Baseline does not demonstrate missing include";continue
-                rc,dest,_=build("patched")
-                if rc: row["reason"]="Patched build failed";continue
+                rc,dest,log=build("baseline")
+                status="baseline_compatible"
+                if rc:
+                    missing=set(re.findall(r"fatal error:\s*([^\r\n:]+):\s*No such file",log))
+                    if not any(token in missing for _,token in refs):
+                        row["reason"]="Baseline failed without a proven candidate include";continue
+                    rc,dest,_=build("patched")
+                    if rc: row["reason"]="Patched build failed";continue
+                    status="app_build_verified"
                 faps=list((dest/"dist").glob("*.fap"))
                 if len(faps)!=1: raise ValueError("Expected one FAP")
                 row["validation"]=check(faps[0].read_bytes(),exports,api)
                 row["fap_sha256"]=digest(faps[0])
-                row["status"]="app_build_verified"
-                row["reason"]="Requires semantic and ABI review before activation"
+                row["status"]=status
+                row["reason"]="Static FAP validation passed; runtime ABI not verified"
             except (ValueError,KeyError,OSError,subprocess.SubprocessError) as e:
                 row["reason"]=str(e)
     (a.output/"app-evidence.json").write_text(json.dumps(results,indent=2))
