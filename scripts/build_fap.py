@@ -9,6 +9,7 @@ import subprocess
 import tempfile
 import shutil
 from porting import repair
+from validate_abi import inspect
 import urllib.request
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -70,8 +71,8 @@ def main():
             raise SystemExit("Expected exactly one generated FAP")
         fap = artifacts[0]
         data = fap.read_bytes()
-        if not data.startswith(b"\x7fELF"):
-            raise SystemExit("Invalid ELF header")
+        preflight = inspect(data)
+        (output / "abi-preflight.json").write_text(json.dumps(preflight,indent=2))
         (output / fap.name).write_bytes(data)
         (output / "build.json").write_text(json.dumps({"firmware":config["firmware"],"target":config["target"],"sdk_sha256":sha,"file":fap.name,"sha256":hashlib.sha256(data).hexdigest()},indent=2))
 
