@@ -5,5 +5,37 @@
   "community": {
     "repository": "xMasterX/all-the-plugins",
     "branch": "dev"
-  }
+  },
+  "additional_sources": [
+    {
+      "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+      "branch": "420",
+      "kind": "manifest"
+    },
+    {
+      "repository": "Next-Flip/Momentum-Firmware",
+      "branch": "dev",
+      "kind": "manifest"
+    },
+    {
+      "repository": "flipperdevices/flipperzero-good-faps",
+      "branch": "dev",
+      "kind": "manifest"
+    },
+    {
+      "repository": "djsime1/awesome-flipperzero",
+      "branch": "main",
+      "kind": "discovery"
+    },
+    {
+      "repository": "123fzero/flipper-zero-awesome",
+      "branch": "main",
+      "kind": "discovery"
+    },
+    {
+      "repository": "RogueMaster/awesome-flipperzero-withModules",
+      "branch": "rogue_main",
+      "kind": "discovery"
+    }
+  ]
 }

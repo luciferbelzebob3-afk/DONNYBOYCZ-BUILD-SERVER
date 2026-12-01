@@ -6,6 +6,7 @@ import json
 import re
 from pathlib import Path, PurePosixPath
 import yaml
+from extra_catalog import discover
 
 def main():
     p = argparse.ArgumentParser()
@@ -65,6 +66,9 @@ def main():
             apps.append({"id":PurePosixPath(path).name,"category":path.split("/")[0],
                          "repository":match.group(1),"sha":links[path],"subdir":".",
                          "firmware":sdk,"source":"unleashed","status":"pending_license_and_validation"})
+    extra, errors = discover(sdk)
+    apps.extend(extra)
+    skipped.extend(errors)
     # Deduplicate identical source revisions only; app identity requires manifest verification.
     unique = {}
     for app in apps:
