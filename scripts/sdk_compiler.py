@@ -17,6 +17,12 @@ def settings(root):
     token=d["sdk_path_subst"]
     if not isinstance(token,str) or not token: raise ValueError("Missing SDK placeholder")
     args=shlex.split(d["cc_args"])
+    # Legacy SDK branding emitted an invalid standalone BOY token.
+    # Normalize only this exact known pair; do not silently drop other arguments.
+    for i in range(len(args)-1):
+        if args[i:i+2]==["-DFW_ORIGIN_DONNY","BOY"]:
+            args[i:i+2]=["-DFW_ORIGIN_DONNY_BOY"]
+            break
     flags=[]
     for arg in args:
         arg=arg.replace(token,str(p.parent.resolve()))
