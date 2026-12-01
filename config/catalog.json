@@ -1,5 +1,9 @@
 {
   "repository": "flipperdevices/flipper-application-catalog",
   "branch": "main",
-  "manifest_glob": "applications/*/*/manifest.yml"
+  "manifest_glob": "applications/*/*/manifest.yml",
+  "community": {
+    "repository": "xMasterX/all-the-plugins",
+    "branch": "dev"
+  }
 }

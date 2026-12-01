@@ -17,10 +17,17 @@ jobs:
           ref: main
           path: official-catalog
           persist-credentials: false
-      - name: Read official manifests
+      - uses: actions/checkout@v4
+        with:
+          repository: xMasterX/all-the-plugins
+          ref: dev
+          path: community-catalog
+          persist-credentials: false
+          submodules: false
+      - name: Read both catalogs
         run: |
           python3 -m pip install PyYAML==6.0.2
-          python3 scripts/catalog_sync.py official-catalog --revision "$(git -C official-catalog rev-parse HEAD)"
+          python3 scripts/catalog_sync.py official-catalog --revision "$(git -C official-catalog rev-parse HEAD)" --community community-catalog
       - uses: actions/upload-artifact@v4
         with:
           name: catalog-pending
