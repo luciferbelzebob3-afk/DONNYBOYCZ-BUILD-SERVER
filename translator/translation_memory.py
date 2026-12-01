@@ -6,7 +6,7 @@ def digest(x):return hashlib.sha256(x).hexdigest()
 class Memory:
     def __init__(self,path,root):
         self.path=path
-        self.policy=digest(b"".join((root/p).read_bytes() for p in ("dictionary/cs.json","config/translation.json","models/Modelfile","translator/model.py","translator/coverage.py","translator/dataflow.py")))
+        self.policy=digest(b"".join((root/p).read_bytes() for p in ("dictionary/cs.json","config/translation.json","models/Modelfile","translator/model.py","translator/coverage.py","translator/dataflow.py","translator/syntax_analysis.py","translator/requirements.txt")))
         self.rows={}
         if path.is_file():
             data=json.loads(path.read_text())

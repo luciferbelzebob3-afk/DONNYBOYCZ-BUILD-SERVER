@@ -54,6 +54,8 @@ jobs:
           done
           curl -fsS http://127.0.0.1:11434/api/tags
           bash models/setup.sh
+      - name: Install syntax parser
+        run: python3 -m pip install -r translator/requirements.txt
       - name: Translate and review
         run: python3 translator/automatic.py upstream-source translation-report.json
       - name: Upload report

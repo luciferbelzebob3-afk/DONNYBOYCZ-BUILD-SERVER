@@ -86,6 +86,8 @@ jobs:
           done
           curl -fsS http://127.0.0.1:11434/api/tags
           bash models/setup.sh
+      - name: Install syntax parser
+        run: python3 -m pip install -r translator/requirements.txt
       - name: Translate
         run: python3 translator/automatic.py work/app work/translation-report.json --trial
       - name: Compute exact binary cache identity
@@ -124,6 +126,7 @@ jobs:
             work/translation-report.json
             work/translation-report-coverage.json
             work/translation-memory.json
+            work/translation-report-syntax.json
             work/porting-report.json
             work/sdk-normalization.json
             work/ufbt-init.log

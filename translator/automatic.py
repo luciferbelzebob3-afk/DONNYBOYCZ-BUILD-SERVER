@@ -22,6 +22,9 @@ def main():
     a = p.parse_args()
     rows = extract(a.source)
     classify(a.source, rows)
+    from syntax_analysis import analyze
+    syntax = analyze(a.source, rows)
+    a.report.with_name(a.report.stem + '-syntax.json').write_text(json.dumps(syntax,indent=2))
     glossary = json.loads((ROOT / "dictionary/cs.json").read_text())
     for row in rows:
         if row["decision"] == "ui" and row["source"] in glossary:
@@ -44,6 +47,10 @@ def main():
         memory.record(row)
     memory.save()
     summary = summarize(a.source, rows)
+    if syntax['parse_errors'] or syntax['unmatched_literals']:
+        summary['candidate_coverage_complete'] = False
+    summary['syntax_parse_errors'] = syntax['parse_errors']
+    summary['syntax_unmatched_literals'] = syntax['unmatched_literals']
     a.report.with_name(a.report.stem + "-coverage.json").write_text(json.dumps(summary,indent=2))
     a.report.write_text(json.dumps(rows,ensure_ascii=False,indent=2))
     if a.trial:
