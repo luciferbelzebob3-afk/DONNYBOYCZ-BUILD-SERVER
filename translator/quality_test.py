@@ -13,11 +13,14 @@ def evaluate(case,fn=translate):
             results.append({"valid":False,"error":str(e)})
     return {"source":case["source"],"accepted":case["accepted"],"attempts":results,"passed":all(x["valid"] for x in results) and results[0].get("text")==results[1].get("text")}
 def main():
-    p=argparse.ArgumentParser();p.add_argument("--output",type=Path,required=True);a=p.parse_args()
+    p=argparse.ArgumentParser();p.add_argument("--output",type=Path,required=True);p.add_argument("--offset",type=int,default=0);p.add_argument("--limit",type=int,default=0);a=p.parse_args()
     cases=json.loads((ROOT/"tests/fixtures/translation-quality.json").read_text())
+    if a.offset<0 or a.limit<0:raise ValueError("Invalid range")
+    cases=cases[a.offset:a.offset+a.limit if a.limit else None]
+    if not cases:raise ValueError("Empty benchmark")
     rows=[evaluate(c) for c in cases]
     passed=sum(r["passed"] for r in rows)
-    report={"passed":passed,"total":len(rows),"accuracy":passed/len(rows),"cases":rows}
+    report={"offset":a.offset,"passed":passed,"total":len(rows),"accuracy":passed/len(rows),"cases":rows}
     a.output.write_text(json.dumps(report,indent=2))
     print(json.dumps(report,indent=2))
     if passed!=len(rows):raise SystemExit(1)

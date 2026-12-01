@@ -22,7 +22,8 @@
       "Signal nenalezen",
       "Nenalezen signal",
       "Zadny signal",
-      "Signal nebyl nalezen"
+      "Signal nebyl nalezen",
+      "Bez signalu"
     ],
     "max_chars": 24,
     "context": "Flipper display label"
@@ -41,7 +42,8 @@
       "Stiskni OK pro pokracovani",
       "Stisknete OK pro pokracovani",
       "Pokracuj stiskem OK",
-      "Pro pokracovani stiskni OK"
+      "Pro pokracovani stiskni OK",
+      "OK pro pokracovani"
     ],
     "max_chars": 32,
     "context": "Flipper display label"
@@ -71,9 +73,778 @@
     "accepted": [
       "Cekam na zarizeni",
       "Cekani na zarizeni",
-      "Ceka se na zarizeni"
+      "Ceka se na zarizeni",
+      "Cekam na zarizeni..."
     ],
     "max_chars": 24,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Settings",
+    "accepted": [
+      "Nastaveni"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Save",
+    "accepted": [
+      "Ulozit"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Cancel",
+    "accepted": [
+      "Zrusit"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Delete",
+    "accepted": [
+      "Smazat"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Back",
+    "accepted": [
+      "Zpet"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Next",
+    "accepted": [
+      "Dalsi"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Previous",
+    "accepted": [
+      "Predchozi"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Start",
+    "accepted": [
+      "Spustit"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Stop",
+    "accepted": [
+      "Zastavit"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Pause",
+    "accepted": [
+      "Pozastavit"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Resume",
+    "accepted": [
+      "Pokracovat"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Exit",
+    "accepted": [
+      "Ukoncit"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Help",
+    "accepted": [
+      "Napoveda"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "About",
+    "accepted": [
+      "O aplikaci"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Search",
+    "accepted": [
+      "Hledat"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Connect",
+    "accepted": [
+      "Pripojit"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Disconnect",
+    "accepted": [
+      "Odpojit"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Connected",
+    "accepted": [
+      "Pripojeno"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Disconnected",
+    "accepted": [
+      "Odpojeno"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Loading",
+    "accepted": [
+      "Nacitam"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Saving",
+    "accepted": [
+      "Ukladam"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Reading",
+    "accepted": [
+      "Ctu"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Writing",
+    "accepted": [
+      "Zapisuji"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Done",
+    "accepted": [
+      "Hotovo"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Error",
+    "accepted": [
+      "Chyba"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Warning",
+    "accepted": [
+      "Varovani"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Success",
+    "accepted": [
+      "Uspech"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Failed",
+    "accepted": [
+      "Selhalo"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Enabled",
+    "accepted": [
+      "Zapnuto"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Disabled",
+    "accepted": [
+      "Vypnuto"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "On",
+    "accepted": [
+      "Zap"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Off",
+    "accepted": [
+      "Vyp"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Yes",
+    "accepted": [
+      "Ano"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "No",
+    "accepted": [
+      "Ne"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Name",
+    "accepted": [
+      "Nazev"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "File name",
+    "accepted": [
+      "Nazev souboru"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Folder",
+    "accepted": [
+      "Slozka"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "New folder",
+    "accepted": [
+      "Nova slozka"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Rename",
+    "accepted": [
+      "Prejmenovat"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Copy",
+    "accepted": [
+      "Kopirovat"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Move",
+    "accepted": [
+      "Presunout"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Refresh",
+    "accepted": [
+      "Obnovit"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Reset",
+    "accepted": [
+      "Resetovat"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Restore defaults",
+    "accepted": [
+      "Obnovit vychozi"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Device",
+    "accepted": [
+      "Zarizeni"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Version",
+    "accepted": [
+      "Verze"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Memory",
+    "accepted": [
+      "Pamet"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Storage",
+    "accepted": [
+      "Uloziste"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Free space",
+    "accepted": [
+      "Volne misto"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Frequency",
+    "accepted": [
+      "Frekvence"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Signal strength",
+    "accepted": [
+      "Sila signalu"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Volume",
+    "accepted": [
+      "Hlasitost"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Brightness",
+    "accepted": [
+      "Jas"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Contrast",
+    "accepted": [
+      "Kontrast"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Language",
+    "accepted": [
+      "Jazyk"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Time",
+    "accepted": [
+      "Cas"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Date",
+    "accepted": [
+      "Datum"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Speed",
+    "accepted": [
+      "Rychlost"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Mode",
+    "accepted": [
+      "Rezim"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Status",
+    "accepted": [
+      "Stav"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Unknown",
+    "accepted": [
+      "Neznamy"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Ready",
+    "accepted": [
+      "Pripraveno"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Busy",
+    "accepted": [
+      "Zaneprazdneno"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Timeout",
+    "accepted": [
+      "Cas vyprsel"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Not found",
+    "accepted": [
+      "Nenalezeno"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Access denied",
+    "accepted": [
+      "Pristup odepren"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Invalid file",
+    "accepted": [
+      "Neplatny soubor"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "File not found",
+    "accepted": [
+      "Soubor nenalezen"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "No files",
+    "accepted": [
+      "Zadne soubory"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Empty folder",
+    "accepted": [
+      "Prazdna slozka"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Low battery",
+    "accepted": [
+      "Slaba baterie"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Charging",
+    "accepted": [
+      "Nabijeni"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Battery full",
+    "accepted": [
+      "Baterie nabita"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Select device",
+    "accepted": [
+      "Vyber zarizeni"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Select file",
+    "accepted": [
+      "Vyber soubor"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Select folder",
+    "accepted": [
+      "Vyber slozku"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Confirm deletion",
+    "accepted": [
+      "Potvrdit smazani"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Are you sure?",
+    "accepted": [
+      "Opravdu?"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Please wait",
+    "accepted": [
+      "Cekej prosim"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Operation cancelled",
+    "accepted": [
+      "Operace zrusena"
+    ],
+    "max_chars": 19,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Connection failed",
+    "accepted": [
+      "Pripojeni selhalo"
+    ],
+    "max_chars": 17,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Connection lost",
+    "accepted": [
+      "Spojeni ztraceno"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Update available",
+    "accepted": [
+      "Dostupna aktualizace"
+    ],
+    "max_chars": 20,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Update complete",
+    "accepted": [
+      "Aktualizace hotova"
+    ],
+    "max_chars": 18,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Restart required",
+    "accepted": [
+      "Nutny restart"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Count: %u",
+    "accepted": [
+      "Pocet: %u"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Speed: %d",
+    "accepted": [
+      "Rychlost: %d"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Name: %s",
+    "accepted": [
+      "Nazev: %s"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Error %02X",
+    "accepted": [
+      "Chyba %02X"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Free: %lu KB",
+    "accepted": [
+      "Volne: %lu KB"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Page %d of %d",
+    "accepted": [
+      "Strana %d z %d"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Progress: %d%%",
+    "accepted": [
+      "Prubeh: %d%%"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Open\\nSettings",
+    "accepted": [
+      "Otevrit\\nNastaveni"
+    ],
+    "max_chars": 18,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Hello {name}",
+    "accepted": [
+      "Ahoj {name}"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "File %s: %u bytes",
+    "accepted": [
+      "Soubor %s: %u bajtu"
+    ],
+    "max_chars": 19,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Temperature: %.1f C",
+    "accepted": [
+      "Teplota: %.1f C"
+    ],
+    "max_chars": 19,
     "context": "Flipper display label"
   }
 ]
