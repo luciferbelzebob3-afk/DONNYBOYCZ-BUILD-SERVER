@@ -3,7 +3,9 @@ import argparse
 import json
 import re
 from pathlib import Path
-from pipeline import extract, propose, apply
+from pipeline import extract, apply
+from dual_model import propose
+import subprocess,os
 from coverage import classify, summarize
 from model import TOKEN, glossary_lookup
 from translation_memory import Memory
@@ -41,19 +43,26 @@ def main():
     for row in rows:
         if row["decision"] == "ui" and "candidate" not in row:
             memory.restore(row)
-    propose([r for r in rows if "candidate" not in r])
+    def prepare_repair():
+        if os.environ.get("DONNY_LAZY_QWEN")=="1":
+            subprocess.run(["bash",str(ROOT/"models/start-qwen.sh")],check=True,cwd=ROOT)
+    propose([r for r in rows if "candidate" not in r],prepare_repair=prepare_repair)
     for row in rows:
         if row["decision"] == "ui":
             candidate = row.get("candidate","")
-            row["approved"] = bool(row.get("review") == "agreement" and
+            row["approved"] = bool(row.get("review") in {"agreement","validated"} and
                                    candidate and candidate.isascii() and
                                    (candidate.strip().casefold() != row["source"].strip().casefold() or row.get("origin") == "glossary") and
                                    TOKEN.findall(candidate) == TOKEN.findall(row["source"]) and
                                    len(candidate) <= row.get("max_chars", max(len(row["source"]), 16)))
     for row in rows:
-        memory.record(row)
+        if row.get("origin") not in {"marian","qwen_repair"}:
+            memory.record(row)
     memory.save()
     summary = summarize(a.source, rows)
+    summary["model_counts"] = {name:sum(r.get("origin")==name for r in rows) for name in ("glossary","firmware_memory","memory","marian","qwen_repair")}
+    summary["repair_queue"] = sum("marian_error" in r for r in rows)
+    summary["semantic_review_verified"] = False
     if syntax['parse_errors'] or syntax['unmatched_literals']:
         summary['candidate_coverage_complete'] = False
     summary['syntax_parse_errors'] = syntax['parse_errors']
