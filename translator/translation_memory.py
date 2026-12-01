@@ -1,0 +1,26 @@
+"""Context-keyed local translation proposals; never grants release approval."""
+import hashlib,json
+from pathlib import Path
+from model import TOKEN
+def digest(x):return hashlib.sha256(x).hexdigest()
+class Memory:
+    def __init__(self,path,root):
+        self.path=path
+        self.policy=digest(b"".join((root/p).read_bytes() for p in ("dictionary/cs.json","config/translation.json","models/Modelfile","translator/model.py","translator/coverage.py","translator/dataflow.py")))
+        self.rows={}
+        if path.is_file():
+            data=json.loads(path.read_text())
+            if data.get("policy")==self.policy:self.rows=data.get("entries",{})
+    def key(self,row):
+        return digest(json.dumps([row["source"],row["context"],row.get("reason"),row.get("max_chars")],ensure_ascii=False).encode())
+    def restore(self,row):
+        v=self.rows.get(self.key(row))
+        if isinstance(v,str) and v.isascii() and TOKEN.findall(v)==TOKEN.findall(row["source"]):
+            row.update(candidate=v,second_candidate=v,review="agreement",origin="memory")
+    def record(self,row):
+        if row.get("approved") and row.get("origin")!="glossary":
+            self.rows[self.key(row)]=row["candidate"]
+    def save(self):
+        temp=self.path.with_suffix(".tmp")
+        temp.write_text(json.dumps({"policy":self.policy,"entries":self.rows},indent=2))
+        temp.replace(self.path)

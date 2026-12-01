@@ -123,6 +123,7 @@ jobs:
             work/license-evidence.json
             work/translation-report.json
             work/translation-report-coverage.json
+            work/translation-memory.json
             work/porting-report.json
             work/sdk-normalization.json
             work/ufbt-init.log

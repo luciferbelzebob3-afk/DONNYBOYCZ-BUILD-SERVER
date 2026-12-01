@@ -12,7 +12,9 @@ UI_ARGS={
 "elements_button_left":1,"elements_button_right":1,"elements_button_center":1,
 "elements_multiline_text":3,"elements_multiline_text_aligned":5,
 "text_box_set_text":1,"text_box_set_focus":-1,"loading_set_text":1,
-"dialog_message_set_buttons":-2,"file_browser_set_ext":-1,
+"widget_add_text_scroll_element":5,"elements_button_up":1,"elements_button_down":1,
+"elements_progress_bar_with_text":5,"elements_multiline_text_framed":3,"elements_bubble_str":3,
+"elements_scrollable_text_line_str":4,"elements_text_box":7,"dialog_message_set_buttons":-2,"file_browser_set_ext":-1,
 "notification_message":-1,"furi_string_set_str":-1}
 LEX=re.compile(r'//[^\n]*|/\*[\s\S]*?\*/|"(?:\\.|[^"\\\n])*"|\'(?:\\.|[^\'\\\n])*\'|[A-Za-z_]\w*|[(),;{}=]')
 def contexts(text):
@@ -54,6 +56,8 @@ def classify(root,rows):
                 row["reason"]="formatted_text_needs_dataflow"
             elif re.search(r"\b(?:title|label|text|message|caption|description)\s*=\s*$",prefix,re.I):
                 row["reason"]="possible_ui_field"
+    from dataflow import resolve
+    resolve(root, rows, UI_ARGS)
     return rows
 def summarize(root,rows):
     counts=Counter(r["decision"] for r in rows)

@@ -6,6 +6,7 @@ from pathlib import Path
 from pipeline import extract, propose, apply
 from coverage import classify, summarize
 from model import TOKEN
+from translation_memory import Memory
 ROOT = Path(__file__).resolve().parents[1]
 
 # Only direct literal arguments in known UI APIs. Other literals are not
@@ -27,6 +28,10 @@ def main():
             value = glossary[row["source"]]
             if TOKEN.findall(value) == TOKEN.findall(row["source"]):
                 row.update(candidate=value, second_candidate=value, review="agreement", origin="glossary")
+    memory = Memory(a.report.with_name("translation-memory.json"), ROOT)
+    for row in rows:
+        if row["decision"] == "ui" and "candidate" not in row:
+            memory.restore(row)
     propose([r for r in rows if "candidate" not in r])
     for row in rows:
         if row["decision"] == "ui":
@@ -35,6 +40,9 @@ def main():
                                    candidate and candidate.isascii() and
                                    (candidate != row["source"] or row.get("origin") == "glossary") and
                                    len(candidate) <= row.get("max_chars", max(len(row["source"]), 16)))
+    for row in rows:
+        memory.record(row)
+    memory.save()
     summary = summarize(a.source, rows)
     a.report.with_name(a.report.stem + "-coverage.json").write_text(json.dumps(summary,indent=2))
     a.report.write_text(json.dumps(rows,ensure_ascii=False,indent=2))
