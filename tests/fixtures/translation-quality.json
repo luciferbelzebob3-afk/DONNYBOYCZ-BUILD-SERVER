@@ -1,0 +1,79 @@
+[
+  {
+    "source": "Value: %d",
+    "accepted": [
+      "Hodnota: %d"
+    ],
+    "max_chars": 20,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Open the file",
+    "accepted": [
+      "Otevri soubor",
+      "Otevrit soubor"
+    ],
+    "max_chars": 20,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "No signal found",
+    "accepted": [
+      "Signal nenalezen",
+      "Nenalezen signal",
+      "Zadny signal",
+      "Signal nebyl nalezen"
+    ],
+    "max_chars": 24,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Battery: %u%%",
+    "accepted": [
+      "Baterie: %u%%"
+    ],
+    "max_chars": 20,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Press OK to continue",
+    "accepted": [
+      "Stiskni OK pro pokracovani",
+      "Stisknete OK pro pokracovani",
+      "Pokracuj stiskem OK",
+      "Pro pokracovani stiskni OK"
+    ],
+    "max_chars": 32,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "File %s saved",
+    "accepted": [
+      "Soubor %s ulozen",
+      "Soubor %s byl ulozen"
+    ],
+    "max_chars": 24,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Try again",
+    "accepted": [
+      "Zkus znovu",
+      "Zkusit znovu",
+      "Opakovat",
+      "Zkuste znovu"
+    ],
+    "max_chars": 16,
+    "context": "Flipper display label"
+  },
+  {
+    "source": "Waiting for device",
+    "accepted": [
+      "Cekam na zarizeni",
+      "Cekani na zarizeni",
+      "Ceka se na zarizeni"
+    ],
+    "max_chars": 24,
+    "context": "Flipper display label"
+  }
+]

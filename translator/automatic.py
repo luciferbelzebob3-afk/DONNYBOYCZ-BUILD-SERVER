@@ -41,7 +41,8 @@ def main():
             candidate = row.get("candidate","")
             row["approved"] = bool(row.get("review") == "agreement" and
                                    candidate and candidate.isascii() and
-                                   (candidate != row["source"] or row.get("origin") == "glossary") and
+                                   (candidate.strip().casefold() != row["source"].strip().casefold() or row.get("origin") == "glossary") and
+                                   TOKEN.findall(candidate) == TOKEN.findall(row["source"]) and
                                    len(candidate) <= row.get("max_chars", max(len(row["source"]), 16)))
     for row in rows:
         memory.record(row)

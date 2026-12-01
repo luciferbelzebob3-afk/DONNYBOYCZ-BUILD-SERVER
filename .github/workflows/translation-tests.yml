@@ -71,12 +71,14 @@ jobs:
           bash models/setup.sh
       - run: |
           set -o pipefail
-          python3 translator/model.py 'Value: %d' --context 'Display label' --max-chars 20 | tee ai.log
+          python3 translator/quality_test.py --output ai-quality.json | tee ai.log
       - uses: actions/upload-artifact@v5
         if: always()
         with:
           name: translation-ai-log
-          path: ai.log
+          path: |
+            ai.log
+            ai-quality.json
   sdk-reference:
     needs: [integration, live-ai]
     if: ${{ always() && inputs.sdk_build == true && needs.integration.result == 'success' && (needs.live-ai.result == 'success' || needs.live-ai.result == 'skipped') }}
