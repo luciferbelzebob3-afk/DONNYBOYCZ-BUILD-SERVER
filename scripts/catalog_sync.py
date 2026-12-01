@@ -6,7 +6,7 @@ import json
 import re
 from pathlib import Path, PurePosixPath
 import yaml
-from extra_catalog import discover
+from extra_catalog import discover, external_apps
 
 def main():
     p = argparse.ArgumentParser()
@@ -43,6 +43,11 @@ def main():
             subdir = path.parent.relative_to(community).as_posix()
             if subdir.split("/")[0] not in {"apps_source_code","base_pack","extra_pack"}:
                 continue
+            try:
+                if not list(external_apps(path.read_text())):
+                    skipped.append({"id":path.parent.name,"reason":"Not external FAP"});continue
+            except (SyntaxError,ValueError) as exc:
+                skipped.append({"id":path.parent.name,"reason":str(exc)});continue
             apps.append({"id":path.parent.name,"category":subdir.split("/")[0],
                          "repository":"xMasterX/all-the-plugins","sha":revision,
                          "subdir":subdir,"firmware":sdk,"source":"unleashed",

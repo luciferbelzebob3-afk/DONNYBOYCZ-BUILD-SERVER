@@ -11,6 +11,8 @@ import shutil
 from porting import repair
 from validate_abi import inspect
 from compatibility_cache import lookup
+from ufbt_setup import normalize
+from extra_catalog import external_apps
 import urllib.request
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -31,6 +33,8 @@ def main():
     if any(p.is_symlink() for p in source.rglob("*")):
         raise SystemExit("Symlinks not supported")
     app = manifests[0].parent
+    if not list(external_apps(manifests[0].read_text())):
+        raise SystemExit('Not an external FAP application')
     output.mkdir(parents=True, exist_ok=True)
     if any(output.iterdir()):
         raise SystemExit("Output directory must be empty")
@@ -56,6 +60,7 @@ def main():
         (output.parent / "ufbt-init.log").write_text(init.stdout+init.stderr)
         print(init.stdout+init.stderr)
         init.check_returncode()
+        (output.parent / 'sdk-normalization.json').write_text(json.dumps(normalize(env['UFBT_HOME']),indent=2))
         if (app / "dist").exists():
             raise SystemExit("Pre-existing dist directory not allowed")
         policy = json.loads((ROOT / "config/porting.json").read_text())

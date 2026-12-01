@@ -5,6 +5,8 @@ from validate_fap import check
 from validate_api import load
 from dependency_resolver import graph, INCLUDE
 from sdk_compiler import settings
+from ufbt_setup import normalize
+from extra_catalog import external_apps
 ROOT=Path(__file__).resolve().parents[1]
 def digest(p): return hashlib.sha256(p.read_bytes()).hexdigest()
 def main():
@@ -20,11 +22,13 @@ def main():
     results=[]
     init_env={k:v for k,v in os.environ.items() if k in {'PATH','HOME','LANG','LC_ALL'}}
     init_env['UFBT_HOME']=str((a.output/'ufbt-state').resolve())
+    init_env["FBT_TOOLCHAIN_PATH"]=str((a.output/"shared-toolchain").resolve())
     init=subprocess.run(['ufbt','update','--hw-target','f7','--local',str((a.sdk/'sdk.zip').resolve())],env=init_env,capture_output=True,text=True,errors='replace',timeout=300)
     (a.output/'ufbt-init.log').write_text(init.stdout+init.stderr)
     if init.returncode:
         print(init.stdout+init.stderr)
         raise SystemExit(init.returncode)
+    (a.output/"sdk-normalization.json").write_text(json.dumps(normalize(init_env["UFBT_HOME"]),indent=2))
     for c in db["candidates"]:
         source=ROOT/"sources"/c["source"]
         old=c["old_header"]
@@ -36,6 +40,11 @@ def main():
             row["reason"]="No standalone application manifest or header";continue
         row["revision"]=subprocess.check_output(["git","-C",str(source),"rev-parse","HEAD"],text=True).strip()
         row["app"]=app.relative_to(source).as_posix()
+        try:
+            if not list(external_apps((app/"application.fam").read_text())):
+                row["status"]="not_external_fap";row["reason"]="No external application declaration";continue
+        except (SyntaxError,ValueError) as e:
+            row["reason"]=str(e);continue
         sdkroot=a.sdk/"headers"
         flags,_=settings(sdkroot)
         dirs=[]
@@ -57,6 +66,7 @@ def main():
         with tempfile.TemporaryDirectory() as tmp:
             t=Path(tmp); env={k:v for k,v in os.environ.items() if k in {"PATH","HOME","LANG","LC_ALL"}}
             env["UFBT_HOME"]=str(t/"ufbt")
+            env["FBT_TOOLCHAIN_PATH"]=init_env["FBT_TOOLCHAIN_PATH"]
             shutil.copytree(init_env["UFBT_HOME"],env["UFBT_HOME"],symlinks=True)
             sdk=t/"sdk.zip";shutil.copyfile(a.sdk/"sdk.zip",sdk)
             try:

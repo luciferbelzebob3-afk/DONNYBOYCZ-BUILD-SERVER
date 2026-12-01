@@ -16,7 +16,7 @@ jobs:
           name: translated-source
           path: work/source
       - name: Install uFBT
-        run: python3 -m pip install --user ufbt
+        run: python3 -m pip install --user ufbt==0.2.6
       - name: Build with DONNY BOY SDK
         run: python3 scripts/build_fap.py work/source work/output
       - name: Save porting report

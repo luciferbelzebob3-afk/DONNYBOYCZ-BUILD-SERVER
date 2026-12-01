@@ -30,7 +30,7 @@ jobs:
           path: sources/roguemaster
           persist-credentials: false
       - run: python3 scripts/fetch_sdk.py work/sdk
-      - run: python3 -m pip install ufbt
+      - run: python3 -m pip install ufbt==0.2.6
       - run: |
           curl --fail --location --retry 3 https://developer.arm.com/-/media/Files/downloads/gnu/13.2.Rel1/binrel/arm-gnu-toolchain-13.2.Rel1-x86_64-arm-none-eabi.tar.xz -o "$RUNNER_TEMP/arm.tar.xz"
           tar -xJf "$RUNNER_TEMP/arm.tar.xz" -C "$RUNNER_TEMP"

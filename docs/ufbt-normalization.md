@@ -1,0 +1,1 @@
+Pin uFBT 0.2.6 observed in run 46727652463. Normalize known branding only in deployed sdk.opts; original SDK checksum unchanged. Shared FBT_TOOLCHAIN_PATH for sequential test builds. Static external manifest filter rejects dynamic declarations conservatively. Official catalog and unresolved submodules still require manifest checks after checkout. Tests and builds not run yet.
