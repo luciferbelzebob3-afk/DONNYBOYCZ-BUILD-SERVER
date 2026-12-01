@@ -1,0 +1,1602 @@
+[
+  {
+    "id": "f81f7e8556fff027ecea220733598ead844b65a879e250e00f38d3a85eef14e6",
+    "path": "applications/main/subghz/scenes/subghz_scene_receiver_config.c",
+    "source": "\"Lock Keyboard\"",
+    "translation": "\"Zamknout klavesnici\"",
+    "context": "scene_manager , SubGhzSceneReadRAW ) ! = SubGhzCustomEventManagerSet ) { variable_item_list_add ( subghz - > variable_item_list , <TEXT> , 1 , NULL , NULL ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "4c6c1a4bba18081cced04307e18a6f3ad6f3949e80c69df5c25f3d4d797df90d",
+    "path": "applications/main/subghz/scenes/subghz_scene_receiver_config.c",
+    "source": "\"RSSI Threshold:\"",
+    "translation": "\"Prah RSSI:\"",
+    "context": "SubGhzSceneReadRAW ) = = SubGhzCustomEventManagerSet ) { item = variable_item_list_add ( subghz - > variable_item_list , <TEXT> , RAW_THRESHOLD_RSSI_COUNT , subghz_scene_receiver_config_set_raw_threshold_rssi , subghz ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "4b912f287967f45e94d61e876e160b36d919837dea82d629bd1f513647c1825c",
+    "path": "applications/main/subghz/scenes/subghz_scene_receiver_info.c",
+    "source": "\"Save\"",
+    "translation": "\"Ulozit\"",
+    "context": "subghz - > txrx ) ) { widget_add_button_element ( subghz - > widget , GuiButtonTypeRight , <TEXT> , subghz_scene_receiver_info_callback , subghz ) ; } if",
+    "origin": "existing"
+  },
+  {
+    "id": "8308cb50c8bf47930c90ca76ddb34399dae1d3478041084bfc2ec21d6a10b0ed",
+    "path": "applications/main/subghz/scenes/subghz_scene_receiver_info.c",
+    "source": "\"Send\"",
+    "translation": "\"Odeslat\"",
+    "context": "> txrx , false ) ) { widget_add_button_element ( subghz - > widget , GuiButtonTypeCenter , <TEXT> , subghz_scene_receiver_info_callback , subghz ) ; } }",
+    "origin": "existing"
+  },
+  {
+    "id": "617884adac8484e0cdd2981e62886b29403a3ce04175ce3d3c762c969d937559",
+    "path": "applications/main/subghz/scenes/subghz_scene_receiver_info.c",
+    "source": "\"Error history parse.\"",
+    "translation": "\"Chyba pri nacitani historie.\"",
+    "context": "( subghz - > widget , 13 , 8 , AlignLeft , AlignBottom , FontSecondary , <TEXT> ) ; } view_dispatcher_switch_to_view ( subghz - >",
+    "origin": "existing"
+  },
+  {
+    "id": "07c40439d72ea2995b08bced1374e44ae8e46b0e5c8bab7b3c1a38becb296a43",
+    "path": "applications/main/subghz/scenes/subghz_scene_rpc.c",
+    "source": "\"loaded\\n%s\"",
+    "translation": "\"Nacteno\\n%s\"",
+    "context": "file_path , file_name , true ) ; snprintf ( subghz - > file_name_tmp , SUBGHZ_MAX_LEN_NAME , <TEXT> , furi_string_get_cstr ( file_name ) ) ; furi_string_free",
+    "origin": "existing"
+  },
+  {
+    "id": "4701832aa62f5909e82adea41a359556b8d6d95cacc5867951cac3a3859111a1",
+    "path": "applications/main/subghz/scenes/subghz_scene_rpc.c",
+    "source": "\"Transmission on this frequency is restricted in your settings\"",
+    "translation": "\"Vysilani na teto frekvenci je ve vasem nastaveni zakazano\"",
+    "context": "( subghz - > rpc_ctx , RpcAppSystemErrorCodeRegionLock ) ; rpc_system_app_set_error_text ( subghz - > rpc_ctx , <TEXT> ) ; break ; case SubGhzTxRxStartTxStateErrorParserOthers : subghz_block_generic_global",
+    "origin": "existing"
+  },
+  {
+    "id": "cc28052256207fb956e5231f6ae9cec368f5f2168f489fecbd2f0d1a93cd977b",
+    "path": "applications/main/subghz/scenes/subghz_scene_rpc.c",
+    "source": "\"Error in protocol parameters description\"",
+    "translation": "\"Chyba v popisu parametru protokolu\"",
+    "context": "( subghz - > rpc_ctx , RpcAppSystemErrorCodeInternalParse ) ; rpc_system_app_set_error_text ( subghz - > rpc_ctx , <TEXT> ) ; break ; default : result =",
+    "origin": "existing"
+  },
+  {
+    "id": "50737636b24a3ccdbfeb16b5949bd8a6d924c3d771508b8f633302edd8f5ed36",
+    "path": "applications/main/subghz/scenes/subghz_scene_rpc.c",
+    "source": "\"Cannot parse file\"",
+    "translation": "\"Nelze nacist soubor\"",
+    "context": "( subghz - > rpc_ctx , RpcAppSystemErrorCodeParseFile ) ; rpc_system_app_set_error_text ( subghz - > rpc_ctx , <TEXT> ) ; } } rpc_system_app_confirm ( subghz -",
+    "origin": "existing"
+  },
+  {
+    "id": "08df1ac7a17d43aa681d7586032e58598bbb84d682a17a75afb8b2949129663d",
+    "path": "applications/main/subghz/scenes/subghz_scene_save_name.c",
+    "source": "\"Name signal\"",
+    "translation": "\"Nazev signalu\"",
+    "context": "- > file_name_tmp , furi_string_get_cstr ( file_name ) , SUBGHZ_MAX_LEN_NAME ) ; text_input_set_header_text ( text_input , <TEXT> ) ; text_input_set_result_callback ( text_input , subghz_scene_save_name_text_input_callback ,",
+    "origin": "existing"
+  },
+  {
+    "id": "78eeedf784c71f0bdf2baa7e68a30b2a8260d3e13d47baf310634a7472c4b556",
+    "path": "applications/main/subghz/scenes/subghz_scene_save_name.c",
+    "source": "\"No name file\"",
+    "translation": "\"Chybi nazev souboru\"",
+    "context": ") ; } return true ; } else { furi_string_set ( subghz - > error_str , <TEXT> ) ; scene_manager_next_scene ( subghz - > scene_manager",
+    "origin": "existing"
+  },
+  {
+    "id": "1bcd0e17d000da75f22be0820c584380847d7fd7ebf652460f3299f964ef84f1",
+    "path": "applications/main/subghz/scenes/subghz_scene_save_success.c",
+    "source": "\"Saved\"",
+    "translation": "\"Ulozeno\"",
+    "context": "popup_set_icon ( popup , 36 , 5 , & I_DolphinSaved_92x58 ) ; popup_set_header ( popup , <TEXT> , 15 , 19 , AlignLeft , AlignBottom",
+    "origin": "existing"
+  },
+  {
+    "id": "67ceb247b288ece3543dcf3aa5c250c0646bf906aa3a01f565bd7815a4a6c0d2",
+    "path": "applications/main/subghz/scenes/subghz_scene_saved_menu.c",
+    "source": "\"Emulate\"",
+    "translation": "\"Emulovat\"",
+    "context": "context ) { SubGhz * subghz = context ; submenu_add_item ( subghz - > submenu , <TEXT> , SubmenuIndexEmulate , subghz_scene_saved_menu_submenu_callback , subghz ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "4d948d375bfbc93ecaf9fd06d86139553e0379954c68b5b31f466ac0060846a8",
+    "path": "applications/main/subghz/scenes/subghz_scene_saved_menu.c",
+    "source": "\"Rename\"",
+    "translation": "\"Prejmenovat\"",
+    "context": ", SubmenuIndexEmulate , subghz_scene_saved_menu_submenu_callback , subghz ) ; submenu_add_item ( subghz - > submenu , <TEXT> , SubmenuIndexEdit , subghz_scene_saved_menu_submenu_callback , subghz ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "79839961b0d5b91d2282027f7a42723ee262de47832a6e20a29b8b7ae07cf597",
+    "path": "applications/main/subghz/scenes/subghz_scene_saved_menu.c",
+    "source": "\"Delete\"",
+    "translation": "\"Smazat\"",
+    "context": ", SubmenuIndexEdit , subghz_scene_saved_menu_submenu_callback , subghz ) ; submenu_add_item ( subghz - > submenu , <TEXT> , SubmenuIndexDelete , subghz_scene_saved_menu_submenu_callback , subghz ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "589c6686090ab15a908c68c07ad0f7aa494aa59fc0ac0fb1bbf7a2ca8ce45f95",
+    "path": "applications/main/subghz/scenes/subghz_scene_saved_menu.c",
+    "source": "\"Signal Settings\"",
+    "translation": "\"Nastaveni signalu\"",
+    "context": "; if ( furi_hal_rtc_is_flag_set ( FuriHalRtcFlagDebug ) ) { submenu_add_item ( subghz - > submenu , <TEXT> , SubmenuIndexSignalSettings , subghz_scene_saved_menu_submenu_callback , subghz ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "b656bf30d89c771167778321810ec702c0385d21cca9977d530fdfb669174c75",
+    "path": "applications/main/subghz/scenes/subghz_scene_show_error.c",
+    "source": "\"Back\"",
+    "translation": "\"Zpet\"",
+    "context": "notifications , & subghz_sequence_sd_error ) ; } widget_add_button_element ( subghz - > widget , GuiButtonTypeLeft , <TEXT> , subghz_scene_show_error_callback , subghz ) ; view_dispatcher_switch_to_view (",
+    "origin": "existing"
+  },
+  {
+    "id": "14f4c7014c7ffdef04da1c8cf22b01ddbddec2329e538a32acf02352af97994a",
+    "path": "applications/main/subghz/scenes/subghz_scene_signal_settings.c",
+    "source": "\"System\"",
+    "translation": "\"Systemovy\"",
+    "context": "; # define COUNTER_MODE_COUNT 8 static const char * const counter_mode_text [ COUNTER_MODE_COUNT ] = { <TEXT> , , , ,",
+    "origin": "existing"
+  },
+  {
+    "id": "0c4dab4f98220cc2dcecdff7475c302393a7196be4aba490569d018b82cf9985",
+    "path": "applications/main/subghz/scenes/subghz_scene_signal_settings.c",
+    "source": "\"Mode 1\"",
+    "translation": "\"Rezim 1\"",
+    "context": "define COUNTER_MODE_COUNT 8 static const char * const counter_mode_text [ COUNTER_MODE_COUNT ] = { , <TEXT> , , , ,",
+    "origin": "existing"
+  },
+  {
+    "id": "cafcc727ded00296f899607ab05e673a19193ce9de231f9868a7114bab795fcc",
+    "path": "applications/main/subghz/scenes/subghz_scene_signal_settings.c",
+    "source": "\"Mode 2\"",
+    "translation": "\"Rezim 2\"",
+    "context": "8 static const char * const counter_mode_text [ COUNTER_MODE_COUNT ] = { , , <TEXT> , , , ,",
+    "origin": "existing"
+  },
+  {
+    "id": "cfe3ccdd257fd0bfe6ea2fa19e23baa16b5f1a3facf0b14ae08c7bdf39f5d046",
+    "path": "applications/main/subghz/scenes/subghz_scene_signal_settings.c",
+    "source": "\"Mode 3\"",
+    "translation": "\"Rezim 3\"",
+    "context": "const char * const counter_mode_text [ COUNTER_MODE_COUNT ] = { , , , <TEXT> , , , ,",
+    "origin": "existing"
+  },
+  {
+    "id": "196332ac0f36e3584ff040addb46cbc862e678d226452e9bf80869d54d2e6295",
+    "path": "applications/main/subghz/scenes/subghz_scene_signal_settings.c",
+    "source": "\"Mode 4\"",
+    "translation": "\"Rezim 4\"",
+    "context": "* const counter_mode_text [ COUNTER_MODE_COUNT ] = { , , , , <TEXT> , , , , }",
+    "origin": "existing"
+  },
+  {
+    "id": "30a95ee83b743e35ac23835a437808a3d29a58c9dd463d4ddda0c80395b74123",
+    "path": "applications/main/subghz/scenes/subghz_scene_signal_settings.c",
+    "source": "\"Mode 5\"",
+    "translation": "\"Rezim 5\"",
+    "context": "counter_mode_text [ COUNTER_MODE_COUNT ] = { , , , , , <TEXT> , , , } ; static",
+    "origin": "existing"
+  },
+  {
+    "id": "f4737dec2c686e54f2dd393f2aed10971ed082e0882d2f07e59775bcd305b48e",
+    "path": "applications/main/subghz/scenes/subghz_scene_signal_settings.c",
+    "source": "\"Mode 6\"",
+    "translation": "\"Rezim 6\"",
+    "context": "COUNTER_MODE_COUNT ] = { , , , , , , <TEXT> , , } ; static const int32_t",
+    "origin": "existing"
+  },
+  {
+    "id": "83eef9684fda61e46ed0b15aa3cf8aa6110fb95c309841c6e4d925924eb0e59c",
+    "path": "applications/main/subghz/scenes/subghz_scene_signal_settings.c",
+    "source": "\"Mode 7\"",
+    "translation": "\"Rezim 7\"",
+    "context": "= { , , , , , , , <TEXT> , } ; static const int32_t counter_mode_value [",
+    "origin": "existing"
+  },
+  {
+    "id": "ccbec0354df24565a0b21902019bb4bb9402c671a87cf5e16c8d198be0acb5c9",
+    "path": "applications/main/subghz/scenes/subghz_scene_signal_settings.c",
+    "source": "\"-bits counter in HEX\"",
+    "translation": "\"-bitovy citac v HEX\"",
+    "context": "; furi_string_cat_printf ( byte_input_text , , subghz_block_generic_global . cnt_length_bit ) ; furi_string_cat_str ( byte_input_text , <TEXT> ) ; ByteInput * byte_input = subghz -",
+    "origin": "existing"
+  },
+  {
+    "id": "3629ea425af76dd605a60944f146f9bf869fc39fe02d900ad22704028b035007",
+    "path": "applications/main/subghz/scenes/subghz_scene_signal_settings.c",
+    "source": "\"-bits button in HEX\"",
+    "translation": "\"-bitove tlacitko v HEX\"",
+    "context": "; furi_string_cat_printf ( byte_input_text , , subghz_block_generic_global . btn_length_bit ) ; furi_string_cat_str ( byte_input_text , <TEXT> ) ; ByteInput * byte_input = subghz -",
+    "origin": "existing"
+  },
+  {
+    "id": "545930eed27f8af28488af929ec50fbed30030d9090e03ec3425d9c5d7eb8fcb",
+    "path": "applications/main/subghz/scenes/subghz_scene_signal_settings.c",
+    "source": "\"Enter \"",
+    "translation": "\"Zadejte \"",
+    "context": ") ; flipper_format_free ( fff_data_file ) ; furi_record_close ( RECORD_STORAGE ) ; byte_input_text = furi_string_alloc_set_str ( <TEXT> ) ; bool counter_not_available = true ; bool",
+    "origin": "existing"
+  },
+  {
+    "id": "1f7b8e8ecd5649a6a983f2ce365d0b39a5156f4424b715dd8ee1e87088cc5b26",
+    "path": "applications/main/subghz/scenes/subghz_scene_signal_settings.c",
+    "source": "\"Counter Mode\"",
+    "translation": "\"Rezim citace\"",
+    "context": "; variable_item_list_set_enter_callback ( variable_item_list , subghz_scene_signal_settings_variable_item_list_enter_callback , subghz ) ; item = variable_item_list_add ( variable_item_list , <TEXT> , mode_count , subghz_scene_signal_settings_counter_mode_changed , subghz ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "0efde6297258f08b221c37e6d192d1d70524c57e8964d19637c0e374a628229c",
+    "path": "applications/main/subghz/scenes/subghz_scene_signal_settings.c",
+    "source": "\"Not available\\nfor this\\nprotocol !\"",
+    "translation": "\"Pro tento\\nprotokol neni\\ndostupne!\"",
+    "context": "value_index ] ) ; variable_item_set_locked ( item , ( counter_mode = = 0 xff ) , <TEXT> ) ; SubGhzProtocolDecoderBase * decoder = subghz_txrx_get_decoder (",
+    "origin": "existing"
+  },
+  {
+    "id": "88f3621bc252275a9d3e53e2cac19e0240f43a86ca7541fe41d77ea3b605fc9f",
+    "path": "applications/main/subghz/scenes/subghz_scene_signal_settings.c",
+    "source": "\"Edit Counter\"",
+    "translation": "\"Upravit citac\"",
+    "context": ") & counter16 ; cnt_byte_count = 2 ; } } item = variable_item_list_add ( variable_item_list , <TEXT> , 1 , NULL , subghz ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "d1341930221f3bd464acba021fb12e699329967bf65cba0d8181b1d815a8f023",
+    "path": "applications/main/subghz/scenes/subghz_scene_signal_settings.c",
+    "source": "\"Not available\\nfor this\\nprotocol !\"",
+    "translation": "\"Pro tento\\nprotokol neni\\ndostupne!\"",
+    "context": "item , furi_string_get_cstr ( tmp_text ) ) ; variable_item_set_locked ( item , ( counter_not_available ) , <TEXT> ) ; if ( ! subghz_block_generic_global . btn_is_available",
+    "origin": "existing"
+  },
+  {
+    "id": "1a224f8e81069782bebf004e3268984c0724e8c93a4477cf765599145b3bf81d",
+    "path": "applications/main/subghz/scenes/subghz_scene_signal_settings.c",
+    "source": "\"Edit Button\"",
+    "translation": "\"Upravit tlacitko\"",
+    "context": "btn_byte_ptr = ( uint8_t * ) & button ; } item = variable_item_list_add ( variable_item_list , <TEXT> , 1 , NULL , subghz ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "7caab0a42fc3eab7e38178d392b0198fcb91dcefe6d57866b999aad3340bfc46",
+    "path": "applications/main/subghz/scenes/subghz_scene_signal_settings.c",
+    "source": "\"Not available\\nfor this\\nprotocol !\"",
+    "translation": "\"Pro tento\\nprotokol neni\\ndostupne!\"",
+    "context": "item , furi_string_get_cstr ( tmp_text ) ) ; variable_item_set_locked ( item , ( button_not_available ) , <TEXT> ) ; furi_assert ( cnt_byte_ptr ) ; furi_assert",
+    "origin": "existing"
+  },
+  {
+    "id": "547c200bb1a257dcdbf6852c72b0696b7057d62ce72dca8884b1237f107b737b",
+    "path": "applications/main/subghz/scenes/subghz_scene_start.c",
+    "source": "\"Read\"",
+    "translation": "\"Cist\"",
+    "context": "} subghz_txrx_radio_device_poll_reacquire ( subghz - > txrx ) ; submenu_add_item ( subghz - > submenu , <TEXT> , SubmenuIndexRead , subghz_scene_start_submenu_callback , subghz ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "160d3694d641850264cd1a46216781ffc8ff9188f4939cd86d66333e93dcbea5",
+    "path": "applications/main/subghz/scenes/subghz_scene_start.c",
+    "source": "\"Read RAW\"",
+    "translation": "\"Cist RAW\"",
+    "context": ", SubmenuIndexRead , subghz_scene_start_submenu_callback , subghz ) ; submenu_add_item ( subghz - > submenu , <TEXT> , SubmenuIndexReadRAW , subghz_scene_start_submenu_callback , subghz ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "d44308a7e0aa9656fd669ab5044dd1287d0588ab1c44e3e1839b9d6a9f4fc208",
+    "path": "applications/main/subghz/scenes/subghz_scene_start.c",
+    "source": "\"Saved\"",
+    "translation": "\"Ulozene\"",
+    "context": ", SubmenuIndexReadRAW , subghz_scene_start_submenu_callback , subghz ) ; submenu_add_item ( subghz - > submenu , <TEXT> , SubmenuIndexSaved , subghz_scene_start_submenu_callback , subghz ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "eca468433b70ca7d36b571fe5257c1904bf7212a6b0cca57985d9efb2884ca89",
+    "path": "applications/main/subghz/scenes/subghz_scene_start.c",
+    "source": "\"Add Manually\"",
+    "translation": "\"Pridat rucne\"",
+    "context": ", SubmenuIndexSaved , subghz_scene_start_submenu_callback , subghz ) ; submenu_add_item ( subghz - > submenu , <TEXT> , SubmenuIndexAddManually , subghz_scene_start_submenu_callback , subghz ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "451cc9c48b2e48f032735cd0cc967867d99fd977d37303f11c6b8dafbf6e7ab7",
+    "path": "applications/main/subghz/scenes/subghz_scene_start.c",
+    "source": "\"Add Manually [Advanced]\"",
+    "translation": "\"Pridat rucne [pokrocile]\"",
+    "context": ", SubmenuIndexAddManually , subghz_scene_start_submenu_callback , subghz ) ; submenu_add_item ( subghz - > submenu , <TEXT> , SubmenuIndexAddManuallyAdvanced , subghz_scene_start_submenu_callback , subghz ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "bdd5a132cd8c829bf01afb2e2cc562de0dcec7091e242145412cccea230ea735",
+    "path": "applications/main/subghz/scenes/subghz_scene_start.c",
+    "source": "\"Frequency Analyzer\"",
+    "translation": "\"Analyzator frekvence\"",
+    "context": ", SubmenuIndexAddManuallyAdvanced , subghz_scene_start_submenu_callback , subghz ) ; submenu_add_item ( subghz - > submenu , <TEXT> , SubmenuIndexFrequencyAnalyzer , subghz_scene_start_submenu_callback , subghz ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "8cc9a4c01a66b05c8b380f55dc3262163d3c759d1e219a2e0dfb81bd814a48e7",
+    "path": "applications/main/subghz/scenes/subghz_scene_start.c",
+    "source": "\"Radio Settings\"",
+    "translation": "\"Nastaveni radia\"",
+    "context": ", SubmenuIndexFrequencyAnalyzer , subghz_scene_start_submenu_callback , subghz ) ; submenu_add_item ( subghz - > submenu , <TEXT> , SubmenuIndexExtSettings , subghz_scene_start_submenu_callback , subghz ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "3b76926a7bdf1c8424f4aaf23011484011e56566f03b82e1f1b57bb1ca29cbc8",
+    "path": "applications/main/subghz/scenes/subghz_scene_transmitter.c",
+    "source": "\"Protocol not\\nfound!\"",
+    "translation": "\"Protokol\\nnenalezen!\"",
+    "context": "( event . event = = SubGhzCustomEventViewTransmitterError ) { furi_string_set ( subghz - > error_str , <TEXT> ) ; scene_manager_next_scene ( subghz - > scene_manager",
+    "origin": "existing"
+  },
+  {
+    "id": "4d2e3df41f3d99de768fd8fea39cceabd83cde18b7e1b23d82afc5865d3a43bb",
+    "path": "applications/main/subghz/subghz.c",
+    "source": "\"No SD card or\\ndatabase found.\\nSome app function\\nmay be reduced.\"",
+    "translation": "\"Chybi SD karta nebo\\ndatabaze.\\nNektere funkce aplikace\\nmohou byt omezeny.\"",
+    "context": "- > scene_manager , SubGhzSceneShowError , SubGhzCustomEventManagerSet ) ; furi_string_set ( subghz - > error_str , <TEXT> ) ; scene_manager_next_scene ( subghz - > scene_manager",
+    "origin": "existing"
+  },
+  {
+    "id": "b78cb5ea8f60ff2971c4bbf2bb645564bfac575ecf3c7eb9d62fd02b505d82b8",
+    "path": "applications/main/subghz/subghz_cli.c",
+    "source": "\"299999755...348000000 or 386999938...464000000 or 778999847...928000000\"",
+    "translation": "\"299999755...348000000 nebo 386999938...464000000 nebo 778999847...928000000\"",
+    "context": "include < lib / subghz / blocks / custom_btn . h > # define SUBGHZ_FREQUENCY_RANGE_STR \\ <TEXT> # define TAG static void subghz_cli_radio_device_power_on (",
+    "origin": "existing"
+  },
+  {
+    "id": "300d2fc0c63b30a7e09bfd9850f98d9cdbe127155b4c47d44eaf51b039080fab",
+    "path": "applications/main/subghz/subghz_cli.c",
+    "source": "\"Load_keystore keeloq_mfcodes_user \\033[0;33mAbsent\\033[0m\\r\\n\"",
+    "translation": "\"Load_keystore keeloq_mfcodes_user \\033[0;33mCHYBI\\033[0m\\r\\n\"",
+    "context": "environment , SUBGHZ_KEYSTORE_DIR_USER_NAME ) ) { printf ( ) ; } else { printf ( <TEXT> ) ; } subghz_environment_set_alutech_at_4n_rainbow_table_file_name ( environment , SUBGHZ_ALUTECH_AT_4N_DIR_NAME",
+    "origin": "existing"
+  },
+  {
+    "id": "08e18432b59e4f596fe8c8f1313ccc0f34b4457b915ee3844e313265d7cee208",
+    "path": "applications/main/subghz/subghz_cli.c",
+    "source": "\"<Frequency: in Hz>\"",
+    "translation": "\"<frekvence v Hz>\"",
+    "context": "NULL , & frequency , 10 ) ! = StrintParseNoError ) { cli_print_usage ( , <TEXT> , furi_string_get_cstr ( args ) ) ; return",
+    "origin": "existing"
+  },
+  {
+    "id": "6de18d6a82931f28c3f438b502cfdb569dc2506cb954779b3ded6270c6248084",
+    "path": "applications/main/subghz/subghz_cli.c",
+    "source": "\"Frequency must be in \"",
+    "translation": "\"Frekvence musi byt v rozsahu \"",
+    "context": ") ; return ; } if ( ! furi_hal_subghz_is_frequency_valid ( frequency ) ) { printf ( <TEXT> SUBGHZ_FREQUENCY_RANGE_STR , frequency ) ; return ;",
+    "origin": "existing"
+  },
+  {
+    "id": "71cb8c32b494952369d921a9d7368e2ef9a30beba53b70b218932b275f930ec1",
+    "path": "applications/main/subghz/subghz_cli.c",
+    "source": "\" range, not %lu\\r\\n\"",
+    "translation": "\", nikoli %lu\\r\\n\"",
+    "context": "return ; } if ( ! furi_hal_subghz_is_frequency_valid ( frequency ) ) { printf ( SUBGHZ_FREQUENCY_RANGE_STR <TEXT> , frequency ) ; return ; } }",
+    "origin": "existing"
+  },
+  {
+    "id": "15778da82d89f25da5acb4892605c1375c0bff988f4c6c1b3cf6bc4d199fc446",
+    "path": "applications/main/subghz/subghz_cli.c",
+    "source": "\"Transmitting at frequency %lu Hz\\r\\n\"",
+    "translation": "\"Vysilam na frekvenci %lu Hz\\r\\n\"",
+    "context": "true ) ; furi_hal_power_suppress_charge_enter ( ) ; if ( furi_hal_subghz_tx ( ) ) { printf ( <TEXT> , frequency ) ; printf ( )",
+    "origin": "existing"
+  },
+  {
+    "id": "e923cc50caf1bb4c2a25a678859d6977caa01248079db2fd916cca342cf59975",
+    "path": "applications/main/subghz/subghz_cli.c",
+    "source": "\"Press CTRL+C to stop\\r\\n\"",
+    "translation": "\"Stiskni CTRL+C pro zastaveni\\r\\n\"",
+    "context": "if ( furi_hal_subghz_tx ( ) ) { printf ( , frequency ) ; printf ( <TEXT> ) ; while ( ! cli_is_pipe_broken_or_is_etx_next_char ( pipe",
+    "origin": "existing"
+  },
+  {
+    "id": "54b153ec4f7c765bf99972dd93fcb9a7fc70616219e9dd2d85c85259bce0f92f",
+    "path": "applications/main/subghz/subghz_cli.c",
+    "source": "\"This frequency can only be used for RX in your settings\\r\\n\"",
+    "translation": "\"Tuto frekvenci lze podle nastaveni pouzit jen pro prijem\\r\\n\"",
+    "context": "( pipe ) ) { furi_delay_ms ( 250 ) ; } } else { printf ( <TEXT> ) ; } furi_hal_subghz_set_path ( FuriHalSubGhzPathIsolate ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "760ab4b016308261a11f14241a4c83f756def64d4055afb88e45b542009ee0ed",
+    "path": "applications/main/subghz/subghz_cli.c",
+    "source": "\"Receiving at frequency %lu Hz\\r\\n\"",
+    "translation": "\"Prijimam na frekvenci %lu Hz\\r\\n\"",
+    "context": ") ; furi_hal_subghz_load_custom_preset ( subghz_device_cc1101_preset_ook_650khz_async_regs ) ; frequency = furi_hal_subghz_set_frequency_and_path ( frequency ) ; printf ( <TEXT> , frequency ) ; printf ( )",
+    "origin": "existing"
+  },
+  {
+    "id": "af6392fce54da546075f25bd8635693060c381b21f4de907e7f80e0994e9992b",
+    "path": "applications/main/subghz/subghz_cli.c",
+    "source": "\"Press CTRL+C to stop\\r\\n\"",
+    "translation": "\"Stiskni CTRL+C pro zastaveni\\r\\n\"",
+    "context": "frequency = furi_hal_subghz_set_frequency_and_path ( frequency ) ; printf ( , frequency ) ; printf ( <TEXT> ) ; furi_hal_power_suppress_charge_enter ( ) ; furi_hal_subghz_rx (",
+    "origin": "existing"
+  },
+  {
+    "id": "ddecdcb2ca9fa0b3e74245dd60d08a46347895393e4077616f95338b1a106069",
+    "path": "applications/main/subghz/subghz_cli.c",
+    "source": "\"Device %s driver is missing, falling back to the internal radio\\r\\n\"",
+    "translation": "\"Chybi ovladac zarizeni %s, pouziva se interni radio\\r\\n\"",
+    "context": "= = NULL ) { FURI_LOG_E ( TAG , , SUBGHZ_DEVICE_CC1101_EXT_NAME ) ; printf ( <TEXT> , SUBGHZ_DEVICE_CC1101_EXT_NAME ) ; subghz_cli_radio_device_power_off ( ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "2766f42ffc1835c4311cb490e51e21c15c28f4c9beca8d16fade892cfba0f6a6",
+    "path": "applications/main/subghz/subghz_cli.c",
+    "source": "\"Device %lu failed to start\\r\\n\"",
+    "translation": "\"Zarizeni %lu se nepodarilo spustit\\r\\n\"",
+    "context": ") { if ( subghz_devices_begin ( device ) ) { return true ; } printf ( <TEXT> , device_ind ) ; subghz_devices_end ( device )",
+    "origin": "existing"
+  },
+  {
+    "id": "1cb9bb2de1f540a587e0ce43ce6de7d662202fbdb73a15ecfa7fee1731e91288",
+    "path": "applications/main/subghz/subghz_cli.c",
+    "source": "\"<3 Byte Key: in hex> <Frequency: in Hz> <Te us> <Repeat count> <Device: 0 - CC1101_INT, 1 - CC1101_EXT>\"",
+    "translation": "\"<3bajtovy klic v hex> <frekvence v Hz> <TE v us> <pocet opakovani> <zarizeni: 0 - CC1101_INT, 1 - CC1101_EXT>\"",
+    "context": ", & device_ind , 10 ) ; if ( parse_err ) { cli_print_usage ( , <TEXT> , furi_string_get_cstr ( args ) ) ; return",
+    "origin": "existing"
+  },
+  {
+    "id": "2c4afc5f81a8266ef9dcfaec010514366267902bb8c577fa888c0b3bcb3a7a39",
+    "path": "applications/main/subghz/subghz_cli.c",
+    "source": "\"Frequency must be in \"",
+    "translation": "\"Frekvence musi byt v rozsahu \"",
+    "context": "device_ind ) ; if ( ! subghz_devices_is_frequency_valid ( device , frequency ) ) { printf ( <TEXT> SUBGHZ_FREQUENCY_RANGE_STR , frequency ) ; subghz_devices_deinit (",
+    "origin": "existing"
+  },
+  {
+    "id": "16d0784a5436ece95ddbdaa2ad712ad3b5b26388fc60214f8ea9af92ad87a1d7",
+    "path": "applications/main/subghz/subghz_cli.c",
+    "source": "\" range, not %lu\\r\\n\"",
+    "translation": "\", nikoli %lu\\r\\n\"",
+    "context": "; if ( ! subghz_devices_is_frequency_valid ( device , frequency ) ) { printf ( SUBGHZ_FREQUENCY_RANGE_STR <TEXT> , frequency ) ; subghz_devices_deinit ( ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "53f004f990a5faf8c2ed7e909d2e01b09f2a6a81f9eda9c760e374c0904f539a",
+    "path": "applications/main/subghz/subghz_cli.c",
+    "source": "\"Transmitting at %lu, key %lx, te %lu, repeat %lu device %lu. Press CTRL+C to stop\\r\\n\"",
+    "translation": "\"Vysilam na %lu, klic %lx, TE %lu, opakovani %lu, zarizeni %lu. Stiskni CTRL+C pro zastaveni\\r\\n\"",
+    "context": ") ) { subghz_devices_deinit ( ) ; subghz_cli_radio_device_power_off ( ) ; return ; } printf ( <TEXT> , frequency , key , te , repeat",
+    "origin": "existing"
+  },
+  {
+    "id": "84c5ff57aec877f4c6686d0d78d47e3127a169ae76befedc8262c06c212b316d",
+    "path": "applications/main/subghz/subghz_cli.c",
+    "source": "\"Protocol: Princeton\\n\"",
+    "translation": "\"Protokol: Princeton\\n\"",
+    "context": ", key , te , repeat , device_ind ) ; FuriString * flipper_format_string = furi_string_alloc_printf ( <TEXT> , ( uint8_t )",
+    "origin": "existing"
+  },
+  {
+    "id": "33959e62f51015dddd577cfac4df36a74d99857d02a111fc70db50bc6b3744ea",
+    "path": "applications/main/subghz/subghz_cli.c",
+    "source": "\"Key: 00 00 00 00 00 %02X %02X %02X\\n\"",
+    "translation": "\"Klic: 00 00 00 00 00 %02X %02X %02X\\n\"",
+    "context": ", te , repeat , device_ind ) ; FuriString * flipper_format_string = furi_string_alloc_printf ( <TEXT> , ( uint8_t ) ( (",
+    "origin": "existing"
+  },
+  {
+    "id": "02dcdd9868032a86556d461c7e09ab7b391ed82ee8dabad928872d55acea2767",
+    "path": "applications/main/subghz/subghz_cli.c",
+    "source": "\"Repeat: %lu\\n\"",
+    "translation": "\"Opakovani: %lu\\n\"",
+    "context": ", repeat , device_ind ) ; FuriString * flipper_format_string = furi_string_alloc_printf ( <TEXT> , ( uint8_t ) ( ( key >",
+    "origin": "existing"
+  },
+  {
+    "id": "da3644048f04e367ee3842a357f4e41db6f0d9448dfa119783439eac9257da85",
+    "path": "applications/main/subghz/subghz_cli.c",
+    "source": "\"Frequency is outside of default range. Check docs.\\r\\n\"",
+    "translation": "\"Frekvence je mimo vychozi rozsah. Viz dokumentaci.\\r\\n\"",
+    "context": "furi_delay_ms ( 333 ) ; } subghz_devices_stop_async_tx ( device ) ; } else { printf ( <TEXT> ) ; } subghz_devices_sleep ( device ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "fb9d7fa6ff9cb4d074210e60114182a76be0a4a51c09f91bd9781985bc122716",
+    "path": "applications/main/subghz/subghz_cli.c",
+    "source": "\"<Frequency: in Hz> <Device: 0 - CC1101_INT, 1 - CC1101_EXT>\"",
+    "translation": "\"<frekvence v Hz> <zarizeni: 0 - CC1101_INT, 1 - CC1101_EXT>\"",
+    "context": ", & device_ind , 10 ) ; if ( parse_err ) { cli_print_usage ( , <TEXT> , furi_string_get_cstr ( args ) ) ; return",
+    "origin": "existing"
+  },
+  {
+    "id": "c253e18538d53e74a0c5e41ec90fba8d9946f12e2c03866e28f381892a6b47c7",
+    "path": "applications/main/subghz/subghz_cli.c",
+    "source": "\"Listening at frequency: %lu device: %lu. Press CTRL+C to stop\\r\\n\"",
+    "translation": "\"Posloucham na frekvenci %lu, zarizeni %lu. Stiskni CTRL+C pro zastaveni\\r\\n\"",
+    "context": "; furi_hal_power_suppress_charge_enter ( ) ; subghz_devices_start_async_rx ( device , subghz_cli_command_rx_capture_callback , instance ) ; printf ( <TEXT> , frequency , device_ind ) ; LevelDuration level_duration",
+    "origin": "existing"
+  },
+  {
+    "id": "68cd272e4c5c2e0ec8b4ade9ac25fa88e1c2204d69ecad3b9e907a95299f0ece",
+    "path": "applications/main/subghz/subghz_cli.c",
+    "source": "\"\\r\\nPackets received %zu\\r\\n\"",
+    "translation": "\"\\r\\nPrijato paketu: %zu\\r\\n\"",
+    "context": ") ; subghz_devices_deinit ( ) ; subghz_cli_radio_device_power_off ( ) ; furi_hal_power_suppress_charge_exit ( ) ; printf ( <TEXT> , instance - > packet_count ) ; subghz_receiver_free",
+    "origin": "existing"
+  },
+  {
+    "id": "caf0128dc523140c201c57a0c2bbf845796a7dcb34765803a43dfcdd9d42942e",
+    "path": "applications/main/subghz/subghz_cli.c",
+    "source": "\"Listening at %lu. Press CTRL+C to stop\\r\\n\"",
+    "translation": "\"Posloucham na %lu. Stiskni CTRL+C pro zastaveni\\r\\n\"",
+    "context": "GpioSpeedLow ) ; furi_hal_power_suppress_charge_enter ( ) ; furi_hal_subghz_start_async_rx ( subghz_cli_command_rx_capture_callback , instance ) ; printf ( <TEXT> , frequency ) ; LevelDuration level_duration ; size_t",
+    "origin": "existing"
+  },
+  {
+    "id": "f9ec70de8312853bf904be768b66402577f40a83c4908a13c16c630110beb38d",
+    "path": "applications/main/subghz/subghz_cli.c",
+    "source": "\"stream corrupt\"",
+    "translation": "\"poskozeny proud dat\"",
+    "context": "continue ; } if ( ret ! = sizeof ( LevelDuration ) ) { puts ( <TEXT> ) ; break ; } if ( level_duration_is_reset",
+    "origin": "existing"
+  },
+  {
+    "id": "753c4f4e618abe4bd15112997b962b6f8c10cc3ba9c63af20941c21b3098e7b1",
+    "path": "applications/main/subghz/subghz_cli.c",
+    "source": "\"<file_name: path_RAW_file>\"",
+    "translation": "\"<cesta_k_RAW_souboru>\"",
+    "context": "{ if ( ! args_read_probably_quoted_string_and_trim ( args , file_name ) ) { cli_print_usage ( , <TEXT> , furi_string_get_cstr ( args ) ) ; break",
+    "origin": "existing"
+  },
+  {
+    "id": "c7c556f785ae8719982159c2383b6595143e82ee23f65440c5272daecf37e23a",
+    "path": "applications/main/subghz/subghz_cli.c",
+    "source": "\"subghz decode_raw \\033[0;31mError open file\\033[0m %s\\r\\n\"",
+    "translation": "\"subghz decode_raw \\033[0;31mChyba otevreni souboru\\033[0m %s\\r\\n\"",
+    "context": "if ( ! flipper_format_file_open_existing ( fff_data_file , furi_string_get_cstr ( file_name ) ) ) { printf ( <TEXT> , furi_string_get_cstr ( file_name ) ) ; break",
+    "origin": "existing"
+  },
+  {
+    "id": "c0190c7ca9c75af351452a152eb5878192ba44fdeb87a42e39dc19477bb8fb21",
+    "path": "applications/main/subghz/subghz_cli.c",
+    "source": "\"subghz decode_raw \\033[0;31mMissing or incorrect header\\033[0m\\r\\n\"",
+    "translation": "\"subghz decode_raw \\033[0;31mChybi nebo je neplatna hlavicka\\033[0m\\r\\n\"",
+    "context": "if ( ! flipper_format_read_header ( fff_data_file , temp_str , & temp_data32 ) ) { printf ( <TEXT> ) ; break ; } if ( !",
+    "origin": "existing"
+  },
+  {
+    "id": "7ebd9afe64da364e04164820ae58d7e2aa6230e311100387304d9479987a097c",
+    "path": "applications/main/subghz/subghz_cli.c",
+    "source": "\"subghz decode_raw \\033[0;31mType or version mismatch\\033[0m\\r\\n\"",
+    "translation": "\"subghz decode_raw \\033[0;31mNesouhlasi typ nebo verze\\033[0m\\r\\n\"",
+    "context": ", SUBGHZ_RAW_FILE_TYPE ) & & temp_data32 = = SUBGHZ_KEY_FILE_VERSION ) { } else { printf ( <TEXT> ) ; break ; } check_file = true",
+    "origin": "existing"
+  },
+  {
+    "id": "24c6c98f68acb6bc9b0593effbcc978bd5b00005fff5af6f8e5d4919787d55c8",
+    "path": "applications/main/subghz/subghz_cli.c",
+    "source": "\"Listening at \\033[0;33m%s\\033[0m.\\r\\n\\r\\nPress CTRL+C to stop\\r\\n\\r\\n\"",
+    "translation": "\"Posloucham na \\033[0;33m%s\\033[0m.\\r\\n\\r\\nStiskni CTRL+C pro zastaveni\\r\\n\\r\\n\"",
+    "context": "( file_name ) , NULL ) ) { furi_delay_ms ( 100 ) ; } printf ( <TEXT> , furi_string_get_cstr ( file_name ) ) ; LevelDuration",
+    "origin": "existing"
+  },
+  {
+    "id": "f1994effd66c1d19d0b62f166775b55436801b11105a5600c6e2cbfeb9972dc6",
+    "path": "applications/main/subghz/subghz_cli.c",
+    "source": "\"\\r\\nPackets received \\033[0;32m%zu\\033[0m\\r\\n\"",
+    "translation": "\"\\r\\nPrijato paketu \\033[0;32m%zu\\033[0m\\r\\n\"",
+    "context": "receiver , level , duration ) ; } else { break ; } } printf ( <TEXT> , instance - > packet_count ) ; subghz_receiver_free",
+    "origin": "existing"
+  },
+  {
+    "id": "baf8266d800a2e1a9ffb617a77650ba8197d29321b6c94c5eb8451b92d4e1e40",
+    "path": "applications/main/subghz/subghz_cli.c",
+    "source": "\"subghz tx_from_file: unknown preset\"",
+    "translation": "\"subghz tx_from_file: neznamy preset\"",
+    "context": "( preset_name , ) ) { preset = FuriHalSubGhzPresetCustom ; } else { printf ( <TEXT> ) ; } return preset ; } void",
+    "origin": "existing"
+  },
+  {
+    "id": "6450cee35221ecf4435b8478f284a2c2cc4349bbc64633e6b5994e13af818013",
+    "path": "applications/main/subghz/subghz_cli.c",
+    "source": "\"<file_name: path_file> <Repeat count> <Device: 0 - CC1101_INT, 1 - CC1101_EXT>\"",
+    "translation": "\"<cesta_k_souboru> <pocet opakovani> <zarizeni: 0 - CC1101_INT, 1 - CC1101_EXT>\"",
+    "context": "{ if ( ! args_read_probably_quoted_string_and_trim ( args , file_name ) ) { cli_print_usage ( , <TEXT> , furi_string_get_cstr ( args ) ) ; break",
+    "origin": "existing"
+  },
+  {
+    "id": "0846647bd02b4f36e31221e973599c6f7b6ee1b6a7592a330125af99f09fd0f3",
+    "path": "applications/main/subghz/subghz_cli.c",
+    "source": "\"<file_name: path_file> <Repeat count> <Device: 0 - CC1101_INT, 1 - CC1101_EXT>\"",
+    "translation": "\"<cesta_k_souboru> <pocet opakovani> <zarizeni: 0 - CC1101_INT, 1 - CC1101_EXT>\"",
+    "context": ", & device_ind , 10 ) ; if ( parse_err ) { cli_print_usage ( , <TEXT> , furi_string_get_cstr ( args ) ) ; break",
+    "origin": "existing"
+  },
+  {
+    "id": "59659682d209aa8270a8f2495457956dc802d69cf72f2c3bd11cf3f417f3b3cf",
+    "path": "applications/main/subghz/subghz_cli.c",
+    "source": "\"subghz tx_from_file: \\033[0;31mError device not found\\033[0m\\r\\n\"",
+    "translation": "\"subghz tx_from_file: \\033[0;31mZarizeni nenalezeno\\033[0m\\r\\n\"",
+    "context": "subghz_cli_command_get_device ( & device_ind ) ; if ( device = = NULL ) { printf ( <TEXT> ) ; break ; } if ( !",
+    "origin": "existing"
+  },
+  {
+    "id": "8dc3bc41308b435666ec4c07a508d984ef15e0d979e120c75ba9e6d5781b1c0f",
+    "path": "applications/main/subghz/subghz_cli.c",
+    "source": "\"subghz tx_from_file: \\033[0;31mError open file\\033[0m %s\\r\\n\"",
+    "translation": "\"subghz tx_from_file: \\033[0;31mChyba otevreni souboru\\033[0m %s\\r\\n\"",
+    "context": "if ( ! flipper_format_file_open_existing ( fff_data_file , furi_string_get_cstr ( file_name ) ) ) { printf ( <TEXT> , furi_string_get_cstr ( file_name ) ) ; break",
+    "origin": "existing"
+  },
+  {
+    "id": "5fb98ec52139b2c5b73a1b07795768494c7ce82802646207d041e8c854528030",
+    "path": "applications/main/subghz/subghz_cli.c",
+    "source": "\"subghz tx_from_file: \\033[0;31mMissing or incorrect header\\033[0m\\r\\n\"",
+    "translation": "\"subghz tx_from_file: \\033[0;31mChybi nebo je neplatna hlavicka\\033[0m\\r\\n\"",
+    "context": "if ( ! flipper_format_read_header ( fff_data_file , temp_str , & temp_data32 ) ) { printf ( <TEXT> ) ; break ; } if ( (",
+    "origin": "existing"
+  },
+  {
+    "id": "435362cd7f0589e7ca7ce0c14214cf3c80dc2000727586e7d8afc57eca62403d",
+    "path": "applications/main/subghz/subghz_cli.c",
+    "source": "\"subghz tx_from_file: \\033[0;31mType or version mismatch\\033[0m\\r\\n\"",
+    "translation": "\"subghz tx_from_file: \\033[0;31mNesouhlasi typ nebo verze\\033[0m\\r\\n\"",
+    "context": ") ) ) & & temp_data32 = = SUBGHZ_KEY_FILE_VERSION ) { } else { printf ( <TEXT> ) ; break ; } if ( !",
+    "origin": "existing"
+  },
+  {
+    "id": "7dc040531d3fb480cdda65f48328cfa95512bb8f9dfa4ab209937a497d2176a5",
+    "path": "applications/main/subghz/subghz_cli.c",
+    "source": "\"subghz tx_from_file: \\033[0;31mMissing Frequency\\033[0m\\r\\n\"",
+    "translation": "\"subghz tx_from_file: \\033[0;31mChybi frekvence\\033[0m\\r\\n\"",
+    "context": "! flipper_format_read_uint32 ( fff_data_file , , & frequency , 1 ) ) { printf ( <TEXT> ) ; break ; } if ( !",
+    "origin": "existing"
+  },
+  {
+    "id": "b47669cffed325bac52850de6100493600ae8ec5b20dd5bb7715f3d307577370",
+    "path": "applications/main/subghz/subghz_cli.c",
+    "source": "\"subghz tx_from_file: \\033[0;31mFrequency not supported\\033[0m\\r\\n\"",
+    "translation": "\"subghz tx_from_file: \\033[0;31mFrekvence neni podporovana\\033[0m\\r\\n\"",
+    "context": "break ; } if ( ! subghz_devices_is_frequency_valid ( device , frequency ) ) { printf ( <TEXT> ) ; break ; } if ( !",
+    "origin": "existing"
+  },
+  {
+    "id": "f5106da66b0568de2556c4b76038d6bbf2cb09653f06cd7488a4765cc456040e",
+    "path": "applications/main/subghz/subghz_cli.c",
+    "source": "\"subghz tx_from_file: \\033[0;31mMissing Preset\\033[0m\\r\\n\"",
+    "translation": "\"subghz tx_from_file: \\033[0;31mChybi preset\\033[0m\\r\\n\"",
+    "context": "} if ( ! flipper_format_read_string ( fff_data_file , , temp_str ) ) { printf ( <TEXT> ) ; break ; } if ( !",
+    "origin": "existing"
+  },
+  {
+    "id": "bf1cb339e7b7daaddddd69c3f2d54fd1f6c852d0f55f595e30212c12e0db2af0",
+    "path": "applications/main/subghz/subghz_cli.c",
+    "source": "\"subghz tx_from_file: \\033[0;31mCustom_preset_data size error\\033[0m\\r\\n\"",
+    "translation": "\"subghz tx_from_file: \\033[0;31mCustom_preset_data: chyba velikosti\\033[0m\\r\\n\"",
+    "context": "; if ( ! temp_data32 | | ( temp_data32 % 2 ) ) { printf ( <TEXT> ) ; break ; } custom_preset_data_size = sizeof",
+    "origin": "existing"
+  },
+  {
+    "id": "064f7f89ce21acf0e687ad20a94c8a6b4c56ae19d2c29ac8c42e773ccbd1de09",
+    "path": "applications/main/subghz/subghz_cli.c",
+    "source": "\"subghz tx_from_file: \\033[0;31mCustom_preset_data read error\\033[0m\\r\\n\"",
+    "translation": "\"subghz tx_from_file: \\033[0;31mCustom_preset_data: chyba cteni\\033[0m\\r\\n\"",
+    "context": "( ! flipper_format_read_hex ( fff_data_file , , custom_preset_data , custom_preset_data_size ) ) { printf ( <TEXT> ) ; break ; } subghz_devices_load_preset ( device",
+    "origin": "existing"
+  },
+  {
+    "id": "c4b2f5b980abd9f66494387dbcad97369a20ad1964e4ac937eff617aec2e25d1",
+    "path": "applications/main/subghz/subghz_cli.c",
+    "source": "\"subghz tx_from_file: \\033[0;31mMissing protocol\\033[0m\\r\\n\"",
+    "translation": "\"subghz tx_from_file: \\033[0;31mChybi protokol\\033[0m\\r\\n\"",
+    "context": "; if ( ! flipper_format_read_string ( fff_data_file , , temp_str ) ) { printf ( <TEXT> ) ; break ; } SubGhzProtocolStatus status ;",
+    "origin": "existing"
+  },
+  {
+    "id": "468eab1fd08e1108b56418204d6bf7e8bb841ec7998ffd693a8af075f07da6c9",
+    "path": "applications/main/subghz/subghz_cli.c",
+    "source": "\"subghz tx_from_file: \\033[0;31mError transmitter\\033[0m\\r\\n\"",
+    "translation": "\"subghz tx_from_file: \\033[0;31mChyba vysilace\\033[0m\\r\\n\"",
+    "context": "furi_string_get_cstr ( temp_str ) ) ; if ( transmitter = = NULL ) { printf ( <TEXT> ) ; is_init_protocol = false ; } if",
+    "origin": "existing"
+  },
+  {
+    "id": "c45b4e0d138241a55387621217aebed135fcf212f13c047d5f68ae33a2da8c9f",
+    "path": "applications/main/subghz/subghz_cli.c",
+    "source": "\"subghz tx_from_file: \\033[0;31mError deserialize protocol\\033[0m %d\\r\\n\"",
+    "translation": "\"subghz tx_from_file: \\033[0;31mChyba dekodovani protokolu\\033[0m %d\\r\\n\"",
+    "context": "( transmitter , fff_data_raw ) ; if ( status ! = SubGhzProtocolStatusOk ) { printf ( <TEXT> , status ) ; is_init_protocol = false ;",
+    "origin": "existing"
+  },
+  {
+    "id": "3a1cd16cb164b4a5cd3701c2ccf0eb3f306455066922cd5ade3daac06acde13e",
+    "path": "applications/main/subghz/subghz_cli.c",
+    "source": "\"subghz tx_from_file: \\033[0;31mError deserialize protocol\\033[0m %d\\r\\n\"",
+    "translation": "\"subghz tx_from_file: \\033[0;31mChyba dekodovani protokolu\\033[0m %d\\r\\n\"",
+    "context": "( transmitter , fff_data_file ) ; if ( status ! = SubGhzProtocolStatusOk ) { printf ( <TEXT> , status ) ; is_init_protocol = false ;",
+    "origin": "existing"
+  },
+  {
+    "id": "795954659710e8d64284cc6dbd3e1e385a6210b87680981d39a7ef51f0bd070d",
+    "path": "applications/main/subghz/subghz_cli.c",
+    "source": "\"Listening at \\033[0;33m%s\\033[0m. Frequency=%lu, Protocol=%s\\r\\n\\r\\nPress CTRL+C to stop\\r\\n\\r\\n\"",
+    "translation": "\"Posloucham na \\033[0;33m%s\\033[0m. Frekvence=%lu, protokol=%s\\r\\n\\r\\nStiskni CTRL+C pro zastaveni\\r\\n\\r\\n\"",
+    "context": "furi_record_close ( RECORD_STORAGE ) ; if ( check_file ) { furi_hal_power_suppress_charge_enter ( ) ; printf ( <TEXT> , furi_string_get_cstr ( file_name ) , frequency ,",
+    "origin": "existing"
+  },
+  {
+    "id": "66ef98f51a26a73f94aaf0abb0aa5f5078a1e388c1091dc087aa3e3d1e2ebf61",
+    "path": "applications/main/subghz/subghz_cli.c",
+    "source": "\"Transmission on this frequency is restricted in your settings\\r\\n\"",
+    "translation": "\"V nastaveni je vysilani na teto frekvenci zakazano\\r\\n\"",
+    "context": "furi_delay_ms ( 333 ) ; } subghz_devices_stop_async_tx ( device ) ; } else { printf ( <TEXT> ) ; } if ( ! strcmp (",
+    "origin": "existing"
+  },
+  {
+    "id": "22ae9c771edc185336e123fd49f2ecc4e48bc3650cb5a0d51255cab3892c782c",
+    "path": "applications/main/subghz/subghz_cli.c",
+    "source": "\"Usage:\\r\\n\"",
+    "translation": "\"Pouziti:\\r\\n\"",
+    "context": "; subghz_environment_free ( environment ) ; } static void subghz_cli_command_print_usage ( void ) { printf ( <TEXT> ) ; printf ( ) ; printf",
+    "origin": "existing"
+  },
+  {
+    "id": "37a9a114ffe84d913a39fb68b88104545fe5ea32a6c20c1009856790892cc8d8",
+    "path": "applications/main/subghz/subghz_cli.c",
+    "source": "\"Cmd list:\\r\\n\"",
+    "translation": "\"Seznam prikazu:\\r\\n\"",
+    "context": "( void ) { printf ( ) ; printf ( ) ; printf ( <TEXT> ) ; printf ( ) ; printf",
+    "origin": "existing"
+  },
+  {
+    "id": "0c37b432a6a8cf43ac4ce384131f97992bcf1ec7ca091ec4357291bb9f6a113b",
+    "path": "applications/main/subghz/subghz_cli.c",
+    "source": "\"\\tchat <frequency:in Hz> <device: 0 - CC1101_INT, 1 - CC1101_EXT>\\t - Chat with other Flippers\\r\\n\"",
+    "translation": "\"\\tchat <frekvence v Hz> <zarizeni: 0 - CC1101_INT, 1 - CC1101_EXT>\\t - Chat s dalsimi Flippery\\r\\n\"",
+    "context": "( ) ; printf ( ) ; printf ( ) ; printf ( <TEXT> ) ; printf ( ) ; printf",
+    "origin": "existing"
+  },
+  {
+    "id": "582190d5902022fced6d24e232502d1d330545b278e859bb66c7184a53a461e5",
+    "path": "applications/main/subghz/subghz_cli.c",
+    "source": "\"\\ttx <3 byte Key: in hex> <frequency: in Hz> <te: us> <repeat: count> <device: 0 - CC1101_INT, 1 - CC1101_EXT>\\t - Transmitting key\\r\\n\"",
+    "translation": "\"\\ttx <3bajtovy klic v hex> <frekvence v Hz> <TE v us> <pocet opakovani> <zarizeni: 0 - CC1101_INT, 1 - CC1101_EXT>\\t - Vysilat klic\\r\\n\"",
+    "context": "( ) ; printf ( ) ; printf ( ) ; printf ( <TEXT> ) ; printf ( ) ; printf",
+    "origin": "existing"
+  },
+  {
+    "id": "ece11e0efe2da42379ecbd54df7b6010571979807d28e9b135dee916d742b210",
+    "path": "applications/main/subghz/subghz_cli.c",
+    "source": "\"\\trx <frequency:in Hz> <device: 0 - CC1101_INT, 1 - CC1101_EXT>\\t - Receive\\r\\n\"",
+    "translation": "\"\\trx <frekvence v Hz> <zarizeni: 0 - CC1101_INT, 1 - CC1101_EXT>\\t - Prijimat\\r\\n\"",
+    "context": "( ) ; printf ( ) ; printf ( ) ; printf ( <TEXT> ) ; printf ( ) ; printf",
+    "origin": "existing"
+  },
+  {
+    "id": "1ba6d7fca431c7e147994fa3f0247896d007b8560521207a3a234e2f8eb9dc40",
+    "path": "applications/main/subghz/subghz_cli.c",
+    "source": "\"\\trx_raw <frequency:in Hz>\\t - Receive RAW\\r\\n\"",
+    "translation": "\"\\trx_raw <frekvence v Hz>\\t - Prijimat RAW\\r\\n\"",
+    "context": "( ) ; printf ( ) ; printf ( ) ; printf ( <TEXT> ) ; printf ( ) ; printf",
+    "origin": "existing"
+  },
+  {
+    "id": "7050153814783242df0c23118810c3f60ede4fa8eccf294440a81ecdf94c5e03",
+    "path": "applications/main/subghz/subghz_cli.c",
+    "source": "\"\\tdecode_raw <file_name: path_RAW_file>\\t - Testing\\r\\n\"",
+    "translation": "\"\\tdecode_raw <cesta_k_RAW_souboru>\\t - Test dekodovani\\r\\n\"",
+    "context": "( ) ; printf ( ) ; printf ( ) ; printf ( <TEXT> ) ; printf ( ) ; if",
+    "origin": "existing"
+  },
+  {
+    "id": "ac28be17e66615dfdc68458c9afb3a3f90aba123be502ded9224e99494b2d285",
+    "path": "applications/main/subghz/subghz_cli.c",
+    "source": "\"\\ttx_from_file <file_name: path_file> <repeat: count> <device: 0 - CC1101_INT, 1 - CC1101_EXT>\\t - Transmitting from file\\r\\n\"",
+    "translation": "\"\\ttx_from_file <cesta_k_souboru> <pocet opakovani> <zarizeni: 0 - CC1101_INT, 1 - CC1101_EXT>\\t - Vysilat ze souboru\\r\\n\"",
+    "context": "( ) ; printf ( ) ; printf ( ) ; printf ( <TEXT> ) ; if ( furi_hal_rtc_is_flag_set ( FuriHalRtcFlagDebug )",
+    "origin": "existing"
+  },
+  {
+    "id": "467dc0dc733b5eb62634b02b465d8b72353b9ca2ee87bcdf96ab933ab96b8ca2",
+    "path": "applications/main/subghz/subghz_cli.c",
+    "source": "\"  debug cmd:\\r\\n\"",
+    "translation": "\"  ladici prikazy:\\r\\n\"",
+    "context": "; if ( furi_hal_rtc_is_flag_set ( FuriHalRtcFlagDebug ) ) { printf ( ) ; printf ( <TEXT> ) ; printf ( ) ; printf",
+    "origin": "existing"
+  },
+  {
+    "id": "02f7d61212695ac9cb8e568992b8551ca7f5906da8b0a7dbb4ccd7bdea223c68",
+    "path": "applications/main/subghz/subghz_cli.c",
+    "source": "\"\\ttx_carrier <frequency:in Hz>\\t - Transmitting carrier\\r\\n\"",
+    "translation": "\"\\ttx_carrier <frekvence v Hz>\\t - Vysilat nosnou\\r\\n\"",
+    "context": "FuriHalRtcFlagDebug ) ) { printf ( ) ; printf ( ) ; printf ( <TEXT> ) ; printf ( ) ; printf",
+    "origin": "existing"
+  },
+  {
+    "id": "c50fc9f2781280da97f468d047d272b9fd1034c0c2ac0bb30e83ecb8c719bd60",
+    "path": "applications/main/subghz/subghz_cli.c",
+    "source": "\"\\trx_carrier <frequency:in Hz>\\t - Receive carrier\\r\\n\"",
+    "translation": "\"\\trx_carrier <frekvence v Hz>\\t - Prijimat nosnou\\r\\n\"",
+    "context": "( ) ; printf ( ) ; printf ( ) ; printf ( <TEXT> ) ; printf ( ) ; printf",
+    "origin": "existing"
+  },
+  {
+    "id": "109007f4586c88b4c7f4b06bcb3b74209ca12249b3033a4f67920d4ea51f25cd",
+    "path": "applications/main/subghz/subghz_cli.c",
+    "source": "\"\\tencrypt_keeloq <path_decrypted_file> <path_encrypted_file> <IV:16 bytes in hex>\\t - Encrypt keeloq manufacture keys\\r\\n\"",
+    "translation": "\"\\tencrypt_keeloq <cesta_vstup> <cesta_vystup> <IV:16 bajtu v hex>\\t - Sifrovat vyrobni klice KeeLoq\\r\\n\"",
+    "context": "( ) ; printf ( ) ; printf ( ) ; printf ( <TEXT> ) ; printf ( ) ; }",
+    "origin": "existing"
+  },
+  {
+    "id": "fbbeab152bf9848db1d509f30dca274f7ea9b954dd09e83d7fe693e4331f0e9d",
+    "path": "applications/main/subghz/subghz_cli.c",
+    "source": "\"\\tencrypt_raw <path_decrypted_file> <path_encrypted_file> <IV:16 bytes in hex>\\t - Encrypt RAW data\\r\\n\"",
+    "translation": "\"\\tencrypt_raw <cesta_vstup> <cesta_vystup> <IV:16 bajtu v hex>\\t - Sifrovat data RAW\\r\\n\"",
+    "context": "( ) ; printf ( ) ; printf ( ) ; printf ( <TEXT> ) ; } } static void subghz_cli_command_encrypt_keeloq (",
+    "origin": "existing"
+  },
+  {
+    "id": "f34195dc21a39d394f6f1038f89b08979c5430a23a4c2aca941915403b0506a5",
+    "path": "applications/main/subghz/subghz_cli.c",
+    "source": "\"Failed to load Keystore\"",
+    "translation": "\"Nepodarilo se nacist uloziste klicu\"",
+    "context": "if ( ! subghz_keystore_load ( keystore , furi_string_get_cstr ( source ) ) ) { printf ( <TEXT> ) ; break ; } if ( !",
+    "origin": "existing"
+  },
+  {
+    "id": "51897daefd18633c806c6e465f3cc9ee3761ef813b2c58775d6ac4321eb94e3b",
+    "path": "applications/main/subghz/subghz_cli.c",
+    "source": "\"Failed to save Keystore\"",
+    "translation": "\"Nepodarilo se ulozit uloziste klicu\"",
+    "context": "! subghz_keystore_save ( keystore , furi_string_get_cstr ( destination ) , iv ) ) { printf ( <TEXT> ) ; break ; } } while (",
+    "origin": "existing"
+  },
+  {
+    "id": "652de55652043de880dc204e8f683f10c0f549ca94afa517171ddca9eeb30ba4",
+    "path": "applications/main/subghz/subghz_cli.c",
+    "source": "\"Failed to save Keystore\"",
+    "translation": "\"Nepodarilo se ulozit uloziste klicu\"",
+    "context": "furi_string_get_cstr ( source ) , furi_string_get_cstr ( destination ) , iv ) ) { printf ( <TEXT> ) ; break ; } } while (",
+    "origin": "existing"
+  },
+  {
+    "id": "b17aeebfcc5b45a896977847de1545f2839e90b39b7bd0e5d5b0bd1e8be69edf",
+    "path": "applications/main/subghz/subghz_cli.c",
+    "source": "\"In your settings, only reception on this frequency (%lu) is allowed,\\r\\n\"",
+    "translation": "\"Podle nastaveni je na frekvenci %lu povolen jen prijem,\\r\\n\"",
+    "context": ") ; return ; } if ( ! furi_hal_subghz_is_tx_allowed ( frequency ) ) { printf ( <TEXT> , frequency ) ; subghz_devices_deinit ( )",
+    "origin": "existing"
+  },
+  {
+    "id": "318b75b749cb99f1d08d71276c9ff1a5a278fdeb1789c8567baa77013996f088",
+    "path": "applications/main/subghz/subghz_cli.c",
+    "source": "\"the actual operation of the application is not possible\\r\\n \"",
+    "translation": "\"vysilani proto neni mozne\\r\\n \"",
+    "context": "; return ; } if ( ! furi_hal_subghz_is_tx_allowed ( frequency ) ) { printf ( <TEXT> , frequency ) ; subghz_devices_deinit ( ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "2ca5eb2cc931997563cd837406a981808586e26c56df90e9dc0fd86f92dd60ca",
+    "path": "applications/main/subghz/subghz_cli.c",
+    "source": "\"Startup error SubGhzChatWorker\\r\\n\"",
+    "translation": "\"Chyba spusteni SubGhzChatWorker\\r\\n\"",
+    "context": "; if ( ! subghz_chat_worker_start ( subghz_chat , device , frequency ) ) { printf ( <TEXT> ) ; if ( subghz_chat_worker_is_running ( subghz_chat )",
+    "origin": "existing"
+  },
+  {
+    "id": "c1724034dc60c4fda5703f8d76e52fd08c497e281345a88743d1f806abe2fc38",
+    "path": "applications/main/subghz/subghz_cli.c",
+    "source": "\"Receiving at frequency %lu Hz\\r\\n\"",
+    "translation": "\"Prijimam na frekvenci %lu Hz\\r\\n\"",
+    "context": "subghz_chat_worker_stop ( subghz_chat ) ; subghz_chat_worker_free ( subghz_chat ) ; } return ; } printf ( <TEXT> , frequency ) ; printf ( )",
+    "origin": "existing"
+  },
+  {
+    "id": "25cb00f0d273c5ed81601506f25658311867a3a657d11775aa38c431af538513",
+    "path": "applications/main/subghz/subghz_cli.c",
+    "source": "\"Press CTRL+C to stop\\r\\n\"",
+    "translation": "\"Stiskni CTRL+C pro zastaveni\\r\\n\"",
+    "context": "subghz_chat ) ; } return ; } printf ( , frequency ) ; printf ( <TEXT> ) ; furi_hal_power_suppress_charge_enter ( ) ; size_t message_max_len",
+    "origin": "existing"
+  },
+  {
+    "id": "af202822daba14369c6adb2e0240b2f9b466f8c4dfdfebbac9ae00ffe19f3a28",
+    "path": "applications/main/subghz/subghz_cli.c",
+    "source": "\"\\033[0;34m%s joined chat.\\033[0m\\r\\n\"",
+    "translation": "\"\\033[0;34m%s se pripojil do chatu.\\033[0m\\r\\n\"",
+    "context": "( notification , & sequence_single_vibro ) ; break ; case SubGhzChatEventUserEntrance : furi_string_printf ( sysmsg , <TEXT> , furi_hal_version_get_name_ptr ( ) ) ; subghz_chat_worker_write (",
+    "origin": "existing"
+  },
+  {
+    "id": "4335ab21f12ec01996e6d6a8610c90cfba6ce928ddf932c3367237ef02d062e4",
+    "path": "applications/main/subghz/subghz_cli.c",
+    "source": "\"\\033[0;31m%s left chat.\\033[0m\\r\\n\"",
+    "translation": "\"\\033[0;31m%s opustil chat.\\033[0m\\r\\n\"",
+    "context": "furi_string_get_cstr ( sysmsg ) ) ) ; break ; case SubGhzChatEventUserExit : furi_string_printf ( sysmsg , <TEXT> , furi_hal_version_get_name_ptr ( ) ) ; subghz_chat_worker_write (",
+    "origin": "existing"
+  },
+  {
+    "id": "0538104fe22575d6e809b15555364cf358f8b1ebab9e577bde51262567bc845d",
+    "path": "applications/main/subghz/subghz_cli.c",
+    "source": "\"\\r\\nExit chat\\r\\n\"",
+    "translation": "\"\\r\\nKonec chatu\\r\\n\"",
+    "context": "; subghz_cli_radio_device_power_off ( ) ; furi_hal_power_suppress_charge_exit ( ) ; furi_record_close ( RECORD_NOTIFICATION ) ; printf ( <TEXT> ) ; } static void execute ( PipeSide",
+    "origin": "existing"
+  },
+  {
+    "id": "f6c3346da4eb445927d35da24ac67eeed3f46f3e2a3838847312e6819c1e9444",
+    "path": "applications/main/subghz/subghz_history.c",
+    "source": "\"  RAM almost FULL\"",
+    "translation": "\"  RAM JE TEMER PLNA\"",
+    "context": ") < SUBGHZ_HISTORY_FREE_HEAP ) { if ( output ! = NULL ) furi_string_printf ( output , <TEXT> ) ; return true ; } if (",
+    "origin": "existing"
+  },
+  {
+    "id": "7cfa9ee857a41a27b8112b7faa84fe543dc8d1951c94a1d47cc3846a707f5c89",
+    "path": "applications/main/subghz/subghz_history.c",
+    "source": "\"   Memory is FULL\"",
+    "translation": "\"PAMET PLNA\"",
+    "context": "= = SUBGHZ_HISTORY_MAX ) { if ( output ! = NULL ) furi_string_printf ( output , <TEXT> ) ; return true ; } if (",
+    "origin": "existing"
+  },
+  {
+    "id": "1466a5240efcc2fea98d10636cee298a8857637bbfa601eda39c0f9d3e387ab1",
+    "path": "applications/main/subghz/subghz_i.c",
+    "source": "\"Error in protocol\\nparameters\\ndescription\"",
+    "translation": "\"Chyba v popisu\\nparametru\\nprotokolu\"",
+    "context": "txrx , flipper_format ) ) { case SubGhzTxRxStartTxStateErrorParserOthers : dialog_message_show_storage_error ( subghz - > dialogs , <TEXT> ) ; break ; case SubGhzTxRxStartTxStateErrorOnlyRx : subghz_dialog_message_freq_error",
+    "origin": "existing"
+  },
+  {
+    "id": "97e8b7c8327c141c6e0fe25ea9dd90e6d8a70529336dfa5bcbf495512d9d068d",
+    "path": "applications/main/subghz/subghz_i.c",
+    "source": "\"Frequency not supported\"",
+    "translation": "\"Nepodporovana frekvence\"",
+    "context": "> dialogs ; DialogMessage * message = dialog_message_alloc ( ) ; const char * header_text = <TEXT> ; const char * message_text = ;",
+    "origin": "existing"
+  },
+  {
+    "id": "d299ff4ecf48c2e05db4bcf8bd46c9e7ad3ca6cee0a29a79cf104cad2cdd14cc",
+    "path": "applications/main/subghz/subghz_i.c",
+    "source": "\"Transmission is blocked\"",
+    "translation": "\"Vysilani je blokovano\"",
+    "context": "; const char * message_text = ; if ( only_rx ) { header_text = <TEXT> ; message_text = ; } dialog_message_set_header (",
+    "origin": "existing"
+  },
+  {
+    "id": "fdbce682afec79f672fbd8e7754276795ebf651ea5b99880973f104ee405a9d3",
+    "path": "applications/main/subghz/subghz_i.c",
+    "source": "\"Cannot parse\\nfile\"",
+    "translation": "\"Nelze zpracovat\\nsoubor\"",
+    "context": "{ case SubGhzLoadKeyStateParseErr : if ( show_dialog ) { dialog_message_show_storage_error ( subghz - > dialogs , <TEXT> ) ; } return false ; case SubGhzLoadKeyStateProtocolDescriptionErr",
+    "origin": "existing"
+  },
+  {
+    "id": "06ccc2ef16c0a56afeb9c1c68ad62c65e7ec70dd4cab28c8f5ef3b916646a6a1",
+    "path": "applications/main/subghz/subghz_i.c",
+    "source": "\"Error in protocol\\nparameters\\ndescription\"",
+    "translation": "\"Chyba v popisu\\nparametru\\nprotokolu\"",
+    "context": "; case SubGhzLoadKeyStateProtocolDescriptionErr : if ( show_dialog ) { dialog_message_show_storage_error ( subghz - > dialogs , <TEXT> ) ; } return false ; case SubGhzLoadKeyStateUnsuportedFreq",
+    "origin": "existing"
+  },
+  {
+    "id": "5d0d58bebc06685ec0495206e3daf15d180edfda93335d3c7a0a7719a46b9ed3",
+    "path": "applications/main/subghz/subghz_i.c",
+    "source": "\"Cannot create\\nfolder\"",
+    "translation": "\"Nelze vytvorit\\nslozku\"",
+    "context": "storage , furi_string_get_cstr ( file_dir ) ) ) { dialog_message_show_storage_error ( subghz - > dialogs , <TEXT> ) ; break ; } if ( !",
+    "origin": "existing"
+  },
+  {
+    "id": "c833c8bcdd0f99fcf043700140d916c79f96245daff85c4e50d0878b3ac41d5d",
+    "path": "applications/main/subghz/subghz_i.c",
+    "source": "\"Cannot rename\\n file/directory\"",
+    "translation": "\"Nelze prejmenovat\\nsoubor/slozku\"",
+    "context": "; if ( fs_result ! = FSE_OK ) { dialog_message_show_storage_error ( subghz - > dialogs , <TEXT> ) ; ret = false ; } }",
+    "origin": "existing"
+  },
+  {
+    "id": "11ea3339cb4b6f777c641b04b8589391b7ee9930e473d7d727e13c4937dc72fb",
+    "path": "applications/main/subghz/subghz_i.c",
+    "source": "\"File not available\\n file/directory\"",
+    "translation": "\"Soubor/slozka\\nneni dostupna\"",
+    "context": "; if ( fs_result ! = FSE_OK ) { dialog_message_show_storage_error ( subghz - > dialogs , <TEXT> ) ; ret = false ; } furi_record_close",
+    "origin": "existing"
+  },
+  {
+    "id": "3f71ea3ae97ff4e0b71bd4c1bb0d8f63ee28cfc3578304aa81290c7be6b00541",
+    "path": "applications/main/subghz/views/receiver.c",
+    "source": "\"Config\"",
+    "translation": "\"Nastav.\"",
+    "context": "; if ( model - > mode = = SubGhzViewReceiverModeLive ) { elements_button_left ( canvas , <TEXT> ) ; } else { canvas_draw_line ( canvas",
+    "origin": "existing"
+  },
+  {
+    "id": "8751b00f355f3d16b03140ee52eb256c165ef3dd55595fd5e4a6459e2220aee5",
+    "path": "applications/main/subghz/views/receiver.c",
+    "source": "\"Hopper scan...\"",
+    "translation": "\"Prohledavani...\"",
+    "context": "if ( model - > hopping_enabled ) { canvas_draw_str ( canvas , 59 , 46 , <TEXT> ) ; } else { canvas_draw_str ( canvas",
+    "origin": "existing"
+  },
+  {
+    "id": "fca18075d777f480cf7ce5f8bb1ae5fa168f00c6174d84963635a4bc65e4069d",
+    "path": "applications/main/subghz/views/receiver.c",
+    "source": "\"Fixed scan...\"",
+    "translation": "\"Pevne ladeni...\"",
+    "context": "46 , ) ; } else { canvas_draw_str ( canvas , 59 , 46 , <TEXT> ) ; } canvas_set_font ( canvas , FontSecondary",
+    "origin": "existing"
+  },
+  {
+    "id": "be573d0d11b79913f1eb4f24263a10428f4d95700e4cdb442b104e9c2ff8edd7",
+    "path": "applications/main/subghz/views/receiver.c",
+    "source": "\"Decoding...\"",
+    "translation": "\"Dekodovani...\"",
+    "context": "; canvas_set_font ( canvas , FontPrimary ) ; canvas_draw_str ( canvas , 63 , 46 , <TEXT> ) ; canvas_set_font ( canvas , FontSecondary )",
+    "origin": "existing"
+  },
+  {
+    "id": "6678f375b998f003a5f74e4e5d7961a405d8a66c740cdd996f63b1bb8f8f0d46",
+    "path": "applications/main/subghz/views/receiver.c",
+    "source": "\"Locked\"",
+    "translation": "\"Zamceno\"",
+    "context": "64 , 55 , & I_Lock_7x8 ) ; canvas_draw_str ( canvas , 74 , 62 , <TEXT> ) ; break ; case SubGhzViewReceiverBarShowToUnlockPress : canvas_draw_str",
+    "origin": "existing"
+  },
+  {
+    "id": "829599dfdd93a7e0bbc3c29608e555319d0fd6889d5dcfc4772b2a7da86e71de",
+    "path": "applications/main/subghz/views/receiver.c",
+    "source": "\"To unlock\\npress:\"",
+    "translation": "\"Pro odemceni\\nstiskni:\"",
+    "context": ", 8 , 99 , 48 ) ; elements_multiline_text ( canvas , 65 , 26 , <TEXT> ) ; canvas_draw_icon ( canvas , 65 ,",
+    "origin": "existing"
+  },
+  {
+    "id": "5a37188ef50389d3987ea0761444715798200d90273362e440c3c8b271f975cd",
+    "path": "applications/main/subghz/views/receiver.c",
+    "source": "\"Unlocked\"",
+    "translation": "\"Odemceno\"",
+    "context": "64 , 55 , & I_Unlock_7x8 ) ; canvas_draw_str ( canvas , 74 , 62 , <TEXT> ) ; break ; default : { const",
+    "origin": "existing"
+  },
+  {
+    "id": "2c02be81dd0edc2da2df2f560c510825eac3d9ea491be40b7a36102363fea089",
+    "path": "applications/main/subghz/views/subghz_read_raw.c",
+    "source": "\"%zu spl.\"",
+    "translation": "\"%zu vz.\"",
+    "context": ", { model - > not_showing_samples = false ; furi_string_printf ( model - > sample_write , <TEXT> , sample ) ; } , false )",
+    "origin": "existing"
+  },
+  {
+    "id": "d28edbc777b8354ba506c16a0dc30b91247e7fe6405d415f1f80c8c1aaba4dba",
+    "path": "applications/main/subghz/views/subghz_read_raw.c",
+    "source": "\"unknown status\"",
+    "translation": "\"neznamy stav\"",
+    "context": ": model - > status = SubGhzReadRAWStatusLoadKeyIDLE ; break ; default : FURI_LOG_W ( TAG , <TEXT> ) ; model - > status = SubGhzReadRAWStatusIDLE",
+    "origin": "existing"
+  },
+  {
+    "id": "0c532e1eef5f1996ddd3de5310388f819b0d2bb13e3dcb99df2cb6465e03d8b2",
+    "path": "applications/main/subghz/views/subghz_read_raw.c",
+    "source": "\"Erase\"",
+    "translation": "\"Smazat\"",
+    "context": "; switch ( model - > status ) { case SubGhzReadRAWStatusIDLE : elements_button_left ( canvas , <TEXT> ) ; elements_button_center ( canvas , )",
+    "origin": "existing"
+  },
+  {
+    "id": "ac977115c3ab92875b2e3d23d277cbd705a02adea470511db7a4abf816b27eef",
+    "path": "applications/main/subghz/views/subghz_read_raw.c",
+    "source": "\"Send\"",
+    "translation": "\"Odeslat\"",
+    "context": ") { case SubGhzReadRAWStatusIDLE : elements_button_left ( canvas , ) ; elements_button_center ( canvas , <TEXT> ) ; elements_button_right ( canvas , )",
+    "origin": "existing"
+  },
+  {
+    "id": "43879380589fc4f2b1885610905d3f54007944510bbcd01ce3f4134af9691154",
+    "path": "applications/main/subghz/views/subghz_read_raw.c",
+    "source": "\"Save\"",
+    "translation": "\"Ulozit\"",
+    "context": "canvas , ) ; elements_button_center ( canvas , ) ; elements_button_right ( canvas , <TEXT> ) ; break ; case SubGhzReadRAWStatusLoadKeyIDLE : if",
+    "origin": "existing"
+  },
+  {
+    "id": "fc76f48651a5d2a2e74ca353330559d0a03bcf2fee9e156a7b09b8cc63689b28",
+    "path": "applications/main/subghz/views/subghz_read_raw.c",
+    "source": "\"New\"",
+    "translation": "\"Novy\"",
+    "context": "case SubGhzReadRAWStatusLoadKeyIDLE : if ( ! model - > raw_send_only ) { elements_button_left ( canvas , <TEXT> ) ; elements_button_right ( canvas , )",
+    "origin": "existing"
+  },
+  {
+    "id": "8d0d5823a05a26e41f3d3650f111a1b19dbc851764fb02f66efe7ce42827f3f1",
+    "path": "applications/main/subghz/views/subghz_read_raw.c",
+    "source": "\"More\"",
+    "translation": "\"Dalsi\"",
+    "context": "- > raw_send_only ) { elements_button_left ( canvas , ) ; elements_button_right ( canvas , <TEXT> ) ; } elements_button_center ( canvas ,",
+    "origin": "existing"
+  },
+  {
+    "id": "3a5c25ad2005af99641889f785be5da91c07755fa4753a50bcbc7451326591ce",
+    "path": "applications/main/subghz/views/subghz_read_raw.c",
+    "source": "\"Send\"",
+    "translation": "\"Odeslat\"",
+    "context": ", ) ; elements_button_right ( canvas , ) ; } elements_button_center ( canvas , <TEXT> ) ; elements_text_box ( canvas , 4 ,",
+    "origin": "existing"
+  },
+  {
+    "id": "8252fc9355d04f47f438c90f03ac4b4f4a60473982fc9944f7afaa9d80328dcf",
+    "path": "applications/main/subghz/views/subghz_read_raw.c",
+    "source": "\"Hold to repeat\"",
+    "translation": "\"Drz pro opakovani\"",
+    "context": "SubGhzReadRAWStatusTXRepeat : case SubGhzReadRAWStatusLoadKeyTX : case SubGhzReadRAWStatusLoadKeyTXRepeat : graphics_mode = 0 ; elements_button_center ( canvas , <TEXT> ) ; break ; case SubGhzReadRAWStatusStart : elements_button_left",
+    "origin": "existing"
+  },
+  {
+    "id": "6228c1d882971e95f1787982093bcccf8e66e3b5ba1cdc8e4dec474111fb3ac2",
+    "path": "applications/main/subghz/views/subghz_read_raw.c",
+    "source": "\"Config\"",
+    "translation": "\"Nastav.\"",
+    "context": "elements_button_center ( canvas , ) ; break ; case SubGhzReadRAWStatusStart : elements_button_left ( canvas , <TEXT> ) ; elements_button_center ( canvas , )",
+    "origin": "existing"
+  },
+  {
+    "id": "44d0570c81828db1286e18762370c88fa95376b724e191c7e464ba837ba038bc",
+    "path": "applications/main/subghz/views/subghz_read_raw.c",
+    "source": "\"REC\"",
+    "translation": "\"NAHR\"",
+    "context": "break ; case SubGhzReadRAWStatusStart : elements_button_left ( canvas , ) ; elements_button_center ( canvas , <TEXT> ) ; break ; default : elements_button_center (",
+    "origin": "existing"
+  },
+  {
+    "id": "90e190bd13d44f0b35f0e6247edb5ba9756da70eb4feea55ca8a8f3c89d67701",
+    "path": "applications/main/subghz/views/subghz_read_raw.c",
+    "source": "\"Stop\"",
+    "translation": "\"Zastavit\"",
+    "context": "; elements_button_center ( canvas , ) ; break ; default : elements_button_center ( canvas , <TEXT> ) ; break ; } if ( graphics_mode",
+    "origin": "existing"
+  },
+  {
+    "id": "0d5477181045a14397bedab4428d1154b4771999dcb76bf16986c0ceac687363",
+    "path": "applications/main/subghz/views/subghz_read_raw.c",
+    "source": "\"unknown status\"",
+    "translation": "\"neznamy stav\"",
+    "context": ") ; } } , true ) ; break ; default : FURI_LOG_W ( TAG , <TEXT> ) ; break ; } } void subghz_read_raw_enter",
+    "origin": "existing"
+  },
+  {
+    "id": "47c0d7ee279ee7067fddae64e17becd747d8fd3a92bfeba1e243ae790031f5f8",
+    "path": "applications/main/subghz/views/transmitter.c",
+    "source": "\"Send\"",
+    "translation": "\"Vysilat\"",
+    "context": "> device_type = = SubGhzRadioDeviceTypeInternal ) ? : ) ; subghz_view_transmitter_button_right ( canvas , <TEXT> ) ; } } bool subghz_view_transmitter_input ( InputEvent",
+    "origin": "existing"
+  },
+  {
+    "id": "b4d8641e1d4023c02a83a65d738b6dd48bd8bb165c45302d1749bd8d58a5fadb",
+    "path": "applications/main/u2f/scenes/u2f_scene_error.c",
+    "source": "\"No SD card or\\napp data found.\\nThis app will not\\nwork without\\nrequired files.\"",
+    "translation": "\"SD karta nebo\\ndata aplikace\\nnenalezena. Bez\\npotrebnych souboru\\naplikace nefunguje.\"",
+    "context": "( app - > widget , 81 , 4 , AlignCenter , AlignTop , FontSecondary , <TEXT> ) ; widget_add_button_element ( app - > widget",
+    "origin": "existing"
+  },
+  {
+    "id": "f16ae6e22d872ba8f73b2c9840c77281ea7f3ec971a8ecdccd59fb8c482e8cbf",
+    "path": "applications/main/u2f/scenes/u2f_scene_error.c",
+    "source": "\"Back\"",
+    "translation": "\"Zpet\"",
+    "context": "AlignTop , FontSecondary , ) ; widget_add_button_element ( app - > widget , GuiButtonTypeLeft , <TEXT> , u2f_scene_error_event_callback , app ) ; } else",
+    "origin": "existing"
+  },
+  {
+    "id": "fc949a05181b79a53e3903933a857e4269e61305e29c6a75d1aab0c1680871f3",
+    "path": "applications/main/u2f/scenes/u2f_scene_error.c",
+    "source": "\"Connection\\nIs Active!\"",
+    "translation": "\"Spojeni\\nje aktivni!\"",
+    "context": "( app - > widget , 3 , 2 , AlignLeft , AlignTop , FontPrimary , <TEXT> ) ; widget_add_string_multiline_element ( app - > widget",
+    "origin": "existing"
+  },
+  {
+    "id": "90cf2c22e78d7c8bbf2c4152bc81f54159c89edce3fb11f2cc5934208d41b25a",
+    "path": "applications/main/u2f/scenes/u2f_scene_error.c",
+    "source": "\"Disconnect from\\nPC or phone to\\nuse this function.\"",
+    "translation": "\"Pro pouziti funkce\\nodpoj PC nebo\\ntelefon.\"",
+    "context": "( app - > widget , 3 , 30 , AlignLeft , AlignTop , FontSecondary , <TEXT> ) ; } view_dispatcher_switch_to_view ( app - >",
+    "origin": "existing"
+  },
+  {
+    "id": "66be1760a8bf0d62d651d04ec576be49c4f21badf542a912b97bff21f3d09fe5",
+    "path": "applications/main/u2f/views/u2f_view.c",
+    "source": "\"Connect me to computer\"",
+    "translation": "\"Pripoj me k pocitaci\"",
+    "context": ") ; canvas_draw_str_aligned ( canvas , 128 / 2 , 3 , AlignCenter , AlignTop , <TEXT> ) ; } else if ( model -",
+    "origin": "existing"
+  },
+  {
+    "id": "38069bed69024a434a6f46f6891f28a1d2bc44bd9d672be9ce7e556b2c4f1afc",
+    "path": "applications/main/u2f/views/u2f_view.c",
+    "source": "\"Connected!\"",
+    "translation": "\"Pripojeno!\"",
+    "context": ") ; canvas_draw_str_aligned ( canvas , 128 / 2 , 3 , AlignCenter , AlignTop , <TEXT> ) ; } else if ( model -",
+    "origin": "existing"
+  },
+  {
+    "id": "8f5a2601b4f3a801b795de862ba9e0be6b1140f75267af6f253ad48901102889",
+    "path": "applications/main/u2f/views/u2f_view.c",
+    "source": "\"Press OK to register\"",
+    "translation": "\"Stiskni OK pro registraci\"",
+    "context": ") ; canvas_draw_str_aligned ( canvas , 128 / 2 , 3 , AlignCenter , AlignTop , <TEXT> ) ; } else if ( model -",
+    "origin": "existing"
+  },
+  {
+    "id": "f755b474b532acc8f389a4f5f956ba304a69f14e3fad5dc60c468ee4e27530b1",
+    "path": "applications/main/u2f/views/u2f_view.c",
+    "source": "\"Press OK to authenticate\"",
+    "translation": "\"Stiskni OK pro overeni\"",
+    "context": ") ; canvas_draw_str_aligned ( canvas , 128 / 2 , 3 , AlignCenter , AlignTop , <TEXT> ) ; } else if ( model -",
+    "origin": "existing"
+  },
+  {
+    "id": "e92cb3c062d7e6e9e4a5656b583d58d4b2b3c500c750cd7ca73d5c05c2380a61",
+    "path": "applications/main/u2f/views/u2f_view.c",
+    "source": "\"Authentication successful!\"",
+    "translation": "\"Overeni uspesne!\"",
+    "context": ") ; canvas_draw_str_aligned ( canvas , 128 / 2 , 3 , AlignCenter , AlignTop , <TEXT> ) ; } else if ( model -",
+    "origin": "existing"
+  },
+  {
+    "id": "48397a9a56a2f7a20beaf00d1042c8ea389ad72b534d943245c8d72d3535e3ad",
+    "path": "applications/main/u2f/views/u2f_view.c",
+    "source": "\"Certificate error\"",
+    "translation": "\"Chyba certifikatu\"",
+    "context": ") ; canvas_draw_str_aligned ( canvas , 128 / 2 , 3 , AlignCenter , AlignTop , <TEXT> ) ; } } static bool u2f_view_input_callback (",
+    "origin": "existing"
+  },
+  {
+    "id": "62e9e3bcba43be4159449ee59649b8f865bfe0e54b1150f380a91ad6c0e64494",
+    "path": "applications/services/bt/bt_cli.c",
+    "source": "\"Incorrect or missing channel, expected int 0-39\"",
+    "translation": "\"Chybi nebo je neplatny kanal, ocekava se cele cislo 0-39\"",
+    "context": "& & ( channel < 0 | | channel > 39 ) ) { printf ( <TEXT> ) ; break ; } if ( !",
+    "origin": "existing"
+  },
+  {
+    "id": "5fbdef460b9eb1423fdca152d1683123ce6d4616b97955a39db83d1c04d1e20d",
+    "path": "applications/services/bt/bt_cli.c",
+    "source": "\"Incorrect or missing power, expected int 0-6\"",
+    "translation": "\"Chybi nebo je neplatny vykon, ocekava se cele cislo 0-6\"",
+    "context": "& & ( power < 0 | | power > 6 ) ) { printf ( <TEXT> ) ; break ; } Bt * bt",
+    "origin": "existing"
+  },
+  {
+    "id": "c5c8d1262851ed2e2c651ca37911fd0794dd0caa04e10500fb9148fcda236693",
+    "path": "applications/services/bt/bt_cli.c",
+    "source": "\"Transmitting carrier at %d channel at %d dB power\\r\\n\"",
+    "translation": "\"Vysilam nosnou na kanalu %d s vykonem %d dB\\r\\n\"",
+    "context": "furi_record_open ( RECORD_BT ) ; bt_disconnect ( bt ) ; furi_hal_bt_reinit ( ) ; printf ( <TEXT> , channel , power ) ; printf (",
+    "origin": "existing"
+  },
+  {
+    "id": "5a28da15011281690530ba1f3cc20f7e766b77d284334287940291eb0cb066cb",
+    "path": "applications/services/bt/bt_cli.c",
+    "source": "\"Press CTRL+C to stop\\r\\n\"",
+    "translation": "\"Stiskni CTRL+C pro zastaveni\\r\\n\"",
+    "context": "; furi_hal_bt_reinit ( ) ; printf ( , channel , power ) ; printf ( <TEXT> ) ; furi_hal_bt_start_tone_tx ( channel , 0 x19",
+    "origin": "existing"
+  },
+  {
+    "id": "52671c2c2eac056536333f934841febc20d117e9c109f42490a4ceb172ef4487",
+    "path": "applications/services/bt/bt_cli.c",
+    "source": "\"Incorrect or missing channel, expected int 0-39\"",
+    "translation": "\"Chybi nebo je neplatny kanal, ocekava se cele cislo 0-39\"",
+    "context": "& & ( channel < 0 | | channel > 39 ) ) { printf ( <TEXT> ) ; break ; } Bt * bt",
+    "origin": "existing"
+  },
+  {
+    "id": "676c2ddf19bebbe918793784c25c68255e112e3a09e99b8b7c53d40682a80a61",
+    "path": "applications/services/bt/bt_cli.c",
+    "source": "\"Receiving carrier at %d channel\\r\\n\"",
+    "translation": "\"Prijem nosne na kanalu %d\\r\\n\"",
+    "context": "furi_record_open ( RECORD_BT ) ; bt_disconnect ( bt ) ; furi_hal_bt_reinit ( ) ; printf ( <TEXT> , channel ) ; printf ( )",
+    "origin": "existing"
+  },
+  {
+    "id": "371b5c5aeac14dfeb356719b795b000eb163f7d4c3b266817a22642f97c2e8d5",
+    "path": "applications/services/bt/bt_cli.c",
+    "source": "\"Press CTRL+C to stop\\r\\n\"",
+    "translation": "\"Stiskni CTRL+C pro zastaveni\\r\\n\"",
+    "context": "bt ) ; furi_hal_bt_reinit ( ) ; printf ( , channel ) ; printf ( <TEXT> ) ; furi_hal_bt_start_packet_rx ( channel , 1 )",
+    "origin": "existing"
+  },
+  {
+    "id": "a3b32b693c7e8c93590258b9424d091ab7306ba139c18f6e46931f28c1370224",
+    "path": "applications/services/bt/bt_cli.c",
+    "source": "\"Incorrect or missing pattern, expected int 0-5 \\r\\n\"",
+    "translation": "\"Chybi nebo je neplatny vzor, ocekava se cele cislo 0-5\\r\\n\"",
+    "context": "& & ( pattern < 0 | | pattern > 5 ) ) { printf ( <TEXT> ) ; printf ( ) ; printf",
+    "origin": "existing"
+  },
+  {
+    "id": "94f316e191819ea0d89eab403c9ea028404b7de99a5312756f6cd3215ef3738d",
+    "path": "applications/services/bt/bt_cli.c",
+    "source": "\"0 - Pseudo-Random bit sequence 9\\r\\n\"",
+    "translation": "\"0 - Pseudonahodna bitova posloupnost 9\\r\\n\"",
+    "context": "0 | | pattern > 5 ) ) { printf ( ) ; printf ( <TEXT> ) ; printf ( ) ; printf",
+    "origin": "existing"
+  },
+  {
+    "id": "47febee57a3eaa23351b0b7ecc06f6dadc7d065d8676c6604e3a2e15e1f5d11e",
+    "path": "applications/services/bt/bt_cli.c",
+    "source": "\"1 - Pattern of alternating bits '11110000'\\r\\n\"",
+    "translation": "\"1 - Stridajici se bity '11110000'\\r\\n\"",
+    "context": "5 ) ) { printf ( ) ; printf ( ) ; printf ( <TEXT> ) ; printf ( ) ; printf",
+    "origin": "existing"
+  },
+  {
+    "id": "03a5ba5b62575c78e69e44e48e390c80d1809ebb77daec4d245191d3db83c1c1",
+    "path": "applications/services/bt/bt_cli.c",
+    "source": "\"2 - Pattern of alternating bits '10101010'\\r\\n\"",
+    "translation": "\"2 - Stridajici se bity '10101010'\\r\\n\"",
+    "context": "( ) ; printf ( ) ; printf ( ) ; printf ( <TEXT> ) ; printf ( ) ; printf",
+    "origin": "existing"
+  },
+  {
+    "id": "5db7429676eae51b75b9babf019a889bead8e1e28b0876b6cc5f0b8a62654aaf",
+    "path": "applications/services/bt/bt_cli.c",
+    "source": "\"3 - Pseudo-Random bit sequence 15\\r\\n\"",
+    "translation": "\"3 - Pseudonahodna bitova posloupnost 15\\r\\n\"",
+    "context": "( ) ; printf ( ) ; printf ( ) ; printf ( <TEXT> ) ; printf ( ) ; printf",
+    "origin": "existing"
+  },
+  {
+    "id": "026711613d3eab861dec5d82ee8817af405947f0eed08b36962aa3ad780dd8b6",
+    "path": "applications/services/bt/bt_cli.c",
+    "source": "\"4 - Pattern of All '1' bits\\r\\n\"",
+    "translation": "\"4 - Pouze bity '1'\\r\\n\"",
+    "context": "( ) ; printf ( ) ; printf ( ) ; printf ( <TEXT> ) ; printf ( ) ; break",
+    "origin": "existing"
+  },
+  {
+    "id": "b17e695a0855aee9d71874bdab26dbd32d79b3ac8997a6ce3c811569118a615a",
+    "path": "applications/services/bt/bt_cli.c",
+    "source": "\"5 - Pattern of All '0' bits\\r\\n\"",
+    "translation": "\"5 - Pouze bity '0'\\r\\n\"",
+    "context": "( ) ; printf ( ) ; printf ( ) ; printf ( <TEXT> ) ; break ; } if ( !",
+    "origin": "existing"
+  },
+  {
+    "id": "4d905af78995eb315af884424482eb37dc3141926b6390041e4fc068cc9d2b55",
+    "path": "applications/services/bt/bt_cli.c",
+    "source": "\"Incorrect or missing datarate, expected int 1-2\"",
+    "translation": "\"Chybi nebo je neplatna rychlost prenosu, ocekava se cele cislo 1-2\"",
+    "context": "& & ( datarate < 1 | | datarate > 2 ) ) { printf ( <TEXT> ) ; break ; } Bt * bt",
+    "origin": "existing"
+  },
+  {
+    "id": "f699092af5af9137ea20e08aaf6cfd552769b37adb2d3b4d494636a71b14c71a",
+    "path": "applications/services/bt/bt_cli.c",
+    "source": "\"Transmitting %d pattern packet at %d channel at %d M datarate\\r\\n\"",
+    "translation": "\"Vysilam paket se vzorem %d na kanalu %d rychlosti %d M\\r\\n\"",
+    "context": "furi_record_open ( RECORD_BT ) ; bt_disconnect ( bt ) ; furi_hal_bt_reinit ( ) ; printf ( <TEXT> , pattern , channel , datarate ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "d537b37f0c8806e8a71dddf69bb1101f6013e589b22a6415f12003e8c6f48ea8",
+    "path": "applications/services/bt/bt_cli.c",
+    "source": "\"Press CTRL+C to stop\\r\\n\"",
+    "translation": "\"Stiskni CTRL+C pro zastaveni\\r\\n\"",
+    "context": "( ) ; printf ( , pattern , channel , datarate ) ; printf ( <TEXT> ) ; furi_hal_bt_start_packet_tx ( channel , pattern ,",
+    "origin": "existing"
+  },
+  {
+    "id": "9bc8a9409a0f5f3247ef3914ec1a3db9dada35f7ce79dfea0ff5845721812fb0",
+    "path": "applications/services/bt/bt_cli.c",
+    "source": "\"Transmitted %lu packets\"",
+    "translation": "\"Odeslano paketu: %lu\"",
+    "context": "pipe ) ) { furi_delay_ms ( 250 ) ; } furi_hal_bt_stop_packet_test ( ) ; printf ( <TEXT> , furi_hal_bt_get_transmitted_packets ( ) ) ; bt_profile_restore_default (",
+    "origin": "existing"
+  },
+  {
+    "id": "692c395da80320c613aa1f831fad680f2a92ed03164c0c98f83273bad777a9bc",
+    "path": "applications/services/bt/bt_cli.c",
+    "source": "\"Receiving packets at %d channel at %d M datarate\\r\\n\"",
+    "translation": "\"Prijem paketu na kanalu %d, rychlost %d M\\r\\n\"",
+    "context": "furi_record_open ( RECORD_BT ) ; bt_disconnect ( bt ) ; furi_hal_bt_reinit ( ) ; printf ( <TEXT> , channel , datarate ) ; printf (",
+    "origin": "existing"
+  },
+  {
+    "id": "8c05d301c263d46e5a2f3b096ad558513c03f185f027044cb2dc930f1d831250",
+    "path": "applications/services/bt/bt_cli.c",
+    "source": "\"Press CTRL+C to stop\\r\\n\"",
+    "translation": "\"Stiskni CTRL+C pro zastaveni\\r\\n\"",
+    "context": "; furi_hal_bt_reinit ( ) ; printf ( , channel , datarate ) ; printf ( <TEXT> ) ; furi_hal_bt_start_packet_rx ( channel , datarate )",
+    "origin": "existing"
+  },
+  {
+    "id": "e411b4f9c9f4faecb1093305c31c9a20451a7cdfdc27da1713bedcb6e7481d2d",
+    "path": "applications/services/bt/bt_cli.c",
+    "source": "\"Received %hu packets\"",
+    "translation": "\"Prijato paketu: %hu\"",
+    "context": "; fflush ( stdout ) ; } uint16_t packets_received = furi_hal_bt_stop_packet_test ( ) ; printf ( <TEXT> , packets_received ) ; bt_profile_restore_default ( bt )",
+    "origin": "existing"
+  },
+  {
+    "id": "26e132c9fe1111df131aee761209e270abc55ed02223be893d9a9e5a0c342569",
+    "path": "applications/services/bt/bt_cli.c",
+    "source": "\"Usage:\\r\\n\"",
+    "translation": "\"Pouziti:\\r\\n\"",
+    "context": "} while ( false ) ; } static void bt_cli_print_usage ( void ) { printf ( <TEXT> ) ; printf ( ) ; printf",
+    "origin": "existing"
+  },
+  {
+    "id": "1144804d17f5faae620f9f20bc34786209b36e74dd02b3559fa1ca28f358fbc0",
+    "path": "applications/services/bt/bt_cli.c",
+    "source": "\"Cmd list:\\r\\n\"",
+    "translation": "\"Seznam prikazu:\\r\\n\"",
+    "context": "( void ) { printf ( ) ; printf ( ) ; printf ( <TEXT> ) ; printf ( ) ; if",
+    "origin": "existing"
+  },
+  {
+    "id": "5d60e7287ec9b1b202acac076e7d968fa84daea8fea9fcecee224739e7d95d17",
+    "path": "applications/services/bt/bt_cli.c",
+    "source": "\"\\thci_info\\t - HCI info\\r\\n\"",
+    "translation": "\"\\thci_info\\t - informace HCI\\r\\n\"",
+    "context": "( ) ; printf ( ) ; printf ( ) ; printf ( <TEXT> ) ; if ( furi_hal_rtc_is_flag_set ( FuriHalRtcFlagDebug )",
+    "origin": "existing"
+  },
+  {
+    "id": "0dce58909136c67996f3d8a4c63c53f28a91e4f1ef5b651ac911e0ad0f3aa0d9",
+    "path": "applications/services/bt/bt_cli.c",
+    "source": "\"\\ttx_carrier <channel:0-39> <power:0-6>\\t - start tx carrier test\\r\\n\"",
+    "translation": "\"\\ttx_carrier <kanal:0-39> <vykon:0-6>\\t - spustit test vysilani nosne\\r\\n\"",
+    "context": "; if ( furi_hal_rtc_is_flag_set ( FuriHalRtcFlagDebug ) & & furi_hal_bt_is_testing_supported ( ) ) { printf ( <TEXT> ) ; printf ( ) ; printf",
+    "origin": "existing"
+  },
+  {
+    "id": "a172f730c1b18479b00ab2e744b256d7cd1a5abe951e57672540253fcf80d8f4",
+    "path": "applications/services/bt/bt_cli.c",
+    "source": "\"\\trx_carrier <channel:0-39>\\t - start rx carrier test\\r\\n\"",
+    "translation": "\"\\trx_carrier <kanal:0-39>\\t - spustit test prijmu nosne\\r\\n\"",
+    "context": "FuriHalRtcFlagDebug ) & & furi_hal_bt_is_testing_supported ( ) ) { printf ( ) ; printf ( <TEXT> ) ; printf ( ) ; printf",
+    "origin": "existing"
+  },
+  {
+    "id": "d39fedbd0e4f16a93afa65ea7a09afade8a044251618206c06fb814fc4cc77d6",
+    "path": "applications/services/bt/bt_cli.c",
+    "source": "\"\\ttx_packet <channel:0-39> <pattern:0-5> <datarate:1-2>\\t - start tx packet test\\r\\n\"",
+    "translation": "\"\\ttx_packet <kanal:0-39> <vzor:0-5> <rychlost:1-2>\\t - spustit test vysilani paketu\\r\\n\"",
+    "context": "( ) ) { printf ( ) ; printf ( ) ; printf ( <TEXT> ) ; printf ( ) ; }",
+    "origin": "existing"
+  },
+  {
+    "id": "e9de16172f806edf6fa53a6f2a48461cbe47ecd622ce61f4185e560b2e7e1d89",
+    "path": "applications/services/bt/bt_cli.c",
+    "source": "\"\\trx_packet <channel:0-39> <datarate:1-2>\\t - start rx packer test\\r\\n\"",
+    "translation": "\"\\trx_packet <kanal:0-39> <rychlost:1-2>\\t - spustit test prijmu paketu\\r\\n\"",
+    "context": "( ) ; printf ( ) ; printf ( ) ; printf ( <TEXT> ) ; } } static void bt_cli (",
+    "origin": "existing"
+  },
+  {
+    "id": "5c63de3a83a5924480c15d9dd59ca8e5efec926ff183685936528a3393b60b2e",
+    "path": "applications/services/bt/bt_service/bt.c",
+    "source": "\"Cancel\"",
+    "translation": "\"Zrusit\"",
+    "context": "64 , 4 , AlignCenter , AlignTop ) ; dialog_message_set_buttons ( bt - > dialog_message , <TEXT> , , NULL ) ; DialogMessageButton button",
+    "origin": "existing"
+  },
+  {
+    "id": "a2cedd854a2495c77575bc77977a4ac26193547494a46ab24253a5ffdeb4873e",
+    "path": "applications/services/bt/bt_service/bt.c",
+    "source": "\"Unsupported radio stack\"",
+    "translation": "\"Nepodporovany radiovy stack\"",
+    "context": "* bt ) { if ( ! furi_hal_bt_is_gatt_gap_supported ( ) ) { bt_show_warning ( bt , <TEXT> ) ; bt - > status = BtStatusUnavailable",
+    "origin": "existing"
+  },
+  {
+    "id": "b64fac1d6bfcb84975c2930a5d88c244b613fe8fb37159b04c9af17e8c8eb126",
+    "path": "applications/services/cli/cli_command_gpio.c",
+    "source": "\"Usage:\\r\\n\"",
+    "translation": "\"Pouziti:\\r\\n\"",
+    "context": "toolbox / cli / cli_command . h > void cli_command_gpio_print_usage ( void ) { printf ( <TEXT> ) ; printf ( ) ; printf",
+    "origin": "existing"
+  },
+  {
+    "id": "e90e497ed155c3a79221ccdb5955b69bf065a3ed0b8f24eb677fbed6d649a147",
+    "path": "applications/services/cli/cli_command_gpio.c",
+    "source": "\"Cmd list:\\r\\n\"",
+    "translation": "\"Seznam prikazu:\\r\\n\"",
+    "context": "( void ) { printf ( ) ; printf ( ) ; printf ( <TEXT> ) ; printf ( ) ; printf",
+    "origin": "existing"
+  },
+  {
+    "id": "a60c599a6c5cc880a0ff28ea64a9fc5c6602fd133a06ba9a0b199eb1ea5565ec",
+    "path": "applications/services/cli/cli_command_gpio.c",
+    "source": "\"\\tmode <pin_name> <0|1>\\t - Set gpio mode: 0 - input, 1 - output\\r\\n\"",
+    "translation": "\"\\tmode <pin_name> <0|1>\\t - Nastavi rezim GPIO: 0 - vstup, 1 - vystup\\r\\n\"",
+    "context": "( ) ; printf ( ) ; printf ( ) ; printf ( <TEXT> ) ; printf ( ) ; printf",
+    "origin": "existing"
+  },
+  {
+    "id": "ab7b809d6a4d0e08a1db7f0f4c78aa63f37480346dcb48643449e9f5d984b7c6",
+    "path": "applications/services/cli/cli_command_gpio.c",
+    "source": "\"\\tset <pin_name> <0|1>\\t - Set gpio value\\r\\n\"",
+    "translation": "\"\\tset <pin_name> <0|1>\\t - Nastavi hodnotu GPIO\\r\\n\"",
+    "context": "( ) ; printf ( ) ; printf ( ) ; printf ( <TEXT> ) ; printf ( ) ; }",
+    "origin": "existing"
+  },
+  {
+    "id": "4c80129d77298621a2a60f0f112c948103e98954b9488e9b071efaa8e0d7f628",
+    "path": "applications/services/cli/cli_command_gpio.c",
+    "source": "\"\\tread <pin_name>\\t - Read gpio value\\r\\n\"",
+    "translation": "\"\\tread <pin_name>\\t - Cte hodnotu GPIO\\r\\n\"",
+    "context": "( ) ; printf ( ) ; printf ( ) ; printf ( <TEXT> ) ; } static bool pin_name_to_int ( FuriString",
+    "origin": "existing"
+  },
+  {
+    "id": "e2995a327a4397b6537ac885c6845fed70eb793cfa02be253771fd84d468cde1",
+    "path": "applications/services/cli/cli_command_gpio.c",
+    "source": "\"Wrong pin name. Available pins: \"",
+    "translation": "\"Spatny nazev pinu. Dostupne piny: \"",
+    "context": "} } } return false ; } static void gpio_print_pins ( void ) { printf ( <TEXT> ) ; bool is_debug_mode = furi_hal_rtc_is_flag_set ( FuriHalRtcFlagDebug",
+    "origin": "existing"
+  },
+  {
+    "id": "779e90cf36ac4525c7d5b15fb5e6ddae20ee75a8e42125224058a7f08eb39e5e",
+    "path": "applications/services/cli/cli_command_gpio.c",
+    "source": "\"Value is invalid. Enter 1 for input or 0 for output\"",
+    "translation": "\"Neplatna hodnota. Zadej 1 pro vstup nebo 0 pro vystup\"",
+    "context": ") ; return ; } else if ( err = = GpioParseReturnValueError ) { printf ( <TEXT> ) ; return ; } if ( gpio_pins",
+    "origin": "existing"
+  },
+  {
+    "id": "6046c5f927a9c51ca462f536c2720e676516cde6e056b13f85c94b11708921aa",
+    "path": "applications/services/cli/cli_command_gpio.c",
+    "source": "\"Changing this pin mode may damage hardware. Are you sure you want to continue? (y/n)?\\r\\n\"",
+    "translation": "\"Zmena rezimu pinu muze poskodit hardware. Opravdu pokracovat? (y/n)?\\r\\n\"",
+    "context": "; return ; } if ( gpio_pins [ num ] . debug ) { printf ( <TEXT> ) ; char c = getchar ( )",
+    "origin": "existing"
+  },
+  {
+    "id": "10af792ee4cc8606a5a11608d9495da3268d0728d3a47a0567c31c1d2b239787",
+    "path": "applications/services/cli/cli_command_gpio.c",
+    "source": "\"Cancelled.\\r\\n\"",
+    "translation": "\"Zruseno.\\r\\n\"",
+    "context": "if ( c ! = 'y' & & c ! = 'Y' ) { printf ( <TEXT> ) ; return ; } } if (",
+    "origin": "existing"
+  },
+  {
+    "id": "95d0280860fe31223be8cc133468a87999baa88db65f3e05eaca451b39afd3e5",
+    "path": "applications/services/cli/cli_command_gpio.c",
+    "source": "\"Pin %s is now an output (low)\"",
+    "translation": "\"Pin %s je ted vystup (nizka uroven)\"",
+    "context": ") ; furi_hal_gpio_init_simple ( gpio_pins [ num ] . pin , GpioModeOutputPushPull ) ; printf ( <TEXT> , gpio_pins [ num ] . name )",
+    "origin": "existing"
+  },
+  {
+    "id": "7abc7a3f50a3b6433e74a2cddce2d6abefcd67a664f0d2ceb7064a29b3cb87ff",
+    "path": "applications/services/cli/cli_command_gpio.c",
+    "source": "\"Pin %s is now an input\"",
+    "translation": "\"Pin %s je ted vstup\"",
+    "context": "else { furi_hal_gpio_init_simple ( gpio_pins [ num ] . pin , GpioModeInput ) ; printf ( <TEXT> , gpio_pins [ num ] . name )",
+    "origin": "existing"
+  },
+  {
+    "id": "cc244649fa6d50c793413808a676b83c10bdc8c804ae52cb3e69a17d1e9e297f",
+    "path": "applications/services/cli/cli_command_gpio.c",
+    "source": "\"Err: pin %s is not set as an input.\"",
+    "translation": "\"Chyba: pin %s neni nastaven jako vstup.\"",
+    "context": "port , gpio_pins [ num ] . pin - > pin ) ) { printf ( <TEXT> , gpio_pins [ num ] . name )",
+    "origin": "existing"
+  },
+  {
+    "id": "f17238868702711e17386b8a9f36bc6a34dcedf462be9edefcf495e394d9be8b",
+    "path": "applications/services/cli/cli_command_gpio.c",
+    "source": "\"Value is invalid. Enter 1 for high or 0 for low\"",
+    "translation": "\"Neplatna hodnota. Zadej 1 pro vysokou nebo 0 pro nizkou uroven\"",
+    "context": ") ; return ; } else if ( err = = GpioParseReturnValueError ) { printf ( <TEXT> ) ; return ; } if ( LL_GPIO_MODE_OUTPUT",
+    "origin": "existing"
+  }
+]

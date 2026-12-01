@@ -7,6 +7,7 @@ from pipeline import extract, propose, apply
 from coverage import classify, summarize
 from model import TOKEN, glossary_lookup
 from translation_memory import Memory
+from shared_memory import FirmwareMemory
 ROOT = Path(__file__).resolve().parents[1]
 
 # Only direct literal arguments in known UI APIs. Other literals are not
@@ -30,6 +31,12 @@ def main():
             value = glossary_lookup(row["source"],row.get("max_chars",max(len(row["source"]),16)))
             if value is not None:
                 row.update(candidate=value, second_candidate=value, review="agreement", origin="glossary")
+    firmware = FirmwareMemory(ROOT)
+    for row in rows:
+        if row["decision"] == "ui" and "candidate" not in row:
+            value=firmware.lookup(row)
+            if value is not None:
+                row.update(candidate=value,second_candidate=value,review="agreement",origin="firmware_memory")
     memory = Memory(a.report.with_name("translation-memory.json"), ROOT)
     for row in rows:
         if row["decision"] == "ui" and "candidate" not in row:

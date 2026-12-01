@@ -8,9 +8,13 @@ class Memory:
         self.path=path
         self.policy=digest(b"".join((root/p).read_bytes() for p in ("dictionary/cs.json","config/translation.json","models/Modelfile","translator/model.py","translator/coverage.py","translator/dataflow.py","translator/syntax_analysis.py","translator/requirements.txt")))
         self.rows={}
+        shared=root/"memory/apps.json"
+        if shared.is_file():
+            data=json.loads(shared.read_text())
+            if data.get("policy")==self.policy:self.rows.update(data.get("entries",{}))
         if path.is_file():
             data=json.loads(path.read_text())
-            if data.get("policy")==self.policy:self.rows=data.get("entries",{})
+            if data.get("policy")==self.policy:self.rows.update(data.get("entries",{}))
     def key(self,row):
         return digest(json.dumps([row["source"],row["context"],row.get("reason"),row.get("max_chars")],ensure_ascii=False).encode())
     def restore(self,row):
@@ -18,7 +22,7 @@ class Memory:
         if isinstance(v,str) and v.isascii() and TOKEN.findall(v)==TOKEN.findall(row["source"]):
             row.update(candidate=v,second_candidate=v,review="agreement",origin="memory")
     def record(self,row):
-        if row.get("approved") and row.get("origin")!="glossary":
+        if row.get("approved") and row.get("origin") not in {"glossary","firmware_memory"}:
             self.rows[self.key(row)]=row["candidate"]
     def save(self):
         temp=self.path.with_suffix(".tmp")

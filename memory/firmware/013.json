@@ -1,0 +1,1602 @@
+[
+  {
+    "id": "f47492ae0a6b129a8bf2342014167d46c292831fe1df30ddcf46cb82ee133fbc",
+    "path": "applications/system/hid_app/scenes/hid_scene_unpair.c",
+    "source": "\"Back\"",
+    "translation": "\"Zpet\"",
+    "context": "64 , 22 , AlignCenter , AlignTop ) ; dialog_ex_set_left_button_text ( app - > dialog , <TEXT> ) ; dialog_ex_set_right_button_text ( app - > dialog",
+    "origin": "existing"
+  },
+  {
+    "id": "8b83dd3460443a8890f3f217feb060229714316fdd8906a6982fc5f1d1acbcd8",
+    "path": "applications/system/hid_app/scenes/hid_scene_unpair.c",
+    "source": "\"Unpair\"",
+    "translation": "\"Zrusit sparovani\"",
+    "context": "( app - > dialog , ) ; dialog_ex_set_right_button_text ( app - > dialog , <TEXT> ) ; popup_set_icon ( app - > popup",
+    "origin": "existing"
+  },
+  {
+    "id": "e01a90d2dad274a4f18b3cc4af3bdc3a84126aef1dd50a1b61d862bff900f485",
+    "path": "applications/system/hid_app/scenes/hid_scene_unpair.c",
+    "source": "\"Done\"",
+    "translation": "\"Hotovo\"",
+    "context": ", 48 , 6 , & I_DolphinDone_80x58 ) ; popup_set_header ( app - > popup , <TEXT> , 14 , 15 , AlignLeft , AlignTop",
+    "origin": "existing"
+  },
+  {
+    "id": "48db0c9d69dfa804130626f80cf10f6e931daf2915fb1e71e94e8407b66c36cf",
+    "path": "applications/system/hid_app/views/hid_keyboard.c",
+    "source": "\"Keyboard\"",
+    "translation": "\"Klavesnice\"",
+    "context": ", FontPrimary ) ; elements_multiline_text_aligned ( canvas , 17 , 3 , AlignLeft , AlignTop , <TEXT> ) ; canvas_draw_icon ( canvas , 68 ,",
+    "origin": "existing"
+  },
+  {
+    "id": "cc39b585a2005747ac9c301a89fe8a869a7fb0d0e9591512014916237d482385",
+    "path": "applications/system/hid_app/views/hid_keyboard.c",
+    "source": "\"Hold to exit\"",
+    "translation": "\"Podrz pro ukonceni\"",
+    "context": ", FontSecondary ) ; elements_multiline_text_aligned ( canvas , 127 , 4 , AlignRight , AlignTop , <TEXT> ) ; elements_multiline_text_aligned ( canvas , 4 ,",
+    "origin": "existing"
+  },
+  {
+    "id": "a6f630228b74b8767be819e986100e16534645886e7b7000876fe169858508ab",
+    "path": "applications/system/hid_app/views/hid_keyboard.c",
+    "source": "\"Waiting for Connection...\"",
+    "translation": "\"Cekam na pripojeni...\"",
+    "context": ", ) ; elements_multiline_text_aligned ( canvas , 4 , 60 , AlignLeft , AlignBottom , <TEXT> ) ; return ; } # endif canvas_set_font",
+    "origin": "existing"
+  },
+  {
+    "id": "100a60d943997cb182aae63e2de6c884c9f894d33da300b80fd7a21998918a6e",
+    "path": "applications/system/hid_app/views/hid_keynote.c",
+    "source": "\"Hold to exit\"",
+    "translation": "\"Podrz pro ukonceni\"",
+    "context": ", FontSecondary ) ; elements_multiline_text_aligned ( canvas , 127 , 3 , AlignRight , AlignTop , <TEXT> ) ; canvas_draw_icon ( canvas , 21 ,",
+    "origin": "existing"
+  },
+  {
+    "id": "424aa2825188fb88d8c83fa81602d6b5c4ee605ca23ec6975739ba3db358d2ab",
+    "path": "applications/system/hid_app/views/hid_keynote.c",
+    "source": "\"Space\"",
+    "translation": "\"Mezernik\"",
+    "context": "& I_Ok_btn_9x9 ) ; elements_multiline_text_aligned ( canvas , 91 , 36 , AlignLeft , AlignBottom , <TEXT> ) ; canvas_set_color ( canvas , ColorBlack )",
+    "origin": "existing"
+  },
+  {
+    "id": "11344d202c70200c9c802d8a32f207ed6bdd417a7da71f2fced5d4334a3293b7",
+    "path": "applications/system/hid_app/views/hid_keynote.c",
+    "source": "\"Back\"",
+    "translation": "\"Zpet\"",
+    "context": "& I_Pin_back_arrow_10x8 ) ; elements_multiline_text_aligned ( canvas , 91 , 57 , AlignLeft , AlignBottom , <TEXT> ) ; } static void hid_keynote_draw_vertical_callback ( Canvas",
+    "origin": "existing"
+  },
+  {
+    "id": "a9f8fa1616fbd0418ce7f53e19bc2ab45032d4ce5458e7707c7679544356c408",
+    "path": "applications/system/hid_app/views/hid_keynote.c",
+    "source": "\"Hold to exit\"",
+    "translation": "\"Podrz pro ukonceni\"",
+    "context": ", FontSecondary ) ; elements_multiline_text_aligned ( canvas , 15 , 19 , AlignLeft , AlignTop , <TEXT> ) ; const uint8_t x_2 = 23 ;",
+    "origin": "existing"
+  },
+  {
+    "id": "e4b135d9d758362d0eb1acf4b5f6e0255879ba0f2236f99313776155b12cf944",
+    "path": "applications/system/hid_app/views/hid_keynote.c",
+    "source": "\"Space\"",
+    "translation": "\"Mezernik\"",
+    "context": "& I_Ok_btn_9x9 ) ; elements_multiline_text_aligned ( canvas , 26 , 98 , AlignLeft , AlignBottom , <TEXT> ) ; canvas_set_color ( canvas , ColorBlack )",
+    "origin": "existing"
+  },
+  {
+    "id": "4c2f6f53e22dce9ea082111e8eafd4555cbe6faf50d00018da042faa408d5076",
+    "path": "applications/system/hid_app/views/hid_keynote.c",
+    "source": "\"Back\"",
+    "translation": "\"Zpet\"",
+    "context": "& I_Pin_back_arrow_10x8 ) ; elements_multiline_text_aligned ( canvas , 26 , 119 , AlignLeft , AlignBottom , <TEXT> ) ; } static void hid_keynote_process ( HidKeynote",
+    "origin": "existing"
+  },
+  {
+    "id": "a96b4bb4bead65cd33cb340dbd186023de0b07237a9cbc5a9fa87538d397e04d",
+    "path": "applications/system/hid_app/views/hid_media.c",
+    "source": "\"Media\"",
+    "translation": "\"Multimedia\"",
+    "context": ", FontPrimary ) ; elements_multiline_text_aligned ( canvas , 17 , 3 , AlignLeft , AlignTop , <TEXT> ) ; canvas_set_font ( canvas , FontSecondary )",
+    "origin": "existing"
+  },
+  {
+    "id": "51149a1dd068c428043a7008f128b78fe30dd31f4b03abc466e17b3b1bcff187",
+    "path": "applications/system/hid_app/views/hid_media.c",
+    "source": "\"Hold to exit\"",
+    "translation": "\"Podrz pro ukonceni\"",
+    "context": ", FontSecondary ) ; elements_multiline_text_aligned ( canvas , 13 , 62 , AlignLeft , AlignBottom , <TEXT> ) ; } static void hid_media_process_press ( HidMedia",
+    "origin": "existing"
+  },
+  {
+    "id": "bdbea9f4f68e8ca3bbdfbda1220882f6161f819b20cabc12060ec2335b5c7ce9",
+    "path": "applications/system/hid_app/views/hid_mouse.c",
+    "source": "\"Mouse\"",
+    "translation": "\"Mys\"",
+    "context": ", FontPrimary ) ; elements_multiline_text_aligned ( canvas , 17 , 3 , AlignLeft , AlignTop , <TEXT> ) ; canvas_set_font ( canvas , FontSecondary )",
+    "origin": "existing"
+  },
+  {
+    "id": "8af6bcbdb758c9c662983fa0e1b119e0ee7ee7d41466cc1faf5fda7ed78a523b",
+    "path": "applications/system/hid_app/views/hid_mouse.c",
+    "source": "\"Selecting...\"",
+    "translation": "\"Vybiram...\"",
+    "context": "= true ) { elements_multiline_text_aligned ( canvas , 0 , 62 , AlignLeft , AlignBottom , <TEXT> ) ; } else { canvas_draw_icon ( canvas",
+    "origin": "existing"
+  },
+  {
+    "id": "4f509c6bd30fb832ea62f65db92950038bb4a5c7b9e497b7abc87eef7f3c18e7",
+    "path": "applications/system/hid_app/views/hid_mouse.c",
+    "source": "\"Hold to exit\"",
+    "translation": "\"Podrz pro ukonceni\"",
+    "context": ", FontSecondary ) ; elements_multiline_text_aligned ( canvas , 13 , 62 , AlignLeft , AlignBottom , <TEXT> ) ; } canvas_draw_icon ( canvas , 58",
+    "origin": "existing"
+  },
+  {
+    "id": "b94eb125d15365f7620ad9a407f4f8bb573b6fbca2b4f94df7a5ece16099dd76",
+    "path": "applications/system/hid_app/views/hid_mouse_clicker.c",
+    "source": "\"Mouse Clicker\"",
+    "translation": "\"Klikac mysi\"",
+    "context": ", FontPrimary ) ; elements_multiline_text_aligned ( canvas , 17 , 3 , AlignLeft , AlignTop , <TEXT> ) ; canvas_set_font ( canvas , FontSecondary )",
+    "origin": "existing"
+  },
+  {
+    "id": "5544b8a249efcb9d19c961cd45890b8566623e45a3c90633e582df1bb68cc8e2",
+    "path": "applications/system/hid_app/views/hid_mouse_clicker.c",
+    "source": "\"Left\"",
+    "translation": "\"Leve\"",
+    "context": "* btn_label ; switch ( model - > btn ) { case HID_MOUSE_BTN_LEFT : btn_label = <TEXT> ; break ; case HID_MOUSE_BTN_WHEEL : btn_label =",
+    "origin": "existing"
+  },
+  {
+    "id": "e242a238980ac4eef77ead6eaf18c5640116b12c35c9624f8c2d4664a5026a90",
+    "path": "applications/system/hid_app/views/hid_mouse_clicker.c",
+    "source": "\"Middle\"",
+    "translation": "\"Prostredni\"",
+    "context": ") { case HID_MOUSE_BTN_LEFT : btn_label = ; break ; case HID_MOUSE_BTN_WHEEL : btn_label = <TEXT> ; break ; case HID_MOUSE_BTN_RIGHT : btn_label =",
+    "origin": "existing"
+  },
+  {
+    "id": "3768bdbbc2ab42c432bf3770041a97df0f1967ebff9ef06ac185f72b1469533e",
+    "path": "applications/system/hid_app/views/hid_mouse_clicker.c",
+    "source": "\"Right\"",
+    "translation": "\"Prave\"",
+    "context": "break ; case HID_MOUSE_BTN_WHEEL : btn_label = ; break ; case HID_MOUSE_BTN_RIGHT : btn_label = <TEXT> ; break ; default : furi_crash ( )",
+    "origin": "existing"
+  },
+  {
+    "id": "f8487a4becc6f627b7509e154d014245815831b8625ac387d14f31a0c391466f",
+    "path": "applications/system/hid_app/views/hid_mouse_clicker.c",
+    "source": "\"Stop\"",
+    "translation": "\"Zastavit\"",
+    "context": "> running ) { elements_multiline_text_aligned ( canvas , 86 , 37 , AlignLeft , AlignBottom , <TEXT> ) ; } else { elements_multiline_text_aligned ( canvas",
+    "origin": "existing"
+  },
+  {
+    "id": "6f5986954c1fe0db54bf8f50501bddb2eb18be08a80ec9710b2787c5b0cd9e29",
+    "path": "applications/system/hid_app/views/hid_mouse_clicker.c",
+    "source": "\"Start\"",
+    "translation": "\"Spustit\"",
+    "context": "; } else { elements_multiline_text_aligned ( canvas , 86 , 37 , AlignLeft , AlignBottom , <TEXT> ) ; } canvas_set_color ( canvas , ColorBlack",
+    "origin": "existing"
+  },
+  {
+    "id": "b0afaba9465d39bfedaad5fee088cd6f3b23f192583811083c04daa5765595cf",
+    "path": "applications/system/hid_app/views/hid_mouse_clicker.c",
+    "source": "\"max clicks/s\"",
+    "translation": "\"max. kliku/s\"",
+    "context": "> rate ) ; } else { snprintf ( label , sizeof ( label ) , <TEXT> ) ; } elements_multiline_text_aligned ( canvas , 28",
+    "origin": "existing"
+  },
+  {
+    "id": "6a679e8b80576360c74e19851da0759c6f8f7173e658cdd403ec069b2ef2c54e",
+    "path": "applications/system/hid_app/views/hid_mouse_clicker.c",
+    "source": "\"Exit\"",
+    "translation": "\"Konec\"",
+    "context": "& I_Pin_back_arrow_10x8 ) ; elements_multiline_text_aligned ( canvas , 13 , 62 , AlignLeft , AlignBottom , <TEXT> ) ; } static void hid_mouse_clicker_timer_callback ( void",
+    "origin": "existing"
+  },
+  {
+    "id": "f1d06a108b9567fc84c3305be924920fcc6badbca736782b8b687ea3023c7c4c",
+    "path": "applications/system/hid_app/views/hid_mouse_jiggler.c",
+    "source": "\"Mouse Jiggler\"",
+    "translation": "\"Pohyb mysi\"",
+    "context": ", FontPrimary ) ; elements_multiline_text_aligned ( canvas , 27 , 2 , AlignLeft , AlignTop , <TEXT> ) ; elements_multiline_text ( canvas , AlignLeft ,",
+    "origin": "existing"
+  },
+  {
+    "id": "5e9c2ba6d68cdb25c3c00469f70128c33b331b350e950801a626ca7b3bf8328f",
+    "path": "applications/system/hid_app/views/hid_mouse_jiggler.c",
+    "source": "\"Waiting for\\nConnection...\"",
+    "translation": "\"Cekam na\\npripojeni...\"",
+    "context": "& ! model - > connected ) { elements_multiline_text ( canvas , AlignLeft , 40 , <TEXT> ) ; } else { elements_multiline_text ( canvas",
+    "origin": "existing"
+  },
+  {
+    "id": "92b7932064f1463221d098330fe125b4779876159ce4dfd9ae2b66fe24472981",
+    "path": "applications/system/hid_app/views/hid_mouse_jiggler.c",
+    "source": "\"Press Start\\nto jiggle\"",
+    "translation": "\"Stiskni Spustit\\npro pohyb mysi\"",
+    "context": "40 , ) ; } else { elements_multiline_text ( canvas , AlignLeft , 40 , <TEXT> ) ; } # else elements_multiline_text ( canvas",
+    "origin": "existing"
+  },
+  {
+    "id": "be188f27441cec358b4d02bcf8b2b6635365d79267a4d5cc5e67269c5148df69",
+    "path": "applications/system/hid_app/views/hid_mouse_jiggler.c",
+    "source": "\"Press Start\\nto jiggle\"",
+    "translation": "\"Stiskni Spustit\\npro pohyb mysi\"",
+    "context": "40 , ) ; } # else elements_multiline_text ( canvas , AlignLeft , 40 , <TEXT> ) ; # endif canvas_set_font ( canvas ,",
+    "origin": "existing"
+  },
+  {
+    "id": "801b7eb301ca898b9a20206b67a29726bfd6ff409981477964964a7943f5c70b",
+    "path": "applications/system/hid_app/views/hid_mouse_jiggler.c",
+    "source": "\"Stop\"",
+    "translation": "\"Zastavit\"",
+    "context": "> running ) { elements_multiline_text_aligned ( canvas , 91 , 41 , AlignLeft , AlignBottom , <TEXT> ) ; } else { elements_multiline_text_aligned ( canvas",
+    "origin": "existing"
+  },
+  {
+    "id": "17826e9f4a97dd4d1208dc28bee8e8074e792faae62f427bcd4701210926ed3c",
+    "path": "applications/system/hid_app/views/hid_mouse_jiggler.c",
+    "source": "\"Start\"",
+    "translation": "\"Spustit\"",
+    "context": "; } else { elements_multiline_text_aligned ( canvas , 91 , 41 , AlignLeft , AlignBottom , <TEXT> ) ; } canvas_set_color ( canvas , ColorBlack",
+    "origin": "existing"
+  },
+  {
+    "id": "e507b6d11bcc7ca77973295b06a71bd379efb2b1283ccb13af12df6954da8074",
+    "path": "applications/system/hid_app/views/hid_mouse_jiggler.c",
+    "source": "\"Quit\"",
+    "translation": "\"Konec\"",
+    "context": "& I_Pin_back_arrow_10x8 ) ; elements_multiline_text_aligned ( canvas , 91 , 62 , AlignLeft , AlignBottom , <TEXT> ) ; } static void hid_mouse_jiggler_timer_callback ( void",
+    "origin": "existing"
+  },
+  {
+    "id": "2ecdc246ce4f8c3849e7cedef2724f01814136f656dd8a077e54cdda4bfabfbf",
+    "path": "applications/system/hid_app/views/hid_mouse_jiggler_stealth.c",
+    "source": "\"Mouse Jiggler Stealth\"",
+    "translation": "\"Skryty pohyb mysi\"",
+    "context": "; # ifdef HID_TRANSPORT_BLE elements_multiline_text_aligned ( canvas , 17 , 4 , AlignLeft , AlignTop , <TEXT> ) ; # else elements_multiline_text_aligned ( canvas ,",
+    "origin": "existing"
+  },
+  {
+    "id": "faeb4a21118d85787fc2bb9574c7a71bd0a0a75e6587853bb22438442f4bb766",
+    "path": "applications/system/hid_app/views/hid_mouse_jiggler_stealth.c",
+    "source": "\"Mouse Jiggler Stealth\"",
+    "translation": "\"Skryty pohyb mysi\"",
+    "context": ") ; # else elements_multiline_text_aligned ( canvas , 10 , 2 , AlignLeft , AlignTop , <TEXT> ) ; # endif canvas_set_font ( canvas ,",
+    "origin": "existing"
+  },
+  {
+    "id": "3081115d93fa3823fb1ba40198d3bb3644a58eefc202ef9fc8c9f49816c3343d",
+    "path": "applications/system/hid_app/views/hid_mouse_jiggler_stealth.c",
+    "source": "\"Min:%dm\"",
+    "translation": "\"Min:%d m\"",
+    "context": "; # endif canvas_set_font ( canvas , FontSecondary ) ; FuriString * min_interval_str = furi_string_alloc_printf ( <TEXT> , model - > min_interval ) ; elements_multiline_text_aligned",
+    "origin": "existing"
+  },
+  {
+    "id": "e0205ec78f6b8a6f56a953458ce1901130af14a93b87403475e57765759772ca",
+    "path": "applications/system/hid_app/views/hid_mouse_jiggler_stealth.c",
+    "source": "\"Max:%dm\"",
+    "translation": "\"Max:%d m\"",
+    "context": ", 57 , 18 , & I_ButtonDown_7x4 ) ; } FuriString * max_interval_str = furi_string_alloc_printf ( <TEXT> , model - > max_interval ) ; elements_multiline_text_aligned",
+    "origin": "existing"
+  },
+  {
+    "id": "0b351f4afbfa5a84e5045b880fddfbf8f327ae32769181635e48ca7a566555d6",
+    "path": "applications/system/hid_app/views/hid_mouse_jiggler_stealth.c",
+    "source": "\"Waiting for\\nConnection...\"",
+    "translation": "\"Cekam na\\npripojeni...\"",
+    "context": "& ! model - > connected ) { elements_multiline_text ( canvas , AlignLeft , 50 , <TEXT> ) ; } else { elements_multiline_text ( canvas",
+    "origin": "existing"
+  },
+  {
+    "id": "b611f043e5a91ab4d4ba136ee2baf1a1b7839ead34faaff7e37a0adc42d12f84",
+    "path": "applications/system/hid_app/views/hid_mouse_jiggler_stealth.c",
+    "source": "\"Press Start\\nto jiggle\"",
+    "translation": "\"Stiskni Spustit\\npro pohyb mysi\"",
+    "context": "50 , ) ; } else { elements_multiline_text ( canvas , AlignLeft , 50 , <TEXT> ) ; } # else elements_multiline_text ( canvas",
+    "origin": "existing"
+  },
+  {
+    "id": "098968860c1d24fd40eee5fbd746fcb5e279063475c16dea14513e8af5b567ab",
+    "path": "applications/system/hid_app/views/hid_mouse_jiggler_stealth.c",
+    "source": "\"Press Start\\nto jiggle\"",
+    "translation": "\"Stiskni Spustit\\npro pohyb mysi\"",
+    "context": "50 , ) ; } # else elements_multiline_text ( canvas , AlignLeft , 50 , <TEXT> ) ; # endif canvas_draw_icon ( canvas ,",
+    "origin": "existing"
+  },
+  {
+    "id": "31463cfd2d9a87c029c013c6694a0c43804a9243d92c7ad69bc102b949b2f333",
+    "path": "applications/system/hid_app/views/hid_mouse_jiggler_stealth.c",
+    "source": "\"Stop\"",
+    "translation": "\"Zastavit\"",
+    "context": "> running ) { elements_multiline_text_aligned ( canvas , 91 , 41 , AlignLeft , AlignBottom , <TEXT> ) ; } else { elements_multiline_text_aligned ( canvas",
+    "origin": "existing"
+  },
+  {
+    "id": "b5d2ca2151b14566fa0619c757318efba4cc98e74c3776f60cff3e5daa0a9416",
+    "path": "applications/system/hid_app/views/hid_mouse_jiggler_stealth.c",
+    "source": "\"Start\"",
+    "translation": "\"Spustit\"",
+    "context": "; } else { elements_multiline_text_aligned ( canvas , 91 , 41 , AlignLeft , AlignBottom , <TEXT> ) ; } canvas_set_color ( canvas , ColorBlack",
+    "origin": "existing"
+  },
+  {
+    "id": "2aaa6d19ffc6aee9a806513dd6ec8e800511dd6a558dd0da809be8d44dd279a5",
+    "path": "applications/system/hid_app/views/hid_mouse_jiggler_stealth.c",
+    "source": "\"Quit\"",
+    "translation": "\"Konec\"",
+    "context": "& I_Pin_back_arrow_10x8 ) ; elements_multiline_text_aligned ( canvas , 91 , 62 , AlignLeft , AlignBottom , <TEXT> ) ; } static void hid_mouse_jiggler_stealth_timer_callback ( void",
+    "origin": "existing"
+  },
+  {
+    "id": "dea8751a0f181f232f3929e98691894e579342d58e1979b4c5f76e69c3faed2f",
+    "path": "applications/system/hid_app/views/hid_movie.c",
+    "source": "\"Movie\"",
+    "translation": "\"Film\"",
+    "context": ", FontPrimary ) ; elements_multiline_text_aligned ( canvas , 17 , 3 , AlignLeft , AlignTop , <TEXT> ) ; canvas_set_font ( canvas , FontSecondary )",
+    "origin": "existing"
+  },
+  {
+    "id": "0153729e4ef9b17a8b44fff2017289a0de3cd9d9121b8a10ea7f1d20f9970963",
+    "path": "applications/system/hid_app/views/hid_movie.c",
+    "source": "\"Hold to exit\"",
+    "translation": "\"Podrz pro konec\"",
+    "context": ", FontSecondary ) ; elements_multiline_text_aligned ( canvas , 13 , 62 , AlignLeft , AlignBottom , <TEXT> ) ; } static void hid_movie_process_press ( HidMovie",
+    "origin": "existing"
+  },
+  {
+    "id": "219faf2e232b9a5435a80e4d1b9d4e56d26e6917c2225d6ac19caa8f39fed04c",
+    "path": "applications/system/hid_app/views/hid_music_macos.c",
+    "source": "\"Music\"",
+    "translation": "\"Hudba\"",
+    "context": ", FontPrimary ) ; elements_multiline_text_aligned ( canvas , 17 , 3 , AlignLeft , AlignTop , <TEXT> ) ; canvas_set_font ( canvas , FontSecondary )",
+    "origin": "existing"
+  },
+  {
+    "id": "07d03dd0c0d802cd6fee7afe6c8082722929c808c4e24434a4b96d867974a319",
+    "path": "applications/system/hid_app/views/hid_music_macos.c",
+    "source": "\"Hold to exit\"",
+    "translation": "\"Podrz pro konec\"",
+    "context": ", FontSecondary ) ; elements_multiline_text_aligned ( canvas , 13 , 62 , AlignLeft , AlignBottom , <TEXT> ) ; } static void hid_music_macos_process_press ( HidMusicMacos",
+    "origin": "existing"
+  },
+  {
+    "id": "212522b18a0079b868dcb58aaa83fab1a17acc612f6dd4ccf16fc92afd3f481e",
+    "path": "applications/system/hid_app/views/hid_numpad.c",
+    "source": "\"Waiting for\\nConnection...\"",
+    "translation": "\"Cekam na\\npripojeni...\"",
+    "context": "& I_Ble_disconnected_15x15 ) ; elements_multiline_text_aligned ( canvas , 7 , 60 , AlignLeft , AlignBottom , <TEXT> ) ; } elements_multiline_text_aligned ( canvas , 20",
+    "origin": "existing"
+  },
+  {
+    "id": "e6f04b6c0d5b17a64a938d53adcf289a2642fc0a2b904306a2c33387a253196f",
+    "path": "applications/system/hid_app/views/hid_numpad.c",
+    "source": "\"Numpad\"",
+    "translation": "\"Ciselnik\"",
+    "context": ") ; } elements_multiline_text_aligned ( canvas , 20 , 3 , AlignLeft , AlignTop , <TEXT> ) ; # else elements_multiline_text_aligned ( canvas ,",
+    "origin": "existing"
+  },
+  {
+    "id": "f1038ed8b7c6141899154931d2e3afc81d2e087de843e15c191eb342fdf9867d",
+    "path": "applications/system/hid_app/views/hid_numpad.c",
+    "source": "\"Numpad\"",
+    "translation": "\"Ciselnik\"",
+    "context": ") ; # else elements_multiline_text_aligned ( canvas , 12 , 3 , AlignLeft , AlignTop , <TEXT> ) ; # endif canvas_draw_icon ( canvas ,",
+    "origin": "existing"
+  },
+  {
+    "id": "8f73d88000ac0f8be1d2c2e2a88443434dd2735eb15f39c7f0fbdb8c04db1196",
+    "path": "applications/system/hid_app/views/hid_numpad.c",
+    "source": "\"Hold to exit\"",
+    "translation": "\"Podrz pro konec\"",
+    "context": ", FontSecondary ) ; elements_multiline_text_aligned ( canvas , 15 , 19 , AlignLeft , AlignTop , <TEXT> ) ; # ifdef HID_TRANSPORT_BLE if ( !",
+    "origin": "existing"
+  },
+  {
+    "id": "b8e4516c4ee9fbe64143a0e892eaaf5821e32b74bd5c9c1341c31a69a9dcb551",
+    "path": "applications/system/hid_app/views/hid_ptt.c",
+    "source": "\"This feature is off by default in your audio settings \"",
+    "translation": "\"Tato funkce je v nastaveni zvuku ve vychozim stavu vypnuta \"",
+    "context": "* app_specific_help = ; switch ( appIndex ) { case HidPushToTalkAppIndexGoogleMeet : app_specific_help = <TEXT> ; break ; case HidPushToTalkAppIndexGoogleMeetGlobal :",
+    "origin": "existing"
+  },
+  {
+    "id": "a24f1d5927bbf60276795f52001121c2732a9fd33d47c7095ebba019c1851143",
+    "path": "applications/system/hid_app/views/hid_ptt.c",
+    "source": "\"and may not work for Windows users who use their screen \"",
+    "translation": "\"a nemusi fungovat uzivatelum Windows, kteri pouzivaji \"",
+    "context": "app_specific_help = ; switch ( appIndex ) { case HidPushToTalkAppIndexGoogleMeet : app_specific_help = <TEXT> ; break ; case HidPushToTalkAppIndexGoogleMeetGlobal : app_specific_help",
+    "origin": "existing"
+  },
+  {
+    "id": "ad613fafd3b32cb80a83c94b13ce53bf1d6e82893bcc44ed20b63d7315d52989",
+    "path": "applications/system/hid_app/views/hid_ptt.c",
+    "source": "\"reader. In this situation, the spacebar performs a different action.\\n\\n\"",
+    "translation": "\"ctecku obrazovky. V takovem pripade mezernik provadi jinou akci.\\n\\n\"",
+    "context": "= ; switch ( appIndex ) { case HidPushToTalkAppIndexGoogleMeet : app_specific_help = <TEXT> ; break ; case HidPushToTalkAppIndexGoogleMeetGlobal : app_specific_help =",
+    "origin": "existing"
+  },
+  {
+    "id": "020353633db80d8e8270a9fe2027ddcab5086cc649439d79fbe0f2391917231a",
+    "path": "applications/system/hid_app/views/hid_ptt.c",
+    "source": "\"1. Install \\\"Google Meet - Global Shortcuts\\\" extension.\\n\"",
+    "translation": "\"1. Nainstaluj rozsireni \\\"Google Meet - Global Shortcuts\\\".\\n\"",
+    "context": ": app_specific_help = ; break ; case HidPushToTalkAppIndexGoogleMeetGlobal : app_specific_help = <TEXT> ; break ; case",
+    "origin": "existing"
+  },
+  {
+    "id": "8caf4317f29aa755de2e47d9bbcce2c0c3485b940177181c1187d48c1364be86",
+    "path": "applications/system/hid_app/views/hid_ptt.c",
+    "source": "\"2. Open chrome://extensions/shortcuts.\\n\"",
+    "translation": "\"2. Otevri chrome://extensions/shortcuts.\\n\"",
+    "context": "app_specific_help = ; break ; case HidPushToTalkAppIndexGoogleMeetGlobal : app_specific_help = <TEXT> ; break ; case HidPushToTalkAppIndexDiscord",
+    "origin": "existing"
+  },
+  {
+    "id": "19b2fed56ed7c94517ba312ca9d1e038ad8b175d38bd0a80783e4d7d994a897f",
+    "path": "applications/system/hid_app/views/hid_ptt.c",
+    "source": "\"3. Set 'Toggle microphone' to Cmd+Ctrl+7 and enable Global.\\n\"",
+    "translation": "\"3. Nastav 'Toggle microphone' na Cmd+Ctrl+7 a zapni Global.\\n\"",
+    "context": "= ; break ; case HidPushToTalkAppIndexGoogleMeetGlobal : app_specific_help = <TEXT> ; break ; case HidPushToTalkAppIndexDiscord :",
+    "origin": "existing"
+  },
+  {
+    "id": "cc882d309baddbcda68606ff4ce377ee6fd0b414d6d387e2906561fb34d470ec",
+    "path": "applications/system/hid_app/views/hid_ptt.c",
+    "source": "\"4. Set 'Toggle camera' to Cmd+Ctrl+8 and enable Global.\\n\"",
+    "translation": "\"4. Nastav 'Toggle camera' na Cmd+Ctrl+8 a zapni Global.\\n\"",
+    "context": "; break ; case HidPushToTalkAppIndexGoogleMeetGlobal : app_specific_help = <TEXT> ; break ; case HidPushToTalkAppIndexDiscord : app_specific_help",
+    "origin": "existing"
+  },
+  {
+    "id": "3e7d0c56ab7c2f69291feb15ef90521b373efe765ea0de25900118a71d3fddb7",
+    "path": "applications/system/hid_app/views/hid_ptt.c",
+    "source": "\"5. Set 'Raise hand' to Cmd+Ctrl+9 and enable Global.\\n\\n\"",
+    "translation": "\"5. Nastav 'Raise hand' na Cmd+Ctrl+9 a zapni Global.\\n\\n\"",
+    "context": "; break ; case HidPushToTalkAppIndexGoogleMeetGlobal : app_specific_help = <TEXT> ; break ; case HidPushToTalkAppIndexDiscord : app_specific_help =",
+    "origin": "existing"
+  },
+  {
+    "id": "f3f189bfb7dd3934e711859fbd421a5db50b7644684608debb8d57cd9be7c236",
+    "path": "applications/system/hid_app/views/hid_ptt.c",
+    "source": "\"1. Under App Settings, click Voice & Video. Under Input Mode, \"",
+    "translation": "\"1. V App Settings otevri Voice & Video. V Input Mode \"",
+    "context": "= ; break ; case HidPushToTalkAppIndexDiscord : app_specific_help = <TEXT> ; break ; case",
+    "origin": "existing"
+  },
+  {
+    "id": "b099df630e9e6a462cbf8fef1bbe889d2c03cc6cc656f0c63276a8e0dd7ae247",
+    "path": "applications/system/hid_app/views/hid_ptt.c",
+    "source": "\"check the box next to Push to Talk.\\n\"",
+    "translation": "\"zaskrtni polozku Push to Talk.\\n\"",
+    "context": "; break ; case HidPushToTalkAppIndexDiscord : app_specific_help = <TEXT> ; break ; case HidPushToTalkAppIndexTeamSpeak",
+    "origin": "existing"
+  },
+  {
+    "id": "469054da6170c09d888b38c269f95823cc0140b15c700ec9a74ef33b5c5f0474",
+    "path": "applications/system/hid_app/views/hid_ptt.c",
+    "source": "\"2. Scroll down to SHORTCUT, click Record Keybinder.\\n\"",
+    "translation": "\"2. Sjed na SHORTCUT a klikni na Record Keybinder.\\n\"",
+    "context": "; break ; case HidPushToTalkAppIndexDiscord : app_specific_help = <TEXT> ; break ; case HidPushToTalkAppIndexTeamSpeak :",
+    "origin": "existing"
+  },
+  {
+    "id": "2c62383e6a2a772563a092457669adc8d88c9753c3fb0107c5dc39449b436a85",
+    "path": "applications/system/hid_app/views/hid_ptt.c",
+    "source": "\"3. Press PTT in the app to bind it.\"",
+    "translation": "\"3. Stiskni PTT v aplikaci a prirad ho.\"",
+    "context": "; break ; case HidPushToTalkAppIndexDiscord : app_specific_help = <TEXT> ; break ; case HidPushToTalkAppIndexTeamSpeak : app_specific_help",
+    "origin": "existing"
+  },
+  {
+    "id": "e734c13f941200efda07fd4a618f50d6a31a230bb1e503a2015a46527c41965e",
+    "path": "applications/system/hid_app/views/hid_ptt.c",
+    "source": "\"4. Go to Keybinds and assign mute button.\\n\\n\"",
+    "translation": "\"4. Otevri Keybinds a prirad tlacitko ztlumeni.\\n\\n\"",
+    "context": "; break ; case HidPushToTalkAppIndexDiscord : app_specific_help = <TEXT> ; break ; case HidPushToTalkAppIndexTeamSpeak : app_specific_help =",
+    "origin": "existing"
+  },
+  {
+    "id": "124e8af6d9e0507c6abcc22717b24ed9ddb74736f2d381e301be430a69e56ffb",
+    "path": "applications/system/hid_app/views/hid_ptt.c",
+    "source": "\"To make keys working bind them in TeamSpeak settings.\\n\\n\"",
+    "translation": "\"Aby tlacitka fungovala, navaz je v nastaveni TeamSpeak.\\n\\n\"",
+    "context": "= ; break ; case HidPushToTalkAppIndexTeamSpeak : app_specific_help = <TEXT> ; break ; case HidPushToTalkAppIndexTeams : app_specific_help =",
+    "origin": "existing"
+  },
+  {
+    "id": "2a614bd98c844e0c88f5df02371828562e9984aa3bd47d13a258d5336b3dda18",
+    "path": "applications/system/hid_app/views/hid_ptt.c",
+    "source": "\"Go to Settings > Privacy. Make sure Keyboard shortcut to unmute is toggled on.\\n\\n\"",
+    "translation": "\"Otevri Settings > Privacy. Zapni moznost Keyboard shortcut to unmute.\\n\\n\"",
+    "context": "case HidPushToTalkAppIndexTeamSpeak : app_specific_help = ; break ; case HidPushToTalkAppIndexTeams : app_specific_help = <TEXT> ; break ; case HidPushToTalkAppIndexZoomGlobal : app_specific_help =",
+    "origin": "existing"
+  },
+  {
+    "id": "200a8cffcf20b7e5261faf509c4ecc364ab4767734c3e19f54ad0dfe21eac529",
+    "path": "applications/system/hid_app/views/hid_ptt.c",
+    "source": "\"1. Go to Settings > Keyboard Shortcuts.\\n\"",
+    "translation": "\"1. Otevri Settings > Keyboard Shortcuts.\\n\"",
+    "context": "case HidPushToTalkAppIndexTeams : app_specific_help = ; break ; case HidPushToTalkAppIndexZoomGlobal : app_specific_help = <TEXT> ; break ;",
+    "origin": "existing"
+  },
+  {
+    "id": "dd203cc5503b822a4f4cda49995505a1819b37a05c82d3c0a3a7651bab2d3ba4",
+    "path": "applications/system/hid_app/views/hid_ptt.c",
+    "source": "\"2. Find the 'Mute/Unmute' shortcut and click 'Edit'.\\n\"",
+    "translation": "\"2. Najdi zkratku 'Mute/Unmute' a klikni na 'Edit'.\\n\"",
+    "context": "HidPushToTalkAppIndexTeams : app_specific_help = ; break ; case HidPushToTalkAppIndexZoomGlobal : app_specific_help = <TEXT> ; break ; case",
+    "origin": "existing"
+  },
+  {
+    "id": "3dcfd7c07c16251577226c5c0deb134d24e772d785a52408fa340e12060fd5c7",
+    "path": "applications/system/hid_app/views/hid_ptt.c",
+    "source": "\"3. Press the Mute button in the app to bind it.\\n\"",
+    "translation": "\"3. Stiskni tlacitko Mute v aplikaci a prirad ho.\\n\"",
+    "context": ": app_specific_help = ; break ; case HidPushToTalkAppIndexZoomGlobal : app_specific_help = <TEXT> ; break ; case HidPushToTalkAppIndexZoom",
+    "origin": "existing"
+  },
+  {
+    "id": "4e8af955283fe4cd2a9392e95bae42012b2902b650cd6ac18c9715e2042a6f9d",
+    "path": "applications/system/hid_app/views/hid_ptt.c",
+    "source": "\"4. Check global checkbox.\\n\"",
+    "translation": "\"4. Zaskrtni volbu globalni zkratky.\\n\"",
+    "context": "app_specific_help = ; break ; case HidPushToTalkAppIndexZoomGlobal : app_specific_help = <TEXT> ; break ; case HidPushToTalkAppIndexZoom :",
+    "origin": "existing"
+  },
+  {
+    "id": "12518b70a76cde8a81b59e8b429ddab9e3a43ee7c46fe2eac3cb094536d88676",
+    "path": "applications/system/hid_app/views/hid_ptt.c",
+    "source": "\"5. Repeat for video and hand shortcuts.\\n\"",
+    "translation": "\"5. Opakuj to pro zkratky videa a ruky.\\n\"",
+    "context": "= ; break ; case HidPushToTalkAppIndexZoomGlobal : app_specific_help = <TEXT> ; break ; case HidPushToTalkAppIndexZoom : app_specific_help",
+    "origin": "existing"
+  },
+  {
+    "id": "91b056729422edcbafa5c1b3d9510d884e77b205a67a8f7b2201f7fd0659c32b",
+    "path": "applications/system/hid_app/views/hid_ptt.c",
+    "source": "\"6. Long-press < to send Enter key.\\n\\n\"",
+    "translation": "\"6. Podrz < pro odeslani klavesy Enter.\\n\\n\"",
+    "context": "; break ; case HidPushToTalkAppIndexZoomGlobal : app_specific_help = <TEXT> ; break ; case HidPushToTalkAppIndexZoom : app_specific_help =",
+    "origin": "existing"
+  },
+  {
+    "id": "565b33db77e256a7a265aa385c33dff535a30fe9f4ead5614dc71bb655503514",
+    "path": "applications/system/hid_app/views/hid_ptt.c",
+    "source": "\"1. Go to Settings > Keyboard Shortcuts.\\n\"",
+    "translation": "\"1. Otevri Settings > Keyboard Shortcuts.\\n\"",
+    "context": "; break ; case HidPushToTalkAppIndexZoom : app_specific_help = <TEXT> ; break ; }",
+    "origin": "existing"
+  },
+  {
+    "id": "45ed997433fe3b29f4a7e9810cfa3b7612b07bc8aa1716e47014b6b0a0e62716",
+    "path": "applications/system/hid_app/views/hid_ptt.c",
+    "source": "\"2. Find the 'Mute/Unmute' shortcut and click 'Edit'.\\n\"",
+    "translation": "\"2. Najdi zkratku 'Mute/Unmute' a klikni na 'Edit'.\\n\"",
+    "context": "; break ; case HidPushToTalkAppIndexZoom : app_specific_help = <TEXT> ; break ; } char",
+    "origin": "existing"
+  },
+  {
+    "id": "00a9756bf4fc787867e41c18c4e742d667ed38dea7e646be35d84e8a0e7f2904",
+    "path": "applications/system/hid_app/views/hid_ptt.c",
+    "source": "\"3. Press the Mute button in the app to bind it.\\n\"",
+    "translation": "\"3. Stiskni tlacitko Mute v aplikaci a prirad ho.\\n\"",
+    "context": "; break ; case HidPushToTalkAppIndexZoom : app_specific_help = <TEXT> ; break ; } char *",
+    "origin": "existing"
+  },
+  {
+    "id": "87167ac81e574db735c2b0f42cc2e86ff47a6a2af2a7e81a9bcb50e7ffaad2ca",
+    "path": "applications/system/hid_app/views/hid_ptt.c",
+    "source": "\"4. Repeat for video and hand shortcuts.\\n\"",
+    "translation": "\"4. Opakuj to pro zkratky videa a ruky.\\n\"",
+    "context": "; break ; case HidPushToTalkAppIndexZoom : app_specific_help = <TEXT> ; break ; } char * left_button_help",
+    "origin": "existing"
+  },
+  {
+    "id": "cedd1042dae56a7f055920a8235aeb2c8ce844dd033bfac9203516984aaa6304",
+    "path": "applications/system/hid_app/views/hid_ptt.c",
+    "source": "\"5. Long-press < to send Enter key.\\n\\n\"",
+    "translation": "\"5. Podrz < pro odeslani klavesy Enter.\\n\\n\"",
+    "context": "; break ; case HidPushToTalkAppIndexZoom : app_specific_help = <TEXT> ; break ; } char * left_button_help =",
+    "origin": "existing"
+  },
+  {
+    "id": "133756515d45f72156a3fb9fe780fb7303fe79854e0e2c4809a2d42b0b1f2db5",
+    "path": "applications/system/hid_app/views/hid_ptt.c",
+    "source": "\"Long-press < sends Enter.\\n\"",
+    "translation": "\"Podrzenim < odesles Enter.\\n\"",
+    "context": "if ( appIndex = = HidPushToTalkAppIndexZoom | | appIndex = = HidPushToTalkAppIndexZoomGlobal ) { left_button_help = <TEXT> ; } FuriString * msg = furi_string_alloc (",
+    "origin": "existing"
+  },
+  {
+    "id": "a1fec84350f3f3c5b2b40da464f74b5fe2431348fcc18b471cb5dcd22a718b7c",
+    "path": "applications/system/hid_app/views/hid_ptt.c",
+    "source": "\"%sGeneral:\\n\"",
+    "translation": "\"%sObecne:\\n\"",
+    "context": "= ; } FuriString * msg = furi_string_alloc ( ) ; furi_string_cat_printf ( msg , <TEXT>",
+    "origin": "existing"
+  },
+  {
+    "id": "009079faaa66c3eca25d9fad21099fb4827bf64e01aa64ba4d3bf1db1b3f289e",
+    "path": "applications/system/hid_app/views/hid_ptt.c",
+    "source": "\"To operate properly flipper microphone \"",
+    "translation": "\"Aby Flipper fungoval spravne, \"",
+    "context": "; } FuriString * msg = furi_string_alloc ( ) ; furi_string_cat_printf ( msg , <TEXT> ,",
+    "origin": "existing"
+  },
+  {
+    "id": "749f48370b4d15cf06b6192fe36976bb8d781c7eba1e93d050d92e7ce187505b",
+    "path": "applications/system/hid_app/views/hid_ptt.c",
+    "source": "\"status must be in sync with your computer.\\n\"",
+    "translation": "\"stav mikrofonu musi odpovidat stavu v pocitaci.\\n\"",
+    "context": "; } FuriString * msg = furi_string_alloc ( ) ; furi_string_cat_printf ( msg , <TEXT> , app_specific_help",
+    "origin": "existing"
+  },
+  {
+    "id": "8c045e224f550cd55f1072c1c06302671ec7e86c947669fd7f5ebb74bf3885ca",
+    "path": "applications/system/hid_app/views/hid_ptt.c",
+    "source": "\"Hold > to change mic status.\\n\"",
+    "translation": "\"Podrz > pro zmenu stavu mikrofonu.\\n\"",
+    "context": "} FuriString * msg = furi_string_alloc ( ) ; furi_string_cat_printf ( msg , <TEXT> , app_specific_help ,",
+    "origin": "existing"
+  },
+  {
+    "id": "622471a1632f1ac61bef859c8dadfb51247d0ca81808cfc6a2f853469d9b2d5e",
+    "path": "applications/system/hid_app/views/hid_ptt.c",
+    "source": "\"Long-press OK in menu to open this help.\\n\"",
+    "translation": "\"Podrz OK v menu pro otevreni teto napovedy.\\n\"",
+    "context": "* msg = furi_string_alloc ( ) ; furi_string_cat_printf ( msg , <TEXT> , app_specific_help , left_button_help )",
+    "origin": "existing"
+  },
+  {
+    "id": "1012a832246b8dd1cdcbe048b09a861bb04221dbb0da41a6e8186c150a061f07",
+    "path": "applications/system/hid_app/views/hid_ptt.c",
+    "source": "\"Press BACK to switch mic on/off.\\n\"",
+    "translation": "\"Stiskem BACK zapnes nebo vypnes mikrofon.\\n\"",
+    "context": "msg = furi_string_alloc ( ) ; furi_string_cat_printf ( msg , <TEXT> , app_specific_help , left_button_help ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "ec602dfe68d5113ac9a79ee7c457b53105d9eed4d150b9a6e1657f5b69b2eef3",
+    "path": "applications/system/hid_app/views/hid_ptt.c",
+    "source": "\"Hold 'o' for PTT mode (mic will be off once you release 'o')\\n\"",
+    "translation": "\"Podrz 'o' pro rezim PTT (po uvolneni 'o' se mikrofon vypne).\\n\"",
+    "context": "= furi_string_alloc ( ) ; furi_string_cat_printf ( msg , <TEXT> , app_specific_help , left_button_help ) ; widget_add_text_scroll_element",
+    "origin": "existing"
+  },
+  {
+    "id": "e11ef7a36c1e19a5d3081613c1bd43a1e2aa2fd44fd5209a17dc4bbf7d99ef9a",
+    "path": "applications/system/hid_app/views/hid_ptt.c",
+    "source": "\"Hold BACK to exit.\"",
+    "translation": "\"Podrz BACK pro ukonceni.\"",
+    "context": "furi_string_alloc ( ) ; furi_string_cat_printf ( msg , <TEXT> , app_specific_help , left_button_help ) ; widget_add_text_scroll_element (",
+    "origin": "existing"
+  },
+  {
+    "id": "6516a5a2fe5531a23160bb0243122a491568f6ff9beb328c6b3885cad8712bb5",
+    "path": "applications/system/hid_app/views/hid_ptt_menu.c",
+    "source": "\" | Long press\"",
+    "translation": "\" | Podrz\"",
+    "context": "> position ) & & model - > hint_visible ) { const char * hint_prefix = <TEXT> ; const char * hint_suffix = ;",
+    "origin": "existing"
+  },
+  {
+    "id": "19c0075cf600afad914c5268ad13ec825cffff8006b439e14bbbd9e62cb1e6a3",
+    "path": "applications/system/hid_app/views/hid_ptt_menu.c",
+    "source": "\"for help\"",
+    "translation": "\"pro napovedu\"",
+    "context": "> hint_visible ) { const char * hint_prefix = ; const char * hint_suffix = <TEXT> ; const int32_t icon_y = text_y - 8",
+    "origin": "existing"
+  },
+  {
+    "id": "a5ec5f7b7215e514919ea948bb5b0053e6df30454c4cfa3c5803c255df91f532",
+    "path": "applications/system/hid_app/views/hid_tiktok.c",
+    "source": "\"Hold to exit\"",
+    "translation": "\"Podrz pro konec\"",
+    "context": ", FontSecondary ) ; elements_multiline_text_aligned ( canvas , 13 , 62 , AlignLeft , AlignBottom , <TEXT> ) ; } static void hid_tiktok_reset_cursor ( HidTikTok",
+    "origin": "existing"
+  },
+  {
+    "id": "3600c458e2f91b7ae7dbf817b69f317be919b3ace79beab524dc83b06dbb6a88",
+    "path": "applications/system/js_app/js_app.c",
+    "source": "\"Script done\"",
+    "translation": "\"Skript dokoncen\"",
+    "context": "( app ) ; if ( event = = JsThreadEventDone ) { FURI_LOG_I ( TAG , <TEXT> ) ; console_view_print ( app - > console_view",
+    "origin": "existing"
+  },
+  {
+    "id": "83766140b4ef08a4b89e0a1d301695fd98a32f3ec774eae0c28b26611df9427b",
+    "path": "applications/system/js_app/js_app.c",
+    "source": "\"--- DONE ---\"",
+    "translation": "\"--- DOKONCENO ---\"",
+    "context": ") { FURI_LOG_I ( TAG , ) ; console_view_print ( app - > console_view , <TEXT> ) ; } else if ( event =",
+    "origin": "existing"
+  },
+  {
+    "id": "55742a05b896449b68b9afbc013bacf6ac589c173d4c78974e52c85878ee5b25",
+    "path": "applications/system/js_app/js_app.c",
+    "source": "\"--- ERROR ---\"",
+    "translation": "\"--- CHYBA ---\"",
+    "context": "else if ( event = = JsThreadEventError ) { console_view_print ( app - > console_view , <TEXT> ) ; console_view_print ( app - > console_view",
+    "origin": "existing"
+  },
+  {
+    "id": "08faf031bffe83bdfdd58236341b088a95db8394ce22b1ef9023796aaedabb3f",
+    "path": "applications/system/js_app/js_app.c",
+    "source": "\"See logs for full trace\"",
+    "translation": "\"Podrobnosti najdes v zaznamech\"",
+    "context": "compact_trace ) ) ; furi_string_free ( compact_trace ) ; console_view_print ( app - > console_view , <TEXT> ) ; } } static JsApp * js_app_alloc",
+    "origin": "existing"
+  },
+  {
+    "id": "931b4010250d194d4ed37c02efa78b3a02b8bee2d35f2cfd0f8f67706d966bdf",
+    "path": "applications/system/js_app/js_app.c",
+    "source": "\"Running %s\"",
+    "translation": "\"Spoustim %s\"",
+    "context": "; path_extract_filename ( script_path , name , false ) ; FuriString * start_text = furi_string_alloc_printf ( <TEXT> , furi_string_get_cstr ( name ) ) ; console_view_print",
+    "origin": "existing"
+  },
+  {
+    "id": "21276a3b64c6428115ce0dd80b6393e5544bfc38c9850d8577ec36cbf884210a",
+    "path": "applications/system/js_app/js_app.c",
+    "source": "\"---- ERROR ----\\r\\n\"",
+    "translation": "\"---- CHYBA ----\\r\\n\"",
+    "context": "ctx = context ; switch ( event ) { case JsThreadEventError : js_cli_print ( ctx , <TEXT> ) ; js_cli_print ( ctx , msg )",
+    "origin": "existing"
+  },
+  {
+    "id": "f278404216d63f5d4de36899b28652a5a6d3db0100f5c75b0f3d0d72dc842dff",
+    "path": "applications/system/js_app/js_app.c",
+    "source": "\"Trace:\\r\\n\"",
+    "translation": "\"Vypis:\\r\\n\"",
+    "context": "js_cli_print ( ctx , ) ; break ; case JsThreadEventErrorTrace : js_cli_print ( ctx , <TEXT> ) ; js_cli_print ( ctx , msg )",
+    "origin": "existing"
+  },
+  {
+    "id": "e958847ae48695003466e68d7ad5e44eafccf7e478374ba1d42c6df1f9e93097",
+    "path": "applications/system/js_app/js_app.c",
+    "source": "\"Script done!\\r\\n\"",
+    "translation": "\"Skript dokoncen!\\r\\n\"",
+    "context": "js_cli_print ( ctx , ) ; break ; case JsThreadEventDone : js_cli_print ( ctx , <TEXT> ) ; js_cli_exit ( ctx ) ; break",
+    "origin": "existing"
+  },
+  {
+    "id": "ebb4dc4432f08a82e08c5efddc941322224999c988bdd5a6c04fc282bcee7af7",
+    "path": "applications/system/js_app/js_app.c",
+    "source": "\"Usage:\\r\\njs <path>\\r\\n\"",
+    "translation": "\"Pouziti:\\r\\njs <path>\\r\\n\"",
+    "context": "; do { if ( furi_string_size ( args ) = = 0 ) { printf ( <TEXT> ) ; break ; } if ( !",
+    "origin": "existing"
+  },
+  {
+    "id": "8d0b62ed8b0d48ac76c8f0622f63de9e22198cd62a5b27f0bc66bf31c14b8a25",
+    "path": "applications/system/js_app/js_app.c",
+    "source": "\"Can not open file %s\\r\\n\"",
+    "translation": "\"Nelze otevrit soubor %s\\r\\n\"",
+    "context": "break ; } if ( ! storage_file_exists ( storage , path ) ) { printf ( <TEXT> , path ) ; break ; } JsCliContext",
+    "origin": "existing"
+  },
+  {
+    "id": "5f43c73ec08aa142bd4702d01236c17313f8c69f644ea408fb2b1b34baf24af2",
+    "path": "applications/system/js_app/js_app.c",
+    "source": "\"Running script %s, press CTRL+C to stop\\r\\n\"",
+    "translation": "\"Spoustim skript %s, stiskni CTRL+C pro zastaveni\\r\\n\"",
+    "context": "pipe } ; ctx . exit_sem = furi_semaphore_alloc ( 1 , 0 ) ; printf ( <TEXT> , path ) ; JsThread * js_thread =",
+    "origin": "existing"
+  },
+  {
+    "id": "5682f911b9045b79cfdef74c62ddb136b73b425b63f9bd70fd4db0001b5ec220",
+    "path": "applications/system/js_app/js_modules.c",
+    "source": "\"This script may not\\nwork as expected\"",
+    "translation": "\"Tento skript nemusi\\nfungovat podle ocekavani\"",
+    "context": ", message , 64 , 0 , AlignCenter , AlignTop ) ; dialog_message_set_text ( dialog , <TEXT> , 79 , 32 , AlignCenter , AlignCenter",
+    "origin": "existing"
+  },
+  {
+    "id": "d255ab93670e2bc73fd19f8dd8aa808312a3ca2609929bd9258c5ce1b3c113c9",
+    "path": "applications/system/js_app/js_modules.c",
+    "source": "\"Go back\"",
+    "translation": "\"Zpet\"",
+    "context": "dialog_message_set_icon ( dialog , & I_Warning_30x23 , 0 , 18 ) ; dialog_message_set_buttons ( dialog , <TEXT> , NULL , ) ; DialogMessageButton choice",
+    "origin": "existing"
+  },
+  {
+    "id": "fffa0ffc72106a220792d463f869ee4660aedf43f5b5bd0bbdf56ee8a17f7467",
+    "path": "applications/system/js_app/js_modules.c",
+    "source": "\"Run anyway\"",
+    "translation": "\"Presto spustit\"",
+    "context": "& I_Warning_30x23 , 0 , 18 ) ; dialog_message_set_buttons ( dialog , , NULL , <TEXT> ) ; DialogMessageButton choice = dialog_message_show ( dialogs",
+    "origin": "existing"
+  },
+  {
+    "id": "18f6fba5f6dc4eb374b8110ad675334d38cf12370deb187e62e209e91c3ee97c",
+    "path": "applications/system/js_app/js_modules.c",
+    "source": "\"Outdated Firmware\"",
+    "translation": "\"Zastaraly firmware\"",
+    "context": ", JS_SDK_MINOR ) ; const char * message = ( status = = JsSdkCompatStatusFirmwareTooOld ) ? <TEXT> : ; if ( ! js_internal_compat_ask_user (",
+    "origin": "existing"
+  },
+  {
+    "id": "5d0048db47e15c5f176c96266cdbdb7e92d36ccb4f972d560dc53bd00bb7f92b",
+    "path": "applications/system/js_app/js_modules.c",
+    "source": "\"Outdated Script\"",
+    "translation": "\"Zastaraly skript\"",
+    "context": ") ; const char * message = ( status = = JsSdkCompatStatusFirmwareTooOld ) ? : <TEXT> ; if ( ! js_internal_compat_ask_user ( message )",
+    "origin": "existing"
+  },
+  {
+    "id": "83d894a9b046a3bc9df3ffa847b83e9d6d6ad995627ed5287f5532585d4119a1",
+    "path": "applications/system/js_app/js_modules.c",
+    "source": "\"Unsupported Feature\"",
+    "translation": "\"Nepodporovana funkce\"",
+    "context": "features ) ) { FURI_LOG_E ( TAG , ) ; if ( ! js_internal_compat_ask_user ( <TEXT> ) ) { JS_ERROR_AND_RETURN ( mjs , MJS_NOT_IMPLEMENTED_ERROR",
+    "origin": "existing"
+  },
+  {
+    "id": "99986f282f311f81dc19596cd70d4d83c3a6f7e8fd959e42ad876b8d7b8a5dfa",
+    "path": "applications/system/js_app/modules/js_badusb.c",
+    "source": "\"HID is not started\"",
+    "translation": "\"HID neni spustene\"",
+    "context": "( badusb - > usb_if_prev = = NULL ) { mjs_prepend_errorf ( mjs , MJS_INTERNAL_ERROR , <TEXT> ) ; mjs_return ( mjs , MJS_UNDEFINED )",
+    "origin": "existing"
+  },
+  {
+    "id": "28219c6da32d0e4894a78b2ee5fdb1823010f3c7d450880f827f9225950d4c8a",
+    "path": "applications/system/js_app/modules/js_badusb.c",
+    "source": "\"Too many keys are hold\"",
+    "translation": "\"Je stisknuto prilis mnoho klaves\"",
+    "context": "> key_hold_cnt > ( HID_KB_MAX_KEYS - 1 ) ) { mjs_prepend_errorf ( mjs , MJS_INTERNAL_ERROR , <TEXT> ) ; furi_hal_hid_kb_release_all ( ) ; mjs_return (",
+    "origin": "existing"
+  },
+  {
+    "id": "d33f33653c540edfd0ff3e674d9800008801d90551f32d6930c0f73357883673",
+    "path": "applications/system/js_app/modules/js_blebeacon.c",
+    "source": "\"Failed setting beacon config\"",
+    "translation": "\"Nepodarilo se nastavit konfiguraci BLE majaku\"",
+    "context": "} } if ( ! furi_hal_bt_extra_beacon_set_config ( & config ) ) { ret_int_err ( mjs , <TEXT> ) ; return ; } mjs_return ( mjs",
+    "origin": "existing"
+  },
+  {
+    "id": "7511e0af6149236c044e13a0f7d7305496d9e0c7003a347d65b021beb0952b79",
+    "path": "applications/system/js_app/modules/js_blebeacon.c",
+    "source": "\"Failed setting beacon data\"",
+    "translation": "\"Nepodarilo se nastavit data BLE majaku\"",
+    "context": "furi_hal_bt_extra_beacon_set_data ( ( uint8_t * ) data , data_len ) ) { ret_int_err ( mjs , <TEXT> ) ; return ; } mjs_return ( mjs",
+    "origin": "existing"
+  },
+  {
+    "id": "da0f260c74250872300933015e1239c6e78512866de1b53052686ad0c5fff18a",
+    "path": "applications/system/js_app/modules/js_blebeacon.c",
+    "source": "\"Failed starting beacon\"",
+    "translation": "\"Nepodarilo se spustit BLE majak\"",
+    "context": "( ) ; } if ( ! furi_hal_bt_extra_beacon_start ( ) ) { ret_int_err ( mjs , <TEXT> ) ; return ; } mjs_return ( mjs",
+    "origin": "existing"
+  },
+  {
+    "id": "d8ce44f8b7a1c90f67aa1dc16f46e64a6a35654c6ecb22330f399e2dab977e91",
+    "path": "applications/system/js_app/modules/js_blebeacon.c",
+    "source": "\"Failed stopping beacon\"",
+    "translation": "\"Nepodarilo se zastavit BLE majak\"",
+    "context": "( ) ; } if ( ! furi_hal_bt_extra_beacon_stop ( ) ) { ret_int_err ( mjs , <TEXT> ) ; return ; } mjs_return ( mjs",
+    "origin": "existing"
+  },
+  {
+    "id": "96022bdfaa2ea964a208db0faed3607af9a748b6fb69c9566dc22ab307f66c09",
+    "path": "applications/system/js_app/modules/js_gpio.c",
+    "source": "\"PWM is not supported on this pin\"",
+    "translation": "\"PWM neni na tomto pinu podporovano\"",
+    "context": "( manager_data - > pwm_output = = FuriHalPwmOutputIdNone ) { JS_ERROR_AND_RETURN ( mjs , MJS_BAD_ARGS_ERROR , <TEXT> ) ; } if ( furi_hal_pwm_is_running ( manager_data",
+    "origin": "existing"
+  },
+  {
+    "id": "13f6fbf9375ad3f1193a3badaa8d19ebf3feed2d3f0f9ba05a5c2f1adaf9e556",
+    "path": "applications/system/js_app/modules/js_gpio.c",
+    "source": "\"PWM is not supported on this pin\"",
+    "translation": "\"PWM neni na tomto pinu podporovano\"",
+    "context": "( manager_data - > pwm_output = = FuriHalPwmOutputIdNone ) { JS_ERROR_AND_RETURN ( mjs , MJS_BAD_ARGS_ERROR , <TEXT> ) ; } mjs_return ( mjs , mjs_mk_boolean",
+    "origin": "existing"
+  },
+  {
+    "id": "3caa43cf5773f46a8a2ed8b01e019a1c165344808a1c108c09d592c641a66c99",
+    "path": "applications/system/js_app/modules/js_gpio.c",
+    "source": "\"PWM is not supported on this pin\"",
+    "translation": "\"PWM neni na tomto pinu podporovano\"",
+    "context": "( manager_data - > pwm_output = = FuriHalPwmOutputIdNone ) { JS_ERROR_AND_RETURN ( mjs , MJS_BAD_ARGS_ERROR , <TEXT> ) ; } furi_hal_pwm_stop ( manager_data - >",
+    "origin": "existing"
+  },
+  {
+    "id": "207046ae367bbf45ac0016d9dcac70c84c0797a71b8f0ae226254b8c908014bb",
+    "path": "applications/system/js_app/modules/js_gpio.c",
+    "source": "\"Must be either a string or a number\"",
+    "translation": "\"Musi jit o retezec nebo cislo\"",
+    "context": "pin_record = furi_hal_resources_pin_by_number ( name_int ) ; } else { JS_ERROR_AND_RETURN ( mjs , MJS_BAD_ARGS_ERROR , <TEXT> ) ; } if ( ! pin_record )",
+    "origin": "existing"
+  },
+  {
+    "id": "44f7d445e68b5e4cde47690db0c403c7178e5f61853a267f2db1eb9079cb6d2b",
+    "path": "applications/system/js_app/modules/js_gpio.c",
+    "source": "\"Pin not found on device\"",
+    "translation": "\"Pin nebyl na zarizeni nalezen\"",
+    "context": ", ) ; } if ( ! pin_record ) JS_ERROR_AND_RETURN ( mjs , MJS_BAD_ARGS_ERROR , <TEXT> ) ; if ( pin_record - > debug",
+    "origin": "existing"
+  },
+  {
+    "id": "c6b9030765253083e0d6090dfca3c53259ce6540a970f51b8d89b6b88feb13b4",
+    "path": "applications/system/js_app/modules/js_gui/icon.c",
+    "source": "\"no such built-in icon\"",
+    "translation": "\"Takova vestavena ikona neexistuje\"",
+    "context": "] . data ) ) ; return ; } } JS_ERROR_AND_RETURN ( mjs , MJS_BAD_ARGS_ERROR , <TEXT> ) ; } static void js_gui_icon_load_fxbm ( struct",
+    "origin": "existing"
+  },
+  {
+    "id": "f1adac3624af771005a972025c16cb0bcdb8110f8daaa197c7fe54f782a436f4",
+    "path": "applications/system/js_app/modules/js_gui/icon.c",
+    "source": "\"could not load .fxbm icon\"",
+    "translation": "\"Nepodarilo se nacist ikonu .fxbm\"",
+    "context": "( RECORD_STORAGE ) ; if ( ! fxbm ) { JS_ERROR_AND_RETURN ( mjs , MJS_BAD_ARGS_ERROR , <TEXT> ) ; } JsGuiIconInst * js_icon = JS_GET_CONTEXT",
+    "origin": "existing"
+  },
+  {
+    "id": "88aeb1cdf0af4562179a91638a6c24b9ed881b91ccac1fbfe5d617f58d931be8",
+    "path": "applications/system/js_app/modules/js_gui/js_gui.c",
+    "source": "\"view prop \\\"%s\\\" requires %s value\"",
+    "translation": "\"vlastnost pohledu \\\"%s\\\" vyzaduje hodnotu typu %s\"",
+    "context": "; } break ; } if ( expected_type ) { mjs_prepend_errorf ( mjs , MJS_BAD_ARGS_ERROR , <TEXT> , name , expected_type ) ; return false",
+    "origin": "existing"
+  },
+  {
+    "id": "79d700cc5b49557da5c6df887f5caf4b7f2a64a2090f7fabf2df6dbb817e2ef0",
+    "path": "applications/system/js_app/modules/js_gui/js_gui.c",
+    "source": "\"view has no prop named \\\"%s\\\"\"",
+    "translation": "\"pohled nema vlastnost s nazvem \\\"%s\\\"\"",
+    "context": "c_value , data - > custom_data ) ; } } mjs_prepend_errorf ( mjs , MJS_BAD_ARGS_ERROR , <TEXT> , name ) ; return false ; }",
+    "origin": "existing"
+  },
+  {
+    "id": "be1ca4ce052cc3c4e5c0457494371a1a8e5db6e714e4293674cbd431dbec88a8",
+    "path": "applications/system/js_app/modules/js_gui/text_box.c",
+    "source": "\"must be one of: \\\"start\\\", \\\"end\\\"\"",
+    "translation": "\"hodnota musi byt \\\"start\\\" nebo \\\"end\\\"\"",
+    "context": "0 ) { focus = TextBoxFocusEnd ; } else { mjs_prepend_errorf ( mjs , MJS_BAD_ARGS_ERROR , <TEXT> ) ; return false ; } text_box_set_focus (",
+    "origin": "existing"
+  },
+  {
+    "id": "586eae3153191ec7fc06e05467c03c4a71f7622e333f16dc38e44597b41c11de",
+    "path": "applications/system/js_app/modules/js_gui/widget.c",
+    "source": "\"failed to fetch element \"",
+    "translation": "\"Nepodarilo se ziskat prvek \"",
+    "context": "mjs , child_obj , __VA_ARGS__ ) ) \\ JS_ERROR_AND_RETURN_VAL ( mjs , MJS_BAD_ARGS_ERROR , false , <TEXT> # part ) ; static bool js_widget_add_child (",
+    "origin": "existing"
+  },
+  {
+    "id": "782596fcc7d03805af6330f19af78c98d03b1a6c5115b58681f5122351051691",
+    "path": "applications/system/js_app/modules/js_gui/widget.c",
+    "source": "\"failed to fetch element stripToDots\"",
+    "translation": "\"Nepodarilo se ziskat prvek stripToDots\"",
+    "context": "if ( ! mjs_is_boolean ( strip_to_dots_in ) ) JS_ERROR_AND_RETURN_VAL ( mjs , MJS_BAD_ARGS_ERROR , false , <TEXT> ) ; bool strip_to_dots = mjs_get_bool ( mjs",
+    "origin": "existing"
+  },
+  {
+    "id": "211c1fdf8bc818d6c943481ebd15661fdb39a406a5469fda6b7b5de5c45c9579",
+    "path": "applications/system/js_app/modules/js_gui/widget.c",
+    "source": "\"failed to fetch element button\"",
+    "translation": "\"Nepodarilo se ziskat prvek button\"",
+    "context": "NULL ) ; if ( ! btn_name ) JS_ERROR_AND_RETURN_VAL ( mjs , MJS_BAD_ARGS_ERROR , false , <TEXT> ) ; GuiButtonType btn_type ; if ( strcmp",
+    "origin": "existing"
+  },
+  {
+    "id": "5a472d64c75e179172cac5fb335b6359dff96734a69751db0e6e8b8f88420bfe",
+    "path": "applications/system/js_app/modules/js_gui/widget.c",
+    "source": "\"failed to fetch element iconData\"",
+    "translation": "\"Nepodarilo se ziskat prvek iconData\"",
+    "context": "if ( ! mjs_is_foreign ( icon_data_in ) ) JS_ERROR_AND_RETURN_VAL ( mjs , MJS_BAD_ARGS_ERROR , false , <TEXT> ) ; const Icon * icon = mjs_get_ptr",
+    "origin": "existing"
+  },
+  {
+    "id": "322472a9864f8eed85d81aa831f0fd47cff049affd280088d4158fe9f82f0676",
+    "path": "applications/system/js_app/modules/js_gui/widget.c",
+    "source": "\"failed to fetch element radius\"",
+    "translation": "\"Nepodarilo se ziskat prvek radius\"",
+    "context": "if ( ! mjs_is_number ( radius_in ) ) JS_ERROR_AND_RETURN_VAL ( mjs , MJS_BAD_ARGS_ERROR , false , <TEXT> ) ; int32_t radius = mjs_get_int32 ( mjs",
+    "origin": "existing"
+  },
+  {
+    "id": "9c8d66c08ff56f5f31958edf749d824d8cc454395f0d93d3dbd0ca1e1ad90362",
+    "path": "applications/system/js_app/modules/js_gui/widget.c",
+    "source": "\"failed to fetch element fill\"",
+    "translation": "\"Nepodarilo se ziskat prvek fill\"",
+    "context": "if ( ! mjs_is_boolean ( fill_in ) ) JS_ERROR_AND_RETURN_VAL ( mjs , MJS_BAD_ARGS_ERROR , false , <TEXT> ) ; int32_t fill = mjs_get_bool ( mjs",
+    "origin": "existing"
+  },
+  {
+    "id": "5abf71597a2a84a8758a028bb854969437d412589c9043c64833d37e40061994",
+    "path": "applications/system/js_app/modules/js_gui/widget.c",
+    "source": "\"failed to fetch element positions\"",
+    "translation": "\"Nepodarilo se ziskat prvek positions\"",
+    "context": "| | ! mjs_is_number ( y2_in ) ) JS_ERROR_AND_RETURN_VAL ( mjs , MJS_BAD_ARGS_ERROR , false , <TEXT> ) ; x1 = mjs_get_int32 ( mjs ,",
+    "origin": "existing"
+  },
+  {
+    "id": "00e58c2b9261dfbedefddfdd279f1d46e14037049cda6a5bf50c2f44ad5919af",
+    "path": "applications/system/js_app/modules/js_i2c.c",
+    "source": "\"Timeout must be a number\"",
+    "translation": "\"Casovy limit musi byt cislo\"",
+    "context": "1 ) ; if ( ! mjs_is_number ( timeout_arg ) ) { ret_bad_args ( mjs , <TEXT> ) ; return ; } timeout = mjs_get_int32",
+    "origin": "existing"
+  },
+  {
+    "id": "d1bba2a103b16511932ae855810c78e76469e9e4421a926e2f84afd31e693d11",
+    "path": "applications/system/js_app/modules/js_i2c.c",
+    "source": "\"Data array must not be empty\"",
+    "translation": "\"Pole dat nesmi byt prazdne\"",
+    "context": ", tx_buf_arg ) ; if ( tx_len = = 0 ) { ret_bad_args ( mjs , <TEXT> ) ; return ; } tx_buf = malloc",
+    "origin": "existing"
+  },
+  {
+    "id": "10d1f154c5cf0c344974093230f859e61be21624610871384d0d359c4f4e7b6b",
+    "path": "applications/system/js_app/modules/js_i2c.c",
+    "source": "\"Data array must not be empty\"",
+    "translation": "\"Pole dat nesmi byt prazdne\"",
+    "context": "& tx_len ) ; if ( tx_len = = 0 ) { ret_bad_args ( mjs , <TEXT> ) ; return ; } } else {",
+    "origin": "existing"
+  },
+  {
+    "id": "74227d669a855125da54709af9ef119a7a923c58bdda77cd3705d512751177fb",
+    "path": "applications/system/js_app/modules/js_i2c.c",
+    "source": "\"Data must be an array, arraybuf or dataview\"",
+    "translation": "\"Data musi byt pole typu Array, ArrayBuffer nebo DataView\"",
+    "context": "( mjs , ) ; return ; } } else { ret_bad_args ( mjs , <TEXT> ) ; return ; } uint32_t timeout =",
+    "origin": "existing"
+  },
+  {
+    "id": "b2f72cdbc6e6a6ba150ef1594fef92a88cda7f2940bddf3d8f76f329b7e425a9",
+    "path": "applications/system/js_app/modules/js_i2c.c",
+    "source": "\"Timeout must be a number\"",
+    "translation": "\"Casovy limit musi byt cislo\"",
+    "context": "2 ) ; if ( ! mjs_is_number ( timeout_arg ) ) { ret_bad_args ( mjs , <TEXT> ) ; if ( tx_buf_was_allocated ) free (",
+    "origin": "existing"
+  },
+  {
+    "id": "bf950be0221b433f445cea8b1f524eae427c7dc8228b3caf457d171a62da20a5",
+    "path": "applications/system/js_app/modules/js_i2c.c",
+    "source": "\"Length must not zero\"",
+    "translation": "\"Delka nesmi byt nulova\"",
+    "context": ", rx_len_arg ) ; if ( rx_len = = 0 ) { ret_bad_args ( mjs , <TEXT> ) ; return ; } uint8_t * rx_buf",
+    "origin": "existing"
+  },
+  {
+    "id": "70bf94b608ecdb7dae568faca210ea97f7f49635cd3fa3e125d986f1ee0d7fe6",
+    "path": "applications/system/js_app/modules/js_i2c.c",
+    "source": "\"Timeout must be a number\"",
+    "translation": "\"Casovy limit musi byt cislo\"",
+    "context": "2 ) ; if ( ! mjs_is_number ( timeout_arg ) ) { ret_bad_args ( mjs , <TEXT> ) ; free ( rx_buf ) ; return",
+    "origin": "existing"
+  },
+  {
+    "id": "1e6d2ce27f482cdb768d2d1c07cf91a3d2e2a931c4391230ee3a7d13497403a6",
+    "path": "applications/system/js_app/modules/js_i2c.c",
+    "source": "\"Data must be an array, arraybuf or dataview\"",
+    "translation": "\"Data musi byt pole typu Array, ArrayBuffer nebo DataView\"",
+    "context": "( mjs , ) ; return ; } } else { ret_bad_args ( mjs , <TEXT> ) ; return ; } mjs_val_t rx_len_arg =",
+    "origin": "existing"
+  },
+  {
+    "id": "31ba0d8795cee9bceb45d36b415255d56a3faa560e989649325e0083d65434e3",
+    "path": "applications/system/js_app/modules/js_i2c.c",
+    "source": "\"Length must not zero\"",
+    "translation": "\"Delka nesmi byt nulova\"",
+    "context": ", rx_len_arg ) ; if ( rx_len = = 0 ) { ret_bad_args ( mjs , <TEXT> ) ; if ( tx_buf_was_allocated ) free (",
+    "origin": "existing"
+  },
+  {
+    "id": "e8efa972c1faaa922ec17fc37c1d5a45765016431d072911b017026ed8d5741f",
+    "path": "applications/system/js_app/modules/js_i2c.c",
+    "source": "\"Timeout must be a number\"",
+    "translation": "\"Casovy limit musi byt cislo\"",
+    "context": "3 ) ; if ( ! mjs_is_number ( timeout_arg ) ) { ret_bad_args ( mjs , <TEXT> ) ; if ( tx_buf_was_allocated ) free (",
+    "origin": "existing"
+  },
+  {
+    "id": "7841132d68c8c9b6e98671c78b98a53f17185ed61ef2a4bb600b356806091588",
+    "path": "applications/system/js_app/modules/js_infrared/js_infrared.c",
+    "source": "\"Wrong 'frequency' option type\"",
+    "translation": "\"Nespravny typ volby 'frequency'\"",
+    "context": "0 ) ; if ( ! mjs_is_number ( frequency_val ) ) { ret_bad_args ( mjs , <TEXT> ) ; return ; } mjs_val_t duty_val =",
+    "origin": "existing"
+  },
+  {
+    "id": "a42ceb16faab981b489a92b3e024b9d9bc23d118b8f7d3e48779613c0646ac81",
+    "path": "applications/system/js_app/modules/js_math.c",
+    "source": "\"Invalid input value for math.acos\"",
+    "translation": "\"Neplatna vstupni hodnota pro math.acos\"",
+    "context": ". | | x > ( double ) 1 . ) { ret_bad_args ( mjs , <TEXT> ) ; return ; } mjs_return ( mjs",
+    "origin": "existing"
+  },
+  {
+    "id": "b94bd45021a226737dc001eb51f6762390a716c94f85c576976293ba126f31c6",
+    "path": "applications/system/js_app/modules/js_math.c",
+    "source": "\"Invalid input value for math.acosh\"",
+    "translation": "\"Neplatna vstupni hodnota pro math.acosh\"",
+    "context": "; if ( x < ( double ) 1 . ) { ret_bad_args ( mjs , <TEXT> ) ; return ; } mjs_return ( mjs",
+    "origin": "existing"
+  },
+  {
+    "id": "bb76eb58ccdf29803cfe45273b62b6a5d6eec130552c4d493fedddb4fbc82534",
+    "path": "applications/system/js_app/modules/js_math.c",
+    "source": "\"Invalid input value for math.atanh\"",
+    "translation": "\"Neplatna vstupni hodnota pro math.atanh\"",
+    "context": ". | | x > ( double ) 1 . ) { ret_bad_args ( mjs , <TEXT> ) ; return ; } mjs_return ( mjs",
+    "origin": "existing"
+  },
+  {
+    "id": "c97fde3a49f514b524302afd8a168178f3188c3f413a16515cd9a950845c921f",
+    "path": "applications/system/js_app/modules/js_math.c",
+    "source": "\"Invalid input value for math.log\"",
+    "translation": "\"Neplatna vstupni hodnota pro math.log\"",
+    "context": "0 ) ) ; if ( x < = 0 ) { ret_bad_args ( mjs , <TEXT> ) ; return ; } mjs_return ( mjs",
+    "origin": "existing"
+  },
+  {
+    "id": "c7e269ae646f3b29cb86f7d98c06c07e39381552fb91eb7c365cc7921d3f7155",
+    "path": "applications/system/js_app/modules/js_math.c",
+    "source": "\"Invalid input value for math.sqrt\"",
+    "translation": "\"Neplatna vstupni hodnota pro math.sqrt\"",
+    "context": "; if ( x < ( double ) 0 . ) { ret_bad_args ( mjs , <TEXT> ) ; return ; } mjs_return ( mjs",
+    "origin": "existing"
+  },
+  {
+    "id": "105a9dc7b094cb612be143ce72f56185dfb39eef1dc7490ad6d2bfd98f9d0f56",
+    "path": "applications/system/js_app/modules/js_serial.c",
+    "source": "\"Serial is not configured\"",
+    "translation": "\"Serial neni nakonfigurovany\"",
+    "context": ") ; if ( ! serial - > setup_done ) JS_ERROR_AND_RETURN ( mjs , MJS_INTERNAL_ERROR , <TEXT> ) ; js_serial_deinit ( serial ) ; }",
+    "origin": "existing"
+  },
+  {
+    "id": "c7ff68971b80ff6130567f68f1a09b6b62aac061b1aa8581aa2bcacd54653d01",
+    "path": "applications/system/js_app/modules/js_serial.c",
+    "source": "\"Serial is not configured\"",
+    "translation": "\"Serial neni nakonfigurovany\"",
+    "context": ") ; if ( ! serial - > setup_done ) JS_ERROR_AND_RETURN ( mjs , MJS_INTERNAL_ERROR , <TEXT> ) ; bool args_correct = true ; size_t",
+    "origin": "existing"
+  },
+  {
+    "id": "e3604499868cd2d685dde705b6feb17f4dbf6ba63e9883e95e78ac823f4a5ebb",
+    "path": "applications/system/js_app/modules/js_serial.c",
+    "source": "\"Serial is not configured\"",
+    "translation": "\"Serial neni nakonfigurovany\"",
+    "context": ") ; if ( ! serial - > setup_done ) JS_ERROR_AND_RETURN ( mjs , MJS_INTERNAL_ERROR , <TEXT> ) ; int32_t read_len , timeout ; JS_VALUE_PARSE_ARGS_OR_RETURN",
+    "origin": "existing"
+  },
+  {
+    "id": "1e032cdcd01de4be9a8235ae4b7e6e84f32388035b716274ac945dafea2d2f04",
+    "path": "applications/system/js_app/modules/js_serial.c",
+    "source": "\"Serial is not configured\"",
+    "translation": "\"Serial neni nakonfigurovany\"",
+    "context": ") ; if ( ! serial - > setup_done ) JS_ERROR_AND_RETURN ( mjs , MJS_INTERNAL_ERROR , <TEXT> ) ; static const JsValueDeclaration js_serial_readln_arg_list [ ]",
+    "origin": "existing"
+  },
+  {
+    "id": "42999bdcde742c73823d6a422d556e0c42916bdf3fd38002ab4670d39beffb5a",
+    "path": "applications/system/js_app/modules/js_serial.c",
+    "source": "\"Serial is not configured\"",
+    "translation": "\"Serial neni nakonfigurovany\"",
+    "context": ") ; if ( ! serial - > setup_done ) JS_ERROR_AND_RETURN ( mjs , MJS_INTERNAL_ERROR , <TEXT> ) ; static const JsValueDeclaration js_serial_read_any_arg_list [ ]",
+    "origin": "existing"
+  },
+  {
+    "id": "72d49fd73353a3c311651402c93d55f626794dd0da0cb64015dec7f6e5abcc59",
+    "path": "applications/system/js_app/modules/js_serial.c",
+    "source": "\"Serial is not configured\"",
+    "translation": "\"Serial neni nakonfigurovany\"",
+    "context": "; if ( ! serial - > setup_done ) { mjs_prepend_errorf ( mjs , MJS_INTERNAL_ERROR , <TEXT> ) ; mjs_return ( mjs , MJS_UNDEFINED )",
+    "origin": "existing"
+  },
+  {
+    "id": "4b7f47cd189f4a7adb4d94a33b669602b5e17d055dd851fdb0c5a1a48b7d0a88",
+    "path": "applications/system/js_app/modules/js_spi.c",
+    "source": "\"Data array must not be empty\"",
+    "translation": "\"Pole dat nesmi byt prazdne\"",
+    "context": ", tx_buf_arg ) ; if ( tx_len = = 0 ) { ret_bad_args ( mjs , <TEXT> ) ; return ; } tx_buf = malloc",
+    "origin": "existing"
+  },
+  {
+    "id": "3edc27fabed38af2a8e0104907c05399ab4cd58abc382e99017eeabcb67a9d0a",
+    "path": "applications/system/js_app/modules/js_spi.c",
+    "source": "\"Data array must not be empty\"",
+    "translation": "\"Pole dat nesmi byt prazdne\"",
+    "context": "& tx_len ) ; if ( tx_len = = 0 ) { ret_bad_args ( mjs , <TEXT> ) ; return ; } } else {",
+    "origin": "existing"
+  },
+  {
+    "id": "a309752e29d62f76b314ea9c001cef43ad5f1a40960eb0c9eb72e40a1e8b18ca",
+    "path": "applications/system/js_app/modules/js_spi.c",
+    "source": "\"Data must be an array, arraybuf or dataview\"",
+    "translation": "\"Data musi byt pole typu Array, ArrayBuffer nebo DataView\"",
+    "context": "( mjs , ) ; return ; } } else { ret_bad_args ( mjs , <TEXT> ) ; return ; } uint32_t timeout =",
+    "origin": "existing"
+  },
+  {
+    "id": "50fda41f96075ec813b23fc7975346e4b9058456b58d424915d031bc199b4301",
+    "path": "applications/system/js_app/modules/js_spi.c",
+    "source": "\"Timeout must be a number\"",
+    "translation": "\"Casovy limit musi byt cislo\"",
+    "context": "1 ) ; if ( ! mjs_is_number ( timeout_arg ) ) { ret_bad_args ( mjs , <TEXT> ) ; if ( tx_buf_was_allocated ) free (",
+    "origin": "existing"
+  },
+  {
+    "id": "d65935668e452811218015b893caa9081c69b6ed0779b9ef2355cbcb3e2b90f2",
+    "path": "applications/system/js_app/modules/js_spi.c",
+    "source": "\"Length must not zero\"",
+    "translation": "\"Delka nesmi byt nulova\"",
+    "context": ", rx_len_arg ) ; if ( rx_len = = 0 ) { ret_bad_args ( mjs , <TEXT> ) ; return ; } uint8_t * rx_buf",
+    "origin": "existing"
+  },
+  {
+    "id": "7a1955eca4fffcf006d26b5a392af779f72f8b1afc0796d3ef197458da68d151",
+    "path": "applications/system/js_app/modules/js_spi.c",
+    "source": "\"Timeout must be a number\"",
+    "translation": "\"Casovy limit musi byt cislo\"",
+    "context": "1 ) ; if ( ! mjs_is_number ( timeout_arg ) ) { ret_bad_args ( mjs , <TEXT> ) ; free ( rx_buf ) ; return",
+    "origin": "existing"
+  },
+  {
+    "id": "b448c240bc9dddc12989b4d89fe307f6d1d738f482dac23ea3a38c7c16effda6",
+    "path": "applications/system/js_app/modules/js_spi.c",
+    "source": "\"Data array must not be empty\"",
+    "translation": "\"Pole dat nesmi byt prazdne\"",
+    "context": ", tx_buf_arg ) ; if ( data_len = = 0 ) { ret_bad_args ( mjs , <TEXT> ) ; return ; } tx_buf = malloc",
+    "origin": "existing"
+  },
+  {
+    "id": "4709256a164f0263ee5017482aeca5cc182a1938d64c9b4516e27af5e7910dfd",
+    "path": "applications/system/js_app/modules/js_spi.c",
+    "source": "\"Data array must not be empty\"",
+    "translation": "\"Pole dat nesmi byt prazdne\"",
+    "context": "& data_len ) ; if ( data_len = = 0 ) { ret_bad_args ( mjs , <TEXT> ) ; return ; } } else {",
+    "origin": "existing"
+  },
+  {
+    "id": "e605d5923c5f4634bc1545636995a805ab117a56c476904e3361a119e9b4fbb2",
+    "path": "applications/system/js_app/modules/js_spi.c",
+    "source": "\"Data must be an array, arraybuf or dataview\"",
+    "translation": "\"Data musi byt pole typu Array, ArrayBuffer nebo DataView\"",
+    "context": "( mjs , ) ; return ; } } else { ret_bad_args ( mjs , <TEXT> ) ; return ; } uint8_t * rx_buf",
+    "origin": "existing"
+  },
+  {
+    "id": "c64ab2f2555a6c704e42570057bd6e77ad7f8cb64a9b24252c7c586fe1eedd55",
+    "path": "applications/system/js_app/modules/js_storage.c",
+    "source": "\"argument 0: expected string or ArrayBuffer\"",
+    "translation": "\"argument 0: ocekava se retezec nebo ArrayBuffer\"",
+    "context": ", data , & len ) ; } else { JS_ERROR_AND_RETURN ( mjs , MJS_BAD_ARGS_ERROR , <TEXT> ) ; } File * file = JS_GET_CONTEXT",
+    "origin": "existing"
+  },
+  {
+    "id": "8907a0460d2fdfe934c2442bb58bc7d01f17fc5f12a454f22f6564aebda6d785",
+    "path": "applications/system/js_app/modules/js_subghz/js_subghz.c",
+    "source": "\"Radio is not setup\"",
+    "translation": "\"Radio neni nastaveno\"",
+    "context": "; if ( ! js_subghz - > radio_device ) { mjs_prepend_errorf ( mjs , MJS_INTERNAL_ERROR , <TEXT> ) ; mjs_return ( mjs , MJS_UNDEFINED )",
+    "origin": "existing"
+  },
+  {
+    "id": "255e98ca24036550c443e085a93fc0fa677f04583cc419a549fb1222c5a22a05",
+    "path": "applications/system/js_app/modules/js_subghz/js_subghz.c",
+    "source": "\"Radio is not in IDLE state\"",
+    "translation": "\"Radio neni ve stavu IDLE\"",
+    "context": "( js_subghz - > state ! = JsSubghzRadioStateIDLE ) { mjs_prepend_errorf ( mjs , MJS_INTERNAL_ERROR , <TEXT> ) ; mjs_return ( mjs , MJS_UNDEFINED )",
+    "origin": "existing"
+  },
+  {
+    "id": "192412757d6816cc601fc5c3a1f4a0ce54407775382892de6ef61e229b20793a",
+    "path": "applications/system/js_app/modules/js_subghz/js_subghz.c",
+    "source": "\"Frequency must be a number\"",
+    "translation": "\"Frekvence musi byt cislo\"",
+    "context": "; if ( ! mjs_is_number ( frequency_arg ) ) { mjs_prepend_errorf ( mjs , MJS_INTERNAL_ERROR , <TEXT> ) ; mjs_return ( mjs , MJS_UNDEFINED )",
+    "origin": "existing"
+  },
+  {
+    "id": "889c1063bb901fd34f674178ee8ffac911e1aa046bc0748947f5207af286b17a",
+    "path": "applications/system/js_app/modules/js_subghz/js_subghz.c",
+    "source": "\"Invalid frequency\"",
+    "translation": "\"Neplatna frekvence\"",
+    "context": "( js_subghz - > radio_device , frequency ) ) { mjs_prepend_errorf ( mjs , MJS_INTERNAL_ERROR , <TEXT> ) ; mjs_return ( mjs , MJS_UNDEFINED )",
+    "origin": "existing"
+  },
+  {
+    "id": "89b760f6c6685ef3962bfc1da312be322a4b11d24661cd6dbcfca61851d8b3cc",
+    "path": "applications/system/js_app/modules/js_subghz/js_subghz.c",
+    "source": "\"File must be a string\"",
+    "translation": "\"Nazev souboru musi byt textovy retezec\"",
+    "context": "; if ( ! mjs_is_string ( file ) ) { mjs_prepend_errorf ( mjs , MJS_INTERNAL_ERROR , <TEXT> ) ; mjs_return ( mjs , MJS_UNDEFINED )",
+    "origin": "existing"
+  },
+  {
+    "id": "052788a70bbe947569a52cdb313c5f8ff230d73d49270c46c45569281e7761dc",
+    "path": "applications/system/js_app/modules/js_subghz/js_subghz.c",
+    "source": "\"Failed to get file path\"",
+    "translation": "\"Nepodarilo se ziskat cestu k souboru\"",
+    "context": ", NULL ) ; if ( ! file_path ) { mjs_prepend_errorf ( mjs , MJS_INTERNAL_ERROR , <TEXT> ) ; mjs_return ( mjs , MJS_UNDEFINED )",
+    "origin": "existing"
+  },
+  {
+    "id": "c58624bc0f2cc4f116e9b5eecb488709846223d15cac9ff97f7e7d1f1c048e46",
+    "path": "applications/system/js_app/modules/js_subghz/js_subghz.c",
+    "source": "\"Failed to open file\"",
+    "translation": "\"Nepodarilo se otevrit soubor\"",
+    "context": "flipper_format_free ( fff_file ) ; furi_record_close ( RECORD_STORAGE ) ; mjs_prepend_errorf ( mjs , MJS_INTERNAL_ERROR , <TEXT> ) ; mjs_return ( mjs , MJS_UNDEFINED )",
+    "origin": "existing"
+  },
+  {
+    "id": "897d9552c3d314d8c3795ce7edae8017e4f7d238dc9331ac507007f2d7aebb56",
+    "path": "applications/system/js_app/modules/js_subghz/js_subghz.c",
+    "source": "\"Missing or incorrect header\"",
+    "translation": "\"Chybejici nebo nespravna hlavicka\"",
+    "context": "( fff_file , temp_str , & temp_data32 ) ) { mjs_prepend_errorf ( mjs , MJS_INTERNAL_ERROR , <TEXT> ) ; break ; } if ( (",
+    "origin": "existing"
+  },
+  {
+    "id": "47f57d911784189ae1954cc50442af4709c0c3769e83817665ba4058e4e27db1",
+    "path": "applications/system/js_app/modules/js_subghz/js_subghz.c",
+    "source": "\"Type or version mismatch\"",
+    "translation": "\"Nesouhlasi typ nebo verze\"",
+    "context": "& temp_data32 = = SUBGHZ_KEY_FILE_VERSION ) { } else { mjs_prepend_errorf ( mjs , MJS_INTERNAL_ERROR , <TEXT> ) ; break ; } if ( !",
+    "origin": "existing"
+  },
+  {
+    "id": "e07f0e46917f96fc83d2bc4d114bbc991e4ec3bd804c1a8aafbd3e250256c6fc",
+    "path": "applications/system/js_app/modules/js_subghz/js_subghz.c",
+    "source": "\"Missing Frequency\"",
+    "translation": "\"Chybi frekvence\"",
+    "context": ", , & frequency , 1 ) ) { mjs_prepend_errorf ( mjs , MJS_INTERNAL_ERROR , <TEXT> ) ; break ; } if ( !",
+    "origin": "existing"
+  },
+  {
+    "id": "d089d11f1816c58738200cb5298e5edff5a50460d2e71cecb4ed33db2e24e147",
+    "path": "applications/system/js_app/modules/js_subghz/js_subghz.c",
+    "source": "\"Unsupported frequency\"",
+    "translation": "\"Nepodporovana frekvence\"",
+    "context": "( js_subghz - > radio_device , frequency ) ) { mjs_prepend_errorf ( mjs , MJS_INTERNAL_ERROR , <TEXT> ) ; break ; } if ( !",
+    "origin": "existing"
+  },
+  {
+    "id": "7030d1cab94295a200d5cf56975f20defa6a0809172701de28da459ae02121ff",
+    "path": "applications/system/js_app/modules/js_subghz/js_subghz.c",
+    "source": "\"Unknown preset\"",
+    "translation": "\"Neznamy preset\"",
+    "context": ") ; if ( preset = = FuriHalSubGhzPresetIDLE ) { mjs_prepend_errorf ( mjs , MJS_INTERNAL_ERROR , <TEXT> ) ; break ; } subghz_devices_reset ( js_subghz",
+    "origin": "existing"
+  },
+  {
+    "id": "cf698470a0659020f7cc058a9784fd9990079bf5d9735d2421bccf1531b5b588",
+    "path": "applications/system/js_app/modules/js_subghz/js_subghz.c",
+    "source": "\"Custom_preset_data size error\"",
+    "translation": "\"Custom_preset_data: chyba velikosti\"",
+    "context": "temp_data32 | | ( temp_data32 % 2 ) ) { mjs_prepend_errorf ( mjs , MJS_INTERNAL_ERROR , <TEXT> ) ; break ; } custom_preset_data = malloc",
+    "origin": "existing"
+  },
+  {
+    "id": "db73b99c5dcf5f9d9dd86ae36f7c41cf9523f99169b4ee1344cf7b7bf913c75b",
+    "path": "applications/system/js_app/modules/js_subghz/js_subghz.c",
+    "source": "\"Custom_preset_data read error\"",
+    "translation": "\"Custom_preset_data: chyba cteni\"",
+    "context": "fff_file , , custom_preset_data , temp_data32 ) ) { mjs_prepend_errorf ( mjs , MJS_INTERNAL_ERROR , <TEXT> ) ; break ; } subghz_devices_load_preset ( js_subghz",
+    "origin": "existing"
+  },
+  {
+    "id": "d3a9010eff179427e22c196323509edc129594676bb9c7622c8da41c35d78ba5",
+    "path": "applications/system/js_app/modules/js_subghz/js_subghz.c",
+    "source": "\"Missing protocol\"",
+    "translation": "\"Chybi protokol\"",
+    "context": "flipper_format_read_string ( fff_file , , temp_str ) ) { mjs_prepend_errorf ( mjs , MJS_INTERNAL_ERROR , <TEXT> ) ; break ; } bool is_raw =",
+    "origin": "existing"
+  },
+  {
+    "id": "ff2d58ffb9c3d038d6268eaa7519ed701db67c5b51b3b2c55e23fb858c5c1366",
+    "path": "applications/system/js_app/modules/js_subghz/js_subghz.c",
+    "source": "\"Failed to init transmitter\"",
+    "translation": "\"Nepodarilo se inicializovat vysilac\"",
+    "context": "temp_str ) ) ; if ( ! transmitter ) { mjs_prepend_errorf ( mjs , MJS_INTERNAL_ERROR , <TEXT> ) ; break ; } SubGhzProtocolStatus status =",
+    "origin": "existing"
+  },
+  {
+    "id": "4d1cafa1f8514361cf112ebaff5fc80858379cf07f2199495abe6e496fa094c3",
+    "path": "applications/system/js_app/modules/js_subghz/js_subghz.c",
+    "source": "\"Failed to deserialize protocol\"",
+    "translation": "\"Nepodarilo se dekodovat protokol\"",
+    "context": ") ; if ( status ! = SubGhzProtocolStatusOk ) { mjs_prepend_errorf ( mjs , MJS_INTERNAL_ERROR , <TEXT> ) ; break ; } flipper_format_file_close ( fff_file",
+    "origin": "existing"
+  },
+  {
+    "id": "cf3c45887c32592b73b34f074247dc77aeb83029f908e5584e4f37b7acf8c770",
+    "path": "applications/system/js_app/modules/js_subghz/js_subghz.c",
+    "source": "\"Failed to start async tx\"",
+    "translation": "\"Nepodarilo se spustit asynchronni vysilani\"",
+    "context": "subghz_transmitter_yield , transmitter ) ) { is_sent = false ; mjs_prepend_errorf ( mjs , MJS_INTERNAL_ERROR , <TEXT> ) ; break ; } while ( !",
+    "origin": "existing"
+  },
+  {
+    "id": "7f428dc74ddd877f59d1e22a44e0ff2e103ada22af0df7c20d88eed6c4e4937c",
+    "path": "applications/system/js_app/modules/js_tests.c",
+    "source": "\"expected %d, found %d\"",
+    "translation": "\"ocekavano %d, nalezeno %d\"",
+    "context": ", expected , result ) ; } else { mjs_prepend_errorf ( mjs , MJS_INTERNAL_ERROR , <TEXT> , expected , result ) ; } }",
+    "origin": "existing"
+  },
+  {
+    "id": "f8eecfdeab379a55fb1a30c0d50e715b785075b2d4e1efe63a065bb713298fbd",
+    "path": "applications/system/js_app/modules/js_tests.c",
+    "source": "\"expected \\\"%s\\\", found \\\"%s\\\"\"",
+    "translation": "\"ocekavano \\\"%s\\\", nalezeno \\\"%s\\\"\"",
+    "context": ", expected , result ) ; } else { mjs_prepend_errorf ( mjs , MJS_INTERNAL_ERROR , <TEXT> , expected , result ) ; } }",
+    "origin": "existing"
+  },
+  {
+    "id": "be2f67c1fe9f0ded75339bb97356f188eb3707672da4a205b157125fca8b6590",
+    "path": "applications/system/js_app/modules/js_tests.c",
+    "source": "\"expected %s, found %s\"",
+    "translation": "\"ocekavano %s, nalezeno %s\"",
+    "context": "result ? : ) ; } else { mjs_prepend_errorf ( mjs , MJS_INTERNAL_ERROR , <TEXT> , expected ? : , result",
+    "origin": "existing"
+  },
+  {
+    "id": "aa4f209300486f151623818afbaf1a4992bcf793ee9e4c6cf1abec5427befb4c",
+    "path": "applications/system/js_app/modules/js_tests.c",
+    "source": "\"type mismatch (expected %s, result %s)\"",
+    "translation": "\"nesouhlasi typ (ocekavano %s, vysledek %s)\"",
+    "context": "? : ) ; } } else { JS_ERROR_AND_RETURN ( mjs , MJS_INTERNAL_ERROR , <TEXT> , mjs_typeof ( expected_arg ) , mjs_typeof (",
+    "origin": "existing"
+  },
+  {
+    "id": "1dfcc7bbc38d6986c86ff433c309b0a8e21e56694a1fee71fc9f1c11165c9aa1",
+    "path": "applications/system/js_app/modules/js_tests.c",
+    "source": "\"expected %f found %f (tolerance=%f)\"",
+    "translation": "\"ocekavano %f, nalezeno %f (tolerance=%f)\"",
+    "context": "ABS ( expected - result ) > epsilon ) { mjs_prepend_errorf ( mjs , MJS_INTERNAL_ERROR , <TEXT> , expected , result , epsilon ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "4b9efdab1e633f1187c186c6d4ea9766964841e809cf8f1a8d763f5f396724a0",
+    "path": "applications/system/js_app/modules/js_usbdisk/js_usbdisk.c",
+    "source": "\"SCSI is not started\"",
+    "translation": "\"SCSI neni spusteno\"",
+    "context": "; if ( ! usbdisk - > usb ) { mjs_prepend_errorf ( mjs , MJS_INTERNAL_ERROR , <TEXT> ) ; mjs_return ( mjs , MJS_UNDEFINED )",
+    "origin": "existing"
+  },
+  {
+    "id": "15890490d5498c97a97d27ae4d1d5e041818804f0c9cfeed58b88b72335972b6",
+    "path": "applications/system/js_app/modules/js_vgm/js_vgm.c",
+    "source": "\"Invalid args. Pass (angle [, timeout]). Got %d args.\"",
+    "translation": "\"Neplatne argumenty. Predavej (angle [, timeout]). Predano argumentu: %d.\"",
+    "context": "num_args < 1 | | num_args > 2 ) { mjs_prepend_errorf ( mjs , MJS_BAD_ARGS_ERROR , <TEXT> , num_args ) ; mjs_return ( mjs ,",
+    "origin": "existing"
+  },
+  {
+    "id": "2cff64ff495b60f67456124a4c25d46e1fd38934bc852c6b6c650256d38dd38d",
+    "path": "applications/system/js_app/modules/js_vgm/js_vgm.c",
+    "source": "\"Invalid arg (angle).\"",
+    "translation": "\"Neplatny argument (angle).\"",
+    "context": ") ; if ( isnan ( angle ) ) { mjs_prepend_errorf ( mjs , MJS_TYPE_ERROR , <TEXT> ) ; mjs_return ( mjs , mjs_mk_undefined (",
+    "origin": "existing"
+  },
+  {
+    "id": "3f9e8234e7a4f59bb505059cf304b9a5b8e3db4c96f9b0e2f6fd28fc7fb6aac7",
+    "path": "applications/system/menu_styles/ps4.c",
+    "source": "\"Start\"",
+    "translation": "\"Spustit\"",
+    "context": "canvas , x , y + height / 2 + 1 , AlignCenter , AlignTop , <TEXT> ) ; canvas_set_color ( canvas , ColorBlack )",
+    "origin": "existing"
+  },
+  {
+    "id": "2249f6d2ec2a778568f21a6fcf315d35c74c9a02f4a460edbd9678816fb22df9",
+    "path": "applications/system/mfkey/mfkey.c",
+    "source": "\"Cracking: %d/%d - in prog.\"",
+    "translation": "\"Louskani: %d/%d - probiha\"",
+    "context": "- > eta_total = 0 ; } snprintf ( draw_str , sizeof ( draw_str ) , <TEXT> , program_state - > num_completed , program_state -",
+    "origin": "existing"
+  },
+  {
+    "id": "60b90efb6fc24d43ecfe26135f10daafd710ea0541e2e912375c466ecbdd7cde",
+    "path": "applications/system/mfkey/mfkey.c",
+    "source": "\"Round: %d/%d - ETA %02d Sec\"",
+    "translation": "\"Kolo: %d/%d - odhad %02d s\"",
+    "context": "118 , progress , draw_str ) ; snprintf ( draw_str , sizeof ( draw_str ) , <TEXT> , ( program_state - > search ) +",
+    "origin": "existing"
+  },
+  {
+    "id": "b27e54bb7a68a815da5237a0c1304aabcfa02874c209e54bf8481a237de52930",
+    "path": "applications/system/mfkey/mfkey.c",
+    "source": "\"Total ETA %03d Sec\"",
+    "translation": "\"Celkovy odhad %03d s\"",
+    "context": "118 , eta_round , draw_str ) ; snprintf ( draw_str , sizeof ( draw_str ) , <TEXT> , program_state - > eta_total ) ; elements_progress_bar_with_text",
+    "origin": "existing"
+  },
+  {
+    "id": "5f20b978b53aa93c7d20fa09944cb5f5d80214896479cf3e54b9888002594be6",
+    "path": "applications/system/mfkey/mfkey.c",
+    "source": "\"Dict solves: %d (in progress)\"",
+    "translation": "\"Nalezeno ve slovniku: %d (probiha)\"",
+    "context": "> mfkey_state = = DictionaryAttack ) { snprintf ( draw_str , sizeof ( draw_str ) , <TEXT> , program_state - > cracked ) ; canvas_draw_str_aligned",
+    "origin": "existing"
+  },
+  {
+    "id": "339f730a160a5abb595ea6e41289e121eb469797c5416de175332c9008519614",
+    "path": "applications/system/mfkey/mfkey.c",
+    "source": "\"Keys in dict: %d\"",
+    "translation": "\"Klice ve slovniku: %d\"",
+    "context": "AlignLeft , AlignTop , draw_str ) ; snprintf ( draw_str , sizeof ( draw_str ) , <TEXT> , program_state - > dict_count ) ; canvas_draw_str_aligned",
+    "origin": "existing"
+  },
+  {
+    "id": "4e4b3898c9f643073c54826363f6fa874a150b0c808a03c252d24071a7944efa",
+    "path": "applications/system/mfkey/mfkey.c",
+    "source": "\"Complete\"",
+    "translation": "\"Dokonceno\"",
+    "context": ", 1 ) ; canvas_draw_str_aligned ( canvas , 64 , 31 , AlignCenter , AlignTop , <TEXT> ) ; snprintf ( draw_str , sizeof (",
+    "origin": "existing"
+  },
+  {
+    "id": "8ba2e3188f5eaea4422ec5889aabd708816b5a63ceca86a3e818fc8f3b80fd4b",
+    "path": "applications/system/mfkey/mfkey.c",
+    "source": "\"Keys added to user dict: %d\"",
+    "translation": "\"Klice pridane do uzivatelskeho slovniku: %d\"",
+    "context": "AlignCenter , AlignTop , ) ; snprintf ( draw_str , sizeof ( draw_str ) , <TEXT> , program_state - > unique_cracked ) ; canvas_draw_str_aligned",
+    "origin": "existing"
+  },
+  {
+    "id": "8b26904f75fee112353e21bd2543be9c3093b555d2b929c9fc244dfbe80db577",
+    "path": "applications/system/mfkey/mfkey.c",
+    "source": "\"Ready\"",
+    "translation": "\"Pripraveno\"",
+    "context": "= Ready ) { canvas_draw_str_aligned ( canvas , 50 , 30 , AlignLeft , AlignTop , <TEXT> ) ; elements_button_center ( canvas , )",
+    "origin": "existing"
+  },
+  {
+    "id": "f3f7aefbf513fad25668fa5914af0ca0d2d1bce52b559f4d6ace9de397a960c1",
+    "path": "applications/system/mfkey/mfkey.c",
+    "source": "\"Start\"",
+    "translation": "\"Spustit\"",
+    "context": ", 50 , 30 , AlignLeft , AlignTop , ) ; elements_button_center ( canvas , <TEXT> ) ; elements_button_right ( canvas , )",
+    "origin": "existing"
+  },
+  {
+    "id": "8d0741cc2219f1078349f384ff0e19463e0b9b16f46d90e20f2821f0c4864f19",
+    "path": "applications/system/mfkey/mfkey.c",
+    "source": "\"Help\"",
+    "translation": "\"Napoveda\"",
+    "context": "AlignTop , ) ; elements_button_center ( canvas , ) ; elements_button_right ( canvas , <TEXT> ) ; } else if ( program_state -",
+    "origin": "existing"
+  },
+  {
+    "id": "8b4af589f6a8b44ea146958120e735ca59618607515525836a0dd2a62b0a20f6",
+    "path": "applications/system/mfkey/mfkey.c",
+    "source": "\"Collect nonces by reading\"",
+    "translation": "\"Ziskej nonce ctenim\"",
+    "context": "= Help ) { canvas_draw_str_aligned ( canvas , 7 , 20 , AlignLeft , AlignTop , <TEXT> ) ; canvas_draw_str_aligned ( canvas , 7 ,",
+    "origin": "existing"
+  },
+  {
+    "id": "82355f6d27db983f5627f2de2397548f4fd2269db595eaeebabbe23037e1dc30",
+    "path": "applications/system/mfkey/mfkey.c",
+    "source": "\"tag or reader in NFC app:\"",
+    "translation": "\"tagu nebo ctecky v aplikaci NFC:\"",
+    "context": ", ) ; canvas_draw_str_aligned ( canvas , 7 , 30 , AlignLeft , AlignTop , <TEXT> ) ; canvas_draw_str_aligned ( canvas , 7 ,",
+    "origin": "existing"
+  },
+  {
+    "id": "656e992219b971d061973abb600007f3d8dcc55a7282b76afb149dabbea4e547",
+    "path": "applications/system/mfkey/mfkey.c",
+    "source": "\"Error\"",
+    "translation": "\"Chyba\"",
+    "context": "= Error ) { canvas_draw_str_aligned ( canvas , 50 , 25 , AlignLeft , AlignTop , <TEXT> ) ; if ( program_state - > err",
+    "origin": "existing"
+  }
+]

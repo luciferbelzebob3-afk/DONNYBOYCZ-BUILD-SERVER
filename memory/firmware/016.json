@@ -1,0 +1,1602 @@
+[
+  {
+    "id": "cdbf8e1fd94ff43b29a63ef3f1e9e2a3b27d55bde30c006267ed7c3e48179b23",
+    "path": "applications/system/find_my_flipper/scenes/findmy_scene_config.c",
+    "source": "\"Matthew KuKanich, Thanks to Chapoly1305, WillyJL, OpenHaystack, Testers\"",
+    "translation": "\"Matthew KuKanich, diky Chapoly1305, WillyJL, OpenHaystack a testerum\"",
+    "context": "> state . show_mac ? : ) ; item = variable_item_list_add ( var_item_list , <TEXT> , 1 , NULL , NULL ) ;",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "09f30e4b0d28f226ca8d3b355f877a382c0cd72cd6c53dc35924a1ba548be1ad",
+    "path": "applications/system/hid_app/scenes/hid_scene_start.c",
+    "source": "\"PushToTalk\"",
+    "translation": "\"Stiskem mluvit\"",
+    "context": ", HidSubmenuIndexMouseJigglerStealth , hid_scene_start_submenu_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , HidSubmenuIndexPushToTalk , hid_scene_start_submenu_callback , app ) ;",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "02033e5ea7cfb2197a0b859dcab88370fdd718fe96f04ba1b21ea858aa066957",
+    "path": "applications/system/nice_o_code/nice_o_code.c",
+    "source": "\"Capture remote\"",
+    "translation": "\"Zachytit ovladac\"",
+    "context": "scene ) { case NiceOSceneMenu : { static const char * items [ ] = { <TEXT> , , } ; for (",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "e62fa158da9b66073a9a6217e17d95e72d5472c7faebfae10c38f4a18c14b307",
+    "path": "applications/system/nice_o_code/nice_o_code.c",
+    "source": "\"Decode RAW file\"",
+    "translation": "\"Dekodovat RAW\"",
+    "context": "{ case NiceOSceneMenu : { static const char * items [ ] = { , <TEXT> , } ; for ( uint8_t i",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "9a7e7f12035970ba177960d3a6f51fd6e9459f8b3cc2e2b0f04b499afa6646fd",
+    "path": "applications/system/nice_o_code/nice_o_code.c",
+    "source": "\"4+ presses, do not hold\"",
+    "translation": "\"4+ stisky, nedrzet\"",
+    "context": ", 53 , 128 , 11 ) ; canvas_draw_str ( canvas , 4 , 62 , <TEXT> ) ; break ; } case NiceOSceneCapture :",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "07f5886436f6dedd4d0b2cd878c796ec23436dd478ffaa601ec0c1adaf6bfb9b",
+    "path": "applications/system/nice_o_code/nice_o_code.c",
+    "source": "\"Presses %u/%u   %lupkt\"",
+    "translation": "\"Stisky %u/%u   %lupkt\"",
+    "context": "> packets ) ; } else { snprintf ( buf , sizeof ( buf ) , <TEXT> , app - > key_count , NICE_O_MIN_KEYS ,",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "a1cc8808f81bc1383830689036ffe2724d097360f3ecd19635e356c78f90e314",
+    "path": "applications/system/nice_o_code/nice_o_code.c",
+    "source": "\"Back\"",
+    "translation": "\"Zpet\"",
+    "context": "= NICE_O_MIN_KEYS ) { elements_button_center ( canvas , ) ; } elements_button_left ( canvas , <TEXT> ) ; break ; } case NiceOSceneRaw :",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "1829a48655755038fb57e53aa8b84d8566d71313959678864ab5dd464299335d",
+    "path": "applications/system/nice_o_code/nice_o_code.c",
+    "source": "\"Back\"",
+    "translation": "\"Zpet\"",
+    "context": ", 49 , furi_string_get_cstr ( app - > status ) ) ; elements_button_left ( canvas , <TEXT> ) ; break ; } case NiceOSceneSolve :",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "003e4266723fdc2fd621fb660d83f82e272328048758679d51ce6e8c541738e6",
+    "path": "applications/system/nice_o_code/nice_o_code.c",
+    "source": "\"Save\"",
+    "translation": "\"Ulozit\"",
+    "context": "canvas_draw_str ( canvas , 6 , 49 , buf ) ; } elements_button_center ( canvas , <TEXT> ) ; elements_button_right ( canvas , )",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "3117adcfed2697c3745b4ef6bc5801303d290c3645c835be2313115450fbf3e6",
+    "path": "applications/system/nice_o_code/nice_o_code.c",
+    "source": "\"New\"",
+    "translation": "\"Novy\"",
+    "context": ", buf ) ; } elements_button_center ( canvas , ) ; elements_button_right ( canvas , <TEXT> ) ; } else { elements_multiline_text_aligned ( canvas",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "3a9d8bdbafefa174ebc22a3d78c3849b9f88618d2a9931072fe711c98c5844f4",
+    "path": "applications/system/nice_o_code/nice_o_code.c",
+    "source": "\"Press %u: %010llX\"",
+    "translation": "\"Stisk %u: %010llX\"",
+    "context": "( app - > key_count - 1 ) ; furi_string_printf ( app - > status , <TEXT> , app - > key_count , key &",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "329ba06353ebb700388bfa8e4a336a914fafbe14095748ddd6df212fd51cc781",
+    "path": "applications/system/nice_o_code/nice_o_code.c",
+    "source": "\"Not a RAW capture\"",
+    "translation": "\"Neni RAW zaznam\"",
+    "context": "* app ) { DialogMessage * message = dialog_message_alloc ( ) ; dialog_message_set_header ( message , <TEXT> , 64 , 8 , AlignCenter , AlignTop",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "a50eafcdb7dd8daf82b78b954310fb39a96d38aac2fbbbafdaec7cfe1849397c",
+    "path": "applications/system/nice_o_code/nice_o_code.c",
+    "source": "\"Only a Read RAW capture\\nholds samples to decode.\\nThis file holds a key.\"",
+    "translation": "\"Vzorky ma jen RAW\\nzaznam. Tento soubor\\nobsahuje klic.\"",
+    "context": ", , 64 , 8 , AlignCenter , AlignTop ) ; dialog_message_set_text ( message , <TEXT> , 64 , 36 , AlignCenter , AlignCenter",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "9f14f11b67a5936d1f2a912d65e10698ec50824759556fe01f291ca8d88d8e16",
+    "path": "applications/system/nice_o_code/nice_o_code.c",
+    "source": "\"Idle\"",
+    "translation": "\"Neaktivni\"",
+    "context": "- > notifications = furi_record_open ( RECORD_NOTIFICATION ) ; app - > status = furi_string_alloc_set ( <TEXT> ) ; app - > progress = furi_string_alloc",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "0cdb503619ba7853d7afff3971ec8f30340bca4e288042c2789a356d30821671",
+    "path": "applications/system/nice_o_code/nice_o_code.c",
+    "source": "\"Reading file\"",
+    "translation": "\"Ctu soubor\"",
+    "context": "= 1 ) { nice_o_reset_capture ( app ) ; furi_string_set ( app - > status , <TEXT> ) ; furi_mutex_release ( app - > mutex",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "3bbaa35bf20233597795683ac0000671a9347c68d8b927685f148a34cebb6b03",
+    "path": "applications/system/nice_o_code/nice_o_code.c",
+    "source": "\"No file picked\"",
+    "translation": "\"Soubor nevybran\"",
+    "context": "- > scene = NiceOSceneRaw ; } else { furi_string_set ( app - > status , <TEXT> ) ; } } else { nice_o_reset_capture (",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "2c183499f2430327893e49040ce05da2b823d4ecf94d4188d50e3637bfeb464e",
+    "path": "applications/system/nice_o_code/nice_o_code.c",
+    "source": "\"Listening 433.92\"",
+    "translation": "\"Nasloucham 433.92\"",
+    "context": "} } else { nice_o_reset_capture ( app ) ; furi_string_set ( app - > status , <TEXT> ) ; app - > scene = NiceOSceneCapture",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "107e225d8248762a46f418a5730d07fa4c5c4f3ac6c48e118b83a1522b267ed9",
+    "path": "applications/system/remote_analyzer/helpers/ra_sweep.c",
+    "source": "\"Unknown remote\"",
+    "translation": "\"Neznamy ovladac\"",
+    "context": "RaSweep * instance ) { return ( instance - > state = = RaSweepStateError ) ? <TEXT> : NULL ; } static bool ra_sweep_can_sweep (",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "fc3b7a886a84efc3961ff9f5714425dc8ddcc7cc37d6080ab3e83eba010883fc",
+    "path": "applications/system/remote_analyzer/plugins/decode_raw/ra_raw_plugin.c",
+    "source": "\"\\n\\nSeen %lu times\"",
+    "translation": "\"\\n\\nPrijato %lukrat\"",
+    "context": "; } if ( entry - > count > 1 ) { furi_string_cat_printf ( out , <TEXT> , ( unsigned long ) entry - >",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "d807e0f5436677792f424830dfd684ddd28353bf12d86197660149043b954fe9",
+    "path": "applications/system/remote_analyzer/plugins/decode_raw/ra_raw_plugin.c",
+    "source": "\"Not a RAW capture\"",
+    "translation": "\"Neni RAW zaznam\"",
+    "context": ", RaRawNotifyNotRaw ) ; DialogMessage * message = dialog_message_alloc ( ) ; dialog_message_set_header ( message , <TEXT> , 64 , 8 , AlignCenter , AlignTop",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "e01200c407c9d1197725db2a5185e850ebd6bf38bfc82781e16ab589a87e3d43",
+    "path": "applications/system/remote_analyzer/plugins/decode_raw/ra_raw_plugin.c",
+    "source": "\"Only a Read RAW capture\\nholds samples to decode.\\nThis file holds a key.\"",
+    "translation": "\"Vzorky ma jen RAW\\nzaznam. Tento soubor\\nobsahuje klic.\"",
+    "context": ", , 64 , 8 , AlignCenter , AlignTop ) ; dialog_message_set_text ( message , <TEXT> , 64 , 36 , AlignCenter , AlignCenter",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "c0e836c1791f9c62eda70745f154ca81dd159abb0ebcb75f1d4135bf2827cb09",
+    "path": "applications/system/remote_analyzer/plugins/decode_raw/ra_raw_plugin.c",
+    "source": "\"Nothing decoded\"",
+    "translation": "\"Nic nedekodovano\"",
+    "context": "if ( ra_raw_session . count = = 0 ) { ra_raw_view_set_done ( ra_raw_session . progress , <TEXT> , furi_string_get_cstr ( ra_raw_session . name ) )",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "387c4be48999464332f033ced30d2dcd0a0b9b631587f55ee36074e8cb65c1a4",
+    "path": "applications/system/remote_analyzer/plugins/decode_raw/ra_raw_plugin.c",
+    "source": "\"Cannot open\"",
+    "translation": "\"Nelze otevrit\"",
+    "context": ". name ) , 0 ) ; } else { ra_raw_view_set_done ( ra_raw_session . progress , <TEXT> , furi_string_get_cstr ( ra_raw_session . name ) )",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "5313822b75a5a08f18e7240e86fff01568e6378a353389207b714eff46d32a5b",
+    "path": "applications/system/remote_analyzer/plugins/decode_raw/ra_raw_view.c",
+    "source": "\"Press Back\"",
+    "translation": "\"Stiskni Zpet\"",
+    "context": "; } else { canvas_draw_str_aligned ( canvas , 64 , 48 , AlignCenter , AlignBottom , <TEXT> ) ; } } RaRawView * ra_raw_view_alloc (",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "4c98ebc6bad1677b5b21e7b86bc7ad663862f2eb08d6a08fd87af7648f7d2e26",
+    "path": "applications/system/remote_analyzer/plugins/decode_raw/ra_raw_view.c",
+    "source": "\"Decoding\"",
+    "translation": "\"Dekoduji\"",
+    "context": "model - > percent ! = percent ) ; furi_string_set_str ( model - > headline , <TEXT> ) ; furi_string_set_str ( model - > detail",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "e4d1c85fbb091608d61d3b6842e0334bd9e611e35a6f68a54dbdc742bb1d8dfc",
+    "path": "applications/system/remote_analyzer/plugins/frequency_analyzer/ra_fa_view.c",
+    "source": "\"Frequency Analyzer\"",
+    "translation": "\"Analyzator frekv.\"",
+    "context": "; canvas_set_font ( canvas , FontSecondary ) ; canvas_draw_str ( canvas , 20 , 7 , <TEXT> ) ; canvas_draw_str ( canvas , 33 ,",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "140a9db7616aa4dd7c3c6ff5b01b17c41e2ba411c8718f166bec2a888c95c845",
+    "path": "applications/system/remote_analyzer/protocols/hormann_bisecur.c",
+    "source": "\"BAD\"",
+    "translation": "\"CHYBA\"",
+    "context": ". data_2 & 0 xFFFFFFFF ) , instance - > crc , valid_crc ? : <TEXT> ) ; } static const SubGhzProtocolDecoder ra_protocol_hormann_bisecur_decoder =",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "eae86a2f2f0823ef9bea56d351012956f7091908804d68a335f1ff3c76490903",
+    "path": "applications/system/remote_analyzer/protocols/kce6xxx.c",
+    "source": "\"Fields unknown\"",
+    "translation": "\"Neznama pole\"",
+    "context": "( context ) ; RaProtocolDecoderKce6xxx * instance = context ; furi_string_cat_printf ( output , <TEXT> , instance - > generic . protocol_name ,",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "ecb04031d608307d9d5828b798a4c5c50dc023656aa99b39b036ec0225433c99",
+    "path": "applications/system/remote_analyzer/protocols/nero_intro_ii.c",
+    "source": "\"Line code, edits:%u\"",
+    "translation": "\"Kod linky, zmeny:%u\"",
+    "context": "context ) ; RaProtocolDecoderNeroIntroII * instance = context ; furi_string_cat_printf ( output , <TEXT> , instance - > generic . protocol_name ,",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "d453ff76c83aca9ad83728e8dbdbad3d90db75c0b473ee090e81a8aed7050606",
+    "path": "applications/system/remote_analyzer/protocols/pc4.c",
+    "source": "\"Rolling, other fields unknown\"",
+    "translation": "\"Plovouci, dalsi pole nezname\"",
+    "context": "context ) ; RaProtocolDecoderPc4 * instance = context ; furi_string_cat_printf ( output , <TEXT> , instance - > generic . protocol_name ,",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "7c272244aa85f1c05ff60d0ed2e6ae8241186d40dc684995017acaa7ec939e92",
+    "path": "applications/system/remote_analyzer/remote_analyzer.c",
+    "source": "\"Not supported in SubGHz\"",
+    "translation": "\"Jen tento analyzator\"",
+    "context": "protocol - > name = = NULL | | ra_protocol_is_own ( protocol ) ) { return <TEXT> ; } if ( ( strcmp ( protocol",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "f029d851b3fab2c496755449cfc43fc75d360599e11545f4d81a68f72a94d9ff",
+    "path": "applications/system/remote_analyzer/remote_analyzer.c",
+    "source": "\"SubGHz: decode/replay\\r\\nonly, not full rolling\"",
+    "translation": "\"SubGHz: cteni/opakovani\\r\\nbez plneho plovouciho kodu\"",
+    "context": "0 ) & & ( subghz_protocol_decoder_base_get_type ( decoder_base ) = = SubGhzProtocolTypeDynamic ) ) { return <TEXT> ; } return ; } static void",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "09297ddb207eb509765252551c9b4d82bc9a7fd32ec663fb9abf47a78fe79168",
+    "path": "applications/system/remote_analyzer/remote_analyzer.c",
+    "source": "\"Supported in SubGHz Read\"",
+    "translation": "\"Podporuje i Sub-GHz\"",
+    "context": "( subghz_protocol_decoder_base_get_type ( decoder_base ) = = SubGhzProtocolTypeDynamic ) ) { return ; } return <TEXT> ; } static void remote_analyzer_insert_note ( FuriString *",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "3c15ac63efd284caad0431fe0b5c0c144c0a79367480dc29e5a9ad37b966d296",
+    "path": "applications/system/remote_analyzer/scenes/ra_scene_read.c",
+    "source": "\"Nothing decoded it\"",
+    "translation": "\"Signal nerozpoznan\"",
+    "context": "- > sweep ) ; ra_read_view_set_status ( app - > read_view , status , status ? <TEXT> : NULL ) ; } void ra_scene_read_on_enter (",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "b505982f45a1a187ef3bda314e31e7b4206143ae129eecc86e96df5b7c10abb4",
+    "path": "applications/system/remote_analyzer/scenes/ra_scene_read_config.c",
+    "source": "\"OFF\"",
+    "translation": "\"VYP.\"",
+    "context": "; # define COMBO_BOX_COUNT 2 static const char * const combobox_text [ COMBO_BOX_COUNT ] = { <TEXT> , , } ; # define RA_HOPPING_COUNT",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "347bddcd088d07b94a89ce64861ff5845703160d1b9120cd61828bfbaf719534",
+    "path": "applications/system/remote_analyzer/scenes/ra_scene_read_config.c",
+    "source": "\"ON\"",
+    "translation": "\"ZAP.\"",
+    "context": "define COMBO_BOX_COUNT 2 static const char * const combobox_text [ COMBO_BOX_COUNT ] = { , <TEXT> , } ; # define RA_HOPPING_COUNT 12 #",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "92af264071eddef2314ea71640a23412e5b002c75e7a4c3c8689d720bee0437c",
+    "path": "applications/system/remote_analyzer/scenes/ra_scene_read_config.c",
+    "source": "\"OFF\"",
+    "translation": "\"VYP.\"",
+    "context": "( RA_HOPPING_COUNT - 1 ) static const char * const hopping_text [ RA_HOPPING_COUNT ] = { <TEXT> , , , ,",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "26c0acb4b8f753fabc06ac9235eddcc26ff5622931f7b037da591a40a30b418e",
+    "path": "applications/system/remote_analyzer/scenes/ra_scene_read_config.c",
+    "source": "\"Frequency\"",
+    "translation": "\"Frekvence\"",
+    "context": "VariableItem * item ; uint8_t value_index ; item = variable_item_list_add ( app - > var_item_list , <TEXT> , subghz_setting_get_frequency_count ( setting ) , ra_scene_read_config_set_frequency ,",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "cfc08f1a62a474c66cea9f609c2433811fbf1938a11cf5a4be8a4e465460ac2f",
+    "path": "applications/system/remote_analyzer/scenes/ra_scene_read_config.c",
+    "source": "\"Modulation\"",
+    "translation": "\"Modulace\"",
+    "context": "ra_scene_read_config_frequency_text ( app , item ) ; item = variable_item_list_add ( app - > var_item_list , <TEXT> , subghz_setting_get_preset_count ( setting ) , ra_scene_read_config_set_modulation ,",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "2c98d0d7f6e20818e6ceff858ce757248e0f22341ee6253b9d5019b2c8b745eb",
+    "path": "applications/system/remote_analyzer/scenes/ra_scene_read_config.c",
+    "source": "\"Hopping\"",
+    "translation": "\"Preladovani\"",
+    "context": "( setting , value_index ) ) ; item = variable_item_list_add ( app - > var_item_list , <TEXT> , RA_HOPPING_COUNT , ra_scene_read_config_set_hopping , app ) ;",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "2fd15e0d79534d70f7833609532855688abf7368ee95c50af5c4b35475e4542b",
+    "path": "applications/system/remote_analyzer/scenes/ra_scene_read_config.c",
+    "source": "\"Sound\"",
+    "translation": "\"Zvuk\"",
+    "context": ", hopping_text [ value_index ] ) ; item = variable_item_list_add ( app - > var_item_list , <TEXT> , COMBO_BOX_COUNT , ra_scene_read_config_set_sound , app ) ;",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "ef2ae0a5b9d4a1bbb95c7c55e612c6f436981caef9cd4824ec4c5db110750327",
+    "path": "applications/system/remote_analyzer/scenes/ra_scene_read_config.c",
+    "source": "\"Mod. sweep\"",
+    "translation": "\"Hledani modulace\"",
+    "context": ", combobox_text [ value_index ] ) ; item = variable_item_list_add ( app - > var_item_list , <TEXT> , COMBO_BOX_COUNT , ra_scene_read_config_set_sweep , app ) ;",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "0ca8c89a13a11151141d2edfca04c9cf8ae03f8ed696ff31bc012d059325506a",
+    "path": "applications/system/remote_analyzer/scenes/ra_scene_read_config.c",
+    "source": "\"Notify\"",
+    "translation": "\"Upozornit\"",
+    "context": ", combobox_text [ value_index ] ) ; item = variable_item_list_add ( app - > var_item_list , <TEXT> , COMBO_BOX_COUNT , ra_scene_read_config_set_alert , app ) ;",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "f4181aa818037c9e062d816742ebf1e303bcc68b8e87a49c15b4437a7a40f41b",
+    "path": "applications/system/remote_analyzer/scenes/ra_scene_read_config.c",
+    "source": "\"Reset to default\"",
+    "translation": "\"Vychozi nastaveni\"",
+    "context": "( item , combobox_text [ value_index ] ) ; variable_item_list_add ( app - > var_item_list , <TEXT> , 1 , NULL , NULL ) ;",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "c58151233f1f9de5296c68d057e6f8775508bd5e64f2b04c29b9df6f0fc54095",
+    "path": "applications/system/remote_analyzer/scenes/ra_scene_start.c",
+    "source": "\"Read\"",
+    "translation": "\"Cist\"",
+    "context": "context ) { RemoteAnalyzer * app = context ; submenu_add_item ( app - > submenu , <TEXT> , RaSceneStartIndexRead , ra_scene_start_callback , app ) ;",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "776a68dfe7cb9e8a8b7ba18ca4b126cba7dfef40aafe1574ceb2cff76b62d98c",
+    "path": "applications/system/remote_analyzer/scenes/ra_scene_start.c",
+    "source": "\"Decode RAW File\"",
+    "translation": "\"Dekodovat RAW\"",
+    "context": ", RaSceneStartIndexRead , ra_scene_start_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , RaSceneStartIndexDecodeRaw , ra_scene_start_callback , app ) ;",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "88bc4a3e1a18d7b921786a5d69ee5017f99531959035e00078c03355eca85ca3",
+    "path": "applications/system/remote_analyzer/scenes/ra_scene_start.c",
+    "source": "\"Frequency Analyzer\"",
+    "translation": "\"Analyzator frekv.\"",
+    "context": ", RaSceneStartIndexDecodeRaw , ra_scene_start_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , RaSceneStartIndexFrequencyAnalyzer , ra_scene_start_callback , app ) ;",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "d18231906bee50654bdc774ee9c7846a00886f9b02412dfc0479fc8c8858b047",
+    "path": "applications/system/remote_analyzer/scenes/ra_scene_start.c",
+    "source": "\"How to use\"",
+    "translation": "\"Navod\"",
+    "context": ", RaSceneStartIndexFrequencyAnalyzer , ra_scene_start_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , RaSceneStartIndexAbout , ra_scene_start_callback , app ) ;",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "7da8059d34773a93df1ef7e71e9326b1465076a775abf24c212b8eb340031d6d",
+    "path": "applications/system/remote_analyzer/views/ra_read_view.c",
+    "source": "\"Waiting for a signal\"",
+    "translation": "\"Cekam na signal\"",
+    "context": "text ) ) { canvas_draw_str_aligned ( canvas , 64 , 33 , AlignCenter , AlignCenter , <TEXT> ) ; } else { RaReadViewCursor cursor =",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "93b669e61b5c1111d4a33d282e6f31aca4d4b582fa641fa6e11cdb4e2c5c22ca",
+    "path": "applications/system/remote_analyzer/views/ra_read_view.c",
+    "source": "\"Config\"",
+    "translation": "\"Nastaveni\"",
+    "context": "more = index > model - > scroll + RA_READ_VIEW_LINES ; } ra_read_view_draw_button ( canvas , <TEXT> , true ) ; ra_read_view_draw_button ( canvas ,",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "f1ebcc692f4e76bcdebcb755a8d0450040b0e30afc36656bae9fd6299b017dbc",
+    "path": "applications/system/seed_capturer/seed_capturer.c",
+    "source": "\"New capture\"",
+    "translation": "\"Novy zaznam\"",
+    "context": "DateTime first_seen ; } SeedCapturer ; static const char * const seed_menu [ ] = { <TEXT> , , , , }",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "f7839a5c1c953bf528968f9d9c4d18d5265c7a5b63cfe0a36b83dffe2fb01151",
+    "path": "applications/system/seed_capturer/seed_capturer.c",
+    "source": "\"Decode RAW file\"",
+    "translation": "\"Dekodovat RAW\"",
+    "context": "; } SeedCapturer ; static const char * const seed_menu [ ] = { , <TEXT> , , , } ; static",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "8746c1c9b1f5a4f758075537a1e9e67dc0c82d78986527e99571c5cf8344b136",
+    "path": "applications/system/seed_capturer/seed_capturer.c",
+    "source": "\"Delete all captures\"",
+    "translation": "\"Smazat vsechny zaznamy\"",
+    "context": "SeedCapturer ; static const char * const seed_menu [ ] = { , , <TEXT> , , } ; static void seed_draw_menu",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "46cb95757f1ee58ce466f0d87c0a5ac0b4af2e3da0dca6b7fd0f7cb7cf71c3c7",
+    "path": "applications/system/seed_capturer/seed_capturer.c",
+    "source": "\"Save\"",
+    "translation": "\"Ulozit\"",
+    "context": ") ; if ( app - > hop_count > = SEED_MIN_HOP ) elements_button_center ( canvas , <TEXT> ) ; elements_button_left ( canvas , app -",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "043e6d1542230e213e0d7e4b6d506bc2ffb930f0a4d48d2a70d36920002b8e27",
+    "path": "applications/system/seed_capturer/seed_capturer.c",
+    "source": "\"Back\"",
+    "translation": "\"Zpet\"",
+    "context": "elements_button_center ( canvas , ) ; elements_button_left ( canvas , app - > from_raw ? <TEXT> : ) ; break ; case SeedSceneWipeConfirm",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "e5c22975821657f4c43a9ec382bf58cf7878604d9ec45045e241d8d93f694d84",
+    "path": "applications/system/seed_capturer/seed_capturer.c",
+    "source": "\"Frequency\"",
+    "translation": "\"Frekvence\"",
+    "context": "SUBGHZ_PROTOCOL_RAW_NAME ) ; } flipper_format_rewind ( fff ) ; if ( ! flipper_format_read_uint32 ( fff , <TEXT> , & hz , 1 ) ) hz",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "a7425855e76d708be0e80068a5ec05d5ade79e8da3836b0a947759dbe4a5454c",
+    "path": "applications/system/seed_capturer/seed_capturer.c",
+    "source": "\"Not a RAW capture\"",
+    "translation": "\"Neni RAW zaznam\"",
+    "context": "* app ) { DialogMessage * message = dialog_message_alloc ( ) ; dialog_message_set_header ( message , <TEXT> , 64 , 8 , AlignCenter , AlignTop",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "5e21d05138c9db589bd89e88fe3e3adb79e01967ddd4de72618df4fb13c24af0",
+    "path": "applications/system/seed_capturer/seed_capturer.c",
+    "source": "\"Only a Read RAW capture\\nholds samples to decode.\\nThis file holds a key.\"",
+    "translation": "\"Vzorky ma jen RAW\\nzaznam. Tento soubor\\nobsahuje klic.\"",
+    "context": ", , 64 , 8 , AlignCenter , AlignTop ) ; dialog_message_set_text ( message , <TEXT> , 64 , 36 , AlignCenter , AlignCenter",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "aaab9e3e01f3f292c94cc1063a6474ffaa157a6c9de6d724c6d4e15ffbbed634",
+    "path": "applications/system/seed_capturer/seed_capturer.c",
+    "source": "\"Frequency\"",
+    "translation": "\"Frekvence\"",
+    "context": ", mfr - > protocol ) ) break ; if ( ! flipper_format_write_uint32 ( fff , <TEXT> , & app - > frequency , 1",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "c3183cb2067bb29e2f867b9f2dcb600094954557a492c8b717d5c15c044f63ee",
+    "path": "applications/system/seed_capturer/seed_capturer.c",
+    "source": "\"Idle\"",
+    "translation": "\"Neaktivni\"",
+    "context": "- > notifications = furi_record_open ( RECORD_NOTIFICATION ) ; app - > status = furi_string_alloc_set ( <TEXT> ) ; app - > progress = furi_string_alloc",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "1fa1076214c90b6415166b528d2f5816e81b21000c4b3070487a8e0b599154fd",
+    "path": "applications/system/seed_capturer/seed_capturer.c",
+    "source": "\"File done, %u hops\"",
+    "translation": "\"Soubor nacten, %u kodu\"",
+    "context": "app - > hop_count > = SEED_MIN_HOP ) { furi_string_printf ( app - > status , <TEXT> , app - > hop_count ) ; notification_message",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "7e417f30ced5d2ad4ede4811a6af3d644a3c4a7f456fe9712d5a74563b6a8211",
+    "path": "applications/system/seed_capturer/seed_capturer.c",
+    "source": "\"File done, %u/%u hops\"",
+    "translation": "\"Nacteno, %u/%u kodu\"",
+    "context": "notifications , & sequence_success ) ; } else { furi_string_printf ( app - > status , <TEXT> , app - > hop_count , SEED_MIN_HOP )",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "2fdea4207d6079b07fe9d9e412a23f2fdeadf0b1e566a3f4bbe568d94d0dfcb3",
+    "path": "applications/system/seed_capturer/seed_capturer.c",
+    "source": "\"Reading file\"",
+    "translation": "\"Ctu soubor\"",
+    "context": "> from_raw ) { seed_capture_reset ( app ) ; furi_string_set ( app - > status , <TEXT> ) ; furi_mutex_release ( app - > mutex",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "d24a0eb0811b1f9311dc5b9c02d9c5fed99d9689d2be4e265776ade4716d67c2",
+    "path": "applications/system/seed_capturer/seed_capturer.c",
+    "source": "\"No RAW file read\"",
+    "translation": "\"RAW soubor nenacten\"",
+    "context": "- > scene = SeedSceneCapture ; } else { furi_string_set ( app - > status , <TEXT> ) ; app - > scene = SeedSceneResult",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "8193ca13e1d5df00174f64559c5e67134238ceee38cda812abce613b759e41a7",
+    "path": "applications/system/seed_capturer/seed_capturer.c",
+    "source": "\"Press remote %u+ times\"",
+    "translation": "\"Stisknete ovladac alespon %u krat\"",
+    "context": "[ app - > freq_index ] . hz ; furi_string_printf ( app - > status , <TEXT> , SEED_MIN_HOP ) ; app - > scene",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "0967e169d35112eb188af4771170a3d80de1a413d7dcb7f027be1cb2e7555488",
+    "path": "applications/system/t5577/scenes/scene_block.c",
+    "source": "\"Page %u block %u\"",
+    "translation": "\"Str. %u blok %u\"",
+    "context": "; snprintf ( app - > name , sizeof ( app - > name ) , <TEXT> , target . page , target . block",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "ff6ee01f0514430534b9dfb8310a2e60ee10edc3320ca992e2fbcba09aee9b4d",
+    "path": "applications/system/t5577/scenes/scene_clear.c",
+    "source": "\"Clearing\"",
+    "translation": "\"Mazu heslo\"",
+    "context": "( shipped ) ; keys_dict_free ( shipped ) ; t5577_work_view_start ( app - > work_view , <TEXT> , app - > candidates > 0 ?",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "7058371df918b633032e4f64741df32892437c577340261a39230af2b0c474f4",
+    "path": "applications/system/t5577/scenes/scene_clear.c",
+    "source": "\"No password\"",
+    "translation": "\"Bez hesla\"",
+    "context": "> candidates : t5577_app_clear_attempts ( app ) ) ; t5577_work_view_set_status ( app - > work_view , <TEXT> , 0 ) ; view_dispatcher_switch_to_view ( app -",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "3d6c0a75e76b5eb5e161ecb0720fdebb63b21e6f4634f0395db35ce7043ff137",
+    "path": "applications/system/t5577/scenes/scene_clear.c",
+    "source": "\"No password\"",
+    "translation": "\"Bez hesla\"",
+    "context": "0 ; if ( app - > attempt < T5577_APP_CLEAR_OPEN_TRIES ) { strlcpy ( status , <TEXT> , sizeof ( status ) ) ; }",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "2e1602b6fed165fa2f88a5ba8465234722e5b0b6e4ea0adbc6afe66c08c8511f",
+    "path": "applications/system/t5577/scenes/scene_clear.c",
+    "source": "\"Your password\"",
+    "translation": "\"Tvoje heslo\"",
+    "context": "} else if ( app - > attempt < first ) { strlcpy ( status , <TEXT> , sizeof ( status ) ) ; }",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "3fd2728767b69da1d09c1b3206e183fa02fca6776bbbf4f7dcbc45811269dde3",
+    "path": "applications/system/t5577/scenes/scene_clear.c",
+    "source": "\"Pass %u of %u\"",
+    "translation": "\"Pokus %u z %u\"",
+    "context": "> attempt - first + 1 ; snprintf ( status , sizeof ( status ) , <TEXT> , word , app - > candidates )",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "c531238fdac7e022f808006478fb66fa821ce9848abdc74b20297ac3f9874cdc",
+    "path": "applications/system/t5577/scenes/scene_clear_result.c",
+    "source": "\"Password unknown: the\\nlist stopped part way\"",
+    "translation": "\"Heslo nezname:\\nseznam byl prerusen\"",
+    "context": ") { if ( app - > dict_failed ) { return app - > cleared ? <TEXT> : ; } if ( app -",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "c8d916436ab4b92036cd3b491a2a7bbc68244aa13aedbb8e1ab7c02bfa484177",
+    "path": "applications/system/t5577/scenes/scene_clear_result.c",
+    "source": "\"Password list stopped:\\ncheck the SD card\"",
+    "translation": "\"Seznam prerusen:\\nzkontroluj SD kartu\"",
+    "context": "if ( app - > dict_failed ) { return app - > cleared ? : <TEXT> ; } if ( app - > candidates",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "be741f849d76d9911d5d14a69db00e167d0268e165443abee86dcd41c50bc9cd",
+    "path": "applications/system/t5577/scenes/scene_clear_result.c",
+    "source": "\"Opened, but with no\\npassword list to try\"",
+    "translation": "\"Odemceno, ale bez\\nseznamu hesel\"",
+    "context": "( app - > candidates = = 0 ) { return app - > cleared ? <TEXT> : ; } return app - >",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "f82f561d80378818d9eecf6c1fefbc3452e4234ca75073f4ee850c96c2148f2d",
+    "path": "applications/system/t5577/scenes/scene_clear_result.c",
+    "source": "\"No password list:\\ncheck the SD card\"",
+    "translation": "\"Chybi seznam hesel:\\nzkontroluj SD kartu\"",
+    "context": "- > candidates = = 0 ) { return app - > cleared ? : <TEXT> ; } return app - > cleared ?",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "e767124631cfed074384585604befb3637fa2003cb73bcaf7c599fce3b18887d",
+    "path": "applications/system/t5577/scenes/scene_clear_result.c",
+    "source": "\"Opened, but by none of\\nthe words it tried\"",
+    "translation": "\"Odemceno, ale zadne\\nheslo neodpovida\"",
+    "context": "app - > cleared ? : ; } return app - > cleared ? <TEXT> : ; } void t5577_app_scene_clear_result_on_enter ( void",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "5529d8f7b4a83920b740d3fdc01b395a11443cc28d1974420a1fabeb15e45390",
+    "path": "applications/system/t5577/scenes/scene_clear_result.c",
+    "source": "\"No password matched,\\nor no tag answered\"",
+    "translation": "\"Zadne vhodne heslo\\nnebo cip neodpovedel\"",
+    "context": "> cleared ? : ; } return app - > cleared ? : <TEXT> ; } void t5577_app_scene_clear_result_on_enter ( void * context",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "9631b8dbc792727ea6715432e7bc7cb7cca6ab4ee879bf539cc0646608061fdc",
+    "path": "applications/system/t5577/scenes/scene_clear_result.c",
+    "source": "\"Opened by this password\"",
+    "translation": "\"Odemceno timto heslem\"",
+    "context": ", ( unsigned long ) app - > clear . password ) ; detail = <TEXT> ; break ; case T5577ClearFoundOpen : detail =",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "04c444b284e34bfbb69fc9cba70b2f473d516ba2925c2d9b858bc98381377c7d",
+    "path": "applications/system/t5577/scenes/scene_clear_result.c",
+    "source": "\"The tag was asking for\\nno password\"",
+    "translation": "\"Cip nevyzadoval\\nzadne heslo\"",
+    "context": "clear . password ) ; detail = ; break ; case T5577ClearFoundOpen : detail = <TEXT> ; break ; case T5577ClearFoundNothing : detail =",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "fc7e08da84e72cc4eb51f314757d7281750cc964a0adb8d617101a8eedb8c77c",
+    "path": "applications/system/t5577/scenes/scene_clear_result.c",
+    "source": "\"Cleared!\"",
+    "translation": "\"Smazano!\"",
+    "context": ", 0 , 2 , AlignLeft , AlignTop , FontPrimary , app - > cleared ? <TEXT> : ) ; uint8_t detail_y = 18",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "033bb253042460815d1eef35d79233504d55f7fdbb91e7727d1742e9d3a01756",
+    "path": "applications/system/t5577/scenes/scene_clear_result.c",
+    "source": "\"Not cleared\"",
+    "translation": "\"Nesmazano\"",
+    "context": ", 2 , AlignLeft , AlignTop , FontPrimary , app - > cleared ? : <TEXT> ) ; uint8_t detail_y = 18 ; if",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "7d1bb601100ace8ea4b8f0b267778d50119dab6d7145afb6af292821cd7770ea",
+    "path": "applications/system/t5577/scenes/scene_clear_result.c",
+    "source": "\"Save\"",
+    "translation": "\"Ulozit\"",
+    "context": ") ; widget_add_button_element ( app - > widget , GuiButtonTypeCenter , t5577_app_scene_clear_result_keepable ( app ) ? <TEXT> : , t5577_app_scene_clear_result_button , app ) ;",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "6677c2864ccf0890817631f88ff14f90083ac77b1fa45abdfe5cfde8f32c9208",
+    "path": "applications/system/t5577/scenes/scene_dict.c",
+    "source": "\"T5577 Passwords\"",
+    "translation": "\"Hesla T5577\"",
+    "context": "( app - > widget , 0 , 0 , AlignLeft , AlignTop , FontPrimary , <TEXT> ) ; FuriString * line = furi_string_alloc (",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "99d80f0bcad18bd6b42bd66c9507f577923e2c8be4674450e83ddf314669e2eb",
+    "path": "applications/system/t5577/scenes/scene_dict.c",
+    "source": "\"System dict: %lu\"",
+    "translation": "\"Systemovy: %lu\"",
+    "context": ", ) ; FuriString * line = furi_string_alloc ( ) ; furi_string_printf ( line , <TEXT> , ( unsigned long ) system_words ) ;",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "6be361c2409289bcd7c84b246561e028a78e9d9dc85b83c0e900abc67ddb31bc",
+    "path": "applications/system/t5577/scenes/scene_dict.c",
+    "source": "\"User dict: %lu\"",
+    "translation": "\"Vlastni: %lu\"",
+    "context": "AlignLeft , AlignTop , FontSecondary , furi_string_get_cstr ( line ) ) ; furi_string_printf ( line , <TEXT> , ( unsigned long ) user_words ) ;",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "a369439b2ad414c14e3b35011c08d005f0e6f553661bc63af3c638f73aa8ca9c",
+    "path": "applications/system/t5577/scenes/scene_dict.c",
+    "source": "\"Add\"",
+    "translation": "\"Pridat\"",
+    "context": ", 13 , & I_Key_39x36 ) ; widget_add_button_element ( app - > widget , GuiButtonTypeCenter , <TEXT> , t5577_app_scene_dict_button , app ) ; if (",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "9dcffcdabca5f8b3d83cc857c50dbb32376c77a86e2eef568f13ec37006ce40b",
+    "path": "applications/system/t5577/scenes/scene_dict.c",
+    "source": "\"List\"",
+    "translation": "\"Seznam\"",
+    "context": "if ( user_words > 0 ) { widget_add_button_element ( app - > widget , GuiButtonTypeRight , <TEXT> , t5577_app_scene_dict_button , app ) ; } view_dispatcher_switch_to_view",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "ecf0f6dbe96a0802b3be3e9ab9df77368f1134ef6d65f6916458c26cdd497bc7",
+    "path": "applications/system/t5577/scenes/scene_dict_add.c",
+    "source": "\"Password in hex\"",
+    "translation": "\"Heslo hex\"",
+    "context": "context ) { T5577App * app = context ; byte_input_set_header_text ( app - > byte_input , <TEXT> ) ; byte_input_set_result_callback ( app - > byte_input",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "e509499864d0700617cb4458ec385dda6879a0f89349282ebc9cfe3b60321411",
+    "path": "applications/system/t5577/scenes/scene_dict_delete.c",
+    "source": "\"Delete?\"",
+    "translation": "\"Smazat?\"",
+    "context": "- > widget , 0 , 2 , AlignLeft , AlignTop , FontPrimary , found ? <TEXT> : ) ; FuriString * line =",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "585d481a7ff7881b1cb7c719a6b74afe9607b6ae28b00c55a4d70b0d8f672705",
+    "path": "applications/system/t5577/scenes/scene_dict_delete.c",
+    "source": "\"Gone\"",
+    "translation": "\"Smazano\"",
+    "context": "widget , 0 , 2 , AlignLeft , AlignTop , FontPrimary , found ? : <TEXT> ) ; FuriString * line = furi_string_alloc (",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "14f80bb2c0e6a5e163f14df907a1c4c24a80e376c5707e2bc4fbb9162e5407ae",
+    "path": "applications/system/t5577/scenes/scene_dict_delete.c",
+    "source": "\"Clear Password stops trying it\"",
+    "translation": "\"Uz se nebude zkouset\"",
+    "context": "- > widget , 0 , 34 , 128 , 18 , AlignLeft , AlignTop , <TEXT> , false ) ; widget_add_button_element ( app -",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "b7ab5fc2bbf7280ab152e7f01c325ea1724378c175fe84097987591951472ada",
+    "path": "applications/system/t5577/scenes/scene_dict_delete.c",
+    "source": "\"Delete\"",
+    "translation": "\"Smazat\"",
+    "context": "AlignTop , , false ) ; widget_add_button_element ( app - > widget , GuiButtonTypeRight , <TEXT> , t5577_app_scene_dict_delete_button , app ) ; } else",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "f93765ba66d1395e4793ce987f5db780e7114867761efc85dad0161deee5246c",
+    "path": "applications/system/t5577/scenes/scene_dict_delete.c",
+    "source": "\"That word is no longer in the list\"",
+    "translation": "\"Heslo uz v seznamu neni\"",
+    "context": "- > widget , 0 , 20 , 128 , 22 , AlignLeft , AlignTop , <TEXT> , false ) ; } furi_string_free ( line",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "0427fbbb8915818f946694ad6c99c10b16b846def1dbd9023d31a476dd68e2e1",
+    "path": "applications/system/t5577/scenes/scene_dict_delete.c",
+    "source": "\"Cancel\"",
+    "translation": "\"Zrusit\"",
+    "context": "furi_string_free ( line ) ; widget_add_button_element ( app - > widget , GuiButtonTypeLeft , found ? <TEXT> : , t5577_app_scene_dict_delete_button , app ) ;",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "08033b05d7ba1fd69155c68c1524f639b61f6c5b36ef3dfc1bf5609b31b10ae3",
+    "path": "applications/system/t5577/scenes/scene_dict_delete.c",
+    "source": "\"Back\"",
+    "translation": "\"Zpet\"",
+    "context": "line ) ; widget_add_button_element ( app - > widget , GuiButtonTypeLeft , found ? : <TEXT> , t5577_app_scene_dict_delete_button , app ) ; view_dispatcher_switch_to_view (",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "d57d09b1626f697f229651b45bef2773f98672815e4a1d9c237bfb35a0fd06fd",
+    "path": "applications/system/t5577/scenes/scene_dict_delete.c",
+    "source": "\"Deleted\"",
+    "translation": "\"Smazano\"",
+    "context": "; keys_dict_free ( dict ) ; } if ( deleted ) { t5577_app_say ( app , <TEXT> , ) ; } else { FURI_LOG_E",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "2052ff66c82756e253b2c5c29a98be0be620c5b60c30a9f4075c41ecafa9c0b0",
+    "path": "applications/system/t5577/scenes/scene_dict_delete.c",
+    "source": "\"Clear Password will\\nstop trying it\"",
+    "translation": "\"Heslo uz se nebude\\nzkouset\"",
+    "context": "( dict ) ; } if ( deleted ) { t5577_app_say ( app , , <TEXT> ) ; } else { FURI_LOG_E ( TAG",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "9e3816165f3121e149bf0bea6c650df1435936f8ff9d3e6626980d33a1823fe2",
+    "path": "applications/system/t5577/scenes/scene_dict_delete.c",
+    "source": "\"Not deleted\"",
+    "translation": "\"Nesmazano\"",
+    "context": "( TAG , , ( unsigned long ) index ) ; t5577_app_say ( app , <TEXT> , ) ; } KeysDict * left",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "3f8db9fa049d573f1d4f8ff19fa3cb79b1371b03893f8b649c2b4dd411d679e7",
+    "path": "applications/system/t5577/scenes/scene_dict_delete.c",
+    "source": "\"Could not write to\\nthe SD card\"",
+    "translation": "\"Nelze zapsat\\nna SD kartu\"",
+    "context": ", , ( unsigned long ) index ) ; t5577_app_say ( app , , <TEXT> ) ; } KeysDict * left = keys_dict_alloc",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "0c52dc07ee4ece81b3a61d6998c2120123a26c66e5e39fe0621e1b7df36b305f",
+    "path": "applications/system/t5577/scenes/scene_dict_list.c",
+    "source": "\"Select to delete:\"",
+    "translation": "\"Vyber ke smazani:\"",
+    "context": "; submenu_reset ( app - > submenu ) ; submenu_set_header ( app - > submenu , <TEXT> ) ; KeysDict * dict = keys_dict_alloc (",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "bea0928200684f341d243650a31be0b5992ed9285fdfb95d94d0ea7b9c1ad03e",
+    "path": "applications/system/t5577/scenes/scene_edit.c",
+    "source": "\"Edit blocks\"",
+    "translation": "\"Upravit bloky\"",
+    "context": "; submenu_reset ( app - > submenu ) ; submenu_set_header ( app - > submenu , <TEXT> ) ; for ( uint8_t index = 0",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "4e991603e1e24440dc68cfda59c6bbb9f34ae0ebd8d3ccda70ae34b9fd5887c9",
+    "path": "applications/system/t5577/scenes/scene_edit.c",
+    "source": "\"Save changes\"",
+    "translation": "\"Ulozit zmeny\"",
+    "context": "dump , & app - > saved ) ) { if ( t5577_app_ask ( app , <TEXT> , , ) ) { if",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "79ba2c61607fafef0e79c94f7c4c33b904783ec20ab23f669d8034224758c96f",
+    "path": "applications/system/t5577/scenes/scene_edit.c",
+    "source": "\"Write the edited blocks\\nback to the file\"",
+    "translation": "\"Zapsat upravene bloky\\nzpet do souboru\"",
+    "context": "& app - > saved ) ) { if ( t5577_app_ask ( app , , <TEXT> , ) ) { if ( !",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "bd3c171dcfda6b5b37eaaf460158d8fdc2fd9f6ff27502fa6dbe3e886b29a07b",
+    "path": "applications/system/t5577/scenes/scene_edit.c",
+    "source": "\"Save\"",
+    "translation": "\"Ulozit\"",
+    "context": "- > saved ) ) { if ( t5577_app_ask ( app , , , <TEXT> ) ) { if ( ! t5577_file_save (",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "cd1a0a638ff58611cac7890b1a26ddd179d03f5203c0e4ae3d9d68d1ecda4aa2",
+    "path": "applications/system/t5577/scenes/scene_edit.c",
+    "source": "\"Cannot write\\nthe dump\"",
+    "translation": "\"Nelze zapsat\\nvypis\"",
+    "context": "( app - > path ) ) ) { dialog_message_show_storage_error ( app - > dialogs , <TEXT> ) ; return true ; } app -",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "f30e9858acf6da91c4c22805df00ac44ed635e63b5fb6b6190400b70efccda76",
+    "path": "applications/system/t5577/scenes/scene_edit_config.c",
+    "source": "\"Direct\"",
+    "translation": "\"Prime\"",
+    "context": "{ const char * name ; uint32_t bits ; } t5577_app_modulations [ ] = { { <TEXT> , LFRFID_T5577_MODULATION_DIRECT } , { , LFRFID_T5577_MODULATION_PSK1",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "4fa9191355639d01e4f6c9e1b67bbe8c87e803f64b49296237502c621df26d00",
+    "path": "applications/system/t5577/scenes/scene_edit_config.c",
+    "source": "\"Off\"",
+    "translation": "\"Vyp.\"",
+    "context": ", , } ; static const char * const t5577_app_switch [ ] = { <TEXT> , } ; # define T5577_APP_CONFIG_UNNAMED",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "8e08bfbaab57ab64d4e3591b219f3b8f2a693664077ed7e36855b1becdfbc2e2",
+    "path": "applications/system/t5577/scenes/scene_edit_config.c",
+    "source": "\"Modulation\"",
+    "translation": "\"Modulace\"",
+    "context": "; app - > config_item [ ConfigItemModulation ] = variable_item_list_add ( app - > config_list , <TEXT> , COUNT_OF ( t5577_app_modulations ) , t5577_app_scene_edit_config_change ,",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "78140ed8bfbd66f10879cbc1ca86a9b33c505144d34e64a808029e92c8deb409",
+    "path": "applications/system/t5577/scenes/scene_edit_config.c",
+    "source": "\"Data blocks\"",
+    "translation": "\"Datove bloky\"",
+    "context": "; app - > config_item [ ConfigItemBlocks ] = variable_item_list_add ( app - > config_list , <TEXT> , LFRFID_T5577_BLOCKS_IN_PAGE_0 , t5577_app_scene_edit_config_change , app ) ;",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "bc55c32e698bb9b2586a8e3f89b15e65c36d15b3601d93008b2bbf958870887a",
+    "path": "applications/system/t5577/scenes/scene_edit_config.c",
+    "source": "\"Password bit\"",
+    "translation": "\"Bit hesla\"",
+    "context": "; app - > config_item [ ConfigItemPassword ] = variable_item_list_add ( app - > config_list , <TEXT> , COUNT_OF ( t5577_app_switch ) , t5577_app_scene_edit_config_change ,",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "31901a2f5667d38eeb0f5b8197b170fd964e4907d675627f48cb5c7139e9158e",
+    "path": "applications/system/t5577/scenes/scene_edit_config.c",
+    "source": "\"Word\"",
+    "translation": "\"Slovo\"",
+    "context": "; app - > config_item [ ConfigItemWord ] = variable_item_list_add ( app - > config_list , <TEXT> , 1 , NULL , app ) ;",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "912cd071051bf8ea9d8a2bdac5fb14dd775e49fae24d21dab5f1bf26179b1df6",
+    "path": "applications/system/t5577/scenes/scene_file_menu.c",
+    "source": "\"Write to Tag\"",
+    "translation": "\"Zapsat na cip\"",
+    "context": ", FileMenuIndexInfo , t5577_app_scene_file_menu_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , FileMenuIndexRestore , t5577_app_scene_file_menu_callback , app ) ;",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "7628a71e78cbc3af47cc14666b7eb653ed61a7209dc5e58f1bf2185d1aba78df",
+    "path": "applications/system/t5577/scenes/scene_file_menu.c",
+    "source": "\"Edit\"",
+    "translation": "\"Upravit\"",
+    "context": ", FileMenuIndexRestore , t5577_app_scene_file_menu_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , FileMenuIndexEdit , t5577_app_scene_file_menu_callback , app ) ;",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "6f6d71e959269b91bbbf4b09156d727b4d4ddd5a367c9aeee2c404b68781c2cd",
+    "path": "applications/system/t5577/scenes/scene_file_menu.c",
+    "source": "\"Rename\"",
+    "translation": "\"Prejmenovat\"",
+    "context": ", FileMenuIndexEdit , t5577_app_scene_file_menu_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , FileMenuIndexRename , t5577_app_scene_file_menu_callback , app ) ;",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "7ed01a695150294921490e13f0f2357cf612e1a0eaefb37466a255d62f575322",
+    "path": "applications/system/t5577/scenes/scene_file_menu.c",
+    "source": "\"Delete\"",
+    "translation": "\"Smazat\"",
+    "context": ", FileMenuIndexRename , t5577_app_scene_file_menu_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , FileMenuIndexDelete , t5577_app_scene_file_menu_callback , app ) ;",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "90381c2945023615153752993d6c15b053abc91a040d4660241d57ff1457c427",
+    "path": "applications/system/t5577/scenes/scene_file_menu.c",
+    "source": "\"Nothing to write\"",
+    "translation": "\"Neni co zapsat\"",
+    "context": "} } if ( page_0 + page_1 = = 0 ) { t5577_app_say ( app , <TEXT> , ) ; return false ; }",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "da9a764c91feb4282246a3b46aff0c67bb436c00d2aa5ab52d55844fbcb0750d",
+    "path": "applications/system/t5577/scenes/scene_file_menu.c",
+    "source": "\"This dump holds no\\nblocks from a tag\"",
+    "translation": "\"Vypis neobsahuje\\nbloky z cipu\"",
+    "context": "if ( page_0 + page_1 = = 0 ) { t5577_app_say ( app , , <TEXT> ) ; return false ; } FuriString *",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "c301d0cee624796880bf40de4702d24727bd70de9839e5bd33de524496d08c64",
+    "path": "applications/system/t5577/scenes/scene_file_menu.c",
+    "source": "\"%u blocks of page 0 and\\n%u of page 1 (trace)\"",
+    "translation": "\"%u bloku strany 0 a\\n%u strany 1 (stopa)\"",
+    "context": ", , ) ; return false ; } FuriString * text = furi_string_alloc_printf ( <TEXT> , page_0 , page_1 ) ; if (",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "2bf7c8dc69ab6075928a8f62ec983907b504b54be5fcc7c88777dafe029a0775",
+    "path": "applications/system/t5577/scenes/scene_file_menu.c",
+    "source": "\"\\nNothing will read back\"",
+    "translation": "\"\\nZpetne cteni neni mozne\"",
+    "context": "dump . block [ 0 ] [ 0 ] ) ) { furi_string_cat_str ( text , <TEXT> ) ; } const bool write = t5577_app_ask",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "9b7540599b00f2ba74eb6a892e5c0617e5e249b1be78f180180f548614fca08d",
+    "path": "applications/system/t5577/scenes/scene_file_menu.c",
+    "source": "\"Write to tag\"",
+    "translation": "\"Zapsat na cip\"",
+    "context": "furi_string_cat_str ( text , ) ; } const bool write = t5577_app_ask ( app , <TEXT> , furi_string_get_cstr ( text ) , )",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "10a1fae759aa57026432dd6cc4403723c466754c6332417cbc8c50828899bde4",
+    "path": "applications/system/t5577/scenes/scene_file_menu.c",
+    "source": "\"Write\"",
+    "translation": "\"Zapsat\"",
+    "context": "} const bool write = t5577_app_ask ( app , , furi_string_get_cstr ( text ) , <TEXT> ) ; furi_string_free ( text ) ; return",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "b97cf9e4f6aa7fa05aff8a379da4b41179e2d8bd7ce16e8de9432d341edfcb01",
+    "path": "applications/system/t5577/scenes/scene_file_menu.c",
+    "source": "\"Delete %s?\"",
+    "translation": "\"Smazat %s?\"",
+    "context": "app - > path , name , true ) ; FuriString * text = furi_string_alloc_printf ( <TEXT> , furi_string_get_cstr ( name ) ) ; const",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "d1e51405dce0c7e7bcfd650658ee50d3f2171bdd5ed2229cb75ed013eacff35b",
+    "path": "applications/system/t5577/scenes/scene_file_menu.c",
+    "source": "\"Delete dump\"",
+    "translation": "\"Smazat vypis\"",
+    "context": ", furi_string_get_cstr ( name ) ) ; const bool remove = t5577_app_ask ( app , <TEXT> , furi_string_get_cstr ( text ) , )",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "4c5bc8060c4ed3d355f49fff20ba9a38c77e57d7f1729505f260d411834401dc",
+    "path": "applications/system/t5577/scenes/scene_file_menu.c",
+    "source": "\"Delete\"",
+    "translation": "\"Smazat\"",
+    "context": "; const bool remove = t5577_app_ask ( app , , furi_string_get_cstr ( text ) , <TEXT> ) ; furi_string_free ( text ) ; furi_string_free",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "afddd6846992bc1de047dd1bd4e2483d87b4ae4fe7d4645532051bf80e905f33",
+    "path": "applications/system/t5577/scenes/scene_file_menu.c",
+    "source": "\"The dump is still\\non the card\"",
+    "translation": "\"Vypis zustal\\nna karte\"",
+    "context": "- > scene_manager ) ; } } else { dialog_message_show_storage_error ( app - > dialogs , <TEXT> ) ; } } return true ; default",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "bbdadd5b776b4f41639b7439139b7e2fb3fb551fd2953ea1a770e76a272548b5",
+    "path": "applications/system/t5577/scenes/scene_password.c",
+    "source": "\"Password to try first\"",
+    "translation": "\"Prvni zkousene heslo\"",
+    "context": ", T5577AppScenePassword ) ! = 0 ; byte_input_set_header_text ( app - > byte_input , sweeping ? <TEXT> : ) ; byte_input_set_result_callback ( app -",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "591818ac38675e4e3540cf14d958a7e940705dd16b705d513d114e4029b084bd",
+    "path": "applications/system/t5577/scenes/scene_password.c",
+    "source": "\"Password of the tag\"",
+    "translation": "\"Heslo cipu\"",
+    "context": ") ! = 0 ; byte_input_set_header_text ( app - > byte_input , sweeping ? : <TEXT> ) ; byte_input_set_result_callback ( app - > byte_input",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "f17ddc4febf8cb83f135729ecb0f17b32978fd116f4146b9104897c455ebd191",
+    "path": "applications/system/t5577/scenes/scene_password.c",
+    "source": "\"Clear Password\"",
+    "translation": "\"Smazat heslo\"",
+    "context": "> scene_manager , T5577AppSceneRead ) ; return true ; } if ( t5577_app_ask ( app , <TEXT> , , ) ) { app",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "30e489d6724cf4cd519a2136051cd420a287b6219f75c703521b64df51fe33f7",
+    "path": "applications/system/t5577/scenes/scene_password.c",
+    "source": "\"Apply tag to Flipper's\\nback and don't move it\\nwhile it runs\"",
+    "translation": "\"Priloz cip na zadni\\nstranu Flipperu a\\nbehem operace nehybej\"",
+    "context": ", T5577AppSceneRead ) ; return true ; } if ( t5577_app_ask ( app , , <TEXT> , ) ) { app - >",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "d7802d3dedf85a7bd7745a7634d9dba133c632aab25f03b9abe4562df1e66d6a",
+    "path": "applications/system/t5577/scenes/scene_password.c",
+    "source": "\"Start\"",
+    "translation": "\"Spustit\"",
+    "context": ") ; return true ; } if ( t5577_app_ask ( app , , , <TEXT> ) ) { app - > password =",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "be61cbaba298b69ad21bac6ef6b992f4997f841d120137b94decfc1da192ff72",
+    "path": "applications/system/t5577/scenes/scene_read.c",
+    "source": "\"Reading\"",
+    "translation": "\"Ctu\"",
+    "context": "sizeof ( app - > dump ) ) ; t5577_work_view_start ( app - > work_view , <TEXT> , T5577_BLOCKS ) ; t5577_work_view_set_status ( app -",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "82ae45c9f58d52cbb21dccb79c547a10f093fac0feadb27512233cb07d250e46",
+    "path": "applications/system/t5577/scenes/scene_read.c",
+    "source": "\"Finding tag\"",
+    "translation": "\"Hledam cip\"",
+    "context": "- > work_view , , T5577_BLOCKS ) ; t5577_work_view_set_status ( app - > work_view , <TEXT> , 0 ) ; view_dispatcher_switch_to_view ( app -",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "0a394f8d6f2673f3e8eba623c2ffd03f6c3081bdf8ffa0bdf11b8126cda01089",
+    "path": "applications/system/t5577/scenes/scene_read.c",
+    "source": "\"Trying password\"",
+    "translation": "\"Zkousim heslo\"",
+    "context": ") { app - > step = ReadStepPassword ; t5577_work_view_set_status ( app - > work_view , <TEXT> , 0 ) ; t5577_app_step_later ( app ,",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "75f88b6b52a171e5dfdb9059c683566914042ee212fb8dc81b08ef784de0389e",
+    "path": "applications/system/t5577/scenes/scene_read.c",
+    "source": "\"P%u block %u\"",
+    "translation": "\"P%u blok %u\"",
+    "context": "} char status [ 16 ] ; snprintf ( status , sizeof ( status ) , <TEXT> , app - > page , app -",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "3f93bc05c2e6dbd0dd0506286a3d7a860c4cfa36ba8de822897199ef93e4e6bf",
+    "path": "applications/system/t5577/scenes/scene_read_result.c",
+    "source": "\"T5577 read\"",
+    "translation": "\"T5577 nacteno\"",
+    "context": "- > widget , 0 , 2 , AlignLeft , AlignTop , FontPrimary , whole ? <TEXT> : ) ; furi_string_printf ( line ,",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "02ab04fbe909f8369e75fff7de1a1a74915baa2aaba6a39b3614a439b360a0c5",
+    "path": "applications/system/t5577/scenes/scene_read_result.c",
+    "source": "\"Read in part\"",
+    "translation": "\"Nacteno castecne\"",
+    "context": "widget , 0 , 2 , AlignLeft , AlignTop , FontPrimary , whole ? : <TEXT> ) ; furi_string_printf ( line , ,",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "cab597b0e5ca85a336d664e38d215a281b0b00248aff963f9c71fa2ca7124139",
+    "path": "applications/system/t5577/scenes/scene_read_result.c",
+    "source": "\"Block 0: %08lX\"",
+    "translation": "\"Blok 0: %08lX\"",
+    "context": ", AlignTop , FontPrimary , whole ? : ) ; furi_string_printf ( line , <TEXT> , app - > config . block0 )",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "ef9336ff7951fcc5dfc093aa9b8ddfc201ae7c43f52d9259ce29b0ad53b32a82",
+    "path": "applications/system/t5577/scenes/scene_read_result.c",
+    "source": "\", password set\"",
+    "translation": "\", s heslem\"",
+    "context": "- > config . clock , t5577_config_needs_password ( app - > config . block0 ) ? <TEXT> : , app - > config .",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "65cb179c0b83f8848b8cb2a4562be0d07a2d966f96cf839ab26b6d1993942f12",
+    "path": "applications/system/t5577/scenes/scene_read_result.c",
+    "source": "\", inverted\"",
+    "translation": "\", inverzni\"",
+    "context": "config . block0 ) ? : , app - > config . inverted ? <TEXT> : ) ; widget_add_string_element ( app -",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "843e0cc28e1ce28ea3ea18a3af56e1ab4f051b0af10bad0a0b01592c27805985",
+    "path": "applications/system/t5577/scenes/scene_read_result.c",
+    "source": "\"%u of %u blocks\"",
+    "translation": "\"%u z %u bloku\"",
+    "context": ", furi_string_get_cstr ( line ) ) ; if ( whole ) { furi_string_printf ( line , <TEXT> , read , T5577_BLOCKS ) ; } else",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "5a2601e71f0d9d86907cba2fccd2859e0ed7703fb7dcc2dae6032c8d730c8f7e",
+    "path": "applications/system/t5577/scenes/scene_read_result.c",
+    "source": "\"%u of %u, quiet at P%ub%u\"",
+    "translation": "\"%u z %u, bez dat P%ub%u\"",
+    "context": "line , , read , T5577_BLOCKS ) ; } else { furi_string_printf ( line , <TEXT> , read , T5577_BLOCKS , app - >",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "aa09499f6151cec40f8ac1b60235bb2c23fe3a445752c561041c7b6d0e1e4a9a",
+    "path": "applications/system/t5577/scenes/scene_read_result.c",
+    "source": "\"Save\"",
+    "translation": "\"Ulozit\"",
+    "context": ", furi_string_get_cstr ( line ) ) ; widget_add_button_element ( app - > widget , GuiButtonTypeCenter , <TEXT> , t5577_app_scene_read_result_found_button , app ) ; widget_add_button_element (",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "086b4a54aef0f28d2eda0e18f5a972444baf9a5095460670a1603148e0ae7632",
+    "path": "applications/system/t5577/scenes/scene_read_result.c",
+    "source": "\"Retry\"",
+    "translation": "\"Znovu\"",
+    "context": "; if ( ! whole ) { widget_add_button_element ( app - > widget , GuiButtonTypeLeft , <TEXT> , t5577_app_scene_read_result_found_button , app ) ; } furi_string_free",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "f7967339c8a465c21496264a0bdf6b02ba7e1a30e36354fb87c8657e8fe674b9",
+    "path": "applications/system/t5577/scenes/scene_read_result.c",
+    "source": "\"Only if it is protected\"",
+    "translation": "\"Jen u chraneneho cipu\"",
+    "context": "; } static bool t5577_app_scene_read_result_warn_password ( T5577App * app ) { return t5577_app_ask ( app , <TEXT> , , ) ; } static",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "ea9f10388abb12d1b6bbd57b22bdc13479d162eb9b12c781e158826b730d8544",
+    "path": "applications/system/t5577/scenes/scene_read_result.c",
+    "source": "\"A password read writes\\nblock 0 of a tag that\\nhas no password set\"",
+    "translation": "\"Cteni s heslem prepise\\nblok 0 cipu, ktery\\nnema nastavene heslo\"",
+    "context": "static bool t5577_app_scene_read_result_warn_password ( T5577App * app ) { return t5577_app_ask ( app , , <TEXT> , ) ; } static void t5577_app_scene_read_result_nothing",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "0dc3ed62bc585c4a2567f38e6692b40517b1ecb01d5663a241177f29d869f26f",
+    "path": "applications/system/t5577/scenes/scene_read_result.c",
+    "source": "\"Nothing found\"",
+    "translation": "\"Nic nenalezeno\"",
+    "context": "( app - > widget , 64 , 4 , AlignCenter , AlignTop , FontPrimary , <TEXT> ) ; widget_add_string_multiline_element ( app - > widget",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "06f40200561021a85e7d712fb1258bf8eb545982e9956aaef97f53de3881910c",
+    "path": "applications/system/t5577/scenes/scene_read_result.c",
+    "source": "\"Wrong password - or it\\nnever had one, and that\\nframe wrote block 0\"",
+    "translation": "\"Chybne heslo, nebo\\ncip heslo nemel\\na zapsal se blok 0\"",
+    "context": ", 64 , 20 , AlignCenter , AlignTop , FontSecondary , app - > password_sent ? <TEXT> : ) ; widget_add_button_element ( app -",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "dd6a586cc2b8636fa4980e34c0a1c339d10438b585ede7569f7cb6d2e00989b6",
+    "path": "applications/system/t5577/scenes/scene_read_result.c",
+    "source": "\"Hold the tag still,\\nor it needs a password\"",
+    "translation": "\"Nehybej cipem,\\nnebo vyzaduje heslo\"",
+    "context": ", 20 , AlignCenter , AlignTop , FontSecondary , app - > password_sent ? : <TEXT> ) ; widget_add_button_element ( app - > widget",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "3f2b0d132fc046f58e28bb79860eaeff25ba00feaa0ab615c274eadb2e537d86",
+    "path": "applications/system/t5577/scenes/scene_read_result.c",
+    "source": "\"No pass\"",
+    "translation": "\"Bez hesla\"",
+    "context": ") ; widget_add_button_element ( app - > widget , GuiButtonTypeLeft , app - > password_entered ? <TEXT> : , t5577_app_scene_read_result_nothing_button , app ) ;",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "e345a7d98fbf9dbe06dba7dc46297a873567ddd218294b2f34769b19e819061d",
+    "path": "applications/system/t5577/scenes/scene_read_result.c",
+    "source": "\"Retry\"",
+    "translation": "\"Znovu\"",
+    "context": "widget_add_button_element ( app - > widget , GuiButtonTypeLeft , app - > password_entered ? : <TEXT> , t5577_app_scene_read_result_nothing_button , app ) ; widget_add_button_element (",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "cf2c8a8b4ce0eae54ddb8389fc0610071820b5843d1f13f9829b9616aefebbef",
+    "path": "applications/system/t5577/scenes/scene_read_result.c",
+    "source": "\"Password\"",
+    "translation": "\"Heslo\"",
+    "context": ", t5577_app_scene_read_result_nothing_button , app ) ; widget_add_button_element ( app - > widget , GuiButtonTypeRight , <TEXT> , t5577_app_scene_read_result_nothing_button , app ) ; } void",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "fcb1316a5a7f3cc070e90e4c7f36ebabac25f61df176f9292e9d2f8690625277",
+    "path": "applications/system/t5577/scenes/scene_read_result.c",
+    "source": "\"Tag wants no password\"",
+    "translation": "\"Cip nevyzaduje heslo\"",
+    "context": "password_sent & & ! app - > config . with_pass ) { t5577_app_say ( app , <TEXT> , ) ; } } } view_dispatcher_switch_to_view",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "ce33298f7102811434d85f5c59f1d664a1b4ea629ca44b35fa3947f7ee1c93a3",
+    "path": "applications/system/t5577/scenes/scene_read_result.c",
+    "source": "\"That frame wrote block 0.\\nCheck it below, and wipe\\nthe tag if it reads wrong\"",
+    "translation": "\"Prikaz prepsal blok 0.\\nOver ho nize; pri chybe\\ncip vymaz\"",
+    "context": "& ! app - > config . with_pass ) { t5577_app_say ( app , , <TEXT> ) ; } } } view_dispatcher_switch_to_view ( app",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "360cdbd955026101478a134de171cc4edf4e14816d43385c97574094cf375414",
+    "path": "applications/system/t5577/scenes/scene_restore.c",
+    "source": "\"P%u block %u\"",
+    "translation": "\"P%u blok %u\"",
+    "context": "; char status [ 16 ] ; snprintf ( status , sizeof ( status ) , <TEXT> , target . page , target . block",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "4efcc0a26abec40c61dc8d0ff83bd15e28f4d18ea713787e0f2b294c6c9e8121",
+    "path": "applications/system/t5577/scenes/scene_restore.c",
+    "source": "\"Writing\"",
+    "translation": "\"Zapisuji\"",
+    "context": "bad_at = ( T5577Target ) { 0 } ; t5577_work_view_start ( app - > work_view , <TEXT> , t5577_restore_total ( & app - > dump",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "ffb0598873a2fa74fb05a95f47fdfed127482ef60de47b3206c5832fc031d526",
+    "path": "applications/system/t5577/scenes/scene_restore.c",
+    "source": "\"Checking\"",
+    "translation": "\"Overuji\"",
+    "context": ") { app - > step = RestoreStepDetect ; t5577_work_view_start ( app - > work_view , <TEXT> , app - > done ) ; t5577_work_view_set_status",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "abc261a333e20a532f37eaabba2558a2e84c0b945276be3cd9e997618709fc3c",
+    "path": "applications/system/t5577/scenes/scene_restore.c",
+    "source": "\"Finding tag\"",
+    "translation": "\"Hledam cip\"",
+    "context": ", , app - > done ) ; t5577_work_view_set_status ( app - > work_view , <TEXT> , 0 ) ; } else { t5577_app_scene_restore_say",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "a68087779f656c68d85bb2b1e84ca8b3f3a8538950bf905292648a557ac13f20",
+    "path": "applications/system/t5577/scenes/scene_restore.c",
+    "source": "\"Trying password\"",
+    "translation": "\"Zkousim heslo\"",
+    "context": "app - > open_try = = T5577_APP_RESTORE_OPEN_TRIES ) { t5577_work_view_set_status ( app - > work_view , <TEXT> , 0 ) ; } t5577_app_step_later ( app",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "2f2e1aaccc69f674bd84ae29d0d4b3c66ca8745c976061869a766622b6cdc2ea",
+    "path": "applications/system/t5577/scenes/scene_restore_result.c",
+    "source": "\"Written!\"",
+    "translation": "\"Zapsano!\"",
+    "context": "> popup ) ; if ( restored ) { popup_set_header ( app - > popup , <TEXT> , 75 , 10 , AlignLeft , AlignTop",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "bb34ee531360fa88d489c76b9b5ee66e26d67229a0cd1dcbda1b59faaffc6ff3",
+    "path": "applications/system/t5577/scenes/scene_restore_result.c",
+    "source": "\"P1 trace\\nunchanged\"",
+    "translation": "\"P1 stopa\\nbeze zmeny\"",
+    "context": "( app - > bad_trace > 0 ) { popup_set_text ( app - > popup , <TEXT> , 75 , 26 , AlignLeft , AlignTop",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "42e7504b76dc65e3f41403e6288fa88c0a0c128ccd773bcc0ae3d5b4ef50cacb",
+    "path": "applications/system/t5577/scenes/scene_restore_result.c",
+    "source": "\"Not written\"",
+    "translation": "\"Nezapsano\"",
+    "context": "notifications , & sequence_success ) ; } else { popup_set_header ( app - > popup , <TEXT> , 64 , 4 , AlignCenter , AlignTop",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "78487b48a6ffc41ba59ec9fecd3f20dcb95c8350de758f6e86fc20eff433a86a",
+    "path": "applications/system/t5577/scenes/scene_restore_result.c",
+    "source": "\"Tag wants a password\\nthis dump has not\"",
+    "translation": "\"Cip vyzaduje heslo,\\nktere vypis nema\"",
+    "context": ": snprintf ( app - > progress , sizeof ( app - > progress ) , <TEXT> ) ; break ; case T5577RestoreReadBackSent : snprintf",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "84c0c7d9b75fe10842e877d80354c349f482d07badfae8edbbc46499b28c420c",
+    "path": "applications/system/t5577/scenes/scene_restore_result.c",
+    "source": "\"Password sent,\\nno answer. Check\\nblock 0\"",
+    "translation": "\"Heslo odeslano\\nbez odpovedi\\nOver blok 0\"",
+    "context": ": snprintf ( app - > progress , sizeof ( app - > progress ) , <TEXT> ) ; break ; case T5577RestoreReadBackSilent : snprintf",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "8062de168952e16cce9794ed9fdebf268817efe47ca63148b5ad91872b959b69",
+    "path": "applications/system/t5577/scenes/scene_restore_result.c",
+    "source": "\"Sent %u blocks,\\nnothing answered\"",
+    "translation": "\"Odeslano %u bloku,\\nbez odpovedi\"",
+    "context": ": snprintf ( app - > progress , sizeof ( app - > progress ) , <TEXT> , app - > done ) ; break",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "636a59be06075f0db61a3dc48d71a7b06ea805b9b05a66a96b2833759925a583",
+    "path": "applications/system/t5577/scenes/scene_restore_result.c",
+    "source": "\"Nothing to write\\nin this dump\"",
+    "translation": "\"Vypis neobsahuje\\ndata k zapisu\"",
+    "context": "{ snprintf ( app - > progress , sizeof ( app - > progress ) , <TEXT> ) ; } else if ( app -",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "a5870afa9942a5b239e7ea4a970d480fc3e6ddd4ac1750ff9c0e53f4a4daf5ed",
+    "path": "applications/system/t5577/scenes/scene_restore_result.c",
+    "source": "\"Only P1 trace,\\nand it is unchanged\"",
+    "translation": "\"Jen P1 stopa,\\nktera se nemeni\"",
+    "context": "{ snprintf ( app - > progress , sizeof ( app - > progress ) , <TEXT> ) ; } else if ( app -",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "7845ef922a511a3b7268d0f585db425ea43f7883cfbc9855705252fb75e9b54b",
+    "path": "applications/system/t5577/scenes/scene_restore_result.c",
+    "source": "\"Lost tag at P%ub%u,\\n%u differed\"",
+    "translation": "\"Ztracen cip P%ub%u,\\n%u rozdilu\"",
+    "context": "{ snprintf ( app - > progress , sizeof ( app - > progress ) , <TEXT> , app - > lost_at . page ,",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "dd6e7953ea7ef6e443885646fef679d3bc8c16f2b457b2611842f5d623f589e9",
+    "path": "applications/system/t5577/scenes/scene_restore_result.c",
+    "source": "\"Lost the tag at\\nP%u block %u\"",
+    "translation": "\"Ztracen cip na\\nP%u blok %u\"",
+    "context": "{ snprintf ( app - > progress , sizeof ( app - > progress ) , <TEXT> , app - > lost_at . page ,",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "3bcd27d4f1161b086ee2447d1cd9114ee625691e0234fc34067a9d1da737dc46",
+    "path": "applications/system/t5577/scenes/scene_restore_result.c",
+    "source": "\"P%u block %u differs\\n(%u of %u)\"",
+    "translation": "\"P%u blok %u se lisi\\n(%u z %u)\"",
+    "context": "{ snprintf ( app - > progress , sizeof ( app - > progress ) , <TEXT> , app - > bad_at . page ,",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "a454a4fc7e1a99d50d91f190ec77f2fb8d813b137f729b5ca6c080c6a51d5fe4",
+    "path": "applications/system/t5577/scenes/scene_save_name.c",
+    "source": "\"Name the dump\"",
+    "translation": "\"Nazev vypisu\"",
+    "context": "- > name ) , ) ; } text_input_set_header_text ( app - > text_input , <TEXT> ) ; text_input_set_result_callback ( app - > text_input",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "8b5d692876340b393887f81efc23476bc3407df64e5f769b6f63090a93c0e059",
+    "path": "applications/system/t5577/scenes/scene_save_name.c",
+    "source": "\"Could not write\\nthe dump\"",
+    "translation": "\"Nelze zapsat\\nvypis\"",
+    "context": ") ; } if ( ! saved ) { dialog_message_show_storage_error ( app - > dialogs , <TEXT> ) ; } else { furi_string_set ( app",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "1416d46d77a01a9015a352c2430d4178f8badc9c06a407d8751839d256b38365",
+    "path": "applications/system/t5577/scenes/scene_save_name.c",
+    "source": "\"Renamed, but the old\\nname is still there\"",
+    "translation": "\"Prejmenovano, stary\\nnazev vsak zustal\"",
+    "context": ", path ) ; if ( old_left_behind ) { dialog_message_show_storage_error ( app - > dialogs , <TEXT> ) ; } else { notification_message ( app",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "369014c01b246ddb03d3fa8eed33bba67c9d2a08777993c4b4bb8013f2b40e77",
+    "path": "applications/system/t5577/scenes/scene_sniff.c",
+    "source": "\"Listening\"",
+    "translation": "\"Posloucham\"",
+    "context": "0 ; app - > sniff_ticks = 0 ; t5577_listen_view_start ( app - > listen_view , <TEXT> ) ; t5577_listen_view_set_status ( app - > listen_view",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "a486333dc0c5f3de8ce3e5130bd22a23c0209f9ed09718962456f63ea51013f5",
+    "path": "applications/system/t5577/scenes/scene_sniff.c",
+    "source": "\"Nothing heard yet\"",
+    "translation": "\"Zatim nic neprijato\"",
+    "context": "( app - > listen_view , ) ; t5577_listen_view_set_status ( app - > listen_view , <TEXT> ) ; view_dispatcher_switch_to_view ( app - > view_dispatcher",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "a3d51a891558a6c6d8165a46e2a29187dd0d66ab79e1b00554492de2d408e01f",
+    "path": "applications/system/t5577/scenes/scene_sniff.c",
+    "source": "\"Noisy, heard %lu\"",
+    "translation": "\"Sum, prijato %lu\"",
+    "context": "progress . bursts > 0 ) { snprintf ( status , sizeof ( status ) , <TEXT> , ( unsigned long ) progress . bursts",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "55de5151e9c1b141cb05fbe1c6782588258acd2464624f526e96e6d46106b41b",
+    "path": "applications/system/t5577/scenes/scene_sniff.c",
+    "source": "\"Too much noise\"",
+    "translation": "\"Prilis mnoho sumu\"",
+    "context": "progress . bursts ) ; } else if ( endless ) { strlcpy ( status , <TEXT> , sizeof ( status ) ) ; }",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "bb49971f9cdad2e9b762e5b0f7f188a168524670a27a71ddab0bfb5f8e53254b",
+    "path": "applications/system/t5577/scenes/scene_sniff.c",
+    "source": "\"Heard %lu bursts\"",
+    "translation": "\"Prijato %lu\"",
+    "context": "progress . bursts > 0 ) { snprintf ( status , sizeof ( status ) , <TEXT> , ( unsigned long ) progress . bursts",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "b5caa7c9c4bf01c9ba17244fa3904d744d663d07198f71dd4018997c291d4918",
+    "path": "applications/system/t5577/scenes/scene_sniff.c",
+    "source": "\"Nothing heard yet\"",
+    "translation": "\"Zatim nic neprijato\"",
+    "context": "( unsigned long ) progress . bursts ) ; } else { strlcpy ( status , <TEXT> , sizeof ( status ) ) ; }",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "93220963d7a02c4781e0af7581ab97737c58a4d1c685e62c90c6e23e46c34ead",
+    "path": "applications/system/t5577/scenes/scene_sniff_frame.c",
+    "source": "\"Back to read mode\"",
+    "translation": "\"Zpet do rezimu cteni\"",
+    "context": "frame - > kind ) { case T5577SniffFrameReset : return ; case T5577SniffFrameRegularRead : return <TEXT> ; case T5577SniffFramePlainRead : return ; case",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "c3bbe5c8424ed6a3ce905b649b57e6d97583b46884b0d5ac40ba6d3c1c2687e4",
+    "path": "applications/system/t5577/scenes/scene_sniff_frame.c",
+    "source": "\"Read, no password\"",
+    "translation": "\"Cteni bez hesla\"",
+    "context": "case T5577SniffFrameReset : return ; case T5577SniffFrameRegularRead : return ; case T5577SniffFramePlainRead : return <TEXT> ; case T5577SniffFramePlainWrite : return ; case",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "4ea5d5d143fe22fd269f106b84e8f943fb8a1a4ce3a1d9a23aa598347b518eb6",
+    "path": "applications/system/t5577/scenes/scene_sniff_frame.c",
+    "source": "\"Write, no password\"",
+    "translation": "\"Zapis bez hesla\"",
+    "context": "case T5577SniffFrameRegularRead : return ; case T5577SniffFramePlainRead : return ; case T5577SniffFramePlainWrite : return <TEXT> ; case T5577SniffFramePasswordedRead : return ; case",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "430cd8a3f7e8f249958793b340403b71ceaf52fa0ee2801078891c584c5fb0e8",
+    "path": "applications/system/t5577/scenes/scene_sniff_frame.c",
+    "source": "\"Read with password\"",
+    "translation": "\"Cteni s heslem\"",
+    "context": "case T5577SniffFramePlainRead : return ; case T5577SniffFramePlainWrite : return ; case T5577SniffFramePasswordedRead : return <TEXT> ; case T5577SniffFramePasswordedWrite : return ; case",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "2d21de0dc8bcf744a8c1b0f69940b7bb041d26f73bb89f6940d31ab32b706ee1",
+    "path": "applications/system/t5577/scenes/scene_sniff_frame.c",
+    "source": "\"Write with password\"",
+    "translation": "\"Zapis s heslem\"",
+    "context": "case T5577SniffFramePlainWrite : return ; case T5577SniffFramePasswordedRead : return ; case T5577SniffFramePasswordedWrite : return <TEXT> ; case T5577SniffFrameAmbiguous : return ; case",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "d67eaeb6891b42ec51a7934831d1ae96a80d9fea48885fb53261751b8d7a1328",
+    "path": "applications/system/t5577/scenes/scene_sniff_frame.c",
+    "source": "\"Read or write\"",
+    "translation": "\"Cteni nebo zapis\"",
+    "context": "case T5577SniffFramePasswordedRead : return ; case T5577SniffFramePasswordedWrite : return ; case T5577SniffFrameAmbiguous : return <TEXT> ; case T5577SniffFrameUnknown : break ; } return",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "ae3d61436eb90fd355889580ea6b12c9305dfbcb2ede1b17496ba6f355f0f57b",
+    "path": "applications/system/t5577/scenes/scene_sniff_frame.c",
+    "source": "\"Not decoded\"",
+    "translation": "\"Nedekodovano\"",
+    "context": "return ; case T5577SniffFrameAmbiguous : return ; case T5577SniffFrameUnknown : break ; } return <TEXT> ; } static const char * t5577_app_scene_sniff_frame_why (",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "b80eeeac26250c350f0fcdf0d2515e1e6a32e990ecbf34658489cc593e522a5a",
+    "path": "applications/system/t5577/scenes/scene_sniff_frame.c",
+    "source": "\"Only this length fits\"",
+    "translation": "\"Odpovida jen delka\"",
+    "context": "* frame ) { switch ( frame - > why ) { case T5577SniffWhyLength : return <TEXT> ; case T5577SniffWhyMarker : return ; case",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "bfb961929840b8eb2cca7a2fdce37cb6755c81d4a87aa6187988e877ca75ca81",
+    "path": "applications/system/t5577/scenes/scene_sniff_frame.c",
+    "source": "\"A read-mode command\\nfollowed it, after a wait\\nonly a write explains\"",
+    "translation": "\"Nasledoval prikaz cteni\\npo prodleve odpovidajici\\npouze zapisu\"",
+    "context": "frame - > why ) { case T5577SniffWhyLength : return ; case T5577SniffWhyMarker : return <TEXT> ; case T5577SniffWhyPause : return ; case",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "8cbc99f8332a28d0e64daf679c4828fa9f9b045b1c89fd6e1438a4f8405d777d",
+    "path": "applications/system/t5577/scenes/scene_sniff_frame.c",
+    "source": "\"The carrier came back\\ntoo soon for a write to\\nhave programmed\"",
+    "translation": "\"Nosna se vratila\\nprilis brzy na\\ndokonceni zapisu\"",
+    "context": "case T5577SniffWhyLength : return ; case T5577SniffWhyMarker : return ; case T5577SniffWhyPause : return <TEXT> ; case T5577SniffWhyNone : break ; } return",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "fb8ac747ce17018c22217b2add5db7d83b577e70ff1d0567274ea61213c0cad0",
+    "path": "applications/system/t5577/scenes/scene_sniff_frame.c",
+    "source": "\"%s\\n%u%s symbols%s\\n\"",
+    "translation": "\"%s\\n%u%s symbolu%s\\n\"",
+    "context": "> sniff_pick ] ; FuriString * text = furi_string_alloc ( ) ; furi_string_printf ( text , <TEXT> , t5577_app_scene_sniff_frame_kind ( frame ) , frame -",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "2fd0940359da84c18f024a604af1a83630dd4e628368ba32b58bbce018030475",
+    "path": "applications/system/t5577/scenes/scene_sniff_frame.c",
+    "source": "\", leading zero\"",
+    "translation": "\", uvodni nula\"",
+    "context": "- > symbols > = T5577_SNIFF_SYMBOLS_MAX ? : , frame - > leading_zero ? <TEXT> : ) ; furi_string_cat_printf ( text ,",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "920413eeaf5fefb140cf484e3eec656b9ec2d3f5c4a3148c0d8dab5763f34b04",
+    "path": "applications/system/t5577/scenes/scene_sniff_frame.c",
+    "source": "\"Split %u us\\n\"",
+    "translation": "\"Mez %u us\\n\"",
+    "context": ", frame - > leading_zero ? : ) ; furi_string_cat_printf ( text , <TEXT> , app - > sniff_result . split_us )",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "9bf40b53654b238a21181c08a1b261c7fd81b5c61172281c4bb06fc47ac65d04",
+    "path": "applications/system/t5577/scenes/scene_sniff_frame.c",
+    "source": "\"Page %u\\n\"",
+    "translation": "\"Strana %u\\n\"",
+    "context": "T5577SniffFrameUnknown & & frame - > kind ! = T5577SniffFrameReset ) { furi_string_cat_printf ( text , <TEXT> , frame - > page ? 1 :",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "edb5496c91c9e83886dfe9c8ec10f445c39b5998d90f2160d90d209fe2859c82",
+    "path": "applications/system/t5577/scenes/scene_sniff_frame.c",
+    "source": "\"Block %u\\n\"",
+    "translation": "\"Blok %u\\n\"",
+    "context": "{ if ( frame - > kind = = T5577SniffFrameAmbiguous ) { furi_string_cat_printf ( text , <TEXT> , frame - > block ) ; }",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "79b286aa2c6ab77019f3758f637c9ee7a875e696c6f60af7171a5b7e8e29c81e",
+    "path": "applications/system/t5577/scenes/scene_sniff_frame.c",
+    "source": "\"Block %u, lock %u\\n\"",
+    "translation": "\"Blok %u, zamek %u\\n\"",
+    "context": ", , frame - > block ) ; } else { furi_string_cat_printf ( text , <TEXT> , frame - > block , frame -",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "a0b128482eccbd10756fa03e790641386e47c071c87611045e7868ea0b6c0aa4",
+    "path": "applications/system/t5577/scenes/scene_sniff_frame.c",
+    "source": "\"\\nIf a read: password\\n%08lX, lock %u\\nIf a write: %08lX\\ninto the block, lock %u\\n\"",
+    "translation": "\"\\nPri cteni: heslo\\n%08lX, zamek %u\\nPri zapisu: %08lX\\ndo bloku, zamek %u\\n\"",
+    "context": "} if ( frame - > kind = = T5577SniffFrameAmbiguous ) { furi_string_cat_printf ( text , <TEXT> , ( unsigned long ) frame - >",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "92708c32960ca3fdc58d70ff2c6c9ae292c0cac4fd2944a54fecf482d3677d07",
+    "path": "applications/system/t5577/scenes/scene_sniff_frame.c",
+    "source": "\"Password %08lX\\n\"",
+    "translation": "\"Heslo %08lX\\n\"",
+    "context": "; } else { if ( t5577_sniff_frame_tells_password ( frame ) ) { furi_string_cat_printf ( text , <TEXT> , ( unsigned long ) frame - >",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "52e67927aa9d1e081463eeadac6fd13e7a5e34192c8bf7790bcc73cb03cac7d3",
+    "path": "applications/system/t5577/scenes/scene_sniff_frame.c",
+    "source": "\"\\nCarrier up past 65 ms\\nafterwards\\n\"",
+    "translation": "\"\\nNosna i po 65 ms\\nod prikazu\\n\"",
+    "context": ", why ) ; if ( frame - > pause_capped ) { furi_string_cat_str ( text , <TEXT> ) ; } else if ( frame -",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "4d76ab7b172f91a4dde54f535ae83d2e67b02479cb1ec90bd96af7fb92e04652",
+    "path": "applications/system/t5577/scenes/scene_sniff_frame.c",
+    "source": "\"\\nCarrier up %lu.%lu ms\\nafterwards\\n\"",
+    "translation": "\"\\nNosna za %lu.%lu ms\\npo prikazu\\n\"",
+    "context": "} else if ( frame - > pause_us > 0 ) { furi_string_cat_printf ( text , <TEXT> , ( unsigned long ) ( frame -",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "a40f5f04b117713f57e9822b87050ee764843b7def405fb7c0b67e726a686899",
+    "path": "applications/system/t5577/scenes/scene_sniff_frame.c",
+    "source": "\"\\nThe capture ended here\\n\"",
+    "translation": "\"\\nZde zaznam konci\\n\"",
+    "context": "pause_us % 1000 ) / 100 ) ) ; } else { furi_string_cat_str ( text , <TEXT> ) ; } widget_reset ( app - >",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "e04da2fc54ae7985ff4d683ec650a5b8c793faea597cee2cf695fa40df272128",
+    "path": "applications/system/t5577/scenes/scene_sniff_frames.c",
+    "source": "\"Back to read mode\"",
+    "translation": "\"Zpet do rezimu cteni\"",
+    "context": "label , , T5577_SNIFF_LABEL_MAX ) ; return ; case T5577SniffFrameRegularRead : strlcpy ( label , <TEXT> , T5577_SNIFF_LABEL_MAX ) ; return ; case T5577SniffFramePlainRead",
+    "origin": "dev-reviewed-2026-11-16"
+  }
+]

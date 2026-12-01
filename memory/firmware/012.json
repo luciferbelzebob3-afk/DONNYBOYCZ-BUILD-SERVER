@@ -1,0 +1,1602 @@
+[
+  {
+    "id": "1a0ab92876aa16f28795e5729683970680e4cd4980bd89f656aad619ab9892da",
+    "path": "applications/settings/notification_settings/notification_settings_app.c",
+    "source": "\"RGB\\nOFF!\"",
+    "translation": "\"RGB\\nVYP!\"",
+    "context": "t_item , true , ) ; } else { variable_item_set_locked ( t_item , false , <TEXT> ) ; } } notification_message_save_settings ( app -",
+    "origin": "existing"
+  },
+  {
+    "id": "22eca6135ac567df7ca1ba1de86bcb94cdfac058fc73d0aba73640bacc04b1f9",
+    "path": "applications/settings/notification_settings/notification_settings_app.c",
+    "source": "\"Night Shift\\nOFF!\"",
+    "translation": "\"Nocni rezim\\nVYP!\"",
+    "context": ") ; if ( index = = 0 ) { variable_item_set_locked ( t_item , true , <TEXT> ) ; } else { variable_item_set_locked ( t_item",
+    "origin": "existing"
+  },
+  {
+    "id": "f986e2140e5481a2ad34d941e2efc2ef74085faad238e99b0f4749f236989afa",
+    "path": "applications/settings/notification_settings/notification_settings_app.c",
+    "source": "\"Night Shift\\nOFF!\"",
+    "translation": "\"Nocni rezim\\nVYP!\"",
+    "context": "t_item , true , ) ; } else { variable_item_set_locked ( t_item , false , <TEXT> ) ; } } app - > notification",
+    "origin": "existing"
+  },
+  {
+    "id": "e66c661f082483c5506d736bb53363c39c7f759fd0d27cd5b42c22f58bec2a62",
+    "path": "applications/settings/notification_settings/notification_settings_app.c",
+    "source": "\"LCD Contrast\"",
+    "translation": "\"Kontrast LCD\"",
+    "context": "variable_item_list , variable_item_list_enter_callback , app ) ; item = variable_item_list_add ( app - > variable_item_list , <TEXT> , CONTRAST_COUNT , contrast_changed , app ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "9756241ffc4c919ca09c15330506cbcefa9aae5e8baff3388143b21ece004f74",
+    "path": "applications/settings/notification_settings/notification_settings_app.c",
+    "source": "\"LCD Backlight\"",
+    "translation": "\"Podsviceni LCD\"",
+    "context": ", contrast_text [ value_index ] ) ; item = variable_item_list_add ( app - > variable_item_list , <TEXT> , BACKLIGHT_COUNT , backlight_changed , app ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "86e42531ba8dda48f240b5e7dc0a6588a2ebc9f6e6f8f86648b26632712fcd7b",
+    "path": "applications/settings/notification_settings/notification_settings_app.c",
+    "source": "\"Backlight Time\"",
+    "translation": "\"Doba podsviceni\"",
+    "context": ", backlight_text [ value_index ] ) ; item = variable_item_list_add ( app - > variable_item_list , <TEXT> , DELAY_COUNT , screen_changed , app ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "7f5a925ad28cc7a9ce0b87bacc724c44300878d9a7824c601ee87300839da485",
+    "path": "applications/settings/notification_settings/notification_settings_app.c",
+    "source": "\"Night Shift\"",
+    "translation": "\"Nocni rezim\"",
+    "context": ", delay_text [ value_index ] ) ; item = variable_item_list_add ( app - > variable_item_list , <TEXT> , NIGHT_SHIFT_COUNT , night_shift_changed , app ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "5047b4c779cc7b6d1f81c396add8bbba2749f111ad3710a5431873d1d52b6571",
+    "path": "applications/settings/notification_settings/notification_settings_app.c",
+    "source": "\" . Start\"",
+    "translation": "\" . Zacatek\"",
+    "context": ", night_shift_text [ value_index ] ) ; item = variable_item_list_add ( app - > variable_item_list , <TEXT> , NIGHT_SHIFT_START_COUNT , night_shift_start_changed , app ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "fe565d59488521330e83b60322708db0e6099dc5bf0d4f1dcef61410723b1278",
+    "path": "applications/settings/notification_settings/notification_settings_app.c",
+    "source": "\"Night Shift \\nOFF!\"",
+    "translation": "\"Nocni rezim \\nVYP!\"",
+    "context": ", ( app - > notification - > settings . night_shift = = 1 ) , <TEXT> ) ; item = variable_item_list_add ( app -",
+    "origin": "existing"
+  },
+  {
+    "id": "87f068252e79edc2b56e03cd674d95c542c85e5c5dbac51c3e35dd7225447698",
+    "path": "applications/settings/notification_settings/notification_settings_app.c",
+    "source": "\"LED Brightness\"",
+    "translation": "\"Jas LED\"",
+    "context": "= 1 ) , ) ; item = variable_item_list_add ( app - > variable_item_list , <TEXT> , BACKLIGHT_COUNT , led_changed , app ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "4325f4db2dd8ddef79081bc21031bf97168a6c8d23f8e183fdbb7bc30adb0057",
+    "path": "applications/settings/notification_settings/notification_settings_app.c",
+    "source": "\"Volume\"",
+    "translation": "\"Hlasitost\"",
+    "context": "( furi_hal_rtc_is_flag_set ( FuriHalRtcFlagStealthMode ) ) { item = variable_item_list_add ( app - > variable_item_list , <TEXT> , 1 , NULL , app ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "ebd6fad167b6746e84650d2d984e2e1805cb7cb40ce7124795f15b0356f94487",
+    "path": "applications/settings/notification_settings/notification_settings_app.c",
+    "source": "\"Stealth\"",
+    "translation": "\"Nenapadny rezim\"",
+    "context": "; value_index = 0 ; variable_item_set_current_value_index ( item , value_index ) ; variable_item_set_current_value_text ( item , <TEXT> ) ; } else { item = variable_item_list_add",
+    "origin": "existing"
+  },
+  {
+    "id": "806fbf6bebd682f186121f16c01a4e46438d03b3d60f405f436d2d5d9046591c",
+    "path": "applications/settings/notification_settings/notification_settings_app.c",
+    "source": "\"Volume\"",
+    "translation": "\"Hlasitost\"",
+    "context": ", ) ; } else { item = variable_item_list_add ( app - > variable_item_list , <TEXT> , VOLUME_COUNT , volume_changed , app ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "bbf6adf5d236d039f31ddfb2776b5d9a9f1f9cc7a71223edcb92e0e385c630df",
+    "path": "applications/settings/notification_settings/notification_settings_app.c",
+    "source": "\"LCD Inversion\"",
+    "translation": "\"Inverze LCD\"",
+    "context": "vibro_text [ value_index ] ) ; } item = variable_item_list_add ( app - > variable_item_list , <TEXT> , LCD_INVERSION_COUNT , lcd_inversion_changed , app ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "b8cca9a7513277f51d14daf7b4f287cdc0a382a0a51e71c9072fe1dce90461e5",
+    "path": "applications/settings/notification_settings/notification_settings_app.c",
+    "source": "\"RGB Mod Settings\"",
+    "translation": "\"Nastaveni RGB modu\"",
+    "context": ", lcd_inversion_text [ value_index ] ) ; item = variable_item_list_add ( app - > variable_item_list , <TEXT> , 0 , NULL , app ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "0ffd38dc64cb19d599f2b717f6e7fa8e2f8919ab2471cc6905f4aa98ae763856",
+    "path": "applications/settings/notification_settings/notification_settings_app.c",
+    "source": "\"RGB backlight installed\"",
+    "translation": "\"RGB podsviceni nainstalovano\"",
+    "context": "view_set_previous_callback ( view_rgb , notification_app_rgb_settings_exit ) ; item = variable_item_list_add ( app - > variable_item_list_rgb , <TEXT> , RGB_BACKLIGHT_INSTALLED_COUNT , rgb_backlight_installed_changed , app ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "960d62387c261dfbfe38f329c9a88a318ead5f29f301aa864eaedef89edd683a",
+    "path": "applications/settings/notification_settings/notification_settings_app.c",
+    "source": "\"LED 1 Color\"",
+    "translation": "\"Barva LED 1\"",
+    "context": ", rgb_backlight_installed_text [ value_index ] ) ; item = variable_item_list_add ( app - > variable_item_list_rgb , <TEXT> , rgb_backlight_get_color_count ( ) , led_2_color_changed , app",
+    "origin": "existing"
+  },
+  {
+    "id": "4ecfb543b7022c19ed3c75edcd17354e17501425d1f9e8d7cc0d76908794734e",
+    "path": "applications/settings/notification_settings/notification_settings_app.c",
+    "source": "\"RGB MOD \\nOFF!\"",
+    "translation": "\"REZIM RGB \\nVYP!\"",
+    "context": "app - > notification - > settings . rgb . rgb_backlight_installed = = 0 ) , <TEXT> ) ; item = variable_item_list_add ( app -",
+    "origin": "existing"
+  },
+  {
+    "id": "560d301c19c654d3bb12d98174011301d04b9d885c4b9550cac48b01e99f2190",
+    "path": "applications/settings/notification_settings/notification_settings_app.c",
+    "source": "\"LED 2 Color\"",
+    "translation": "\"Barva LED 2\"",
+    "context": "= 0 ) , ) ; item = variable_item_list_add ( app - > variable_item_list_rgb , <TEXT> , rgb_backlight_get_color_count ( ) , led_1_color_changed , app",
+    "origin": "existing"
+  },
+  {
+    "id": "38f68d1105cebeb7e304cb606be13e0b8c1629afdb47180106870f09dbf5d9a4",
+    "path": "applications/settings/notification_settings/notification_settings_app.c",
+    "source": "\"LED 3 Color\"",
+    "translation": "\"Barva LED 3\"",
+    "context": "= 0 ) , ) ; item = variable_item_list_add ( app - > variable_item_list_rgb , <TEXT> , rgb_backlight_get_color_count ( ) , led_0_color_changed , app",
+    "origin": "existing"
+  },
+  {
+    "id": "e6ba6a9a5b5eae24504f34589fa34656ec8439b5c92ec21462b624cb8860f153",
+    "path": "applications/settings/notification_settings/notification_settings_app.c",
+    "source": "\"Effects\"",
+    "translation": "\"Efekty\"",
+    "context": "= 0 ) , ) ; item = variable_item_list_add ( app - > variable_item_list_rgb , <TEXT> , RGB_BACKLIGHT_RAINBOW_MODE_COUNT , rgb_backlight_rainbow_changed , app ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "668fd72dbce125ead8b12f71e51a2378d29d629e20a12ba88db107a182d99eea",
+    "path": "applications/settings/notification_settings/notification_settings_app.c",
+    "source": "\" . Speed\"",
+    "translation": "\" . Rychlost\"",
+    "context": "= 0 ) , ) ; item = variable_item_list_add ( app - > variable_item_list_rgb , <TEXT> , RGB_BACKLIGHT_RAINBOW_SPEED_COUNT , rgb_backlight_rainbow_speed_changed , app ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "c6a4ec02ae86b2e1d2b9491dd9ac40a983e505d2d5b37ee981c4804f249553c3",
+    "path": "applications/settings/notification_settings/notification_settings_app.c",
+    "source": "\" . Color step\"",
+    "translation": "\" . Krok barvy\"",
+    "context": "= 0 ) , ) ; item = variable_item_list_add ( app - > variable_item_list_rgb , <TEXT> , RGB_BACKLIGHT_RAINBOW_STEP_COUNT , rgb_backlight_rainbow_step_changed , app ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "1fef0c63dc671d6d3a7d55f1a00c9be0deedac3bee232502e0eec73ed160b8d0",
+    "path": "applications/settings/notification_settings/notification_settings_app.c",
+    "source": "\" . Saturation\"",
+    "translation": "\" . Sytost\"",
+    "context": "= 0 ) , ) ; item = variable_item_list_add ( app - > variable_item_list_rgb , <TEXT> , 255 , rgb_backlight_rainbow_saturation_changed , app ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "764e77b1fac798a8ac7dd48f8a3607bf10b62794086d5782a5b6695d8469ca4c",
+    "path": "applications/settings/notification_settings/notification_settings_app.c",
+    "source": "\" . Wave wide\"",
+    "translation": "\" . Sirka vlny\"",
+    "context": "= 0 ) , ) ; item = variable_item_list_add ( app - > variable_item_list_rgb , <TEXT> , RGB_BACKLIGHT_RAINBOW_WIDE_COUNT , rgb_backlight_rainbow_wide_changed , app ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "fd986ec6b35e7248f58deb6a794892c664ea188ca89d80261e45f161eee2f2d3",
+    "path": "applications/settings/notification_settings/notification_settings_app.c",
+    "source": "\"RGB MOD \\nOFF!\"",
+    "translation": "\"REZIM RGB \\nVYP!\"",
+    "context": "app - > notification - > settings . rgb . rgb_backlight_installed = = 0 ) , <TEXT> ) ; app - > view_dispatcher = view_dispatcher_alloc",
+    "origin": "existing"
+  },
+  {
+    "id": "fdcd96d3156f7dc01930041623efb0ea283c7c4c32289aa26922a1842c564f4f",
+    "path": "applications/settings/power_settings_app/scenes/power_settings_scene_power_off.c",
+    "source": "\"Turn Off Device?\"",
+    "translation": "\"Vypnout zarizeni?\"",
+    "context": "( dolphin , & settings ) ; furi_record_close ( RECORD_DOLPHIN ) ; dialog_ex_set_header ( dialog , <TEXT> , 64 , settings . happy_mode ? 32",
+    "origin": "existing"
+  },
+  {
+    "id": "b445ec37c245ae210afe660b38e58635c7a65363bc6e29e85c9c39e5126ea659",
+    "path": "applications/settings/power_settings_app/scenes/power_settings_scene_power_off.c",
+    "source": "\"Battery\"",
+    "translation": "\"Zrusit\"",
+    "context": "( dialog , 24 , 10 , & I_dolph_cry_49x54 ) ; } dialog_ex_set_left_button_text ( dialog , <TEXT> ) ; dialog_ex_set_right_button_text ( dialog , )",
+    "origin": "existing"
+  },
+  {
+    "id": "4e0055dd89d16fc46e7160b97094f653cdc6625d623bcb3d61ab6e0d4138d87d",
+    "path": "applications/settings/power_settings_app/scenes/power_settings_scene_power_off.c",
+    "source": "\"Power Off\"",
+    "translation": "\"Vypnout\"",
+    "context": "& I_dolph_cry_49x54 ) ; } dialog_ex_set_left_button_text ( dialog , ) ; dialog_ex_set_right_button_text ( dialog , <TEXT> ) ; dialog_ex_set_result_callback ( dialog , power_settings_scene_power_off_dialog_callback )",
+    "origin": "existing"
+  },
+  {
+    "id": "91099a4b7920c10fc54ce65489c2dfd1808b331cfb38d8ce98c1a4973d34231d",
+    "path": "applications/settings/power_settings_app/scenes/power_settings_scene_reboot.c",
+    "source": "\"Reboot Type\"",
+    "translation": "\"Typ restartu\"",
+    "context": "= context ; Submenu * submenu = app - > submenu ; submenu_set_header ( submenu , <TEXT> ) ; submenu_add_item ( submenu , ,",
+    "origin": "existing"
+  },
+  {
+    "id": "a22a4862ad58861101b91065c09c8d28dae627dd618ca4e2975aa119cc5d4ee0",
+    "path": "applications/settings/power_settings_app/scenes/power_settings_scene_reboot.c",
+    "source": "\"Firmware Upgrade\"",
+    "translation": "\"Aktualizace firmwaru\"",
+    "context": "app - > submenu ; submenu_set_header ( submenu , ) ; submenu_add_item ( submenu , <TEXT> , PowerSettingsRebootSubmenuIndexDfu , power_settings_scene_reboot_submenu_callback , app ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "133868757757d05ec0d636c5055f4b45bd2e6528941e5e72ecafa0ff5a399fb8",
+    "path": "applications/settings/power_settings_app/scenes/power_settings_scene_reboot.c",
+    "source": "\"Reboot Flipper\"",
+    "translation": "\"Restartovat Flipper\"",
+    "context": "( submenu , , PowerSettingsRebootSubmenuIndexDfu , power_settings_scene_reboot_submenu_callback , app ) ; submenu_add_item ( submenu , <TEXT> , PowerSettingsRebootSubmenuIndexOs , power_settings_scene_reboot_submenu_callback , app ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "27cef7334bebad27674cea8eb07fe756e04969765b3f24661eebb7f15f8ce658",
+    "path": "applications/settings/power_settings_app/scenes/power_settings_scene_reboot_confirm.c",
+    "source": "\"Reboot to DFU Mode?\"",
+    "translation": "\"Restartovat do rezimu DFU?\"",
+    "context": ", PowerSettingsAppSceneRebootConfirm ) ; if ( reboot_type = = RebootTypeDFU ) { dialog_ex_set_header ( dialog , <TEXT> , 64 , 0 , AlignCenter , AlignTop",
+    "origin": "existing"
+  },
+  {
+    "id": "9606c8b9ab7109d36ffa9c480ba8322fbbfa4f7be75f3ac91a830ad087927a2d",
+    "path": "applications/settings/power_settings_app/scenes/power_settings_scene_reboot_confirm.c",
+    "source": "\"Needed for device maintenance\\nor firmware upgrades\"",
+    "translation": "\"Pro udrzbu zarizeni\\nnebo aktualizaci firmwaru\"",
+    "context": ", , 64 , 0 , AlignCenter , AlignTop ) ; dialog_ex_set_text ( dialog , <TEXT> , 64 , 14 , AlignCenter , AlignTop",
+    "origin": "existing"
+  },
+  {
+    "id": "1088b4ab59c0b48e5ad03c02a3684b9d79fa547e5b35bc90d2edf669bb975c24",
+    "path": "applications/settings/power_settings_app/scenes/power_settings_scene_reboot_confirm.c",
+    "source": "\"Reboot Flipper?\"",
+    "translation": "\"Restartovat Flipper?\"",
+    "context": ") ; } else if ( reboot_type = = RebootTypeNormal ) { dialog_ex_set_header ( dialog , <TEXT> , 64 , 0 , AlignCenter , AlignTop",
+    "origin": "existing"
+  },
+  {
+    "id": "af553728725cde643593c200dbe63c3914f695efca50e2dca4f219d6af762113",
+    "path": "applications/settings/power_settings_app/scenes/power_settings_scene_reboot_confirm.c",
+    "source": "\"May help with some firmware\\n issues\"",
+    "translation": "\"Muze pomoci pri nekterych\\nproblemech s firmwarem\"",
+    "context": ", , 64 , 0 , AlignCenter , AlignTop ) ; dialog_ex_set_text ( dialog , <TEXT> , 64 , 14 , AlignCenter , AlignTop",
+    "origin": "existing"
+  },
+  {
+    "id": "7e632422ca7dfad8bf53c781caedd63e5302c8da16840988ec9c65795feecf61",
+    "path": "applications/settings/power_settings_app/scenes/power_settings_scene_reboot_confirm.c",
+    "source": "\"Cancel\"",
+    "translation": "\"Zrusit\"",
+    "context": "AlignTop ) ; } else { furi_crash ( ) ; } dialog_ex_set_left_button_text ( dialog , <TEXT> ) ; dialog_ex_set_right_button_text ( dialog , )",
+    "origin": "existing"
+  },
+  {
+    "id": "1eb6ee49885879d794b8ccbdb9c926a32baa33b496ec4743a92c64af2d96eb4a",
+    "path": "applications/settings/power_settings_app/scenes/power_settings_scene_reboot_confirm.c",
+    "source": "\"Reboot\"",
+    "translation": "\"Restartovat\"",
+    "context": "( ) ; } dialog_ex_set_left_button_text ( dialog , ) ; dialog_ex_set_right_button_text ( dialog , <TEXT> ) ; dialog_ex_set_result_callback ( dialog , power_settings_scene_reboot_confirm_dialog_callback )",
+    "origin": "existing"
+  },
+  {
+    "id": "fe0367c5003d9e6ff9411850dfdd18fa3f9bbb7ba8393f45da02581fed6e5db5",
+    "path": "applications/settings/power_settings_app/scenes/power_settings_scene_start.c",
+    "source": "\"OFF\"",
+    "translation": "\"Vypnuto\"",
+    "context": "} ; # define AUTO_POWEROFF_DELAY_COUNT 8 const char * const auto_poweroff_delay_text [ AUTO_POWEROFF_DELAY_COUNT ] = { <TEXT> , , , ,",
+    "origin": "existing"
+  },
+  {
+    "id": "327eaf6134399d5cd334edfecaf139d9bc39fae2e72bc96f80da14d9ec68c78c",
+    "path": "applications/settings/power_settings_app/scenes/power_settings_scene_start.c",
+    "source": "\"OFF\"",
+    "translation": "\"Vypnuto\"",
+    "context": "} ; # define CHARGE_SUPRESS_PERCENT_COUNT 6 const char * const charge_supress_percent_text [ CHARGE_SUPRESS_PERCENT_COUNT ] = { <TEXT> , , , ,",
+    "origin": "existing"
+  },
+  {
+    "id": "b1cc4767fb9f5d7f036269f9a19d8122fce6d63d34db0d83b4f714668d4ab7f6",
+    "path": "applications/settings/power_settings_app/scenes/power_settings_scene_start.c",
+    "source": "\"Battery Info\"",
+    "translation": "\"Informace o baterii\"",
+    "context": "= context ; VariableItemList * variable_item_list = app - > variable_item_list ; variable_item_list_add ( variable_item_list , <TEXT> , 1 , NULL , NULL ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "17139e9804a2fe04b833576042144bb636af8b684f02c10b85564c62a1fa3a2d",
+    "path": "applications/settings/power_settings_app/scenes/power_settings_scene_start.c",
+    "source": "\"Reboot\"",
+    "translation": "\"Restartovat\"",
+    "context": "( variable_item_list , , 1 , NULL , NULL ) ; variable_item_list_add ( variable_item_list , <TEXT> , 1 , NULL , NULL ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "ad130f94be9f07e1f6b47c9522609eb1284c13ffa5d77658dbbe05e8a01d5714",
+    "path": "applications/settings/power_settings_app/scenes/power_settings_scene_start.c",
+    "source": "\"Power OFF\"",
+    "translation": "\"Vypnout\"",
+    "context": "( variable_item_list , , 1 , NULL , NULL ) ; variable_item_list_add ( variable_item_list , <TEXT> , 1 , NULL , NULL ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "fb29246304aa464f5fd52cae18f9112d0e82128e1acad74166659991a3ff93cf",
+    "path": "applications/settings/power_settings_app/scenes/power_settings_scene_start.c",
+    "source": "\"Auto PowerOff\"",
+    "translation": "\"Automaticke vypnuti\"",
+    "context": "NULL ) ; VariableItem * item ; uint8_t value_index ; item = variable_item_list_add ( variable_item_list , <TEXT> , AUTO_POWEROFF_DELAY_COUNT , power_settings_scene_start_auto_poweroff_delay_changed , app ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "df00c5e3b4446d74f86238a09a779adf8712ce18bafde26986d871b8e341b5ca",
+    "path": "applications/settings/power_settings_app/scenes/power_settings_scene_start.c",
+    "source": "\"Limit Charge\"",
+    "translation": "\"Omezit nabijeni\"",
+    "context": "variable_item_set_current_value_text ( item , auto_poweroff_delay_text [ value_index ] ) ; item = variable_item_list_add ( variable_item_list , <TEXT> , CHARGE_SUPRESS_PERCENT_COUNT , power_settings_scene_start_charge_supress_percent_changed , app ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "e4243e3121e3a3727b528858f85f1dada857337782edb8651132138a631e3336",
+    "path": "applications/settings/power_settings_app/views/battery_info.c",
+    "source": "\"Yummy!\"",
+    "translation": "\"Mnam mnam!\"",
+    "context": "current > 0 ) { snprintf ( emote , sizeof ( emote ) , , <TEXT> ) ; snprintf ( header , sizeof (",
+    "origin": "existing"
+  },
+  {
+    "id": "3c2e11635cd11e89177b0fb5710af33d4147d666948037996e1c46c4ae19289b",
+    "path": "applications/settings/power_settings_app/views/battery_info.c",
+    "source": "\"Charging at\"",
+    "translation": "\"Nabijeni\"",
+    "context": ", ) ; snprintf ( header , sizeof ( header ) , , <TEXT> ) ; snprintf ( value , sizeof (",
+    "origin": "existing"
+  },
+  {
+    "id": "7fe7029b4b0871d7f79f53dd1c879b93e33eb254394af13ceeb0d3d7c036f5c2",
+    "path": "applications/settings/power_settings_app/views/battery_info.c",
+    "source": "\"Oh no!\"",
+    "translation": "\"Ale ne!\"",
+    "context": "{ snprintf ( emote , sizeof ( emote ) , , current < HIGH_DRAIN_CURRENT_THRESHOLD ? <TEXT> : ) ; snprintf ( header ,",
+    "origin": "existing"
+  },
+  {
+    "id": "04b12909d657c99ad23a54b040655017fdafe0fd42952e6f572d737381e60334",
+    "path": "applications/settings/power_settings_app/views/battery_info.c",
+    "source": "\"Om-nom-nom!\"",
+    "translation": "\"Mnam mnam!\"",
+    "context": "( emote , sizeof ( emote ) , , current < HIGH_DRAIN_CURRENT_THRESHOLD ? : <TEXT> ) ; snprintf ( header , sizeof (",
+    "origin": "existing"
+  },
+  {
+    "id": "150f0ce341baad26aa5abb9bc15389d711e8be3dd71c288301d14d381c2547f7",
+    "path": "applications/settings/power_settings_app/views/battery_info.c",
+    "source": "\"Consumption is\"",
+    "translation": "\"Spotreba\"",
+    "context": ": ) ; snprintf ( header , sizeof ( header ) , , <TEXT> ) ; snprintf ( value , sizeof (",
+    "origin": "existing"
+  },
+  {
+    "id": "a2b9f3ad3234e8c515c2f563346c4b5e8031cf631cac4b2e6c822a6569c868fa",
+    "path": "applications/settings/power_settings_app/views/battery_info.c",
+    "source": "\"Charged!\"",
+    "translation": "\"Nabito!\"",
+    "context": "< 4 . 2 f ) { snprintf ( emote , sizeof ( emote ) , <TEXT> ) ; snprintf ( header , sizeof (",
+    "origin": "existing"
+  },
+  {
+    "id": "f95307d37262802f682e420d6abd5b4560611af842f5291abcb51d491a95f22e",
+    "path": "applications/settings/power_settings_app/views/battery_info.c",
+    "source": "\"Limited to\"",
+    "translation": "\"Limit\"",
+    "context": "( emote ) , ) ; snprintf ( header , sizeof ( header ) , <TEXT> ) ; snprintf ( value , sizeof (",
+    "origin": "existing"
+  },
+  {
+    "id": "11093db187398ddf2e30e5a0db2be7f9b4aca92a410987b8912b7aa01b77b3b1",
+    "path": "applications/settings/power_settings_app/views/battery_info.c",
+    "source": "\"Charged!\"",
+    "translation": "\"Nabito!\"",
+    "context": "% 10 ) ; } else { snprintf ( header , sizeof ( header ) , <TEXT> ) ; } } else { snprintf (",
+    "origin": "existing"
+  },
+  {
+    "id": "e9030b41dedcef48fc41d8aba7d7cf79dccdcc5730980a9a70c40baccfb8434c",
+    "path": "applications/settings/power_settings_app/views/battery_info.c",
+    "source": "\"Napping...\"",
+    "translation": "\"Odpocivam...\"",
+    "context": ") ; } } else { snprintf ( header , sizeof ( header ) , <TEXT> ) ; } canvas_draw_str_aligned ( canvas , 92",
+    "origin": "existing"
+  },
+  {
+    "id": "a1adf4484f0c531ca361e63410dbaa4424c70b97a1fd7d0aed8164a3741328d6",
+    "path": "applications/settings/storage_settings/scenes/storage_settings_scene_benchmark.c",
+    "source": "\"Preparing Data...\"",
+    "translation": "\"Pripravuji data...\"",
+    "context": "* dialog_ex = app - > dialog_ex ; uint8_t * bench_data ; dialog_ex_set_header ( dialog_ex , <TEXT> , 64 , 32 , AlignCenter , AlignCenter",
+    "origin": "existing"
+  },
+  {
+    "id": "c5462c5cba6f4492cb60e154ead3ed46226184fd97b99265c443690f06cda805",
+    "path": "applications/settings/storage_settings/scenes/storage_settings_scene_benchmark.c",
+    "source": "\"Benchmarking...\"",
+    "translation": "\"Testuji vykon...\"",
+    "context": ", 0 , 0 , 0 , 0 , 0 } ; dialog_ex_set_header ( dialog_ex , <TEXT> , 74 , 32 , AlignCenter , AlignCenter",
+    "origin": "existing"
+  },
+  {
+    "id": "4825d1fc769dc6f3f2259a57c11b7ea7b8a60b7ed1a284380bdd02e5edde8a72",
+    "path": "applications/settings/storage_settings/scenes/storage_settings_scene_benchmark.c",
+    "source": "\"SD Card Not Mounted\"",
+    "translation": "\"SD karta neni pripojena\"",
+    "context": "dialog_ex_set_icon ( dialog_ex , 83 , 22 , & I_WarningDolphinFlip_45x42 ) ; dialog_ex_set_header ( dialog_ex , <TEXT> , 64 , 3 , AlignCenter , AlignTop",
+    "origin": "existing"
+  },
+  {
+    "id": "f8b22af9817f41a158802985753d9b595a8c927ace5e71f3028ba2968e97e2da",
+    "path": "applications/settings/storage_settings/scenes/storage_settings_scene_benchmark.c",
+    "source": "\"Try to reinsert\\nor format SD\\ncard.\"",
+    "translation": "\"Zkus SD kartu znovu\\nvlozit nebo ji\\nnaformatovat.\"",
+    "context": ", , 64 , 3 , AlignCenter , AlignTop ) ; dialog_ex_set_text ( dialog_ex , <TEXT> , 3 , 19 , AlignLeft , AlignTop",
+    "origin": "existing"
+  },
+  {
+    "id": "ad05e030120ea448c426f394947ff9e68abddf499334ade51ae9cdbe2fd43888",
+    "path": "applications/settings/storage_settings/scenes/storage_settings_scene_benchmark.c",
+    "source": "\"Ok\"",
+    "translation": "\"OK\"",
+    "context": ", , 3 , 19 , AlignLeft , AlignTop ) ; dialog_ex_set_center_button_text ( dialog_ex , <TEXT> ) ; } else { storage_settings_scene_benchmark ( app",
+    "origin": "existing"
+  },
+  {
+    "id": "003bc832e57e00c0b47c7417b50d3950471430d9da9255fb94b5eb73d1f0d325",
+    "path": "applications/settings/storage_settings/scenes/storage_settings_scene_benchmark_confirm.c",
+    "source": "\"SD Card Not Mounted\"",
+    "translation": "\"SD karta neni pripojena\"",
+    "context": "dialog_ex_set_icon ( dialog_ex , 83 , 22 , & I_WarningDolphinFlip_45x42 ) ; dialog_ex_set_header ( dialog_ex , <TEXT> , 64 , 3 , AlignCenter , AlignTop",
+    "origin": "existing"
+  },
+  {
+    "id": "4258fc3d6fcaec4a6cb7030f5132d7e1dbf78a897048a555a40905a28d797a7e",
+    "path": "applications/settings/storage_settings/scenes/storage_settings_scene_benchmark_confirm.c",
+    "source": "\"Try to reinsert\\nor format SD\\ncard.\"",
+    "translation": "\"Zkus SD kartu znovu\\nvlozit nebo ji\\nnaformatovat.\"",
+    "context": ", , 64 , 3 , AlignCenter , AlignTop ) ; dialog_ex_set_text ( dialog_ex , <TEXT> , 3 , 19 , AlignLeft , AlignTop",
+    "origin": "existing"
+  },
+  {
+    "id": "28020d370b6cce81a7a1fff215e8788f43b4e34c05c9ac45dd88ab25c0c9c5a0",
+    "path": "applications/settings/storage_settings/scenes/storage_settings_scene_benchmark_confirm.c",
+    "source": "\"Ok\"",
+    "translation": "\"OK\"",
+    "context": ", , 3 , 19 , AlignLeft , AlignTop ) ; dialog_ex_set_center_button_text ( dialog_ex , <TEXT> ) ; } else { dialog_ex_set_header ( dialog_ex",
+    "origin": "existing"
+  },
+  {
+    "id": "f6260656c61b164a4a19bd89e1897bf5a91c35ee747e7e8fabcaf52652d8f24a",
+    "path": "applications/settings/storage_settings/scenes/storage_settings_scene_benchmark_confirm.c",
+    "source": "\"Benchmark SD Card?\"",
+    "translation": "\"Otestovat vykon SD karty?\"",
+    "context": ") ; dialog_ex_set_center_button_text ( dialog_ex , ) ; } else { dialog_ex_set_header ( dialog_ex , <TEXT> , 64 , 0 , AlignCenter , AlignTop",
+    "origin": "existing"
+  },
+  {
+    "id": "915e28135161c7dd19181e30d6112e31e4addf58481a1c0ea05f32f7fc496f0d",
+    "path": "applications/settings/storage_settings/scenes/storage_settings_scene_benchmark_confirm.c",
+    "source": "\"SD will be tested in SPI\\nmode. Learn more:\\nr.flipper.net/sd_test\"",
+    "translation": "\"SD karta bude testovana\\n v rezimu SPI. Vice informaci:\\nr.flipper.net/sd_test\"",
+    "context": ", , 64 , 0 , AlignCenter , AlignTop ) ; dialog_ex_set_text ( dialog_ex , <TEXT> , 0 , 12 , AlignLeft , AlignTop",
+    "origin": "existing"
+  },
+  {
+    "id": "9cdcd056c1a12bf67a2eac14a5be340419271fc7b943c4c7f695bf8a5ca3a583",
+    "path": "applications/settings/storage_settings/scenes/storage_settings_scene_benchmark_confirm.c",
+    "source": "\"Cancel\"",
+    "translation": "\"Zrusit\"",
+    "context": "dialog_ex_set_icon ( dialog_ex , 103 , 12 , & I_qr_benchmark_25x25 ) ; dialog_ex_set_left_button_text ( dialog_ex , <TEXT> ) ; dialog_ex_set_right_button_text ( dialog_ex , )",
+    "origin": "existing"
+  },
+  {
+    "id": "7368efe032a3f458fe72a9ae14f2192cbef1926da5f8d8345d9faead79bf6e3e",
+    "path": "applications/settings/storage_settings/scenes/storage_settings_scene_benchmark_confirm.c",
+    "source": "\"Benchmark\"",
+    "translation": "\"Test vykonu\"",
+    "context": ", & I_qr_benchmark_25x25 ) ; dialog_ex_set_left_button_text ( dialog_ex , ) ; dialog_ex_set_right_button_text ( dialog_ex , <TEXT> ) ; } dialog_ex_set_context ( dialog_ex , app",
+    "origin": "existing"
+  },
+  {
+    "id": "fbacb12dbbc101f384a44df9eb4671b4224c677ebee607e6d2fc7858f25e615e",
+    "path": "applications/settings/storage_settings/scenes/storage_settings_scene_factory_reset.c",
+    "source": "\"Cancel\"",
+    "translation": "\"Zrusit\"",
+    "context": "dialog_ex , app ) ; dialog_ex_set_result_callback ( dialog_ex , storage_settings_scene_factory_reset_dialog_callback ) ; dialog_ex_set_left_button_text ( dialog_ex , <TEXT> ) ; dialog_ex_set_right_button_text ( dialog_ex , )",
+    "origin": "existing"
+  },
+  {
+    "id": "31688a848d1ad7e1c955ba5f90df31b59f2ed486222a835bd292ac7ad0b16c95",
+    "path": "applications/settings/storage_settings/scenes/storage_settings_scene_factory_reset.c",
+    "source": "\"Erase\"",
+    "translation": "\"Smazat\"",
+    "context": "dialog_ex , storage_settings_scene_factory_reset_dialog_callback ) ; dialog_ex_set_left_button_text ( dialog_ex , ) ; dialog_ex_set_right_button_text ( dialog_ex , <TEXT> ) ; dialog_ex_set_header ( dialog_ex , ,",
+    "origin": "existing"
+  },
+  {
+    "id": "f6c2cdda44135b456e4207029e0747dd7339bca9420dc4194df910a503cd77eb",
+    "path": "applications/settings/storage_settings/scenes/storage_settings_scene_factory_reset.c",
+    "source": "\"Confirm Factory Reset?\"",
+    "translation": "\"Potvrdit tovarni nastaveni?\"",
+    "context": "dialog_ex , ) ; dialog_ex_set_right_button_text ( dialog_ex , ) ; dialog_ex_set_header ( dialog_ex , <TEXT> , 64 , 0 , AlignCenter , AlignTop",
+    "origin": "existing"
+  },
+  {
+    "id": "28cd7dcf0d65afc8297734ade1d0148edd4c441cc52d293829b91d97d1da1829",
+    "path": "applications/settings/storage_settings/scenes/storage_settings_scene_factory_reset.c",
+    "source": "\"Internal storage will be erased\\ndata and settings will be lost!\"",
+    "translation": "\"Interni uloziste bude smazano,\\ndata a nastaveni budou ztracena!\"",
+    "context": ", , 64 , 0 , AlignCenter , AlignTop ) ; dialog_ex_set_text ( dialog_ex , <TEXT> , 64 , 14 , AlignCenter , AlignTop",
+    "origin": "existing"
+  },
+  {
+    "id": "61daf622a998eda32c0be3930ff8ae071ef37fad46a7f1fffb04f435d0e59db4",
+    "path": "applications/settings/storage_settings/scenes/storage_settings_scene_factory_reset.c",
+    "source": "\"%ld presses left\"",
+    "translation": "\"%ld stisku zbyva\"",
+    "context": "+ ; if ( counter < STORAGE_SETTINGS_SCENE_FACTORY_RESET_CONFIRM_COUNT ) { furi_string_printf ( app - > text_string , <TEXT> , STORAGE_SETTINGS_SCENE_FACTORY_RESET_CONFIRM_COUNT - counter ) ; dialog_ex_set_text (",
+    "origin": "existing"
+  },
+  {
+    "id": "d0e93a9db2ebd801ee5d3d39b1bb6f52ec17c0e140b3a09d9de945c4fd25979f",
+    "path": "applications/settings/storage_settings/scenes/storage_settings_scene_format_confirm.c",
+    "source": "\"SD Card Not Mounted\"",
+    "translation": "\"SD karta neni pripojena\"",
+    "context": "dialog_ex_set_icon ( dialog_ex , 83 , 22 , & I_WarningDolphinFlip_45x42 ) ; dialog_ex_set_header ( dialog_ex , <TEXT> , 64 , 3 , AlignCenter , AlignTop",
+    "origin": "existing"
+  },
+  {
+    "id": "bcc668ffc75ebc711c71cab587cbc9238c34edc7041924463dace973da2ab772",
+    "path": "applications/settings/storage_settings/scenes/storage_settings_scene_format_confirm.c",
+    "source": "\"Try to reinsert\\nor format SD\\ncard.\"",
+    "translation": "\"Znovu vloz SD kartu,\\npripadne ji\\nnaformatuj.\"",
+    "context": ", , 64 , 3 , AlignCenter , AlignTop ) ; dialog_ex_set_text ( dialog_ex , <TEXT> , 3 , 19 , AlignLeft , AlignTop",
+    "origin": "existing"
+  },
+  {
+    "id": "aab2560907836ebff39d61ee28752e271fcbf504a94b127155103b179b7a2e2c",
+    "path": "applications/settings/storage_settings/scenes/storage_settings_scene_format_confirm.c",
+    "source": "\"Ok\"",
+    "translation": "\"OK\"",
+    "context": ", , 3 , 19 , AlignLeft , AlignTop ) ; dialog_ex_set_center_button_text ( dialog_ex , <TEXT> ) ; } else { dialog_ex_set_header ( dialog_ex",
+    "origin": "existing"
+  },
+  {
+    "id": "c68750138561305e4dc3d0d756a46166dfdcfb5eb905703082be8023aa179487",
+    "path": "applications/settings/storage_settings/scenes/storage_settings_scene_format_confirm.c",
+    "source": "\"Format SD Card?\"",
+    "translation": "\"Formatovat SD kartu?\"",
+    "context": ") ; dialog_ex_set_center_button_text ( dialog_ex , ) ; } else { dialog_ex_set_header ( dialog_ex , <TEXT> , 64 , 0 , AlignCenter , AlignTop",
+    "origin": "existing"
+  },
+  {
+    "id": "df710f613972e67079ed249daa9337f6d8348de35c0097dea70e1d432e7e087e",
+    "path": "applications/settings/storage_settings/scenes/storage_settings_scene_format_confirm.c",
+    "source": "\"All data will be lost!\"",
+    "translation": "\"Vsechna data budou ztracena!\"",
+    "context": ", , 64 , 0 , AlignCenter , AlignTop ) ; dialog_ex_set_text ( dialog_ex , <TEXT> , 64 , 12 , AlignCenter , AlignTop",
+    "origin": "existing"
+  },
+  {
+    "id": "3b324fce087b006d63c018685eeb45c5da26246058e64c05ac7b878830f7063f",
+    "path": "applications/settings/storage_settings/scenes/storage_settings_scene_format_confirm.c",
+    "source": "\"Cancel\"",
+    "translation": "\"Zrusit\"",
+    "context": ", , 64 , 12 , AlignCenter , AlignTop ) ; dialog_ex_set_left_button_text ( dialog_ex , <TEXT> ) ; dialog_ex_set_right_button_text ( dialog_ex , )",
+    "origin": "existing"
+  },
+  {
+    "id": "d47effc0e481fea8929521e62330d78b0315eda9a9a4fd50aa4ab8739afdd719",
+    "path": "applications/settings/storage_settings/scenes/storage_settings_scene_format_confirm.c",
+    "source": "\"Format\"",
+    "translation": "\"Formatovat\"",
+    "context": "AlignCenter , AlignTop ) ; dialog_ex_set_left_button_text ( dialog_ex , ) ; dialog_ex_set_right_button_text ( dialog_ex , <TEXT> ) ; } dialog_ex_set_context ( dialog_ex , app",
+    "origin": "existing"
+  },
+  {
+    "id": "f545cc6ba37b0ec800d221e87f1251e1985e1a2ea62a0e31b384f0ed69acc826",
+    "path": "applications/settings/storage_settings/scenes/storage_settings_scene_formatting.c",
+    "source": "\"Formatting...\"",
+    "translation": "\"Formatuji...\"",
+    "context": "FS_Error error ; DialogEx * dialog_ex = app - > dialog_ex ; dialog_ex_set_header ( dialog_ex , <TEXT> , 70 , 32 , AlignCenter , AlignCenter",
+    "origin": "existing"
+  },
+  {
+    "id": "214c5cb9bb897e2a9fdfd365ad7f0eaad36eb6af94c6be0845d6176d099c719b",
+    "path": "applications/settings/storage_settings/scenes/storage_settings_scene_formatting.c",
+    "source": "\"Cannot Format SD Card\"",
+    "translation": "\"SD kartu nelze formatovat\"",
+    "context": ", storage_settings_scene_formatting_dialog_callback ) ; if ( error ! = FSE_OK ) { dialog_ex_set_header ( dialog_ex , <TEXT> , 64 , 10 , AlignCenter , AlignCenter",
+    "origin": "existing"
+  },
+  {
+    "id": "577d5173476856cb9cbb0080b270d1eab5475824c5fa203b19d5e81d58c0322d",
+    "path": "applications/settings/storage_settings/scenes/storage_settings_scene_formatting.c",
+    "source": "\"Formatted\"",
+    "translation": "\"Naformatovano\"",
+    "context": "dialog_ex_set_icon ( dialog_ex , 48 , 6 , & I_DolphinDone_80x58 ) ; dialog_ex_set_header ( dialog_ex , <TEXT> , 5 , 10 , AlignLeft , AlignTop",
+    "origin": "existing"
+  },
+  {
+    "id": "6c10e96d3403b84b02ccd64eaf8e1c87f702eecfbbbb44a6d6cb4dda91835ee7",
+    "path": "applications/settings/storage_settings/scenes/storage_settings_scene_formatting.c",
+    "source": "\"Finish\"",
+    "translation": "\"Dokoncit\"",
+    "context": "notification , & sequence_success ) ; furi_record_close ( RECORD_NOTIFICATION ) ; } dialog_ex_set_left_button_text ( dialog_ex , <TEXT> ) ; } bool storage_settings_scene_formatting_on_event ( void *",
+    "origin": "existing"
+  },
+  {
+    "id": "832b55f74b0be5481c0b0eade3a29c14b512e7a6cdfb13110f3c551ab867b9f4",
+    "path": "applications/settings/storage_settings/scenes/storage_settings_scene_internal_info.c",
+    "source": "\"Internal Storage Error\"",
+    "translation": "\"Chyba interniho uloziste\"",
+    "context": ", storage_settings_scene_internal_info_dialog_callback ) ; if ( error ! = FSE_OK ) { dialog_ex_set_header ( dialog_ex , <TEXT> , 64 , 10 , AlignCenter , AlignCenter",
+    "origin": "existing"
+  },
+  {
+    "id": "ba4c960ab8590a707c04f4d5858930036591058eef9fcbfa0714ff03895c2b8a",
+    "path": "applications/settings/storage_settings/scenes/storage_settings_scene_internal_info.c",
+    "source": "\"Name: %s\\nType: Virtual (/.int on SD)\\nTotal: %lu KiB\\nFree: %lu KiB\\n\"",
+    "translation": "\"Nazev: %s\\nTyp: virtualni (/.int na SD)\\nCelkem: %lu KiB\\nVolne: %lu KiB\\n\"",
+    "context": ", AlignCenter , AlignCenter ) ; } else { furi_string_printf ( app - > text_string , <TEXT> , furi_hal_version_get_name_ptr ( ) ? furi_hal_version_get_name_ptr ( )",
+    "origin": "existing"
+  },
+  {
+    "id": "42895cf3aa874ef240b8f00e41029f7895a256b2b8137291b7f135f49ed3dba6",
+    "path": "applications/settings/storage_settings/scenes/storage_settings_scene_internal_info.c",
+    "source": "\"Unknown\"",
+    "translation": "\"Neznamy\"",
+    "context": "( app - > text_string , , furi_hal_version_get_name_ptr ( ) ? furi_hal_version_get_name_ptr ( ) : <TEXT> , ( uint32_t ) ( total_space / 1024",
+    "origin": "existing"
+  },
+  {
+    "id": "3bc81c1597a11aec85740f4199caba3f386e931a1fc75b9dc39dac88882a6993",
+    "path": "applications/settings/storage_settings/scenes/storage_settings_scene_internal_info.c",
+    "source": "\"Flash: %lu B free\"",
+    "translation": "\"Flash: %lu B volnych\"",
+    "context": ") ; if ( free_flash < 1024 ) { furi_string_cat_printf ( app - > text_string , <TEXT> , free_flash ) ; } else { furi_string_cat_printf",
+    "origin": "existing"
+  },
+  {
+    "id": "19807141857cc2a92134603da7d40e9a14d5c2180a3b05098cf53747f42ff26e",
+    "path": "applications/settings/storage_settings/scenes/storage_settings_scene_internal_info.c",
+    "source": "\"Flash: %.2f KiB free\"",
+    "translation": "\"Flash: %.2f KiB volnych\"",
+    "context": ", , free_flash ) ; } else { furi_string_cat_printf ( app - > text_string , <TEXT> , ( double ) free_flash / 1024 )",
+    "origin": "existing"
+  },
+  {
+    "id": "c07564b2ebb05e300be6113a2de45f7a4a6bab4b869b0bfa3a21e7eca2d150f3",
+    "path": "applications/settings/storage_settings/scenes/storage_settings_scene_sd_info.c",
+    "source": "\"SD Card Not Mounted\"",
+    "translation": "\"SD karta neni pripojena\"",
+    "context": "dialog_ex_set_icon ( dialog_ex , 83 , 22 , & I_WarningDolphinFlip_45x42 ) ; dialog_ex_set_header ( dialog_ex , <TEXT> , 64 , 3 , AlignCenter , AlignTop",
+    "origin": "existing"
+  },
+  {
+    "id": "3fd4ee0cd5370a2cdf58bb2da7eb5ec3dbb5560cf4e11fd6e7f2f2b223f131a1",
+    "path": "applications/settings/storage_settings/scenes/storage_settings_scene_sd_info.c",
+    "source": "\"Try to reinsert\\nor format SD\\ncard.\"",
+    "translation": "\"Zkus SD kartu znovu\\nvlozit nebo ji\\nnaformatovat.\"",
+    "context": ", , 64 , 3 , AlignCenter , AlignTop ) ; dialog_ex_set_text ( dialog_ex , <TEXT> , 3 , 19 , AlignLeft , AlignTop",
+    "origin": "existing"
+  },
+  {
+    "id": "21f28a694cf187900b25ce90a0131104cc00736dcf09d2b97a3b10590deb0724",
+    "path": "applications/settings/storage_settings/scenes/storage_settings_scene_sd_info.c",
+    "source": "\"Ok\"",
+    "translation": "\"OK\"",
+    "context": ", , 3 , 19 , AlignLeft , AlignTop ) ; dialog_ex_set_center_button_text ( dialog_ex , <TEXT> ) ; } else { furi_string_printf ( app",
+    "origin": "existing"
+  },
+  {
+    "id": "9e33bb3a03809927145d81f06c7f80b91173e9d55659cb5821f02320708e3946",
+    "path": "applications/settings/storage_settings/scenes/storage_settings_scene_sd_info.c",
+    "source": "\"Label: %s\\nType: %s\\n\"",
+    "translation": "\"Nazev: %s\\nTyp: %s\\n\"",
+    "context": "( dialog_ex , ) ; } else { furi_string_printf ( app - > text_string , <TEXT> , sd_info . label , sd_api_get_fs_type_text ( sd_info",
+    "origin": "existing"
+  },
+  {
+    "id": "43cd109eb9e2c58ce340d6c4a3c7672c42bc817d9b4962c012eb6cb7e5049213",
+    "path": "applications/settings/storage_settings/scenes/storage_settings_scene_sd_info.c",
+    "source": "\"Total: %lu KiB\\n\"",
+    "translation": "\"Celkem: %lu KiB\\n\"",
+    "context": "if ( sd_info . kb_total < 1024 ) { furi_string_cat_printf ( app - > text_string , <TEXT> , sd_info . kb_total ) ; } else",
+    "origin": "existing"
+  },
+  {
+    "id": "f57a636c919b99db700bbb2c8fe2f9a7cf6a1d753ae64f24fdcae1d54bd7e4b5",
+    "path": "applications/settings/storage_settings/scenes/storage_settings_scene_sd_info.c",
+    "source": "\"Total: %lu MiB\\n\"",
+    "translation": "\"Celkem: %lu MiB\\n\"",
+    "context": "sd_info . kb_total < 1024 * 1024 ) { furi_string_cat_printf ( app - > text_string , <TEXT> , sd_info . kb_total / 1024 ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "fc5f85146a70233030456a994a3607b46b2bce66d0a3935916edee8c676bf27e",
+    "path": "applications/settings/storage_settings/scenes/storage_settings_scene_sd_info.c",
+    "source": "\"Total: %lu GiB\\n\"",
+    "translation": "\"Celkem: %lu GiB\\n\"",
+    "context": ". kb_total / 1024 ) ; } else { furi_string_cat_printf ( app - > text_string , <TEXT> , sd_info . kb_total / ( 1024 *",
+    "origin": "existing"
+  },
+  {
+    "id": "95e9c5e50b20e13298a7540202c0ec4ab46105ef22ecdd0de5f3bdccc9881b1b",
+    "path": "applications/settings/storage_settings/scenes/storage_settings_scene_sd_info.c",
+    "source": "\"Free: %lu KiB\\n\"",
+    "translation": "\"Volne: %lu KiB\\n\"",
+    "context": "if ( sd_info . kb_free < 1024 ) { furi_string_cat_printf ( app - > text_string , <TEXT> , sd_info . kb_free ) ; } else",
+    "origin": "existing"
+  },
+  {
+    "id": "1118024d35089ddb8be4d1ef0e414fc1d663b3ad30f0973bb79c37ef340caa2e",
+    "path": "applications/settings/storage_settings/scenes/storage_settings_scene_sd_info.c",
+    "source": "\"Free: %lu MiB\\n\"",
+    "translation": "\"Volne: %lu MiB\\n\"",
+    "context": "sd_info . kb_free < 1024 * 1024 ) { furi_string_cat_printf ( app - > text_string , <TEXT> , sd_info . kb_free / 1024 ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "c8124cfccb4f488fddc2568aeb88304479487c78cd5fa7f1943a3a9f8a1fd77a",
+    "path": "applications/settings/storage_settings/scenes/storage_settings_scene_sd_info.c",
+    "source": "\"Free: %lu GiB\\n\"",
+    "translation": "\"Volne: %lu GiB\\n\"",
+    "context": ". kb_free / 1024 ) ; } else { furi_string_cat_printf ( app - > text_string , <TEXT> , sd_info . kb_free / ( 1024 *",
+    "origin": "existing"
+  },
+  {
+    "id": "8171bc365c2be1b4170f3dbfd066fbdbb5d8a860d8f7e8683682a66816284ff6",
+    "path": "applications/settings/storage_settings/scenes/storage_settings_scene_start.c",
+    "source": "\"Mount SD Card\"",
+    "translation": "\"Pripojit SD kartu\"",
+    "context": "- > options [ STORAGE_SETTINGS_MOUNT_INDEX ] . name = ( sd_status ! = FSE_OK ) ? <TEXT> : ; submenu_settings_helpers_scene_enter ( app - >",
+    "origin": "existing"
+  },
+  {
+    "id": "7beda1362fedcee215a028a2f391a20c1ab9c09f340ed03bc8da9fbfdb5b8b87",
+    "path": "applications/settings/storage_settings/scenes/storage_settings_scene_start.c",
+    "source": "\"Unmount SD Card\"",
+    "translation": "\"Odpojit SD kartu\"",
+    "context": "options [ STORAGE_SETTINGS_MOUNT_INDEX ] . name = ( sd_status ! = FSE_OK ) ? : <TEXT> ; submenu_settings_helpers_scene_enter ( app - > settings_helper )",
+    "origin": "existing"
+  },
+  {
+    "id": "658071c38ff0d714f950fc7739d2e1474d856128b4485ea4a763748ae71aba76",
+    "path": "applications/settings/storage_settings/scenes/storage_settings_scene_unmount_confirm.c",
+    "source": "\"Mount SD Card?\"",
+    "translation": "\"Pripojit SD kartu?\"",
+    "context": "> fs_api ) ; if ( sd_status = = FSE_NOT_READY ) { dialog_ex_set_header ( dialog_ex , <TEXT> , 64 , 10 , AlignCenter , AlignCenter",
+    "origin": "existing"
+  },
+  {
+    "id": "31138a6c9eeaa81732fca7f96b073d64760ad64343c9c7f586a2ceee1e17b96a",
+    "path": "applications/settings/storage_settings/scenes/storage_settings_scene_unmount_confirm.c",
+    "source": "\"This may turn off power\\nfor external modules\"",
+    "translation": "\"Odpojeni muze vypnout\\nnapajeni externich modulu\"",
+    "context": ", , 64 , 10 , AlignCenter , AlignCenter ) ; dialog_ex_set_text ( dialog_ex , <TEXT> , 64 , 32 , AlignCenter , AlignCenter",
+    "origin": "existing"
+  },
+  {
+    "id": "6e55f32cb14fbdbffecf26d6904187fca81769eccb749804efe4741b1f804b7d",
+    "path": "applications/settings/storage_settings/scenes/storage_settings_scene_unmount_confirm.c",
+    "source": "\"Cancel\"",
+    "translation": "\"Zrusit\"",
+    "context": ", , 64 , 32 , AlignCenter , AlignCenter ) ; dialog_ex_set_left_button_text ( dialog_ex , <TEXT> ) ; dialog_ex_set_right_button_text ( dialog_ex , )",
+    "origin": "existing"
+  },
+  {
+    "id": "0b7a32c0f4aacd4e934a7373596e7ef1567560052531cf932dc28cb30e36a057",
+    "path": "applications/settings/storage_settings/scenes/storage_settings_scene_unmount_confirm.c",
+    "source": "\"Mount\"",
+    "translation": "\"Pripojit\"",
+    "context": "AlignCenter , AlignCenter ) ; dialog_ex_set_left_button_text ( dialog_ex , ) ; dialog_ex_set_right_button_text ( dialog_ex , <TEXT> ) ; } else { dialog_ex_set_header ( dialog_ex",
+    "origin": "existing"
+  },
+  {
+    "id": "5da1a664b38fecd7dd7ec119af91eaa39d9207fc4d0071300d461666a291e588",
+    "path": "applications/settings/storage_settings/scenes/storage_settings_scene_unmount_confirm.c",
+    "source": "\"Unmount SD Card?\"",
+    "translation": "\"Odpojit SD kartu?\"",
+    "context": ") ; dialog_ex_set_right_button_text ( dialog_ex , ) ; } else { dialog_ex_set_header ( dialog_ex , <TEXT> , 64 , 10 , AlignCenter , AlignCenter",
+    "origin": "existing"
+  },
+  {
+    "id": "b70f61dab48ccda6d57baf969d540f65cdf30be6b65ad8b29c4446c505ee52a4",
+    "path": "applications/settings/storage_settings/scenes/storage_settings_scene_unmount_confirm.c",
+    "source": "\"SD card will be\\nunavailable\"",
+    "translation": "\"SD karta nebude\\nk dispozici\"",
+    "context": ", , 64 , 10 , AlignCenter , AlignCenter ) ; dialog_ex_set_text ( dialog_ex , <TEXT> , 64 , 32 , AlignCenter , AlignCenter",
+    "origin": "existing"
+  },
+  {
+    "id": "bcc6e9bb58b64f286d98d8ba7a4536e6edd5dafe63300ca2fb6a981610470866",
+    "path": "applications/settings/storage_settings/scenes/storage_settings_scene_unmount_confirm.c",
+    "source": "\"Unmount\"",
+    "translation": "\"Odpojit\"",
+    "context": "AlignCenter , AlignCenter ) ; dialog_ex_set_left_button_text ( dialog_ex , ) ; dialog_ex_set_right_button_text ( dialog_ex , <TEXT> ) ; } dialog_ex_set_context ( dialog_ex , app",
+    "origin": "existing"
+  },
+  {
+    "id": "ad4f3f78106fcf620a321fe0944e5afc798ef5cff8201790add50ae75d8618a6",
+    "path": "applications/settings/storage_settings/scenes/storage_settings_scene_unmounted.c",
+    "source": "\"SD Card Mounted\"",
+    "translation": "\"SD karta pripojena\"",
+    "context": "> fs_api ) ; if ( error = = FSE_OK ) { dialog_ex_set_header ( dialog_ex , <TEXT> , 64 , 3 , AlignCenter , AlignTop",
+    "origin": "existing"
+  },
+  {
+    "id": "770c24bf7328ad07ce7f04579feff6f7c8c1edd55d5594e82bbc6bcd481e3062",
+    "path": "applications/settings/storage_settings/scenes/storage_settings_scene_unmounted.c",
+    "source": "\"Flipper can use\\nSD card now.\"",
+    "translation": "\"Flipper ted muze\\npouzivat SD kartu.\"",
+    "context": ", , 64 , 3 , AlignCenter , AlignTop ) ; dialog_ex_set_text ( dialog_ex , <TEXT> , 3 , 22 , AlignLeft , AlignTop",
+    "origin": "existing"
+  },
+  {
+    "id": "31c6def738ddc714e08d2d973ad1e5f60f1fef5f1d1d415a54ef14e01b30b2b8",
+    "path": "applications/settings/storage_settings/scenes/storage_settings_scene_unmounted.c",
+    "source": "\"Cannot Mount SD Card\"",
+    "translation": "\"SD kartu nelze pripojit\"",
+    "context": "app - > notification , & sequence_blink_green_100 ) ; } else { dialog_ex_set_header ( dialog_ex , <TEXT> , 64 , 3 , AlignCenter , AlignTop",
+    "origin": "existing"
+  },
+  {
+    "id": "db558e88c25dc5d77e22c206cbe4d94bc49001728c6ca6d55b269054a792daee",
+    "path": "applications/settings/storage_settings/scenes/storage_settings_scene_unmounted.c",
+    "source": "\"SD Card Unmounted\"",
+    "translation": "\"SD karta odpojena\"",
+    "context": "> fs_api ) ; if ( error = = FSE_OK ) { dialog_ex_set_header ( dialog_ex , <TEXT> , 64 , 3 , AlignCenter , AlignTop",
+    "origin": "existing"
+  },
+  {
+    "id": "e59ea37d9f9d5d97ce847b0d872c87f9307a1071027b1ffaf5fd5ba7005df9db",
+    "path": "applications/settings/storage_settings/scenes/storage_settings_scene_unmounted.c",
+    "source": "\"You can remove\\nSD card now.\"",
+    "translation": "\"Nyni muzes SD kartu\\nbezpecne vyjmout.\"",
+    "context": ", , 64 , 3 , AlignCenter , AlignTop ) ; dialog_ex_set_text ( dialog_ex , <TEXT> , 3 , 22 , AlignLeft , AlignTop",
+    "origin": "existing"
+  },
+  {
+    "id": "77ce2b7c2ac3ffa0d930e489026e3ef36a2c9438efa5a49c636504f6fa86f779",
+    "path": "applications/settings/storage_settings/scenes/storage_settings_scene_unmounted.c",
+    "source": "\"Cannot Unmount SD Card\"",
+    "translation": "\"SD kartu nelze odpojit\"",
+    "context": "app - > notification , & sequence_blink_green_100 ) ; } else { dialog_ex_set_header ( dialog_ex , <TEXT> , 64 , 3 , AlignCenter , AlignTop",
+    "origin": "existing"
+  },
+  {
+    "id": "8d2d013100926305ba492f4111e19ceea2056c276b3ead28369fe3cb491cc9d6",
+    "path": "applications/settings/storage_settings/storage_settings.c",
+    "source": "\"Storage\"",
+    "translation": "\"Uloziste\"",
+    "context": "# include const SubmenuSettingsHelperDescriptor descriptor_template = { . app_name = <TEXT> , . options_cnt = 6 , . options",
+    "origin": "existing"
+  },
+  {
+    "id": "8d30b0959d1c19efc08a0bef846bf83570b385957bd3532f3dc9722978268115",
+    "path": "applications/settings/storage_settings/storage_settings.c",
+    "source": "\"About Internal Storage\"",
+    "translation": "\"Informace o internim ulozisti\"",
+    "context": "= , . options_cnt = 6 , . options = { { . name = <TEXT> , . scene_id = StorageSettingsInternalInfo } , {",
+    "origin": "existing"
+  },
+  {
+    "id": "047fe628fe5386920c1b1485dae2081f8a8f2f7f860aed34104c7a933ed65892",
+    "path": "applications/settings/storage_settings/storage_settings.c",
+    "source": "\"About SD Card\"",
+    "translation": "\"Informace o SD karte\"",
+    "context": "{ . name = , . scene_id = StorageSettingsInternalInfo } , { . name = <TEXT> , . scene_id = StorageSettingsSDInfo } , {",
+    "origin": "existing"
+  },
+  {
+    "id": "effdbf100dd7746423686eb81f22b58d717afa294497e5cf8247bb72996152a6",
+    "path": "applications/settings/storage_settings/storage_settings.c",
+    "source": "\"Unmount SD Card\"",
+    "translation": "\"Odpojit SD kartu\"",
+    "context": "{ . name = , . scene_id = StorageSettingsSDInfo } , { . name = <TEXT> , . scene_id = StorageSettingsUnmountConfirm } , {",
+    "origin": "existing"
+  },
+  {
+    "id": "5c60742a2ac57736f09086e4a1f87cfe84fad3d345a8676a3c7abe0f2993a6f1",
+    "path": "applications/settings/storage_settings/storage_settings.c",
+    "source": "\"Format SD Card\"",
+    "translation": "\"Formatovat SD kartu\"",
+    "context": "{ . name = , . scene_id = StorageSettingsUnmountConfirm } , { . name = <TEXT> , . scene_id = StorageSettingsFormatConfirm } , {",
+    "origin": "existing"
+  },
+  {
+    "id": "12438e658594e256fb49a2e6c8ec92b124e9ab0babe5e8708311d10d57a2cada",
+    "path": "applications/settings/storage_settings/storage_settings.c",
+    "source": "\"Benchmark SD Card\"",
+    "translation": "\"Otestovat vykon SD karty\"",
+    "context": "{ . name = , . scene_id = StorageSettingsFormatConfirm } , { . name = <TEXT> , . scene_id = StorageSettingsBenchmarkConfirm } , {",
+    "origin": "existing"
+  },
+  {
+    "id": "a455207ebba667a994aed71ead673a9156a21813b899284684830532296fcbe5",
+    "path": "applications/settings/storage_settings/storage_settings.c",
+    "source": "\"Factory Reset\"",
+    "translation": "\"Tovarni nastaveni\"",
+    "context": "{ . name = , . scene_id = StorageSettingsBenchmarkConfirm } , { . name = <TEXT> , . scene_id = StorageSettingsFactoryReset } , }",
+    "origin": "existing"
+  },
+  {
+    "id": "5759a42516ee4fd24f921190026c7812c56721372c9cb886ff1459713f90e668",
+    "path": "applications/settings/system/system_settings.c",
+    "source": "\"Default\"",
+    "translation": "\"Vychozi\"",
+    "context": "< locale / locale . h > const char * const log_level_text [ ] = { <TEXT> , , , ,",
+    "origin": "existing"
+  },
+  {
+    "id": "43ceafa41de24689b108c414f2d591d6552d57fe3649914d280e25e1b4b2eef3",
+    "path": "applications/settings/system/system_settings.c",
+    "source": "\"None\"",
+    "translation": "\"Zadne\"",
+    "context": "/ locale . h > const char * const log_level_text [ ] = { , <TEXT> , , , ,",
+    "origin": "existing"
+  },
+  {
+    "id": "bfedf0d6c1095d1526cc1e5d2cdc40a4e17120d9b041b5310e50a1add04e3dbc",
+    "path": "applications/settings/system/system_settings.c",
+    "source": "\"Error\"",
+    "translation": "\"Chyba\"",
+    "context": ". h > const char * const log_level_text [ ] = { , , <TEXT> , , , ,",
+    "origin": "existing"
+  },
+  {
+    "id": "310b757c63a5ee850dd7d64a0899473a14f70a5e9bb44da419d3d50e5633d79b",
+    "path": "applications/settings/system/system_settings.c",
+    "source": "\"Warning\"",
+    "translation": "\"Varovani\"",
+    "context": "> const char * const log_level_text [ ] = { , , , <TEXT> , , , , }",
+    "origin": "existing"
+  },
+  {
+    "id": "c2dd99860630bff5a3412b22789f2e579198437b33a652b3080cfc1913161204",
+    "path": "applications/settings/system/system_settings.c",
+    "source": "\"Info\"",
+    "translation": "\"Informace\"",
+    "context": "char * const log_level_text [ ] = { , , , , <TEXT> , , , } ; const",
+    "origin": "existing"
+  },
+  {
+    "id": "68ddfd37efeaa72b963b7e139e1a9df0b7a60fd4ccbba87786823333d9a26877",
+    "path": "applications/settings/system/system_settings.c",
+    "source": "\"Debug\"",
+    "translation": "\"Ladeni\"",
+    "context": "const log_level_text [ ] = { , , , , , <TEXT> , , } ; const uint32_t log_level_value",
+    "origin": "existing"
+  },
+  {
+    "id": "c60c969b2c63d7814f7a10391fc8df2c530cd092e2f4f4f529c9693d99693581",
+    "path": "applications/settings/system/system_settings.c",
+    "source": "\"Trace\"",
+    "translation": "\"Podrobny zaznam\"",
+    "context": "[ ] = { , , , , , , <TEXT> , } ; const uint32_t log_level_value [ ]",
+    "origin": "existing"
+  },
+  {
+    "id": "ebecefddab7af75f2dd1a85cca7df4c6c4601fdd29b2b5cf9d249a2a77033b3f",
+    "path": "applications/settings/system/system_settings.c",
+    "source": "\"None\"",
+    "translation": "\"Zadne\"",
+    "context": ") ; } const char * const log_device_text [ ] = { , , <TEXT> , } ; const uint32_t log_device_value [ ]",
+    "origin": "existing"
+  },
+  {
+    "id": "9f5ed7d87174eb54da0aa338b0d1708a07981e91cbacef5315450f7e835afa3c",
+    "path": "applications/settings/system/system_settings.c",
+    "source": "\"OFF\"",
+    "translation": "\"VYPNUTO\"",
+    "context": "log_baud_rate_value [ index ] ) ; } const char * const debug_text [ ] = { <TEXT> , , } ; static void debug_changed",
+    "origin": "existing"
+  },
+  {
+    "id": "540bc15d53b9a389a9a3a0c4d5ee6377566f0dfcd7c38998445e5af18374edac",
+    "path": "applications/settings/system/system_settings.c",
+    "source": "\"ON\"",
+    "translation": "\"ZAPNUTO\"",
+    "context": "index ] ) ; } const char * const debug_text [ ] = { , <TEXT> , } ; static void debug_changed ( VariableItem",
+    "origin": "existing"
+  },
+  {
+    "id": "9b91d3c99b19e8ebbc943b4b717451dda48e094e692c6244d01e61186ae7f023",
+    "path": "applications/settings/system/system_settings.c",
+    "source": "\"None\"",
+    "translation": "\"Zadne\"",
+    "context": "furi_hal_rtc_reset_flag ( FuriHalRtcFlagDebug ) ; } } const char * const heap_trace_mode_text [ ] = { <TEXT> , , # ifdef FURI_DEBUG ,",
+    "origin": "existing"
+  },
+  {
+    "id": "9299605cdc12961d116bed3999c2833634a0d875d2de2ba37cb618a4a6f742a4",
+    "path": "applications/settings/system/system_settings.c",
+    "source": "\"Main\"",
+    "translation": "\"Hlavni\"",
+    "context": "FuriHalRtcFlagDebug ) ; } } const char * const heap_trace_mode_text [ ] = { , <TEXT> , # ifdef FURI_DEBUG , ,",
+    "origin": "existing"
+  },
+  {
+    "id": "0aee8e04dac6a5f5aee172b0a905bab2adae70a28c2cb2f223f645b3f25ed87d",
+    "path": "applications/settings/system/system_settings.c",
+    "source": "\"Tree\"",
+    "translation": "\"Strom\"",
+    "context": "const char * const heap_trace_mode_text [ ] = { , , # ifdef FURI_DEBUG <TEXT> , , # endif } ; const",
+    "origin": "existing"
+  },
+  {
+    "id": "e563e3292ce698f30b9456ef84f56ab38dbeb9a36ef5b06694de2843cc0f9355",
+    "path": "applications/settings/system/system_settings.c",
+    "source": "\"All\"",
+    "translation": "\"Vse\"",
+    "context": "* const heap_trace_mode_text [ ] = { , , # ifdef FURI_DEBUG , <TEXT> , # endif } ; const uint32_t heap_trace_mode_value",
+    "origin": "existing"
+  },
+  {
+    "id": "3e1b140fb6c18ffd2bbc4574efaf0d49c6aefb49e696763b3a425ca16eb8f517",
+    "path": "applications/settings/system/system_settings.c",
+    "source": "\"Metric\"",
+    "translation": "\"Metricke\"",
+    "context": "heap_trace_mode_value [ index ] ) ; } const char * const measurement_units_text [ ] = { <TEXT> , , } ; const uint32_t measurement_units_value",
+    "origin": "existing"
+  },
+  {
+    "id": "7b55a977d8fdca2bb0e6c470091ef6b55297655d6c67f5ea2f9033e72448f0c3",
+    "path": "applications/settings/system/system_settings.c",
+    "source": "\"Imperial\"",
+    "translation": "\"Imperialni\"",
+    "context": "index ] ) ; } const char * const measurement_units_text [ ] = { , <TEXT> , } ; const uint32_t measurement_units_value [ ]",
+    "origin": "existing"
+  },
+  {
+    "id": "6593b6ecb10a06c2f9d961e7205940658f450c0a7a922944d15ee74a91062443",
+    "path": "applications/settings/system/system_settings.c",
+    "source": "\"Righty\"",
+    "translation": "\"Prava ruka\"",
+    "context": "date_format_value [ index ] ) ; } const char * const hand_mode [ ] = { <TEXT> , , } ; static void hand_orient_changed",
+    "origin": "existing"
+  },
+  {
+    "id": "9547b1670994b0dd7c85a48ca3bb14879eb5f6bb0d0a792ee8148d4dc94c0ad4",
+    "path": "applications/settings/system/system_settings.c",
+    "source": "\"Lefty\"",
+    "translation": "\"Leva ruka\"",
+    "context": "index ] ) ; } const char * const hand_mode [ ] = { , <TEXT> , } ; static void hand_orient_changed ( VariableItem",
+    "origin": "existing"
+  },
+  {
+    "id": "45734f2eb22d225d0b6c0646f7fab83e12c20e645ae378d6cab11c10c584a9bc",
+    "path": "applications/settings/system/system_settings.c",
+    "source": "\"Default\"",
+    "translation": "\"Vychozi\"",
+    "context": "furi_hal_rtc_reset_flag ( FuriHalRtcFlagHandOrient ) ; } } const char * const sleep_method [ ] = { <TEXT> , , } ; static void sleep_method_changed",
+    "origin": "existing"
+  },
+  {
+    "id": "8e16127e8d0d125ac1af8ac2edc6f5796099354c9435b895d101b1a338ab5269",
+    "path": "applications/settings/system/system_settings.c",
+    "source": "\"Legacy\"",
+    "translation": "\"Puvodni\"",
+    "context": "FuriHalRtcFlagHandOrient ) ; } } const char * const sleep_method [ ] = { , <TEXT> , } ; static void sleep_method_changed ( VariableItem",
+    "origin": "existing"
+  },
+  {
+    "id": "96340d2bfd83e8fa7cddefd6c03076190be744f5124d56c7f8bd2a0636db6480",
+    "path": "applications/settings/system/system_settings.c",
+    "source": "\"Default\"",
+    "translation": "\"Vychozi\"",
+    "context": "furi_hal_rtc_reset_flag ( FuriHalRtcFlagLegacySleep ) ; } } const char * const filename_scheme [ ] = { <TEXT> , , } ; static void filename_scheme_changed",
+    "origin": "existing"
+  },
+  {
+    "id": "7bdb8eb067dce2c6a5839ee00cf8c821a62e332aff061b5311f88c9e1f332b82",
+    "path": "applications/settings/system/system_settings.c",
+    "source": "\"Detailed\"",
+    "translation": "\"Podrobne\"",
+    "context": "FuriHalRtcFlagLegacySleep ) ; } } const char * const filename_scheme [ ] = { , <TEXT> , } ; static void filename_scheme_changed ( VariableItem",
+    "origin": "existing"
+  },
+  {
+    "id": "d83a4dfbb546a318ae8d1dd5282eea1850b2ec52ec261813879726850589a6a6",
+    "path": "applications/settings/system/system_settings.c",
+    "source": "\"Hand Orient\"",
+    "translation": "\"Orientace ruky\"",
+    "context": "> var_item_list = variable_item_list_alloc ( ) ; item = variable_item_list_add ( app - > var_item_list , <TEXT> , COUNT_OF ( hand_mode ) , hand_orient_changed ,",
+    "origin": "existing"
+  },
+  {
+    "id": "bf86dfebdd28c81d09a7734588555fb4bf72c9ecf820733d3584b51b393006e6",
+    "path": "applications/settings/system/system_settings.c",
+    "source": "\"Units\"",
+    "translation": "\"Jednotky\"",
+    "context": ", hand_mode [ value_index ] ) ; item = variable_item_list_add ( app - > var_item_list , <TEXT> , COUNT_OF ( measurement_units_text ) , measurement_units_changed ,",
+    "origin": "existing"
+  },
+  {
+    "id": "baea92df26c8686a412a366cb944633199cf913a3c9f0ee2678cabcef47cee90",
+    "path": "applications/settings/system/system_settings.c",
+    "source": "\"Time Format\"",
+    "translation": "\"Format casu\"",
+    "context": ", measurement_units_text [ value_index ] ) ; item = variable_item_list_add ( app - > var_item_list , <TEXT> , COUNT_OF ( time_format_text ) , time_format_changed ,",
+    "origin": "existing"
+  },
+  {
+    "id": "7a5b0e9adf766aa409093cfcb5ac154b42ad8893ded3ef5f9d265059a618c182",
+    "path": "applications/settings/system/system_settings.c",
+    "source": "\"Date Format\"",
+    "translation": "\"Format data\"",
+    "context": ", time_format_text [ value_index ] ) ; item = variable_item_list_add ( app - > var_item_list , <TEXT> , COUNT_OF ( date_format_text ) , date_format_changed ,",
+    "origin": "existing"
+  },
+  {
+    "id": "9f70303c8b24f184b184e701409e01c95d11b26a39d766c8a05ae907e287fe3c",
+    "path": "applications/settings/system/system_settings.c",
+    "source": "\"Log Level\"",
+    "translation": "\"Uroven zaznamu\"",
+    "context": ", date_format_text [ value_index ] ) ; item = variable_item_list_add ( app - > var_item_list , <TEXT> , COUNT_OF ( log_level_text ) , log_level_changed ,",
+    "origin": "existing"
+  },
+  {
+    "id": "c15d675cbcff9a4f131e738ed1bb65940880c7341293c10cf5b0cab68b606bb9",
+    "path": "applications/settings/system/system_settings.c",
+    "source": "\"Log Device\"",
+    "translation": "\"Zarizeni zaznamu\"",
+    "context": ", log_level_text [ value_index ] ) ; item = variable_item_list_add ( app - > var_item_list , <TEXT> , COUNT_OF ( log_device_text ) , log_device_changed ,",
+    "origin": "existing"
+  },
+  {
+    "id": "8ac5b51d75401b43bff539f6692b159140c0dc212ef5a36d0449c819b827cfbe",
+    "path": "applications/settings/system/system_settings.c",
+    "source": "\"Log Baud Rate\"",
+    "translation": "\"Rychlost zaznamu\"",
+    "context": ", log_device_text [ value_index ] ) ; item = variable_item_list_add ( app - > var_item_list , <TEXT> , COUNT_OF ( log_baud_rate_text ) , log_baud_rate_changed ,",
+    "origin": "existing"
+  },
+  {
+    "id": "80ebdc9fa6515c3e5d6e1ff52137c32a7f78a93835f4867868ac4b0340602b05",
+    "path": "applications/settings/system/system_settings.c",
+    "source": "\"Debug\"",
+    "translation": "\"Ladeni\"",
+    "context": ", log_baud_rate_text [ value_index ] ) ; item = variable_item_list_add ( app - > var_item_list , <TEXT> , COUNT_OF ( debug_text ) , debug_changed ,",
+    "origin": "existing"
+  },
+  {
+    "id": "170fc415a8233057f621610f25ba390a105a6f97610fb3d0c8eb814c18aae5da",
+    "path": "applications/settings/system/system_settings.c",
+    "source": "\"Heap Trace\"",
+    "translation": "\"Sledovani pameti\"",
+    "context": ", debug_text [ value_index ] ) ; item = variable_item_list_add ( app - > var_item_list , <TEXT> , COUNT_OF ( heap_trace_mode_text ) , heap_trace_mode_changed ,",
+    "origin": "existing"
+  },
+  {
+    "id": "f8bc45aa133f53262e67f5247a43f1bcd4cbd875da26fd797b945b7971360db6",
+    "path": "applications/settings/system/system_settings.c",
+    "source": "\"Sleep Method\"",
+    "translation": "\"Rezim uspani\"",
+    "context": ", heap_trace_mode_text [ value_index ] ) ; item = variable_item_list_add ( app - > var_item_list , <TEXT> , COUNT_OF ( sleep_method ) , sleep_method_changed ,",
+    "origin": "existing"
+  },
+  {
+    "id": "cac9450c67ba26521422cdbb63c64933806a34e087e1110146fcc361c13a6238",
+    "path": "applications/settings/system/system_settings.c",
+    "source": "\"File Naming\"",
+    "translation": "\"Pojmenovani souboru\"",
+    "context": ", sleep_method [ value_index ] ) ; item = variable_item_list_add ( app - > var_item_list , <TEXT> , COUNT_OF ( filename_scheme ) , filename_scheme_changed ,",
+    "origin": "existing"
+  },
+  {
+    "id": "82286e159aa2a379363dd08e1a6b65d564af1264c6b977235b23050fcddce293",
+    "path": "applications/system/find_my_flipper/scenes/findmy_scene_config.c",
+    "source": "\"Yes\"",
+    "translation": "\"Ano\"",
+    "context": "app , index ) ; variable_item_set_current_value_text ( item , app - > state . show_mac ? <TEXT> : ) ; variable_item_set_current_value_index ( item ,",
+    "origin": "existing"
+  },
+  {
+    "id": "ab78de71e4b8f1876f5565eacc8ef7e7b404591015011b01f355720a0b85b38a",
+    "path": "applications/system/find_my_flipper/scenes/findmy_scene_config.c",
+    "source": "\"No\"",
+    "translation": "\"Ne\"",
+    "context": "index ) ; variable_item_set_current_value_text ( item , app - > state . show_mac ? : <TEXT> ) ; variable_item_set_current_value_index ( item , app -",
+    "origin": "existing"
+  },
+  {
+    "id": "8386de0a4f00948535cfac600661a0204f0e6ca4f6091a2ffff8caa16813114e",
+    "path": "applications/system/find_my_flipper/scenes/findmy_scene_config.c",
+    "source": "\"Broadcast Interval\"",
+    "translation": "\"Interval vysilani\"",
+    "context": "- > state . tag_type = = FindMyTypeGoogle ) { item = variable_item_list_add ( var_item_list , <TEXT> , 2 , findmy_scene_config_broadcast_interval_changed , app ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "c7cfd5911a23c05d8456b2ecafccefb45ebed5cc12cbad8b8cd3a13ad80b7533",
+    "path": "applications/system/find_my_flipper/scenes/findmy_scene_config.c",
+    "source": "\"Broadcast Interval\"",
+    "translation": "\"Interval vysilani\"",
+    "context": "2 , findmy_scene_config_broadcast_interval_changed , app ) ; } else { item = variable_item_list_add ( var_item_list , <TEXT> , 10 , findmy_scene_config_broadcast_interval_changed , app ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "426e9b29443cc22bdfb56199010de09b779350333549d95154c2d27276c3cbee",
+    "path": "applications/system/find_my_flipper/scenes/findmy_scene_config.c",
+    "source": "\"Transmit Power\"",
+    "translation": "\"Vysilaci vykon\"",
+    "context": "broadcast_interval ) ; variable_item_set_current_value_text ( item , interval_str ) ; item = variable_item_list_add ( var_item_list , <TEXT> , 7 , findmy_scene_config_transmit_power_changed , app ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "a439ddb4a558ab8137272df781cfe82c6f829fce10f4024c0766427fdb5dc805",
+    "path": "applications/system/find_my_flipper/scenes/findmy_scene_config.c",
+    "source": "\"Register Tag\"",
+    "translation": "\"Registrovat stitek\"",
+    "context": "transmit_power ) ; variable_item_set_current_value_text ( item , power_str ) ; item = variable_item_list_add ( var_item_list , <TEXT> , 0 , NULL , NULL ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "9f20c601548fb53a25a12c27020137bb38dd0226b7f878f74524584215ae0161",
+    "path": "applications/system/find_my_flipper/scenes/findmy_scene_config.c",
+    "source": "\"Show MAC\"",
+    "translation": "\"Zobrazit MAC\"",
+    "context": ", , 0 , NULL , NULL ) ; item = variable_item_list_add ( var_item_list , <TEXT> , 2 , findmy_scene_config_show_mac , app ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "5f3ccd0e811b83b21dcab143d26ee5d6d81494ec03a001e02e0cd96c4bd8070b",
+    "path": "applications/system/find_my_flipper/scenes/findmy_scene_config.c",
+    "source": "\"Yes\"",
+    "translation": "\"Ano\"",
+    "context": "state . show_mac ) ; variable_item_set_current_value_text ( item , app - > state . show_mac ? <TEXT> : ) ; item = variable_item_list_add (",
+    "origin": "existing"
+  },
+  {
+    "id": "2ff9510f6aafd6cc977485eec84a66ba6ba8e0a066845d9c0c48112b7766f668",
+    "path": "applications/system/find_my_flipper/scenes/findmy_scene_config.c",
+    "source": "\"No\"",
+    "translation": "\"Ne\"",
+    "context": "show_mac ) ; variable_item_set_current_value_text ( item , app - > state . show_mac ? : <TEXT> ) ; item = variable_item_list_add ( var_item_list ,",
+    "origin": "existing"
+  },
+  {
+    "id": "0c0f6e22f0b92dc2d395fc22c284968399100f905660950db389badc080ad1bf",
+    "path": "applications/system/find_my_flipper/scenes/findmy_scene_config.c",
+    "source": "\"Credits\"",
+    "translation": "\"Autori\"",
+    "context": "( var_item_list , , 1 , NULL , NULL ) ; variable_item_set_current_value_text ( item , <TEXT> ) ; variable_item_list_set_enter_callback ( var_item_list , findmy_scene_config_callback ,",
+    "origin": "existing"
+  },
+  {
+    "id": "2e5041a2e89d006c5a1163aed8d934dd34ffab8212564d0600bbdc045b9bcac0",
+    "path": "applications/system/find_my_flipper/scenes/findmy_scene_config_import.c",
+    "source": "\"Filename must\\nhave MAC\\naddress\"",
+    "translation": "\"Nazev souboru musi\\nobsahovat MAC\\nadresu\"",
+    "context": "> storage ) ; FuriString * line = furi_string_alloc ( ) ; do { error = <TEXT> ; uint8_t mac [ EXTRA_BEACON_MAC_ADDR_SIZE ] ; path_extract_filename_no_ext",
+    "origin": "existing"
+  },
+  {
+    "id": "f111e64d8874f7fac4ac4206426a57725d1d5aed3933a26409cfee3dd0c21c3e",
+    "path": "applications/system/find_my_flipper/scenes/findmy_scene_config_import.c",
+    "source": "\"Filename must\\nhave MAC\\naddress\"",
+    "translation": "\"Nazev souboru musi\\nobsahovat MAC\\nadresu\"",
+    "context": "hex_char_to_uint8 ( a , b , & mac [ i ] ) ) { error = <TEXT> ; break ; } } if ( error",
+    "origin": "existing"
+  },
+  {
+    "id": "69d74be5dac1fe7b5600d7acdcc9ea9bcd475d7e0b70e708ba195680a86fd9d0",
+    "path": "applications/system/find_my_flipper/scenes/findmy_scene_config_import.c",
+    "source": "\"Can't open file\"",
+    "translation": "\"Soubor nelze otevrit\"",
+    "context": "; } } if ( error ) break ; findmy_reverse_mac_addr ( mac ) ; error = <TEXT> ; if ( ! file_stream_open ( stream ,",
+    "origin": "existing"
+  },
+  {
+    "id": "767840e8ab8cfda2f470e207e7fb790b84d0de2a7c06e14f01521ad968ca6d09",
+    "path": "applications/system/find_my_flipper/scenes/findmy_scene_config_import.c",
+    "source": "\"Wrong file format\"",
+    "translation": "\"Nespravny format souboru\"",
+    "context": "! file_stream_open ( stream , path , FSAM_READ , FSOM_OPEN_EXISTING ) ) break ; error = <TEXT> ; if ( ! stream_read_line ( stream ,",
+    "origin": "existing"
+  },
+  {
+    "id": "f654ba336e576344b1e82144022b86fc9429436a30286dcf5cbefbac23909ee2",
+    "path": "applications/system/find_my_flipper/scenes/findmy_scene_config_import.c",
+    "source": "\"Wrong payload size\"",
+    "translation": "\"Nespravna velikost dat\"",
+    "context": ", pos + strlen ( marker ) ) ; furi_string_trim ( line ) ; error = <TEXT> ; size_t line_size = furi_string_size ( line )",
+    "origin": "existing"
+  },
+  {
+    "id": "b06b05394a52212c100b7f3f3d583737ea451a8b21f239dc665c779a5c057891",
+    "path": "applications/system/find_my_flipper/scenes/findmy_scene_config_import.c",
+    "source": "\"Invalid payload\"",
+    "translation": "\"Neplatna data\"",
+    "context": "hex_char_to_uint8 ( a , b , & data [ i ] ) ) { error = <TEXT> ; break ; } } if ( error",
+    "origin": "existing"
+  },
+  {
+    "id": "5c76bbb32cdb9f0ccd372df5cfe366b901791b0013ab63ddd44e891da0205549",
+    "path": "applications/system/find_my_flipper/scenes/findmy_scene_config_import.c",
+    "source": "\"Can't open file\"",
+    "translation": "\"Soubor nelze otevrit\"",
+    "context": "> storage ) ; FuriString * line = furi_string_alloc ( ) ; do { error = <TEXT> ; if ( ! file_stream_open ( stream ,",
+    "origin": "existing"
+  },
+  {
+    "id": "3e886995bfb57e907c3f1c6c9a5c729f31edd7ba51e038b8b8bb0b40d875d738",
+    "path": "applications/system/find_my_flipper/scenes/findmy_scene_config_import.c",
+    "source": "\"Wrong file format\"",
+    "translation": "\"Nespravny format souboru\"",
+    "context": "! file_stream_open ( stream , path , FSAM_READ , FSOM_OPEN_EXISTING ) ) break ; error = <TEXT> ; while ( stream_read_line ( stream , line",
+    "origin": "existing"
+  },
+  {
+    "id": "2a8454d6a483af99410eff2ec0588710dacc26042d4439021eb9f2b0133301f2",
+    "path": "applications/system/find_my_flipper/scenes/findmy_scene_config_import.c",
+    "source": "\"Base64 failed\"",
+    "translation": "\"Chyba Base64\"",
+    "context": "( line , ':' ) + 2 ) ; furi_string_trim ( line ) ; error = <TEXT> ; size_t decoded_len ; uint8_t * public_key =",
+    "origin": "existing"
+  },
+  {
+    "id": "1bfc60e4e170f76f1b8644d14022c3caeff5197c0664830d5a260715ab34b11e",
+    "path": "applications/system/find_my_flipper/scenes/findmy_scene_config_import.c",
+    "source": "\"Register Tag Manually\"",
+    "translation": "\"Registrovat stitek rucne\"",
+    "context": ", , 0 , NULL , NULL ) ; item = variable_item_list_add ( var_item_list , <TEXT> , 0 , NULL , NULL ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "3cb8c761923c0da3294bf1174695fde4dc614e142984051696b09b73de95d2a6",
+    "path": "applications/system/find_my_flipper/scenes/findmy_scene_config_import_result.c",
+    "source": "\"Error!\"",
+    "translation": "\"Chyba!\"",
+    "context": "popup_set_icon ( popup , 83 , 22 , & I_WarningDolphinFlip_45x42 ) ; popup_set_header ( popup , <TEXT> , 13 , 22 , AlignLeft , AlignBottom",
+    "origin": "existing"
+  },
+  {
+    "id": "585033459e652d7abb34e6095eb2ade45d8cb4980341c7f75c5fe22d3dab7bf0",
+    "path": "applications/system/find_my_flipper/scenes/findmy_scene_config_import_result.c",
+    "source": "\"Imported!\"",
+    "translation": "\"Importovano!\"",
+    "context": "popup_set_icon ( popup , 36 , 5 , & I_DolphinDone_80x58 ) ; popup_set_header ( popup , <TEXT> , 7 , 14 , AlignLeft , AlignBottom",
+    "origin": "existing"
+  },
+  {
+    "id": "167837dc38431d2f12ec84827fa35dd2715ceeaba1e77b44c11491067330dc1f",
+    "path": "applications/system/find_my_flipper/scenes/findmy_scene_config_mac.c",
+    "source": "\"Enter Bluetooth MAC:\"",
+    "translation": "\"Zadej Bluetooth MAC:\"",
+    "context": "= context ; ByteInput * byte_input = app - > byte_input ; byte_input_set_header_text ( byte_input , <TEXT> ) ; memcpy ( app - > mac_buf",
+    "origin": "existing"
+  },
+  {
+    "id": "e69aeb0c49437a329197e2610f88f3657c93aff2d7e7b4f778370cdd830c10e1",
+    "path": "applications/system/find_my_flipper/scenes/findmy_scene_config_packet.c",
+    "source": "\"Enter Bluetooth Payload:\"",
+    "translation": "\"Zadej Bluetooth payload:\"",
+    "context": "= context ; ByteInput * byte_input = app - > byte_input ; byte_input_set_header_text ( byte_input , <TEXT> ) ; memcpy ( app - > packet_buf",
+    "origin": "existing"
+  },
+  {
+    "id": "253dcb0220b83d34b149e968acbe33d6116e16502ac5beed8242300920ab1434",
+    "path": "applications/system/find_my_flipper/views/findmy_main.c",
+    "source": "\"Apple Network\"",
+    "translation": "\"Sit Apple\"",
+    "context": "= ; switch ( model - > type ) { case FindMyTypeApple : network_text = <TEXT> ; break ; case FindMyTypeSamsung : network_text =",
+    "origin": "existing"
+  },
+  {
+    "id": "5d7ecbb46763ac9e64773dbe3fb01f45563e98b06757bef34892b8db01bee3ee",
+    "path": "applications/system/find_my_flipper/views/findmy_main.c",
+    "source": "\"Samsung Network\"",
+    "translation": "\"Sit Samsung\"",
+    "context": ") { case FindMyTypeApple : network_text = ; break ; case FindMyTypeSamsung : network_text = <TEXT> ; break ; case FindMyTypeTile : network_text =",
+    "origin": "existing"
+  },
+  {
+    "id": "c7799e3290363fdcf911106c16652919e2a45504a4f9506957da33d6c23dc2f1",
+    "path": "applications/system/find_my_flipper/views/findmy_main.c",
+    "source": "\"Tile Network\"",
+    "translation": "\"Sit Tile\"",
+    "context": "break ; case FindMyTypeSamsung : network_text = ; break ; case FindMyTypeTile : network_text = <TEXT> ; break ; case FindMyTypeGoogle : network_text =",
+    "origin": "existing"
+  },
+  {
+    "id": "7592dde033887dea2f6d9cc1db4c42a34baedbd580d0eee0835d29033151b9e2",
+    "path": "applications/system/find_my_flipper/views/findmy_main.c",
+    "source": "\"Google Network\"",
+    "translation": "\"Sit Google\"",
+    "context": "break ; case FindMyTypeTile : network_text = ; break ; case FindMyTypeGoogle : network_text = <TEXT> ; break ; default : break ; }",
+    "origin": "existing"
+  },
+  {
+    "id": "615c0f3780972d8c32cd5fd49f28afb6974217d360df6d7b4145e6580997fcca",
+    "path": "applications/system/find_my_flipper/views/findmy_main.c",
+    "source": "\"Broadcast Active\"",
+    "translation": "\"Vysilani aktivni\"",
+    "context": "if ( model - > active ) { canvas_draw_str ( canvas , 4 , 49 , <TEXT> ) ; canvas_draw_icon ( canvas , 78 ,",
+    "origin": "existing"
+  },
+  {
+    "id": "bff3f95e182f58789bc1618280bc1279e7de889f71a57236556aec92c372f74d",
+    "path": "applications/system/find_my_flipper/views/findmy_main.c",
+    "source": "\"Broadcast Inactive\"",
+    "translation": "\"Vysilani neaktivni\"",
+    "context": ", & I_Ok_btn_9x9 ) ; } else { canvas_draw_str ( canvas , 4 , 49 , <TEXT> ) ; } canvas_set_font ( canvas , FontSecondary",
+    "origin": "existing"
+  },
+  {
+    "id": "13a3ad58dd9c2d3fc36881df62ba51b53eb37efc182ad00d0410e9b4f50f4b42",
+    "path": "applications/system/find_my_flipper/views/findmy_main.c",
+    "source": "\"Press <- to run in background\"",
+    "translation": "\"Stiskni <- pro beh na pozadi\"",
+    "context": "} canvas_set_font ( canvas , FontSecondary ) ; canvas_draw_str ( canvas , 4 , 21 , <TEXT> ) ; canvas_set_font ( canvas , FontSecondary )",
+    "origin": "existing"
+  },
+  {
+    "id": "14958dbb2ac892566830b63a4fdc95aa3803065baf0d78db1d135c358c184663",
+    "path": "applications/system/find_my_flipper/views/findmy_main.c",
+    "source": "\"Ping Interval: %ds\"",
+    "translation": "\"Interval pingu: %d s\"",
+    "context": "; char interval_str [ 20 ] ; snprintf ( interval_str , sizeof ( interval_str ) , <TEXT> , model - > interval ) ; canvas_draw_str",
+    "origin": "existing"
+  },
+  {
+    "id": "c3f0ebf797d8430ea404e471974c451af4b5db2bc85aacf5a8e81471de60517d",
+    "path": "applications/system/find_my_flipper/views/findmy_main.c",
+    "source": "\"Config\"",
+    "translation": "\"Nastaveni\"",
+    "context": "; canvas_set_font ( canvas , FontSecondary ) ; canvas_draw_str ( canvas , 100 , 61 , <TEXT> ) ; canvas_draw_line ( canvas , 100 ,",
+    "origin": "existing"
+  },
+  {
+    "id": "6dc111ad6a5ad6eb303023913681667e8c8b2312565fea3eb33b60f52d5f40f4",
+    "path": "applications/system/hid_app/scenes/hid_scene_rename.c",
+    "source": "\"Bluetooth Name\"",
+    "translation": "\"Nazev Bluetooth\"",
+    "context": "> ble_hid_cfg . name ) , true ) ; text_input_set_header_text ( app - > text_input , <TEXT> ) ; popup_set_icon ( app - > popup",
+    "origin": "existing"
+  },
+  {
+    "id": "f9795e72be62f6a05b1b62c68582032a5e57e085f54c424b2607ae53c82fbc0e",
+    "path": "applications/system/hid_app/scenes/hid_scene_rename.c",
+    "source": "\"Done\"",
+    "translation": "\"Hotovo\"",
+    "context": ", 48 , 6 , & I_DolphinDone_80x58 ) ; popup_set_header ( app - > popup , <TEXT> , 14 , 15 , AlignLeft , AlignTop",
+    "origin": "existing"
+  },
+  {
+    "id": "a2de600452a9de69b462025a1de79d5a516f343498778f55389e1d0108cbdcc8",
+    "path": "applications/system/hid_app/scenes/hid_scene_start.c",
+    "source": "\"Keynote Vertical\"",
+    "translation": "\"Keynote na vysku\"",
+    "context": ", HidSubmenuIndexKeynote , hid_scene_start_submenu_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , HidSubmenuIndexKeynoteVertical , hid_scene_start_submenu_callback , app ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "a6a2358980ed7b56cb728d56fed55dc18c7ece2e71f4d6ff8a7071f21c79dcb3",
+    "path": "applications/system/hid_app/scenes/hid_scene_start.c",
+    "source": "\"Keyboard\"",
+    "translation": "\"Klavesnice\"",
+    "context": ", HidSubmenuIndexKeynoteVertical , hid_scene_start_submenu_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , HidSubmenuIndexKeyboard , hid_scene_start_submenu_callback , app ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "8b02afe9cdf20f0ff976ed0c5ee3f07a2ea2101e0b8d86c759c21895ee98ca90",
+    "path": "applications/system/hid_app/scenes/hid_scene_start.c",
+    "source": "\"Numpad\"",
+    "translation": "\"Ciselna klavesnice\"",
+    "context": ", HidSubmenuIndexKeyboard , hid_scene_start_submenu_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , HidSubmenuIndexNumpad , hid_scene_start_submenu_callback , app ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "1d7b9d52f146d6d28c20b14f8101afb8d6ad0ac38482205e6580595332ec4bce",
+    "path": "applications/system/hid_app/scenes/hid_scene_start.c",
+    "source": "\"Media\"",
+    "translation": "\"Multimedia\"",
+    "context": ", HidSubmenuIndexNumpad , hid_scene_start_submenu_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , HidSubmenuIndexMedia , hid_scene_start_submenu_callback , app ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "09636b9e512389ef2c0d1eb4d1ccdd209dd5ec2269a489fb160e7b501d63a079",
+    "path": "applications/system/hid_app/scenes/hid_scene_start.c",
+    "source": "\"Movie\"",
+    "translation": "\"Film\"",
+    "context": ", HidSubmenuIndexMusicMacOs , hid_scene_start_submenu_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , HidSubmenuIndexMovie , hid_scene_start_submenu_callback , app ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "7aec41595dce069c53ff3dd36d5949ed70b0c28f869ba01acb62f58ccea0b75f",
+    "path": "applications/system/hid_app/scenes/hid_scene_start.c",
+    "source": "\"Mouse\"",
+    "translation": "\"Mys\"",
+    "context": ", HidSubmenuIndexMovie , hid_scene_start_submenu_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , HidSubmenuIndexMouse , hid_scene_start_submenu_callback , app ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "7244e4a6047e6d517e3bb5e361b8f81814bf69f91fcf30ff211fabdf6d1d63aa",
+    "path": "applications/system/hid_app/scenes/hid_scene_start.c",
+    "source": "\"Mouse Clicker\"",
+    "translation": "\"Klikac mysi\"",
+    "context": ", HidSubmenuIndexTikTok , hid_scene_start_submenu_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , HidSubmenuIndexMouseClicker , hid_scene_start_submenu_callback , app ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "4a71b86822cb8a1125570d9dbc49e948cfc72b48f83e0b73bd1133b28c4e88d8",
+    "path": "applications/system/hid_app/scenes/hid_scene_start.c",
+    "source": "\"Mouse Jiggler\"",
+    "translation": "\"Pohyb mysi\"",
+    "context": ", HidSubmenuIndexMouseClicker , hid_scene_start_submenu_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , HidSubmenuIndexMouseJiggler , hid_scene_start_submenu_callback , app ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "8da1688a9c8f170e016d8292ea8e85c8aa14e59aff2e6b2b14389fd63163dfc5",
+    "path": "applications/system/hid_app/scenes/hid_scene_start.c",
+    "source": "\"Mouse Jiggler Stealth\"",
+    "translation": "\"Skryty pohyb mysi\"",
+    "context": ", HidSubmenuIndexMouseJiggler , hid_scene_start_submenu_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , HidSubmenuIndexMouseJigglerStealth , hid_scene_start_submenu_callback , app ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "5c76a0e302f71745948606dbb86be8fe6e4a9bbfe750f8ee9eb614dcee350524",
+    "path": "applications/system/hid_app/scenes/hid_scene_start.c",
+    "source": "\"Bluetooth Remote Name\"",
+    "translation": "\"Nazev Bluetooth ovladace\"",
+    "context": ", hid_scene_start_submenu_callback , app ) ; # ifdef HID_TRANSPORT_BLE submenu_add_item ( app - > submenu , <TEXT> , HidSubmenuIndexRename , hid_scene_start_submenu_callback , app ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "62453ee986b6f8e51a4ae8e9af9ccb5498da88aca6ffa50434da0dfcaa4adee5",
+    "path": "applications/system/hid_app/scenes/hid_scene_start.c",
+    "source": "\"Bluetooth Unpairing\"",
+    "translation": "\"Zruseni parovani Bluetooth\"",
+    "context": ", HidSubmenuIndexRename , hid_scene_start_submenu_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , HidSubmenuIndexRemovePairing , hid_scene_start_submenu_callback , app ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "9f1748e97143ddc2a5ecc928de9700eafd967451405f3cfe6bc6d6767a52d4ff",
+    "path": "applications/system/hid_app/scenes/hid_scene_unpair.c",
+    "source": "\"Unpair All Devices?\"",
+    "translation": "\"Zrusit parovani vsech zarizeni?\"",
+    "context": "( app - > dialog , app ) ; dialog_ex_set_header ( app - > dialog , <TEXT> , 64 , 3 , AlignCenter , AlignTop",
+    "origin": "existing"
+  },
+  {
+    "id": "2f3f23fd28ed19502f37a51665880baf3a1f4b546880225abcd7889bf79a5628",
+    "path": "applications/system/hid_app/scenes/hid_scene_unpair.c",
+    "source": "\"All previous pairings\\nwill be lost!\"",
+    "translation": "\"Vsechna predchozi parovani\\nbudou ztracena!\"",
+    "context": "64 , 3 , AlignCenter , AlignTop ) ; dialog_ex_set_text ( app - > dialog , <TEXT> , 64 , 22 , AlignCenter , AlignTop",
+    "origin": "existing"
+  }
+]

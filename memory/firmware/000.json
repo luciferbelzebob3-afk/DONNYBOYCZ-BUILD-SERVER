@@ -1,0 +1,1602 @@
+[
+  {
+    "id": "5b3d79161e4e5cf3d00ad0d28de890fd8da882b9a822be877a99a6c5c645c7ef",
+    "path": "applications/debug/accessor/scene/accessor_scene_start.cpp",
+    "source": "\"Accessor App\"",
+    "translation": "\"Aplikace Accessor\"",
+    "context": "; Popup * popup = view_manager - > get_popup ( ) ; popup_set_header ( popup , <TEXT> , 64 , 16 , AlignCenter , AlignBottom",
+    "origin": "existing"
+  },
+  {
+    "id": "9e43df76bf4ef99931e806682ca64af478f2b2f7bdc4075a6682322bc80402de",
+    "path": "applications/debug/battery_test_app/battery_test_app.c",
+    "source": "\"Close Battery Test?\"",
+    "translation": "\"Ukoncit test baterie?\"",
+    "context": "app - > dialog = dialog_ex_alloc ( ) ; dialog_ex_set_header ( app - > dialog , <TEXT> , 64 , 12 , AlignCenter , AlignTop",
+    "origin": "existing"
+  },
+  {
+    "id": "9fd25f0070542d1514af051b01337834ffd0bdf8a367ab123129e5de3b84d6ce",
+    "path": "applications/debug/battery_test_app/battery_test_app.c",
+    "source": "\"Exit\"",
+    "translation": "\"Odejit\"",
+    "context": "64 , 12 , AlignCenter , AlignTop ) ; dialog_ex_set_left_button_text ( app - > dialog , <TEXT> ) ; dialog_ex_set_right_button_text ( app - > dialog",
+    "origin": "existing"
+  },
+  {
+    "id": "37e551152adb425912f4c0c7f86f0d90039e34d4a61de0a8e92e9ca1d8941fb5",
+    "path": "applications/debug/battery_test_app/battery_test_app.c",
+    "source": "\"Stay\"",
+    "translation": "\"Zustat\"",
+    "context": "( app - > dialog , ) ; dialog_ex_set_right_button_text ( app - > dialog , <TEXT> ) ; dialog_ex_set_result_callback ( app - > dialog",
+    "origin": "existing"
+  },
+  {
+    "id": "4c8eb079009051c0482d141d4da6ac1c411e2de7e956205c6af5d12039ebf92f",
+    "path": "applications/debug/battery_test_app/views/battery_info.c",
+    "source": "\"Yummy!\"",
+    "translation": "\"Mnam!\"",
+    "context": "charge_current > 0 ) { snprintf ( emote , sizeof ( emote ) , , <TEXT> ) ; snprintf ( header , sizeof (",
+    "origin": "existing"
+  },
+  {
+    "id": "b156aa0d2b8ebbe65ab3a6f14b20b3906998661dd8243015942881a3f1389c2b",
+    "path": "applications/debug/battery_test_app/views/battery_info.c",
+    "source": "\"Charging at\"",
+    "translation": "\"Nabijeni proudem\"",
+    "context": ", ) ; snprintf ( header , sizeof ( header ) , , <TEXT> ) ; snprintf ( value , sizeof (",
+    "origin": "existing"
+  },
+  {
+    "id": "cd892322f77e6acbf8370dc8aee11908a69a4c0c681f29fde2579d8eed8cc3e6",
+    "path": "applications/debug/battery_test_app/views/battery_info.c",
+    "source": "\"Oh no!\"",
+    "translation": "\"Jejda!\"",
+    "context": "{ snprintf ( emote , sizeof ( emote ) , , drain_current > HIGH_DRAIN_CURRENT_THRESHOLD ? <TEXT> : ) ; snprintf ( header ,",
+    "origin": "existing"
+  },
+  {
+    "id": "6625ad8453c50b28b08f0b5b1bf1a1f8e2b8838e658415aa2d1ba95234faffeb",
+    "path": "applications/debug/battery_test_app/views/battery_info.c",
+    "source": "\"Om-nom-nom!\"",
+    "translation": "\"Chroup, chroup!\"",
+    "context": "( emote , sizeof ( emote ) , , drain_current > HIGH_DRAIN_CURRENT_THRESHOLD ? : <TEXT> ) ; snprintf ( header , sizeof (",
+    "origin": "existing"
+  },
+  {
+    "id": "4c4fdd2ae0c395716e22fe831d80d5de0cb9c67f8e96c34539a5dbd5d0edc32d",
+    "path": "applications/debug/battery_test_app/views/battery_info.c",
+    "source": "\"Consumption is\"",
+    "translation": "\"Spotreba je\"",
+    "context": ": ) ; snprintf ( header , sizeof ( header ) , , <TEXT> ) ; snprintf ( value , sizeof (",
+    "origin": "existing"
+  },
+  {
+    "id": "baca0398a834e7328dad30a3349a9d97968aa6306b9a9c6b02d5988a886c8b16",
+    "path": "applications/debug/battery_test_app/views/battery_info.c",
+    "source": "\"Charged!\"",
+    "translation": "\"Nabito!\"",
+    "context": "< 4 . 2 f ) { snprintf ( emote , sizeof ( emote ) , <TEXT> ) ; snprintf ( header , sizeof (",
+    "origin": "existing"
+  },
+  {
+    "id": "64c6cce261dfcf2d613d69fa0ed9b5f51c3da7480529e77917d7d74e3037e209",
+    "path": "applications/debug/battery_test_app/views/battery_info.c",
+    "source": "\"Limited to\"",
+    "translation": "\"Omezeno na\"",
+    "context": "( emote ) , ) ; snprintf ( header , sizeof ( header ) , <TEXT> ) ; snprintf ( value , sizeof (",
+    "origin": "existing"
+  },
+  {
+    "id": "d97c2250dff9e941169cc31c656ff71ba22d209b21d52d741aba6de837ded129",
+    "path": "applications/debug/battery_test_app/views/battery_info.c",
+    "source": "\"Charged!\"",
+    "translation": "\"Nabito!\"",
+    "context": "% 10 ) ; } else { snprintf ( header , sizeof ( header ) , <TEXT> ) ; } canvas_draw_str_aligned ( canvas , 92",
+    "origin": "existing"
+  },
+  {
+    "id": "8e1a4020d6526cc33f6deb80e94c20dd2acd49217275d87d4507d4fe38c64e9f",
+    "path": "applications/debug/blink_test/blink_test.c",
+    "source": "\"Blink application\"",
+    "translation": "\"Aplikace blikani\"",
+    "context": "; canvas_set_font ( canvas , FontPrimary ) ; canvas_draw_str ( canvas , 2 , 10 , <TEXT> ) ; } static void blink_test_input_callback ( InputEvent",
+    "origin": "existing"
+  },
+  {
+    "id": "3509068fa042be3ae4d374fab9ff2163c571c302f0928d0b758dce3d7a0b88f3",
+    "path": "applications/debug/bt_debug_app/bt_debug_app.c",
+    "source": "\"Incorrect\\nRadioStack\"",
+    "translation": "\"Nespravny\\nradiovy zasobnik\"",
+    "context": ") ; DialogsApp * dialogs = furi_record_open ( RECORD_DIALOGS ) ; dialog_message_show_storage_error ( dialogs , <TEXT> ) ; return 255 ; } BtDebugApp *",
+    "origin": "existing"
+  },
+  {
+    "id": "ac9ef6b8186ac263ab049f832f3eaaaed36cf69674cbce92beb50ebf8a8c57a3",
+    "path": "applications/debug/bt_debug_app/views/bt_carrier_test.c",
+    "source": "\"Hopping Tx\"",
+    "translation": "\"Vysilani s preladovanim\"",
+    "context": ", . str = } , { . value = BtTestModeTxHopping , . str = <TEXT> } , } ; static BtTestParamValue bt_param_channel [",
+    "origin": "existing"
+  },
+  {
+    "id": "d410d9fb92e012d2a937f47c9e8f4caa402c62643e21915abd45ddd3f9818aa6",
+    "path": "applications/debug/bt_debug_app/views/bt_carrier_test.c",
+    "source": "\"Mode\"",
+    "translation": "\"Rezim\"",
+    "context": "bt_carrier_test_exit_callback ) ; BtTestParam * param ; param = bt_test_param_add ( bt_carrier_test - > bt_test , <TEXT> , COUNT_OF ( bt_param_mode ) , bt_carrier_test_mode_changed ,",
+    "origin": "existing"
+  },
+  {
+    "id": "28b3f6d63ab40f7f0e6217b5c776716ef06df65e86be27311e3e7d9ea6c5fbe9",
+    "path": "applications/debug/bt_debug_app/views/bt_carrier_test.c",
+    "source": "\"Channel\"",
+    "translation": "\"Kanal\"",
+    "context": "bt_carrier_test - > mode = BtTestModeRx ; param = bt_test_param_add ( bt_carrier_test - > bt_test , <TEXT> , COUNT_OF ( bt_param_channel ) , bt_carrier_test_channel_changed ,",
+    "origin": "existing"
+  },
+  {
+    "id": "4263fe5bcf408aa51f403c7db2100a40be597e11130cfe607303c0cc8b019f5c",
+    "path": "applications/debug/bt_debug_app/views/bt_carrier_test.c",
+    "source": "\"Power\"",
+    "translation": "\"Vykon\"",
+    "context": "bt_carrier_test - > bt_param_channel = param ; param = bt_test_param_add ( bt_carrier_test - > bt_test , <TEXT> , COUNT_OF ( bt_param_power ) , bt_carrier_test_param_channel ,",
+    "origin": "existing"
+  },
+  {
+    "id": "31ba5d651f1c8dbee6a52cebfca50049ec34ae029b5254789cc1c88bed89161e",
+    "path": "applications/debug/bt_debug_app/views/bt_packet_test.c",
+    "source": "\"Mode\"",
+    "translation": "\"Rezim\"",
+    "context": "bt_packet_test_exit_callback ) ; BtTestParam * param ; param = bt_test_param_add ( bt_packet_test - > bt_test , <TEXT> , COUNT_OF ( bt_param_mode ) , bt_packet_test_mode_changed ,",
+    "origin": "existing"
+  },
+  {
+    "id": "bf774aa308c4c98d99b74f6401227df046c769f8fd6ee96368b2cc7586a330cf",
+    "path": "applications/debug/bt_debug_app/views/bt_packet_test.c",
+    "source": "\"Channel\"",
+    "translation": "\"Kanal\"",
+    "context": "bt_packet_test - > mode = BtTestModeRx ; param = bt_test_param_add ( bt_packet_test - > bt_test , <TEXT> , COUNT_OF ( bt_param_channel ) , bt_packet_test_channel_changed ,",
+    "origin": "existing"
+  },
+  {
+    "id": "87d2a75934adb16c74041a6bbec5f55543a2a9613b6b4d85ebc682d15f8b199c",
+    "path": "applications/debug/bt_debug_app/views/bt_packet_test.c",
+    "source": "\"Data rate\"",
+    "translation": "\"Datovy tok\"",
+    "context": "bt_packet_test - > channel = BtTestChannel2402 ; param = bt_test_param_add ( bt_packet_test - > bt_test , <TEXT> , COUNT_OF ( bt_param_data_rate ) , bt_packet_test_param_channel ,",
+    "origin": "existing"
+  },
+  {
+    "id": "8ff22511dca39bf46d82888f10ca664390e21c4ea2703842a2d92d337f14d012",
+    "path": "applications/debug/bt_debug_app/views/bt_test.c",
+    "source": "\"Ok - Start\"",
+    "translation": "\"OK - Spustit\"",
+    "context": "; float rssi ; uint32_t packets_num_rx ; uint32_t packets_num_tx ; } BtTestModel ; # define BT_TEST_START_MESSAGE <TEXT> # define BT_TEST_STOP_MESSAGE static void bt_test_process_up (",
+    "origin": "existing"
+  },
+  {
+    "id": "7954bd522abae9a8abdd1fca1d85a2dcc9ca0f9ade0ec42e0c25eaededa781e9",
+    "path": "applications/debug/bt_debug_app/views/bt_test.c",
+    "source": "\"Ok - Stop\"",
+    "translation": "\"OK - Zastavit\"",
+    "context": "uint32_t packets_num_rx ; uint32_t packets_num_tx ; } BtTestModel ; # define BT_TEST_START_MESSAGE # define BT_TEST_STOP_MESSAGE <TEXT> static void bt_test_process_up ( BtTest * bt_test )",
+    "origin": "existing"
+  },
+  {
+    "id": "0f235609ea2504f380ad7629177283d58a7b2f69940db4c989ca30979f8baa51",
+    "path": "applications/debug/bt_debug_app/views/bt_test.c",
+    "source": "\" pack rcv\"",
+    "translation": "\" pak. prij.\"",
+    "context": "- > packets_num_rx ) { snprintf ( info_str , sizeof ( info_str ) , PRIu32 <TEXT> , model - > packets_num_rx ) ; canvas_draw_str_aligned",
+    "origin": "existing"
+  },
+  {
+    "id": "3fcd386aa1dd4826cdbc96347b2c69cfb1b6b9a382fd873bcc77b277430b2641",
+    "path": "applications/debug/bt_debug_app/views/bt_test.c",
+    "source": "\" pack sent\"",
+    "translation": "\" pak. odes.\"",
+    "context": "- > packets_num_tx ) { snprintf ( info_str , sizeof ( info_str ) , PRIu32 <TEXT> , model - > packets_num_tx ) ; canvas_draw_str_aligned",
+    "origin": "existing"
+  },
+  {
+    "id": "afaa394fe1ef1a00eb5a4833e91237e0152aae6ec9a865d1a3e4eb8dd89e809b",
+    "path": "applications/debug/bt_debug_app/views/bt_test.c",
+    "source": "\"Ok - Start\"",
+    "translation": "\"OK - Spustit\"",
+    "context": "* model , { model - > state = BtTestStateStopped ; model - > message = <TEXT> ; BtTestParamArray_init ( model - > params )",
+    "origin": "existing"
+  },
+  {
+    "id": "9975c8d3c8188262b42d5503877bb96338ee3cd5d02db50f9e24bff8a711fb60",
+    "path": "applications/debug/crash_test/crash_test.c",
+    "source": "\"CrashTest\"",
+    "translation": "\"PadTest\"",
+    "context": "h > # include < gui / modules / submenu . h > # define TAG <TEXT> typedef struct { Gui * gui ; ViewDispatcher",
+    "origin": "existing"
+  },
+  {
+    "id": "63c4d18fbb8e9bc296259cc0c778718c39423db3ffb6807534dcf545bf6643e8",
+    "path": "applications/debug/crash_test/crash_test.c",
+    "source": "\"Test failed, should've crashed with \\\"FreeRTOS Assert\\\" error\"",
+    "translation": "\"Test selhal, mel nastat pad s chybou \\\"FreeRTOS Assert\\\"\"",
+    "context": ", underflow_size ) ; # pragma GCC diagnostic pop free ( block ) ; furi_crash ( <TEXT> ) ; } static void crash_test_corrupt_heap_overflow ( void",
+    "origin": "existing"
+  },
+  {
+    "id": "29d36b8811fb5054a5fdfe3f3c99f4421cb44c0d2dc07e03bfaaece68c3cd2bc",
+    "path": "applications/debug/crash_test/crash_test.c",
+    "source": "\"Test failed, should've crashed with \\\"FreeRTOS Assert\\\" error\"",
+    "translation": "\"Test selhal, mel nastat pad s chybou \\\"FreeRTOS Assert\\\"\"",
+    "context": "( block3 ) ; free ( block2 ) ; free ( block1 ) ; furi_crash ( <TEXT> ) ; } static void crash_test_submenu_callback ( void",
+    "origin": "existing"
+  },
+  {
+    "id": "42103a17c8da0e63571f7c6761222b56bd099126b93ef7247de4bd2a68a2427e",
+    "path": "applications/debug/crash_test/crash_test.c",
+    "source": "\"Crash test: furi_check with message\"",
+    "translation": "\"Test padu: furi_check se zpravou\"",
+    "context": "CrashTestSubmenuCheck : furi_check ( false ) ; break ; case CrashTestSubmenuCheckMessage : furi_check ( false , <TEXT> ) ; break ; case CrashTestSubmenuAssert : furi_assert",
+    "origin": "existing"
+  },
+  {
+    "id": "50e760b5bee0279bf145a76d1cbf603bd3880d878eded86cff5925ef9e50eb5d",
+    "path": "applications/debug/crash_test/crash_test.c",
+    "source": "\"Crash test: furi_assert with message\"",
+    "translation": "\"Test padu: furi_assert se zpravou\"",
+    "context": "CrashTestSubmenuAssert : furi_assert ( false ) ; break ; case CrashTestSubmenuAssertMessage : furi_assert ( false , <TEXT> ) ; break ; case CrashTestSubmenuCrash : furi_crash",
+    "origin": "existing"
+  },
+  {
+    "id": "1768a8546f39bc0294b26b089126302a13bd2f006bbf82a6c6c2c981acdcb0f3",
+    "path": "applications/debug/crash_test/crash_test.c",
+    "source": "\"Crash test: furi_crash\"",
+    "translation": "\"Test padu: furi_crash\"",
+    "context": "CrashTestSubmenuAssertMessage : furi_assert ( false , ) ; break ; case CrashTestSubmenuCrash : furi_crash ( <TEXT> ) ; break ; case CrashTestSubmenuHalt : furi_halt",
+    "origin": "existing"
+  },
+  {
+    "id": "2fb68c98dab66bdbfa936eac69700f0212aade7a32ae3cf4bbce243661d7e9f2",
+    "path": "applications/debug/crash_test/crash_test.c",
+    "source": "\"Crash test: furi_halt\"",
+    "translation": "\"Test padu: furi_halt\"",
+    "context": "; case CrashTestSubmenuCrash : furi_crash ( ) ; break ; case CrashTestSubmenuHalt : furi_halt ( <TEXT> ) ; break ; case CrashTestSubmenuHeapUnderflow : crash_test_corrupt_heap_underflow",
+    "origin": "existing"
+  },
+  {
+    "id": "f1b5678177edf86d6109a84bbeaadb2f3ceb4b0987096bcc7dfc9a63c4efb630",
+    "path": "applications/debug/crash_test/crash_test.c",
+    "source": "\"Check\"",
+    "translation": "\"Kontrola\"",
+    "context": "- > view_dispatcher , CrashTestViewSubmenu , view ) ; submenu_add_item ( instance - > submenu , <TEXT> , CrashTestSubmenuCheck , crash_test_submenu_callback , instance ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "2f8132fb4f1393469ab2ab25d2122e14e2e64cd5596b795ecb04faa25b36a1e6",
+    "path": "applications/debug/crash_test/crash_test.c",
+    "source": "\"Check with message\"",
+    "translation": "\"Kontrola se zpravou\"",
+    "context": ", CrashTestSubmenuCheck , crash_test_submenu_callback , instance ) ; submenu_add_item ( instance - > submenu , <TEXT> , CrashTestSubmenuCheckMessage , crash_test_submenu_callback , instance ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "020915a41041a165acffcc8a45bc27e06f0022136776df7abc6fd21ae3550b39",
+    "path": "applications/debug/crash_test/crash_test.c",
+    "source": "\"Assert with message\"",
+    "translation": "\"Assert se zpravou\"",
+    "context": ", CrashTestSubmenuAssert , crash_test_submenu_callback , instance ) ; submenu_add_item ( instance - > submenu , <TEXT> , CrashTestSubmenuAssertMessage , crash_test_submenu_callback , instance ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "c221fe70e5061bbc16d8b907b3f498d996281e15ac67d273e24b9098f34296c7",
+    "path": "applications/debug/crash_test/crash_test.c",
+    "source": "\"Crash\"",
+    "translation": "\"Pad\"",
+    "context": ", CrashTestSubmenuAssertMessage , crash_test_submenu_callback , instance ) ; submenu_add_item ( instance - > submenu , <TEXT> , CrashTestSubmenuCrash , crash_test_submenu_callback , instance ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "96f27b863de9c5a1c7d748c5fce378ad5e0aba06425996799e063d941b5c7965",
+    "path": "applications/debug/crash_test/crash_test.c",
+    "source": "\"Halt\"",
+    "translation": "\"Zastavit\"",
+    "context": ", CrashTestSubmenuCrash , crash_test_submenu_callback , instance ) ; submenu_add_item ( instance - > submenu , <TEXT> , CrashTestSubmenuHalt , crash_test_submenu_callback , instance ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "43b0ffe7d724813b6c9a263ecb5d077576be809d48ab558fc526350c71aad6ed",
+    "path": "applications/debug/crash_test/crash_test.c",
+    "source": "\"Heap underflow\"",
+    "translation": "\"Podteceni haldy\"",
+    "context": ", CrashTestSubmenuHalt , crash_test_submenu_callback , instance ) ; submenu_add_item ( instance - > submenu , <TEXT> , CrashTestSubmenuHeapUnderflow , crash_test_submenu_callback , instance ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "5b53ecc47709efc37672db1748caa361c06e2ac1f2741afa4bafd804985aeddc",
+    "path": "applications/debug/crash_test/crash_test.c",
+    "source": "\"Heap overflow\"",
+    "translation": "\"Preteceni haldy\"",
+    "context": ", CrashTestSubmenuHeapUnderflow , crash_test_submenu_callback , instance ) ; submenu_add_item ( instance - > submenu , <TEXT> , CrashTestSubmenuHeapOverflow , crash_test_submenu_callback , instance ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "28ff1faa9085e895f5e3e2713c73978ddf46777871c680007c30a53a3407b8b1",
+    "path": "applications/debug/display_test/display_test.c",
+    "source": "\"Bias:\"",
+    "translation": "\"Predpeti:\"",
+    "context": "- > config_regulation_ratio = 0 b101 ; item = variable_item_list_add ( instance - > variable_item_list , <TEXT> , COUNT_OF ( config_bias_value ) , display_config_set_bias ,",
+    "origin": "existing"
+  },
+  {
+    "id": "9b10d957e768f2f6fe3a02a2724adc097d90d839444178a3a956edf30614fc49",
+    "path": "applications/debug/display_test/display_test.c",
+    "source": "\"Reg Ratio:\"",
+    "translation": "\"Pomer registru:\"",
+    "context": ", config_bias_text [ 1 ] ) ; item = variable_item_list_add ( instance - > variable_item_list , <TEXT> , COUNT_OF ( config_regulation_ratio_value ) , display_config_set_regulation_ratio ,",
+    "origin": "existing"
+  },
+  {
+    "id": "9930bce1c094ed92e8262b7cd38a232ec6e8828521c084b2184b6dbbc3d78465",
+    "path": "applications/debug/display_test/display_test.c",
+    "source": "\"Contrast:\"",
+    "translation": "\"Kontrast:\"",
+    "context": ", config_regulation_ratio_text [ 5 ] ) ; item = variable_item_list_add ( instance - > variable_item_list , <TEXT> , 64 , display_config_set_contrast , instance ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "63443c318ef3b7bdba57a199408a764a693ed2bf016f44f297f4aa196f93a6c6",
+    "path": "applications/debug/display_test/display_test.c",
+    "source": "\"Configure\"",
+    "translation": "\"Nastavit\"",
+    "context": ", DisplayTestViewDisplayTest , display_test_submenu_callback , instance ) ; submenu_add_item ( instance - > submenu , <TEXT> , DisplayTestViewConfigure , display_test_submenu_callback , instance ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "efbae35c3d0b4e8c5d644df808caaca1ff2b38046179f8947de32b12d4734a9e",
+    "path": "applications/debug/display_test/view_display_test.c",
+    "source": "\"Use < and > to switch tests\"",
+    "translation": "\"Pomoci < a > men testy\"",
+    "context": "_model ) { UNUSED ( _model ) ; canvas_draw_str ( canvas , 12 , 24 , <TEXT> ) ; canvas_draw_str ( canvas , 12 ,",
+    "origin": "existing"
+  },
+  {
+    "id": "dfeb96a5f0b3bef7a0ec5805464d103eb7b9133098ccfbeaf1ad5e7ae42dc379",
+    "path": "applications/debug/display_test/view_display_test.c",
+    "source": "\"Use ^ and v to switch size\"",
+    "translation": "\"Pomoci ^ a v men velikost\"",
+    "context": ", 12 , 24 , ) ; canvas_draw_str ( canvas , 12 , 36 , <TEXT> ) ; canvas_draw_str ( canvas , 32 ,",
+    "origin": "existing"
+  },
+  {
+    "id": "e3d392bd609b67ce50747dbd275fa3a9fee22a5c9cdf8015ab779c46b4e22df5",
+    "path": "applications/debug/display_test/view_display_test.c",
+    "source": "\"Use (o) to flip\"",
+    "translation": "\"Pomoci (o) preklop obraz\"",
+    "context": ", 12 , 36 , ) ; canvas_draw_str ( canvas , 32 , 48 , <TEXT> ) ; } static void view_display_test_draw_callback_fill ( Canvas",
+    "origin": "existing"
+  },
+  {
+    "id": "596e236707c01e0715213f38acaedfe97cc8f8afedc0b0b061aadf10d6275b8a",
+    "path": "applications/debug/event_loop_blink_test/event_loop_blink_test.c",
+    "source": "\"Press buttons\\n\"",
+    "translation": "\"Stiskni tlacitka\\n\"",
+    "context": ", canvas_width ( canvas ) , canvas_height ( canvas ) , AlignCenter , AlignCenter , <TEXT> , false ) ; } static",
+    "origin": "existing"
+  },
+  {
+    "id": "405ef1cefb44c0de600e97c03db7fd18fb09a2caeb1b8fbb95729ce4fd307ac4",
+    "path": "applications/debug/event_loop_blink_test/event_loop_blink_test.c",
+    "source": "\"to enable or disable timers\\n\"",
+    "translation": "\"pro zapnuti nebo vypnuti casovacu\\n\"",
+    "context": "canvas_width ( canvas ) , canvas_height ( canvas ) , AlignCenter , AlignCenter , <TEXT> , false ) ; } static void",
+    "origin": "existing"
+  },
+  {
+    "id": "b7980bbc085fc6b43299e4c03b2a5f32bc96e135c364b6518bc0ab045fc7d769",
+    "path": "applications/debug/expansion_test/expansion_test.c",
+    "source": "\"ExpansionTest\"",
+    "translation": "\"Test rozsireni\"",
+    "context": "notification_messages . h > # include < expansion / expansion_protocol . h > # define TAG <TEXT> # define TEST_DIR_PATH EXT_PATH ( TAG ) #",
+    "origin": "existing"
+  },
+  {
+    "id": "dbc942c7db20dc16d840be751970f5d11c40b163ae8b91c7c5f375970406ae1e",
+    "path": "applications/debug/file_browser_test/scenes/file_browser_scene_start.c",
+    "source": "\"Press OK to start\"",
+    "translation": "\"Stiskni OK pro spusteni\"",
+    "context": "( app - > widget , 64 , 20 , AlignCenter , AlignTop , FontSecondary , <TEXT> ) ; widget_add_button_element ( app - > widget",
+    "origin": "existing"
+  },
+  {
+    "id": "4e95ef1d96eeec53d11a3f4687a64a89b10883cacef3508225668e745c99c3d4",
+    "path": "applications/debug/infrared_test/infrared_test.c",
+    "source": "\"Starting test signal on PA7\"",
+    "translation": "\"Spoustim testovaci signal na PA7\"",
+    "context": "; InfraredTestApp app = { . level = true , } ; FURI_LOG_I ( TAG , <TEXT> ) ; furi_hal_infrared_set_tx_output ( FuriHalInfraredTxPinExtPA7 ) ; furi_hal_infrared_async_tx_set_data_isr_callback",
+    "origin": "existing"
+  },
+  {
+    "id": "d87f9de6c360da860b05ab3550ebf7236dd69b06f9a70719f788ca81940809bc",
+    "path": "applications/debug/infrared_test/infrared_test.c",
+    "source": "\"Test signal end\"",
+    "translation": "\"Konec testovaciho signalu\"",
+    "context": "CARRIER_DUTY ) ; furi_hal_infrared_async_tx_wait_termination ( ) ; furi_hal_infrared_set_tx_output ( FuriHalInfraredTxPinInternal ) ; FURI_LOG_I ( TAG , <TEXT> ) ; FURI_LOG_I ( TAG , ,",
+    "origin": "existing"
+  },
+  {
+    "id": "c56d145db4122c73d323aa24d8b4bb93956f6b19f207b53391b4d9c80a847180",
+    "path": "applications/debug/keypad_test/keypad_test.c",
+    "source": "\"Keypad test\"",
+    "translation": "\"Test klavesnice\"",
+    "context": "; canvas_set_font ( canvas , FontPrimary ) ; canvas_draw_str ( canvas , 0 , 10 , <TEXT> ) ; canvas_set_font ( canvas , FontSecondary )",
+    "origin": "existing"
+  },
+  {
+    "id": "c50598d2d3b791dc127e1271eb464b341f1bb727a74eeee990edc1d4468f3690",
+    "path": "applications/debug/keypad_test/keypad_test.c",
+    "source": "\"[back] - reset, hold to exit\"",
+    "translation": "\"[Zpet] - resetuj, podrzenim odejdes\"",
+    "context": ", 100 , 26 , 5 ) ; canvas_draw_str ( canvas , 10 , 63 , <TEXT> ) ; furi_mutex_release ( state - > mutex",
+    "origin": "existing"
+  },
+  {
+    "id": "190516b87632ca5aec4e72930e3fa276e6eefb72997d74d0ee1291e8442e23ae",
+    "path": "applications/debug/lfrfid_debug/views/lfrfid_debug_view_tune.c",
+    "source": "\"Fine\"",
+    "translation": "\"Jemne\"",
+    "context": "model - > fine ) { canvas_draw_box ( canvas , 128 - canvas_string_width ( canvas , <TEXT> ) - 4 , 0 , canvas_string_width (",
+    "origin": "existing"
+  },
+  {
+    "id": "f2a0d2c2486d4ab1f759aba62e4b5d68de2b32ed7bfeafd66397af37f8645e9c",
+    "path": "applications/debug/loader_chaining_a/loader_chaining_a.c",
+    "source": "\"Hi, I am A\"",
+    "translation": "\"Ahoj, jsem A\"",
+    "context": "DialogMessage * message = dialog_message_alloc ( ) ; FuriString * text ; dialog_message_set_header ( message , <TEXT> , 64 , 0 , AlignCenter , AlignTop",
+    "origin": "existing"
+  },
+  {
+    "id": "75496920ee885c441fc9e4eda55d1a1c9e59a999fc8d91581610d0a13ea2ecf6",
+    "path": "applications/debug/loader_chaining_a/loader_chaining_a.c",
+    "source": "\"Me from the past says:\\n%s\"",
+    "translation": "\"Ja z minulosti rikam:\\n%s\"",
+    "context": ", , 64 , 0 , AlignCenter , AlignTop ) ; text = furi_string_alloc_printf ( <TEXT> , arg ) ; dialog_message_set_buttons ( message ,",
+    "origin": "existing"
+  },
+  {
+    "id": "7f49a6152a2b6a2e51ae6f687ca4adbabfc13b5ac4b2afbfa178aede8953f620",
+    "path": "applications/debug/loader_chaining_a/loader_chaining_a.c",
+    "source": "\"ok!\"",
+    "translation": "\"OK\"",
+    "context": "; text = furi_string_alloc_printf ( , arg ) ; dialog_message_set_buttons ( message , NULL , <TEXT> , NULL ) ; dialog_message_set_text ( message ,",
+    "origin": "existing"
+  },
+  {
+    "id": "87ed1aa296849be7b790933c7d659046ee4aab1a93ee54f21e34cf215cc8ef86",
+    "path": "applications/debug/loader_chaining_b/loader_chaining_b.c",
+    "source": "\"Hi, I am B\"",
+    "translation": "\"Ahoj, jsem B\"",
+    "context": "( RECORD_DIALOGS ) ; DialogMessage * message = dialog_message_alloc ( ) ; dialog_message_set_header ( message , <TEXT> , 64 , 0 , AlignCenter , AlignTop",
+    "origin": "existing"
+  },
+  {
+    "id": "d444bd9c73d07f598ec16878ab04db9880d9b8c97db56110256a39b75dd891ca",
+    "path": "applications/debug/loader_chaining_b/loader_chaining_b.c",
+    "source": "\"And A told me:\\n%s\"",
+    "translation": "\"A mi rekl:\\n%s\"",
+    "context": ", 64 , 0 , AlignCenter , AlignTop ) ; FuriString * text = furi_string_alloc_printf ( <TEXT> , arg ) ; dialog_message_set_text ( message ,",
+    "origin": "existing"
+  },
+  {
+    "id": "4ff50b3ff92f1665aa93d05880bb704271a2af65709042135d5fb3acab66c75f",
+    "path": "applications/debug/loader_chaining_b/loader_chaining_b.c",
+    "source": "\"Just quit\"",
+    "translation": "\"Jen ukoncit\"",
+    "context": "text ) , 64 , 32 , AlignCenter , AlignCenter ) ; dialog_message_set_buttons ( message , <TEXT> , NULL , ) ; DialogMessageButton result",
+    "origin": "existing"
+  },
+  {
+    "id": "48758b0870f4832ee66430f815cd339103b7b45ed4a3ce2b3c98a331dd8e2e97",
+    "path": "applications/debug/loader_chaining_b/loader_chaining_b.c",
+    "source": "\"Launch A\"",
+    "translation": "\"Spustit A\"",
+    "context": ", 32 , AlignCenter , AlignCenter ) ; dialog_message_set_buttons ( message , , NULL , <TEXT> ) ; DialogMessageButton result = dialog_message_show ( dialogs",
+    "origin": "existing"
+  },
+  {
+    "id": "936779f5d753de15ea6a506baf9e5a5bc11f0bdb9852edde22c048c20890b98b",
+    "path": "applications/debug/locale_test/locale_test.c",
+    "source": "\"Temp: %5.1fC\"",
+    "translation": "\"Teplota: %5.1fC\"",
+    "context": "locale_get_measurement_unit ( ) ; if ( units = = LocaleMeasurementUnitsMetric ) { furi_string_printf ( tmp_string , <TEXT> , ( double ) temp ) ; }",
+    "origin": "existing"
+  },
+  {
+    "id": "d8b6af6897d8102ca955fd20346c2b5b0aee3b2aea5805ba771f01be309d14f1",
+    "path": "applications/debug/locale_test/locale_test.c",
+    "source": "\"Temp: %5.1fF\"",
+    "translation": "\"Teplota: %5.1fF\"",
+    "context": ") ; } else { temp = locale_celsius_to_fahrenheit ( temp ) ; furi_string_printf ( tmp_string , <TEXT> , ( double ) temp ) ; }",
+    "origin": "existing"
+  },
+  {
+    "id": "a65c0866e297a7455b7568c7d816b6a3d661676531d0921860dcd53a3745e3a8",
+    "path": "applications/debug/rpc_debug_app/scenes/rpc_debug_app_scene_input_data_exchange.c",
+    "source": "\"Enter data to exchange\"",
+    "translation": "\"Zadej data k vymene\"",
+    "context": "context ) { RpcDebugApp * app = context ; byte_input_set_header_text ( app - > byte_input , <TEXT> ) ; byte_input_set_result_callback ( app - > byte_input",
+    "origin": "existing"
+  },
+  {
+    "id": "c9c70afe1ce4aa6cc797b3dc1a8adcbfed0559344a312da6842d0042269431c6",
+    "path": "applications/debug/rpc_debug_app/scenes/rpc_debug_app_scene_input_error_code.c",
+    "source": "\"Please enter\\na number!\"",
+    "translation": "\"Zadej\\ncislo!\"",
+    "context": "c < '0' | | c > '9' ) { furi_string_printf ( error , , <TEXT> ) ; return false ; } } return",
+    "origin": "existing"
+  },
+  {
+    "id": "9f672560e493fa0b9b06ffbbe6e7917c3ac8a00a32195e285a68eb10bfa8b579",
+    "path": "applications/debug/rpc_debug_app/scenes/rpc_debug_app_scene_input_error_code.c",
+    "source": "\"Enter error code\"",
+    "translation": "\"Zadej kod chyby\"",
+    "context": "- > text_store , , TEXT_STORE_SIZE ) ; text_input_set_header_text ( app - > text_input , <TEXT> ) ; text_input_set_validator ( app - > text_input",
+    "origin": "existing"
+  },
+  {
+    "id": "a435c64cd737d51a680b6fc6a078a0bd0bff2925030a0b1748ea41a7f6e5f68d",
+    "path": "applications/debug/rpc_debug_app/scenes/rpc_debug_app_scene_input_error_text.c",
+    "source": "\"I'm a scary error message!\"",
+    "translation": "\"Tohle je strasidelna chybova hlaska!\"",
+    "context": "context ) { RpcDebugApp * app = context ; strlcpy ( app - > text_store , <TEXT> , TEXT_STORE_SIZE ) ; text_input_set_header_text ( app -",
+    "origin": "existing"
+  },
+  {
+    "id": "6295bc557b28a5c9a93a752b19217dc3132813991a6167492b6eaae8df50fa69",
+    "path": "applications/debug/rpc_debug_app/scenes/rpc_debug_app_scene_input_error_text.c",
+    "source": "\"Enter error text\"",
+    "translation": "\"Zadej text chyby\"",
+    "context": "- > text_store , , TEXT_STORE_SIZE ) ; text_input_set_header_text ( app - > text_input , <TEXT> ) ; text_input_set_result_callback ( app - > text_input",
+    "origin": "existing"
+  },
+  {
+    "id": "6bb6d95e9f3f0b25026e045867c4c939a01b7319e2010e3a20207a779ba2ef10",
+    "path": "applications/debug/rpc_debug_app/scenes/rpc_debug_app_scene_receive_data_exchange.c",
+    "source": "\"Received data will appear here...\"",
+    "translation": "\"Prijata data se zobrazi zde...\"",
+    "context": "context ) { RpcDebugApp * app = context ; strlcpy ( app - > text_store , <TEXT> , TEXT_STORE_SIZE ) ; text_box_set_text ( app -",
+    "origin": "existing"
+  },
+  {
+    "id": "591247b5d0371422629d9378e42d8651ed69f8f6e7b0cc2b62c03bac78756ad2",
+    "path": "applications/debug/rpc_debug_app/scenes/rpc_debug_app_scene_start.c",
+    "source": "\"Test App Error\"",
+    "translation": "\"Chyba testovaci aplikace\"",
+    "context": "= context ; Submenu * submenu = app - > submenu ; submenu_add_item ( submenu , <TEXT> , SubmenuIndexTestAppError , rpc_debug_app_scene_start_submenu_callback , app ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "1a666e8c3dd1293b561f6d95eb127cd859b730c77b061205ab7ec508e94cb3e0",
+    "path": "applications/debug/rpc_debug_app/scenes/rpc_debug_app_scene_start.c",
+    "source": "\"Test Data Exchange\"",
+    "translation": "\"Test vymeny dat\"",
+    "context": "( submenu , , SubmenuIndexTestAppError , rpc_debug_app_scene_start_submenu_callback , app ) ; submenu_add_item ( submenu , <TEXT> , SubmenuIndexTestDataExchange , rpc_debug_app_scene_start_submenu_callback , app ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "25b3622d6d7610645b445f3543236aad461d7ea421d89ad239fc32b2baf563e4",
+    "path": "applications/debug/rpc_debug_app/scenes/rpc_debug_app_scene_test_app_error.c",
+    "source": "\"Set Error Code\"",
+    "translation": "\"Nastavit kod chyby\"",
+    "context": "= context ; Submenu * submenu = app - > submenu ; submenu_add_item ( submenu , <TEXT> , SubmenuIndexSetErrorCode , rpc_debug_app_scene_test_app_error_submenu_callback , app ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "78e16c220edd6cb2b54fe5df0cf2a2e20c2df329a00887da4ea87d4078eb6afc",
+    "path": "applications/debug/rpc_debug_app/scenes/rpc_debug_app_scene_test_app_error.c",
+    "source": "\"Set Error Text\"",
+    "translation": "\"Nastavit text chyby\"",
+    "context": "( submenu , , SubmenuIndexSetErrorCode , rpc_debug_app_scene_test_app_error_submenu_callback , app ) ; submenu_add_item ( submenu , <TEXT> , SubmenuIndexSetErrorText , rpc_debug_app_scene_test_app_error_submenu_callback , app ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "9bc9abfee6e57ab2cd45d30688343ed5574c7b608b6cbf710ac1c731cce62283",
+    "path": "applications/debug/rpc_debug_app/scenes/rpc_debug_app_scene_test_data_exchange.c",
+    "source": "\"Send Data\"",
+    "translation": "\"Odeslat data\"",
+    "context": "= context ; Submenu * submenu = app - > submenu ; submenu_add_item ( submenu , <TEXT> , SubmenuIndexSendData , rpc_debug_app_scene_test_data_exchange_submenu_callback , app ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "1278c1cdd375eca4464febcb75a18d27b6960f4d0813161ed1c53ea95f53a949",
+    "path": "applications/debug/rpc_debug_app/scenes/rpc_debug_app_scene_test_data_exchange.c",
+    "source": "\"Receive Data\"",
+    "translation": "\"Prijmout data\"",
+    "context": "( submenu , , SubmenuIndexSendData , rpc_debug_app_scene_test_data_exchange_submenu_callback , app ) ; submenu_add_item ( submenu , <TEXT> , SubmenuIndexReceiveData , rpc_debug_app_scene_test_data_exchange_submenu_callback , app ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "d2b336d43a77f0617c53f9e8dbb3afb7278ab937c80d5077c906f6b37179a5cd",
+    "path": "applications/debug/speaker_debug/speaker_debug.c",
+    "source": "\"Usage:\\r\\n\"",
+    "translation": "\"Pouziti:\\r\\n\"",
+    "context": "! args_read_string_and_trim ( args , cmd ) ) { furi_string_free ( cmd ) ; printf ( <TEXT> ) ; printf ( CLI_COMMAND )",
+    "origin": "existing"
+  },
+  {
+    "id": "483dc39c299f10d7aba7b6f941782ab0667186e93624405e5709fe767146b641",
+    "path": "applications/debug/speaker_debug/speaker_debug.c",
+    "source": "\"Failed to send message\\r\\n\"",
+    "translation": "\"Nepodarilo se odeslat zpravu\\r\\n\"",
+    "context": "& message , 100 ) ; if ( status ! = FuriStatusOk ) { printf ( <TEXT> ) ; } else { printf (",
+    "origin": "existing"
+  },
+  {
+    "id": "ec4b70b63bfdfbe6a87fa9a5bf14579ef517cf97f3b0a3827d1e8f76862c9ca5",
+    "path": "applications/debug/speaker_debug/speaker_debug.c",
+    "source": "\"Stopping\\r\\n\"",
+    "translation": "\"Zastavuji\\r\\n\"",
+    "context": "status ! = FuriStatusOk ) { printf ( ) ; } else { printf ( <TEXT> ) ; } } else { printf (",
+    "origin": "existing"
+  },
+  {
+    "id": "d67eaed7822ffd3f3594ef39a730588a6c0fc811c464362baa85afab7d08faa0",
+    "path": "applications/debug/speaker_debug/speaker_debug.c",
+    "source": "\"Usage:\\r\\n\"",
+    "translation": "\"Pouziti:\\r\\n\"",
+    "context": ") ; } else { printf ( ) ; } } else { printf ( <TEXT> ) ; printf ( CLI_COMMAND )",
+    "origin": "existing"
+  },
+  {
+    "id": "c6f5e0b29262be13f2059107a4f3c087a99f3370b683e85938535a6876400901",
+    "path": "applications/debug/speaker_debug/speaker_debug.c",
+    "source": "\"Failed to load RTTTL\"",
+    "translation": "\"Nepodarilo se nacist RTTTL\"",
+    "context": "! music_worker_load_rtttl_from_string ( app - > music_worker , rtttl ) ) { FURI_LOG_E ( TAG , <TEXT> ) ; return false ; } music_worker_set_volume (",
+    "origin": "existing"
+  },
+  {
+    "id": "8f19e3970745c645cb4be986367e247b11be56931110ce500df20c3b9b3c1e57",
+    "path": "applications/debug/speaker_debug/speaker_debug.c",
+    "source": "\"Provided RTTTL is invalid\"",
+    "translation": "\"Zadane RTTTL neni platne\"",
+    "context": "arg | | ! speaker_app_music_play ( app , arg ) ) { FURI_LOG_E ( TAG , <TEXT> ) ; return ; } cli_registry_add_command ( app",
+    "origin": "existing"
+  },
+  {
+    "id": "cd323e751b644354d691b5d86e52abd13277140eee44102deb5e5c4c1f66b2d8",
+    "path": "applications/debug/subghz_test/scenes/subghz_test_scene_about.c",
+    "source": "\"Information\"",
+    "translation": "\"Informace\"",
+    "context": "FuriString * temp_str ; temp_str = furi_string_alloc ( ) ; furi_string_printf ( temp_str , , <TEXT> ) ; furi_string_cat_printf ( temp_str , ,",
+    "origin": "existing"
+  },
+  {
+    "id": "8de8bb2b3289f667ff088f6b169243b9c28496ca488256136c80afbefd5e86ec",
+    "path": "applications/debug/subghz_test/scenes/subghz_test_scene_about.c",
+    "source": "\"Version: %s\\n\"",
+    "translation": "\"Verze: %s\\n\"",
+    "context": "( ) ; furi_string_printf ( temp_str , , ) ; furi_string_cat_printf ( temp_str , <TEXT> , SUBGHZ_TEST_VERSION_APP ) ; furi_string_cat_printf ( temp_str ,",
+    "origin": "existing"
+  },
+  {
+    "id": "0cd1e5ac16a26e2e0366d8cb943cd1f234c124da605157297344218cd5af55e7",
+    "path": "applications/debug/subghz_test/scenes/subghz_test_scene_about.c",
+    "source": "\"Developed by: %s\\n\"",
+    "translation": "\"Vyvinul: %s\\n\"",
+    "context": ") ; furi_string_cat_printf ( temp_str , , SUBGHZ_TEST_VERSION_APP ) ; furi_string_cat_printf ( temp_str , <TEXT> , SUBGHZ_TEST_DEVELOPED ) ; furi_string_cat_printf ( temp_str ,",
+    "origin": "existing"
+  },
+  {
+    "id": "2efb5748d88d8bb81c6aea77a3da6ef7b3359fe7504642342fc604ff0af87b26",
+    "path": "applications/debug/subghz_test/scenes/subghz_test_scene_about.c",
+    "source": "\"Description\"",
+    "translation": "\"Popis\"",
+    "context": "; furi_string_cat_printf ( temp_str , , SUBGHZ_TEST_GITHUB ) ; furi_string_cat_printf ( temp_str , , <TEXT> ) ; furi_string_cat_printf ( temp_str , )",
+    "origin": "existing"
+  },
+  {
+    "id": "53043b31156192e804790b786af29954690f38b06beaa0fa9a955614295e9855",
+    "path": "applications/debug/subghz_test/scenes/subghz_test_scene_show_only_rx.c",
+    "source": "\"Transmission is Blocked\"",
+    "translation": "\"Vysilani je blokovano\"",
+    "context": "context ; Popup * popup = app - > popup ; const char * header_text = <TEXT> ; const char * message_text = ;",
+    "origin": "existing"
+  },
+  {
+    "id": "dece0039973f1032fa80a4d5b6f4c829c29a294f362409ee7a49849c791607df",
+    "path": "applications/debug/subghz_test/scenes/subghz_test_scene_show_only_rx.c",
+    "source": "\"Firmware update needed\"",
+    "translation": "\"Je nutna aktualizace firmwaru\"",
+    "context": "char * message_text = ; if ( ! furi_hal_region_is_provisioned ( ) ) { header_text = <TEXT> ; message_text = ; } popup_set_header (",
+    "origin": "existing"
+  },
+  {
+    "id": "921738bdb56c5d8d7ea5a331e5d02e94efb940970b62b9e57cc0ed395058f041",
+    "path": "applications/debug/subghz_test/scenes/subghz_test_scene_show_only_rx.c",
+    "source": "\"Please update\\nfirmware before\\nusing this feature\\nflipp.dev/upd\"",
+    "translation": "\"Pred pouzitim teto\\nfunkce aktualizujte\\nfirmware:\\nflipp.dev/upd\"",
+    "context": "; if ( ! furi_hal_region_is_provisioned ( ) ) { header_text = ; message_text = <TEXT> ; } popup_set_header ( popup , header_text ,",
+    "origin": "existing"
+  },
+  {
+    "id": "713831e538c82d8b7e4954b165a8a0cab8a9e6cb804d389f41d2e03ffc97f441",
+    "path": "applications/debug/subghz_test/views/subghz_test_carrier.c",
+    "source": "\"CC1101 Basic Test\"",
+    "translation": "\"Zakladni test CC1101\"",
+    "context": "; canvas_set_font ( canvas , FontPrimary ) ; canvas_draw_str ( canvas , 0 , 8 , <TEXT> ) ; canvas_set_font ( canvas , FontSecondary )",
+    "origin": "existing"
+  },
+  {
+    "id": "3b5d7f333c2f8621f2a345716128c78011a7df92eb4df9d227447eb5c88d4db2",
+    "path": "applications/debug/subghz_test/views/subghz_test_carrier.c",
+    "source": "\"Unknown\"",
+    "translation": "\"Neznamy\"",
+    "context": "; canvas_draw_str ( canvas , 0 , 20 , buffer ) ; char * path_name = <TEXT> ; if ( model - > path =",
+    "origin": "existing"
+  },
+  {
+    "id": "ef40c2f45701fa3e4aa7133c8b80dc6a7f352089ddc10bd7fd1e1a105c22e1db",
+    "path": "applications/debug/subghz_test/views/subghz_test_carrier.c",
+    "source": "\"Path: %d - %s\"",
+    "translation": "\"Cesta: %d - %s\"",
+    "context": ") { path_name = ; } snprintf ( buffer , sizeof ( buffer ) , <TEXT> , model - > path , path_name )",
+    "origin": "existing"
+  },
+  {
+    "id": "917a7ca050f9e1dc722edba7c58474698f09f0bc6c327ff71f4b78171234075f",
+    "path": "applications/debug/subghz_test/views/subghz_test_packet.c",
+    "source": "\"CC1101 Packet Test\"",
+    "translation": "\"Test paketu CC1101\"",
+    "context": "; canvas_set_font ( canvas , FontPrimary ) ; canvas_draw_str ( canvas , 0 , 8 , <TEXT> ) ; canvas_set_font ( canvas , FontSecondary )",
+    "origin": "existing"
+  },
+  {
+    "id": "472c922d8e08053d96784c27b602a5b76d6f16d92da6365653d5c4a2675a6872",
+    "path": "applications/debug/subghz_test/views/subghz_test_packet.c",
+    "source": "\"Unknown\"",
+    "translation": "\"Neznamy\"",
+    "context": "; canvas_draw_str ( canvas , 0 , 20 , buffer ) ; char * path_name = <TEXT> ; if ( model - > path =",
+    "origin": "existing"
+  },
+  {
+    "id": "898a2c580cdd817b486c77b7344582d671d9b94e6fc11412eb19f23fffc8a4a1",
+    "path": "applications/debug/subghz_test/views/subghz_test_packet.c",
+    "source": "\"Path: %d - %s\"",
+    "translation": "\"Cesta: %d - %s\"",
+    "context": ") { path_name = ; } snprintf ( buffer , sizeof ( buffer ) , <TEXT> , model - > path , path_name )",
+    "origin": "existing"
+  },
+  {
+    "id": "8b1355ec332537ea6226e90f674c583d28e0c05942e9f61732d1ca0d6f845a2e",
+    "path": "applications/debug/subghz_test/views/subghz_test_packet.c",
+    "source": "\"Packets: %zu\"",
+    "translation": "\"Pakety: %zu\"",
+    "context": "0 , 31 , buffer ) ; snprintf ( buffer , sizeof ( buffer ) , <TEXT> , model - > packets ) ; canvas_draw_str",
+    "origin": "existing"
+  },
+  {
+    "id": "8b770d584d1fea3c6b1e8499b377226dae0f82670a9e2f68433864b0025f9311",
+    "path": "applications/debug/subghz_test/views/subghz_test_static.c",
+    "source": "\"CC1101 Static\"",
+    "translation": "\"CC1101 - staticky test\"",
+    "context": "; canvas_set_font ( canvas , FontPrimary ) ; canvas_draw_str ( canvas , 0 , 8 , <TEXT> ) ; canvas_set_font ( canvas , FontSecondary )",
+    "origin": "existing"
+  },
+  {
+    "id": "65711e229835392fc4eb833b656fb2241344ef28ccd2c54e39472a688ec26960",
+    "path": "applications/debug/subghz_test/views/subghz_test_static.c",
+    "source": "\"Key: %d\"",
+    "translation": "\"Tlacitko: %d\"",
+    "context": "0 , 20 , buffer ) ; snprintf ( buffer , sizeof ( buffer ) , <TEXT> , model - > button ) ; canvas_draw_str",
+    "origin": "existing"
+  },
+  {
+    "id": "8683d967ff212b38bc7d080e3039d5b9212850ab5c1c5ac1e37c40682513c8e5",
+    "path": "applications/debug/text_box_element_test/text_box_element_test.c",
+    "source": "\"secondary font test\"",
+    "translation": "\"Test sekundarniho pisma\"",
+    "context": "elements_text_box ( canvas , 0 , 0 , 128 , 22 , AlignCenter , AlignTop , <TEXT> , false ) ; } static void text_box_right_bottom_bold_128x22",
+    "origin": "existing"
+  },
+  {
+    "id": "16cddb4d63022834589036e26e04d1e3f3ce5cbd7989a77f432f505126d421a4",
+    "path": "applications/debug/text_box_element_test/text_box_element_test.c",
+    "source": "\"Loooooooooooooo0000000ooong file name from happy 100500 Flipper 0wners\"",
+    "translation": "\"Dlouhy nazev souboru od spokojenych majitelu Flipperu\"",
+    "context": "elements_text_box ( canvas , 4 , 20 , 110 , 30 , AlignCenter , AlignCenter , <TEXT> , true ) ; } static void (",
+    "origin": "existing"
+  },
+  {
+    "id": "64acecdad02f4f80b1ecd5a8ae1e305d376517534559e5e970f942dfbc598e7d",
+    "path": "applications/debug/text_box_view_test/text_box_view_test.c",
+    "source": "\"Hello, let's test text box. Press Right and Left to switch content\"",
+    "translation": "\"Ahoj, testujeme textove pole. Obsah men sipkami vpravo a vlevo\"",
+    "context": "= { { . font = TextBoxFontText , . focus = TextBoxFocusStart , . text = <TEXT> , } , { . font = TextBoxFontText",
+    "origin": "existing"
+  },
+  {
+    "id": "bdeb4cdd5465c8fc6675854b7c351c75c5f9aaefa745a98456cb6c70f18bdaca",
+    "path": "applications/debug/text_box_view_test/text_box_view_test.c",
+    "source": "\"First test to add dynamically lines with EndFocus set\\nLine 0\"",
+    "translation": "\"Test pridavani radku za behu s nastavenym EndFocus\\nRadek 0\"",
+    "context": "} , { . font = TextBoxFontText , . focus = TextBoxFocusEnd , . text = <TEXT> , } , { . font = TextBoxFontText",
+    "origin": "existing"
+  },
+  {
+    "id": "3b51a551cd769b9d1c8a9d113b3ae52162c4224ddeeec0f76bbb43afc8341b74",
+    "path": "applications/debug/text_box_view_test/text_box_view_test.c",
+    "source": "\"First test to add dynamically lines with EndFocus set\\nLine 0\\nLine 1\"",
+    "translation": "\"Test pridavani radku za behu s nastavenym EndFocus\\nRadek 0\\nRadek 1\"",
+    "context": "} , { . font = TextBoxFontText , . focus = TextBoxFocusEnd , . text = <TEXT> , } , { . font = TextBoxFontText",
+    "origin": "existing"
+  },
+  {
+    "id": "51f56d124c07674d5456e68ac512b819759f78176ac97522ef637efa694742bf",
+    "path": "applications/debug/text_box_view_test/text_box_view_test.c",
+    "source": "\"First test to add dynamically lines with EndFocus set\\nLine 0\\nLine 1\\nLine 2\"",
+    "translation": "\"Test pridavani radku za behu s nastavenym EndFocus\\nRadek 0\\nRadek 1\\nRadek 2\"",
+    "context": "} , { . font = TextBoxFontText , . focus = TextBoxFocusEnd , . text = <TEXT> , } , { . font = TextBoxFontText",
+    "origin": "existing"
+  },
+  {
+    "id": "d182e2f5875bdf2b2c99bee4203ec7cc5250f6f1e227460b284582ff08d67f51",
+    "path": "applications/debug/text_box_view_test/text_box_view_test.c",
+    "source": "\"First test to add dynamically lines with EndFocus set\\nLine 0\\nLine 1\\nLine 2\\nLine 3\"",
+    "translation": "\"Test pridavani radku za behu s nastavenym EndFocus\\nRadek 0\\nRadek 1\\nRadek 2\\nRadek 3\"",
+    "context": "} , { . font = TextBoxFontText , . focus = TextBoxFocusEnd , . text = <TEXT> , } , { . font = TextBoxFontText",
+    "origin": "existing"
+  },
+  {
+    "id": "73d03b84e5b3294d0ccef274de8c67bd1fd9b282dea8494465741a1793ee5acd",
+    "path": "applications/debug/text_box_view_test/text_box_view_test.c",
+    "source": "\"First test to add dynamically lines with EndFocus set\\nLine 0\\nLine 1\\nLine 2\\nLine 3\\nLine 4\"",
+    "translation": "\"Test pridavani radku za behu s nastavenym EndFocus\\nRadek 0\\nRadek 1\\nRadek 2\\nRadek 3\\nRadek 4\"",
+    "context": "} , { . font = TextBoxFontText , . focus = TextBoxFocusEnd , . text = <TEXT> , } , { . font = TextBoxFontText",
+    "origin": "existing"
+  },
+  {
+    "id": "8e590ca6c44629776e1de2db6224f31e36bc25b8510b5ec87be64ae0b9ec910e",
+    "path": "applications/debug/text_box_view_test/text_box_view_test.c",
+    "source": "\"\\n\\n\\n Start from several newline chars. Verify that scrolling doesn't break.\\n\\n\\n\\n\\nThe end\"",
+    "translation": "\"\\n\\n\\n Zacni nekolika znaky noveho radku. Over, ze posouvani funguje spravne.\\n\\n\\n\\n\\nKonec\"",
+    "context": "} , { . font = TextBoxFontText , . focus = TextBoxFocusStart , . text = <TEXT> , } , { . font = TextBoxFontText",
+    "origin": "existing"
+  },
+  {
+    "id": "59f9619b60c74fa4cdb6fcaecf1150f520318df3f773b86528dcbf6f155d4d58",
+    "path": "applications/debug/usb_mouse/usb_mouse.c",
+    "source": "\"USB Mouse Demo\"",
+    "translation": "\"Ukazka USB mysi\"",
+    "context": "; canvas_set_font ( canvas , FontPrimary ) ; canvas_draw_str ( canvas , 0 , 10 , <TEXT> ) ; canvas_set_font ( canvas , FontSecondary )",
+    "origin": "existing"
+  },
+  {
+    "id": "6faa3c46071b00d0c874efefb2f9395beb929a9c573ae40960aa71d16ddf1d5c",
+    "path": "applications/debug/usb_mouse/usb_mouse.c",
+    "source": "\"Hold [back] to exit\"",
+    "translation": "\"Podrz [Zpet] pro ukonceni\"",
+    "context": "; canvas_set_font ( canvas , FontSecondary ) ; canvas_draw_str ( canvas , 0 , 63 , <TEXT> ) ; } static void usb_mouse_input_callback ( InputEvent",
+    "origin": "existing"
+  },
+  {
+    "id": "913f9e2bdd5d35165bafe491d325e09de6cab20a7f093f0d8e566157954e8bc9",
+    "path": "applications/debug/usb_test/usb_test.c",
+    "source": "\"Enable\"",
+    "translation": "\"Zapnout\"",
+    "context": "app - > submenu = submenu_alloc ( ) ; submenu_add_item ( app - > submenu , <TEXT> , UsbTestSubmenuIndexEnable , usb_test_submenu_callback , app ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "0112f49b36248f79f29918a882d5aee629a78ea7e54b889448f4518910afa9d4",
+    "path": "applications/debug/usb_test/usb_test.c",
+    "source": "\"Disable\"",
+    "translation": "\"Vypnout\"",
+    "context": ", UsbTestSubmenuIndexEnable , usb_test_submenu_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , UsbTestSubmenuIndexDisable , usb_test_submenu_callback , app ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "38f6c1ffbfcaebe6d4f2802b5b2cf09fbe4a7c15b26e8aecf66ba0590d634eb1",
+    "path": "applications/debug/usb_test/usb_test.c",
+    "source": "\"Restart\"",
+    "translation": "\"Restartovat\"",
+    "context": ", UsbTestSubmenuIndexDisable , usb_test_submenu_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , UsbTestSubmenuIndexRestart , usb_test_submenu_callback , app ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "dd680f5d201582c1f0ac0edc407e5c28d2220228bd4e5d6e2f87dbf112fcb3b9",
+    "path": "applications/debug/usb_test/usb_test.c",
+    "source": "\"Single VCP\"",
+    "translation": "\"Jeden VCP\"",
+    "context": ", UsbTestSubmenuIndexRestart , usb_test_submenu_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , UsbTestSubmenuIndexVcpSingle , usb_test_submenu_callback , app ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "e6ce94f01b2f720579f43cc7cfaea04857e7791d12559ab1da12def66a2d01cc",
+    "path": "applications/debug/usb_test/usb_test.c",
+    "source": "\"Dual VCP\"",
+    "translation": "\"Dva VCP\"",
+    "context": ", UsbTestSubmenuIndexVcpSingle , usb_test_submenu_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , UsbTestSubmenuIndexVcpDual , usb_test_submenu_callback , app ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "4ac54aca09c8de836448aaca79c70744fa5182e12ce9f7bc608c1b937e07aad5",
+    "path": "applications/debug/usb_test/usb_test.c",
+    "source": "\"HID KB+Mouse\"",
+    "translation": "\"HID klavesnice+mys\"",
+    "context": ", UsbTestSubmenuIndexVcpDual , usb_test_submenu_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , UsbTestSubmenuIndexHid , usb_test_submenu_callback , app ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "db2fc560e650763f8a20c6b0a0eae031c306d98d6840caafd505a2aedb1537ca",
+    "path": "applications/debug/usb_test/usb_test.c",
+    "source": "\"HID KB+Mouse custom ID\"",
+    "translation": "\"HID klavesnice+mys s vlastnim ID\"",
+    "context": ", UsbTestSubmenuIndexHid , usb_test_submenu_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , UsbTestSubmenuIndexHidWithParams , usb_test_submenu_callback , app ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "803b62907aa4b83ab19d667e7315252cc480150114cdff5bb00fe678c3871ce6",
+    "path": "applications/debug/vibro_test/vibro_test.c",
+    "source": "\"Vibro application\"",
+    "translation": "\"Aplikace vibraci\"",
+    "context": "; canvas_set_font ( canvas , FontPrimary ) ; canvas_draw_str ( canvas , 2 , 10 , <TEXT> ) ; canvas_set_font ( canvas , FontSecondary )",
+    "origin": "existing"
+  },
+  {
+    "id": "6e121bd5727f6244e962d636253862a554b77c627c6d6250340e57a6ccd6f840",
+    "path": "applications/debug/vibro_test/vibro_test.c",
+    "source": "\"Press OK turns on vibro\"",
+    "translation": "\"Stisknutim OK zapnes vibrace\"",
+    "context": "; canvas_set_font ( canvas , FontSecondary ) ; canvas_draw_str ( canvas , 2 , 22 , <TEXT> ) ; canvas_set_font ( canvas , FontSecondary )",
+    "origin": "existing"
+  },
+  {
+    "id": "d8580376aebdfe644df5bcd35540e8838e6a6f247c86f8552c41c9381caf6928",
+    "path": "applications/debug/vibro_test/vibro_test.c",
+    "source": "\"Release OK turns off vibro\"",
+    "translation": "\"Uvolnenim OK vypnes vibrace\"",
+    "context": "; canvas_set_font ( canvas , FontSecondary ) ; canvas_draw_str ( canvas , 2 , 34 , <TEXT> ) ; } void vibro_test_input_callback ( InputEvent *",
+    "origin": "existing"
+  },
+  {
+    "id": "67f032dceb55276c1081e2a9ed5f5a0c96f14ef42e437fd61538b6245c02d6f7",
+    "path": "applications/examples/example_apps_data/example_apps_data.c",
+    "source": "\"Failed to open file\"",
+    "translation": "\"Nepodarilo se otevrit soubor\"",
+    "context": ", APP_DATA_PATH ( ) , FSAM_WRITE , FSOM_CREATE_ALWAYS ) ) { FURI_LOG_E ( TAG , <TEXT> ) ; } if ( ! storage_file_write (",
+    "origin": "existing"
+  },
+  {
+    "id": "bdca456ede3a642e731e170d8f98f105e8d481d1e77b69f1ce84e9fc89b43229",
+    "path": "applications/examples/example_apps_data/example_apps_data.c",
+    "source": "\"Hello World!\"",
+    "translation": "\"Ahoj svete!\"",
+    "context": "{ FURI_LOG_E ( TAG , ) ; } if ( ! storage_file_write ( file , <TEXT> , strlen ( ) ) ) {",
+    "origin": "existing"
+  },
+  {
+    "id": "ccca5feb3c7de5ec640f530bf4604f3909fd7d76fa92312a1b51423c750d1dd1",
+    "path": "applications/examples/example_apps_data/example_apps_data.c",
+    "source": "\"Hello World!\"",
+    "translation": "\"Ahoj svete!\"",
+    "context": ", ) ; } if ( ! storage_file_write ( file , , strlen ( <TEXT> ) ) ) { FURI_LOG_E ( TAG ,",
+    "origin": "existing"
+  },
+  {
+    "id": "5e56b5fd61219cb3b5f26aa924388a9863ba1c944990719c4e799c543ae9f614",
+    "path": "applications/examples/example_apps_data/example_apps_data.c",
+    "source": "\"Failed to write to file\"",
+    "translation": "\"Nepodarilo se zapsat do souboru\"",
+    "context": "( file , , strlen ( ) ) ) { FURI_LOG_E ( TAG , <TEXT> ) ; } storage_file_close ( file ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "3fff40852430776c45276605bde85594fd0575b8e3b7003881adacda2902aa62",
+    "path": "applications/examples/example_ble_beacon/scenes/scene_input_beacon_data.c",
+    "source": "\"Enter beacon data\"",
+    "translation": "\"Zadej data majaku\"",
+    "context": "context ) { BleBeaconApp * ble_beacon = context ; byte_input_set_header_text ( ble_beacon - > byte_input , <TEXT> ) ; byte_input_set_result_callback ( ble_beacon - > byte_input",
+    "origin": "existing"
+  },
+  {
+    "id": "374e97d5abd59458399a04d07626f54a158da4c52c79b38e7476b4583843b847",
+    "path": "applications/examples/example_ble_beacon/scenes/scene_input_mac_addr.c",
+    "source": "\"Enter MAC (reversed)\"",
+    "translation": "\"Zadej MAC (obracene)\"",
+    "context": "context ) { BleBeaconApp * ble_beacon = context ; byte_input_set_header_text ( ble_beacon - > byte_input , <TEXT> ) ; byte_input_set_result_callback ( ble_beacon - > byte_input",
+    "origin": "existing"
+  },
+  {
+    "id": "166b2471abbce3abeb5bd4e0b0d5854c8da63da6c61c9ab0b109bb8294db6fa7",
+    "path": "applications/examples/example_ble_beacon/scenes/scene_menu.c",
+    "source": "\"Set Data\"",
+    "translation": "\"Nastavit data\"",
+    "context": "( submenu , , SubmenuIndexSetMac , ble_beacon_app_scene_menu_submenu_callback , ble_beacon ) ; submenu_add_item ( submenu , <TEXT> , SubmenuIndexSetData , ble_beacon_app_scene_menu_submenu_callback , ble_beacon ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "587ebbdf8dfd910dde7b3d080cf0e43b80029e60e9eb53d3841c2b0db29e44fc",
+    "path": "applications/examples/example_ble_beacon/scenes/scene_run_beacon.c",
+    "source": "\"BLE Beacon Demo\"",
+    "translation": "\"Ukazka BLE majaku\"",
+    "context": "ble_beacon ) { DialogEx * dialog_ex = ble_beacon - > dialog_ex ; dialog_ex_set_header ( dialog_ex , <TEXT> , 64 , 0 , AlignCenter , AlignTop",
+    "origin": "existing"
+  },
+  {
+    "id": "b1a5d2071a85dba57021c04b3b68a34040ea29e9d97f3eb90c1658504adf284e",
+    "path": "applications/examples/example_ble_beacon/scenes/scene_run_beacon.c",
+    "source": "\"Status: \"",
+    "translation": "\"Stav: \"",
+    "context": "status = ble_beacon - > status_string ; furi_string_reset ( status ) ; furi_string_cat_str ( status , <TEXT> ) ; if ( ble_beacon - > is_beacon_active",
+    "origin": "existing"
+  },
+  {
+    "id": "3c83cd62f475902747a12fd757c9fef43564070bddcc0186ad6acd2c322e2ff8",
+    "path": "applications/examples/example_ble_beacon/scenes/scene_run_beacon.c",
+    "source": "\"Running\\n\"",
+    "translation": "\"Bezi\\n\"",
+    "context": ", ) ; if ( ble_beacon - > is_beacon_active ) { furi_string_cat_str ( status , <TEXT> ) ; } else { furi_string_cat_str ( status",
+    "origin": "existing"
+  },
+  {
+    "id": "27157feeedc3e49bec107a448e6f152419ceb1401ea7627f9d82cc3d7dd50edb",
+    "path": "applications/examples/example_ble_beacon/scenes/scene_run_beacon.c",
+    "source": "\"Stopped\\n\"",
+    "translation": "\"Zastaveno\\n\"",
+    "context": ") { furi_string_cat_str ( status , ) ; } else { furi_string_cat_str ( status , <TEXT> ) ; } for ( int i =",
+    "origin": "existing"
+  },
+  {
+    "id": "07bc884e667f60c82f21eea0d84ef6688123b8c26bd5d9421c0ac7a8d582125d",
+    "path": "applications/examples/example_ble_beacon/scenes/scene_run_beacon.c",
+    "source": "\"Stop\"",
+    "translation": "\"Zastavit\"",
+    "context": "dialog_ex_set_left_button_text ( dialog_ex , ) ; dialog_ex_set_center_button_text ( dialog_ex , ble_beacon - > is_beacon_active ? <TEXT> : ) ; dialog_ex_set_result_callback ( dialog_ex ,",
+    "origin": "existing"
+  },
+  {
+    "id": "d030c3a1017d928085bc3c4bba42d7900d26c316a323c5666098a5abee60eb3c",
+    "path": "applications/examples/example_ble_beacon/scenes/scene_run_beacon.c",
+    "source": "\"Start\"",
+    "translation": "\"Spustit\"",
+    "context": "dialog_ex , ) ; dialog_ex_set_center_button_text ( dialog_ex , ble_beacon - > is_beacon_active ? : <TEXT> ) ; dialog_ex_set_result_callback ( dialog_ex , ble_beacon_app_scene_run_beacon_confirm_dialog_callback )",
+    "origin": "existing"
+  },
+  {
+    "id": "0639240b7f771048ac06707dfdba4ac90cfd7f8b126a70d00e811a6893185486",
+    "path": "applications/examples/example_canvas_buffer/display.c",
+    "source": "\"Angry pixels\"",
+    "translation": "\"Rozzlobene pixely\"",
+    "context": "= context ; cube_animate ( state ) ; canvas_draw_str ( canvas , 2 , 9 , <TEXT> ) ; canvas_draw_str ( canvas , 92 ,",
+    "origin": "existing"
+  },
+  {
+    "id": "ac87ae55a60927fca509efce87dd9c5278d9376d1805bd46bb7636777244e589",
+    "path": "applications/examples/example_canvas_buffer/display.c",
+    "source": "\"the floor is lava\"",
+    "translation": "\"Podlaha je lava\"",
+    "context": ", 99 , 38 , ) ; canvas_draw_str ( canvas , 20 , 62 , <TEXT> ) ; int32_t sin_x = lut_sin ( state",
+    "origin": "existing"
+  },
+  {
+    "id": "cbb81fef80a9c168afe1d98e75ee345133cb34fbad4e6efb5571e7cc8be08570",
+    "path": "applications/examples/example_custom_font/example_custom_font.c",
+    "source": "\"This is a tiny custom font\"",
+    "translation": "\"Toto je male vlastni pismo\"",
+    "context": "; canvas_set_custom_u8g2_font ( canvas , u8g2_font_4x6_t_cyrillic ) ; canvas_draw_str ( canvas , 0 , 6 , <TEXT> ) ; canvas_draw_str ( canvas , 0 ,",
+    "origin": "existing"
+  },
+  {
+    "id": "b314714e8c35f6bb615dd4077e768c3596afe896286e59842bf3486bb3b23ebc",
+    "path": "applications/examples/example_date_time_input/scenes/example_date_time_input_scene_show_date_time.c",
+    "source": "\"The date and time are\"",
+    "translation": "\"Aktualni datum a cas jsou\"",
+    "context": "= context ; DialogEx * dialog_ex = app - > dialog_ex ; dialog_ex_set_header ( dialog_ex , <TEXT> , 64 , 0 , AlignCenter , AlignTop",
+    "origin": "existing"
+  },
+  {
+    "id": "249e75406136d1838adbd19f40c81d1faa2255add45cfd11ce7611db8e729684",
+    "path": "applications/examples/example_gps/gps_click.c",
+    "source": "\"GPS one-shot request\"",
+    "translation": "\"Jednorazovy pozadavek GPS\"",
+    "context": "; if ( app - > state = = GpsClickStateIdle ) { render_message ( canvas , <TEXT> , ) ; } else if (",
+    "origin": "existing"
+  },
+  {
+    "id": "8deb35008ad782691b2dab6eb479faee38b193f066595ea7d24e0dc905b270e2",
+    "path": "applications/examples/example_gps/gps_click.c",
+    "source": "\"Press OK to get location\"",
+    "translation": "\"Stiskni OK pro ziskani polohy\"",
+    "context": "( app - > state = = GpsClickStateIdle ) { render_message ( canvas , , <TEXT> ) ; } else if ( app -",
+    "origin": "existing"
+  },
+  {
+    "id": "43e0c62f242e153c54a9f1a04dcb1ceccb7857dae5c3e06927fbe5951d912206",
+    "path": "applications/examples/example_gps/gps_click.c",
+    "source": "\"No USB/BLE connection\"",
+    "translation": "\"Chybi pripojeni USB/BLE\"",
+    "context": "else if ( app - > state = = GpsClickStateSendFailed ) { render_message ( canvas , <TEXT> , ) ; } else if (",
+    "origin": "existing"
+  },
+  {
+    "id": "89f7443a8ddb6ea11c969109375b49f2719b93aa63530448bd053860b32eb0f8",
+    "path": "applications/examples/example_gps/gps_click.c",
+    "source": "\"Press OK to retry\"",
+    "translation": "\"Stiskni OK pro opakovani\"",
+    "context": "( app - > state = = GpsClickStateSendFailed ) { render_message ( canvas , , <TEXT> ) ; } else if ( app -",
+    "origin": "existing"
+  },
+  {
+    "id": "c86106b9f8762ba7929d07b5ec44533df141111efdf34d7c941cadc45792d1bb",
+    "path": "applications/examples/example_gps/gps_click.c",
+    "source": "\"No response\"",
+    "translation": "\"Bez odezvy\"",
+    "context": "else if ( app - > state = = GpsClickStateTimeout ) { render_message ( canvas , <TEXT> , ) ; } else if (",
+    "origin": "existing"
+  },
+  {
+    "id": "876cc77e23bd2c71876197f699f72cf607d9583c54e3cd5de53820ce4239ee84",
+    "path": "applications/examples/example_gps/gps_click.c",
+    "source": "\"Press OK to retry\"",
+    "translation": "\"Stiskni OK pro opakovani\"",
+    "context": "( app - > state = = GpsClickStateTimeout ) { render_message ( canvas , , <TEXT> ) ; } else if ( app -",
+    "origin": "existing"
+  },
+  {
+    "id": "ed3ecee255f0533d5d53f22bfcb99823bf395a99c88ee16fe28e15662465ab51",
+    "path": "applications/examples/example_gps/gps_click.c",
+    "source": "\"GPS not available\"",
+    "translation": "\"GPS neni dostupne\"",
+    "context": "else if ( app - > status = = GpsStatusNotSupported ) { render_message ( canvas , <TEXT> , ) ; } else if (",
+    "origin": "existing"
+  },
+  {
+    "id": "9152ff024ca5bcd3fbc71a9f872da0518e1b579133d632a963cb355d1a66253e",
+    "path": "applications/examples/example_gps/gps_click.c",
+    "source": "\"Press OK to retry\"",
+    "translation": "\"Stiskni OK pro opakovani\"",
+    "context": "( app - > status = = GpsStatusNotSupported ) { render_message ( canvas , , <TEXT> ) ; } else if ( app -",
+    "origin": "existing"
+  },
+  {
+    "id": "4269b2d9c472c02e22b28e92da1eedfab042e0d526068e24e0028bbe796bc0a1",
+    "path": "applications/examples/example_gps/gps_click.c",
+    "source": "\"Permission denied\"",
+    "translation": "\"Pristup zamitnut\"",
+    "context": "else if ( app - > status = = GpsStatusNoPermission ) { render_message ( canvas , <TEXT> , ) ; } else if (",
+    "origin": "existing"
+  },
+  {
+    "id": "cda0b6b02923a7b6440ec5ed110efd097fee977e0b4c65934c1c30e9fe331051",
+    "path": "applications/examples/example_gps/gps_click.c",
+    "source": "\"Press OK to retry\"",
+    "translation": "\"Stiskni OK pro opakovani\"",
+    "context": "( app - > status = = GpsStatusNoPermission ) { render_message ( canvas , , <TEXT> ) ; } else if ( app -",
+    "origin": "existing"
+  },
+  {
+    "id": "c9035da642ff6029279c506ae794ced8261a6733d5ab92f5d41b029c080eb057",
+    "path": "applications/examples/example_gps/gps_click.c",
+    "source": "\"Location disabled\"",
+    "translation": "\"Poloha je vypnuta\"",
+    "context": "else if ( app - > status = = GpsStatusDisabled ) { render_message ( canvas , <TEXT> , ) ; } else if (",
+    "origin": "existing"
+  },
+  {
+    "id": "f4dfcba484ba5a01b7f79aba525dfb47d4e58f1438322f5da8b82cebaef7142c",
+    "path": "applications/examples/example_gps/gps_click.c",
+    "source": "\"Press OK to retry\"",
+    "translation": "\"Stiskni OK pro opakovani\"",
+    "context": "( app - > status = = GpsStatusDisabled ) { render_message ( canvas , , <TEXT> ) ; } else if ( app -",
+    "origin": "existing"
+  },
+  {
+    "id": "b2f14128a2066cbcb7e1e11d03d1ba5624a2f969df121dadf18e46a9413d4f77",
+    "path": "applications/examples/example_gps/gps_click.c",
+    "source": "\"Location error\"",
+    "translation": "\"Chyba polohy\"",
+    "context": "else if ( app - > status = = GpsStatusUnknown ) { render_message ( canvas , <TEXT> , ) ; } else if (",
+    "origin": "existing"
+  },
+  {
+    "id": "e4747094eb573bffe92de64943e9f355107d99134ed8cf96cee3283f3f82552a",
+    "path": "applications/examples/example_gps/gps_click.c",
+    "source": "\"Press OK to retry\"",
+    "translation": "\"Stiskni OK pro opakovani\"",
+    "context": "( app - > status = = GpsStatusUnknown ) { render_message ( canvas , , <TEXT> ) ; } else if ( ! app",
+    "origin": "existing"
+  },
+  {
+    "id": "61a2a305c5c76c95a0ca5dad9725ad12b4acffea3f38a30af3d738223e519fac",
+    "path": "applications/examples/example_gps/gps_click.c",
+    "source": "\"No location data\"",
+    "translation": "\"Zadna data o poloze\"",
+    "context": "; } else if ( ! app - > has_fix ) { render_message ( canvas , <TEXT> , ) ; } else { const",
+    "origin": "existing"
+  },
+  {
+    "id": "4852a88b322506c855f137dbac98935da15bc274735338aee84eb6d2cfedb927",
+    "path": "applications/examples/example_gps/gps_click.c",
+    "source": "\"Press OK to retry\"",
+    "translation": "\"Stiskni OK pro opakovani\"",
+    "context": "else if ( ! app - > has_fix ) { render_message ( canvas , , <TEXT> ) ; } else { const GpsLocation *",
+    "origin": "existing"
+  },
+  {
+    "id": "d8d889f8b5552db071734ed5ee7acd15724acb99edc8bf47560fbbf24bb641ea",
+    "path": "applications/examples/example_gps/gps_stream.c",
+    "source": "\"No USB/BLE connection\"",
+    "translation": "\"Neni pripojeni USB/BLE\"",
+    "context": ", FontPrimary ) ; canvas_draw_str_aligned ( canvas , 64 , 32 , AlignCenter , AlignBottom , <TEXT> ) ; } else if ( gps_view -",
+    "origin": "existing"
+  },
+  {
+    "id": "e1b9022dba5556c5d82abeab6fc31d6b78861d4f088dd2b9c20475e57c66fa77",
+    "path": "applications/examples/example_gps/gps_stream.c",
+    "source": "\"GPS not available\"",
+    "translation": "\"GPS neni dostupne\"",
+    "context": ", FontPrimary ) ; canvas_draw_str_aligned ( canvas , 64 , 32 , AlignCenter , AlignBottom , <TEXT> ) ; } else if ( gps_view -",
+    "origin": "existing"
+  },
+  {
+    "id": "d5322549e6eb2d9380092a87afd7879ef726a9e29a235b15bbdda5b59bd2fd71",
+    "path": "applications/examples/example_gps/gps_stream.c",
+    "source": "\"Location error\"",
+    "translation": "\"Chyba polohy\"",
+    "context": ", FontPrimary ) ; canvas_draw_str_aligned ( canvas , 64 , 32 , AlignCenter , AlignBottom , <TEXT> ) ; } else if ( ! gps_view",
+    "origin": "existing"
+  },
+  {
+    "id": "6840610ba1158ee5636880190a148eebefdc4258af523c3a37da74e8840ce40e",
+    "path": "applications/examples/example_gps/gps_stream.c",
+    "source": "\"Waiting for data...\"",
+    "translation": "\"Cekam na data...\"",
+    "context": ", FontPrimary ) ; canvas_draw_str_aligned ( canvas , 64 , 32 , AlignCenter , AlignBottom , <TEXT> ) ; } else { const GpsLocation *",
+    "origin": "existing"
+  },
+  {
+    "id": "e9e9ad0c12e68e58b37e5310189f89e41ee9ffdefc45b07e3ce7835e1c5f148c",
+    "path": "applications/examples/example_network/bad_apple.c",
+    "source": "\"Starting...\"",
+    "translation": "\"Spoustim...\"",
+    "context": ", ) ; canvas_set_font ( canvas , FontSecondary ) ; const char * status = <TEXT> ; if ( app - > state =",
+    "origin": "existing"
+  },
+  {
+    "id": "5001b21c5226b11f57ef2a26dbeaa676b40c5127615dc883017466585d15e69d",
+    "path": "applications/examples/example_network/bad_apple.c",
+    "source": "\"No USB/BLE connection\"",
+    "translation": "\"Neni pripojeni USB/BLE\"",
+    "context": "status = ; if ( app - > state = = BadAppleNoBridge ) status = <TEXT> ; else if ( app - > state",
+    "origin": "existing"
+  },
+  {
+    "id": "9739e08352d7190f132d66e792af41bcaae4542f1e2bc66dfdb2d755dc4694e7",
+    "path": "applications/examples/example_network/bad_apple.c",
+    "source": "\"Downloading GIF...\"",
+    "translation": "\"Stahuji GIF...\"",
+    "context": "= ; else if ( app - > state = = BadAppleDownloading ) status = <TEXT> ; else if ( app - > state",
+    "origin": "existing"
+  },
+  {
+    "id": "a785f4dd65702c272a2e73b03560a6591228f34bb6f29907112a98a618824521",
+    "path": "applications/examples/example_network/bad_apple.c",
+    "source": "\"Preparing playback...\"",
+    "translation": "\"Pripravuji prehravani...\"",
+    "context": "= ; else if ( app - > state = = BadAppleDownloaded ) status = <TEXT> ; else if ( app - > state",
+    "origin": "existing"
+  },
+  {
+    "id": "730dc14512caf84e993f327bfdca5948efcd6e6be4df1181086e972041f92f9c",
+    "path": "applications/examples/example_network/bad_apple.c",
+    "source": "\"%lu bytes saved\"",
+    "translation": "\"%lu bajtu ulozeno\"",
+    "context": "AlignCenter , AlignBottom , status ) ; snprintf ( line , sizeof ( line ) , <TEXT> , ( unsigned long ) app - >",
+    "origin": "existing"
+  },
+  {
+    "id": "31c919d575820af4ab1f38f0b40e6530fcf5a0d817dfebcbe8844b172b29fe1a",
+    "path": "applications/examples/example_network/bad_apple_save.c",
+    "source": "\"Bad Apple (save)\"",
+    "translation": "\"Bad Apple (ulozeni)\"",
+    "context": ", FontPrimary ) ; canvas_draw_str_aligned ( canvas , 64 , 11 , AlignCenter , AlignBottom , <TEXT> ) ; canvas_set_font ( canvas , FontSecondary )",
+    "origin": "existing"
+  },
+  {
+    "id": "2d4caaf2712e9a6929f8fd52949432cdd6dab7aac99eaf83faa117f9dbbaba51",
+    "path": "applications/examples/example_network/bad_apple_save.c",
+    "source": "\"Starting...\"",
+    "translation": "\"Spoustim...\"",
+    "context": ", ) ; canvas_set_font ( canvas , FontSecondary ) ; const char * status = <TEXT> ; if ( app - > state =",
+    "origin": "existing"
+  },
+  {
+    "id": "f4b133c7694a61984a3b33342b793a64e14f4a24ddad2baeab22abe581358e08",
+    "path": "applications/examples/example_network/bad_apple_save.c",
+    "source": "\"No USB/BLE connection\"",
+    "translation": "\"Neni pripojeni USB/BLE\"",
+    "context": "status = ; if ( app - > state = = BadAppleNoBridge ) status = <TEXT> ; else if ( app - > state",
+    "origin": "existing"
+  },
+  {
+    "id": "bf5f667915fd1aa36de9e0c26e671770872f9fbaf95329bebda2348c81245ae4",
+    "path": "applications/examples/example_network/bad_apple_save.c",
+    "source": "\"Downloading on companion...\"",
+    "translation": "\"Stahuji z doprovodne aplikace...\"",
+    "context": "= ; else if ( app - > state = = BadAppleDownloading ) status = <TEXT> ; else if ( app - > state",
+    "origin": "existing"
+  },
+  {
+    "id": "147ae47c893ac1460fd5254aac8e610b181d4a48cd8bdb5bbfe611312c6ae79e",
+    "path": "applications/examples/example_network/bad_apple_save.c",
+    "source": "\"Preparing playback...\"",
+    "translation": "\"Pripravuji prehravani...\"",
+    "context": "= ; else if ( app - > state = = BadAppleDownloaded ) status = <TEXT> ; else if ( app - > state",
+    "origin": "existing"
+  },
+  {
+    "id": "ea25b696603a1d51238c58db6df72745af0ab73c8011df2f4900b5e1874ce574",
+    "path": "applications/examples/example_network/network.c",
+    "source": "\"Internet test\"",
+    "translation": "\"Test internetu\"",
+    "context": ", FontPrimary ) ; canvas_draw_str_aligned ( canvas , 64 , 10 , AlignCenter , AlignBottom , <TEXT> ) ; canvas_set_font ( canvas , FontSecondary )",
+    "origin": "existing"
+  },
+  {
+    "id": "13c03925de1c485eca863b14a6b549e09a9098ec91fd34ee9502630af9cc133d",
+    "path": "applications/examples/example_network/network.c",
+    "source": "\"No USB/BLE connection\"",
+    "translation": "\"Neni pripojeni USB/BLE\"",
+    "context": "* status ; switch ( test - > state ) { case AppStateNoBridge : status = <TEXT> ; break ; case AppStateInit : case AppStateRequesting",
+    "origin": "existing"
+  },
+  {
+    "id": "f48d86037d9e58a9bb841a2cada62d1d120e25c87ddb187dee62c4fc1f3d7b9c",
+    "path": "applications/examples/example_network/network.c",
+    "source": "\"Requesting...\"",
+    "translation": "\"Odesilam pozadavek...\"",
+    "context": "AppStateNoBridge : status = ; break ; case AppStateInit : case AppStateRequesting : status = <TEXT> ; break ; case AppStateDone : status =",
+    "origin": "existing"
+  },
+  {
+    "id": "a56c179a167a8827d4fa2298a4cd225895b8487a452a138fbaeb7ee0f507f995",
+    "path": "applications/examples/example_network/network.c",
+    "source": "\"Internet available\"",
+    "translation": "\"Internet je dostupny\"",
+    "context": "AppStateInit : case AppStateRequesting : status = ; break ; case AppStateDone : status = <TEXT> ; break ; case AppStateError : status =",
+    "origin": "existing"
+  },
+  {
+    "id": "67db66d52a1fda414fb6d8f0a35e230539064f52d88a9698098f67839609e216",
+    "path": "applications/examples/example_network/network.c",
+    "source": "\"saved to SD\"",
+    "translation": "\"ulozeno na SD\"",
+    "context": "state = = AppStateDone ) { const char * tail = test - > saved_to_file ? <TEXT> : ; snprintf ( buffer , sizeof",
+    "origin": "existing"
+  },
+  {
+    "id": "25bd52a2d6d615ca32146744b95cf530f20880f48745a01623e7863eb9490a1f",
+    "path": "applications/examples/example_network/network.c",
+    "source": "\"received\"",
+    "translation": "\"prijato\"",
+    "context": "= AppStateDone ) { const char * tail = test - > saved_to_file ? : <TEXT> ; snprintf ( buffer , sizeof ( buffer",
+    "origin": "existing"
+  },
+  {
+    "id": "628265ffc1d72ad80d1f8266929110d62312b5587238cad6272cc4d016102d4e",
+    "path": "applications/examples/example_network/ping.c",
+    "source": "\"No USB/BLE connection\"",
+    "translation": "\"Neni pripojeni USB/BLE\"",
+    "context": "- > state = = RunStateNoBridge ) { canvas_draw_str ( canvas , 0 , 63 , <TEXT> ) ; } else if ( app -",
+    "origin": "existing"
+  },
+  {
+    "id": "4094b804b74e78d2340764b0940870bff38549304fb5d7e72470c4d9803543ee",
+    "path": "applications/examples/example_network/websocket.c",
+    "source": "\"WS echo test\"",
+    "translation": "\"Echo test WS\"",
+    "context": ", FontPrimary ) ; canvas_draw_str_aligned ( canvas , 64 , 10 , AlignCenter , AlignBottom , <TEXT> ) ; canvas_set_font ( canvas , FontSecondary )",
+    "origin": "existing"
+  },
+  {
+    "id": "bbb31f9ad02e27909bd01bf460905c598886ad246ddda5188228a7354a627d6b",
+    "path": "applications/examples/example_network/websocket.c",
+    "source": "\"Starting...\"",
+    "translation": "\"Spoustim...\"",
+    "context": ", ) ; canvas_set_font ( canvas , FontSecondary ) ; const char * status = <TEXT> ; switch ( app - > state )",
+    "origin": "existing"
+  },
+  {
+    "id": "2248bcac32da92b3bae3d9c9c40eeec6e5caa6eb13539ab6ff1d3d59f58d13ff",
+    "path": "applications/examples/example_network/websocket.c",
+    "source": "\"No USB/BLE connection\"",
+    "translation": "\"Neni pripojeni USB/BLE\"",
+    "context": "= ; switch ( app - > state ) { case WsNoBridge : status = <TEXT> ; break ; case WsConnecting : status =",
+    "origin": "existing"
+  },
+  {
+    "id": "8e3ea386cc338f675284403ff549e9dd68b01e523b2825240d3a367e1ccbcbf0",
+    "path": "applications/examples/example_network/websocket.c",
+    "source": "\"Connecting...\"",
+    "translation": "\"Pripojuji...\"",
+    "context": ") { case WsNoBridge : status = ; break ; case WsConnecting : status = <TEXT> ; break ; case WsWaiting : status =",
+    "origin": "existing"
+  },
+  {
+    "id": "3fe5a37a84f5b9e34f02d644edd7bf2fbf9faaf55d3b35d265fe777aabb5eb67",
+    "path": "applications/examples/example_network/websocket.c",
+    "source": "\"Waiting for echo...\"",
+    "translation": "\"Cekam na echo...\"",
+    "context": "break ; case WsConnecting : status = ; break ; case WsWaiting : status = <TEXT> ; break ; case WsDone : status =",
+    "origin": "existing"
+  },
+  {
+    "id": "79e0ef8d031fc7aa4da6c4f531e12db45293876163cc644a9ad6521584262afa",
+    "path": "applications/examples/example_network/websocket.c",
+    "source": "\"Echo OK, closed\"",
+    "translation": "\"Echo OK, spojeni ukonceno\"",
+    "context": "break ; case WsWaiting : status = ; break ; case WsDone : status = <TEXT> ; break ; case WsError : status =",
+    "origin": "existing"
+  },
+  {
+    "id": "0d7c26a0f20fb0e9f1a5889652d1e2a58683e30ca56871a2e209cc7e39076c69",
+    "path": "applications/examples/example_network/websocket.c",
+    "source": "\"TX: %lu bytes\"",
+    "translation": "\"TX: %lu bajtu\"",
+    "context": "AlignLeft , AlignBottom , status ) ; snprintf ( line , sizeof ( line ) , <TEXT> , ( unsigned long ) app - >",
+    "origin": "existing"
+  },
+  {
+    "id": "598d997d9e221b8aac4fdeaef04e7400040948a46149923cbe0c878eed11a0f8",
+    "path": "applications/examples/example_network/websocket.c",
+    "source": "\"RX: %lu bytes  %lu ms\"",
+    "translation": "\"RX: %lu bajtu  %lu ms\"",
+    "context": "AlignLeft , AlignBottom , line ) ; snprintf ( line , sizeof ( line ) , <TEXT> , ( unsigned long ) app - >",
+    "origin": "existing"
+  },
+  {
+    "id": "279843e658ffe034ca0f6ab6f95372708596b1685aebae8fefd2c4db27539cec",
+    "path": "applications/examples/example_network/websocket.c",
+    "source": "\"OK: retry  Back: exit\"",
+    "translation": "\"OK: zkusit znovu  Zpet: konec\"",
+    "context": "line ) ; } canvas_draw_str_aligned ( canvas , 0 , 64 , AlignLeft , AlignBottom , <TEXT> ) ; furi_mutex_release ( app - > mutex",
+    "origin": "existing"
+  },
+  {
+    "id": "025d593c9d011066818db0838fae299fe59a02dbf45a93cbdd1e782e4ff8082d",
+    "path": "applications/examples/example_number_input/scenes/example_number_input_scene_input_max.c",
+    "source": "\"Enter the maximum value\"",
+    "translation": "\"Zadejte maximalni hodnotu\"",
+    "context": "= context ; NumberInput * number_input = app - > number_input ; number_input_set_header_text ( number_input , <TEXT> ) ; number_input_set_result_callback ( number_input , example_number_input_scene_input_max_callback ,",
+    "origin": "existing"
+  },
+  {
+    "id": "20bf87a51147f344606b72c4d77d7a6d2544ae2f4ea590b309eb9f2556abe57f",
+    "path": "applications/examples/example_number_input/scenes/example_number_input_scene_input_min.c",
+    "source": "\"Enter the minimum value\"",
+    "translation": "\"Zadejte minimalni hodnotu\"",
+    "context": "= context ; NumberInput * number_input = app - > number_input ; number_input_set_header_text ( number_input , <TEXT> ) ; number_input_set_result_callback ( number_input , example_number_input_scene_input_min_callback ,",
+    "origin": "existing"
+  },
+  {
+    "id": "4fa5c8c0eb2654ba307b84ce0b1916400bc6818b8a633dfc5b47b0ce3bd80836",
+    "path": "applications/examples/example_number_input/scenes/example_number_input_scene_show_number.c",
+    "source": "\"The number is\"",
+    "translation": "\"Zadane cislo je\"",
+    "context": "= context ; DialogEx * dialog_ex = app - > dialog_ex ; dialog_ex_set_header ( dialog_ex , <TEXT> , 64 , 0 , AlignCenter , AlignTop",
+    "origin": "existing"
+  },
+  {
+    "id": "eaf93331cfc1dd5f7975f2d1e4d5cfda282ac7a33e4212a86886661d96c4353d",
+    "path": "applications/examples/example_thermo/example_thermo.c",
+    "source": "\"Thermometer Demo\"",
+    "translation": "\"Ukazka teplomeru\"",
+    "context": ", FontPrimary ) ; canvas_draw_str_aligned ( canvas , middle_x , 12 , AlignCenter , AlignBottom , <TEXT> ) ; canvas_draw_line ( canvas , 0 ,",
+    "origin": "existing"
+  },
+  {
+    "id": "c4d512c978e79df6a53bbcbc4586fc2a3b6dff260ec8466d8189e8cc95c903e2",
+    "path": "applications/examples/example_thermo/example_thermo.c",
+    "source": "\"Connect thermometer\"",
+    "translation": "\"Pripoj teplomer\"",
+    "context": ", FontSecondary ) ; canvas_draw_str_aligned ( canvas , middle_x , 30 , AlignCenter , AlignBottom , <TEXT> ) ; snprintf ( text_store , TEXT_STORE_SIZE ,",
+    "origin": "existing"
+  },
+  {
+    "id": "977b7aab118eb75a46f0337e257769fcbf7283de29534fec4a38b870e9628301",
+    "path": "applications/examples/example_thermo/example_thermo.c",
+    "source": "\"Illegal measurement units\"",
+    "translation": "\"Neplatne jednotky mereni\"",
+    "context": "context - > temp_celsius ) ; temp_units = 'F' ; break ; default : furi_crash ( <TEXT> ) ; } snprintf ( text_store , TEXT_STORE_SIZE",
+    "origin": "existing"
+  },
+  {
+    "id": "083815c00747563d2ee6761f502a47a199c6a00a39ad14664413d246705507f1",
+    "path": "applications/examples/example_thermo/example_thermo.c",
+    "source": "\"Temperature: %+.1f%c\"",
+    "translation": "\"Teplota: %+.1f%c\"",
+    "context": "break ; default : furi_crash ( ) ; } snprintf ( text_store , TEXT_STORE_SIZE , <TEXT> , ( double ) temp , temp_units )",
+    "origin": "existing"
+  },
+  {
+    "id": "8b98ab34733958d4b89535fa7b0cc1eeab05a009e60b722a598451b71bfc6d69",
+    "path": "applications/examples/example_thermo/example_thermo.c",
+    "source": "\"-- No data --\"",
+    "translation": "\"-- Zadna data --\"",
+    "context": ", ( double ) temp , temp_units ) ; } else { strlcpy ( text_store , <TEXT> , TEXT_STORE_SIZE ) ; } canvas_draw_str_aligned ( canvas",
+    "origin": "existing"
+  },
+  {
+    "id": "6ffc5e9a102713f170a998b84d5c2aa6bb69478673b422cd9b7a28dc4a5aec03",
+    "path": "applications/examples/example_view_dispatcher/example_view_dispatcher.c",
+    "source": "\"Press the Button below\"",
+    "translation": "\"Stiskni tlacitko nize\"",
+    "context": "( app - > widget , 64 , 32 , AlignCenter , AlignCenter , FontSecondary , <TEXT> ) ; widget_add_button_element ( app - > widget",
+    "origin": "existing"
+  },
+  {
+    "id": "41c6e3621aa60d26a34c8510800947ef630f75c156a777f436af599d2a24140f",
+    "path": "applications/examples/example_view_dispatcher/example_view_dispatcher.c",
+    "source": "\"Switch View\"",
+    "translation": "\"Prepnout zobrazeni\"",
+    "context": "AlignCenter , FontSecondary , ) ; widget_add_button_element ( app - > widget , GuiButtonTypeCenter , <TEXT> , example_view_dispatcher_app_button_callback , app ) ; app -",
+    "origin": "existing"
+  },
+  {
+    "id": "ffe2c557a52bfec18a15c068f871920fdafbecbdaeaa66756733cfdfa76564e2",
+    "path": "applications/examples/example_view_dispatcher/example_view_dispatcher.c",
+    "source": "\"Do Nothing\"",
+    "translation": "\"Nedelat nic\"",
+    "context": "app - > submenu = submenu_alloc ( ) ; submenu_add_item ( app - > submenu , <TEXT> , SubmenuIndexNothing , NULL , NULL ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "4ce8f3bddf5b43a3ddc5f7ca3612a56dbcfa6657c87cbd569ac87bcc7de9b6a1",
+    "path": "applications/examples/example_view_dispatcher/example_view_dispatcher.c",
+    "source": "\"Switch View\"",
+    "translation": "\"Prepnout zobrazeni\"",
+    "context": ", SubmenuIndexNothing , NULL , NULL ) ; submenu_add_item ( app - > submenu , <TEXT> , SubmenuIndexSwitchView , example_view_dispatcher_app_submenu_callback , app ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "88235e2e4900b99a8ba83ba989f6f8a66a2f0600e2b4ea3bfa3b641ceacb35db",
+    "path": "applications/main/archive/helpers/archive_apps.c",
+    "source": "\"setting\"",
+    "translation": "\"nastaveni\"",
+    "context": "const known_apps [ ] = { [ ArchiveAppTypeU2f ] = , [ ArchiveAppTypeSetting ] = <TEXT> , } ; ArchiveAppTypeEnum archive_get_app_type ( const char",
+    "origin": "existing"
+  },
+  {
+    "id": "8c485ff334e77da2700dcec6889f1404bf1d7b837c5ab8d029f1e5f289ac565a",
+    "path": "applications/main/archive/helpers/archive_favorites.c",
+    "source": "\"Unpin This Setting?\"",
+    "translation": "\"Odepnout toto nastaveni?\"",
+    "context": "bool is_favorite = archive_is_favorite ( , setting_path_str ) ; dialog_message_set_header ( message , is_favorite ? <TEXT> : , 64 , 0 , AlignCenter",
+    "origin": "existing"
+  },
+  {
+    "id": "aec0c0e39760baffcdd3fc76d2a6e818a766fd5459d7aa40513e31b6ab0a7bed",
+    "path": "applications/main/archive/helpers/archive_favorites.c",
+    "source": "\"Pin This Setting?\"",
+    "translation": "\"Pripnout toto nastaveni?\"",
+    "context": "= archive_is_favorite ( , setting_path_str ) ; dialog_message_set_header ( message , is_favorite ? : <TEXT> , 64 , 0 , AlignCenter , AlignTop",
+    "origin": "existing"
+  },
+  {
+    "id": "a43b39f5a53b25bfebe32255f3a1a105442d6d0bbe4d301e7ba674b3f43dfecb",
+    "path": "applications/main/archive/helpers/archive_favorites.c",
+    "source": "\"It will no longer be\\naccessible from the\\nFavorites menu\"",
+    "translation": "\"Toto nastaveni uz\\nnebude dostupne v\\nnabidce Oblibene\"",
+    "context": ", 64 , 0 , AlignCenter , AlignTop ) ; dialog_message_set_text ( message , is_favorite ? <TEXT> : , 64 , 32 , AlignCenter",
+    "origin": "existing"
+  },
+  {
+    "id": "ef87412a11ffb6db3c65363966f2640d96334fbbe7c6ca396da7b7bf74bab0ec",
+    "path": "applications/main/archive/helpers/archive_favorites.c",
+    "source": "\"It will be accessible from the\\nFavorites menu\"",
+    "translation": "\"Nastaveni bude dostupne v nabidce\\nOblibene\"",
+    "context": ", 0 , AlignCenter , AlignTop ) ; dialog_message_set_text ( message , is_favorite ? : <TEXT> , 64 , 32 , AlignCenter , AlignCenter",
+    "origin": "existing"
+  }
+]

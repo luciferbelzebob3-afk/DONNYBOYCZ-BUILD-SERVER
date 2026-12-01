@@ -1,0 +1,1602 @@
+[
+  {
+    "id": "2d7edcf3fed0cf278f7d4605c08b02a28b08ead23b51187d6656ab1b4f6a9dd2",
+    "path": "applications/main/archive/helpers/archive_favorites.c",
+    "source": "\"Unpin\"",
+    "translation": "\"Odepnout\"",
+    "context": ", 64 , 32 , AlignCenter , AlignCenter ) ; dialog_message_set_buttons ( message , is_favorite ? <TEXT> : , NULL , is_favorite ?",
+    "origin": "existing"
+  },
+  {
+    "id": "f82cf3969121f7f7b83ff64cff0a416c9407f035cb54ed1184a9fb48524921e4",
+    "path": "applications/main/archive/helpers/archive_favorites.c",
+    "source": "\"Go back\"",
+    "translation": "\"Zpet\"",
+    "context": ", 32 , AlignCenter , AlignCenter ) ; dialog_message_set_buttons ( message , is_favorite ? : <TEXT> , NULL , is_favorite ? :",
+    "origin": "existing"
+  },
+  {
+    "id": "6115cb4ffcadd70bb4954f4f257550200a42407822cd502489bab3a3baf50c1a",
+    "path": "applications/main/archive/helpers/archive_favorites.c",
+    "source": "\"Keep pinned\"",
+    "translation": "\"Ponechat\"",
+    "context": ") ; dialog_message_set_buttons ( message , is_favorite ? : , NULL , is_favorite ? <TEXT> : ) ; DialogsApp * dialogs =",
+    "origin": "existing"
+  },
+  {
+    "id": "c1c437642793fcb2a0efa038cddbef5ae5f4c59735963dc50a136e2894824d36",
+    "path": "applications/main/archive/helpers/archive_favorites.c",
+    "source": "\"Pin\"",
+    "translation": "\"Pripnout\"",
+    "context": "dialog_message_set_buttons ( message , is_favorite ? : , NULL , is_favorite ? : <TEXT> ) ; DialogsApp * dialogs = furi_record_open (",
+    "origin": "existing"
+  },
+  {
+    "id": "f5f5d2a783bf071fd2e9456b9e2a02d428a85a8be46d8ed743ffd608981da582",
+    "path": "applications/main/archive/helpers/archive_files.c",
+    "source": "\"Copy\"",
+    "translation": "\"Kopirovat\"",
+    "context": "copy ) { furi_assert ( context ) ; FURI_LOG_I ( TAG , , copy ? <TEXT> : , src_path , dst_path ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "5bb3e268580b254a6b4ad6e9afe6ce3923db32418f58fd291e5a327a0706fee9",
+    "path": "applications/main/archive/helpers/archive_files.c",
+    "source": "\"Rename/Move\"",
+    "translation": "\"Prejmenovat/presunout\"",
+    "context": "{ furi_assert ( context ) ; FURI_LOG_I ( TAG , , copy ? : <TEXT> , src_path , dst_path ) ; Storage *",
+    "origin": "existing"
+  },
+  {
+    "id": "d030b35ee949ab527ade38f4e80fec48272ce75a53441ae0b243181753048f78",
+    "path": "applications/main/archive/helpers/archive_files.c",
+    "source": "\"%s from %s to %s is DONE\"",
+    "translation": "\"%s z %s do %s: HOTOVO\"",
+    "context": "dst_path ) ; } if ( error = = FSE_OK ) { FURI_LOG_I ( TAG , <TEXT> , copy ? : , src_path",
+    "origin": "existing"
+  },
+  {
+    "id": "bb0aa816f436c1cecc131f2fac0c42e88ef60470890c079a9afb9bc4922f9e19",
+    "path": "applications/main/archive/helpers/archive_files.c",
+    "source": "\"Copy\"",
+    "translation": "\"Kopirovani\"",
+    "context": "if ( error = = FSE_OK ) { FURI_LOG_I ( TAG , , copy ? <TEXT> : , src_path , dst_path ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "7ac4e7ca3625e0304b617f90ed1c6cad8c6dc987d1377cdae06fa2cea8b05b7f",
+    "path": "applications/main/archive/helpers/archive_files.c",
+    "source": "\"Rename/Move\"",
+    "translation": "\"Prejmenovani/presun\"",
+    "context": "error = = FSE_OK ) { FURI_LOG_I ( TAG , , copy ? : <TEXT> , src_path , dst_path ) ; } else",
+    "origin": "existing"
+  },
+  {
+    "id": "87cc3b9876ef0972677fba6ff39e67229033c112ef2d0afdd24ab6924d6cefa9",
+    "path": "applications/main/archive/helpers/archive_files.c",
+    "source": "\"%s failed: %s, Code: %d\"",
+    "translation": "\"%s selhalo: %s, kod: %d\"",
+    "context": ": , src_path , dst_path ) ; } else { FURI_LOG_E ( TAG , <TEXT> , copy ? : , filesystem_api_error_get_desc",
+    "origin": "existing"
+  },
+  {
+    "id": "8c659086ae121dc10c8d0bd2c5ecaa1f19fcb217eaf70841a13e68e02f635c3d",
+    "path": "applications/main/archive/helpers/archive_files.c",
+    "source": "\"Copy\"",
+    "translation": "\"Kopirovani\"",
+    "context": "src_path , dst_path ) ; } else { FURI_LOG_E ( TAG , , copy ? <TEXT> : , filesystem_api_error_get_desc ( error ) ,",
+    "origin": "existing"
+  },
+  {
+    "id": "4909666827e169b6fde0cf0ab21b25e04ee452c097e054b867e51de5c4f4bb34",
+    "path": "applications/main/archive/helpers/archive_files.c",
+    "source": "\"Rename/Move\"",
+    "translation": "\"Prejmenovani/presun\"",
+    "context": "dst_path ) ; } else { FURI_LOG_E ( TAG , , copy ? : <TEXT> , filesystem_api_error_get_desc ( error ) , error )",
+    "origin": "existing"
+  },
+  {
+    "id": "6c496e08bc6893a46363eb82962ec1189625c333252423ef25cd010a4ff7b29b",
+    "path": "applications/main/archive/scenes/archive_scene_browser.c",
+    "source": "\"Sub-GHz Remote\"",
+    "translation": "\"Dalkove ovladace Sub-GHz\"",
+    "context": "case ArchiveFileTypeNFC : return ; case ArchiveFileTypeSubGhz : return ; case ArchiveFileTypeSubGhzRemote : return <TEXT> ; case ArchiveFileTypeLFRFID : return ; case",
+    "origin": "existing"
+  },
+  {
+    "id": "59cc5ca464eed4413dd914ee85e8513c3b9fc015ed0630c46eac5dcdc920568a",
+    "path": "applications/main/archive/scenes/archive_scene_browser.c",
+    "source": "\"125 kHz RFID\"",
+    "translation": "\"RFID 125 kHz\"",
+    "context": "case ArchiveFileTypeSubGhz : return ; case ArchiveFileTypeSubGhzRemote : return ; case ArchiveFileTypeLFRFID : return <TEXT> ; case ArchiveFileTypeInfrared : return ; case",
+    "origin": "existing"
+  },
+  {
+    "id": "cac5d018b53b90d74a6acc9cf7f589633995b7c7c083608d737e9d2a69d9fc90",
+    "path": "applications/main/archive/scenes/archive_scene_browser.c",
+    "source": "\"Infrared\"",
+    "translation": "\"Infracervene\"",
+    "context": "case ArchiveFileTypeSubGhzRemote : return ; case ArchiveFileTypeLFRFID : return ; case ArchiveFileTypeInfrared : return <TEXT> ; case ArchiveFileTypeBadUsb : return ; case",
+    "origin": "existing"
+  },
+  {
+    "id": "5fa25cc8e6f1fc3c0b0f92244cd6b11dd0ec0eeb246da0a91744510a6e4b6492",
+    "path": "applications/main/archive/scenes/archive_scene_browser.c",
+    "source": "\"UpdaterApp\"",
+    "translation": "\"Aktualizator\"",
+    "context": "case ArchiveFileTypeBadUsb : return ; case ArchiveFileTypeU2f : return ; case ArchiveFileTypeUpdateManifest : return <TEXT> ; case ArchiveFileTypeJS : return EXT_PATH (",
+    "origin": "existing"
+  },
+  {
+    "id": "b50301b706d38c4f98e1e84bbc5b24fba4569c3e63f3483e534a7dcb9de5a66d",
+    "path": "applications/main/archive/scenes/archive_scene_browser.c",
+    "source": "\"Archive\"",
+    "translation": "\"Archiv\"",
+    "context": "return ; case ArchiveFileTypeJS : return EXT_PATH ( ) ; case ArchiveFileTypeFolder : return <TEXT> ; default : return NULL ; } }",
+    "origin": "existing"
+  },
+  {
+    "id": "b806ecceb1a84b9162f8dc2740260a5d3848c0476d4fd634cdf660753257ed0c",
+    "path": "applications/main/archive/scenes/archive_scene_browser.c",
+    "source": "\"Cannot %s:\\n%s\"",
+    "translation": "\"Nelze %s:\\n%s\"",
+    "context": ") { FuriString * dialog_msg ; dialog_msg = furi_string_alloc ( ) ; furi_string_cat_printf ( dialog_msg , <TEXT> , copy ? : , storage_error_get_desc",
+    "origin": "existing"
+  },
+  {
+    "id": "b11254e3adcec9efbb9d5d58a8ed212fab4ca23c82ba6825dcd8fb322acef546",
+    "path": "applications/main/archive/scenes/archive_scene_browser.c",
+    "source": "\"copy\"",
+    "translation": "\"kopirovat\"",
+    "context": "dialog_msg ; dialog_msg = furi_string_alloc ( ) ; furi_string_cat_printf ( dialog_msg , , copy ? <TEXT> : , storage_error_get_desc ( error ) )",
+    "origin": "existing"
+  },
+  {
+    "id": "34136c508a58264370bb7cf21d2e2fc7f5da143a4fe8268917d65da9e4529735",
+    "path": "applications/main/archive/scenes/archive_scene_browser.c",
+    "source": "\"move\"",
+    "translation": "\"presunout\"",
+    "context": "dialog_msg = furi_string_alloc ( ) ; furi_string_cat_printf ( dialog_msg , , copy ? : <TEXT> , storage_error_get_desc ( error ) ) ; dialog_message_show_storage_error",
+    "origin": "existing"
+  },
+  {
+    "id": "634ebc1695e12dde036019d9c2abec45f678290a95662586c2231ac9b6cf05c0",
+    "path": "applications/main/archive/scenes/archive_scene_delete.c",
+    "source": "\"Cancel\"",
+    "translation": "\"Zrusit\"",
+    "context": "= ( ArchiveApp * ) context ; widget_add_button_element ( app - > widget , GuiButtonTypeLeft , <TEXT> , archive_scene_delete_widget_callback , app ) ; widget_add_button_element (",
+    "origin": "existing"
+  },
+  {
+    "id": "f0291f1b67882348d7c7b5fa8edba26b73f11e960024ca8690b1c187d6f90aea",
+    "path": "applications/main/archive/scenes/archive_scene_delete.c",
+    "source": "\"Delete\"",
+    "translation": "\"Smazat\"",
+    "context": ", archive_scene_delete_widget_callback , app ) ; widget_add_button_element ( app - > widget , GuiButtonTypeRight , <TEXT> , archive_scene_delete_widget_callback , app ) ; FuriString *",
+    "origin": "existing"
+  },
+  {
+    "id": "2d563085be38467038f2add65591ee4752227ed6e0cd31b14b6b473f9d75a516",
+    "path": "applications/main/archive/scenes/archive_scene_info.c",
+    "source": "\"Back\"",
+    "translation": "\"Zpet\"",
+    "context": "; ArchiveApp * instance = context ; widget_add_button_element ( instance - > widget , GuiButtonTypeLeft , <TEXT> , archive_scene_info_widget_callback , instance ) ; FuriString *",
+    "origin": "existing"
+  },
+  {
+    "id": "6fb96ed0b072a7e26f70c30d1352d4795e548ed4667c188970948b9d66ad164b",
+    "path": "applications/main/archive/scenes/archive_scene_new_dir.c",
+    "source": "\"New directory:\"",
+    "translation": "\"Nova slozka:\"",
+    "context": "text_input ; archive - > text_store [ 0 ] = '\\0' ; text_input_set_header_text ( text_input , <TEXT> ) ; text_input_set_result_callback ( text_input , archive_scene_new_dir_text_input_callback ,",
+    "origin": "existing"
+  },
+  {
+    "id": "84e707e58b3072a604a413747e41d5df2953010c761fc401e9b3fa6d51835285",
+    "path": "applications/main/archive/scenes/archive_scene_new_dir.c",
+    "source": "\"Cannot mkdir:\\n%s\"",
+    "translation": "\"Nelze vytvorit slozku:\\n%s\"",
+    "context": ") { FuriString * dialog_msg ; dialog_msg = furi_string_alloc ( ) ; furi_string_cat_printf ( dialog_msg , <TEXT> , storage_error_get_desc ( error ) ) ; dialog_message_show_storage_error",
+    "origin": "existing"
+  },
+  {
+    "id": "2b7aece29efc1640a3856d3f0640d7731d14a278e6952028e22ee0a745985156",
+    "path": "applications/main/archive/scenes/archive_scene_rename.c",
+    "source": "\"Archive\"",
+    "translation": "\"Archiv\"",
+    "context": "# include # include < dialogs / dialogs . h > # define TAG <TEXT> # define SCENE_RENAME_CUSTOM_EVENT ( 0 UL ) #",
+    "origin": "existing"
+  },
+  {
+    "id": "3968ed210b52221a466ec5a0db49029111b175d4ef490a39b637683f8482052f",
+    "path": "applications/main/archive/scenes/archive_scene_rename.c",
+    "source": "\"Rename directory:\"",
+    "translation": "\"Prejmenovat slozku:\"",
+    "context": "- > text_store , furi_string_get_cstr ( path_name ) , MAX_NAME_LEN ) ; text_input_set_header_text ( text_input , <TEXT> ) ; } else { path_extract_filename ( current",
+    "origin": "existing"
+  },
+  {
+    "id": "527e29ca773696f5a87ed5f84e77c460c2dc9a77bdd58e8c2f1a11abd827a8ce",
+    "path": "applications/main/archive/scenes/archive_scene_rename.c",
+    "source": "\"Rename file:\"",
+    "translation": "\"Prejmenovat soubor:\"",
+    "context": "- > path , archive - > file_extension , MAX_EXT_LEN ) ; text_input_set_header_text ( text_input , <TEXT> ) ; } path_extract_dirname ( furi_string_get_cstr ( current",
+    "origin": "existing"
+  },
+  {
+    "id": "1684973b5a1294c3c6591c6bd3a9359eadd86692e2de580fcd1307986044aac2",
+    "path": "applications/main/archive/scenes/archive_scene_rename.c",
+    "source": "\"Cannot rename\\nCode: %d\"",
+    "translation": "\"Nelze prejmenovat\\nKod: %d\"",
+    "context": "else { FuriString * dialog_msg ; dialog_msg = furi_string_alloc ( ) ; furi_string_cat_printf ( dialog_msg , <TEXT> , error ) ; dialog_message_show_storage_error ( archive -",
+    "origin": "existing"
+  },
+  {
+    "id": "d87e3db8d5fb6b84a8705147413ae61e1e70784ae873927d1834ed5f66d01f9a",
+    "path": "applications/main/archive/views/archive_browser_view.c",
+    "source": "\"Favorites\"",
+    "translation": "\"Oblibene\"",
+    "context": "( 2 ) static const char * ArchiveTabNames [ ] = { [ ArchiveTabFavorites ] = <TEXT> , [ ArchiveTabIButton ] = , [",
+    "origin": "existing"
+  },
+  {
+    "id": "2209f671c9e3a0b48f46e45cb666b221e14ec94242567fb25b509158993994e0",
+    "path": "applications/main/archive/views/archive_browser_view.c",
+    "source": "\"Infrared\"",
+    "translation": "\"Infracervene\"",
+    "context": "[ ArchiveTabSubGhzRemote ] = , [ ArchiveTabLFRFID ] = , [ ArchiveTabInfrared ] = <TEXT> , [ ArchiveTabBadUsb ] = , [",
+    "origin": "existing"
+  },
+  {
+    "id": "c469339322d8cc6021599e89ecaeb83e2b500206ce96f83a18ecbdf2df11b9e8",
+    "path": "applications/main/archive/views/archive_browser_view.c",
+    "source": "\"Apps\"",
+    "translation": "\"Aplikace\"",
+    "context": "[ ArchiveTabBadUsb ] = , [ ArchiveTabU2f ] = , [ ArchiveTabApplications ] = <TEXT> , [ ArchiveTabInternal ] = , [",
+    "origin": "existing"
+  },
+  {
+    "id": "8de47df3bdfc915c2882469dc0b51ce62abf27a46c650d1dc6c2aa4c5830bb98",
+    "path": "applications/main/archive/views/archive_browser_view.c",
+    "source": "\"Internal\"",
+    "translation": "\"Interni\"",
+    "context": "[ ArchiveTabU2f ] = , [ ArchiveTabApplications ] = , [ ArchiveTabInternal ] = <TEXT> , [ ArchiveTabBrowser ] = , }",
+    "origin": "existing"
+  },
+  {
+    "id": "fa6fb57db5a0df6cfcac94d5a2f48a36c039df09762583ccf986dc8a49e07882",
+    "path": "applications/main/archive/views/archive_browser_view.c",
+    "source": "\"Browser\"",
+    "translation": "\"Prohlizec\"",
+    "context": "[ ArchiveTabApplications ] = , [ ArchiveTabInternal ] = , [ ArchiveTabBrowser ] = <TEXT> , } ; static const Icon * ArchiveItemIcons",
+    "origin": "existing"
+  },
+  {
+    "id": "0065f751c3ce37b20d6d8e065fb5f2b47ef2afaeb8b38ddeca3cf1f15c9528b5",
+    "path": "applications/main/archive/views/archive_browser_view.c",
+    "source": "\"Cut\"",
+    "translation": "\"Vyjmout\"",
+    "context": "clipboard_mode = = CLIPBOARD_MODE_OFF ) { archive_menu_add_item ( menu_array_push_raw ( model - > context_menu ) , <TEXT> , ArchiveBrowserEventFileMenuCut ) ; archive_menu_add_item ( menu_array_push_raw (",
+    "origin": "existing"
+  },
+  {
+    "id": "49a31b7b6b34527874d3ea12df9895b18bf0267206cee4ab45e7b05e785bb285",
+    "path": "applications/main/archive/views/archive_browser_view.c",
+    "source": "\"Copy\"",
+    "translation": "\"Kopirovat\"",
+    "context": ", , ArchiveBrowserEventFileMenuCut ) ; archive_menu_add_item ( menu_array_push_raw ( model - > context_menu ) , <TEXT> , ArchiveBrowserEventFileMenuCopy ) ; } else if (",
+    "origin": "existing"
+  },
+  {
+    "id": "5776573150d0478384b311948024f6901e862ccc00219a39abdf3de45f25709e",
+    "path": "applications/main/archive/views/archive_browser_view.c",
+    "source": "\"Paste\"",
+    "translation": "\"Vlozit\"",
+    "context": "clipboard_mode = = CLIPBOARD_MODE_CUT ) { archive_menu_add_item ( menu_array_push_raw ( model - > context_menu ) , <TEXT> , ArchiveBrowserEventFileMenuPaste_Cut ) ; } else if (",
+    "origin": "existing"
+  },
+  {
+    "id": "0f24d180fa50ce7895565ac1005b02617bc26b17564cb279dced64a86c52c9d0",
+    "path": "applications/main/archive/views/archive_browser_view.c",
+    "source": "\"Paste\"",
+    "translation": "\"Vlozit\"",
+    "context": "clipboard_mode = = CLIPBOARD_MODE_COPY ) { archive_menu_add_item ( menu_array_push_raw ( model - > context_menu ) , <TEXT> , ArchiveBrowserEventFileMenuPaste_Copy ) ; } archive_menu_add_item ( menu_array_push_raw",
+    "origin": "existing"
+  },
+  {
+    "id": "d016e8f67efe26675405dd7f5241ba98276ab127d438207ba66e21a4a63276ec",
+    "path": "applications/main/archive/views/archive_browser_view.c",
+    "source": "\"NewDir\"",
+    "translation": "\"Nova slozka\"",
+    "context": ", ArchiveBrowserEventFileMenuPaste_Copy ) ; } archive_menu_add_item ( menu_array_push_raw ( model - > context_menu ) , <TEXT> , ArchiveBrowserEventFileMenuNewDir ) ; archive_menu_add_item ( menu_array_push_raw (",
+    "origin": "existing"
+  },
+  {
+    "id": "ddab731f3fd932e3f29153eaed09c09aaf2085e0670cdd98f0b446a070fd840c",
+    "path": "applications/main/archive/views/archive_browser_view.c",
+    "source": "\"Rename\"",
+    "translation": "\"Prejmenovat\"",
+    "context": ", , ArchiveBrowserEventFileMenuNewDir ) ; archive_menu_add_item ( menu_array_push_raw ( model - > context_menu ) , <TEXT> , ArchiveBrowserEventFileMenuRename ) ; archive_menu_add_item ( menu_array_push_raw (",
+    "origin": "existing"
+  },
+  {
+    "id": "cd891f36a11489b6e8f7153a8ce7d1c7b4cc8c7fea2af9a928c8097892674df5",
+    "path": "applications/main/archive/views/archive_browser_view.c",
+    "source": "\"Delete\"",
+    "translation": "\"Smazat\"",
+    "context": ", , ArchiveBrowserEventFileMenuRename ) ; archive_menu_add_item ( menu_array_push_raw ( model - > context_menu ) , <TEXT> , ArchiveBrowserEventFileMenuDelete ) ; } else { if",
+    "origin": "existing"
+  },
+  {
+    "id": "fdde2c4ebf06f6e427e943132f59ccaf6a09cdf078b587d62c3269bd18903dab",
+    "path": "applications/main/archive/views/archive_browser_view.c",
+    "source": "\"NewDir\"",
+    "translation": "\"Nova slozka\"",
+    "context": ", ArchiveBrowserEventFileMenuPaste_Copy ) ; } archive_menu_add_item ( menu_array_push_raw ( model - > context_menu ) , <TEXT> , ArchiveBrowserEventFileMenuNewDir ) ; } } static void",
+    "origin": "existing"
+  },
+  {
+    "id": "3fa9bba03255b876290963efbc2da7661d4c5aff5abfbc3b9d6b8254cd142098",
+    "path": "applications/main/archive/views/archive_browser_view.c",
+    "source": "\"Pin\"",
+    "translation": "\"Pripnout\"",
+    "context": "( model - > context_menu ) = = 0 ) { const char * item_pin = <TEXT> ; ArchiveFile_t * selected = files_array_get ( model",
+    "origin": "existing"
+  },
+  {
+    "id": "b1b02260d38bd68b5ea85d46292af414a30f714a88ef98df15ff13ff58237e2c",
+    "path": "applications/main/archive/views/archive_browser_view.c",
+    "source": "\"Unpin\"",
+    "translation": "\"Odepnout\"",
+    "context": ") | | ( model - > tab_idx = = ArchiveTabFavorites ) ) { item_pin = <TEXT> ; } if ( selected - > type",
+    "origin": "existing"
+  },
+  {
+    "id": "6f468e8eb39af9c4039357604fc9a8f3432d0420e26c5935201501563cf19005",
+    "path": "applications/main/archive/views/archive_browser_view.c",
+    "source": "\"Move\"",
+    "translation": "\"Presunout\"",
+    "context": "tab_idx = = ArchiveTabFavorites ) { archive_menu_add_item ( menu_array_push_raw ( model - > context_menu ) , <TEXT> , ArchiveBrowserEventEnterFavMove ) ; } } } else",
+    "origin": "existing"
+  },
+  {
+    "id": "5eaf151127c81a697eeef041f2eb3eb0f0b0ee2fcd4fa7828ada95e3236d3b97",
+    "path": "applications/main/archive/views/archive_browser_view.c",
+    "source": "\"Info\"",
+    "translation": "\"Informace\"",
+    "context": "model ) ; } else { archive_menu_add_item ( menu_array_push_raw ( model - > context_menu ) , <TEXT> , ArchiveBrowserEventFileMenuInfo ) ; if ( selected -",
+    "origin": "existing"
+  },
+  {
+    "id": "43ea4bf5db8e1e903288234b93314b28069f7795fd6e78ffe78b78da973bd6a4",
+    "path": "applications/main/archive/views/archive_browser_view.c",
+    "source": "\"Show\"",
+    "translation": "\"Zobrazit\"",
+    "context": "selected - > is_text_file ) { archive_menu_add_item ( menu_array_push_raw ( model - > context_menu ) , <TEXT> , ArchiveBrowserEventFileMenuShow ) ; } } } else",
+    "origin": "existing"
+  },
+  {
+    "id": "f2d3af0df7ce6e10da970a59f3ac617b8ba70953066c5beb98678ee5fcb22167",
+    "path": "applications/main/archive/views/archive_browser_view.c",
+    "source": "\"Run\"",
+    "translation": "\"Spustit\"",
+    "context": "- > menu_can_switch = false ; archive_menu_add_item ( menu_array_push_raw ( model - > context_menu ) , <TEXT> , ArchiveBrowserEventFileMenuRun ) ; archive_menu_add_item ( menu_array_push_raw (",
+    "origin": "existing"
+  },
+  {
+    "id": "6c3e6e83cc20bdd872a02e6bd6f4cc7bfc7973e8bdbcb5d87ca6f922c44f4f6d",
+    "path": "applications/main/archive/views/archive_browser_view.c",
+    "source": "\"Show\"",
+    "translation": "\"Zobrazit\"",
+    "context": "type < = ArchiveFileTypeBadUsb ) { archive_menu_add_item ( menu_array_push_raw ( model - > context_menu ) , <TEXT> , ArchiveBrowserEventFileMenuShow ) ; } archive_menu_add_item ( menu_array_push_raw",
+    "origin": "existing"
+  },
+  {
+    "id": "eff33d1a18dd047e1355b17e0f026c5de1c720790b036eb044dffb5ef2b2b7fd",
+    "path": "applications/main/archive/views/archive_browser_view.c",
+    "source": "\"Move\"",
+    "translation": "\"Presunout\"",
+    "context": ", ArchiveBrowserEventFileMenuShow ) ; } archive_menu_add_item ( menu_array_push_raw ( model - > context_menu ) , <TEXT> , ArchiveBrowserEventEnterFavMove ) ; } else if (",
+    "origin": "existing"
+  },
+  {
+    "id": "fa0657a83f872b82fff65599b24e019369e15f0ea3e3477c4a05de2425e29495",
+    "path": "applications/main/archive/views/archive_browser_view.c",
+    "source": "\"Run\"",
+    "translation": "\"Spustit\"",
+    "context": "- > menu_file_manage = false ; archive_menu_add_item ( menu_array_push_raw ( model - > context_menu ) , <TEXT> , ArchiveBrowserEventFileMenuRun ) ; archive_menu_add_item ( menu_array_push_raw (",
+    "origin": "existing"
+  },
+  {
+    "id": "7fc90bedba1551f9ce11e4d50b140998be03387921c100c88626d5b94f6fd818",
+    "path": "applications/main/archive/views/archive_browser_view.c",
+    "source": "\"Info\"",
+    "translation": "\"Informace\"",
+    "context": ", , ArchiveBrowserEventFileMenuRun ) ; archive_menu_add_item ( menu_array_push_raw ( model - > context_menu ) , <TEXT> , ArchiveBrowserEventFileMenuInfo ) ; if ( selected -",
+    "origin": "existing"
+  },
+  {
+    "id": "9a9dcd7a5226cf7ce2ddb8fa17a4d4f3e752e3db5033974af317500c04724859",
+    "path": "applications/main/archive/views/archive_browser_view.c",
+    "source": "\"Delete\"",
+    "translation": "\"Smazat\"",
+    "context": ", item_pin , ArchiveBrowserEventFileMenuPin ) ; archive_menu_add_item ( menu_array_push_raw ( model - > context_menu ) , <TEXT> , ArchiveBrowserEventFileMenuDelete ) ; } else { model",
+    "origin": "existing"
+  },
+  {
+    "id": "d294edff6dd71551f91d7968391cb7ffb95d3af1628b4d92f704c483d52e05c7",
+    "path": "applications/main/archive/views/archive_browser_view.c",
+    "source": "\"Run\"",
+    "translation": "\"Spustit\"",
+    "context": "model ) ; } else { archive_menu_add_item ( menu_array_push_raw ( model - > context_menu ) , <TEXT> , ArchiveBrowserEventFileMenuRun ) ; archive_menu_add_item ( menu_array_push_raw (",
+    "origin": "existing"
+  },
+  {
+    "id": "0426788486a62878e4068659c1f7b1dff2a20ecaf645cd113fc4338f0c5d1dd6",
+    "path": "applications/main/archive/views/archive_browser_view.c",
+    "source": "\"Info\"",
+    "translation": "\"Informace\"",
+    "context": ", item_pin , ArchiveBrowserEventFileMenuPin ) ; archive_menu_add_item ( menu_array_push_raw ( model - > context_menu ) , <TEXT> , ArchiveBrowserEventFileMenuInfo ) ; if ( selected -",
+    "origin": "existing"
+  },
+  {
+    "id": "a8df40627bc283853ed3aaa9edb8d6692f20561fb764f6da985f2ed906512ab6",
+    "path": "applications/main/archive/views/archive_browser_view.c",
+    "source": "\"Show\"",
+    "translation": "\"Zobrazit\"",
+    "context": "type < = ArchiveFileTypeBadUsb ) { archive_menu_add_item ( menu_array_push_raw ( model - > context_menu ) , <TEXT> , ArchiveBrowserEventFileMenuShow ) ; } } } }",
+    "origin": "existing"
+  },
+  {
+    "id": "0cb7c5a72e137bf08bb62da64330192da44fd86cff1d8abd5d3d0a5948705484",
+    "path": "applications/main/archive/views/archive_browser_view.c",
+    "source": "\"Manage\"",
+    "translation": "\"Spravovat\"",
+    "context": "> menu_file_manage ) { canvas_draw_str ( canvas , 82 , menu_y + line_height - 1 , <TEXT> ) ; } else { canvas_draw_str ( canvas",
+    "origin": "existing"
+  },
+  {
+    "id": "4d4d0ff6973fdafeae7eedcd75b4f13257e4d477f161567c009b8c382f9f0371",
+    "path": "applications/main/archive/views/archive_browser_view.c",
+    "source": "\"Actions\"",
+    "translation": "\"Akce\"",
+    "context": "; } else { canvas_draw_str ( canvas , 82 , menu_y + line_height - 1 , <TEXT> ) ; } if ( model - >",
+    "origin": "existing"
+  },
+  {
+    "id": "2d7c338fb616ee9f240d256d2c1c9c2ee3c94f9d91c4b74030b6cfe8b3ae10d9",
+    "path": "applications/main/archive/views/archive_browser_view.c",
+    "source": "\"Copy\"",
+    "translation": "\"Kopirovat\"",
+    "context": "9 , AlignCenter , AlignBottom , ( model - > clipboard_mode = = CLIPBOARD_MODE_COPY ) ? <TEXT> : ) ; canvas_set_color ( canvas ,",
+    "origin": "existing"
+  },
+  {
+    "id": "99639782fb67e5894e756f7dfc6350c978f94c406f5539179e58477284e66824",
+    "path": "applications/main/archive/views/archive_browser_view.c",
+    "source": "\"Cut\"",
+    "translation": "\"Vyjmout\"",
+    "context": "AlignCenter , AlignBottom , ( model - > clipboard_mode = = CLIPBOARD_MODE_COPY ) ? : <TEXT> ) ; canvas_set_color ( canvas , ColorWhite )",
+    "origin": "existing"
+  },
+  {
+    "id": "7dcf056d950c6bf626187799d93cccb59f7c5801e9c7c91d03ae249fb2080370",
+    "path": "applications/main/archive/views/archive_browser_view.c",
+    "source": "\"Empty\"",
+    "translation": "\"Prazdne\"",
+    "context": "else { canvas_draw_str_aligned ( canvas , GUI_DISPLAY_WIDTH / 2 , 40 , AlignCenter , AlignCenter , <TEXT> ) ; if ( model - > menu",
+    "origin": "existing"
+  },
+  {
+    "id": "80a1616ce8f7b044704166dceaabdb0154f9698cb0e37a03ba0015afec498669",
+    "path": "applications/main/bad_usb/helpers/ducky_script.c",
+    "source": "\"No keycode defined for %s\"",
+    "translation": "\"Neni definovan kod klavesy pro %s\"",
+    "context": ") ; if ( key = = 0 & & next_char ) ducky_error ( bad_usb , <TEXT> , line_cstr ) ; bad_usb - > hid",
+    "origin": "existing"
+  },
+  {
+    "id": "12cde214ed40341c93a2a3f492b62966f77e00a78c7e5510044e67c02aafb96e",
+    "path": "applications/main/bad_usb/helpers/ducky_script.c",
+    "source": "\"Unknown command at line %zu\"",
+    "translation": "\"Neznamy prikaz na radku %zu\"",
+    "context": ". error_line = bad_usb - > st . line_cur - 1 ; FURI_LOG_E ( WORKER_TAG , <TEXT> , bad_usb - > st . line_cur -",
+    "origin": "existing"
+  },
+  {
+    "id": "8d97868be246b5de8cec2c9c70bcdd21156fe9fb543acb43b9c3e8814adfc45b",
+    "path": "applications/main/bad_usb/helpers/ducky_script.c",
+    "source": "\"Unknown command at line %zu\"",
+    "translation": "\"Neznamy prikaz na radku %zu\"",
+    "context": "> st . error_line = bad_usb - > st . line_cur ; FURI_LOG_E ( WORKER_TAG , <TEXT> , bad_usb - > st . line_cur )",
+    "origin": "existing"
+  },
+  {
+    "id": "d848f062149ab39ba4da4960e6faa70f91aafbaffd575675c321e61bdd424476",
+    "path": "applications/main/bad_usb/helpers/ducky_script.c",
+    "source": "\"File open error\"",
+    "translation": "\"Chyba pri otevreni souboru\"",
+    "context": "} } else { worker_state = BadUsbStateScriptError ; } } else { FURI_LOG_E ( WORKER_TAG , <TEXT> ) ; worker_state = BadUsbStateFileError ; } bad_usb",
+    "origin": "existing"
+  },
+  {
+    "id": "e4185884ebdad30275b64a70a9c81e0479f52d4d37895b574488a6482c9a5d7a",
+    "path": "applications/main/bad_usb/helpers/ducky_script_commands.c",
+    "source": "\"Invalid number %s\"",
+    "translation": "\"Neplatne cislo %s\"",
+    "context": "0 ) ) { return ( int32_t ) delay_val ; } return ducky_error ( bad_usb , <TEXT> , line ) ; } static int32_t ducky_fnc_defdelay",
+    "origin": "existing"
+  },
+  {
+    "id": "392da5cace5eba8f74f2b8df4bdb45b12a0d494200d6355883957eafe15553a0",
+    "path": "applications/main/bad_usb/helpers/ducky_script_commands.c",
+    "source": "\"Invalid number %s\"",
+    "translation": "\"Neplatne cislo %s\"",
+    "context": "- > defdelay ) ; if ( ! state ) { return ducky_error ( bad_usb , <TEXT> , line ) ; } return 0 ;",
+    "origin": "existing"
+  },
+  {
+    "id": "3776a239bcf2c1171a94ce77288fb583920c4576959a635f0a589f90a84163c4",
+    "path": "applications/main/bad_usb/helpers/ducky_script_commands.c",
+    "source": "\"Invalid number %s\"",
+    "translation": "\"Neplatne cislo %s\"",
+    "context": "- > stringdelay ) ; if ( ! state ) { return ducky_error ( bad_usb , <TEXT> , line ) ; } return 0 ;",
+    "origin": "existing"
+  },
+  {
+    "id": "d9268acf30e6712dd8266cf5f89cc8175c3b19f5dd0dedd3b43d05f3f5235b64",
+    "path": "applications/main/bad_usb/helpers/ducky_script_commands.c",
+    "source": "\"Invalid number %s\"",
+    "translation": "\"Neplatne cislo %s\"",
+    "context": "- > defstringdelay ) ; if ( ! state ) { return ducky_error ( bad_usb , <TEXT> , line ) ; } return 0 ;",
+    "origin": "existing"
+  },
+  {
+    "id": "4826315dc776715520f4c527bf879796149a28c5c29a77f1004f2d5821194409",
+    "path": "applications/main/bad_usb/helpers/ducky_script_commands.c",
+    "source": "\"Invalid string %s\"",
+    "translation": "\"Neplatny retezec %s\"",
+    "context": "> string_print ) ) ; if ( ! state ) { return ducky_error ( bad_usb , <TEXT> , line ) ; } } else {",
+    "origin": "existing"
+  },
+  {
+    "id": "744e567ec7ea30340efd7b979fa800170c87a18da5c332f149aee5f7e2a8a315",
+    "path": "applications/main/bad_usb/helpers/ducky_script_commands.c",
+    "source": "\"Invalid number %s\"",
+    "translation": "\"Neplatne cislo %s\"",
+    "context": "( bad_usb - > repeat_cnt = = 0 ) ) { return ducky_error ( bad_usb , <TEXT> , line ) ; } return 0 ;",
+    "origin": "existing"
+  },
+  {
+    "id": "ecda025673b914d7197ea1950300cd3cee4723d7842e4207642151630bc16406",
+    "path": "applications/main/bad_usb/helpers/ducky_script_commands.c",
+    "source": "\"Invalid altchar %s\"",
+    "translation": "\"Neplatny znak Alt %s\"",
+    "context": "bad_usb , line ) ; if ( ! state ) { return ducky_error ( bad_usb , <TEXT> , line ) ; } return 0 ;",
+    "origin": "existing"
+  },
+  {
+    "id": "83074098793e1fada4469232ede3dfa2c8e25c4cbfdbcb4bd353f559951e09c1",
+    "path": "applications/main/bad_usb/helpers/ducky_script_commands.c",
+    "source": "\"Invalid altstring %s\"",
+    "translation": "\"Neplatny retezec Alt %s\"",
+    "context": "bad_usb , line ) ; if ( ! state ) { return ducky_error ( bad_usb , <TEXT> , line ) ; } return 0 ;",
+    "origin": "existing"
+  },
+  {
+    "id": "d18ff9ff66b1fb22523ee63330d8cec46428d5ee2bbf6daabb5c09fedb5ef423",
+    "path": "applications/main/bad_usb/helpers/ducky_script_commands.c",
+    "source": "\"Too many keys are held\"",
+    "translation": "\"Je stisknuto prilis mnoho klaves\"",
+    "context": "- > key_hold_nb > ( HID_KB_MAX_KEYS - 1 ) ) { return ducky_error ( bad_usb , <TEXT> ) ; } uint16_t key = ducky_get_mouse_keycode_by_name (",
+    "origin": "existing"
+  },
+  {
+    "id": "9fbcfc41eca0b24397e1da46b3cbad3f104c508f036030880142f46400d00b80",
+    "path": "applications/main/bad_usb/helpers/ducky_script_commands.c",
+    "source": "\"Unknown keycode for %s\"",
+    "translation": "\"Neznamy kod klavesy pro %s\"",
+    "context": "- > hid_inst , key ) ; return 0 ; } return ducky_error ( bad_usb , <TEXT> , line ) ; } static int32_t ducky_fnc_release",
+    "origin": "existing"
+  },
+  {
+    "id": "1d5f4834fe9a7bc601707f2b15bab7ae4a4c675de86840885ac8a6daf27633df",
+    "path": "applications/main/bad_usb/helpers/ducky_script_commands.c",
+    "source": "\"No keys are held\"",
+    "translation": "\"Neni stisknuta zadna klavesa\"",
+    "context": "if ( bad_usb - > key_hold_nb = = 0 ) { return ducky_error ( bad_usb , <TEXT> ) ; } uint16_t key = ducky_get_mouse_keycode_by_name (",
+    "origin": "existing"
+  },
+  {
+    "id": "e77473437d8d026e2384aa2bcc354eada8fd88e5c0b6f5397210dc0773f08374",
+    "path": "applications/main/bad_usb/helpers/ducky_script_commands.c",
+    "source": "\"No keycode defined for %s\"",
+    "translation": "\"Neni definovan kod klavesy pro %s\"",
+    "context": "- > hid_inst , key ) ; return 0 ; } return ducky_error ( bad_usb , <TEXT> , line ) ; } static int32_t ducky_fnc_media",
+    "origin": "existing"
+  },
+  {
+    "id": "5cc79259587a8fd00423385f97017da025786003f241feb2a317888594cf503f",
+    "path": "applications/main/bad_usb/helpers/ducky_script_commands.c",
+    "source": "\"No keycode defined for %s\"",
+    "translation": "\"Neni definovan kod klavesy pro %s\"",
+    "context": "line ) ; if ( key = = HID_CONSUMER_UNASSIGNED ) { return ducky_error ( bad_usb , <TEXT> , line ) ; } bad_usb - >",
+    "origin": "existing"
+  },
+  {
+    "id": "d95ec59809caef8a313d8c216947bb554ab611c2ab26321ab4ecc84d6e50eaa1",
+    "path": "applications/main/bad_usb/helpers/ducky_script_commands.c",
+    "source": "\"No keycode defined for %s\"",
+    "translation": "\"Neni definovan kod klavesy pro %s\"",
+    "context": "false ) ; if ( key = = HID_KEYBOARD_NONE ) { return ducky_error ( bad_usb , <TEXT> , line ) ; } bad_usb - >",
+    "origin": "existing"
+  },
+  {
+    "id": "674f47fa7c042c2dcb227911fb85631399f89a584e520a42ae6e6a1fa6763aee",
+    "path": "applications/main/bad_usb/helpers/ducky_script_commands.c",
+    "source": "\"Invalid Number %s\"",
+    "translation": "\"Neplatne cislo %s\"",
+    "context": ", & mouse_scroll_dist , 10 ) ! = StrintParseNoError ) { return ducky_error ( bad_usb , <TEXT> , line ) ; } bad_usb - >",
+    "origin": "existing"
+  },
+  {
+    "id": "5b521028a56bef04a5d10770325af8a857e15b7acca32b7d962f7626412d61fc",
+    "path": "applications/main/bad_usb/helpers/ducky_script_commands.c",
+    "source": "\"Invalid Number %s\"",
+    "translation": "\"Neplatne cislo %s\"",
+    "context": ", & mouse_move_x , 10 ) ! = StrintParseNoError ) { return ducky_error ( bad_usb , <TEXT> , line ) ; } line = &",
+    "origin": "existing"
+  },
+  {
+    "id": "057dab46e502411aeac85d4e2c48ce7763448ec632498ac3ac245a30d9963678",
+    "path": "applications/main/bad_usb/helpers/ducky_script_commands.c",
+    "source": "\"Invalid Number %s\"",
+    "translation": "\"Neplatne cislo %s\"",
+    "context": ", & mouse_move_y , 10 ) ! = StrintParseNoError ) { return ducky_error ( bad_usb , <TEXT> , line ) ; } bad_usb - >",
+    "origin": "existing"
+  },
+  {
+    "id": "cca9463cc7dfe947c29e4f182346ff8288abfd422bd580a9dfed45659556a0e9",
+    "path": "applications/main/bad_usb/scenes/bad_usb_scene_config.c",
+    "source": "\"ON\"",
+    "translation": "\"Zapnuto\"",
+    "context": "- > user_hid_cfg . ble . bonding = value ; variable_item_set_current_value_text ( item , value ? <TEXT> : ) ; } const char *",
+    "origin": "existing"
+  },
+  {
+    "id": "9a4e7f432a89624a94767af7cb000420c3e800fa49a7f7c15f80337993df7b2e",
+    "path": "applications/main/bad_usb/scenes/bad_usb_scene_config.c",
+    "source": "\"OFF\"",
+    "translation": "\"Vypnuto\"",
+    "context": "user_hid_cfg . ble . bonding = value ; variable_item_set_current_value_text ( item , value ? : <TEXT> ) ; } const char * const ble_pairing_mode_names",
+    "origin": "existing"
+  },
+  {
+    "id": "50b6e713e4cbf142e00340f6b1121e137ac00bed9b967ee5bb73dd5eb7e53e94",
+    "path": "applications/main/bad_usb/scenes/bad_usb_scene_config.c",
+    "source": "\"YesNo\"",
+    "translation": "\"Ano/Ne\"",
+    "context": ": ) ; } const char * const ble_pairing_mode_names [ GapPairingCount ] = { <TEXT> , , , } ; void",
+    "origin": "existing"
+  },
+  {
+    "id": "d6144aaa2eda6d66ed3ff18c6037074b4fe62b9e9aaafa6938c844d9d83ebb8d",
+    "path": "applications/main/bad_usb/scenes/bad_usb_scene_config.c",
+    "source": "\"PIN Type\"",
+    "translation": "\"Typ PINu\"",
+    "context": ") ; } const char * const ble_pairing_mode_names [ GapPairingCount ] = { , <TEXT> , , } ; void bad_usb_scene_config_ble_pairing_mode_callback (",
+    "origin": "existing"
+  },
+  {
+    "id": "b5b774e04bc88002e3859b04e596df108c2f6fbfb0b52cf5d8771c1e2b771a4b",
+    "path": "applications/main/bad_usb/scenes/bad_usb_scene_config.c",
+    "source": "\"PIN Y/N\"",
+    "translation": "\"PIN ano/ne\"",
+    "context": "; } const char * const ble_pairing_mode_names [ GapPairingCount ] = { , , <TEXT> , } ; void bad_usb_scene_config_ble_pairing_mode_callback ( VariableItem *",
+    "origin": "existing"
+  },
+  {
+    "id": "6d5166bf5df9f632df2812d03cce9017b3709159bfc68c80d6b0b1ad04f68b6b",
+    "path": "applications/main/bad_usb/scenes/bad_usb_scene_config.c",
+    "source": "\"Keyboard Layout (global)\"",
+    "translation": "\"Rozlozeni klavesnice (globalni)\"",
+    "context": "> var_item_list ; VariableItem * item ; variable_item_list_reset ( var_item_list ) ; variable_item_list_add ( var_item_list , <TEXT> , 0 , NULL , NULL ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "220c30638534873ba51a5f3986709fcae30efaac5da6482d6d2d793752b24a68",
+    "path": "applications/main/bad_usb/scenes/bad_usb_scene_config.c",
+    "source": "\"Connection\"",
+    "translation": "\"Pripojeni\"",
+    "context": ", , 0 , NULL , NULL ) ; item = variable_item_list_add ( var_item_list , <TEXT> , 2 , bad_usb_scene_config_connection_callback , bad_usb ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "fe2504743c13ac7727594f6798d71ca2a25095e9ca05e179dd4942c98c3e4e8b",
+    "path": "applications/main/bad_usb/scenes/bad_usb_scene_config.c",
+    "source": "\"Persist Pairing\"",
+    "translation": "\"Uchovat parovani\"",
+    "context": "ble_hid_cfg = & bad_usb - > script_hid_cfg . ble ; item = variable_item_list_add ( var_item_list , <TEXT> , 2 , bad_usb_scene_config_ble_persist_pairing_callback , bad_usb ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "3fa411745c06cf34e220ffb7f786da4d6e9f5efa671826e620aeb25564c5fd54",
+    "path": "applications/main/bad_usb/scenes/bad_usb_scene_config.c",
+    "source": "\"ON\"",
+    "translation": "\"Zapnuto\"",
+    "context": ", ble_hid_cfg - > bonding ) ; variable_item_set_current_value_text ( item , ble_hid_cfg - > bonding ? <TEXT> : ) ; item = variable_item_list_add (",
+    "origin": "existing"
+  },
+  {
+    "id": "424b94cc0588dad408012a9278dbaf68b864518dc8daba3e8e536f224bd148d9",
+    "path": "applications/main/bad_usb/scenes/bad_usb_scene_config.c",
+    "source": "\"OFF\"",
+    "translation": "\"Vypnuto\"",
+    "context": "- > bonding ) ; variable_item_set_current_value_text ( item , ble_hid_cfg - > bonding ? : <TEXT> ) ; item = variable_item_list_add ( var_item_list ,",
+    "origin": "existing"
+  },
+  {
+    "id": "595a648fed6682008a5746a09dd5f260491e4ba88e8afa74e8af78f97cf7ec0a",
+    "path": "applications/main/bad_usb/scenes/bad_usb_scene_config.c",
+    "source": "\"Pairing Mode\"",
+    "translation": "\"Rezim parovani\"",
+    "context": "ble_hid_cfg - > bonding ? : ) ; item = variable_item_list_add ( var_item_list , <TEXT> , GapPairingCount , bad_usb_scene_config_ble_pairing_mode_callback , bad_usb ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "64b03ed8cd9ed84be29b0854eb68451222993db91456a62c069d9224ceffd2a3",
+    "path": "applications/main/bad_usb/scenes/bad_usb_scene_config.c",
+    "source": "\"Set Device Name\"",
+    "translation": "\"Nastavit nazev zarizeni\"",
+    "context": "( item , ble_pairing_mode_names [ ble_hid_cfg - > pairing ] ) ; variable_item_list_add ( var_item_list , <TEXT> , 0 , NULL , NULL ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "d0109f701e243f2ab0ed75606b831db9fc432aa4c7db1c47cc765f36cb3efdc7",
+    "path": "applications/main/bad_usb/scenes/bad_usb_scene_config.c",
+    "source": "\"Set MAC Address\"",
+    "translation": "\"Nastavit MAC adresu\"",
+    "context": "( var_item_list , , 0 , NULL , NULL ) ; variable_item_list_add ( var_item_list , <TEXT> , 0 , NULL , NULL ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "95d802ab12a641899cda66562337fdcbdb8d54b27cbccfcfd6821fb1f5353690",
+    "path": "applications/main/bad_usb/scenes/bad_usb_scene_config.c",
+    "source": "\"Randomize MAC Address\"",
+    "translation": "\"Nahodne MAC adresu\"",
+    "context": "( var_item_list , , 0 , NULL , NULL ) ; variable_item_list_add ( var_item_list , <TEXT> , 0 , NULL , NULL ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "f9be54b084e5450622525d308b812d502f91b19d08c06e41c9bb91e1cb4f6805",
+    "path": "applications/main/bad_usb/scenes/bad_usb_scene_config.c",
+    "source": "\"Restore BLE Defaults\"",
+    "translation": "\"Obnovit vychozi BLE\"",
+    "context": "( var_item_list , , 0 , NULL , NULL ) ; variable_item_list_add ( var_item_list , <TEXT> , 0 , NULL , NULL ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "f3c4dbd16bd28fa292f4bd5f10333e18ca58dadf32f9d4175405291701d8c685",
+    "path": "applications/main/bad_usb/scenes/bad_usb_scene_config.c",
+    "source": "\"Remove BLE Pairing\"",
+    "translation": "\"Zrusit BLE parovani\"",
+    "context": "( var_item_list , , 0 , NULL , NULL ) ; variable_item_list_add ( var_item_list , <TEXT> , 0 , NULL , NULL ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "f8bd24c8e7ec2a81e33d297464925a36b2f9b383524f0a2a14d15a28ba79d7e9",
+    "path": "applications/main/bad_usb/scenes/bad_usb_scene_config.c",
+    "source": "\"Set Manufacturer Name\"",
+    "translation": "\"Nastavit vyrobce\"",
+    "context": ", 0 , NULL , NULL ) ; } else { variable_item_list_add ( var_item_list , <TEXT> , 0 , NULL , NULL ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "14edf1260c4b8f566b89b4a82640b5e9c529c1e9337c4386d27409a455ba57c2",
+    "path": "applications/main/bad_usb/scenes/bad_usb_scene_config.c",
+    "source": "\"Set Product Name\"",
+    "translation": "\"Nastavit nazev produktu\"",
+    "context": "( var_item_list , , 0 , NULL , NULL ) ; variable_item_list_add ( var_item_list , <TEXT> , 0 , NULL , NULL ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "bd160a4defe7f5c4ccced46c20767c72474dca9d2f489819eb39b86211ef9b1f",
+    "path": "applications/main/bad_usb/scenes/bad_usb_scene_config.c",
+    "source": "\"Set VID and PID\"",
+    "translation": "\"Nastavit VID a PID\"",
+    "context": "( var_item_list , , 0 , NULL , NULL ) ; variable_item_list_add ( var_item_list , <TEXT> , 0 , NULL , NULL ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "6a6e4ee953046d4ccb090699d1d8bc5f9380b1afa4353889d48aeb6d5e2b2d3b",
+    "path": "applications/main/bad_usb/scenes/bad_usb_scene_config.c",
+    "source": "\"Randomize VID and PID\"",
+    "translation": "\"Nahodne VID a PID\"",
+    "context": "( var_item_list , , 0 , NULL , NULL ) ; variable_item_list_add ( var_item_list , <TEXT> , 0 , NULL , NULL ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "6682122f0d635b0a2ba620d24254fdac785d986fca6f40b466ed9ae00c111b67",
+    "path": "applications/main/bad_usb/scenes/bad_usb_scene_config.c",
+    "source": "\"Restore USB Defaults\"",
+    "translation": "\"Obnovit vychozi USB\"",
+    "context": "( var_item_list , , 0 , NULL , NULL ) ; variable_item_list_add ( var_item_list , <TEXT> , 0 , NULL , NULL ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "441eae56c55bf379c6cddd51ec92b42e4ecf9740648bbf12a10b77cae7a08b2f",
+    "path": "applications/main/bad_usb/scenes/bad_usb_scene_config_ble_mac.c",
+    "source": "\"Set BLE MAC address\"",
+    "translation": "\"Nastavit BLE MAC adresu\"",
+    "context": "ble_mac_buf ) ) ; reverse_mac_addr ( bad_usb - > ble_mac_buf ) ; byte_input_set_header_text ( byte_input , <TEXT> ) ; byte_input_set_result_callback ( byte_input , bad_usb_scene_config_ble_mac_byte_input_callback ,",
+    "origin": "existing"
+  },
+  {
+    "id": "599eeb7ce25019a49546c566c07ec5905a23adc8f393ca185c07eeb41eb5fde7",
+    "path": "applications/main/bad_usb/scenes/bad_usb_scene_config_ble_name.c",
+    "source": "\"Set BLE device name\"",
+    "translation": "\"Nastavit nazev BLE zarizeni\"",
+    "context": ". name , sizeof ( bad_usb - > ble_name_buf ) ) ; text_input_set_header_text ( text_input , <TEXT> ) ; text_input_set_result_callback ( text_input , bad_usb_scene_config_ble_name_text_input_callback ,",
+    "origin": "existing"
+  },
+  {
+    "id": "2e11121ce5ed6466f13b0f603905094f1e6787447971e4b5a15a1b10dc7bbcc5",
+    "path": "applications/main/bad_usb/scenes/bad_usb_scene_config_usb_name.c",
+    "source": "\"Set USB manufacturer name\"",
+    "translation": "\"Nastavit vyrobce USB\"",
+    "context": ". manuf , sizeof ( bad_usb - > usb_name_buf ) ) ; text_input_set_header_text ( text_input , <TEXT> ) ; } else { strlcpy ( bad_usb",
+    "origin": "existing"
+  },
+  {
+    "id": "e54725a8389e8584d8caabbaf1f3985c37b029855b6d88abb2e72af24041ba89",
+    "path": "applications/main/bad_usb/scenes/bad_usb_scene_config_usb_name.c",
+    "source": "\"Set USB product name\"",
+    "translation": "\"Nastavit nazev USB zarizeni\"",
+    "context": ". product , sizeof ( bad_usb - > usb_name_buf ) ) ; text_input_set_header_text ( text_input , <TEXT> ) ; } text_input_set_result_callback ( text_input , bad_usb_scene_config_usb_name_text_input_callback",
+    "origin": "existing"
+  },
+  {
+    "id": "1203df779c63e5936324dc32b90df7d59bbf13dea47507bf997a2d569d0fb172",
+    "path": "applications/main/bad_usb/scenes/bad_usb_scene_config_usb_vidpid.c",
+    "source": "\"Set USB VID:PID\"",
+    "translation": "\"Nastavit USB VID:PID\"",
+    "context": "__builtin_bswap16 ( bad_usb - > script_hid_cfg . usb . pid ) ; byte_input_set_header_text ( byte_input , <TEXT> ) ; byte_input_set_result_callback ( byte_input , bad_usb_scene_config_usb_vidpid_byte_input_callback ,",
+    "origin": "existing"
+  },
+  {
+    "id": "96194595343f342359a7f1843b703a1c34e41c5fe409cc300db5c550935caca0",
+    "path": "applications/main/bad_usb/scenes/bad_usb_scene_confirm_unpair.c",
+    "source": "\"Cancel\"",
+    "translation": "\"Zrusit\"",
+    "context": "; Widget * widget = bad_usb - > widget ; widget_add_button_element ( widget , GuiButtonTypeLeft , <TEXT> , bad_usb_scene_confirm_unpair_widget_callback , context ) ; widget_add_button_element (",
+    "origin": "existing"
+  },
+  {
+    "id": "84c0557599abc58fa8402afe1313c7504e66b108e3ca707f8d175c209f2e5432",
+    "path": "applications/main/bad_usb/scenes/bad_usb_scene_confirm_unpair.c",
+    "source": "\"Unpair\"",
+    "translation": "\"Zrusit parovani\"",
+    "context": ", GuiButtonTypeLeft , , bad_usb_scene_confirm_unpair_widget_callback , context ) ; widget_add_button_element ( widget , GuiButtonTypeRight , <TEXT> , bad_usb_scene_confirm_unpair_widget_callback , context ) ; widget_add_text_box_element (",
+    "origin": "existing"
+  },
+  {
+    "id": "66a081c521538ff2641785464a99eecc6407b8af2c08fcfc5d8e925a594386f5",
+    "path": "applications/main/bad_usb/scenes/bad_usb_scene_done.c",
+    "source": "\"Done\"",
+    "translation": "\"Hotovo\"",
+    "context": "popup_set_icon ( popup , 48 , 4 , & I_DolphinDone_80x58 ) ; popup_set_header ( popup , <TEXT> , 20 , 19 , AlignLeft , AlignBottom",
+    "origin": "existing"
+  },
+  {
+    "id": "e5f088ab8eecf859d18e92eb78be00e09b02938d0af58b6c25d7f0590d6b9be4",
+    "path": "applications/main/bad_usb/scenes/bad_usb_scene_error.c",
+    "source": "\"No SD card or\\napp data found.\\nThis app will not\\nwork without\\nrequired files.\"",
+    "translation": "\"SD karta nebo\\ndata aplikace\\nnenalezena. Bez\\npotrebnych souboru\\naplikace nefunguje.\"",
+    "context": "( app - > widget , 81 , 4 , AlignCenter , AlignTop , FontSecondary , <TEXT> ) ; widget_add_button_element ( app - > widget",
+    "origin": "existing"
+  },
+  {
+    "id": "4ffb0e81284ec52986d1fc1e1ed90c59aa66a2a3b3d45b4b432e1d4e030da92a",
+    "path": "applications/main/bad_usb/scenes/bad_usb_scene_error.c",
+    "source": "\"Back\"",
+    "translation": "\"Zpet\"",
+    "context": "AlignTop , FontSecondary , ) ; widget_add_button_element ( app - > widget , GuiButtonTypeLeft , <TEXT> , bad_usb_scene_error_event_callback , app ) ; } else",
+    "origin": "existing"
+  },
+  {
+    "id": "7aa66b7c0a82a6bea6b517bb723f3cd20a42b6e1a66c21b8c935a71bf058bfbb",
+    "path": "applications/main/bad_usb/scenes/bad_usb_scene_error.c",
+    "source": "\"Connection\\nIs Active!\"",
+    "translation": "\"Spojeni\\nje aktivni!\"",
+    "context": "( app - > widget , 3 , 2 , AlignLeft , AlignTop , FontPrimary , <TEXT> ) ; widget_add_string_multiline_element ( app - > widget",
+    "origin": "existing"
+  },
+  {
+    "id": "b1ba148cbaad18de9bebd8adfbee856d932464af3e4518f6564a293be1df22f2",
+    "path": "applications/main/bad_usb/scenes/bad_usb_scene_error.c",
+    "source": "\"Disconnect from\\nPC or phone to\\nuse this function.\"",
+    "translation": "\"Pro pouziti funkce\\nodpoj PC nebo\\ntelefon.\"",
+    "context": "( app - > widget , 3 , 30 , AlignLeft , AlignTop , FontSecondary , <TEXT> ) ; } view_dispatcher_switch_to_view ( app - >",
+    "origin": "existing"
+  },
+  {
+    "id": "e7a09f98bc2c80fef4adc7b5f436981914b7a86d141b7f6346688931b337df53",
+    "path": "applications/main/bad_usb/views/bad_usb_view.c",
+    "source": "\"(default)\"",
+    "translation": "\"(vychozi)\"",
+    "context": "strlen ( model - > layout ) = = 0 ) { furi_string_set ( disp_str , <TEXT> ) ; } else { furi_string_printf ( disp_str",
+    "origin": "existing"
+  },
+  {
+    "id": "ab3966c64f15328bb5dcf19292a4d99a58d64baf1f081f34b6eb264fb223b682",
+    "path": "applications/main/bad_usb/views/bad_usb_view.c",
+    "source": "\"Run\"",
+    "translation": "\"Spustit\"",
+    "context": "BadUsbStateDone ) | | ( state = = BadUsbStateNotConnected ) ) { elements_button_center ( canvas , <TEXT> ) ; elements_button_left ( canvas , )",
+    "origin": "existing"
+  },
+  {
+    "id": "d3ded047d0ea376057e3050234153e28335bb0ea61f7a80187420a133cf2d54e",
+    "path": "applications/main/bad_usb/views/bad_usb_view.c",
+    "source": "\"Config\"",
+    "translation": "\"Nastav.\"",
+    "context": "= BadUsbStateNotConnected ) ) { elements_button_center ( canvas , ) ; elements_button_left ( canvas , <TEXT> ) ; elements_button_right ( canvas , model -",
+    "origin": "existing"
+  },
+  {
+    "id": "571dd5dfbea8e693695f16012e651ef0c49a89f6f39aa3fc6f8e027daecac87f",
+    "path": "applications/main/bad_usb/views/bad_usb_view.c",
+    "source": "\"Stop\"",
+    "translation": "\"Zastavit\"",
+    "context": "BadUsbStateRunning ) | | ( state = = BadUsbStateDelay ) ) { elements_button_center ( canvas , <TEXT> ) ; if ( ! model - >",
+    "origin": "existing"
+  },
+  {
+    "id": "f0b2a543178122df3eb4f464b0f17c7a8b6f8f15eb038a4aaa0f5f28f45c5f79",
+    "path": "applications/main/bad_usb/views/bad_usb_view.c",
+    "source": "\"Pause\"",
+    "translation": "\"Pozastavit\"",
+    "context": ") ; if ( ! model - > pause_wait ) { elements_button_right ( canvas , <TEXT> ) ; } } else if ( state",
+    "origin": "existing"
+  },
+  {
+    "id": "d0ec9fa9ab20d72edef23520ff61d64fefaa0f63e0819a6f668316228bdc3d68",
+    "path": "applications/main/bad_usb/views/bad_usb_view.c",
+    "source": "\"End\"",
+    "translation": "\"Ukoncit\"",
+    "context": "; } } else if ( state = = BadUsbStatePaused ) { elements_button_center ( canvas , <TEXT> ) ; elements_button_right ( canvas , )",
+    "origin": "existing"
+  },
+  {
+    "id": "8e6f9a98bd9cd36ffe177a2066ee8bc6ea67e49aac6fee3bc47fa8bad79d4a23",
+    "path": "applications/main/bad_usb/views/bad_usb_view.c",
+    "source": "\"Resume\"",
+    "translation": "\"Pokracovat\"",
+    "context": "= = BadUsbStatePaused ) { elements_button_center ( canvas , ) ; elements_button_right ( canvas , <TEXT> ) ; } else if ( state =",
+    "origin": "existing"
+  },
+  {
+    "id": "8dc5d16ac3421029fb712304fbbeb9c45e75ff653b4e3924375c1ac2144d9478",
+    "path": "applications/main/bad_usb/views/bad_usb_view.c",
+    "source": "\"Press to continue\"",
+    "translation": "\"Stiskni pro pokracovani\"",
+    "context": ") ; } else if ( state = = BadUsbStateWaitForBtn ) { elements_button_center ( canvas , <TEXT> ) ; } else if ( state =",
+    "origin": "existing"
+  },
+  {
+    "id": "6e7b7aa1961fa21eae1b91421070dcf387e989a9e2a9a1866b65feb398549592",
+    "path": "applications/main/bad_usb/views/bad_usb_view.c",
+    "source": "\"Cancel\"",
+    "translation": "\"Zrusit\"",
+    "context": ") ; } else if ( state = = BadUsbStateWillRun ) { elements_button_center ( canvas , <TEXT> ) ; } if ( state = =",
+    "origin": "existing"
+  },
+  {
+    "id": "655a249f8d0560e26824bfbc1dbfb7f3a7bcb8189226c94177d05c141cfc4fad",
+    "path": "applications/main/bad_usb/views/bad_usb_view.c",
+    "source": "\"Connect\"",
+    "translation": "\"Pripojit\"",
+    "context": ", FontPrimary ) ; canvas_draw_str_aligned ( canvas , 127 , 31 , AlignRight , AlignBottom , <TEXT> ) ; canvas_draw_str_aligned ( canvas , 127 ,",
+    "origin": "existing"
+  },
+  {
+    "id": "f892847a783684149464dc50e622c07e945bad0230f08760377e28b7577bc2b9",
+    "path": "applications/main/bad_usb/views/bad_usb_view.c",
+    "source": "\"to device\"",
+    "translation": "\"k zarizeni\"",
+    "context": ", ) ; canvas_draw_str_aligned ( canvas , 127 , 43 , AlignRight , AlignBottom , <TEXT> ) ; } else if ( state =",
+    "origin": "existing"
+  },
+  {
+    "id": "e471d13f4ae2a7b124565548cf1c3d831a518b02ec6f356679d8c90927a2dc82",
+    "path": "applications/main/bad_usb/views/bad_usb_view.c",
+    "source": "\"Will run\"",
+    "translation": "\"Spusti se\"",
+    "context": ", FontPrimary ) ; canvas_draw_str_aligned ( canvas , 127 , 31 , AlignRight , AlignBottom , <TEXT> ) ; canvas_draw_str_aligned ( canvas , 127 ,",
+    "origin": "existing"
+  },
+  {
+    "id": "ca8d478c69f0a10f41fe2572d93eb14e72c657f1f42fa11d51bb763c50cb738e",
+    "path": "applications/main/bad_usb/views/bad_usb_view.c",
+    "source": "\"on connect\"",
+    "translation": "\"po pripojeni\"",
+    "context": ", ) ; canvas_draw_str_aligned ( canvas , 127 , 43 , AlignRight , AlignBottom , <TEXT> ) ; } else if ( state =",
+    "origin": "existing"
+  },
+  {
+    "id": "3ba8eb1c605de38b638e7bebd1d19f86443176ec3250e376cae1ce5d9c15f9f5",
+    "path": "applications/main/bad_usb/views/bad_usb_view.c",
+    "source": "\"File\"",
+    "translation": "\"Soubor\"",
+    "context": ", FontPrimary ) ; canvas_draw_str_aligned ( canvas , 127 , 31 , AlignRight , AlignBottom , <TEXT> ) ; canvas_draw_str_aligned ( canvas , 127 ,",
+    "origin": "existing"
+  },
+  {
+    "id": "f0814e0b95c544a017d430eb1053cc386808b4cab140740a3121e99a2b368fc3",
+    "path": "applications/main/bad_usb/views/bad_usb_view.c",
+    "source": "\"ERROR\"",
+    "translation": "\"CHYBA\"",
+    "context": ", ) ; canvas_draw_str_aligned ( canvas , 127 , 43 , AlignRight , AlignBottom , <TEXT> ) ; } else if ( state =",
+    "origin": "existing"
+  },
+  {
+    "id": "4bf0864e61a2bd80b6e0f5acff76963f247f2a83b74ecb841e90b059fdd3eab1",
+    "path": "applications/main/bad_usb/views/bad_usb_view.c",
+    "source": "\"line %zu\"",
+    "translation": "\"radek %zu\"",
+    "context": "canvas_draw_icon ( canvas , 4 , 26 , & I_Error_18x18 ) ; furi_string_printf ( disp_str , <TEXT> , model - > state . error_line )",
+    "origin": "existing"
+  },
+  {
+    "id": "fac070e0fe09854b0b3ea4c80bc83455b04573e6be675fea1f3211dbb1c3a264",
+    "path": "applications/main/bad_usb/views/bad_usb_view.c",
+    "source": "\"ERROR:\"",
+    "translation": "\"CHYBA:\"",
+    "context": ", FontPrimary ) ; canvas_draw_str_aligned ( canvas , 127 , 33 , AlignRight , AlignBottom , <TEXT> ) ; } else if ( state =",
+    "origin": "existing"
+  },
+  {
+    "id": "518bda78e2e2d1728db8b1b34f38d4370e6647df03c6f74288df8c1673903c54",
+    "path": "applications/main/bad_usb/views/bad_usb_view.c",
+    "source": "\"Delay %lus\"",
+    "translation": "\"Prodleva %lus\"",
+    "context": "> state . delay_remain / 10 ; if ( delay ) { furi_string_printf ( disp_str , <TEXT> , delay ) ; canvas_draw_str_aligned ( canvas ,",
+    "origin": "existing"
+  },
+  {
+    "id": "982f25a1c4964052965673b44dfebc3a682442f73bb2a68c69a498a9d3777eb1",
+    "path": "applications/main/bad_usb/views/bad_usb_view.c",
+    "source": "\"Paused\"",
+    "translation": "\"Pozastaveno\"",
+    "context": "= BadUsbStateWaitForBtn ) { canvas_draw_str_aligned ( canvas , 4 , 61 , AlignLeft , AlignBottom , <TEXT> ) ; } furi_string_printf ( disp_str ,",
+    "origin": "existing"
+  },
+  {
+    "id": "de543fa28b4528c688ef9290e22415492c3bea6f3d7c7f5f63de5d5c98784765",
+    "path": "applications/main/clock_app/clock_app.c",
+    "source": "\"PM\"",
+    "translation": "\"odp\"",
+    "context": ") ; snprintf ( buf , n , , h12 , minute , pm ? <TEXT> : ) ; } else { snprintf",
+    "origin": "existing"
+  },
+  {
+    "id": "e26dfb6b233c6c6739673903d4d57a5f3f89457526f2457ff0665e5ac6f245c7",
+    "path": "applications/main/clock_app/clock_app.c",
+    "source": "\"AM\"",
+    "translation": "\"dop\"",
+    "context": "snprintf ( buf , n , , h12 , minute , pm ? : <TEXT> ) ; } else { snprintf ( buf",
+    "origin": "existing"
+  },
+  {
+    "id": "cce2032b3e21e6e36d5c880fe5838420ad12a31ea659ac9e04de077a4a467063",
+    "path": "applications/main/clock_app/clock_app.c",
+    "source": "\"! ALARM !\"",
+    "translation": "\"! BUDIK !\"",
+    "context": ", FontPrimary ) ; canvas_draw_str_aligned ( canvas , 64 , 26 , AlignCenter , AlignCenter , <TEXT> ) ; canvas_set_font ( canvas , FontSecondary )",
+    "origin": "existing"
+  },
+  {
+    "id": "e2a0c4472f62fe3f4ba3d36c424672801d9a03ebfdb867400b68688729671503",
+    "path": "applications/main/clock_app/clock_app.c",
+    "source": "\"Press any key to stop\"",
+    "translation": "\"Stiskni klavesu pro konec\"",
+    "context": ", FontSecondary ) ; canvas_draw_str_aligned ( canvas , 64 , 44 , AlignCenter , AlignCenter , <TEXT> ) ; return ; } if ( furi_get_tick",
+    "origin": "existing"
+  },
+  {
+    "id": "1c080922b948db297f826f43fb691cfe8a64ecb3b1199eb094f2b474558b2048",
+    "path": "applications/main/clock_app/clock_app.c",
+    "source": "\"Reset\"",
+    "translation": "\"Vynulovat\"",
+    "context": ", 64 , 20 , AlignCenter , AlignTop , date_pct_string ) ; elements_button_left ( canvas , <TEXT> ) ; } else { canvas_draw_str_aligned ( canvas",
+    "origin": "existing"
+  },
+  {
+    "id": "fa27c53e8b1ecbcf1e4fe2c44f8181d452d8bdd2cfabf157324f905ddbe21e57",
+    "path": "applications/main/clock_app/clock_app.c",
+    "source": "\"Stop\"",
+    "translation": "\"Zastavit\"",
+    "context": "AlignCenter , date_pct_string ) ; } } if ( timer_running ) { elements_button_center ( canvas , <TEXT> ) ; } else if ( timer_start_timestamp !",
+    "origin": "existing"
+  },
+  {
+    "id": "7ebb9456a94b05afec0563c027e229f42fb4ccb6b63e2d8708346b043369bbf6",
+    "path": "applications/main/clock_app/clock_app.c",
+    "source": "\"Start\"",
+    "translation": "\"Spustit\"",
+    "context": "if ( timer_start_timestamp ! = 0 & & ! timer_running ) { elements_button_center ( canvas , <TEXT> ) ; } if ( state - >",
+    "origin": "existing"
+  },
+  {
+    "id": "cb84ae96b076b3723c27d2b26d69596f39bd6766d62d570be758c60c5774683a",
+    "path": "applications/main/clock_app/clock_app.c",
+    "source": "\"ON\"",
+    "translation": "\"ZAPNUTO\"",
+    "context": ") = = 1 ; variable_item_set_current_value_text ( item , app - > settings . alarm_enabled ? <TEXT> : ) ; ns_settings_save ( app )",
+    "origin": "existing"
+  },
+  {
+    "id": "9b2b98dd22b20761c65516055c5e5f1733577443b4c4aff4b3f4f29cc0864f54",
+    "path": "applications/main/clock_app/clock_app.c",
+    "source": "\"OFF\"",
+    "translation": "\"VYPNUTO\"",
+    "context": "= 1 ; variable_item_set_current_value_text ( item , app - > settings . alarm_enabled ? : <TEXT> ) ; ns_settings_save ( app ) ; }",
+    "origin": "existing"
+  },
+  {
+    "id": "74a1119a9bad2dcd8fd94473c11181ccbc5d966a67e428fcb8a91a18d41b0d60",
+    "path": "applications/main/clock_app/clock_app.c",
+    "source": "\"Alarm time\"",
+    "translation": "\"Cas budiku\"",
+    "context": ", FontPrimary ) ; canvas_draw_str_aligned ( canvas , 64 , 4 , AlignCenter , AlignTop , <TEXT> ) ; char hh [ 4 ] ,",
+    "origin": "existing"
+  },
+  {
+    "id": "399a604a43ee44c4085c0cd5cad1365da66232e72c1dc7f9e0e90f7f279b8d47",
+    "path": "applications/main/clock_app/clock_app.c",
+    "source": "\"PM\"",
+    "translation": "\"odp\"",
+    "context": ") ; canvas_draw_str_aligned ( canvas , 104 , 32 , AlignCenter , AlignCenter , pm ? <TEXT> : ) ; } uint8_t ux ,",
+    "origin": "existing"
+  },
+  {
+    "id": "60f5a29ee51987df7456b093142dc3651ecc02e7b7d9f473fd14d6ea959f1d2f",
+    "path": "applications/main/clock_app/clock_app.c",
+    "source": "\"AM\"",
+    "translation": "\"dop\"",
+    "context": "canvas_draw_str_aligned ( canvas , 104 , 32 , AlignCenter , AlignCenter , pm ? : <TEXT> ) ; } uint8_t ux , uw ;",
+    "origin": "existing"
+  },
+  {
+    "id": "0cdc9b6375868278b574d5b8de906c2d17802833fd4254efa550a2fa28527aaa",
+    "path": "applications/main/clock_app/clock_app.c",
+    "source": "\"Up/Down set  OK save\"",
+    "translation": "\"Nahoru/dolu nastavit  OK ulozit\"",
+    "context": ", FontSecondary ) ; canvas_draw_str_aligned ( canvas , 64 , 60 , AlignCenter , AlignBottom , <TEXT> ) ; } static bool alarm_time_input ( InputEvent",
+    "origin": "existing"
+  },
+  {
+    "id": "9b492ffd8c4ea136e3569077e30ba469c9a4127cf83488a09bc0b499f560ab6c",
+    "path": "applications/main/clock_app/clock_app.c",
+    "source": "\"Alarm\"",
+    "translation": "\"Budik\"",
+    "context": "variable_item_list_alloc ( ) ; app - > alarm_toggle_item = variable_item_list_add ( app - > alarm_menu , <TEXT> , 2 , alarm_toggle_changed , app ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "d4af461bc35c3aaeaceaa2232ba9ed556b6717605466b110ca686e4633e62735",
+    "path": "applications/main/clock_app/clock_app.c",
+    "source": "\"ON\"",
+    "translation": "\"ZAPNUTO\"",
+    "context": ") ; variable_item_set_current_value_text ( app - > alarm_toggle_item , app - > settings . alarm_enabled ? <TEXT> : ) ; app - > alarm_time_item",
+    "origin": "existing"
+  },
+  {
+    "id": "a7eb97b4d5a3f1c47ca01753d57e17e1df487e1f1277c710c8a9d9a167d3a0d5",
+    "path": "applications/main/clock_app/clock_app.c",
+    "source": "\"OFF\"",
+    "translation": "\"VYPNUTO\"",
+    "context": "variable_item_set_current_value_text ( app - > alarm_toggle_item , app - > settings . alarm_enabled ? : <TEXT> ) ; app - > alarm_time_item = variable_item_list_add",
+    "origin": "existing"
+  },
+  {
+    "id": "75ce0e0e3a4b4a627d99cd58793793dd0112628aa73362a34f8847bccd985c10",
+    "path": "applications/main/clock_app/clock_app.c",
+    "source": "\"Set time\"",
+    "translation": "\"Nastavit cas\"",
+    "context": ": ) ; app - > alarm_time_item = variable_item_list_add ( app - > alarm_menu , <TEXT> , 1 , NULL , app ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "04bcc592114bcf6d2180df04a753b1753860cec403251d571c12e8094b826e4d",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/array_buf_test.js",
+    "source": "\"len =\"",
+    "translation": "\"delka =\"",
+    "context": "4 , 5 , 6 , 7 , 8 , 9 ] ) ; print ( <TEXT> , arr_1 . buffer . byteLength ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "5b441cac993e1d87cae21549dd0a4d7cad8d2f3af227dd33c4ee5d1512867f67",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/array_buf_test.js",
+    "source": "\"slice len =\"",
+    "translation": "\"delka vyrezu =\"",
+    "context": "Uint8Array ( arr_1 . buffer . slice ( 2 , 6 ) ) ; print ( <TEXT> , arr_2 . buffer . byteLength ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "85445b0c9cf5ee65ec047a96cf29c41b80895f05a07c27df344760d487686b4a",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/bad_uart.js",
+    "source": "\"No CLI response\"",
+    "translation": "\"CLI neodpovida\"",
+    "context": ", 1000 ) ; if ( console_resp = = = undefined ) { print ( <TEXT> ) ; } else { serial . write",
+    "origin": "existing"
+  },
+  {
+    "id": "2b166f1def29f828168b6a13eb4171068845e7df542efdd9c8b3fdecddc55d85",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/bad_uart.js",
+    "source": "\"key:\"",
+    "translation": "\"klic:\"",
+    "context": "serial . write ( ) ; serial . expect ( ) ; print ( <TEXT> , serial . readln ( ) ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "72e2693d2a38d722a54644125b0301e99fd5921ab07d1df17f9e76517789aca5",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/bad_uart.js",
+    "source": "\"uci cmd not found\"",
+    "translation": "\"prikaz uci nenalezen\"",
+    "context": "print ( , serial . readln ( ) ) ; } else { print ( <TEXT> ) ; } }",
+    "origin": "existing"
+  },
+  {
+    "id": "caa7af28920f3cf8f25d8eb95873cd6846c4f8b5314152ccfcc65c68f2b3b2d2",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/badusb_demo.js",
+    "source": "\"BadUSB demo\"",
+    "translation": "\"Ukazka BadUSB\"",
+    "context": ") ; let views = { dialog : dialog . makeWith ( { header : <TEXT> , text : , center :",
+    "origin": "existing"
+  },
+  {
+    "id": "d746310de1e1da9b569c915c37cb07f9956a15c10a3744ff94aba34331b4e24d",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/badusb_demo.js",
+    "source": "\"Press OK to start\"",
+    "translation": "\"Stiskni OK pro spusteni\"",
+    "context": "views = { dialog : dialog . makeWith ( { header : , text : <TEXT> , center : , } ) ,",
+    "origin": "existing"
+  },
+  {
+    "id": "32a8cc3cca72ff744dfc2351232fc5c01a26f7c13539fb529f7724359e0ce9b1",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/badusb_demo.js",
+    "source": "\"Start\"",
+    "translation": "\"Spustit\"",
+    "context": ": dialog . makeWith ( { header : , text : , center : <TEXT> , } ) , } ; badusb .",
+    "origin": "existing"
+  },
+  {
+    "id": "894fa1048a6a565896aab3010bab91f481544cc8a9923f1af548c3cb1a7576b6",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/badusb_demo.js",
+    "source": "\"USB is connected\"",
+    "translation": "\"USB je pripojeno\"",
+    "context": "isConnected ( ) ) { notify . blink ( , ) ; print ( <TEXT> ) ; badusb . println ( )",
+    "origin": "existing"
+  },
+  {
+    "id": "6d204dc72872f369d0dfa08b685ecf5a17cf915eb3f5bab36a3bf44adaeb4b6d",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/badusb_demo.js",
+    "source": "\"USB not connected\"",
+    "translation": "\"USB neni pripojeno\"",
+    "context": "altPrintln ( ) ; notify . success ( ) ; } else { print ( <TEXT> ) ; notify . error ( ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "9fb598cd6380b0c8aba65b677698452e46c87a7841100323d069d662a916230d",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/blebeacon.js",
+    "source": "\"Sent data for model ID \"",
+    "translation": "\"Odeslana data pro ID modelu \"",
+    "context": "setData ( Uint8Array ( packet ) ) ; blebeacon . start ( ) ; print ( <TEXT> + model . toString ( ) ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "c03bb125e2c3e263e2805283eb82c9b6cb2b63c342355cb3e7105a5800f3be9d",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/delay.js",
+    "source": "\"start\"",
+    "translation": "\"zacatek\"",
+    "context": "print ( <TEXT> ) ; delay ( 1000 ) print (",
+    "origin": "existing"
+  },
+  {
+    "id": "2cdb99bf295a79bed53b8451b1c12b2529d7c933f479abf2649dcc22cef8e40e",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/delay.js",
+    "source": "\"end\"",
+    "translation": "\"konec\"",
+    "context": "; delay ( 1000 ) print ( ) ; delay ( 1000 ) print ( <TEXT> ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "8bc4e5b31ca596bcdcba4e41a1c111cbfee0fc7bd96d3bddb58bc39974aab756",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/event_loop.js",
+    "source": "\"Hi after 1337 ms\"",
+    "translation": "\"Ahoj po 1337 ms\"",
+    "context": "timer ( , 1337 ) , function ( _subscription , _item ) { print ( <TEXT> ) ; } ) ; eventLoop . subscribe",
+    "origin": "existing"
+  },
+  {
+    "id": "b1b42975fa401a4013f6750c6f80da0b40510c73d852cdbd15b38b54a571a8e0",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/event_loop.js",
+    "source": "\"Counter two:\"",
+    "translation": "\"Pocitadlo dva:\"",
+    "context": ", 100 ) , function ( subscription , _item , counter ) { print ( <TEXT> , counter ) ; if ( counter =",
+    "origin": "existing"
+  },
+  {
+    "id": "4a149b7addc979ef3ca17c9673afae7aac57620eb05111e1021a8f4fb6261fed",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/event_loop.js",
+    "source": "\"Counter one:\"",
+    "translation": "\"Pocitadlo jedna:\"",
+    "context": "100 ) , function ( subscription , _item , event_loop , counter ) { print ( <TEXT> , counter ) ; if ( counter =",
+    "origin": "existing"
+  },
+  {
+    "id": "3a0a962b12cbb49081ebcff7ba40c2f090c4536efdf37c56775ae2251c4068d1",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/gpio.js",
+    "source": "\"Commencing blinking (PC3)\"",
+    "translation": "\"Spoustim blikani (PC3)\"",
+    "context": "pull : , inMode : , edge : } ) ; print ( <TEXT> ) ; eventLoop . subscribe ( eventLoop .",
+    "origin": "existing"
+  },
+  {
+    "id": "9efb4937e18359f621a7dc1be3abc2132893690af3282e618bd02a5c7c07933b",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/gpio.js",
+    "source": "\"Commencing PWM (PA7)\"",
+    "translation": "\"Spoustim PWM (PA7)\"",
+    "context": "[ led , ! state ] ; } , led , true ) ; print ( <TEXT> ) ; eventLoop . subscribe ( eventLoop .",
+    "origin": "existing"
+  },
+  {
+    "id": "4750e46b150f1f4d56eb9889a080ebc84b2f82030f5b454a14eab55ea0741c45",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/gpio.js",
+    "source": "\"Press the button (PC1)\"",
+    "translation": "\"Stiskni tlacitko (PC1)\"",
+    "context": "+ 1 ) % 101 ] ; } , led2 , 0 ) ; print ( <TEXT> ) ; eventLoop . subscribe ( button .",
+    "origin": "existing"
+  },
+  {
+    "id": "b77c4063e6324b0024cdf0e8220d6352ceb0665f61066783ee010385dd5180da",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/gpio.js",
+    "source": "\"PC0 is at\"",
+    "translation": "\"Napeti na PC0:\"",
+    "context": ". interrupt ( ) , function ( _ , _item , pot ) { print ( <TEXT> , pot . readAnalog ( ) ,",
+    "origin": "existing"
+  },
+  {
+    "id": "fc672a24ba5934fcce112a58418a97bdebec2195df43347a19c5a07b6f0c9dcc",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/gui.js",
+    "source": "\"Stopwatch\"",
+    "translation": "\"Stopky\"",
+    "context": "77 , y : 22 , align : , font : , text : <TEXT> } , { element : , x",
+    "origin": "existing"
+  },
+  {
+    "id": "baefff9da8d7787cb8a0b6af372df59d9993472c8b0f139b3495add116e3dc61",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/gui.js",
+    "source": "\"Back\"",
+    "translation": "\"Zpet\"",
+    "context": "iconData : jsLogo } , { element : , button : , text : <TEXT> } , ] ; let offIcons = [",
+    "origin": "existing"
+  },
+  {
+    "id": "665cfffac46b13eaa63cae250d0a68bc5d145b95ed3f7bd38c8d94962d55d187",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/gui.js",
+    "source": "\"Enter your name\"",
+    "translation": "\"Zadej sve jmeno\"",
+    "context": ": emptyView . make ( ) , keyboard : textInputView . makeWith ( { header : <TEXT> , minLength : 0 , maxLength : 32",
+    "origin": "existing"
+  },
+  {
+    "id": "93374d5b84c6714ce4c52e24b987ea47f0c854ee503a9f86511dade48accff8b",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/gui.js",
+    "source": "\"Look ma, I'm a header text!\"",
+    "translation": "\"Hele, tohle je text hlavicky!\"",
+    "context": ": dialogView . make ( ) , bytekb : byteInputView . makeWith ( { header : <TEXT> , length : 8 , defaultData : Uint8Array",
+    "origin": "existing"
+  },
+  {
+    "id": "7fa55033f7b668882da8164409f3e6dc455e520ec65bd5aa2d0e7704609bec10",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/gui.js",
+    "source": "\"This is a very long string that demonstrates the TextBox view. Use the D-Pad to scroll backwards and forwards.\\nLorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse rhoncus est malesuada quam egestas ultrices. Maecenas non eros a nulla eleifend vulputate et ut risus. Quisque in mauris mattis, venenatis risus eget, aliquam diam. Fusce pretium feugiat mauris, ut faucibus ex volutpat in. Phasellus volutpat ex sed gravida consectetur. Aliquam sed lectus feugiat, tristique lectus et, bibendum lacus. Ut sit amet augue eu sapien elementum aliquam quis vitae tortor. Vestibulum quis commodo odio. In elementum fermentum massa, eu pellentesque nibh cursus at. Integer eleifend lacus nec purus elementum sodales. Nulla elementum neque urna, non vulputate massa semper sed. Fusce ut nisi vitae dui blandit congue pretium vitae turpis.\"",
+    "translation": "\"Tohle je dlouhy text pro ukazku textoveho pole. Pomoci sipky nahoru a dolu muzes posouvat obsah.\\nTato ukazka obsahuje nekolik delsich odstavcu, aby slo vyzkouset posouvani textu na obrazovce. Prvni odstavec ukazuje, jak se radky automaticky zalamuji a jak se lze pohybovat po delsim obsahu. Druhy odstavec obsahuje dalsi vety, aby bylo jasne, ze text pokracuje i mimo aktualne viditelnou cast obrazovky. Treti odstavec slouzi jako doplneni ukazky a pomaha overit, ze posouvani funguje spravne v obou smerech. Pri prochazeni muzes pouzit sipky na ovladaci a vratit se zpet stejnym zpusobem.\"",
+    "context": "x88 ] ) , } ) , longText : textBoxView . makeWith ( { text : <TEXT> , } ) , stopwatchWidget : widget .",
+    "origin": "existing"
+  },
+  {
+    "id": "8e24e56b64215749c734f2075275ad4baaf0f920e196b43af94cecffcc0f8ac3",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/gui.js",
+    "source": "\"Header\"",
+    "translation": "\"Hlavicka\"",
+    "context": "( { } , stopwatchWidgetElements ) , buttonMenu : buttonMenuView . makeWith ( { header : <TEXT> } , [ { type : ,",
+    "origin": "existing"
+  },
+  {
+    "id": "c1863724c8e663682d83f1473557feb55093e1545bfaa63e260f6f78a7ff326b",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/gui.js",
+    "source": "\"Test2\"",
+    "translation": "\"Test 2\"",
+    "context": "type : , label : } , { type : , label : <TEXT> } , ] ) , buttonPanel : buttonPanelView",
+    "origin": "existing"
+  },
+  {
+    "id": "d7e333a60e2cc2182ae08d1c385befce2646c503e21824e5c4b8f3e628bd141b",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/gui.js",
+    "source": "\"Label\"",
+    "translation": "\"Popisek\"",
+    "context": ", { type : , x : 0 , y : 50 , text : <TEXT> , font : } , ] )",
+    "origin": "existing"
+  },
+  {
+    "id": "db3b43104dd54dd348d14372099086d1db5e158c2cab36a68fcb1f2894457882",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/gui.js",
+    "source": "\"One\"",
+    "translation": "\"Jedna\"",
+    "context": "] ) , menu : menuView . makeWith ( { } , [ { label : <TEXT> , icon : settingsIcon } , { label",
+    "origin": "existing"
+  },
+  {
+    "id": "1aa6cec0a58e760a4876934901b4957451c7169935811211694b24fb6b1820bd",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/gui.js",
+    "source": "\"Two\"",
+    "translation": "\"Dva\"",
+    "context": "} , [ { label : , icon : settingsIcon } , { label : <TEXT> , icon : settingsIcon } , { label",
+    "origin": "existing"
+  },
+  {
+    "id": "6e1ff68114eec20e4a97a202e7ae563968da9a78652b14a317f6c1cc8baa5678",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/gui.js",
+    "source": "\"three\"",
+    "translation": "\"Tri\"",
+    "context": "settingsIcon } , { label : , icon : settingsIcon } , { label : <TEXT> , icon : settingsIcon } , ] )",
+    "origin": "existing"
+  },
+  {
+    "id": "b86fd2703bdc7c739fbe87a2de503c7f2661464a1de50afe21e104966f7ddfad",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/gui.js",
+    "source": "\"Number input\"",
+    "translation": "\"Ciselny vstup\"",
+    "context": ": settingsIcon } , ] ) , numberKbd : numberInputView . makeWith ( { header : <TEXT> , defaultValue : 100 , minValue : 0",
+    "origin": "existing"
+  },
+  {
+    "id": "1a259d1ba0a2899256d6f8e80474eb45c3a7389c01b42af648556315fad67bf5",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/gui.js",
+    "source": "\"Hello\"",
+    "translation": "\"Ahoj\"",
+    "context": "maxValue : 200 , } ) , popup : popupView . makeWith ( { header : <TEXT> , text : , } ) ,",
+    "origin": "existing"
+  },
+  {
+    "id": "fadd6c893ef62790ea06123c4ebb21aab71ee12c8a15b26357d0cf4bcd781cb8",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/gui.js",
+    "source": "\"I'm going to be gone\\nin 2 seconds\"",
+    "translation": "\"Zmizim za\\n2 sekundy\"",
+    "context": "} ) , popup : popupView . makeWith ( { header : , text : <TEXT> , } ) , viList : viListView .",
+    "origin": "existing"
+  },
+  {
+    "id": "bd07fd9e6e346181069d4b4ebf7df782fac3d981c1ebefb2315030e44b08ee2b",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/gui.js",
+    "source": "\"One\"",
+    "translation": "\"Jedna\"",
+    "context": "} ) , viList : viListView . makeWith ( { } , [ { label : <TEXT> , variants : [ , ]",
+    "origin": "existing"
+  },
+  {
+    "id": "aa0b543062e196d8ef9880cd7dcd8d4feae33522f426284fadf577f2f7d69187",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/gui.js",
+    "source": "\"Two\"",
+    "translation": "\"Dva\"",
+    "context": "label : , variants : [ , ] } , { label : <TEXT> , variants : [ , ]",
+    "origin": "existing"
+  },
+  {
+    "id": "1de7135e864f7eee1ceb66897aa69115280aebe0c2c0182649fe3ca3237385b2",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/gui.js",
+    "source": "\"Choose a demo\"",
+    "translation": "\"Vyber ukazku\"",
+    "context": "] } , ] ) , demos : submenuView . makeWith ( { header : <TEXT> , } , [ , ,",
+    "origin": "existing"
+  },
+  {
+    "id": "4a66b610c1114979afb6f7f0b65a834f2807f511473bca0cb8831f1bbd7e4f95",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/gui.js",
+    "source": "\"Hourglass screen\"",
+    "translation": "\"Presypaci hodiny\"",
+    "context": ") , demos : submenuView . makeWith ( { header : , } , [ <TEXT> , , , ,",
+    "origin": "existing"
+  },
+  {
+    "id": "d5b481bcf4cef27ecbe43d638e9206071d9a6af0901cec5f54fc460d59523172",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/gui.js",
+    "source": "\"Empty screen\"",
+    "translation": "\"Prazdna obrazovka\"",
+    "context": "demos : submenuView . makeWith ( { header : , } , [ , <TEXT> , , , ,",
+    "origin": "existing"
+  },
+  {
+    "id": "c3947e9ab5508da1329464d1a79463b3f97d10e70e19e7821d5ded1dc28b07af",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/gui.js",
+    "source": "\"Text input & Dialog\"",
+    "translation": "\"Textovy vstup a dialog\"",
+    "context": "submenuView . makeWith ( { header : , } , [ , , <TEXT> , , , ,",
+    "origin": "existing"
+  },
+  {
+    "id": "9ce6620f2485dbde44792bb659565d72e2741c952cc5617c1056cc6bce4f0e24",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/gui.js",
+    "source": "\"Byte input\"",
+    "translation": "\"Bajtovy vstup\"",
+    "context": "makeWith ( { header : , } , [ , , , <TEXT> , , , ,",
+    "origin": "existing"
+  },
+  {
+    "id": "aa7d3971be57b837d01ff9563fb7af42aa06544e1f58e05e6135f290d76ba8f0",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/gui.js",
+    "source": "\"Text box\"",
+    "translation": "\"Textove pole\"",
+    "context": "{ header : , } , [ , , , , <TEXT> , , , ,",
+    "origin": "existing"
+  },
+  {
+    "id": "033a4adf8f938f2e9cb8b61d38b899c68faec93f0bc639708dfaa139b347b226",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/gui.js",
+    "source": "\"File picker\"",
+    "translation": "\"Vyber souboru\"",
+    "context": ": , } , [ , , , , , <TEXT> , , , ,",
+    "origin": "existing"
+  },
+  {
+    "id": "ce1feb5b7ae73f55d5274a7ae3d4a75936038c4d170a76f298144d234f1488fe",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/gui.js",
+    "source": "\"Widget\"",
+    "translation": "\"Prvek\"",
+    "context": ", } , [ , , , , , , <TEXT> , , , ,",
+    "origin": "existing"
+  },
+  {
+    "id": "00aa42a1f1b106035b7d5cb5bead1007c025268c7cc9110d9738d5676635929c",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/gui.js",
+    "source": "\"Button menu\"",
+    "translation": "\"Nabidka tlacitek\"",
+    "context": ", [ , , , , , , , <TEXT> , , , ,",
+    "origin": "existing"
+  },
+  {
+    "id": "a2ebdcffef5d6c59c1cf3eb8fac2d02a0fdd57c3d63e51bfea596d70c33e5c73",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/gui.js",
+    "source": "\"Button panel\"",
+    "translation": "\"Panel tlacitek\"",
+    "context": ", , , , , , , , <TEXT> , , , ,",
+    "origin": "existing"
+  },
+  {
+    "id": "3d62b2016936a93053092a296cc9f67dc90cf4fcaad8b7ddc3de0f1a426a78d9",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/gui.js",
+    "source": "\"Number input\"",
+    "translation": "\"Ciselny vstup\"",
+    "context": ", , , , , , , , <TEXT> , , , , ]",
+    "origin": "existing"
+  },
+  {
+    "id": "a66a2e68f553fdc40e02f64b4bf88b22a720cfb22b8975e941a36d7d3116b001",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/gui.js",
+    "source": "\"Popup\"",
+    "translation": "\"Vyskakovaci okno\"",
+    "context": ", , , , , , , , <TEXT> , , , ] ) ,",
+    "origin": "existing"
+  },
+  {
+    "id": "da25fa249341bf10f63965891d676b14a9cd0d3e64d94914d3d01a23ce252b28",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/gui.js",
+    "source": "\"Var. item list\"",
+    "translation": "\"Seznam promennych polozek\"",
+    "context": ", , , , , , , , <TEXT> , , ] ) , } ;",
+    "origin": "existing"
+  }
+]

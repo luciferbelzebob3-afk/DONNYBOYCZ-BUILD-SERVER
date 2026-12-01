@@ -1,0 +1,1602 @@
+[
+  {
+    "id": "b946c00702f5609debb1ea031b85134cb45dd27fa7b97f750f02c9aa8cb65a3f",
+    "path": "applications/services/cli/cli_command_gpio.c",
+    "source": "\"Err: pin %s is not set as an output.\"",
+    "translation": "\"Chyba: pin %s neni nastaven jako vystup.\"",
+    "context": "port , gpio_pins [ num ] . pin - > pin ) ) { printf ( <TEXT> , gpio_pins [ num ] . name )",
+    "origin": "existing"
+  },
+  {
+    "id": "a9d25db284f41cf352169e6a8f69f4d6fc806007a2cd1a3c01dad6e622da263a",
+    "path": "applications/services/cli/cli_command_gpio.c",
+    "source": "\"Setting this pin may damage hardware. Are you sure you want to continue? (y/n)?\\r\\n\"",
+    "translation": "\"Nastaveni tohoto pinu muze poskodit hardware. Opravdu pokracovat? (y/n)?\\r\\n\"",
+    "context": "; return ; } if ( gpio_pins [ num ] . debug ) { printf ( <TEXT> ) ; char c = getchar ( )",
+    "origin": "existing"
+  },
+  {
+    "id": "d4a0d3376ef5261a26b8f2db6eacb86898ad33c9a951fb199fdff961eeb1e054",
+    "path": "applications/services/cli/cli_command_gpio.c",
+    "source": "\"Cancelled.\\r\\n\"",
+    "translation": "\"Zruseno.\\r\\n\"",
+    "context": "if ( c ! = 'y' & & c ! = 'Y' ) { printf ( <TEXT> ) ; return ; } } furi_hal_gpio_write (",
+    "origin": "existing"
+  },
+  {
+    "id": "f0a13e87e81147748dc0273776faf50a24a57c66be32ed024146e1bf0faacb9a",
+    "path": "applications/services/cli/cli_main_commands.c",
+    "source": "\"Uptime: %luh%lum%lus\"",
+    "translation": "\"Doba behu: %luh%lum%lus\"",
+    "context": "context ) ; uint32_t uptime = furi_get_tick ( ) / furi_kernel_get_tick_frequency ( ) ; printf ( <TEXT> , uptime / 60 / 60 , uptime",
+    "origin": "existing"
+  },
+  {
+    "id": "8cafd8390fa253e8e5ab61fdcaa8a6cb8f1ec2bc2cb52c86829154c1eb1b33f1",
+    "path": "applications/services/cli/cli_main_commands.c",
+    "source": "\"Invalid datetime format, use `%s`. sscanf %d %s\"",
+    "translation": "\"Neplatny format data a casu, pouzij `%s`. sscanf %d %s\"",
+    "context": "datetime . year = year ; if ( ret ! = 7 ) { printf ( <TEXT> , , ret , furi_string_get_cstr ( args",
+    "origin": "existing"
+  },
+  {
+    "id": "4581c5a5249f096f91b4c32c13774bd52f464f23f985cdd169e22904e3f3888d",
+    "path": "applications/services/cli/cli_main_commands.c",
+    "source": "\"Invalid datetime data\"",
+    "translation": "\"Neplatne datum a cas\"",
+    "context": "; return ; } if ( ! datetime_validate_datetime ( & datetime ) ) { printf ( <TEXT> ) ; return ; } furi_hal_rtc_set_datetime ( &",
+    "origin": "existing"
+  },
+  {
+    "id": "e989c4d3eee40c384199145998f364c36a4491d7d94942c6e30a69bc4838d244",
+    "path": "applications/services/cli/cli_main_commands.c",
+    "source": "\"New datetime is: \"",
+    "translation": "\"Nove datum a cas: \"",
+    "context": "; } furi_hal_rtc_set_datetime ( & datetime ) ; furi_hal_rtc_get_datetime ( & datetime ) ; printf ( <TEXT> CLI_DATE_FORMAT , datetime . year , datetime .",
+    "origin": "existing"
+  },
+  {
+    "id": "2962a14ca1dad79d54f1d3796c1f9604af3a45cfdf0a210b13aac4adc73b386c",
+    "path": "applications/services/cli/cli_main_commands.c",
+    "source": "\"Current log level: %s\\r\\n\"",
+    "translation": "\"Aktualni uroven zaznamu: %s\\r\\n\"",
+    "context": "char * current_level ; furi_log_level_to_string ( furi_log_get_level ( ) , & current_level ) ; printf ( <TEXT> , current_level ) ; FuriLogHandler log_handler = {",
+    "origin": "existing"
+  },
+  {
+    "id": "4f6dfb444181d01a35f2a027c355ca2311362229c10fd092392f8f31012c0070",
+    "path": "applications/services/cli/cli_main_commands.c",
+    "source": "\"Use <log ?> to list available log levels\\r\\n\"",
+    "translation": "\"Pouzij <log ?> pro seznam dostupnych urovni zaznamu\\r\\n\"",
+    "context": "cli_command_log_tx_callback , . context = pipe , } ; furi_log_add_handler ( log_handler ) ; printf ( <TEXT> ) ; printf ( ) ; while",
+    "origin": "existing"
+  },
+  {
+    "id": "97de92648859b702c1bfbacfbd75d74a92b4bfbf139be5cb710b18aecb550ba5",
+    "path": "applications/services/cli/cli_main_commands.c",
+    "source": "\"Press CTRL+C to stop...\\r\\n\"",
+    "translation": "\"Stiskni CTRL+C pro zastaveni...\\r\\n\"",
+    "context": "pipe , } ; furi_log_add_handler ( log_handler ) ; printf ( ) ; printf ( <TEXT> ) ; while ( ! cli_is_pipe_broken_or_is_etx_next_char ( pipe",
+    "origin": "existing"
+  },
+  {
+    "id": "79f27b9c8d9a7621734c49f12e375f657a7d8bc58a6c8985cb02f44cc5cfbb50",
+    "path": "applications/services/cli/cli_main_commands.c",
+    "source": "\"Debug disabled.\"",
+    "translation": "\"Ladeni vypnuto.\"",
+    "context": "! furi_string_cmp ( args , ) ) { furi_hal_rtc_reset_flag ( FuriHalRtcFlagDebug ) ; printf ( <TEXT> ) ; } else if ( ! furi_string_cmp",
+    "origin": "existing"
+  },
+  {
+    "id": "6e03c3929889ac2d40e2c1119559ef48f55b037bfa79938748dcb17a99296995",
+    "path": "applications/services/cli/cli_main_commands.c",
+    "source": "\"Debug enabled.\"",
+    "translation": "\"Ladeni zapnuto.\"",
+    "context": "! furi_string_cmp ( args , ) ) { furi_hal_rtc_set_flag ( FuriHalRtcFlagDebug ) ; printf ( <TEXT> ) ; } else { cli_print_usage (",
+    "origin": "existing"
+  },
+  {
+    "id": "5067fd66f9bed2ef3db8fb3186e5fc33e9326f8b82ae80d7ab99e66aae572afa",
+    "path": "applications/services/cli/cli_main_commands.c",
+    "source": "\"Heap tracking disabled\"",
+    "translation": "\"Sledovani haldy vypnuto\"",
+    "context": "! furi_string_cmp ( args , ) ) { furi_hal_rtc_set_heap_track_mode ( FuriHalRtcHeapTrackModeNone ) ; printf ( <TEXT> ) ; } else if ( ! furi_string_cmp",
+    "origin": "existing"
+  },
+  {
+    "id": "943ac0caf9f51dfc937d230b87eb98b5800aac3d5084e81bae0aeebca43f5850",
+    "path": "applications/services/cli/cli_main_commands.c",
+    "source": "\"Heap tracking enabled for application main thread\"",
+    "translation": "\"Sledovani haldy zapnuto pro hlavni vlakno aplikace\"",
+    "context": "! furi_string_cmp ( args , ) ) { furi_hal_rtc_set_heap_track_mode ( FuriHalRtcHeapTrackModeMain ) ; printf ( <TEXT> ) ; # ifdef FURI_DEBUG } else if",
+    "origin": "existing"
+  },
+  {
+    "id": "82495179de7a71556cab82c21176ac01834cb4d7e266d32ec39ec812b302cc8a",
+    "path": "applications/services/cli/cli_main_commands.c",
+    "source": "\"Heap tracking enabled for application main and child threads\"",
+    "translation": "\"Sledovani haldy zapnuto pro hlavni a podrizena vlakna aplikace\"",
+    "context": "! furi_string_cmp ( args , ) ) { furi_hal_rtc_set_heap_track_mode ( FuriHalRtcHeapTrackModeTree ) ; printf ( <TEXT> ) ; } else if ( ! furi_string_cmp",
+    "origin": "existing"
+  },
+  {
+    "id": "ed0c9d67bd32342c76e69d0b5dcefd8df5596b8e1870b4cab12162d0a6afbfc7",
+    "path": "applications/services/cli/cli_main_commands.c",
+    "source": "\"Heap tracking enabled for all threads\"",
+    "translation": "\"Sledovani haldy zapnuto pro vsechna vlakna\"",
+    "context": "! furi_string_cmp ( args , ) ) { furi_hal_rtc_set_heap_track_mode ( FuriHalRtcHeapTrackModeAll ) ; printf ( <TEXT> ) ; # endif } else { cli_print_usage",
+    "origin": "existing"
+  },
+  {
+    "id": "1f1e70f40a69350826c41c6ac70af7aa3c0dc3d3a29ad334eb00957e8e20c9dc",
+    "path": "applications/services/cli/cli_main_commands.c",
+    "source": "\"Usage:\\r\\n\"",
+    "translation": "\"Pouziti:\\r\\n\"",
+    "context": "furi_string_get_cstr ( args ) ) ; } } void cli_command_sysctl_print_usage ( void ) { printf ( <TEXT> ) ; printf ( ) ; printf",
+    "origin": "existing"
+  },
+  {
+    "id": "921c498f7587c951d6ccc2f16768efc67774df5366e89b687165e2fe71cce5e2",
+    "path": "applications/services/cli/cli_main_commands.c",
+    "source": "\"Cmd list:\\r\\n\"",
+    "translation": "\"Seznam prikazu:\\r\\n\"",
+    "context": "( void ) { printf ( ) ; printf ( ) ; printf ( <TEXT> ) ; printf ( ) ; #",
+    "origin": "existing"
+  },
+  {
+    "id": "0f0c2563c85beb540c5e96d38120f7e97c72b36496b4fe82d24b23a9d2970d7c",
+    "path": "applications/services/cli/cli_main_commands.c",
+    "source": "\"\\tdebug <0|1>\\t - Enable or disable system debug\\r\\n\"",
+    "translation": "\"\\tdebug <0|1>\\t - Zapnout nebo vypnout ladeni systemu\\r\\n\"",
+    "context": "( ) ; printf ( ) ; printf ( ) ; printf ( <TEXT> ) ; # ifdef FURI_DEBUG printf (",
+    "origin": "existing"
+  },
+  {
+    "id": "843b0ccfdad8f91dced2658df814908b70348a6dd3179018376da26d6daff046",
+    "path": "applications/services/cli/cli_main_commands.c",
+    "source": "\"\\theap_track <none|main|tree|all>\\t - Set heap allocation tracking mode\\r\\n\"",
+    "translation": "\"\\theap_track <none|main|tree|all>\\t - Nastavit rezim sledovani alokaci haldy\\r\\n\"",
+    "context": "; printf ( ) ; printf ( ) ; # ifdef FURI_DEBUG printf ( <TEXT> ) ; # else printf ( )",
+    "origin": "existing"
+  },
+  {
+    "id": "195a7aa1ea716245c0607a411d70d5992807da3a204731a5ceab800fa3905162",
+    "path": "applications/services/cli/cli_main_commands.c",
+    "source": "\"\\theap_track <none|main>\\t - Set heap allocation tracking mode\\r\\n\"",
+    "translation": "\"\\theap_track <none|main>\\t - Nastavit rezim sledovani haldy\\r\\n\"",
+    "context": "( ) ; # ifdef FURI_DEBUG printf ( ) ; # else printf ( <TEXT> ) ; # endif } void cli_command_sysctl (",
+    "origin": "existing"
+  },
+  {
+    "id": "47bf1e18e4387ca271d53721327793720d0aaaf3e97d0cd94f4b46087f80abac",
+    "path": "applications/services/cli/cli_main_commands.c",
+    "source": "\"Flipper is in stealth mode. Unmute the device to control vibration.\"",
+    "translation": "\"Flipper je v tichem rezimu. Zapni zvuk zarizeni pro ovladani vibraci.\"",
+    "context": "args , ) ) { if ( furi_hal_rtc_is_flag_set ( FuriHalRtcFlagStealthMode ) ) { printf ( <TEXT> ) ; return ; } NotificationApp * notification",
+    "origin": "existing"
+  },
+  {
+    "id": "f989b594d343f204648ff89dfdac186019ae7dec90b8e1996122b610d6747471",
+    "path": "applications/services/cli/cli_main_commands.c",
+    "source": "\"Vibro is disabled in settings. Enable it to control vibration.\"",
+    "translation": "\"Vibrace jsou vypnute v nastaveni. Zapni je pro ovladani vibraci.\"",
+    "context": "vibro_on ) { notification_message_block ( notification , & sequence_set_vibro_on ) ; } else { printf ( <TEXT> ) ; } furi_record_close ( RECORD_NOTIFICATION ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "1aa26f7ee056c938e67331f709f4e839e824cb0eb6a0ea716f1fbff44f9d4736",
+    "path": "applications/services/cli/cli_main_commands.c",
+    "source": "\"Threads: %zu, ISR Time: %0.2f%%, Uptime: %luh%lum%lus\"",
+    "translation": "\"Vlakna: %zu, cas ISR: %0.2f%%, doba behu: %luh%lum%lus\"",
+    "context": ", ) ) ; uint32_t uptime = tick / furi_kernel_get_tick_frequency ( ) ; printf ( <TEXT> ANSI_ERASE_LINE ( ANSI_ERASE_FROM_CURSOR_TO_END ) , furi_thread_list_size (",
+    "origin": "existing"
+  },
+  {
+    "id": "eeee5c7237261fec7246f3bf1be76dc1e92baa29677fe908a0185eef271103af",
+    "path": "applications/services/cli/cli_main_commands.c",
+    "source": "\"Heap: total %zu, free %zu, minimum %zu, max block %zu\"",
+    "translation": "\"Halda: celkem %zu, volno %zu, minimum %zu, max. blok %zu\"",
+    "context": "/ 60 , uptime / 60 % 60 , uptime % 60 ) ; printf ( <TEXT> ANSI_ERASE_LINE ( ANSI_ERASE_FROM_CURSOR_TO_END ) ANSI_ERASE_LINE ( ANSI_ERASE_FROM_CURSOR_TO_END",
+    "origin": "existing"
+  },
+  {
+    "id": "30e9cab0b276e8240e12588d22aa3cd998b44444fed9df554a450fdb038aad49",
+    "path": "applications/services/cli/cli_main_commands.c",
+    "source": "\"AppID\"",
+    "translation": "\"ID aplikace\"",
+    "context": ") , memmgr_heap_get_max_free_block ( ) ) ; printf ( ANSI_ERASE_LINE ( ANSI_ERASE_FROM_CURSOR_TO_END ) , <TEXT> , , , ,",
+    "origin": "existing"
+  },
+  {
+    "id": "95be8a5f4b350d95400a3b817d9bf06c5f845ccbcd724a157eea30ad9d1c552f",
+    "path": "applications/services/cli/cli_main_commands.c",
+    "source": "\"Name\"",
+    "translation": "\"Nazev\"",
+    "context": "memmgr_heap_get_max_free_block ( ) ) ; printf ( ANSI_ERASE_LINE ( ANSI_ERASE_FROM_CURSOR_TO_END ) , , <TEXT> , , , ,",
+    "origin": "existing"
+  },
+  {
+    "id": "d7364638abbd6c2c26c8af40ff44fd773659f44b89b28ce4edffdbbdc5a9ca10",
+    "path": "applications/services/cli/cli_main_commands.c",
+    "source": "\"State\"",
+    "translation": "\"Stav\"",
+    "context": ") ) ; printf ( ANSI_ERASE_LINE ( ANSI_ERASE_FROM_CURSOR_TO_END ) , , , <TEXT> , , , ,",
+    "origin": "existing"
+  },
+  {
+    "id": "6c660f5530e4d2949426852343abf7deb195b65bbec3e96d179ea11e7c558553",
+    "path": "applications/services/cli/cli_main_commands.c",
+    "source": "\"Prio\"",
+    "translation": "\"Priorita\"",
+    "context": "; printf ( ANSI_ERASE_LINE ( ANSI_ERASE_FROM_CURSOR_TO_END ) , , , , <TEXT> , , , ,",
+    "origin": "existing"
+  },
+  {
+    "id": "c27fe0df8ea3178db0480fe7e8eddfc484275733cf90641c6bc5a3fe2b77035d",
+    "path": "applications/services/cli/cli_main_commands.c",
+    "source": "\"Stack start\"",
+    "translation": "\"Zacatek zasobniku\"",
+    "context": "( ANSI_ERASE_LINE ( ANSI_ERASE_FROM_CURSOR_TO_END ) , , , , , <TEXT> , , , ,",
+    "origin": "existing"
+  },
+  {
+    "id": "8fafd235902f14ff78f47ad9f3ace086603364ea5eb1d8c240d65b2fe4d41e67",
+    "path": "applications/services/cli/cli_main_commands.c",
+    "source": "\"Stack\"",
+    "translation": "\"Zasobnik\"",
+    "context": "ANSI_ERASE_LINE ( ANSI_ERASE_FROM_CURSOR_TO_END ) , , , , , , <TEXT> , , , ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "7d76ea2f2d99633a2186471d69d7193f0028efac92f43781740ff6fee5f66907",
+    "path": "applications/services/cli/cli_main_commands.c",
+    "source": "\"Stack Min\"",
+    "translation": "\"Min. zasobnik\"",
+    "context": "ANSI_ERASE_FROM_CURSOR_TO_END ) , , , , , , , <TEXT> , , ) ; for (",
+    "origin": "existing"
+  },
+  {
+    "id": "b431723691d6556889e183200e80bf2261320689e88c6351bd1993f49b2526e1",
+    "path": "applications/services/cli/cli_main_commands.c",
+    "source": "\"Heap\"",
+    "translation": "\"Halda\"",
+    "context": ", , , , , , , , <TEXT> , ) ; for ( size_t i",
+    "origin": "existing"
+  },
+  {
+    "id": "4fecba123f9ba4f172985c60b3226c890077adc95d69090f858a9894f325f1f7",
+    "path": "applications/services/cli/cli_main_commands.c",
+    "source": "\"Free heap size: %zu\\r\\n\"",
+    "translation": "\"Volna pamet haldy: %zu\\r\\n\"",
+    "context": "( pipe ) ; UNUSED ( args ) ; UNUSED ( context ) ; printf ( <TEXT> , memmgr_get_free_heap ( ) ) ; printf (",
+    "origin": "existing"
+  },
+  {
+    "id": "107694642006b6b7ba491d79b32c2acd60121d484e3990f7f7c6b11fda941a82",
+    "path": "applications/services/cli/cli_main_commands.c",
+    "source": "\"Total heap size: %zu\\r\\n\"",
+    "translation": "\"Celkem pameti haldy: %zu\\r\\n\"",
+    "context": "UNUSED ( context ) ; printf ( , memmgr_get_free_heap ( ) ) ; printf ( <TEXT> , memmgr_get_total_heap ( ) ) ; printf (",
+    "origin": "existing"
+  },
+  {
+    "id": "47ed5b3dcff48a41338e86d36fa3669f47c7dc0413105d772aa7e44fd7f0e734",
+    "path": "applications/services/cli/cli_main_commands.c",
+    "source": "\"Minimum heap size: %zu\\r\\n\"",
+    "translation": "\"Minimum volne haldy: %zu\\r\\n\"",
+    "context": "memmgr_get_free_heap ( ) ) ; printf ( , memmgr_get_total_heap ( ) ) ; printf ( <TEXT> , memmgr_get_minimum_free_heap ( ) ) ; printf (",
+    "origin": "existing"
+  },
+  {
+    "id": "9ab2bddc109ef166fdabb29ada42e2dd954b1da681b95de55280b78bed431f8b",
+    "path": "applications/services/cli/cli_main_commands.c",
+    "source": "\"Maximum heap block: %zu\\r\\n\"",
+    "translation": "\"Nejvetsi blok haldy: %zu\\r\\n\"",
+    "context": "memmgr_get_total_heap ( ) ) ; printf ( , memmgr_get_minimum_free_heap ( ) ) ; printf ( <TEXT> , memmgr_heap_get_max_free_block ( ) ) ; printf (",
+    "origin": "existing"
+  },
+  {
+    "id": "6c59946b547b1993d7da67b2652a59eb00dc7c6d61ef3b73ffa51dc61575574d",
+    "path": "applications/services/cli/cli_main_commands.c",
+    "source": "\"Pool free: %zu\\r\\n\"",
+    "translation": "\"Volna pamet poolu: %zu\\r\\n\"",
+    "context": "memmgr_get_minimum_free_heap ( ) ) ; printf ( , memmgr_heap_get_max_free_block ( ) ) ; printf ( <TEXT> , memmgr_pool_get_free ( ) ) ; printf (",
+    "origin": "existing"
+  },
+  {
+    "id": "f781753f929abd13fe7fce8704cb6ce74053a406abc20553aa0cf34a711a0429",
+    "path": "applications/services/cli/cli_main_commands.c",
+    "source": "\"Maximum pool block: %zu\\r\\n\"",
+    "translation": "\"Nejvetsi blok poolu: %zu\\r\\n\"",
+    "context": "memmgr_heap_get_max_free_block ( ) ) ; printf ( , memmgr_pool_get_free ( ) ) ; printf ( <TEXT> , memmgr_pool_get_max_block ( ) ) ; } void",
+    "origin": "existing"
+  },
+  {
+    "id": "e00ca6ab70a11eb5829fde61647e7bf2962a2ba7701442b007e882e2f3550b1e",
+    "path": "applications/services/cli/cli_main_commands.c",
+    "source": "\"Scanning external i2c on PC0(SCL)/PC1(SDA)\\r\\n\"",
+    "translation": "\"Skenuji externi I2C na PC0(SCL)/PC1(SDA)\\r\\n\"",
+    "context": "args ) ; UNUSED ( context ) ; furi_hal_i2c_acquire ( & furi_hal_i2c_handle_external ) ; printf ( <TEXT> ) ; printf ( )",
+    "origin": "existing"
+  },
+  {
+    "id": "c750f8b813490fcb3fd2ad9548ac805fc918040e6a932b829f1e47e6f5aee61d",
+    "path": "applications/services/cli/cli_main_commands.c",
+    "source": "\"Clock: 100khz, 7bit address\\r\\n\"",
+    "translation": "\"Takt: 100 kHz, 7bitova adresa\\r\\n\"",
+    "context": ") ; UNUSED ( context ) ; furi_hal_i2c_acquire ( & furi_hal_i2c_handle_external ) ; printf ( <TEXT> ) ; printf ( ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "26cbc8cf03d63905d47bb483545c53f61a5f0511cb98c6e7ef0c911fd28ad56e",
+    "path": "applications/services/cli/cli_main_shell.c",
+    "source": "\"Welcome to Flipper Zero Command Line Interface!\\r\\n\"",
+    "translation": "\"Vitej v prikazove radce Flipper Zero!\\r\\n\"",
+    "context": "ANSI_FG_BR_WHITE <TEXT> ANSI_RESET ) ; const Version",
+    "origin": "existing"
+  },
+  {
+    "id": "1b7891a2fc1a8e52cd14eacc3afd91d0ed82a54e973a8befd7b289206a6088c4",
+    "path": "applications/services/cli/cli_main_shell.c",
+    "source": "\"Read the manual: https://docs.flipper.net/zero/development/cli\\r\\n\"",
+    "translation": "\"Navod najdes zde: https://docs.flipper.net/zero/development/cli\\r\\n\"",
+    "context": "ANSI_FG_BR_WHITE <TEXT> ANSI_RESET ) ; const Version *",
+    "origin": "existing"
+  },
+  {
+    "id": "8563a3cf0f6e3f095e73f0998366ce2ba62c9a7a08cc710ea55a8804c550a5ba",
+    "path": "applications/services/cli/cli_main_shell.c",
+    "source": "\"Run `help` or `?` to list available commands\\r\\n\"",
+    "translation": "\"Zadej `help` nebo `?` pro seznam dostupnych prikazu\\r\\n\"",
+    "context": "ANSI_FG_BR_WHITE <TEXT> ANSI_RESET ) ; const Version * firmware_version",
+    "origin": "existing"
+  },
+  {
+    "id": "e81a806be94ff68c373dbc2ca97cd34ea0fe5f7d5ebb23ff5831c68795de1867",
+    "path": "applications/services/cli/cli_main_shell.c",
+    "source": "\"Firmware version: %s %s (%s%s built on %s)\\r\\n\"",
+    "translation": "\"Verze firmwaru: %s %s (%s%s sestaveno %s)\\r\\n\"",
+    "context": "const Version * firmware_version = furi_hal_version_get_firmware_version ( ) ; if ( firmware_version ) { printf ( <TEXT> , version_get_gitbranch ( firmware_version ) , version_get_version (",
+    "origin": "existing"
+  },
+  {
+    "id": "c300c57f6cfd69dc094d4a7662a24febddb85d433008b383746504798a979699",
+    "path": "applications/services/cli/commands/buzzer.c",
+    "source": "\"Flipper is in stealth mode. Unmute the device to control buzzer.\"",
+    "translation": "\"Flipper je v tichem rezimu. Zapni zvuk zarizeni pro ovladani bzucaku.\"",
+    "context": ") ) ; break ; } if ( furi_hal_rtc_is_flag_set ( FuriHalRtcFlagStealthMode ) ) { printf ( <TEXT> ) ; break ; } if ( fabsf",
+    "origin": "existing"
+  },
+  {
+    "id": "98854982e1d4ff06095b0d4f6e27e2530c186f45cfe0ebcae4252690957ddc9b",
+    "path": "applications/services/cli/commands/buzzer.c",
+    "source": "\"Sound is disabled in settings. Increase volume to control buzzer.\"",
+    "translation": "\"Zvuk je vypnuty v nastaveni. Zvys hlasitost pro ovladani bzucaku.\"",
+    "context": "( fabsf ( notification - > settings . speaker_volume ) < BUZZER_VOLUME_EPSILON ) { printf ( <TEXT> ) ; break ; } if ( furi_string_cmp",
+    "origin": "existing"
+  },
+  {
+    "id": "32c1beb518cc78e716f37a72647d0deae38248c5460af87e585a72729aec1869",
+    "path": "applications/services/cli/commands/hello_world.c",
+    "source": "\"Hello, World!\"",
+    "translation": "\"Ahoj, svete!\"",
+    "context": "( pipe ) ; UNUSED ( args ) ; UNUSED ( context ) ; puts ( <TEXT> ) ; } CLI_COMMAND_INTERFACE ( hello_world , execute",
+    "origin": "existing"
+  },
+  {
+    "id": "c50bbce296c0762af441f8f0edb3a8b4f1aa89b97172e1e4aa59d3e1ffc954f5",
+    "path": "applications/services/cli/commands/neofetch.c",
+    "source": "\"charging\"",
+    "translation": "\"nabiji se\"",
+    "context": "charge_percent < 100 ) & & ( ! furi_hal_power_is_charging_done ( ) ) ) { charge_state = <TEXT> ; } else { charge_state = ;",
+    "origin": "existing"
+  },
+  {
+    "id": "3c64a1bf0dac612c4ee08cc17031afdd2bbaa46279c9ca044848f1d2ad86ef76",
+    "path": "applications/services/cli/commands/neofetch.c",
+    "source": "\"charged\"",
+    "translation": "\"nabito\"",
+    "context": "! furi_hal_power_is_charging_done ( ) ) ) { charge_state = ; } else { charge_state = <TEXT> ; } } else { charge_state =",
+    "origin": "existing"
+  },
+  {
+    "id": "79d93e65fb31947a95812d404c5a5b101fd5f17967990cbe9a423459db211a16",
+    "path": "applications/services/cli/commands/neofetch.c",
+    "source": "\"discharging\"",
+    "translation": "\"vybiji se\"",
+    "context": "= ; } else { charge_state = ; } } else { charge_state = <TEXT> ; } uint32_t uptime = furi_get_tick ( )",
+    "origin": "existing"
+  },
+  {
+    "id": "a512b5f28dbb8d4120efe9c980b052a828aebb8a85aa69b83345931cd8a5cdcd",
+    "path": "applications/services/cli/commands/neofetch.c",
+    "source": "\"OS\"",
+    "translation": "\"System\"",
+    "context": ": printf ( ANSI_RESET , delimiter ) ; break ; case 2 : printf ( <TEXT> ANSI_RESET , version_get_version ( version ) ,",
+    "origin": "existing"
+  },
+  {
+    "id": "e4d2e0a8215f4f1ab0b70c11ffee11be98d19b1519131b3c85a5820eb36eeb66",
+    "path": "applications/services/cli/commands/neofetch.c",
+    "source": "\"Host\"",
+    "translation": "\"Hostitel\"",
+    "context": "( version ) , major , minor ) ; break ; case 3 : printf ( <TEXT> ANSI_RESET , furi_hal_version_get_model_code ( ) , furi_hal_version_get_device_name_ptr",
+    "origin": "existing"
+  },
+  {
+    "id": "325ba72b3a0b22fd4f1dec7daa95a1d80d7b69958ea8603cee88f7c2267ae6b0",
+    "path": "applications/services/cli/commands/neofetch.c",
+    "source": "\"Kernel\"",
+    "translation": "\"Jadro\"",
+    "context": "furi_hal_version_get_model_code ( ) , furi_hal_version_get_device_name_ptr ( ) ) ; break ; case 4 : printf ( <TEXT> ANSI_RESET , tskKERNEL_VERSION_MAJOR , tskKERNEL_VERSION_MINOR , tskKERNEL_VERSION_BUILD",
+    "origin": "existing"
+  },
+  {
+    "id": "2b8b2e20b62e6cbc2c0b58aecdc3297efdbc3423c2e183d6493ff90891e5b430",
+    "path": "applications/services/cli/commands/neofetch.c",
+    "source": "\"Uptime\"",
+    "translation": "\"Doba behu\"",
+    "context": ", tskKERNEL_VERSION_MAJOR , tskKERNEL_VERSION_MINOR , tskKERNEL_VERSION_BUILD ) ; break ; case 5 : printf ( <TEXT> ANSI_RESET , uptime / 60 / 60",
+    "origin": "existing"
+  },
+  {
+    "id": "a7a4532323ab143c8e6604641bf2ddb6507cc325ff8fd7af3ff031826d1a3b60",
+    "path": "applications/services/cli/commands/neofetch.c",
+    "source": "\"Display\"",
+    "translation": "\"Displej\"",
+    "context": "60 % 60 , uptime % 60 ) ; break ; case 6 : printf ( <TEXT> ANSI_RESET ) ; break ; case 7",
+    "origin": "existing"
+  },
+  {
+    "id": "de4d06759f5ae35eb191f1a92b0379979208d222c6f488a43a662e3d8662fcd1",
+    "path": "applications/services/cli/commands/neofetch.c",
+    "source": "\"CPU\"",
+    "translation": "\"Procesor\"",
+    "context": "8 : printf ( ANSI_RESET ) ; break ; case 9 : printf ( <TEXT> ANSI_RESET ) ; break ; case 10",
+    "origin": "existing"
+  },
+  {
+    "id": "10054870b5fde42f3287042b643a930e74c101d8481d20d7c75c49b2f6008611",
+    "path": "applications/services/cli/commands/neofetch.c",
+    "source": "\"Memory\"",
+    "translation": "\"Pamet\"",
+    "context": "9 : printf ( ANSI_RESET ) ; break ; case 10 : printf ( <TEXT> ANSI_RESET , heap_used , heap_total , heap_percent",
+    "origin": "existing"
+  },
+  {
+    "id": "fb7d3125d2668d516b40a8d4a96896102a476eb2d45f9d323fd3160e35c7d631",
+    "path": "applications/services/cli/commands/neofetch.c",
+    "source": "\"Battery\"",
+    "translation": "\"Baterie\"",
+    "context": ", ext_used , ext_total , ext_percent ) ; break ; case 12 : printf ( <TEXT> ANSI_RESET ANSI_RESET , charge_percent , charge_state )",
+    "origin": "existing"
+  },
+  {
+    "id": "7d21068381e9efc1cbe91b4c7d305da81ea6da785f2fa0885355459ca82eb01e",
+    "path": "applications/services/cli/commands/subshell_demo.c",
+    "source": "\"|            Hello world!            |\\r\\n\"",
+    "translation": "\"|            Ahoj svete!            |\\r\\n\"",
+    "context": "( context ) ; printf ( ) ; printf ( ) ; printf ( <TEXT> ) ; printf ( ANSI_FG_GREEN ANSI_RESET",
+    "origin": "existing"
+  },
+  {
+    "id": "e3ada6ee34e300b206fae2caf993eed0cad137f8ebf7b8649d4f9949ac44a2fa",
+    "path": "applications/services/cli/commands/subshell_demo.c",
+    "source": "\"| This is the \"",
+    "translation": "\"| Toto je \"",
+    "context": "( ) ; printf ( ) ; printf ( ) ; printf ( <TEXT> ANSI_FG_GREEN ANSI_RESET ANSI_FG_BLUE ANSI_RESET",
+    "origin": "existing"
+  },
+  {
+    "id": "f2a2f7f9995a8571aa48f320119a8d14a30eee8d7622fde45193edf02c7b6c60",
+    "path": "applications/services/cli/commands/subshell_demo.c",
+    "source": "\" for our \"",
+    "translation": "\" pro nas \"",
+    "context": "printf ( ) ; printf ( ) ; printf ( ANSI_FG_GREEN ANSI_RESET <TEXT> ANSI_FG_BLUE ANSI_RESET ) ; printf (",
+    "origin": "existing"
+  },
+  {
+    "id": "6a8ab43a59df99ebb43fb407f9e5598c0d7dc4e7884d5c1303dc0ee66d99b1b1",
+    "path": "applications/services/crypto/crypto_cli.c",
+    "source": "\"Usage:\\r\\n\"",
+    "translation": "\"Pouziti:\\r\\n\"",
+    "context": "toolbox / cli / cli_ansi . h > void crypto_cli_print_usage ( void ) { printf ( <TEXT> ) ; printf ( ) ; printf",
+    "origin": "existing"
+  },
+  {
+    "id": "fe08b758b353d757cad65c85dac64be22d94c0ef2524cfc9d7d4294d7a89c238",
+    "path": "applications/services/crypto/crypto_cli.c",
+    "source": "\"Cmd list:\\r\\n\"",
+    "translation": "\"Seznam prikazu:\\r\\n\"",
+    "context": "( void ) { printf ( ) ; printf ( ) ; printf ( <TEXT> ) ; printf ( ) ; printf",
+    "origin": "existing"
+  },
+  {
+    "id": "90e7a5a7710a181b685a1b33af3d14f0bc282263e5c5b21840a1731cdd85be90",
+    "path": "applications/services/crypto/crypto_cli.c",
+    "source": "\"\\tencrypt <key_slot:int> <iv:hex>\\t - Using key from secure enclave and IV encrypt plain text with AES256CBC and encode to hex\\r\\n\"",
+    "translation": "\"\\tencrypt <key_slot:int> <iv:hex>\\t - Pomoci klice ze zabezpeceneho uloziste a IV zasifruje otevreny text pomoci AES256CBC a zakoduje ho do hexu\\r\\n\"",
+    "context": "( ) ; printf ( ) ; printf ( ) ; printf ( <TEXT> ) ; printf ( ) ; printf",
+    "origin": "existing"
+  },
+  {
+    "id": "f1bfdaa576b39f3d259075d4f5740c99e7271052cd08cb4a4a59e3183ad17551",
+    "path": "applications/services/crypto/crypto_cli.c",
+    "source": "\"\\tdecrypt <key_slot:int> <iv:hex>\\t - Using key from secure enclave and IV decrypt hex encoded encrypted with AES256CBC data to plain text\\r\\n\"",
+    "translation": "\"\\tdecrypt <key_slot:int> <iv:hex>\\t - Pomoci klice ze zabezpeceneho uloziste a IV rozsifruje data zakodovana v hexu pomoci AES256CBC na otevreny text\\r\\n\"",
+    "context": "( ) ; printf ( ) ; printf ( ) ; printf ( <TEXT> ) ; printf ( ) ; printf",
+    "origin": "existing"
+  },
+  {
+    "id": "cec0d9c36f63553e70c1faecb770e76013310b6e4d638119864cc866a0a311f3",
+    "path": "applications/services/crypto/crypto_cli.c",
+    "source": "\"\\thas_key <key_slot:int>\\t - Check if secure enclave has key in slot\\r\\n\"",
+    "translation": "\"\\thas_key <key_slot:int>\\t - Overit, zda zabezpeceny modul obsahuje klic ve slotu\\r\\n\"",
+    "context": "( ) ; printf ( ) ; printf ( ) ; printf ( <TEXT> ) ; printf ( ) ; }",
+    "origin": "existing"
+  },
+  {
+    "id": "a88d95b17997328ab1f6cfc1007632da21171bcb1a5b742b0b22bd5f4d222360",
+    "path": "applications/services/crypto/crypto_cli.c",
+    "source": "\"\\tstore_key <key_slot:int> <key_type:str> <key_size:int> <key_data:hex>\\t - Store key in secure enclave. !!! NON-REVERSIBLE OPERATION - READ MANUAL FIRST !!!\\r\\n\"",
+    "translation": "\"\\tstore_key <key_slot:int> <key_type:str> <key_size:int> <key_data:hex>\\t - Ulozi klic do zabezpeceneho uloziste. !!! NEVRATNA OPERACE - NEJDRIVE SI PRECTI NAVOD !!!\\r\\n\"",
+    "context": "( ) ; printf ( ) ; printf ( ) ; printf ( <TEXT> ) ; } void crypto_cli_encrypt ( PipeSide *",
+    "origin": "existing"
+  },
+  {
+    "id": "9416a8afc346d691dc173c3948482a57e8f4e86fc4cad26cfd04de790060596f",
+    "path": "applications/services/crypto/crypto_cli.c",
+    "source": "\"Incorrect or missing slot, expected int 1-100\"",
+    "translation": "\"Chybejici nebo neplatny slot, ocekava se cele cislo 1-100\"",
+    "context": "! ( key_slot > 0 & & key_slot < = 100 ) ) { printf ( <TEXT> ) ; break ; } if ( !",
+    "origin": "existing"
+  },
+  {
+    "id": "1dc9b385736185a8109e80d23d0c7e56ac9cd25b29e5cecf5b574852cd4c4b7c",
+    "path": "applications/services/crypto/crypto_cli.c",
+    "source": "\"Incorrect or missing IV, expected 16 bytes in hex\"",
+    "translation": "\"Chybejici nebo neplatne IV, ocekava se 16 bajtu v hex formatu\"",
+    "context": "} if ( ! args_read_hex_bytes ( args , iv , 16 ) ) { printf ( <TEXT> ) ; break ; } if ( !",
+    "origin": "existing"
+  },
+  {
+    "id": "0a91b11e53baf635dfae4175ddb3f6ce6c73095af9755fafd77dd2edc1ae07e0",
+    "path": "applications/services/crypto/crypto_cli.c",
+    "source": "\"Unable to load key from slot %d\"",
+    "translation": "\"Nepodarilo se nacist klic ze slotu %d\"",
+    "context": "break ; } if ( ! furi_hal_crypto_enclave_load_key ( key_slot , iv ) ) { printf ( <TEXT> , key_slot ) ; break ; } key_loaded",
+    "origin": "existing"
+  },
+  {
+    "id": "0ee0aa7d5fe50c32940526140dbf0dc643168221137f4a9ab84d5488cf507ef2",
+    "path": "applications/services/crypto/crypto_cli.c",
+    "source": "\"Enter plain text and press Ctrl+C to complete encryption:\\r\\n\"",
+    "translation": "\"Zadej prosty text a stiskni Ctrl+C pro dokonceni sifrovani:\\r\\n\"",
+    "context": "printf ( , key_slot ) ; break ; } key_loaded = true ; printf ( <TEXT> ) ; FuriString * input ; input =",
+    "origin": "existing"
+  },
+  {
+    "id": "2af396abdb283e4f1e58404eb502a462cf344e796d66606baf16f0b78cad121f",
+    "path": "applications/services/crypto/crypto_cli.c",
+    "source": "\"Failed to encrypt input\"",
+    "translation": "\"Nepodarilo se zasifrovat vstup\"",
+    "context": "uint8_t * ) furi_string_get_cstr ( input ) , output , size ) ) { printf ( <TEXT> ) ; } else { printf (",
+    "origin": "existing"
+  },
+  {
+    "id": "09105276c55af5d48ed41d995578267b76786f204fa61596e60579416ea66e7b",
+    "path": "applications/services/crypto/crypto_cli.c",
+    "source": "\"Hex-encoded encrypted data:\\r\\n\"",
+    "translation": "\"Zasifrovana data v hex formatu:\\r\\n\"",
+    "context": "output , size ) ) { printf ( ) ; } else { printf ( <TEXT> ) ; for ( size_t i = 0",
+    "origin": "existing"
+  },
+  {
+    "id": "646c5a6214d41eb5854b3bb5c35419f2e96a76be0b7f4863e48a0086241aaaed",
+    "path": "applications/services/crypto/crypto_cli.c",
+    "source": "\"No input\"",
+    "translation": "\"Zadny vstup\"",
+    "context": "printf ( ) ; } free ( output ) ; } else { printf ( <TEXT> ) ; } furi_string_free ( input ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "b165b6a356a7b8d1462a88fbd61082aef2c153297de4f305a76bf96a5f400484",
+    "path": "applications/services/crypto/crypto_cli.c",
+    "source": "\"Enter Hex-encoded data and press Ctrl+C to complete decryption:\\r\\n\"",
+    "translation": "\"Zadej data v hex formatu a stiskni Ctrl+C pro dokonceni desifrovani:\\r\\n\"",
+    "context": "printf ( , key_slot ) ; break ; } key_loaded = true ; printf ( <TEXT> ) ; FuriString * hex_input ; hex_input =",
+    "origin": "existing"
+  },
+  {
+    "id": "7e91dca1814f5abf7fb3bc08fa6654b2151d0f424a8783958b7daebb0bd5b166",
+    "path": "applications/services/crypto/crypto_cli.c",
+    "source": "\"Decrypted data:\\r\\n\"",
+    "translation": "\"Desifrovana data:\\r\\n\"",
+    "context": ") { if ( furi_hal_crypto_decrypt ( input , output , size ) ) { printf ( <TEXT> ) ; printf ( , output )",
+    "origin": "existing"
+  },
+  {
+    "id": "b17f5fe2523bf78d7cc10baf02a4690b49f4db0ec620e07cc08bb15ccf1a7542",
+    "path": "applications/services/crypto/crypto_cli.c",
+    "source": "\"Failed to decrypt\\r\\n\"",
+    "translation": "\"Desifrovani selhalo\\r\\n\"",
+    "context": "( ) ; printf ( , output ) ; } else { printf ( <TEXT> ) ; } } else { printf (",
+    "origin": "existing"
+  },
+  {
+    "id": "d764d8a7b78c0c2eca4312d03c69562cc683fb53cb7e9eb8bf55fde9620ca7d7",
+    "path": "applications/services/crypto/crypto_cli.c",
+    "source": "\"Failed to parse input\"",
+    "translation": "\"Nepodarilo se zpracovat vstup\"",
+    "context": ") ; } else { printf ( ) ; } } else { printf ( <TEXT> ) ; } free ( input ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "4ae79ce9ff745cd05f1b93fae78fd7b296e00241fb37ae2d27acfc03dada598c",
+    "path": "applications/services/crypto/crypto_cli.c",
+    "source": "\"Invalid or empty input\"",
+    "translation": "\"Neplatny nebo prazdny vstup\"",
+    "context": "} free ( input ) ; free ( output ) ; } else { printf ( <TEXT> ) ; } furi_string_free ( hex_input ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "43aaebb44708b801121934e3a3d5b7f70b654a870d878d4c49d708eb5d01c887",
+    "path": "applications/services/crypto/crypto_cli.c",
+    "source": "\"Successfully loaded key from slot %d\"",
+    "translation": "\"Klic ze slotu %d byl uspesne nacten\"",
+    "context": "iv ) ) { printf ( , key_slot ) ; break ; } printf ( <TEXT> , key_slot ) ; furi_hal_crypto_enclave_unload_key ( key_slot )",
+    "origin": "existing"
+  },
+  {
+    "id": "904c811ddfccb6f4e9f9f190a14ec8f9a84e6c498d8cb88d11cce4b3ba12d0e6",
+    "path": "applications/services/crypto/crypto_cli.c",
+    "source": "\"Incorrect or missing key type, expected master, simple or encrypted\"",
+    "translation": "\"Chybejici nebo neplatny typ klice, ocekava se master, simple nebo encrypted\"",
+    "context": "do { if ( ! args_read_int_and_trim ( args , & key_slot ) ) { printf ( <TEXT> ) ; break ; } if ( !",
+    "origin": "existing"
+  },
+  {
+    "id": "670af3dfffbde18b8e7e967dff2e10e4a67ad50963f5dcde0549d97a84efd61c",
+    "path": "applications/services/crypto/crypto_cli.c",
+    "source": "\"Incorrect or missing key type, expected master, simple or encrypted\"",
+    "translation": "\"Chybejici nebo neplatny typ klice, ocekava se master, simple nebo encrypted\"",
+    "context": "break ; } if ( ! args_read_string_and_trim ( args , key_type ) ) { printf ( <TEXT> ) ; break ; } if ( furi_string_cmp_str",
+    "origin": "existing"
+  },
+  {
+    "id": "a90a8ba233ce9ee9ee1ebd573e5497502b9635a8282f8a1644659a0ccd6aba8e",
+    "path": "applications/services/crypto/crypto_cli.c",
+    "source": "\"Master keyslot must be is 0\"",
+    "translation": "\"Slot hlavniho klice musi byt 0\"",
+    "context": ") = = 0 ) { if ( key_slot ! = 0 ) { printf ( <TEXT> ) ; break ; } key . type",
+    "origin": "existing"
+  },
+  {
+    "id": "845c7a9e6096f045154e7efd420eaf882aa00ae245faab95b147900e826bb1f2",
+    "path": "applications/services/crypto/crypto_cli.c",
+    "source": "\"Simple keyslot must be in range\"",
+    "translation": "\"Slot jednoducheho klice je mimo povoleny rozsah\"",
+    "context": ") { if ( key_slot < 1 | | key_slot > 99 ) { printf ( <TEXT> ) ; break ; } key . type",
+    "origin": "existing"
+  },
+  {
+    "id": "cd7282fe8593da18048de2d06cda8079cd9ce138bc53ac9c8a0aa68a8de56f54",
+    "path": "applications/services/crypto/crypto_cli.c",
+    "source": "\"Incorrect or missing key type, expected master, simple or encrypted\"",
+    "translation": "\"Chybejici nebo neplatny typ klice, ocekava se master, simple nebo encrypted\"",
+    "context": "key . type = FuriHalCryptoKeyTypeEncrypted ; data_size + = 12 ; } else { printf ( <TEXT> ) ; break ; } if ( !",
+    "origin": "existing"
+  },
+  {
+    "id": "5563b37e8f19904e0f16a5ce860cc608cc700a2dffeafa6dfe4a91f7680afa2b",
+    "path": "applications/services/crypto/crypto_cli.c",
+    "source": "\"Incorrect or missing key size, expected 128 or 256\"",
+    "translation": "\"Chybejici nebo neplatna delka klice, ocekava se 128 nebo 256\"",
+    "context": "; } if ( ! args_read_int_and_trim ( args , & key_size ) ) { printf ( <TEXT> ) ; break ; } if ( key_size",
+    "origin": "existing"
+  },
+  {
+    "id": "46a65c5dedbc0263e410fa10e75a853001ec54ead2a0e37e8f8a17cc4137be3b",
+    "path": "applications/services/crypto/crypto_cli.c",
+    "source": "\"Incorrect or missing key size, expected 128 or 256\"",
+    "translation": "\"Chybejici nebo neplatna delka klice, ocekava se 128 nebo 256\"",
+    "context": "key . size = FuriHalCryptoKeySize256 ; data_size + = 32 ; } else { printf ( <TEXT> ) ; } if ( ! args_read_hex_bytes (",
+    "origin": "existing"
+  },
+  {
+    "id": "34d7918440af77d0a2f9cf6db9b2dcd486b9556253973392fe5b5faf76b13b32",
+    "path": "applications/services/crypto/crypto_cli.c",
+    "source": "\"Incorrect or missing key data, expected hex encoded key with or without IV.\"",
+    "translation": "\"Chybejici nebo neplatna data klice, ocekava se klic v hex formatu s IV nebo bez nej.\"",
+    "context": "} if ( ! args_read_hex_bytes ( args , data , data_size ) ) { printf ( <TEXT> ) ; break ; } if ( key_slot",
+    "origin": "existing"
+  },
+  {
+    "id": "b7e466f7d8d0b373683e9562111783cfadfc9aa2f6e6933de212b856fcc64a41",
+    "path": "applications/services/crypto/crypto_cli.c",
+    "source": "\"Slot %d before %d is empty, which is not allowed\"",
+    "translation": "\"Slot %d pred slotem %d je prazdny, coz neni povoleno\"",
+    "context": "{ if ( ! furi_hal_crypto_enclave_load_key ( key_slot - 1 , iv ) ) { printf ( <TEXT> , key_slot - 1 , key_slot ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "b8ad9dfcea8fa43aa7e3b9d7aa63c92890d3a59cb9d084987fe5ff6336b01d42",
+    "path": "applications/services/crypto/crypto_cli.c",
+    "source": "\"Key slot %d is already used\"",
+    "translation": "\"Slot klice %d je jiz obsazen\"",
+    "context": "( furi_hal_crypto_enclave_load_key ( key_slot , iv ) ) { furi_hal_crypto_enclave_unload_key ( key_slot ) ; printf ( <TEXT> , key_slot ) ; break ; } }",
+    "origin": "existing"
+  },
+  {
+    "id": "18f34e0f914aa1e0373f82cd1a2d1c500077c04d8d6ee3820bde783bc775052a",
+    "path": "applications/services/crypto/crypto_cli.c",
+    "source": "\"Success. Stored to slot: %d\"",
+    "translation": "\"Ulozeno do pozice: %d\"",
+    "context": "slot ; if ( furi_hal_crypto_enclave_store_key ( & key , & slot ) ) { printf ( <TEXT> , slot ) ; } else { printf",
+    "origin": "existing"
+  },
+  {
+    "id": "7bcc2874ce38d1d148af9b9432c52dd3d36724bc115154cdaf6a1f54809fec9d",
+    "path": "applications/services/crypto/crypto_cli.c",
+    "source": "\"Failure\"",
+    "translation": "\"Chyba\"",
+    "context": "slot ) ) { printf ( , slot ) ; } else { printf ( <TEXT> ) ; } } while ( 0 )",
+    "origin": "existing"
+  },
+  {
+    "id": "cafd75352c758b616e1f8107b3a616a4744ea053662afde43e6ca739fde35c9a",
+    "path": "applications/services/desktop/scenes/desktop_scene_fault.c",
+    "source": "\"Flipper crashed\\n and was rebooted\"",
+    "translation": "\"Flipper spadl\\n a byl restartovan\"",
+    "context": "desktop - > popup ; popup_set_context ( popup , desktop ) ; popup_set_header ( popup , <TEXT> , 64 , 14 + STATUS_BAR_Y_SHIFT , AlignCenter",
+    "origin": "existing"
+  },
+  {
+    "id": "49afd0b38ce1e5a3e162e1e6bac142157bebbb95513a1078c4ef7a543036f888",
+    "path": "applications/services/desktop/scenes/desktop_scene_hw_mismatch.c",
+    "source": "\"HW target: %d\\nFW target: %d\"",
+    "translation": "\"Cil HW: %d\\nCil FW: %d\"",
+    "context": "scene_manager , DesktopSceneHwMismatch , ( uint32_t ) text_buffer ) ; snprintf ( text_buffer , 256 , <TEXT> , furi_hal_version_get_hw_target ( ) , version_get_target ( NULL",
+    "origin": "existing"
+  },
+  {
+    "id": "202f66917389bfb2ba9e66879ab7f216d4558e6bf5c8cb215b44222ec4e7e54a",
+    "path": "applications/services/desktop/scenes/desktop_scene_hw_mismatch.c",
+    "source": "\"!!!! HW Mismatch !!!!\"",
+    "translation": "\"!!!! Neshoda HW !!!!\"",
+    "context": "( NULL ) ) ; popup_set_context ( popup , desktop ) ; popup_set_header ( popup , <TEXT> , 64 , 12 + STATUS_BAR_Y_SHIFT , AlignCenter",
+    "origin": "existing"
+  },
+  {
+    "id": "7af8452c0c2419d35fd602cf12904e4bc9e91da49147fb1796c7e0ed682d1790",
+    "path": "applications/services/desktop/scenes/desktop_scene_pin_input.c",
+    "source": "\"Wrong Attempts: %lu\"",
+    "translation": "\"Chybne pokusy: %lu\"",
+    "context": ") ; if ( attempts > 0 ) { furi_string_printf ( state - > enter_pin_string , <TEXT> , attempts ) ; desktop_view_pin_input_set_label_tertiary ( desktop -",
+    "origin": "existing"
+  },
+  {
+    "id": "357cb6b493a81f8245b51504846d490c895f97d8c9dfd4fe515bb674f9201a17",
+    "path": "applications/services/desktop/scenes/desktop_scene_pin_input.c",
+    "source": "\"Enter PIN:\"",
+    "translation": "\"Zadejte PIN:\"",
+    "context": "pin_input_view , ) ; desktop_view_pin_input_set_label_secondary ( desktop - > pin_input_view , 44 , 25 , <TEXT> ) ; desktop_scene_pin_input_update_wrong_count ( state , desktop )",
+    "origin": "existing"
+  },
+  {
+    "id": "b509e47c36416db34c1a38261a1f333bfca6fbd294980c54b173de60c111f846",
+    "path": "applications/services/desktop/scenes/desktop_scene_pin_input.c",
+    "source": "\"Wrong PIN try again:\"",
+    "translation": "\"Spatny PIN, zkuste to znovu:\"",
+    "context": "0 , NULL ) ; desktop_view_pin_input_set_label_secondary ( desktop - > pin_input_view , 25 , 25 , <TEXT> ) ; desktop_scene_pin_input_set_timer ( desktop , true ,",
+    "origin": "existing"
+  },
+  {
+    "id": "0e27887eaf0839ce4d613b8c75efa380560666c4af0b2ed29d0252c109992b87",
+    "path": "applications/services/desktop/scenes/desktop_scene_pin_input.c",
+    "source": "\"Enter PIN:\"",
+    "translation": "\"Zadejte PIN:\"",
+    "context": "0 , NULL ) ; desktop_view_pin_input_set_label_secondary ( desktop - > pin_input_view , 44 , 25 , <TEXT> ) ; desktop_scene_pin_input_update_wrong_count ( state , desktop )",
+    "origin": "existing"
+  },
+  {
+    "id": "977329b8b2bfbf99d1274366ec4e734b0e363e485fe1a444b2cd43e15ac7f5a0",
+    "path": "applications/services/desktop/scenes/desktop_scene_secure_enclave.c",
+    "source": "\"No Factory Keys Found\"",
+    "translation": "\"Nenalezeny tovarni klice\"",
+    "context": "desktop - > popup ; popup_set_context ( popup , desktop ) ; popup_set_header ( popup , <TEXT> , 64 , 12 + STATUS_BAR_Y_SHIFT , AlignCenter",
+    "origin": "existing"
+  },
+  {
+    "id": "73fc6deebe24d88518bc1d64c8383bd3781c36f78b3549c1df4b8bcbcdfbb54c",
+    "path": "applications/services/desktop/scenes/desktop_scene_secure_enclave.c",
+    "source": "\"Secure Enclave is damaged.\\n\"",
+    "translation": "\"Zabezpeceny modul je poskozen.\\n\"",
+    "context": ", 64 , 12 + STATUS_BAR_Y_SHIFT , AlignCenter , AlignBottom ) ; popup_set_text ( popup , <TEXT> , 64 , 33 + STATUS_BAR_Y_SHIFT ,",
+    "origin": "existing"
+  },
+  {
+    "id": "b87f87fd78b4d0849be41a46703f860d569baf540eb200a860eef76c47d20fb7",
+    "path": "applications/services/desktop/scenes/desktop_scene_secure_enclave.c",
+    "source": "\"Some apps will not work.\"",
+    "translation": "\"Nektere aplikace nebudou fungovat.\"",
+    "context": "64 , 12 + STATUS_BAR_Y_SHIFT , AlignCenter , AlignBottom ) ; popup_set_text ( popup , <TEXT> , 64 , 33 + STATUS_BAR_Y_SHIFT , AlignCenter",
+    "origin": "existing"
+  },
+  {
+    "id": "2f4ffa1c9a70d259c73f496468f9e82b4866594323100c022e88b820cd6a5851",
+    "path": "applications/services/desktop/views/desktop_view_debug.c",
+    "source": "\"Uptime: %luh%lum%lus\"",
+    "translation": "\"Provoz: %luh%lum%lus\"",
+    "context": "( ) / furi_kernel_get_tick_frequency ( ) ; snprintf ( buffer , sizeof ( buffer ) , <TEXT> , uptime / 60 / 60 , uptime",
+    "origin": "existing"
+  },
+  {
+    "id": "6fa4394201b4ab51dba96e90e9e48eef70965f6186a8d84f92e0c3b408a64c12",
+    "path": "applications/services/desktop/views/desktop_view_debug.c",
+    "source": "\"Unknown\"",
+    "translation": "\"Neznamy\"",
+    "context": "furi_hal_version_get_hw_body ( ) , furi_hal_version_get_hw_connect ( ) , furi_hal_version_get_hw_region_name_otp ( ) , my_name ? my_name : <TEXT> ) ; canvas_draw_str ( canvas , 0 ,",
+    "origin": "existing"
+  },
+  {
+    "id": "6e6c7c2e81c736324ee52af5b59c7530821eda2ffb98fad41f8dc3c1820c4754",
+    "path": "applications/services/desktop/views/desktop_view_debug.c",
+    "source": "\"No info\"",
+    "translation": "\"Bez informaci\"",
+    "context": "if ( ! ver ) { canvas_draw_str ( canvas , 0 , 30 + STATUS_BAR_Y_SHIFT , <TEXT> ) ; return ; } snprintf ( buffer",
+    "origin": "existing"
+  },
+  {
+    "id": "5585d906646b19b7e7e9b0a58a773f6f1a5a4b547d9d1c49e92e54301e043eb9",
+    "path": "applications/services/desktop/views/desktop_view_debug.c",
+    "source": "\"<none>\"",
+    "translation": "\"<zadne>\"",
+    "context": "version_get_githash ( ver ) , api_major , api_minor , c2_ver ? c2_ver - > StackTypeString : <TEXT> ) ; canvas_draw_str ( canvas , 0 ,",
+    "origin": "existing"
+  },
+  {
+    "id": "198cbc3469511050900c839e3c4b446efb9500850e4f92230e38ff642195c574",
+    "path": "applications/services/desktop/views/desktop_view_debug.c",
+    "source": "\"ON\"",
+    "translation": "\"ZAP\"",
+    "context": "snprintf ( buffer , sizeof ( buffer ) , , furi_hal_rtc_is_flag_set ( FuriHalRtcFlagDebug ) ? <TEXT> : , version_get_gitbranch ( ver ) )",
+    "origin": "existing"
+  },
+  {
+    "id": "56bd9e46f9e3d1f81f9e589a0952f8792969395409eb57608059fc3866cfba81",
+    "path": "applications/services/desktop/views/desktop_view_debug.c",
+    "source": "\"OFF\"",
+    "translation": "\"VYP\"",
+    "context": "buffer , sizeof ( buffer ) , , furi_hal_rtc_is_flag_set ( FuriHalRtcFlagDebug ) ? : <TEXT> , version_get_gitbranch ( ver ) ) ; canvas_draw_str",
+    "origin": "existing"
+  },
+  {
+    "id": "5a1412acc96bc62ec5faddf62e8b169d20f36f635e6e221c522bc6f23ae43435",
+    "path": "applications/services/desktop/views/desktop_view_lock_menu.c",
+    "source": "\"Turn Bluetooth Off\"",
+    "translation": "\"Vypnout Bluetooth\"",
+    "context": "i = = DesktopLockMenuIndexBt ) { if ( m - > bt_mode ) { str = <TEXT> ; } else { str = ;",
+    "origin": "existing"
+  },
+  {
+    "id": "dec41454e9e75c5443cecec457b930c61139aa52ad1a73380b74e4aedaae759b",
+    "path": "applications/services/desktop/views/desktop_view_lock_menu.c",
+    "source": "\"Turn Bluetooth On\"",
+    "translation": "\"Zapnout Bluetooth\"",
+    "context": "( m - > bt_mode ) { str = ; } else { str = <TEXT> ; } } else if ( i =",
+    "origin": "existing"
+  },
+  {
+    "id": "415c62accb2829cc7a39909738059368e47dd0d67f714c7d6c439390cac340ab",
+    "path": "applications/services/desktop/views/desktop_view_lock_menu.c",
+    "source": "\"Unmute\"",
+    "translation": "\"Zapnout zvuk\"",
+    "context": "i = = DesktopLockMenuIndexStealth ) { if ( m - > stealth_mode ) { str = <TEXT> ; } else { str = ;",
+    "origin": "existing"
+  },
+  {
+    "id": "6b03aa0e84174d1c95a052a0079d85db27d00ef1df69166741fb021cfca075dd",
+    "path": "applications/services/desktop/views/desktop_view_lock_menu.c",
+    "source": "\"Mute\"",
+    "translation": "\"Ztlumit zvuk\"",
+    "context": "( m - > stealth_mode ) { str = ; } else { str = <TEXT> ; } } else if ( i =",
+    "origin": "existing"
+  },
+  {
+    "id": "5a15358bd3c34ae8dc91df07d837b68277de0314832267f1e4dd01401cdaa7c7",
+    "path": "applications/services/desktop/views/desktop_view_lock_menu.c",
+    "source": "\"Default Mode\"",
+    "translation": "\"Vychozi rezim\"",
+    "context": "i = = DesktopLockMenuIndexDummy ) { if ( m - > dummy_mode ) { str = <TEXT> ; } else { str = ;",
+    "origin": "existing"
+  },
+  {
+    "id": "ea3a220b52b0996c539434b4190b618c0e790a532b0d56d758bbd266f6213b78",
+    "path": "applications/services/desktop/views/desktop_view_lock_menu.c",
+    "source": "\"Dummy Mode\"",
+    "translation": "\"Rezim Dummy\"",
+    "context": "( m - > dummy_mode ) { str = ; } else { str = <TEXT> ; } } if ( str ) canvas_draw_str_aligned",
+    "origin": "existing"
+  },
+  {
+    "id": "8f9039e0e0e1f353d6a5adaa4d1952cc0b66e269b05de750cad7c00328262087",
+    "path": "applications/services/desktop/views/desktop_view_locked.c",
+    "source": "\"Locked\"",
+    "translation": "\"Uzamceno\"",
+    "context": "( canvas , FontPrimary ) ; elements_multiline_text_framed ( canvas , 42 , 30 + STATUS_BAR_Y_SHIFT , <TEXT> ) ; } else if ( view_state =",
+    "origin": "existing"
+  },
+  {
+    "id": "af473ae6c2bd747166284dbe0a7f59956d322103d453e85033808aa1c20ad66e",
+    "path": "applications/services/desktop/views/desktop_view_locked.c",
+    "source": "\"To unlock\\npress:\"",
+    "translation": "\"Pro odemceni\\nstiskni:\"",
+    "context": ", 99 , 48 ) ; elements_multiline_text ( canvas , 65 , 20 + STATUS_BAR_Y_SHIFT , <TEXT> ) ; canvas_draw_icon ( canvas , 65 ,",
+    "origin": "existing"
+  },
+  {
+    "id": "cafb10110a435173ea67ecef63f4c356059bb312ac005e5c7d028f79571ed221",
+    "path": "applications/services/desktop/views/desktop_view_locked.c",
+    "source": "\"Unlocked\"",
+    "translation": "\"Odemceno\"",
+    "context": "( canvas , FontPrimary ) ; elements_multiline_text_framed ( canvas , 42 , 30 + STATUS_BAR_Y_SHIFT , <TEXT> ) ; } } View * desktop_view_locked_get_view (",
+    "origin": "existing"
+  },
+  {
+    "id": "ef4907d03d5e0335ce5dbc50ccedc34fcd015ec6bcd156e25296035b162d1ef7",
+    "path": "applications/services/desktop/views/desktop_view_pin_input.c",
+    "source": "\"= clear\"",
+    "translation": "\"= smazat\"",
+    "context": "4 , 53 , & I_Pin_back_arrow_10x8 ) ; canvas_draw_str ( canvas , 16 , 60 , <TEXT> ) ; } if ( model - >",
+    "origin": "existing"
+  },
+  {
+    "id": "28d103856318c7b137e4756f3dd97f834077c9549a8160525508fca667406a6f",
+    "path": "applications/services/desktop/views/desktop_view_pin_timeout.c",
+    "source": "\"Wrong PIN!\"",
+    "translation": "\"Spatny PIN!\"",
+    "context": "; canvas_set_font ( canvas , FontPrimary ) ; canvas_draw_str ( canvas , 36 , 31 , <TEXT> ) ; canvas_set_font ( canvas , FontSecondary )",
+    "origin": "existing"
+  },
+  {
+    "id": "7bebc0f735fc1784a4b08cd7bf422f5195706d2c514ea3ca0c26fdc238d48950",
+    "path": "applications/services/desktop/views/desktop_view_pin_timeout.c",
+    "source": "\"Timeout: %lus\"",
+    "translation": "\"Casovy limit: %lus\"",
+    "context": "30 ] = { 0 } ; snprintf ( str , sizeof ( str ) , <TEXT> , model - > time_left ) ; canvas_draw_str_aligned",
+    "origin": "existing"
+  },
+  {
+    "id": "7c04e8d31f0ff6a2eb8d0b371e254c7c84a6425f640469d97a022004049ffbbd",
+    "path": "applications/services/desktop/views/desktop_view_quick_settings.c",
+    "source": "\"Brightness\"",
+    "translation": "\"Jas\"",
+    "context": ", DesktopQuickSettingsIndexTotalCount } DesktopQuickSettingsIndex ; static const char * const desktop_quick_settings_labels [ DesktopQuickSettingsIndexTotalCount ] = { <TEXT> , , , } ; #",
+    "origin": "existing"
+  },
+  {
+    "id": "fcbf8f235f3c2d34f8a8b7bc1c41292951e760cbe526f7c8c8ddb7329503b598",
+    "path": "applications/services/desktop/views/desktop_view_quick_settings.c",
+    "source": "\"Volume\"",
+    "translation": "\"Hlasitost\"",
+    "context": "} DesktopQuickSettingsIndex ; static const char * const desktop_quick_settings_labels [ DesktopQuickSettingsIndexTotalCount ] = { , <TEXT> , , } ; # define QUICK_SETTINGS_ROW_HEIGHT",
+    "origin": "existing"
+  },
+  {
+    "id": "733db7c1c65a7909d85d729fdc68edb3490136c3eea87c23dfea8ce729d2c800",
+    "path": "applications/services/desktop/views/desktop_view_quick_settings.c",
+    "source": "\"Vibro\"",
+    "translation": "\"Vibrace\"",
+    "context": "; static const char * const desktop_quick_settings_labels [ DesktopQuickSettingsIndexTotalCount ] = { , , <TEXT> , } ; # define QUICK_SETTINGS_ROW_HEIGHT 17 #",
+    "origin": "existing"
+  },
+  {
+    "id": "ea22bc5822125d46a1699052857fb8ecd8d42bcefd6795b200995d4a343c6ac6",
+    "path": "applications/services/dialogs/dialogs_api.c",
+    "source": "\"Back\"",
+    "translation": "\"Zpet\"",
+    "context": "dialog_message_set_icon ( message , & I_SDQuestion_35x43 , 5 , 6 ) ; dialog_message_set_buttons ( message , <TEXT> , NULL , NULL ) ; dialog_message_show (",
+    "origin": "existing"
+  },
+  {
+    "id": "857bfb21e036607191c68870c35210980434ca1c8748c55e4ec001e327f65059",
+    "path": "applications/services/gui/modules/byte_input.c",
+    "source": "\"Selected index\"",
+    "translation": "\"Vybrany index\"",
+    "context": "20 ] ; canvas_set_font ( canvas , FontSecondary ) ; snprintf ( str , 20 , <TEXT> ) ; canvas_draw_str ( canvas , text_x ,",
+    "origin": "existing"
+  },
+  {
+    "id": "c30631eabdf33ce06301eedff5214d8445da84dcdd14820339c3ab29535bc341",
+    "path": "applications/services/gui/modules/byte_input.c",
+    "source": "\"back to keyboard\"",
+    "translation": "\"zpet na klavesnici\"",
+    "context": "& I_Pin_back_arrow_10x8 ) ; canvas_draw_str_aligned ( canvas , 16 , 9 , AlignLeft , AlignBottom , <TEXT> ) ; elements_button_center ( canvas , )",
+    "origin": "existing"
+  },
+  {
+    "id": "b4ddebca6ca132421396ce87b755d2628cedd49dd99c07ea74f1b662adc3c14a",
+    "path": "applications/services/gui/modules/byte_input.c",
+    "source": "\"Save\"",
+    "translation": "\"Ulozit\"",
+    "context": ", 16 , 9 , AlignLeft , AlignBottom , ) ; elements_button_center ( canvas , <TEXT> ) ; } else { canvas_set_font ( canvas",
+    "origin": "existing"
+  },
+  {
+    "id": "e0327e2a0ddc9dec9622bd82d6636a387bfdd0e9bef3f35dc585ba50ee41cf2f",
+    "path": "applications/services/gui/modules/byte_input.c",
+    "source": "\"Move up for alternate input\"",
+    "translation": "\"Nahoru pro dalsi znaky\"",
+    "context": "> selected_row = = - 1 ) { canvas_draw_str ( canvas , 10 , 9 , <TEXT> ) ; canvas_draw_icon ( canvas , 3 ,",
+    "origin": "existing"
+  },
+  {
+    "id": "73e59b2cbd367649bcfa3c678d8c356f49bef8474d1686ea8fab6a84347926e6",
+    "path": "applications/services/gui/modules/file_browser.c",
+    "source": "\"<Empty>\"",
+    "translation": "\"<Prazdne>\"",
+    "context": "canvas ) / 2 , canvas_height ( canvas ) / 2 , AlignCenter , AlignCenter , <TEXT> ) ; } furi_string_free ( filename ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "60dffe70a38a1686fc61ff627657b6b852e53255948d5b1ddbd7f7893a28394a",
+    "path": "applications/services/gui/modules/menu.c",
+    "source": "\"Empty\"",
+    "translation": "\"Prazdne\"",
+    "context": "> = model - > count ) { canvas_draw_str ( canvas , 2 , 32 , <TEXT> ) ; elements_scrollbar ( canvas , 0 ,",
+    "origin": "existing"
+  },
+  {
+    "id": "37acbfaa0ed663952de480421a90df6e42989273ff40c011ec8b857fb9eee05d",
+    "path": "applications/services/gui/modules/validators.c",
+    "source": "\"This name\\nexists!\\nChoose\\nanother one.\"",
+    "translation": "\"Tento nazev\\nuz existuje!\\nZvol\\njiny.\"",
+    "context": "NULL ) ! = FSE_OK ; if ( ! ret ) { furi_string_printf ( error , <TEXT> ) ; } furi_string_free ( path ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "1fc8fbb27ea3fb4381e9cc6f0a041439c42f4ef92fe9a1686fb784c60109713a",
+    "path": "applications/services/input/input_cli.c",
+    "source": "\"Usage:\\r\\n\"",
+    "translation": "\"Pouziti:\\r\\n\"",
+    "context": "< toolbox / pipe . h > static void input_cli_usage ( void ) { printf ( <TEXT> ) ; printf ( ) ; printf",
+    "origin": "existing"
+  },
+  {
+    "id": "19a55c21330c126c27d918c3315bdc80afbad3b3347b03f54b18d0dfead521ed",
+    "path": "applications/services/input/input_cli.c",
+    "source": "\"Cmd list:\\r\\n\"",
+    "translation": "\"Seznam prikazu:\\r\\n\"",
+    "context": "( void ) { printf ( ) ; printf ( ) ; printf ( <TEXT> ) ; printf ( ) ; printf",
+    "origin": "existing"
+  },
+  {
+    "id": "58b760720f6733b726bb531d38f9493d31f86ac7402aa0db62eacf3793d07150",
+    "path": "applications/services/input/input_cli.c",
+    "source": "\"\\tdump\\t\\t\\t - dump input events\\r\\n\"",
+    "translation": "\"\\tdump\\t\\t\\t - vypsat udalosti vstupu\\r\\n\"",
+    "context": "( ) ; printf ( ) ; printf ( ) ; printf ( <TEXT> ) ; printf ( ) ; }",
+    "origin": "existing"
+  },
+  {
+    "id": "4faac151173691494a5cf2019281481311d470b88c7f38f9e37c5fa5ca5635e9",
+    "path": "applications/services/input/input_cli.c",
+    "source": "\"\\tsend <key> <type>\\t - send input event\\r\\n\"",
+    "translation": "\"\\tsend <key> <type>\\t - odeslat vstupni udalost\\r\\n\"",
+    "context": "( ) ; printf ( ) ; printf ( ) ; printf ( <TEXT> ) ; } static void input_cli_dump_events_callback ( const",
+    "origin": "existing"
+  },
+  {
+    "id": "0a965b72e76a2fad26f24886eac95671b74308888bfec0ab45d8a46cd4f16bb0",
+    "path": "applications/services/input/input_cli.c",
+    "source": "\"Press CTRL+C to stop\\r\\n\"",
+    "translation": "\"Stiskni CTRL+C pro zastaveni\\r\\n\"",
+    "context": "input_subscription = furi_pubsub_subscribe ( event_pubsub , input_cli_dump_events_callback , input_queue ) ; InputEvent input_event ; printf ( <TEXT> ) ; while ( ! cli_is_pipe_broken_or_is_etx_next_char ( pipe",
+    "origin": "existing"
+  },
+  {
+    "id": "93020b77eaa0b25d5d73187e75b83d142e488bc070eb2e9929780856fdf7288f",
+    "path": "applications/services/input/input_cli.c",
+    "source": "\"Invalid arguments. Usage:\\r\\n\"",
+    "translation": "\"Neplatne argumenty. Pouziti:\\r\\n\"",
+    "context": "; furi_message_queue_free ( input_queue ) ; } static void input_cli_send_print_usage ( void ) { printf ( <TEXT> ) ; printf ( ) ; printf",
+    "origin": "existing"
+  },
+  {
+    "id": "5a6886d75cecb194306a23526bdd90df82b2a48fdc950a87b6be6b3c509df809",
+    "path": "applications/services/input/input_cli.c",
+    "source": "\"\\t\\t <key>\\t - one of 'up', 'down', 'left', 'right', 'back', 'ok'\\r\\n\"",
+    "translation": "\"\\t\\t <key>\\t - jedna z hodnot 'up', 'down', 'left', 'right', 'back', 'ok'\\r\\n\"",
+    "context": "( void ) { printf ( ) ; printf ( ) ; printf ( <TEXT> ) ; printf ( ) ; }",
+    "origin": "existing"
+  },
+  {
+    "id": "1ad71cbeb2943cadf12ec9485497b96eff84381834e3f1229791c2614c2ae589",
+    "path": "applications/services/input/input_cli.c",
+    "source": "\"\\t\\t <type>\\t - one of 'press', 'release', 'short', 'long'\\r\\n\"",
+    "translation": "\"\\t\\t <type>\\t - jedna z hodnot 'press', 'release', 'short', 'long'\\r\\n\"",
+    "context": "( ) ; printf ( ) ; printf ( ) ; printf ( <TEXT> ) ; } static void input_cli_send ( PipeSide",
+    "origin": "existing"
+  },
+  {
+    "id": "09c0a012f558b837c0eb08707f1cececc207617bc1e6517e260bc9d92ee87e1a",
+    "path": "applications/services/loader/loader.c",
+    "source": "\"App Not Found\"",
+    "translation": "\"Aplikace nenalezena\"",
+    "context": "url ; const Icon * icon ; } LoaderError ; static const LoaderError err_app_not_found = { <TEXT> , , , & I_err_01 }",
+    "origin": "existing"
+  },
+  {
+    "id": "f40ffe1b26afdce252ae803f7382ade0233d55d8681bea2dc3d1abec22daf0c0",
+    "path": "applications/services/loader/loader.c",
+    "source": "\"Update firmware or app\"",
+    "translation": "\"Aktualizuj firmware nebo aplikaci\"",
+    "context": "const Icon * icon ; } LoaderError ; static const LoaderError err_app_not_found = { , <TEXT> , , & I_err_01 } ; static",
+    "origin": "existing"
+  },
+  {
+    "id": "b0a21930781b1db90ff4188155064e1cb31d450995cebe9b9c722a2575bd6541",
+    "path": "applications/services/loader/loader.c",
+    "source": "\"Invalid File\"",
+    "translation": "\"Neplatny soubor\"",
+    "context": ", , , & I_err_01 } ; static const LoaderError err_invalid_flie = { <TEXT> , , , & I_err_02 }",
+    "origin": "existing"
+  },
+  {
+    "id": "17f6e048899ee027511275bd9d4a4dd62296e655020cf656ee063dedba8bd68e",
+    "path": "applications/services/loader/loader.c",
+    "source": "\"Update the app\"",
+    "translation": "\"Aktualizuj aplikaci\"",
+    "context": ", , & I_err_01 } ; static const LoaderError err_invalid_flie = { , <TEXT> , , & I_err_02 } ; static",
+    "origin": "existing"
+  },
+  {
+    "id": "4cf2438a8f0dbc1d570d54c0e3a987b07f12882a491e0059294671120918e1d0",
+    "path": "applications/services/loader/loader.c",
+    "source": "\"Invalid Manifest\"",
+    "translation": "\"Neplatny manifest\"",
+    "context": ", , , & I_err_02 } ; static const LoaderError err_invalid_manifest = { <TEXT> , , , & I_err_03 }",
+    "origin": "existing"
+  },
+  {
+    "id": "8394182b8add832603006eaea40fdbb21dd0638c5871219e76568c3a29c10007",
+    "path": "applications/services/loader/loader.c",
+    "source": "\"Update firmware or app\"",
+    "translation": "\"Aktualizuj firmware nebo aplikaci\"",
+    "context": ", , & I_err_02 } ; static const LoaderError err_invalid_manifest = { , <TEXT> , , & I_err_03 } ; static",
+    "origin": "existing"
+  },
+  {
+    "id": "6815eaa1fa04e50feaff1de8b1a870f6a1a8e6d0d24fb159b89111c0574c2ec0",
+    "path": "applications/services/loader/loader.c",
+    "source": "\"Missing Imports\"",
+    "translation": "\"Chybi importy\"",
+    "context": ", , , & I_err_03 } ; static const LoaderError err_missing_imports = { <TEXT> , , , & I_err_04 }",
+    "origin": "existing"
+  },
+  {
+    "id": "e92b2d0be0dd18e20ef6738f9820c2db23ff00dc34c1c2ae672ebbb5cf377421",
+    "path": "applications/services/loader/loader.c",
+    "source": "\"Update firmware or app\"",
+    "translation": "\"Aktualizuj firmware nebo aplikaci\"",
+    "context": ", , & I_err_03 } ; static const LoaderError err_missing_imports = { , <TEXT> , , & I_err_04 } ; static",
+    "origin": "existing"
+  },
+  {
+    "id": "87c9d477c05f3b3e5410fffc09bb812e12c3a7542c2e256c9c2f63ee086908b7",
+    "path": "applications/services/loader/loader.c",
+    "source": "\"HW Target\\nMismatch\"",
+    "translation": "\"Nesoulad ciloveho\\nHW\"",
+    "context": ", , , & I_err_04 } ; static const LoaderError err_hw_target_mismatch = { <TEXT> , , , & I_err_05 }",
+    "origin": "existing"
+  },
+  {
+    "id": "8ebce24368b43f0c1fb7dc408452b337aaeb887990691479b69ecf058ff3c076",
+    "path": "applications/services/loader/loader.c",
+    "source": "\"App not supported\"",
+    "translation": "\"Aplikace neni podporovana\"",
+    "context": ", , & I_err_04 } ; static const LoaderError err_hw_target_mismatch = { , <TEXT> , , & I_err_05 } ; static",
+    "origin": "existing"
+  },
+  {
+    "id": "997e2940330ebb106cf98971f41e9b6887452f1719ab4002cff8958b50644d93",
+    "path": "applications/services/loader/loader.c",
+    "source": "\"Error: %s\"",
+    "translation": "\"Chyba: %s\"",
+    "context": "DialogsApp * dialogs , const LoaderError * err ) { FuriString * header = furi_string_alloc_printf ( <TEXT> , err - > error ) ; FuriString",
+    "origin": "existing"
+  },
+  {
+    "id": "10d486e8ab87ae58a82894d1996aa0910488b39d560bca87f17b41d4a489f203",
+    "path": "applications/services/loader/loader.c",
+    "source": "\"%s\\nLearn more:\\nr.flipper.net/%s\"",
+    "translation": "\"%s\\nVice informaci:\\nr.flipper.net/%s\"",
+    "context": "furi_string_alloc_printf ( , err - > error ) ; FuriString * text = furi_string_alloc_printf ( <TEXT> , err - > description , err -",
+    "origin": "existing"
+  },
+  {
+    "id": "392d3dfa0c3a9d232a710502676e9b76c9a4d27b1017826669483ed7f63309a5",
+    "path": "applications/services/loader/loader.c",
+    "source": "\"Update needed\"",
+    "translation": "\"Nutna aktualizace\"",
+    "context": "RECORD_STORAGE ) ; if ( storage_sd_status ( storage ) = = FSE_OK ) { header = <TEXT> ; text = ; } else {",
+    "origin": "existing"
+  },
+  {
+    "id": "a78fa8073a06ab1ba2586a292142ded089a2ca2a8628c50bdfd45325ec82e30b",
+    "path": "applications/services/loader/loader.c",
+    "source": "\"Update firmware\\nto run this app\"",
+    "translation": "\"Aktualizuj firmware\\npro spusteni aplikace\"",
+    "context": "( storage_sd_status ( storage ) = = FSE_OK ) { header = ; text = <TEXT> ; } else { header = ;",
+    "origin": "existing"
+  },
+  {
+    "id": "d226964c79822e832894ae2fb05941bbc5c1c20b90507cdd7c388a0f9101051d",
+    "path": "applications/services/loader/loader.c",
+    "source": "\"SD card needed\"",
+    "translation": "\"Nutna SD karta\"",
+    "context": "FSE_OK ) { header = ; text = ; } else { header = <TEXT> ; text = ; } furi_record_close (",
+    "origin": "existing"
+  },
+  {
+    "id": "95a1d0e2cd5cd199526d81646d1d3b2f2970ecacc8964a7c6a2b4d1238171af6",
+    "path": "applications/services/loader/loader.c",
+    "source": "\"Install SD card\\nto run this app\"",
+    "translation": "\"Vloz SD kartu\\npro spusteni aplikace\"",
+    "context": "= ; text = ; } else { header = ; text = <TEXT> ; } furi_record_close ( RECORD_STORAGE ) ; dialog_message_set_header",
+    "origin": "existing"
+  },
+  {
+    "id": "692d2d5a9b18ef3d4743e4333dc5f743797600accab792fcaa60ff55d2c198e1",
+    "path": "applications/services/loader/loader.c",
+    "source": "\"Error: Out of Memory\"",
+    "translation": "\"Chyba: nedostatek pameti\"",
+    "context": "( dialogs , & err_hw_target_mismatch ) ; break ; case LoaderStatusErrorOutOfMemory : dialog_message_set_header ( message , <TEXT> , 64 , 0 , AlignCenter , AlignTop",
+    "origin": "existing"
+  },
+  {
+    "id": "81804362f8a9cdaa5bbbe8dc7113dce85f375af27bdeaf5a13c53ae7ca447c2f",
+    "path": "applications/services/loader/loader.c",
+    "source": "\"Not enough RAM to run the\\napp. Please reboot the device\"",
+    "translation": "\"Nedostatek RAM pro spusteni\\naplikace. Restartuj zarizeni\"",
+    "context": ", , 64 , 0 , AlignCenter , AlignTop ) ; dialog_message_set_text ( message , <TEXT> , 64 , 13 , AlignCenter , AlignTop",
+    "origin": "existing"
+  },
+  {
+    "id": "fe5dbe4253eacda13a4617e589c4a176b5615055b6e939ffe5f4d462b0dc6dd3",
+    "path": "applications/services/loader/loader.c",
+    "source": "\"Reboot\"",
+    "translation": "\"Restartovat\"",
+    "context": ", 13 , AlignCenter , AlignTop ) ; dialog_message_set_buttons ( message , NULL , NULL , <TEXT> ) ; if ( dialog_message_show ( dialogs ,",
+    "origin": "existing"
+  },
+  {
+    "id": "b2717dfe659adf2bd94af3b0cbfc04466a9dc0f0e65defdb62edd88ff2bc55a4",
+    "path": "applications/services/loader/loader.c",
+    "source": "\"Error\"",
+    "translation": "\"Chyba\"",
+    "context": "DialogMessageButtonRight ) { furi_hal_power_reset ( ) ; } break ; default : dialog_message_set_header ( message , <TEXT> , 64 , 0 , AlignCenter , AlignTop",
+    "origin": "existing"
+  },
+  {
+    "id": "b8fd3aa18683627b48779230a4bef101b60b08e88b0dc1a3cb77a9939ea99a4f",
+    "path": "applications/services/loader/loader.c",
+    "source": "\"App Too New\"",
+    "translation": "\"Aplikace prilis nova\"",
+    "context": "; bool app_newer = preload_res = = FlipperApplicationPreloadStatusApiTooNew ; const char * header = app_newer ? <TEXT> : ; char text [ 63 ]",
+    "origin": "existing"
+  },
+  {
+    "id": "77b67caeaee70a130c83279453af2ffdfcb317685a2404e96a5a7c1478966a98",
+    "path": "applications/services/loader/loader.c",
+    "source": "\"App Too Old\"",
+    "translation": "\"Aplikace prilis stara\"",
+    "context": "app_newer = preload_res = = FlipperApplicationPreloadStatusApiTooNew ; const char * header = app_newer ? : <TEXT> ; char text [ 63 ] ; snprintf",
+    "origin": "existing"
+  },
+  {
+    "id": "92adfda638afc90812868e286e36a6cacf9b14a98332f713a1569dffa141f233",
+    "path": "applications/services/loader/loader.c",
+    "source": "\"APP:%i %c FW:%i\\nThis app might not work\\nContinue anyways?\"",
+    "translation": "\"APP:%i %c FW:%i\\nAplikace nemusi bezet\\nPokracovat?\"",
+    "context": "; char text [ 63 ] ; snprintf ( text , sizeof ( text ) , <TEXT> , manifest - > base . api_version .",
+    "origin": "existing"
+  },
+  {
+    "id": "233335c5156edc98011d65a0881a369917185212cc2255f394992102caea4dca",
+    "path": "applications/services/loader/loader.c",
+    "source": "\"Continue\"",
+    "translation": "\"Pokracovat\"",
+    "context": ", 0 , AlignCenter , AlignTop ) ; dialog_message_set_buttons ( message , NULL , NULL , <TEXT> ) ; dialog_message_set_text ( message , text ,",
+    "origin": "existing"
+  },
+  {
+    "id": "5845f80046f9314b3acddb77d8c1f2f02603705428ee4f5fae620083fd4c2739",
+    "path": "applications/services/loader/loader.c",
+    "source": "\"API Mismatch\"",
+    "translation": "\"Nesoulad API\"",
+    "context": ") = = DialogMessageButtonRight ) { result . value = loader_make_status_error ( LoaderStatusErrorApiMismatch , error_message , <TEXT> ) ; result . error = loader_status_error_from_preload_status (",
+    "origin": "existing"
+  },
+  {
+    "id": "ebc13c69a2a12d9d1ab39ac44c0970f5852426e4c1e23b3fef9a07570ed8a85f",
+    "path": "applications/services/loader/loader.c",
+    "source": "\"API Mismatch\"",
+    "translation": "\"Nesoulad API\"",
+    "context": "preload_res ) ; } else { result . value = loader_make_status_error ( LoaderStatusErrorApiMismatchExit , error_message , <TEXT> ) ; result . error = loader_status_error_from_preload_status (",
+    "origin": "existing"
+  },
+  {
+    "id": "0042b8390d59a1a2479e84fe76c679a5615830034a2e74c5c76fbfa6e892e65a",
+    "path": "applications/services/loader/loader.c",
+    "source": "\"Preload failed, %s: %s\"",
+    "translation": "\"Priprava aplikace selhala: %s: %s\"",
+    "context": "= flipper_application_preload_status_to_string ( preload_res ) ; result . value = loader_make_status_error ( LoaderStatusErrorInternal , error_message , <TEXT> , path , err_msg ) ; result .",
+    "origin": "existing"
+  },
+  {
+    "id": "d477dbc7543eb2b4341df30f6ca2ed7c912ffe41d8cfd9527bd0e11333d02adf",
+    "path": "applications/services/loader/loader.c",
+    "source": "\"Load failed, %s: %s\"",
+    "translation": "\"Nacteni aplikace selhalo: %s: %s\"",
+    "context": "= flipper_application_load_status_to_string ( load_status ) ; result . value = loader_make_status_error ( LoaderStatusErrorInternal , error_message , <TEXT> , path , err_msg ) ; result .",
+    "origin": "existing"
+  },
+  {
+    "id": "e39e219ae119d6d0396add719ecc731770d4c6b873314fd1990e0a692d482b0a",
+    "path": "applications/services/loader/loader.c",
+    "source": "\"Plugin %s is not runnable\"",
+    "translation": "\"Plugin %s nelze spustit\"",
+    "context": "app . fap ) ) { result . value = loader_make_status_error ( LoaderStatusErrorInternal , error_message , <TEXT> , path ) ; break ; } loader",
+    "origin": "existing"
+  },
+  {
+    "id": "aae9deb30563f84ec73953980ec388886f38963b4f38f83a53b84f94c4e3bf39",
+    "path": "applications/services/loader/loader.c",
+    "source": "\"Loader is locked, please close the \\\"%s\\\" first\"",
+    "translation": "\"Spoustec je zamceny, nejdriv zavri \\\"%s\\\"\"",
+    "context": "app . thread ) ) ; status . value = loader_make_status_error ( LoaderStatusErrorAppStarted , error_message , <TEXT> , current_thread_name ) ; } break ; }",
+    "origin": "existing"
+  },
+  {
+    "id": "ad628ab5d7543a23b6efc0e3efc1a7f23ea8c38a91c241a636f83d35c024cf15",
+    "path": "applications/services/loader/loader.c",
+    "source": "\"Application \\\"%s\\\" not found\"",
+    "translation": "\"Aplikace \\\"%s\\\" nenalezena\"",
+    "context": "furi_record_close ( RECORD_STORAGE ) ; } status . value = loader_make_status_error ( LoaderStatusErrorUnknownApp , error_message , <TEXT> , name ) ; } while ( false",
+    "origin": "existing"
+  },
+  {
+    "id": "da5de2768cbffe106195d910bec520c732781b5dc11c27a01ce52250571eb435",
+    "path": "applications/services/loader/loader_cli.c",
+    "source": "\"\\tlist\\t - List available applications\\r\\n\"",
+    "translation": "\"\\tlist\\t - Vypis dostupne aplikace\\r\\n\"",
+    "context": "( ) ; printf ( ) ; printf ( ) ; printf ( <TEXT> ) ; printf ( ) ; printf",
+    "origin": "existing"
+  },
+  {
+    "id": "82016e72a4670c3936c835ee6bf0535f38ae3f1c0434d8ab2d8b61983563b72e",
+    "path": "applications/services/loader/loader_cli.c",
+    "source": "\"\\topen <Application Name:string>\\t - Open application by name\\r\\n\"",
+    "translation": "\"\\topen <nazev aplikace:string>\\t - Spust aplikaci podle nazvu\\r\\n\"",
+    "context": "( ) ; printf ( ) ; printf ( ) ; printf ( <TEXT> ) ; printf ( ) ; printf",
+    "origin": "existing"
+  },
+  {
+    "id": "26a0323f4bd41e99462df6c4026c072faa689fe3d20f77092aa084d8aae8b5dc",
+    "path": "applications/services/loader/loader_cli.c",
+    "source": "\"\\tclose\\t - Close the current application\\r\\n\"",
+    "translation": "\"\\tclose\\t - Ukonci aktualni aplikaci\\r\\n\"",
+    "context": "( ) ; printf ( ) ; printf ( ) ; printf ( <TEXT> ) ; printf ( ) ; }",
+    "origin": "existing"
+  },
+  {
+    "id": "fee72c72e27bb077c9aeee32dd9a14a36921f947d46a0c2939a535e6fb04e24b",
+    "path": "applications/services/loader/loader_cli.c",
+    "source": "\"\\tsignal <signal:number> [arg:hex]\\t - Send a signal with an optional argument\\r\\n\"",
+    "translation": "\"\\tsignal <signal:number> [arg:hex]\\t - Odesli signal s volitelnym argumentem\\r\\n\"",
+    "context": "( ) ; printf ( ) ; printf ( ) ; printf ( <TEXT> ) ; } static void loader_cli_list ( void",
+    "origin": "existing"
+  },
+  {
+    "id": "b1221b02bc28ed130949c4ea3b4da22ae34588551253072ec2231657860f888a",
+    "path": "applications/services/loader/loader_cli.c",
+    "source": "\"Int Settings:\\r\\n\"",
+    "translation": "\"Nastaveni interni pameti:\\r\\n\"",
+    "context": "{ printf ( , FLIPPER_APPS [ i ] . name ) ; } printf ( <TEXT> ) ; for ( size_t i = 0",
+    "origin": "existing"
+  },
+  {
+    "id": "57e235b8a137c7a7fbd2ee4438ec501633a81c750433ff29f7d2bc2d04440520",
+    "path": "applications/services/loader/loader_cli.c",
+    "source": "\"Ext Settings:\\r\\n\"",
+    "translation": "\"Nastaveni SD karty:\\r\\n\"",
+    "context": "{ printf ( , FLIPPER_SETTINGS_APPS [ i ] . name ) ; } printf ( <TEXT> ) ; for ( size_t i = 0",
+    "origin": "existing"
+  },
+  {
+    "id": "d84333cc31f6ad5ec1e72b7a7e67359c1081637280cda691e673591c932bf468",
+    "path": "applications/services/loader/loader_cli.c",
+    "source": "\"No application is running\\r\\n\"",
+    "translation": "\"Neni spustena zadna aplikace\\r\\n\"",
+    "context": "( ) ; if ( ! loader_get_application_name ( loader , app_name ) ) { printf ( <TEXT> ) ; } else { printf (",
+    "origin": "existing"
+  },
+  {
+    "id": "cb749e3e5c46343e839e9f949ca23694e7c1e6f3625f7db5c56909ff6dc03373",
+    "path": "applications/services/loader/loader_cli.c",
+    "source": "\"Application \\\"%s\\\" is running\\r\\n\"",
+    "translation": "\"Aplikace \\\"%s\\\" je spustena\\r\\n\"",
+    "context": "loader , app_name ) ) { printf ( ) ; } else { printf ( <TEXT> , furi_string_get_cstr ( app_name ) ) ; }",
+    "origin": "existing"
+  },
+  {
+    "id": "344c79841f386101a62819a23f7786737fa9efdb4d1a2b6bdbeab08994d77242",
+    "path": "applications/services/loader/loader_cli.c",
+    "source": "\"No application provided\\r\\n\"",
+    "translation": "\"Nebyla zadana aplikace\\r\\n\"",
+    "context": "; do { if ( ! args_read_probably_quoted_string_and_trim ( args , app_name ) ) { printf ( <TEXT> ) ; break ; } if ( furi_string_size",
+    "origin": "existing"
+  },
+  {
+    "id": "c77c860d72812c4e01cff143b6a3662d3067c4335db63e4a255c66b44fc33951",
+    "path": "applications/services/loader/loader_cli.c",
+    "source": "\"Invalid application arguments\\r\\n\"",
+    "translation": "\"Neplatne argumenty aplikace\\r\\n\"",
+    "context": "'\\\"' ) { if ( ! args_read_probably_quoted_string_and_trim ( args , app_args ) ) { printf ( <TEXT> ) ; break ; } if ( furi_string_size",
+    "origin": "existing"
+  },
+  {
+    "id": "d707b056b1ed9d3428ea9579c35dd585a58a824690d6150b690cfb1a2303f7fa",
+    "path": "applications/services/loader/loader_cli.c",
+    "source": "\"No application is running\\r\\n\"",
+    "translation": "\"Neni spustena zadna aplikace\\r\\n\"",
+    "context": "( ) ; if ( ! loader_get_application_name ( loader , app_name ) ) { printf ( <TEXT> ) ; } else if ( ! loader_signal",
+    "origin": "existing"
+  },
+  {
+    "id": "5b95953f0695a7a38fbddb0dbb992430a91bfc51ae95907914a6279cd74b3f11",
+    "path": "applications/services/loader/loader_cli.c",
+    "source": "\"Application \\\"%s\\\" has to be closed manually\\r\\n\"",
+    "translation": "\"Aplikaci \\\"%s\\\" je nutne ukoncit rucne\\r\\n\"",
+    "context": "else if ( ! loader_signal ( loader , FuriSignalExit , NULL ) ) { printf ( <TEXT> , furi_string_get_cstr ( app_name ) ) ; }",
+    "origin": "existing"
+  },
+  {
+    "id": "bdee8b58a6a83fb3a162de0059941bf7839a532e6221597f7dfaca102a6046db",
+    "path": "applications/services/loader/loader_cli.c",
+    "source": "\"Application \\\"%s\\\" was closed\\r\\n\"",
+    "translation": "\"Aplikace \\\"%s\\\" byla ukoncena\\r\\n\"",
+    "context": "{ printf ( , furi_string_get_cstr ( app_name ) ) ; } else { printf ( <TEXT> , furi_string_get_cstr ( app_name ) ) ; }",
+    "origin": "existing"
+  },
+  {
+    "id": "9b7a90f2ad548a39f4196ace490d7e828194eb2b6240ec4338350d5ac0650f56",
+    "path": "applications/services/loader/loader_cli.c",
+    "source": "\"Signal must be a decimal number\\r\\n\"",
+    "translation": "\"Signal musi byt desetinne cislo\\r\\n\"",
+    "context": "& args_cstr , & arg , 16 ) ; if ( parse_err ) { printf ( <TEXT> ) ; } else if ( ! loader_is_locked",
+    "origin": "existing"
+  },
+  {
+    "id": "ebb5684f6d7cbee12946a0edb587fa5d557f933a7b64ad7c0e58d3d9482dd703",
+    "path": "applications/services/loader/loader_cli.c",
+    "source": "\"No application is running\\r\\n\"",
+    "translation": "\"Neni spustena zadna aplikace\\r\\n\"",
+    "context": ") ; } else if ( ! loader_is_locked ( loader ) ) { printf ( <TEXT> ) ; } else { const bool is_handled",
+    "origin": "existing"
+  },
+  {
+    "id": "7579c950cf8b9ac73631e227bbeb24e8352057b3c6bc6a28e11c7a716bc5d531",
+    "path": "applications/services/loader/loader_menu.c",
+    "source": "\"Settings\"",
+    "translation": "\"Nastaveni\"",
+    "context": "] . icon , i , loader_menu_external_apps_callback , loader_menu ) ; } menu_add_item ( menu , <TEXT> , & A_Settings_14 , i + + ,",
+    "origin": "existing"
+  },
+  {
+    "id": "12603611fa19c76fac6104ea39aef704e0736b407b4193b1483767bbbe91f211",
+    "path": "applications/services/namechanger/namechanger.c",
+    "source": "\"Name\"",
+    "translation": "\"Nazev\"",
+    "context": "if ( version ! = NAMECHANGER_VERSION ) break ; if ( ! flipper_format_read_string ( file , <TEXT> , str ) ) break ; size_t temp_string_size",
+    "origin": "existing"
+  },
+  {
+    "id": "bc42977a1f75340a292d788d0e0b93ca7ffbe4b1aa2f170fc12f6aeb82b5daec",
+    "path": "applications/services/network/network.h",
+    "source": "\"DNS failed\"",
+    "translation": "\"DNS selhalo\"",
+    "context": "{ switch ( error ) { case NetworkErrorNone : return ; case NetworkErrorDnsFailed : return <TEXT> ; case NetworkErrorTimeout : return ; case",
+    "origin": "existing"
+  },
+  {
+    "id": "6a74d6a91674f4d206f1c105e91532145f93cde56a9fd10c16043eea548fb116",
+    "path": "applications/services/network/network.h",
+    "source": "\"Timeout\"",
+    "translation": "\"Casovy limit\"",
+    "context": "case NetworkErrorNone : return ; case NetworkErrorDnsFailed : return ; case NetworkErrorTimeout : return <TEXT> ; case NetworkErrorConnectionRefused : return ; case",
+    "origin": "existing"
+  },
+  {
+    "id": "cd5e9656ba98e1f75d5fd9a40f1be7f2c7e30298ce1be9f55690d83b882c42b9",
+    "path": "applications/services/network/network.h",
+    "source": "\"Network unreachable\"",
+    "translation": "\"Sit neni dostupna\"",
+    "context": "case NetworkErrorTimeout : return ; case NetworkErrorConnectionRefused : return ; case NetworkErrorNetworkUnreachable : return <TEXT> ; case NetworkErrorHostUnreachable : return ; case",
+    "origin": "existing"
+  },
+  {
+    "id": "93a2f6d7f4adad714b0917323537cc565fdd37d218531ab94e374df358706973",
+    "path": "applications/services/network/network.h",
+    "source": "\"Invalid connection\"",
+    "translation": "\"Neplatne spojeni\"",
+    "context": "case NetworkErrorNetworkUnreachable : return ; case NetworkErrorHostUnreachable : return ; case NetworkErrorInvalidConnection : return <TEXT> ; case NetworkErrorNotConnected : return ; case",
+    "origin": "existing"
+  },
+  {
+    "id": "80e8bf72f4e216094299ead30c4aedcbb949586f856e468590a78c96f58b35d6",
+    "path": "applications/services/network/network.h",
+    "source": "\"Not connected\"",
+    "translation": "\"Nepripojeno\"",
+    "context": "case NetworkErrorHostUnreachable : return ; case NetworkErrorInvalidConnection : return ; case NetworkErrorNotConnected : return <TEXT> ; case NetworkErrorSendFailed : return ; case",
+    "origin": "existing"
+  },
+  {
+    "id": "d00474678b37c991d69a7c7b93e3af98aa165a94b923e59faddcbaab7f9d3d9d",
+    "path": "applications/services/network/network.h",
+    "source": "\"Send failed\"",
+    "translation": "\"Odeslani selhalo\"",
+    "context": "case NetworkErrorInvalidConnection : return ; case NetworkErrorNotConnected : return ; case NetworkErrorSendFailed : return <TEXT> ; case NetworkErrorReceiveFailed : return ; case",
+    "origin": "existing"
+  },
+  {
+    "id": "24116851ffca4fc98764d4335910402f03444f9e2a06b40ad9fc6912f77c2711",
+    "path": "applications/services/network/network.h",
+    "source": "\"Receive failed\"",
+    "translation": "\"Prijem selhal\"",
+    "context": "case NetworkErrorNotConnected : return ; case NetworkErrorSendFailed : return ; case NetworkErrorReceiveFailed : return <TEXT> ; case NetworkErrorMaxConnections : return ; case",
+    "origin": "existing"
+  },
+  {
+    "id": "3ef40df5fe224a01fb6bcac22f8ce9fb94079cc9832eb5357af0e2de9ed95a65",
+    "path": "applications/services/network/network.h",
+    "source": "\"Invalid protocol\"",
+    "translation": "\"Neplatny protokol\"",
+    "context": "case NetworkErrorReceiveFailed : return ; case NetworkErrorMaxConnections : return ; case NetworkErrorInvalidProtocol : return <TEXT> ; case NetworkErrorInternal : return ; case",
+    "origin": "existing"
+  },
+  {
+    "id": "afcc2157fb9f656dd228e848420a76b32f2104d47272a83daab0406ad839573b",
+    "path": "applications/services/network/network.h",
+    "source": "\"Internal error\"",
+    "translation": "\"Interni chyba\"",
+    "context": "case NetworkErrorMaxConnections : return ; case NetworkErrorInvalidProtocol : return ; case NetworkErrorInternal : return <TEXT> ; case NetworkErrorTlsFailed : return ; case",
+    "origin": "existing"
+  },
+  {
+    "id": "bb1a04402f0a14d9691d59114e13a37f6b4e0186fdcd17e58631669a5cde0749",
+    "path": "applications/services/network/network.h",
+    "source": "\"TLS failed\"",
+    "translation": "\"TLS selhalo\"",
+    "context": "case NetworkErrorInvalidProtocol : return ; case NetworkErrorInternal : return ; case NetworkErrorTlsFailed : return <TEXT> ; case NetworkErrorInvalidUrl : return ; case",
+    "origin": "existing"
+  },
+  {
+    "id": "1865e2d8b845798acd8a8f77ad87ad39241fa1c0e5b906b4e2cf9aba37bfe544",
+    "path": "applications/services/network/network.h",
+    "source": "\"Invalid URL\"",
+    "translation": "\"Neplatna URL adresa\"",
+    "context": "case NetworkErrorInternal : return ; case NetworkErrorTlsFailed : return ; case NetworkErrorInvalidUrl : return <TEXT> ; case NetworkErrorFileError : return ; default",
+    "origin": "existing"
+  },
+  {
+    "id": "1d526573123f12acabec170719bc1c2f33c88aa2031cb9df5d921ad7ca9bd3f2",
+    "path": "applications/services/network/network.h",
+    "source": "\"File error\"",
+    "translation": "\"Chyba souboru\"",
+    "context": "case NetworkErrorTlsFailed : return ; case NetworkErrorInvalidUrl : return ; case NetworkErrorFileError : return <TEXT> ; default : return ; } }",
+    "origin": "existing"
+  }
+]

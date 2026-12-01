@@ -1,0 +1,1602 @@
+[
+  {
+    "id": "8213aa03d4da3e9f4982f07725cd20db40c47dc21303056647e12c3a47e00ae8",
+    "path": "applications/system/mfkey/mfkey.c",
+    "source": "\"No nonces found\"",
+    "translation": "\"Nenalezeny zadne nonce\"",
+    "context": "= MissingNonces ) { canvas_draw_str_aligned ( canvas , 25 , 36 , AlignLeft , AlignTop , <TEXT> ) ; } else if ( program_state -",
+    "origin": "existing"
+  },
+  {
+    "id": "79f91f4ee98d6d1860aec6c38b4d98749e965b748a2ae74efa77780b33e016c8",
+    "path": "applications/system/mfkey/mfkey.c",
+    "source": "\"Nonces already cracked\"",
+    "translation": "\"Nonce jiz byly prolomeny\"",
+    "context": "= ZeroNonces ) { canvas_draw_str_aligned ( canvas , 15 , 36 , AlignLeft , AlignTop , <TEXT> ) ; } else if ( program_state -",
+    "origin": "existing"
+  },
+  {
+    "id": "3389fb5fcda8d24bca4dc6e3db0329dd93ea5d71996450614785ce9c7ede8213",
+    "path": "applications/system/mfkey/mfkey.c",
+    "source": "\"No free RAM\"",
+    "translation": "\"Nedostatek volne RAM\"",
+    "context": "= InsufficientRAM ) { canvas_draw_str_aligned ( canvas , 35 , 36 , AlignLeft , AlignTop , <TEXT> ) ; } else { } } else",
+    "origin": "existing"
+  },
+  {
+    "id": "e871d0065aeb5fbb661f61676420c3a14aef83b0a74933c308721556c299cb28",
+    "path": "applications/system/nice_o_code/nice_o_code.c",
+    "source": "\"Capture remote\"",
+    "translation": "\"Zachytit ovladac\"",
+    "context": "scene ) { case NiceOSceneMenu : { static const char * items [ ] = { <TEXT> , } ; for ( uint8_t i",
+    "origin": "existing"
+  },
+  {
+    "id": "470d966cd505a52fc279d2efc4143af8403b3af2eead95dcce98582a29e8a4bb",
+    "path": "applications/system/nice_o_code/nice_o_code.c",
+    "source": "\"Exit\"",
+    "translation": "\"Odejit\"",
+    "context": "{ case NiceOSceneMenu : { static const char * items [ ] = { , <TEXT> } ; for ( uint8_t i = 0",
+    "origin": "existing"
+  },
+  {
+    "id": "a9e7626082b7c13a42413419067112e0ec148643f2bbe93e442b90d8dbf0b17d",
+    "path": "applications/system/nice_o_code/nice_o_code.c",
+    "source": "\"Press the button 4+ times,\"",
+    "translation": "\"Stiskni tlacitko alespon 4x,\"",
+    "context": ", 41 , 128 , 23 ) ; canvas_draw_str ( canvas , 4 , 51 , <TEXT> ) ; canvas_draw_str ( canvas , 4 ,",
+    "origin": "existing"
+  },
+  {
+    "id": "ceda625925f8f3d0ea02234803d17e5418c4916060fb87f9c7d4b071acf81d37",
+    "path": "applications/system/nice_o_code/nice_o_code.c",
+    "source": "\"do not hold. 433.92 AM650\"",
+    "translation": "\"nedrz ho. 433.92 AM650\"",
+    "context": ", 4 , 51 , ) ; canvas_draw_str ( canvas , 4 , 62 , <TEXT> ) ; break ; } case NiceOSceneCapture :",
+    "origin": "existing"
+  },
+  {
+    "id": "d4c578cd6f9569181ec68bc0bf6f75286eab5012d1c36e2cfdfb256e028d3b41",
+    "path": "applications/system/nice_o_code/nice_o_code.c",
+    "source": "\"Solve\"",
+    "translation": "\"Vyresit\"",
+    "context": "; if ( app - > key_count > = NICE_O_MIN_KEYS ) { elements_button_center ( canvas , <TEXT> ) ; } elements_button_left ( canvas ,",
+    "origin": "existing"
+  },
+  {
+    "id": "b0087a59384d65082a43aa2c36f9637fb5b79f6ec824ff7ba709cd44ae7ad35c",
+    "path": "applications/system/nice_o_code/nice_o_code.c",
+    "source": "\"Back\"",
+    "translation": "\"Zpet\"",
+    "context": "= NICE_O_MIN_KEYS ) { elements_button_center ( canvas , ) ; } elements_button_left ( canvas , <TEXT> ) ; break ; } case NiceOSceneSolve :",
+    "origin": "existing"
+  },
+  {
+    "id": "3144b22416734693a4ffeaaf24c2ea50b9a0ee1966accfa1138001c424d7f17d",
+    "path": "applications/system/nice_o_code/nice_o_code.c",
+    "source": "\"Trying installer codes\"",
+    "translation": "\"Zkousim instalacni kody\"",
+    "context": "; break ; } case NiceOSceneSolve : { canvas_draw_str ( canvas , 2 , 26 , <TEXT> ) ; snprintf ( buf , sizeof (",
+    "origin": "existing"
+  },
+  {
+    "id": "f10b4e7fbfbe93e7a498339075c4be9278363c646eb86a73188111c49581b75a",
+    "path": "applications/system/nice_o_code/nice_o_code.c",
+    "source": "\"Cancel\"",
+    "translation": "\"Zrusit\"",
+    "context": "- > sweep_ic / ( float ) NICE_O_SWEEP_TOTAL , buf ) ; elements_button_left ( canvas , <TEXT> ) ; break ; } default : if",
+    "origin": "existing"
+  },
+  {
+    "id": "d70a99de0e1b8ba089bcee954451f268e8ab94ee7dbcd2095290e262fb6b7e61",
+    "path": "applications/system/nice_o_code/nice_o_code.c",
+    "source": "\"Serial  %07lX\"",
+    "translation": "\"Seriove cislo  %07lX\"",
+    "context": "canvas_set_font ( canvas , FontSecondary ) ; snprintf ( buf , sizeof ( buf ) , <TEXT> , app - > serial ) ; canvas_draw_str",
+    "origin": "existing"
+  },
+  {
+    "id": "de52211d334f12a7c67bb073e81d9f2d43a6f44b2c7086edc211511eeea98dc6",
+    "path": "applications/system/nice_o_code/nice_o_code.c",
+    "source": "\"Save\"",
+    "translation": "\"Ulozit\"",
+    "context": "; canvas_draw_str ( canvas , 6 , 42 , buf ) ; elements_button_center ( canvas , <TEXT> ) ; } else { elements_multiline_text_aligned ( canvas",
+    "origin": "existing"
+  },
+  {
+    "id": "6a407032b906d801d4e3a099de4ad09b9630f00a1b4d6ae04134985bfef156ee",
+    "path": "applications/system/nice_o_code/nice_o_code.c",
+    "source": "\"Back\"",
+    "translation": "\"Zpet\"",
+    "context": "AlignCenter , furi_string_get_cstr ( app - > status ) ) ; } elements_button_left ( canvas , <TEXT> ) ; break ; } furi_mutex_release ( app",
+    "origin": "existing"
+  },
+  {
+    "id": "7e9f579c9a94ea0c069fe22e1705f5de452e47b556daed79d1fc33c94c80b414",
+    "path": "applications/system/nice_o_code/nice_o_code.c",
+    "source": "\"Press %u: %010llX\"",
+    "translation": "\"Stisk %u: %010llX\"",
+    "context": "- > key_count + + ] = key ; furi_string_printf ( app - > status , <TEXT> , app - > key_count , key &",
+    "origin": "existing"
+  },
+  {
+    "id": "40feff1c59e2c439e1c37ef9e8df333801f9e06d119a33121cefdec3732d3bbf",
+    "path": "applications/system/nice_o_code/nice_o_code.c",
+    "source": "\"Same press, ignored\"",
+    "translation": "\"Stejny stisk, ignorovan\"",
+    "context": "notifications , & sequence_blink_green_10 ) ; } else { furi_string_printf ( app - > status , <TEXT> ) ; } furi_mutex_release ( app - >",
+    "origin": "existing"
+  },
+  {
+    "id": "d0282363c39d22d50bbaf7379b4262b81b383aba23cd9d9155bb089d3fdaaec8",
+    "path": "applications/system/nice_o_code/nice_o_code.c",
+    "source": "\"Need 4+ packets\"",
+    "translation": "\"Je potreba alespon 4 paketu\"",
+    "context": "( app - > key_count < NICE_O_MIN_KEYS ) { furi_string_set ( app - > status , <TEXT> ) ; return false ; } if (",
+    "origin": "existing"
+  },
+  {
+    "id": "8daa55af8368e43409273476b3502e98f5d1b47740d5edc5ca13f807955c08a4",
+    "path": "applications/system/nice_o_code/nice_o_code.c",
+    "source": "\"No rainbow table\"",
+    "translation": "\"Chybi rainbow tabulka\"",
+    "context": "0 , NICE_O_KEYSTORE ) = = SUBGHZ_NO_NICE_FLOR_S_RAINBOW_TABLE ) { furi_string_set ( app - > status , <TEXT> ) ; return false ; } app -",
+    "origin": "existing"
+  },
+  {
+    "id": "aec48818599ac9d9f98191633fb871a1de5cb96547c87f12ad871db1596e61a9",
+    "path": "applications/system/nice_o_code/nice_o_code.c",
+    "source": "\"Ambiguous, capture more\"",
+    "translation": "\"Nejednoznacne, zachyt vice\"",
+    "context": ") { app - > solved = false ; furi_string_set ( app - > status , <TEXT> ) ; } else if ( app -",
+    "origin": "existing"
+  },
+  {
+    "id": "aea42ab47767d323d72926e6b01eb0d8174e4e7927fc8118e9aa3babacdde18b",
+    "path": "applications/system/nice_o_code/nice_o_code.c",
+    "source": "\"Found\"",
+    "translation": "\"Nalezeno\"",
+    "context": "- > serial = app - > sweep_serial ; furi_string_set ( app - > status , <TEXT> ) ; } else { app - >",
+    "origin": "existing"
+  },
+  {
+    "id": "cc4769266871454c863a2491f95e292e2b6fe929ab55c772aa3a9ce6f0bbcdcc",
+    "path": "applications/system/nice_o_code/nice_o_code.c",
+    "source": "\"No code fits, not O-Code?\"",
+    "translation": "\"Zadny kod neodpovida, nejde o O-Code?\"",
+    "context": "else { app - > solved = false ; furi_string_set ( app - > status , <TEXT> ) ; } } typedef struct { FuriSemaphore",
+    "origin": "existing"
+  },
+  {
+    "id": "d2c4065d6252c6880ad717a0aef91a07db45b099d63bb5a22c05d416b87d934f",
+    "path": "applications/system/nice_o_code/nice_o_code.c",
+    "source": "\"Name the .sub file\"",
+    "translation": "\"Nazev souboru .sub\"",
+    "context": "= false } ; TextInput * text_input = text_input_alloc ( ) ; text_input_set_header_text ( text_input , <TEXT> ) ; text_input_set_result_callback ( text_input , nice_o_name_done ,",
+    "origin": "existing"
+  },
+  {
+    "id": "c5b0877fe49b2e49f9956d9875759becf2a935e29c377c5f012c5f107b38c20e",
+    "path": "applications/system/nice_o_code/nice_o_code.c",
+    "source": "\"Save cancelled\"",
+    "translation": "\"Ukladani zruseno\"",
+    "context": "( app , name , sizeof ( name ) ) ) { nice_o_set_status ( app , <TEXT> ) ; return false ; } FuriString *",
+    "origin": "existing"
+  },
+  {
+    "id": "4a8f1b39f237114a69719f9f0b5537f3c68cf2bebf37744ece6b48c618375779",
+    "path": "applications/system/nice_o_code/nice_o_code.c",
+    "source": "\"Saved %s%s\"",
+    "translation": "\"Ulozeno %s%s\"",
+    "context": "NICE_O_NAME_LEN + 16 ] ; snprintf ( msg , sizeof ( msg ) , ok ? <TEXT> : , name , NICE_O_EXT ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "2672fc9a309820436eb6e807119be611cf59cc57e2e0dab9af002a40d88ccea2",
+    "path": "applications/system/nice_o_code/nice_o_code.c",
+    "source": "\"Save failed: %s%s\"",
+    "translation": "\"Ulozeni selhalo: %s%s\"",
+    "context": "16 ] ; snprintf ( msg , sizeof ( msg ) , ok ? : <TEXT> , name , NICE_O_EXT ) ; nice_o_set_status (",
+    "origin": "existing"
+  },
+  {
+    "id": "a501d25a27ab0efa78d5c5f7b9e5761455be258959706fe5c6f0c353d4d47d2c",
+    "path": "applications/system/nice_o_code/nice_o_code.c",
+    "source": "\"Idle\"",
+    "translation": "\"Neaktivni\"",
+    "context": "- > notifications = furi_record_open ( RECORD_NOTIFICATION ) ; app - > status = furi_string_alloc_set ( <TEXT> ) ; app - > scene = NiceOSceneMenu",
+    "origin": "existing"
+  },
+  {
+    "id": "cd0dee0d0497e5023093cbb9ddadba9b4e3491bba90486f6c9b47b9de24049fa",
+    "path": "applications/system/nice_o_code/nice_o_code.c",
+    "source": "\"Listening 433.92\"",
+    "translation": "\"Nasloucham 433.92\"",
+    "context": "0 ; app - > solved = false ; furi_string_set ( app - > status , <TEXT> ) ; app - > scene = NiceOSceneCapture",
+    "origin": "existing"
+  },
+  {
+    "id": "0153470c583484fbdc5562bde068882fb5c3f5aad3393e84b4ead587f64c5de5",
+    "path": "applications/system/nice_o_code/nice_o_code.c",
+    "source": "\"Radio busy\"",
+    "translation": "\"Radio je obsazene\"",
+    "context": "( app - > mutex , FuriWaitForever ) ; furi_string_set ( app - > status , <TEXT> ) ; app - > scene = NiceOSceneMenu",
+    "origin": "existing"
+  },
+  {
+    "id": "bb49fa94ff6e20972de30f3ad79c7563a8212a831bcfceacd9ec029116a4adb8",
+    "path": "applications/system/nice_o_code/nice_o_code.c",
+    "source": "\"Cancelled\"",
+    "translation": "\"Zruseno\"",
+    "context": "event . key = = InputKeyLeft ) ) { furi_string_set ( app - > status , <TEXT> ) ; app - > solved = false",
+    "origin": "existing"
+  },
+  {
+    "id": "b8999b151a1a84f1e33042354ecb98e70801c5ea37668b23c26b7b97bfd7534c",
+    "path": "applications/system/secplus_pin/secplus_pin.c",
+    "source": "\"Open .sub file\"",
+    "translation": "\"Otevrit soubor .sub\"",
+    "context": "canvas , SecPlusPin * app ) { static const char * items [ ] = { <TEXT> , } ; for ( uint8_t i",
+    "origin": "existing"
+  },
+  {
+    "id": "9861a87b3a90177a6f56d5a2db67a604a1419968b8589337ce312c7490030f1d",
+    "path": "applications/system/secplus_pin/secplus_pin.c",
+    "source": "\"Exit\"",
+    "translation": "\"Ukoncit\"",
+    "context": "SecPlusPin * app ) { static const char * items [ ] = { , <TEXT> } ; for ( uint8_t i = 0",
+    "origin": "existing"
+  },
+  {
+    "id": "469fae5b5fa49f7fdd4348868cd1dd5037867f622ba3c947a74b6037ca65c504",
+    "path": "applications/system/secplus_pin/secplus_pin.c",
+    "source": "\"86-bit keypad signals only\"",
+    "translation": "\"Pouze 86bitove signaly klavesnice\"",
+    "context": ", 41 , 128 , 23 ) ; canvas_draw_str ( canvas , 4 , 51 , <TEXT> ) ; canvas_draw_str ( canvas , 4 ,",
+    "origin": "existing"
+  },
+  {
+    "id": "b76ec1347594022a29bb594689f8baa023961ec6120590c61619757d3d2b97b9",
+    "path": "applications/system/secplus_pin/secplus_pin.c",
+    "source": "\"Stop\"",
+    "translation": "\"Zastavit\"",
+    "context": "float ) done / ( float ) PIN_MAX , buf ) ; elements_button_center ( canvas , <TEXT> ) ; return ; } elements_frame ( canvas",
+    "origin": "existing"
+  },
+  {
+    "id": "06dd6ef0de4c3bf6655ea37707256dc342bc496c34d096d12ce1654c2879e094",
+    "path": "applications/system/secplus_pin/secplus_pin.c",
+    "source": "\"hold OK sweep   < save\"",
+    "translation": "\"Podrz OK: hledat   < ulozit\"",
+    "context": ", FontSecondary ) ; canvas_draw_str_aligned ( canvas , 64 , 50 , AlignCenter , AlignBottom , <TEXT> ) ; elements_button_center ( canvas , )",
+    "origin": "existing"
+  },
+  {
+    "id": "f45896de9a027e5ff82674314a7d835d48743e948315dbdc2036375e4bf70d78",
+    "path": "applications/system/secplus_pin/secplus_pin.c",
+    "source": "\"Send\"",
+    "translation": "\"Odeslat\"",
+    "context": ", 64 , 50 , AlignCenter , AlignBottom , ) ; elements_button_center ( canvas , <TEXT> ) ; } static void secplus_pin_draw_callback ( Canvas",
+    "origin": "existing"
+  },
+  {
+    "id": "2e88fcfbc44bf6b568f49dcdb3046de33845141427e50ea49167ec5b656ba698",
+    "path": "applications/system/secplus_pin/secplus_pin.c",
+    "source": "\"Cannot open file\"",
+    "translation": "\"Soubor nelze otevrit\"",
+    "context": "! flipper_format_file_open_existing ( fff , path ) ) { furi_string_set ( app - > status , <TEXT> ) ; break ; } if ( !",
+    "origin": "existing"
+  },
+  {
+    "id": "c6f0b72741ce022e392091d6764805742049576a3bd37241023df513cf260ed4",
+    "path": "applications/system/secplus_pin/secplus_pin.c",
+    "source": "\"Filetype\"",
+    "translation": "\"Typ souboru\"",
+    "context": "> status , ) ; break ; } if ( ! flipper_format_read_string ( fff , <TEXT> , tmp ) ) { furi_string_set ( app",
+    "origin": "existing"
+  },
+  {
+    "id": "b527c45db7c49f98a3e40e3f7aebc9d43f86a555a7f521e07a9da6aefff6b5fb",
+    "path": "applications/system/secplus_pin/secplus_pin.c",
+    "source": "\"Not a Flipper sub file\"",
+    "translation": "\"Neni to Flipper sub soubor\"",
+    "context": "( fff , , tmp ) ) { furi_string_set ( app - > status , <TEXT> ) ; break ; } if ( !",
+    "origin": "existing"
+  },
+  {
+    "id": "1fd8d3657c65bca57a167bdf894ad600ee7ab195fa649b0be421b0a9bd4ee53e",
+    "path": "applications/system/secplus_pin/secplus_pin.c",
+    "source": "\"Protocol\"",
+    "translation": "\"Protokol\"",
+    "context": "> status , ) ; break ; } if ( ! flipper_format_read_string ( fff , <TEXT> , tmp ) ) { furi_string_set ( app",
+    "origin": "existing"
+  },
+  {
+    "id": "4f6f4922c630ffc347ed2f76ea7f418ea1a4fd8eeb6d92ea910f4befe284d8b5",
+    "path": "applications/system/secplus_pin/secplus_pin.c",
+    "source": "\"No Protocol key\"",
+    "translation": "\"Chybi klic protokolu\"",
+    "context": "( fff , , tmp ) ) { furi_string_set ( app - > status , <TEXT> ) ; break ; } if ( furi_string_cmp_str",
+    "origin": "existing"
+  },
+  {
+    "id": "ba120105c47d9d9c7f1b9634d3eaa1338d7d83dc2a007943b93a063f914ea816",
+    "path": "applications/system/secplus_pin/secplus_pin.c",
+    "source": "\"Not Security+ 2.0: %s\"",
+    "translation": "\"Neni Security+ 2.0: %s\"",
+    "context": "tmp , SUBGHZ_PROTOCOL_SECPLUS_V2_NAME ) ! = 0 ) { furi_string_printf ( app - > status , <TEXT> , furi_string_get_cstr ( tmp ) ) ; break",
+    "origin": "existing"
+  },
+  {
+    "id": "7adfe73ae0a41344cb8e67e355175143fe993d8b467c87e4cb9d6b22cc1162d2",
+    "path": "applications/system/secplus_pin/secplus_pin.c",
+    "source": "\"No Frequency key\"",
+    "translation": "\"Chybi frekvence\"",
+    "context": "> preset . frequency , 1 ) ) { furi_string_set ( app - > status , <TEXT> ) ; break ; } if ( !",
+    "origin": "existing"
+  },
+  {
+    "id": "0b1169971559d37b502d3281ea80469b336e1187aee450ff7835f9e70044423c",
+    "path": "applications/system/secplus_pin/secplus_pin.c",
+    "source": "\"No Preset key\"",
+    "translation": "\"Chybi preset\"",
+    "context": "app - > preset . preset_name ) ) { furi_string_set ( app - > status , <TEXT> ) ; break ; } FuriHalSubGhzPreset preset_id ;",
+    "origin": "existing"
+  },
+  {
+    "id": "725f546ee9f89a3770a62ec6ecfc3f084a918e70d4bf551c1fb94d56a7e007e2",
+    "path": "applications/system/secplus_pin/secplus_pin.c",
+    "source": "\"Unsupported preset %s\"",
+    "translation": "\"Nepodporovany preset %s\"",
+    "context": "| ( count = = 0 ) ) { furi_string_printf ( app - > status , <TEXT> , furi_string_get_cstr ( app - > preset .",
+    "origin": "existing"
+  },
+  {
+    "id": "06e5864d6f81d0e49c5ee5f80ac459348bff1b5126941c96ffa0440427f99b1d",
+    "path": "applications/system/secplus_pin/secplus_pin.c",
+    "source": "\"Bad custom preset\"",
+    "translation": "\"Vlastni preset je chybny\"",
+    "context": "> preset . custom_preset , count ) ) { furi_string_set ( app - > status , <TEXT> ) ; break ; } } if (",
+    "origin": "existing"
+  },
+  {
+    "id": "3c80c1993b622811f7b8e552f860f7b7c3a34a3ba8db9c601bd3e62e765a6305",
+    "path": "applications/system/secplus_pin/secplus_pin.c",
+    "source": "\"No Bit key\"",
+    "translation": "\"Chybi bit\"",
+    "context": "app - > bit_count , 1 ) ) { furi_string_set ( app - > status , <TEXT> ) ; break ; } if ( app",
+    "origin": "existing"
+  },
+  {
+    "id": "f7af1f83f8bf03692cd16dd3b9a745cf076b6c4e47f8e41b230548b7e9df3cad",
+    "path": "applications/system/secplus_pin/secplus_pin.c",
+    "source": "\"Not an 86-bit keypad\"",
+    "translation": "\"Neni to 86bitova klavesnice\"",
+    "context": "app - > bit_count ! = 86 ) { furi_string_set ( app - > status , <TEXT> ) ; break ; } if ( !",
+    "origin": "existing"
+  },
+  {
+    "id": "76d7c3428a507e0a0963e344c4af97373080018a369b49464c46152400967929",
+    "path": "applications/system/secplus_pin/secplus_pin.c",
+    "source": "\"No Key value\"",
+    "translation": "\"Chybi hodnota klice\"",
+    "context": "( app - > key ) ) ) { furi_string_set ( app - > status , <TEXT> ) ; break ; } if ( !",
+    "origin": "existing"
+  },
+  {
+    "id": "b2927b82cde08f8bd7332c4511a745f1bb899a058355c1a94145a8e569c967d4",
+    "path": "applications/system/secplus_pin/secplus_pin.c",
+    "source": "\"Missing packet 1\"",
+    "translation": "\"Chybi paket 1\"",
+    "context": "( app - > packet_1 ) ) ) { furi_string_set ( app - > status , <TEXT> ) ; break ; } app - >",
+    "origin": "existing"
+  },
+  {
+    "id": "b63dabb5d70dd2aef066c24bfb20cc9b087455d75cdc72043320ba118a2de6d7",
+    "path": "applications/system/secplus_pin/secplus_pin.c",
+    "source": "\"%luMHz  ready\"",
+    "translation": "\"%lu MHz pripraveno\"",
+    "context": "( app - > file_path , path ) ; furi_string_printf ( app - > status , <TEXT> , app - > preset . frequency /",
+    "origin": "existing"
+  },
+  {
+    "id": "e0319289d2f86bdf34de336d1957d6e45a50c0f2029d2ccdfdcd5f35c8548fc0",
+    "path": "applications/system/secplus_pin/secplus_pin.c",
+    "source": "\"Protocol\"",
+    "translation": "\"Protokol\"",
+    "context": "* fff = flipper_format_string_alloc ( ) ; do { if ( ! flipper_format_write_string_cstr ( fff , <TEXT> , SUBGHZ_PROTOCOL_SECPLUS_V2_NAME ) ) break ; if (",
+    "origin": "existing"
+  },
+  {
+    "id": "99d13b430181cd72cef569e8c02dff92591144db8179a95bd62a58c2699ff184",
+    "path": "applications/system/secplus_pin/secplus_pin.c",
+    "source": "\"Wrong file\"",
+    "translation": "\"Chybny soubor\"",
+    "context": "* reason ) { DialogMessage * message = dialog_message_alloc ( ) ; dialog_message_set_header ( message , <TEXT> , 64 , 3 , AlignCenter , AlignTop",
+    "origin": "existing"
+  },
+  {
+    "id": "6ae8af426ebbe6dba3a759e45a118317707aa91208c187d21644035e157f5476",
+    "path": "applications/system/secplus_pin/secplus_pin.c",
+    "source": "\"Unreadable file\"",
+    "translation": "\"Soubor nelze precist\"",
+    "context": "path , path , & options ) ) { furi_string_set ( app - > status , <TEXT> ) ; if ( secplus_pin_load ( app ,",
+    "origin": "existing"
+  },
+  {
+    "id": "914e2b7f8bbb64307b36cb14e633dc3d9372bd879c3949eabcf6a25a28a25188",
+    "path": "applications/system/secplus_pin/secplus_pin.c",
+    "source": "\"No file loaded\"",
+    "translation": "\"Neni nacten zadny soubor\"",
+    "context": "app - > file_path = furi_string_alloc ( ) ; app - > status = furi_string_alloc_set ( <TEXT> ) ; app - > preset . preset_name",
+    "origin": "existing"
+  },
+  {
+    "id": "73cf80eaad754f658f6606dbc280266db552309307db28ac8aefe11355146a01",
+    "path": "applications/system/secplus_pin/secplus_pin.c",
+    "source": "\"Stopped at %04u\"",
+    "translation": "\"Zastaveno na %04u\"",
+    "context": ") { app - > sweeping = false ; furi_string_printf ( app - > status , <TEXT> , app - > pin ) ; }",
+    "origin": "existing"
+  },
+  {
+    "id": "28cf5ea828ded2d7d912e6ef6c27c8b9327ff2a6dc0616814a47f77afabee04d",
+    "path": "applications/system/secplus_pin/secplus_pin.c",
+    "source": "\"Sending %04u...\"",
+    "translation": "\"Odesilam %04u...\"",
+    "context": "- 1 ) ; break ; case InputKeyOk : furi_string_printf ( app - > status , <TEXT> , app - > pin ) ; view_port_update",
+    "origin": "existing"
+  },
+  {
+    "id": "173f5d32a9be3ba0f0caa40b053c5f00551b730bd01eab845f91fc2f1c8f1f04",
+    "path": "applications/system/secplus_pin/secplus_pin.c",
+    "source": "\"Sent %04u\"",
+    "translation": "\"Odeslano %04u\"",
+    "context": "; if ( sent = = SecPlusPinTxOk ) { furi_string_printf ( app - > status , <TEXT> , app - > pin ) ; }",
+    "origin": "existing"
+  },
+  {
+    "id": "d00a654a21e5cc47798d6830ed7ab86c4b5b20e9cdf106472ee5709eae3c265b",
+    "path": "applications/system/secplus_pin/secplus_pin.c",
+    "source": "\"%luMHz TX blocked\"",
+    "translation": "\"%lu MHz: vysilani blokovano\"",
+    "context": "else if ( sent = = SecPlusPinTxNotAllowed ) { furi_string_printf ( app - > status , <TEXT> , app - > preset . frequency /",
+    "origin": "existing"
+  },
+  {
+    "id": "b0127c0d668f18e28bd7a96933b4ab4c1f2b75ded4e6ec9d6330f1c0c84efd86",
+    "path": "applications/system/secplus_pin/secplus_pin.c",
+    "source": "\"TX failed\"",
+    "translation": "\"Vysilani selhalo\"",
+    "context": ". frequency / 1000000 ) ; } else { furi_string_set ( app - > status , <TEXT> ) ; } notification_message ( app - >",
+    "origin": "existing"
+  },
+  {
+    "id": "462720b441a88f374cc0ff0c9b5dec24d9c8e40a42be28e76c85ae2596e08166",
+    "path": "applications/system/secplus_pin/secplus_pin.c",
+    "source": "\"No file loaded\"",
+    "translation": "\"Neni nacten zadny soubor\"",
+    "context": "; if ( ! app - > pin_saved ) furi_string_set ( app - > status , <TEXT> ) ; break ; default : break ;",
+    "origin": "existing"
+  },
+  {
+    "id": "87690aab054920d15f2f2f539e5b9283fdb881d1884c07c23e5aa4fe07efddcc",
+    "path": "applications/system/secplus_pin/secplus_pin.c",
+    "source": "\"Sweeping...\"",
+    "translation": "\"Prohledavam...\"",
+    "context": "- > sweep_from = app - > pin ; furi_string_set ( app - > status , <TEXT> ) ; } else if ( event .",
+    "origin": "existing"
+  },
+  {
+    "id": "be2e149834814a21a638a9d7f62e605a7dc4d2468cdb3d1e751198aac5bee3fc",
+    "path": "applications/system/secplus_pin/secplus_pin.c",
+    "source": "\"Saved PIN %04u\"",
+    "translation": "\"PIN %04u ulozen\"",
+    "context": "app - > pin_saved = true ; furi_string_printf ( app - > status , saved ? <TEXT> : , app - > pin )",
+    "origin": "existing"
+  },
+  {
+    "id": "11b4c3d708c1a42c9477a0dcf9e01ab843d674920fc308fac6e9a90a06bc759b",
+    "path": "applications/system/secplus_pin/secplus_pin.c",
+    "source": "\"Save failed\"",
+    "translation": "\"Ulozeni selhalo\"",
+    "context": "> pin_saved = true ; furi_string_printf ( app - > status , saved ? : <TEXT> , app - > pin ) ; notification_message",
+    "origin": "existing"
+  },
+  {
+    "id": "303ffcafc6e35dc12b2c001c6c59a2e28387cb6e0331fbbb2c7f57194d220f1b",
+    "path": "applications/system/secplus_pin/secplus_pin.c",
+    "source": "\"TX failed, sweep stopped\"",
+    "translation": "\"Vysilani selhalo, prohledavani zastaveno\"",
+    "context": "furi_string_set ( app - > status , ( sent = = SecPlusPinTxNotAllowed ) ? : <TEXT> ) ; notification_message ( app - > notifications",
+    "origin": "existing"
+  },
+  {
+    "id": "bb4951f0bc152cf0abb55f23d9e15b65d0a6ee0a0075490eed539fed73319a1f",
+    "path": "applications/system/secplus_pin/secplus_pin.c",
+    "source": "\"Sweep finished\"",
+    "translation": "\"Prohledavani dokonceno\"",
+    "context": "0 ; app - > sweeping = false ; furi_string_set ( app - > status , <TEXT> ) ; } else { app - >",
+    "origin": "existing"
+  },
+  {
+    "id": "dc9083bded31c04de7c296162f8423d5bfca488ee7717418823cdb91554dec55",
+    "path": "applications/system/secplus_pin/secplus_pin.c",
+    "source": "\"Sweeping %04u\"",
+    "translation": "\"Prohledavam %04u\"",
+    "context": "app - > pin = pin + 1 ; furi_string_printf ( app - > status , <TEXT> , app - > pin ) ; }",
+    "origin": "existing"
+  },
+  {
+    "id": "083adc7f5bf6f0931b3a67613134575cfb87be99ef432a07540be757d7ac8963",
+    "path": "applications/system/seed_capturer/seed_capturer.c",
+    "source": "\"New capture\"",
+    "translation": "\"Novy zaznam\"",
+    "context": "DateTime first_seen ; } SeedCapturer ; static const char * const seed_menu [ ] = { <TEXT> , , } ; static void",
+    "origin": "existing"
+  },
+  {
+    "id": "bb38a64a50e892a60f2dea5f526379ce9819d0e677f088367de7106258acbbb6",
+    "path": "applications/system/seed_capturer/seed_capturer.c",
+    "source": "\"Delete all captures\"",
+    "translation": "\"Smazat vsechny zaznamy\"",
+    "context": "; } SeedCapturer ; static const char * const seed_menu [ ] = { , <TEXT> , } ; static void seed_draw_menu (",
+    "origin": "existing"
+  },
+  {
+    "id": "50d94cac971c7d28359b04f5ecf53220caf7bfc49a6acbb2984977dacfc8d96d",
+    "path": "applications/system/seed_capturer/seed_capturer.c",
+    "source": "\"Exit\"",
+    "translation": "\"Konec\"",
+    "context": "SeedCapturer ; static const char * const seed_menu [ ] = { , , <TEXT> } ; static void seed_draw_menu ( Canvas *",
+    "origin": "existing"
+  },
+  {
+    "id": "b3df1820606428b872c33e4c3c80e7bf09b1baa6a004289b42317708470a19ca",
+    "path": "applications/system/seed_capturer/seed_capturer.c",
+    "source": "\"Remote type\"",
+    "translation": "\"Typ ovladace\"",
+    "context": "- > scene ) { case SeedSceneMfr : canvas_draw_str ( canvas , 2 , 10 , <TEXT> ) ; break ; case SeedSceneFreq : canvas_draw_str",
+    "origin": "existing"
+  },
+  {
+    "id": "83070c2b80b3e77419fc6aa54079ba022179152fa9d229216318b4b98ba65692",
+    "path": "applications/system/seed_capturer/seed_capturer.c",
+    "source": "\"Frequency\"",
+    "translation": "\"Frekvence\"",
+    "context": ") ; break ; case SeedSceneFreq : canvas_draw_str ( canvas , 2 , 10 , <TEXT> ) ; break ; case SeedSceneCapture : snprintf",
+    "origin": "existing"
+  },
+  {
+    "id": "4d01bd285ab73ce0d14440b58b7b1cfb2ab26869d3a7a19a4e392d39e7e04a85",
+    "path": "applications/system/seed_capturer/seed_capturer.c",
+    "source": "\"Seed Capturer\"",
+    "translation": "\"Zachytavac seedu\"",
+    "context": ", buf ) ; break ; default : canvas_draw_str ( canvas , 2 , 10 , <TEXT> ) ; break ; } canvas_draw_line ( canvas",
+    "origin": "existing"
+  },
+  {
+    "id": "ea7eb7ca5bcde0e58e1af4488ab6cbe60d056e75068bb921cce9db09374ed65d",
+    "path": "applications/system/seed_capturer/seed_capturer.c",
+    "source": "\"Save\"",
+    "translation": "\"Ulozit\"",
+    "context": ") ; if ( app - > hop_count > = SEED_MIN_HOP ) elements_button_center ( canvas , <TEXT> ) ; elements_button_left ( canvas , )",
+    "origin": "existing"
+  },
+  {
+    "id": "03592442e1aa9820a4bd6c2787724b316cffb700ef4187799ec25fbbad39b2d1",
+    "path": "applications/system/seed_capturer/seed_capturer.c",
+    "source": "\"Reset\"",
+    "translation": "\"Resetovat\"",
+    "context": "hop_count > = SEED_MIN_HOP ) elements_button_center ( canvas , ) ; elements_button_left ( canvas , <TEXT> ) ; break ; case SeedSceneWipeConfirm : elements_multiline_text_aligned",
+    "origin": "existing"
+  },
+  {
+    "id": "6fbfc3afd60f554e452bb77bd9c15865a61f64e0b1071bc6df6080a8f153bfe6",
+    "path": "applications/system/seed_capturer/seed_capturer.c",
+    "source": "\"Delete every capture file\\nin subghz_seed_captures?\"",
+    "translation": "\"Smazat vsechny soubory zaznamu\\nze slozky subghz_seed_captures?\"",
+    "context": "; case SeedSceneWipeConfirm : elements_multiline_text_aligned ( canvas , 64 , 28 , AlignCenter , AlignCenter , <TEXT> ) ; elements_button_center ( canvas , )",
+    "origin": "existing"
+  },
+  {
+    "id": "02ae8d1e78719a33c65932b130645b9b3ce8cf60afaf855056fae97a56c435aa",
+    "path": "applications/system/seed_capturer/seed_capturer.c",
+    "source": "\"Delete\"",
+    "translation": "\"Smazat\"",
+    "context": ", 64 , 28 , AlignCenter , AlignCenter , ) ; elements_button_center ( canvas , <TEXT> ) ; elements_button_left ( canvas , )",
+    "origin": "existing"
+  },
+  {
+    "id": "387a2319b61a6ff67d1a0c037183565249f624cb56a064e3f1cd711a06b8b60e",
+    "path": "applications/system/seed_capturer/seed_capturer.c",
+    "source": "\"Cancel\"",
+    "translation": "\"Zrusit\"",
+    "context": "AlignCenter , ) ; elements_button_center ( canvas , ) ; elements_button_left ( canvas , <TEXT> ) ; break ; default : elements_text_box (",
+    "origin": "existing"
+  },
+  {
+    "id": "747d3cf8bb54c2aa526208c1dc18b1ac7750bc1605fe1131098fd2b4384724d8",
+    "path": "applications/system/seed_capturer/seed_capturer.c",
+    "source": "\"Back\"",
+    "translation": "\"Zpet\"",
+    "context": ", furi_string_get_cstr ( app - > status ) , false ) ; elements_button_left ( canvas , <TEXT> ) ; break ; } furi_mutex_release ( app",
+    "origin": "existing"
+  },
+  {
+    "id": "75476ca7be1a8683ed39b03228ea7dfd9c1ba704685b922f92572559d2346208",
+    "path": "applications/system/seed_capturer/seed_capturer.c",
+    "source": "\"Other remote %08lX\"",
+    "translation": "\"Jiny ovladac %08lX\"",
+    "context": "fix ! = app - > fix ) { furi_string_printf ( app - > status , <TEXT> , fix ) ; } else if (",
+    "origin": "existing"
+  },
+  {
+    "id": "0bd67f29eda20d5aed02462aa4cbdfa81b7d38d34713f67d73e611a910246496",
+    "path": "applications/system/seed_capturer/seed_capturer.c",
+    "source": "\"Have %u, enough\"",
+    "translation": "\"Pocet %u je dostacujici\"",
+    "context": "app - > hop_count > = SEED_MAX_HOP ) { furi_string_printf ( app - > status , <TEXT> , SEED_MAX_HOP ) ; } else { bool",
+    "origin": "existing"
+  },
+  {
+    "id": "7f85d24b201e1d51ad0875d2d1b77646c028d73eb8db72c8e0f228e3f570b605",
+    "path": "applications/system/seed_capturer/seed_capturer.c",
+    "source": "\"Same hop, ignored\"",
+    "translation": "\"Stejny hop, ignorovano\"",
+    "context": "= true ; } if ( known ) { furi_string_set ( app - > status , <TEXT> ) ; } else { app - >",
+    "origin": "existing"
+  },
+  {
+    "id": "687adba9ed2c19a7dad218bb7cf9d7772ceb6ae6720a5ce3fe4fb38347067bc7",
+    "path": "applications/system/seed_capturer/seed_capturer.c",
+    "source": "\"Cannot create folder\"",
+    "translation": "\"Nelze vytvorit slozku\"",
+    "context": "! storage_simply_mkdir ( app - > storage , SEED_FOLDER ) ) { seed_set_status ( app , <TEXT> ) ; return false ; } char name",
+    "origin": "existing"
+  },
+  {
+    "id": "f43b7a81f22d150af454158bf7b7956a69bce68e82d54555aea1f750e478dc6e",
+    "path": "applications/system/seed_capturer/seed_capturer.c",
+    "source": "\"Saved %u hops\\n%s\"",
+    "translation": "\"Ulozeno %u hopu\\n%s\"",
+    "context": "] ; if ( ok ) { snprintf ( msg , sizeof ( msg ) , <TEXT> , app - > hop_count , name )",
+    "origin": "existing"
+  },
+  {
+    "id": "87f07f7c10a71dc0bea67448127351bba82e827924c1db19ca23731aeb42d579",
+    "path": "applications/system/seed_capturer/seed_capturer.c",
+    "source": "\"Save failed\\n%s\"",
+    "translation": "\"Ulozeni selhalo\\n%s\"",
+    "context": ", name ) ; } else { snprintf ( msg , sizeof ( msg ) , <TEXT> , name ) ; } seed_set_status ( app",
+    "origin": "existing"
+  },
+  {
+    "id": "ffc354fd8d7a9e3ab5a47bd4122736d77f9fe84bc28f236514fcb2b260a8e400",
+    "path": "applications/system/seed_capturer/seed_capturer.c",
+    "source": "\"Delete failed\"",
+    "translation": "\"Mazani selhalo\"",
+    "context": ": ) ; } else { snprintf ( msg , sizeof ( msg ) , <TEXT> ) ; } seed_set_status ( app , msg",
+    "origin": "existing"
+  },
+  {
+    "id": "3ada38f1790da8e165b9a5d82b4c8219be72823a6012fd7d6042117df0a90dc8",
+    "path": "applications/system/seed_capturer/seed_capturer.c",
+    "source": "\"Idle\"",
+    "translation": "\"Neaktivni\"",
+    "context": "- > notifications = furi_record_open ( RECORD_NOTIFICATION ) ; app - > status = furi_string_alloc_set ( <TEXT> ) ; app - > scene = SeedSceneMenu",
+    "origin": "existing"
+  },
+  {
+    "id": "73980abf67f51d57e41dba42e32c3082d6488da29380384ffed7fb8c300df8f0",
+    "path": "applications/system/seed_capturer/seed_capturer.c",
+    "source": "\"Press remote %u+ times\"",
+    "translation": "\"Stisknete ovladac alespon %u krat\"",
+    "context": "= InputKeyOk ) { seed_capture_reset ( app ) ; furi_string_printf ( app - > status , <TEXT> , SEED_MIN_HOP ) ; app - > scene",
+    "origin": "existing"
+  },
+  {
+    "id": "1b8c3967369e11775ab3c70c3efd52a6fe1ce76e27951f0477f9a2e3d9157c27",
+    "path": "applications/system/seed_capturer/seed_capturer.c",
+    "source": "\"Radio unavailable\"",
+    "translation": "\"Radio neni dostupne\"",
+    "context": "FuriWaitForever ) ; if ( ! started ) { furi_string_set ( app - > status , <TEXT> ) ; app - > scene = SeedSceneResult",
+    "origin": "existing"
+  },
+  {
+    "id": "66794d3a29ebac1d072928fbcd57f60a58f6efc2df364662f61fb13b8fa48031",
+    "path": "applications/system/seed_capturer/seed_capturer.c",
+    "source": "\"Reset, listening\"",
+    "translation": "\"Vynulovano, nasloucham\"",
+    "context": "= InputKeyLeft ) { seed_capture_reset ( app ) ; furi_string_set ( app - > status , <TEXT> ) ; } else if ( ( event",
+    "origin": "existing"
+  },
+  {
+    "id": "8e91642b0955d83801d72f477eee33f882ae9cef71c946c115d19783c65383dd",
+    "path": "applications/system/snake_game/snake_game.c",
+    "source": "\"Game Over\"",
+    "translation": "\"Konec hry\"",
+    "context": "; canvas_set_font ( canvas , FontPrimary ) ; canvas_draw_str ( canvas , 37 , 31 , <TEXT> ) ; canvas_set_font ( canvas , FontSecondary )",
+    "origin": "existing"
+  },
+  {
+    "id": "623a48e0978746af8af78a2752e5596ff7d8675f580b2c5da42cb9b3d0513541",
+    "path": "applications/system/snake_game/snake_game.c",
+    "source": "\"Score: %u\"",
+    "translation": "\"Skore: %u\"",
+    "context": "; char buffer [ 12 ] ; snprintf ( buffer , sizeof ( buffer ) , <TEXT> , snake_state - > len - 7 U",
+    "origin": "existing"
+  },
+  {
+    "id": "248015e7d5a18313b16cd4bf06d098617e36b705827766953dcba0b21681a6fa",
+    "path": "applications/system/updater/cli/updater_cli.c",
+    "source": "\"Verifying update package at '%s'\\r\\n\"",
+    "translation": "\"Overuji aktualizacni balik v '%s'\\r\\n\"",
+    "context": "handler ; } CliSubcommand ; static void updater_cli_install ( FuriString * manifest_path ) { printf ( <TEXT> , furi_string_get_cstr ( manifest_path ) ) ; UpdatePrepareResult",
+    "origin": "existing"
+  },
+  {
+    "id": "db441caf246de71d3b086585a62aabf8ed6b4dd815388dbe1c4fb59a5c0fe298",
+    "path": "applications/system/updater/cli/updater_cli.c",
+    "source": "\"Error: %s. Stopping update.\\r\\n\"",
+    "translation": "\"Chyba: %s. Zastavuji aktualizaci.\\r\\n\"",
+    "context": "furi_string_get_cstr ( manifest_path ) ) ; if ( result ! = UpdatePrepareResultOK ) { printf ( <TEXT> , update_operation_describe_preparation_result ( result ) ) ; return",
+    "origin": "existing"
+  },
+  {
+    "id": "911e63ee01688f93ff83268b3aeefe8c6c80bf3984dcfa749b43a5734412ccee",
+    "path": "applications/system/updater/cli/updater_cli.c",
+    "source": "\"OK.\\r\\nRestarting to apply update. BRB\\r\\n\"",
+    "translation": "\"OK.\\r\\nRestartuji pro pouziti aktualizace.\\r\\n\"",
+    "context": "{ printf ( , update_operation_describe_preparation_result ( result ) ) ; return ; } printf ( <TEXT> ) ; furi_delay_ms ( 100 ) ; furi_hal_power_reset",
+    "origin": "existing"
+  },
+  {
+    "id": "e87e58f34f590d65595a95a7e60257035490c0bbe3ad9f1c3244a34a2d327b11",
+    "path": "applications/system/updater/cli/updater_cli.c",
+    "source": "\"Backup /int to '%s'\\r\\n\"",
+    "translation": "\"Zalohuji /int do '%s'\\r\\n\"",
+    "context": "furi_hal_power_reset ( ) ; } static void updater_cli_backup ( FuriString * args ) { printf ( <TEXT> , furi_string_get_cstr ( args ) ) ; Storage",
+    "origin": "existing"
+  },
+  {
+    "id": "f2a3c4f26d21abd79111ac3bac2afa1a454e8b5edd25ca3953e950560bb475fa",
+    "path": "applications/system/updater/cli/updater_cli.c",
+    "source": "\"Result: %s\\r\\n\"",
+    "translation": "\"Vysledek: %s\\r\\n\"",
+    "context": "( storage , furi_string_get_cstr ( args ) ) ; furi_record_close ( RECORD_STORAGE ) ; printf ( <TEXT> , success ? : ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "869ad723ac5a1ed8d759b6ac3d67f8ef22f803d0f8fe087446663d0fbc9c46b2",
+    "path": "applications/system/updater/cli/updater_cli.c",
+    "source": "\"Restore /int from '%s'\\r\\n\"",
+    "translation": "\"Obnovuji /int ze souboru '%s'\\r\\n\"",
+    "context": ": ) ; } static void updater_cli_restore ( FuriString * args ) { printf ( <TEXT> , furi_string_get_cstr ( args ) ) ; Storage",
+    "origin": "existing"
+  },
+  {
+    "id": "4383475b14588ce83ec6b645e7a47c0f5e88210d545e495acc8e45a3342f0192",
+    "path": "applications/system/updater/cli/updater_cli.c",
+    "source": "\"Commands:\\r\\n\"",
+    "translation": "\"Prikazy:\\r\\n\"",
+    "context": "static void updater_cli_help ( FuriString * args ) { UNUSED ( args ) ; printf ( <TEXT> ) ; } static const",
+    "origin": "existing"
+  },
+  {
+    "id": "61dbf5a862dd7391329f0e76f158cc18ce6a323c6be8ef92d48d910a427495f0",
+    "path": "applications/system/updater/cli/updater_cli.c",
+    "source": "\"\\tinstall /ext/path/to/update.fuf - verify & apply update package\\r\\n\"",
+    "translation": "\"\\tinstall /ext/path/to/update.fuf - overit a pouzit aktualizacni balicek\\r\\n\"",
+    "context": "void updater_cli_help ( FuriString * args ) { UNUSED ( args ) ; printf ( <TEXT> ) ; } static const CliSubcommand",
+    "origin": "existing"
+  },
+  {
+    "id": "4c939bb385714e66bb6657abf4bdc5821b70a46a27dbae4b487d865a22d88e6f",
+    "path": "applications/system/updater/cli/updater_cli.c",
+    "source": "\"\\tbackup /ext/path/to/backup.tar - create internal storage backup\\r\\n\"",
+    "translation": "\"\\tbackup /ext/path/to/backup.tar - vytvorit zalohu interniho uloziste\\r\\n\"",
+    "context": "updater_cli_help ( FuriString * args ) { UNUSED ( args ) ; printf ( <TEXT> ) ; } static const CliSubcommand update_cli_subcommands",
+    "origin": "existing"
+  },
+  {
+    "id": "01fdb019ad0902fc2e934699230cda24e8a89ca2520e4591a08e59b08188330c",
+    "path": "applications/system/updater/cli/updater_cli.c",
+    "source": "\"\\trestore /ext/path/to/backup.tar - restore internal storage backup\\r\\n\"",
+    "translation": "\"\\trestore /ext/path/to/backup.tar - obnovit zalohu interniho uloziste\\r\\n\"",
+    "context": "( FuriString * args ) { UNUSED ( args ) ; printf ( <TEXT> ) ; } static const CliSubcommand update_cli_subcommands [",
+    "origin": "existing"
+  },
+  {
+    "id": "3e873e17e57dffe2b17a352aea2a02ed8b02d3ca589e99511feabf9a07a60e61",
+    "path": "applications/system/updater/scenes/updater_scene_error.c",
+    "source": "\"Exit\"",
+    "translation": "\"Odejit\"",
+    "context": "= ( Updater * ) context ; widget_add_button_element ( updater - > widget , GuiButtonTypeLeft , <TEXT> , updater_scene_error_callback , updater ) ; widget_add_string_multiline_element (",
+    "origin": "existing"
+  },
+  {
+    "id": "7ea25a037a141f6b05cbcc47fd9c6fdb20945c3d1326eecb2eaed3830af6f58f",
+    "path": "applications/system/updater/scenes/updater_scene_error.c",
+    "source": "\"Error\"",
+    "translation": "\"Chyba\"",
+    "context": "( updater - > widget , 64 , 13 , AlignCenter , AlignCenter , FontPrimary , <TEXT> ) ; widget_add_string_multiline_element ( updater - > widget",
+    "origin": "existing"
+  },
+  {
+    "id": "43af577e649a3dd88b2a2c8a8c443d5c7300682968765676ca0bc23cf8d8aa07",
+    "path": "applications/system/updater/scenes/updater_scene_loadcfg.c",
+    "source": "\"Update\"",
+    "translation": "\"Aktual.\"",
+    "context": "( updater - > widget , 64 , 12 , AlignCenter , AlignCenter , FontPrimary , <TEXT> ) ; widget_add_text_box_element ( updater - > widget",
+    "origin": "existing"
+  },
+  {
+    "id": "8b83a04cff39c49ff7983c9111591415f7b8fb902304e7946780a6400f673f75",
+    "path": "applications/system/updater/scenes/updater_scene_loadcfg.c",
+    "source": "\"Install\"",
+    "translation": "\"Instalovat\"",
+    "context": "> version ) , true ) ; widget_add_button_element ( updater - > widget , GuiButtonTypeRight , <TEXT> , updater_scene_loadcfg_apply_callback , updater ) ; } else",
+    "origin": "existing"
+  },
+  {
+    "id": "05a3c719b6cb7130b4b9c9fa6dc98a6805422c7321a88b4aeaa0adc6ad9ba170",
+    "path": "applications/system/updater/scenes/updater_scene_loadcfg.c",
+    "source": "\"Invalid manifest\"",
+    "translation": "\"Neplatny manifest\"",
+    "context": "( updater - > widget , 64 , 24 , AlignCenter , AlignCenter , FontPrimary , <TEXT> ) ; } widget_add_button_element ( updater - >",
+    "origin": "existing"
+  },
+  {
+    "id": "31fe44ed9e85ee733ae3fcae56191224aaa577ebc7d66c60dcc2b6012fbec0a8",
+    "path": "applications/system/updater/scenes/updater_scene_loadcfg.c",
+    "source": "\"Cancel\"",
+    "translation": "\"Zrusit\"",
+    "context": ", FontPrimary , ) ; } widget_add_button_element ( updater - > widget , GuiButtonTypeLeft , <TEXT> , updater_scene_loadcfg_apply_callback , updater ) ; view_dispatcher_switch_to_view (",
+    "origin": "existing"
+  },
+  {
+    "id": "5e5e2ca46dcdce9f7345a78446cbe3432b39e9d3a48ef314d4e112becc2e3b9d",
+    "path": "applications/system/updater/util/update_task.c",
+    "source": "\"Loading update manifest\"",
+    "translation": "\"Nacitam manifest aktualizace\"",
+    "context": "* update_task_stage_descr [ ] = { [ UpdateTaskStageProgress ] = , [ UpdateTaskStageReadManifest ] = <TEXT> , [ UpdateTaskStageValidateDFUImage ] = , [",
+    "origin": "existing"
+  },
+  {
+    "id": "644c916b52789ec48a87d4d550eba8336ab8e3b909d0a37bdde23688ab56acd9",
+    "path": "applications/system/updater/util/update_task.c",
+    "source": "\"Checking DFU file\"",
+    "translation": "\"Kontroluji soubor DFU\"",
+    "context": "[ UpdateTaskStageProgress ] = , [ UpdateTaskStageReadManifest ] = , [ UpdateTaskStageValidateDFUImage ] = <TEXT> , [ UpdateTaskStageFlashWrite ] = , [",
+    "origin": "existing"
+  },
+  {
+    "id": "444ef2838bfbce408f96eb3913423a29cd4310126db64246b9147a79019fb48c",
+    "path": "applications/system/updater/util/update_task.c",
+    "source": "\"Writing flash\"",
+    "translation": "\"Zapisuji flash\"",
+    "context": "[ UpdateTaskStageReadManifest ] = , [ UpdateTaskStageValidateDFUImage ] = , [ UpdateTaskStageFlashWrite ] = <TEXT> , [ UpdateTaskStageFlashValidate ] = , [",
+    "origin": "existing"
+  },
+  {
+    "id": "d5fe1505cdc0cfc633e38faa160ce62dca7b7b77501f023512717c947f3d921f",
+    "path": "applications/system/updater/util/update_task.c",
+    "source": "\"Validating flash\"",
+    "translation": "\"Kontroluji flash\"",
+    "context": "[ UpdateTaskStageValidateDFUImage ] = , [ UpdateTaskStageFlashWrite ] = , [ UpdateTaskStageFlashValidate ] = <TEXT> , [ UpdateTaskStageRadioImageValidate ] = , [",
+    "origin": "existing"
+  },
+  {
+    "id": "0ed03f01414368f2928584f0dbbe5189716577fffd25c47dcf974e80c418fda0",
+    "path": "applications/system/updater/util/update_task.c",
+    "source": "\"Checking radio FW\"",
+    "translation": "\"Kontrola FW radia\"",
+    "context": "[ UpdateTaskStageFlashWrite ] = , [ UpdateTaskStageFlashValidate ] = , [ UpdateTaskStageRadioImageValidate ] = <TEXT> , [ UpdateTaskStageRadioErase ] = , [",
+    "origin": "existing"
+  },
+  {
+    "id": "3a5c810d23acbe38004faa78b6c701ae9d3c0a26acf69d7db5335fb97eb203c4",
+    "path": "applications/system/updater/util/update_task.c",
+    "source": "\"Uninstalling radio FW\"",
+    "translation": "\"Odebiram FW radia\"",
+    "context": "[ UpdateTaskStageFlashValidate ] = , [ UpdateTaskStageRadioImageValidate ] = , [ UpdateTaskStageRadioErase ] = <TEXT> , [ UpdateTaskStageRadioWrite ] = , [",
+    "origin": "existing"
+  },
+  {
+    "id": "512f79815cde0108c0b2ffd6fb68efcedd4954354fee0c03c9716c101bb396e0",
+    "path": "applications/system/updater/util/update_task.c",
+    "source": "\"Writing radio FW\"",
+    "translation": "\"Zapisuji FW radia\"",
+    "context": "[ UpdateTaskStageRadioImageValidate ] = , [ UpdateTaskStageRadioErase ] = , [ UpdateTaskStageRadioWrite ] = <TEXT> , [ UpdateTaskStageRadioInstall ] = , [",
+    "origin": "existing"
+  },
+  {
+    "id": "362514a03136216b9a2d9849bf5fd64a972f71443a98c6ef031dcbb3a15c137b",
+    "path": "applications/system/updater/util/update_task.c",
+    "source": "\"Installing radio FW\"",
+    "translation": "\"Instaluji FW radia\"",
+    "context": "[ UpdateTaskStageRadioErase ] = , [ UpdateTaskStageRadioWrite ] = , [ UpdateTaskStageRadioInstall ] = <TEXT> , [ UpdateTaskStageRadioBusy ] = , [",
+    "origin": "existing"
+  },
+  {
+    "id": "fa7deb9d6018d54f4bf9d3c620295a83f425cf4cd3117a1c99127c4c37430b11",
+    "path": "applications/system/updater/util/update_task.c",
+    "source": "\"Core 2 busy\"",
+    "translation": "\"Jadro 2 je zaneprazdneno\"",
+    "context": "[ UpdateTaskStageRadioWrite ] = , [ UpdateTaskStageRadioInstall ] = , [ UpdateTaskStageRadioBusy ] = <TEXT> , [ UpdateTaskStageOBValidation ] = , [",
+    "origin": "existing"
+  },
+  {
+    "id": "b859f93a9045a9a03c3c32d64eeeb7c5c0f58f51e9296aa44774adc115722a5e",
+    "path": "applications/system/updater/util/update_task.c",
+    "source": "\"Validating opt. bytes\"",
+    "translation": "\"Kontrola volitelnych bajtu\"",
+    "context": "[ UpdateTaskStageRadioInstall ] = , [ UpdateTaskStageRadioBusy ] = , [ UpdateTaskStageOBValidation ] = <TEXT> , [ UpdateTaskStageIntBackup ] = , [",
+    "origin": "existing"
+  },
+  {
+    "id": "0d89ea6d416d1f6bdd3b335240052097616fff2f20fd07184a0bc06c4c1068cb",
+    "path": "applications/system/updater/util/update_task.c",
+    "source": "\"Backing up configuration\"",
+    "translation": "\"Zalohuji konfiguraci\"",
+    "context": "[ UpdateTaskStageRadioBusy ] = , [ UpdateTaskStageOBValidation ] = , [ UpdateTaskStageIntBackup ] = <TEXT> , [ UpdateTaskStageIntRestore ] = , [",
+    "origin": "existing"
+  },
+  {
+    "id": "87771e7ad043a2f4283a2607126ecf75e5500f8b350e4a6f03608f901e29fdb3",
+    "path": "applications/system/updater/util/update_task.c",
+    "source": "\"Restoring configuration\"",
+    "translation": "\"Obnovuji konfiguraci\"",
+    "context": "[ UpdateTaskStageOBValidation ] = , [ UpdateTaskStageIntBackup ] = , [ UpdateTaskStageIntRestore ] = <TEXT> , [ UpdateTaskStageResourcesFileCleanup ] = , [",
+    "origin": "existing"
+  },
+  {
+    "id": "d7e2a3355f034f43992a1232d79f7e2f545d55876ec7e48b75304b404fa59e8e",
+    "path": "applications/system/updater/util/update_task.c",
+    "source": "\"Cleaning up files\"",
+    "translation": "\"Odstranuji soubory\"",
+    "context": "[ UpdateTaskStageIntBackup ] = , [ UpdateTaskStageIntRestore ] = , [ UpdateTaskStageResourcesFileCleanup ] = <TEXT> , [ UpdateTaskStageResourcesDirCleanup ] = , [",
+    "origin": "existing"
+  },
+  {
+    "id": "d3068fed1990f73f83f1507b7e6f9bdbd476f6d8e73bb420784b854c36fa8bdd",
+    "path": "applications/system/updater/util/update_task.c",
+    "source": "\"Cleaning up directories\"",
+    "translation": "\"Odstranuji slozky\"",
+    "context": "[ UpdateTaskStageIntRestore ] = , [ UpdateTaskStageResourcesFileCleanup ] = , [ UpdateTaskStageResourcesDirCleanup ] = <TEXT> , [ UpdateTaskStageResourcesFileUnpack ] = , [",
+    "origin": "existing"
+  },
+  {
+    "id": "131ccb02f7d8147036991f4dc80bc2d4c97b3864d5201e24694edb8ac469519b",
+    "path": "applications/system/updater/util/update_task.c",
+    "source": "\"Extracting resources\"",
+    "translation": "\"Rozbaluji zdroje\"",
+    "context": "[ UpdateTaskStageResourcesFileCleanup ] = , [ UpdateTaskStageResourcesDirCleanup ] = , [ UpdateTaskStageResourcesFileUnpack ] = <TEXT> , [ UpdateTaskStageSplashscreenInstall ] = , [",
+    "origin": "existing"
+  },
+  {
+    "id": "81646c3be241565f1b35cf04a6411f20f94ce4cbc207546125da1128bb9a2d69",
+    "path": "applications/system/updater/util/update_task.c",
+    "source": "\"Installing splashscreen\"",
+    "translation": "\"Instaluji uvodni obrazovku\"",
+    "context": "[ UpdateTaskStageResourcesDirCleanup ] = , [ UpdateTaskStageResourcesFileUnpack ] = , [ UpdateTaskStageSplashscreenInstall ] = <TEXT> , [ UpdateTaskStageCompleted ] = , [",
+    "origin": "existing"
+  },
+  {
+    "id": "9fccdfdb1b952fda611b87b42c91ac20c8d05ef5651577e246be58a6183665fc",
+    "path": "applications/system/updater/util/update_task.c",
+    "source": "\"Restarting...\"",
+    "translation": "\"Restartuji...\"",
+    "context": "[ UpdateTaskStageResourcesFileUnpack ] = , [ UpdateTaskStageSplashscreenInstall ] = , [ UpdateTaskStageCompleted ] = <TEXT> , [ UpdateTaskStageError ] = , [",
+    "origin": "existing"
+  },
+  {
+    "id": "0be83b09ce312d45307ad895229d21ef9ef8ba7730276651e02a0e30c811c223",
+    "path": "applications/system/updater/util/update_task.c",
+    "source": "\"Error\"",
+    "translation": "\"Chyba\"",
+    "context": "[ UpdateTaskStageSplashscreenInstall ] = , [ UpdateTaskStageCompleted ] = , [ UpdateTaskStageError ] = <TEXT> , [ UpdateTaskStageOBError ] = , }",
+    "origin": "existing"
+  },
+  {
+    "id": "f90150a530f9c506a1aaa473a090edec9eecd0c2963c509926910d1387d774fa",
+    "path": "applications/system/updater/util/update_task.c",
+    "source": "\"OB, report\"",
+    "translation": "\"OB, nahlasit\"",
+    "context": "[ UpdateTaskStageCompleted ] = , [ UpdateTaskStageError ] = , [ UpdateTaskStageOBError ] = <TEXT> , } ; static const struct { UpdateTaskStage",
+    "origin": "existing"
+  },
+  {
+    "id": "0f86c0e3d9ef712d6172d53fa5152c3340029e4926b38ddfeba98e2b75f7e380",
+    "path": "applications/system/updater/util/update_task.c",
+    "source": "\"Wrong Updater HW\"",
+    "translation": "\"Nespravny HW aktualizatoru\"",
+    "context": "= UpdateTaskStageReadManifest , . percent_min = 0 , . percent_max = 13 , . descr = <TEXT> , } , { . stage = UpdateTaskStageReadManifest",
+    "origin": "existing"
+  },
+  {
+    "id": "94b4cbb692224d966a3de63b9f5df414690dcdfa781ba5878433bf91d99c0b0a",
+    "path": "applications/system/updater/util/update_task.c",
+    "source": "\"Manifest pointer error\"",
+    "translation": "\"Chyba odkazu manifestu\"",
+    "context": "= UpdateTaskStageReadManifest , . percent_min = 14 , . percent_max = 20 , . descr = <TEXT> , } , { . stage = UpdateTaskStageReadManifest",
+    "origin": "existing"
+  },
+  {
+    "id": "96cbd28d86d3230692f0cb66c819de9e458272af989b40f9b03830f5fd08a11a",
+    "path": "applications/system/updater/util/update_task.c",
+    "source": "\"Manifest load error\"",
+    "translation": "\"Chyba nacteni manifestu\"",
+    "context": "= UpdateTaskStageReadManifest , . percent_min = 21 , . percent_max = 30 , . descr = <TEXT> , } , { . stage = UpdateTaskStageReadManifest",
+    "origin": "existing"
+  },
+  {
+    "id": "cce3ac7092c64a943fe989c68a557f164d225595a3975b599172673a01789340",
+    "path": "applications/system/updater/util/update_task.c",
+    "source": "\"Wrong package version\"",
+    "translation": "\"Nespravna verze balicku\"",
+    "context": "= UpdateTaskStageReadManifest , . percent_min = 31 , . percent_max = 40 , . descr = <TEXT> , } , { . stage = UpdateTaskStageReadManifest",
+    "origin": "existing"
+  },
+  {
+    "id": "f6b47fcfd0c5d959ffd18e74af7fde82f50ef2b397e7eb48e8e4968281d60f20",
+    "path": "applications/system/updater/util/update_task.c",
+    "source": "\"HW Target mismatch\"",
+    "translation": "\"Nesoulad ciloveho HW\"",
+    "context": "= UpdateTaskStageReadManifest , . percent_min = 41 , . percent_max = 50 , . descr = <TEXT> , } , { . stage = UpdateTaskStageReadManifest",
+    "origin": "existing"
+  },
+  {
+    "id": "8052d1df62eda06ea052f467f026b5e4272c09aab9230ef9c7235df7737cbb93",
+    "path": "applications/system/updater/util/update_task.c",
+    "source": "\"No DFU file\"",
+    "translation": "\"Chybi soubor DFU\"",
+    "context": "= UpdateTaskStageReadManifest , . percent_min = 51 , . percent_max = 60 , . descr = <TEXT> , } , { . stage = UpdateTaskStageReadManifest",
+    "origin": "existing"
+  },
+  {
+    "id": "eead129e6bbdcd92469eea2091a09fd0f7ce73e659aeb608b7e4a76507a94f08",
+    "path": "applications/system/updater/util/update_task.c",
+    "source": "\"No Radio file\"",
+    "translation": "\"Chybi soubor radia\"",
+    "context": "= UpdateTaskStageReadManifest , . percent_min = 61 , . percent_max = 80 , . descr = <TEXT> , } , # ifndef FURI_RAM_EXEC { .",
+    "origin": "existing"
+  },
+  {
+    "id": "7bcda9cdcc1eabe5cd2bc32c2a3255aee35cafbe8db1fbf15ca45d15ce8e6956",
+    "path": "applications/system/updater/util/update_task.c",
+    "source": "\"FS R/W error\"",
+    "translation": "\"Chyba cteni/zapisu FS\"",
+    "context": "= UpdateTaskStageIntBackup , . percent_min = 0 , . percent_max = 100 , . descr = <TEXT> , } , # else { . stage",
+    "origin": "existing"
+  },
+  {
+    "id": "b37282a03af704da0149a0cedf5a97257dfd5f8b7d0257ad967a9377916d4ba5",
+    "path": "applications/system/updater/util/update_task.c",
+    "source": "\"FS Read error\"",
+    "translation": "\"Chyba cteni FS\"",
+    "context": "= UpdateTaskStageRadioImageValidate , . percent_min = 0 , . percent_max = 98 , . descr = <TEXT> , } , { . stage = UpdateTaskStageRadioImageValidate",
+    "origin": "existing"
+  },
+  {
+    "id": "3a22a063d8d1c16e69c387fef867a1a42856c54858eaed49badc1e97815ba962",
+    "path": "applications/system/updater/util/update_task.c",
+    "source": "\"CRC mismatch\"",
+    "translation": "\"Nesouhlasi CRC\"",
+    "context": "= UpdateTaskStageRadioImageValidate , . percent_min = 99 , . percent_max = 100 , . descr = <TEXT> , } , { . stage = UpdateTaskStageRadioErase",
+    "origin": "existing"
+  },
+  {
+    "id": "ed8c5ff0c226de797be8ccb3c0c95c818f7dcd8d6a51a1b65a28817848cfc9e2",
+    "path": "applications/system/updater/util/update_task.c",
+    "source": "\"Stack remove: cmd error\"",
+    "translation": "\"Odebrani stacku: chyba prikazu\"",
+    "context": "= UpdateTaskStageRadioErase , . percent_min = 0 , . percent_max = 30 , . descr = <TEXT> , } , { . stage = UpdateTaskStageRadioErase",
+    "origin": "existing"
+  },
+  {
+    "id": "c207a99bfad122d8ca36e46df8668ad07f861b6c09cfb9d45d7b8675e80cb489",
+    "path": "applications/system/updater/util/update_task.c",
+    "source": "\"Stack remove: wait failed\"",
+    "translation": "\"Odebrani stacku: cekani selhalo\"",
+    "context": "= UpdateTaskStageRadioErase , . percent_min = 31 , . percent_max = 100 , . descr = <TEXT> , } , { . stage = UpdateTaskStageRadioWrite",
+    "origin": "existing"
+  },
+  {
+    "id": "cef27a75f01a757832d731500133f8301eceadaf1192ca183faee98678a792bb",
+    "path": "applications/system/updater/util/update_task.c",
+    "source": "\"Stack write: error\"",
+    "translation": "\"Zapis stacku: chyba\"",
+    "context": "= UpdateTaskStageRadioWrite , . percent_min = 0 , . percent_max = 100 , . descr = <TEXT> , } , { . stage = UpdateTaskStageRadioInstall",
+    "origin": "existing"
+  },
+  {
+    "id": "a4cea95287dd08e139fb223140857847057910fe3bff87cf77e3824949aa5017",
+    "path": "applications/system/updater/util/update_task.c",
+    "source": "\"Stack install: cmd error\"",
+    "translation": "\"Instalace stacku: chyba prikazu\"",
+    "context": "= UpdateTaskStageRadioInstall , . percent_min = 0 , . percent_max = 10 , . descr = <TEXT> , } , { . stage = UpdateTaskStageRadioInstall",
+    "origin": "existing"
+  },
+  {
+    "id": "febe0f853c981a526c2c10af761318e38510047713334f1342f2554e396b686e",
+    "path": "applications/system/updater/util/update_task.c",
+    "source": "\"Stack install: wait failed\"",
+    "translation": "\"Instalace stacku: cekani selhalo\"",
+    "context": "= UpdateTaskStageRadioInstall , . percent_min = 11 , . percent_max = 100 , . descr = <TEXT> , } , { . stage = UpdateTaskStageRadioBusy",
+    "origin": "existing"
+  },
+  {
+    "id": "df5d76340df32044ff900a75035aeef9f8345c32e29a19394d9c077213f699b9",
+    "path": "applications/system/updater/util/update_task.c",
+    "source": "\"Failed to start C2\"",
+    "translation": "\"Nelze spustit C2\"",
+    "context": "= UpdateTaskStageRadioBusy , . percent_min = 0 , . percent_max = 10 , . descr = <TEXT> , } , { . stage = UpdateTaskStageRadioBusy",
+    "origin": "existing"
+  },
+  {
+    "id": "10b263b2c40a9a696fdb80a65212330745a4b4e4179b78c57ae91e9226779141",
+    "path": "applications/system/updater/util/update_task.c",
+    "source": "\"C2 FUS switch failed\"",
+    "translation": "\"Prepnuti C2 FUS selhalo\"",
+    "context": "= UpdateTaskStageRadioBusy , . percent_min = 11 , . percent_max = 20 , . descr = <TEXT> , } , { . stage = UpdateTaskStageRadioBusy",
+    "origin": "existing"
+  },
+  {
+    "id": "6119787d22f1587659e1093b54fea8d66e690c963bce242e288c44c2ee3503f9",
+    "path": "applications/system/updater/util/update_task.c",
+    "source": "\"FUS operation failed\"",
+    "translation": "\"Operace FUS selhala\"",
+    "context": "= UpdateTaskStageRadioBusy , . percent_min = 21 , . percent_max = 30 , . descr = <TEXT> , } , { . stage = UpdateTaskStageRadioBusy",
+    "origin": "existing"
+  },
+  {
+    "id": "c1d6bb1f3b17d06f2384c488ea26e54e26866ff12cffc3d5bcba6064f093755e",
+    "path": "applications/system/updater/util/update_task.c",
+    "source": "\"C2 Stach switch failed\"",
+    "translation": "\"Prepnuti C2 Stach selhalo\"",
+    "context": "= UpdateTaskStageRadioBusy , . percent_min = 31 , . percent_max = 100 , . descr = <TEXT> , } , { . stage = UpdateTaskStageOBValidation",
+    "origin": "existing"
+  },
+  {
+    "id": "cecf1ca7ce9f0a97e959f21346aac4b10600f40ca4f078b931ba9845d5631c89",
+    "path": "applications/system/updater/util/update_task.c",
+    "source": "\"Uncorr. value mismatch\"",
+    "translation": "\"Nesoulad neopr. hodnoty\"",
+    "context": "= UpdateTaskStageOBValidation , . percent_min = 0 , . percent_max = 100 , . descr = <TEXT> , } , { . stage = UpdateTaskStageValidateDFUImage",
+    "origin": "existing"
+  },
+  {
+    "id": "b6771dfdec13db2727b77207b81e24b1f3f9847bd532a997f5cf0dfdd9e705c1",
+    "path": "applications/system/updater/util/update_task.c",
+    "source": "\"Failed to open DFU file\"",
+    "translation": "\"Soubor DFU se nepodarilo otevrit\"",
+    "context": "= UpdateTaskStageValidateDFUImage , . percent_min = 0 , . percent_max = 1 , . descr = <TEXT> , } , { . stage = UpdateTaskStageValidateDFUImage",
+    "origin": "existing"
+  },
+  {
+    "id": "35886dc2fc87287e6778049cbb5787d6a84a4e544e6f6ddf52fef31af206b78d",
+    "path": "applications/system/updater/util/update_task.c",
+    "source": "\"DFU file read error\"",
+    "translation": "\"Chyba pri cteni souboru DFU\"",
+    "context": "= UpdateTaskStageValidateDFUImage , . percent_min = 1 , . percent_max = 97 , . descr = <TEXT> , } , { . stage = UpdateTaskStageValidateDFUImage",
+    "origin": "existing"
+  },
+  {
+    "id": "b432423282e1fd9b90278b08d07a20bbd13e1ea409decb511975a86e976154c6",
+    "path": "applications/system/updater/util/update_task.c",
+    "source": "\"DFU file CRC mismatch\"",
+    "translation": "\"Nesouhlasi CRC souboru DFU\"",
+    "context": "= UpdateTaskStageValidateDFUImage , . percent_min = 98 , . percent_max = 100 , . descr = <TEXT> , } , { . stage = UpdateTaskStageFlashWrite",
+    "origin": "existing"
+  },
+  {
+    "id": "58af6849d7dbf31637240db14ff35695e7b9d0cc09c6d600d4d7cec82248f399",
+    "path": "applications/system/updater/util/update_task.c",
+    "source": "\"Flash write error\"",
+    "translation": "\"Chyba zapisu do flash pameti\"",
+    "context": "= UpdateTaskStageFlashWrite , . percent_min = 0 , . percent_max = 100 , . descr = <TEXT> , } , { . stage = UpdateTaskStageFlashValidate",
+    "origin": "existing"
+  },
+  {
+    "id": "cb66c9292e7f33ec2345398cabd617257c0352cf229f44725467c28f4b39454a",
+    "path": "applications/system/updater/util/update_task.c",
+    "source": "\"Flash compare error\"",
+    "translation": "\"Chyba porovnani flash pameti\"",
+    "context": "= UpdateTaskStageFlashValidate , . percent_min = 0 , . percent_max = 100 , . descr = <TEXT> , } , # endif # ifndef FURI_RAM_EXEC",
+    "origin": "existing"
+  },
+  {
+    "id": "d7fca1f78a000ffadf368f7e3bbe1aaacacaf081022a5415813cd6d3acec704a",
+    "path": "applications/system/updater/util/update_task.c",
+    "source": "\"SD card I/O error\"",
+    "translation": "\"Chyba vstupu/vystupu SD karty\"",
+    "context": "= UpdateTaskStageIntRestore , . percent_min = 0 , . percent_max = 100 , . descr = <TEXT> , } , { . stage = UpdateTaskStageResourcesFileCleanup",
+    "origin": "existing"
+  },
+  {
+    "id": "fb907d87d0a1b3be820aac9511af3ebdc53b3f702346b56fef7b1cbe79a2a976",
+    "path": "applications/system/updater/util/update_task.c",
+    "source": "\"SD card I/O error\"",
+    "translation": "\"Chyba vstupu/vystupu SD karty\"",
+    "context": "= UpdateTaskStageResourcesFileCleanup , . percent_min = 0 , . percent_max = 100 , . descr = <TEXT> , } , { . stage = UpdateTaskStageResourcesDirCleanup",
+    "origin": "existing"
+  },
+  {
+    "id": "736e017461574b35435316b1f8d96c5732e2101e6d839fb894990710046d7dc3",
+    "path": "applications/system/updater/util/update_task.c",
+    "source": "\"SD card I/O error\"",
+    "translation": "\"Chyba vstupu/vystupu SD karty\"",
+    "context": "= UpdateTaskStageResourcesDirCleanup , . percent_min = 0 , . percent_max = 100 , . descr = <TEXT> , } , { . stage = UpdateTaskStageResourcesFileUnpack",
+    "origin": "existing"
+  },
+  {
+    "id": "a4102a8a17cf3db6562aa924f1b5a8d4d4f8bdd358e1a70963505619f7c1387a",
+    "path": "applications/system/updater/util/update_task.c",
+    "source": "\"SD card I/O error\"",
+    "translation": "\"Chyba vstupu/vystupu SD karty\"",
+    "context": "= UpdateTaskStageResourcesFileUnpack , . percent_min = 0 , . percent_max = 100 , . descr = <TEXT> , } , # endif } ; static",
+    "origin": "existing"
+  },
+  {
+    "id": "b92e6a7b4ba60f14db06b287acd9829ad89ec4c02a41ea0239c8f3983579ac30",
+    "path": "applications/system/updater/util/update_task.c",
+    "source": "\"Unknown error\"",
+    "translation": "\"Neznama chyba\"",
+    "context": "] . percent_max ) { return update_task_error_detail [ i ] . descr ; } } return <TEXT> ; } typedef struct { UpdateTaskStageGroup group ;",
+    "origin": "existing"
+  },
+  {
+    "id": "2e22df6ce7791f8969c96cfad3c6475126a1aca167ffd0cd6acda18623eb2aa7",
+    "path": "applications/system/updater/views/updater_main.c",
+    "source": "\"Update Failed!\"",
+    "translation": "\"Aktualizace selhala!\"",
+    "context": "& I_Warning_30x23 ) ; canvas_draw_str_aligned ( canvas , 40 , 9 , AlignLeft , AlignTop , <TEXT> ) ; canvas_set_font ( canvas , FontSecondary )",
+    "origin": "existing"
+  },
+  {
+    "id": "534bd22f978f408d6c969bac1cf69f07c67df06bde29f9da582ed5a47653c3ee",
+    "path": "applications/system/updater/views/updater_main.c",
+    "source": "\"to retry, hold       to abort\"",
+    "translation": "\"pro opakovani podrz       pro zruseni\"",
+    "context": "status ) ) ; canvas_draw_str_aligned ( canvas , 18 , 55 , AlignLeft , AlignTop , <TEXT> ) ; canvas_draw_icon ( canvas , 7 ,",
+    "origin": "existing"
+  },
+  {
+    "id": "5563bd85ae527492e843c0d8c75610f2b5435619259769f9ca95a94d89640142",
+    "path": "applications/system/updater/views/updater_main.c",
+    "source": "\"UPDATING\"",
+    "translation": "\"AKTUAL.\"",
+    "context": "; } else { canvas_draw_str_aligned ( canvas , 55 , 14 , AlignLeft , AlignTop , <TEXT> ) ; canvas_set_font ( canvas , FontSecondary )",
+    "origin": "existing"
+  },
+  {
+    "id": "4d4d986b893f1b5fe3185590d0a823160b0a87e579220f260fa8c9e0ae51def2",
+    "path": "applications/system/updater/views/updater_main.c",
+    "source": "\"Waiting for SD card\"",
+    "translation": "\"Cekam na SD kartu\"",
+    "context": "- > view , UpdaterProgressModel * model , { model - > status = furi_string_alloc_set ( <TEXT> ) ; } , true ) ; view_set_context",
+    "origin": "existing"
+  },
+  {
+    "id": "d29f76685e325584c985f7e4522a3e822ee448dc52ae24f20ce608c1af408c8d",
+    "path": "furi/core/check.c",
+    "source": "\"Fatal Error\"",
+    "translation": "\"Kriticka chyba\"",
+    "context": "isr = FURI_IS_IRQ_MODE ( ) ; if ( __furi_check_message = = NULL ) { __furi_check_message = <TEXT> ; } else if ( __furi_check_message = =",
+    "origin": "existing"
+  },
+  {
+    "id": "01e08f56317fd379d4811a49bcbcf33552db036ebb1b2241f55295c6b690509c",
+    "path": "furi/core/check.c",
+    "source": "\"Check serial logs\"",
+    "translation": "\"Zkontrolujte seriove zaznamy\"",
+    "context": "| | ptr > ( FLASH_BASE + FLASH_SIZE ) ) { ptr = ( uint32_t ) <TEXT> ; } furi_hal_rtc_set_fault_data ( ptr ) ; furi_log_puts",
+    "origin": "existing"
+  },
+  {
+    "id": "6463bedbaa28f6eee8808da01fcaec2ede080e2264f24f5851e9825af8b162e4",
+    "path": "furi/core/check.c",
+    "source": "\"System halt requested.\"",
+    "translation": "\"Pozadovano zastaveni systemu.\"",
+    "context": "isr = FURI_IS_IRQ_MODE ( ) ; if ( __furi_check_message = = NULL ) { __furi_check_message = <TEXT> ; } furi_log_puts ( ) ; __furi_print_name",
+    "origin": "existing"
+  },
+  {
+    "id": "7868b8be91009e1e6997c6ad49aecda564ee35ed97eb08936307c38d96599bb5",
+    "path": "lib/lfrfid/protocols/protocol_awid.c",
+    "source": "\"Card: %hu\"",
+    "translation": "\"Karta: %hu\"",
+    "context": "card_id , 0 , 8 , decoded_data , 25 ) ; furi_string_cat_printf ( result , <TEXT> , facility , card_id ) ; } else",
+    "origin": "existing"
+  },
+  {
+    "id": "5e20f49f41d837cc3413c13fae5093e693ea40c6898b947a06652fc825e978f5",
+    "path": "lib/lfrfid/protocols/protocol_awid.c",
+    "source": "\"\\nData: Unknown\"",
+    "translation": "\"\\nData: neznamy\"",
+    "context": ", , facility , card_id ) ; } else { furi_string_cat ( result , <TEXT> ) ; } } bool protocol_awid_write_data ( ProtocolAwid",
+    "origin": "existing"
+  },
+  {
+    "id": "690ef5734327bb29d2943a8a03135472584c0f34c96ffbdfd688b2594bd65ff4",
+    "path": "lib/lfrfid/protocols/protocol_gproxii.c",
+    "source": "\"Read Error\\n\"",
+    "translation": "\"Chyba cteni\\n\"",
+    "context": "> decoded_data , 16 , 16 ) ) ; } else { furi_string_cat_printf ( result , <TEXT> ) ; } } bool protocol_gproxii_write_data ( ProtocolGProxII",
+    "origin": "existing"
+  },
+  {
+    "id": "2560d2b60a34566c9595e5bcd5960c60e9e3f3c29fecaf51f643b74f35330848",
+    "path": "lib/lfrfid/protocols/protocol_paradox.c",
+    "source": "\"\\nCRC Mismatch, Invalid Card!\"",
+    "translation": "\"\\nNeshoda CRC, neplatna karta!\"",
+    "context": ", calc_crc ) ; if ( card_crc ! = calc_crc ) { furi_string_cat ( result , <TEXT> ) ; } } void protocol_paradox_render_brief_data ( ProtocolParadox",
+    "origin": "existing"
+  },
+  {
+    "id": "4cb785bd87b06995db1b63e67c0e17f7725fd49406101e4eaa4c966e66f280e8",
+    "path": "lib/lfrfid/protocols/protocol_paradox.c",
+    "source": "\"\\nCRC Mismatch, Invalid Card!\"",
+    "translation": "\"\\nNeshoda CRC, neplatna karta!\"",
+    "context": ", card_id ) ; if ( calc_crc ! = card_crc ) { furi_string_cat ( result , <TEXT> ) ; } } bool protocol_paradox_write_data ( ProtocolParadox",
+    "origin": "existing"
+  },
+  {
+    "id": "d8605f7fd57d12adcccd436047b08ed69bb317365982caa49ce23e99932c85f4",
+    "path": "lib/lfrfid/protocols/protocol_pyramid.c",
+    "source": "\"FC: %03hhu; Card: %05hu\"",
+    "translation": "\"FC: %03hhu; Karta: %05hu\"",
+    "context": "& card_id , 0 , 8 , decoded_data , 24 ) ; furi_string_cat_printf ( result , <TEXT> , facility , card_id ) ; } else",
+    "origin": "existing"
+  },
+  {
+    "id": "9384b1c0b49e98b72153dfeb94db5636be114ef64fb462965d5e85e2736dcbf0",
+    "path": "lib/lfrfid/protocols/protocol_pyramid.c",
+    "source": "\"Data: Unknown\"",
+    "translation": "\"Data: neznamy\"",
+    "context": "result , , facility , card_id ) ; } else { furi_string_cat_printf ( result , <TEXT> ) ; } } const ProtocolBase protocol_pyramid =",
+    "origin": "existing"
+  },
+  {
+    "id": "38c1a0fa01b51d0b2507243e792bd3298ffada6209f54c8a5774a709c7585967",
+    "path": "lib/nfc/protocols/felica/felica.c",
+    "source": "\"Unknown IC %02X ROM %02X:\\nPlease submit an issue on\\nGitHub and help us identify.\"",
+    "translation": "\"Neznamy obvod IC %02X ROM %02X:\\nNahlaste prosim problem na\\nGitHubu a pomozte s identifikaci.\"",
+    "context": "furi_string_set_str ( ic_name , ) ; } break ; default : furi_string_printf ( ic_name , <TEXT> , ic_type , rom_type ) ; break ;",
+    "origin": "existing"
+  },
+  {
+    "id": "bbe57af21ebcbf1f96ff0d72f383e379d6b97e235ef675dfab40c15b3a44fb5b",
+    "path": "lib/nfc/protocols/felica/felica.c",
+    "source": "\"| Public  \"",
+    "translation": "\"| Verejne \"",
+    "context": "- > attr & FELICA_SERVICE_ATTRIBUTE_UNAUTH_READ ) ! = 0 ; furi_string_cat_str ( str , is_public ? <TEXT> : ) ; bool is_purse = (",
+    "origin": "existing"
+  },
+  {
+    "id": "9a0cb899f70325ec903019e0e76e0cf4876dd25f04548bfb71ad4224faf46e60",
+    "path": "lib/nfc/protocols/felica/felica.c",
+    "source": "\"| Private \"",
+    "translation": "\"| Soukr.  \"",
+    "context": "attr & FELICA_SERVICE_ATTRIBUTE_UNAUTH_READ ) ! = 0 ; furi_string_cat_str ( str , is_public ? : <TEXT> ) ; bool is_purse = ( service -",
+    "origin": "existing"
+  },
+  {
+    "id": "0cb083fd1facfb9ca3ce60bb8a04645f04a1a9f2b394bc2225372132d022b1c5",
+    "path": "lib/nfc/protocols/felica/felica.c",
+    "source": "\"| Purse  |\"",
+    "translation": "\"| Kredit |\"",
+    "context": "& FELICA_SERVICE_ATTRIBUTE_PURSE ) ! = 0 ; if ( is_purse ) { furi_string_cat_str ( str , <TEXT> ) ; switch ( ( service - >",
+    "origin": "existing"
+  },
+  {
+    "id": "8ecdd105a50d5d971ecbe8e8f483bee87e53032577ac65a218169f0375a69e2a",
+    "path": "lib/nfc/protocols/felica/felica.c",
+    "source": "\" Direct     |\"",
+    "translation": "\" Primy      |\"",
+    "context": "attr & FELICA_SERVICE_ATTRIBUTE_PURSE_SUBFIELD ) > > 1 ) { case 0 : furi_string_cat_str ( str , <TEXT> ) ; break ; case 1 : furi_string_cat_str",
+    "origin": "existing"
+  },
+  {
+    "id": "872cefc3e4c89deec1d04054e34dfcbc429979b6f51b65d0064c46632316bec2",
+    "path": "lib/nfc/protocols/felica/felica.c",
+    "source": "\" Decrement  |\"",
+    "translation": "\" Odecteni   |\"",
+    "context": "furi_string_cat_str ( str , ) ; break ; case 2 : furi_string_cat_str ( str , <TEXT> ) ; break ; case 3 : furi_string_cat_str",
+    "origin": "existing"
+  },
+  {
+    "id": "6dc8714d976c1454751360b06f6cb5c735979787a18ab398f7fb988ff26a0c33",
+    "path": "lib/nfc/protocols/felica/felica.c",
+    "source": "\" Read Only  |\"",
+    "translation": "\" Jen cteni  |\"",
+    "context": "furi_string_cat_str ( str , ) ; break ; case 3 : furi_string_cat_str ( str , <TEXT> ) ; break ; default : furi_string_cat_str (",
+    "origin": "existing"
+  },
+  {
+    "id": "14c44a1e514146c8d9b609dfb050492ff90a91d08fbf3d058b9754a43a84a33d",
+    "path": "lib/nfc/protocols/felica/felica.c",
+    "source": "\" Unknown    |\"",
+    "translation": "\" Neznamy    |\"",
+    "context": ": furi_string_cat_str ( str , ) ; break ; default : furi_string_cat_str ( str , <TEXT> ) ; break ; } } else {",
+    "origin": "existing"
+  },
+  {
+    "id": "dfc89c00fa73effc8d92ef1434d52c3391d6194240d4f5eca8d02a404ffca6d5",
+    "path": "lib/nfc/protocols/felica/felica.c",
+    "source": "\"| Random |\"",
+    "translation": "\"| Nahodne|\"",
+    "context": "- > attr & FELICA_SERVICE_ATTRIBUTE_RANDOM_ACCESS ) ! = 0 ; furi_string_cat_str ( str , is_random ? <TEXT> : ) ; bool is_readonly = (",
+    "origin": "existing"
+  },
+  {
+    "id": "478f5f28b95a8aff25e3630c1d6f224b8f82b88b02c59142807c5248f1c89308",
+    "path": "lib/nfc/protocols/felica/felica.c",
+    "source": "\"| Cyclic |\"",
+    "translation": "\"| Cyklicky|\"",
+    "context": "attr & FELICA_SERVICE_ATTRIBUTE_RANDOM_ACCESS ) ! = 0 ; furi_string_cat_str ( str , is_random ? : <TEXT> ) ; bool is_readonly = ( service -",
+    "origin": "existing"
+  },
+  {
+    "id": "74d3202856431b53dfd5053f68f56c6afbbe9c52c22e9f21ed395d2d863f8e88",
+    "path": "lib/nfc/protocols/felica/felica.c",
+    "source": "\" Read Only  |\"",
+    "translation": "\" Jen cteni  |\"",
+    "context": "- > attr & FELICA_SERVICE_ATTRIBUTE_READ_ONLY ) ! = 0 ; furi_string_cat_str ( str , is_readonly ? <TEXT> : ) ; } }",
+    "origin": "existing"
+  },
+  {
+    "id": "778d16613bec4a909eb7e9263b60c7475000a722e7a63c2e60bd50c388f55f5e",
+    "path": "lib/nfc/protocols/felica/felica.c",
+    "source": "\" Read/Write |\"",
+    "translation": "\" Cteni/zapis|\"",
+    "context": "attr & FELICA_SERVICE_ATTRIBUTE_READ_ONLY ) ! = 0 ; furi_string_cat_str ( str , is_readonly ? : <TEXT> ) ; } }",
+    "origin": "existing"
+  },
+  {
+    "id": "9e0a1a33996694cec32259915d8ea266949823b307fae5b4f1b3dc10a06c1ce8",
+    "path": "lib/nfc/protocols/mf_desfire/mf_desfire.c",
+    "source": "\"Unknown %s\"",
+    "translation": "\"Neznamy %s\"",
+    "context": "; if ( type = = MfDesfireTypeUnknown ) { furi_string_printf ( data - > device_name , <TEXT> , MF_DESFIRE_PROTOCOL_NAME ) ; return furi_string_get_cstr ( data",
+    "origin": "existing"
+  },
+  {
+    "id": "47db3cccabe7e05a3957dfc41d1dc4a4617e42ad5fee5bef3e13a3efc71e82dc",
+    "path": "lib/nfc/protocols/mf_plus/mf_plus_i.c",
+    "source": "\"Unknown\"",
+    "translation": "\"Neznamy\"",
+    "context": ": furi_string_cat ( security_level_string , ) ; break ; default : furi_string_cat ( security_level_string , <TEXT> ) ; break ; } bool success =",
+    "origin": "existing"
+  },
+  {
+    "id": "4109fd3ac9fa36bf33893aa0059234b41833897da21ffa0d6a431d0a531ded6d",
+    "path": "lib/nfc/protocols/mf_plus/mf_plus_i.c",
+    "source": "\"Unknown\"",
+    "translation": "\"Neznamy\"",
+    "context": ": furi_string_cat ( type_string , ) ; break ; default : furi_string_cat ( type_string , <TEXT> ) ; break ; } bool success =",
+    "origin": "existing"
+  },
+  {
+    "id": "51ddf7b30527aeb8eb8b06ff7d1cdcae7c4f30e1451043ead3733a0afbaf6143",
+    "path": "lib/nfc/protocols/mf_plus/mf_plus_i.c",
+    "source": "\"Unknown\"",
+    "translation": "\"Neznamy\"",
+    "context": ": furi_string_cat ( size_string , ) ; break ; default : furi_string_cat ( size_string , <TEXT> ) ; break ; } bool success =",
+    "origin": "existing"
+  },
+  {
+    "id": "590207479e5c003cdbcbc0f41975fa1c521e961a52703a80cf9a4e7d2752d4fa",
+    "path": "lib/nfc/protocols/ntag4xx/ntag4xx.c",
+    "source": "\"Unknown %s\"",
+    "translation": "\"Neznamy %s\"",
+    "context": "; if ( type = = Ntag4xxTypeUnknown ) { furi_string_printf ( data - > device_name , <TEXT> , NTAG4XX_PROTOCOL_NAME ) ; } else { furi_string_printf",
+    "origin": "existing"
+  },
+  {
+    "id": "6365b3dd9d034b0a78f7d6a31877fe00303d2c7d6b55ffdb609ec91da3ce4871",
+    "path": "lib/subghz/protocols/dooya.c",
+    "source": "\"Up_Long\"",
+    "translation": "\"Nahoru_Dlouze\"",
+    "context": "const char * btn_name ; switch ( btn ) { case 0 b00010001 : btn_name = <TEXT> ; break ; case 0 b00011110 : btn_name",
+    "origin": "existing"
+  },
+  {
+    "id": "a49433ab480fc219b2c215ec0b4b1c0953dbd1c20b2a86a4ba384905a65cbf11",
+    "path": "lib/subghz/protocols/dooya.c",
+    "source": "\"Up_Short\"",
+    "translation": "\"Nahoru_Kratce\"",
+    "context": "case 0 b00010001 : btn_name = ; break ; case 0 b00011110 : btn_name = <TEXT> ; break ; case 0 b00110011 : btn_name",
+    "origin": "existing"
+  },
+  {
+    "id": "5f028fdd3d5cd2a79f26c07508530b4d4737f794be898ee1527d7ea79505dee8",
+    "path": "lib/subghz/protocols/dooya.c",
+    "source": "\"Down_Long\"",
+    "translation": "\"Dolu_Dlouze\"",
+    "context": "case 0 b00011110 : btn_name = ; break ; case 0 b00110011 : btn_name = <TEXT> ; break ; case 0 b00111100 : btn_name",
+    "origin": "existing"
+  },
+  {
+    "id": "aaf8f109842923bffaa0e8cad35e52150e07802904040d9b42f17d8cc1e0202e",
+    "path": "lib/subghz/protocols/dooya.c",
+    "source": "\"Down_Short\"",
+    "translation": "\"Dolu_Kratce\"",
+    "context": "case 0 b00110011 : btn_name = ; break ; case 0 b00111100 : btn_name = <TEXT> ; break ; case 0 b01010101 : btn_name",
+    "origin": "existing"
+  },
+  {
+    "id": "f6d660dc4125cfdd630afe917eb032ffcac554239a73fc08cb5760390271b8bc",
+    "path": "lib/subghz/protocols/dooya.c",
+    "source": "\"Stop\"",
+    "translation": "\"Zastavit\"",
+    "context": "case 0 b00111100 : btn_name = ; break ; case 0 b01010101 : btn_name = <TEXT> ; break ; case 0 b01111001 : btn_name",
+    "origin": "existing"
+  },
+  {
+    "id": "f7d0990dec0d8ca89eb6cc08a386fd03f62255e8d6b2a46c5a38709cd4b7cafe",
+    "path": "lib/subghz/protocols/dooya.c",
+    "source": "\"Up+Down\"",
+    "translation": "\"Nahoru+Dolu\"",
+    "context": "case 0 b01010101 : btn_name = ; break ; case 0 b01111001 : btn_name = <TEXT> ; break ; case 0 b10000000 : btn_name",
+    "origin": "existing"
+  },
+  {
+    "id": "8c0f912cd83e1de8ca3e7a568fbce443819218849a99d61a74f570a2ecff5ef5",
+    "path": "lib/subghz/protocols/dooya.c",
+    "source": "\"Up+Stop\"",
+    "translation": "\"Nahoru+Zastavit\"",
+    "context": "case 0 b01111001 : btn_name = ; break ; case 0 b10000000 : btn_name = <TEXT> ; break ; case 0 b10000001 : btn_name",
+    "origin": "existing"
+  },
+  {
+    "id": "19d564644dc2e7160e3e7700f71a979a119272f69a0b69250d08047d3a947c05",
+    "path": "lib/subghz/protocols/dooya.c",
+    "source": "\"Down+Stop\"",
+    "translation": "\"Dolu+Zastavit\"",
+    "context": "case 0 b10000000 : btn_name = ; break ; case 0 b10000001 : btn_name = <TEXT> ; break ; case 0 b11001100 : btn_name",
+    "origin": "existing"
+  },
+  {
+    "id": "579ac3c48461e161757b3e59f2b32305309128561cfceb0b2fa66dc55203d0e7",
+    "path": "lib/subghz/protocols/dooya.c",
+    "source": "\"Unknown\"",
+    "translation": "\"Neznamy\"",
+    "context": "break ; case 0 b11001100 : btn_name = ; break ; default : btn_name = <TEXT> ; break ; } return btn_name ; }",
+    "origin": "existing"
+  },
+  {
+    "id": "c03167872848d57526f1f27c04a71e3b43b12081cdc4deca50835f6b43920d16",
+    "path": "lib/subghz/protocols/faac_slh.c",
+    "source": "\"Sn:%07lX Sd:Unknown\"",
+    "translation": "\"Sn:%07lX Sd:Neznamy\"",
+    "context": "btn ; subghz_block_generic_global . btn_length_bit = 4 ; furi_string_cat_printf ( output , <TEXT> , display_name , instance - > generic .",
+    "origin": "existing"
+  },
+  {
+    "id": "1851e6932ea2a98520fb4dfc925599bb58eb440c6a15b40420182e35070abff7",
+    "path": "lib/subghz/protocols/gangqi.c",
+    "source": "\"Unknown\"",
+    "translation": "\"Neznamy\"",
+    "context": "* subghz_protocol_gangqi_get_button_name ( uint8_t btn ) { const char * name_btn [ 16 ] = { <TEXT> , , , ,",
+    "origin": "existing"
+  },
+  {
+    "id": "a7ace275f082fcd3e234f5a8a92b4872d0a027a646ada274047ba74294a06b29",
+    "path": "lib/subghz/protocols/gangqi.c",
+    "source": "\"Exit settings\"",
+    "translation": "\"Konec nastaveni\"",
+    "context": "( uint8_t btn ) { const char * name_btn [ 16 ] = { , <TEXT> , , , ,",
+    "origin": "existing"
+  },
+  {
+    "id": "616d6b7d01fd35567c13cc682f19b1e0cf12ed04300573bfaee937bfd5afc3d4",
+    "path": "lib/subghz/protocols/gangqi.c",
+    "source": "\"Volume setting\"",
+    "translation": "\"Nastaveni hlasitosti\"",
+    "context": "btn ) { const char * name_btn [ 16 ] = { , , <TEXT> , , , ,",
+    "origin": "existing"
+  }
+]

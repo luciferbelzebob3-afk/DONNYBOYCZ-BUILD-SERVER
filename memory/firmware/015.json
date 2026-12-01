@@ -1,0 +1,1602 @@
+[
+  {
+    "id": "84b40b840532bb8d80a185d1bee04a91ed2480281f6a7d3e7616a3d0563d9530",
+    "path": "lib/subghz/protocols/gangqi.c",
+    "source": "\"Vibro sens. setting\"",
+    "translation": "\"Citlivost vibraci\"",
+    "context": "char * name_btn [ 16 ] = { , , , , <TEXT> , , , ,",
+    "origin": "existing"
+  },
+  {
+    "id": "24253d4a53b584e9c0e906ad65362d0960beb15d1e84a2c9fd9215a7b339cffd",
+    "path": "lib/subghz/protocols/gangqi.c",
+    "source": "\"Settings mode\"",
+    "translation": "\"Rezim nastaveni\"",
+    "context": "name_btn [ 16 ] = { , , , , , <TEXT> , , , ,",
+    "origin": "existing"
+  },
+  {
+    "id": "d77edf526f882b32f9ff5d8660aa98a74bb759ebea7deed53a70f5529a0fb6b7",
+    "path": "lib/subghz/protocols/gangqi.c",
+    "source": "\"Ringtone setting\"",
+    "translation": "\"Nastaveni vyzvaneni\"",
+    "context": "16 ] = { , , , , , , <TEXT> , , , ,",
+    "origin": "existing"
+  },
+  {
+    "id": "d3167ce8580e00791ce712da86f1477f519ebcadc51b498126fd25a7307339e7",
+    "path": "lib/subghz/protocols/gangqi.c",
+    "source": "\"Ring\"",
+    "translation": "\"Zvonek\"",
+    "context": "= { , , , , , , , <TEXT> , , , ,",
+    "origin": "existing"
+  },
+  {
+    "id": "08a7c4e995f4a507d876bde20dbf9fd30c5d94b937e63024778314b0c18833af",
+    "path": "lib/subghz/protocols/hay21.c",
+    "source": "\"On/Off\"",
+    "translation": "\"Zap/Vyp\"",
+    "context": "const char * btn_name ; switch ( btn ) { case 0 x5A : btn_name = <TEXT> ; break ; case 0 xC3 : btn_name",
+    "origin": "existing"
+  },
+  {
+    "id": "979c6418c99fb2c298784c1c4475026bbb60d64c538ab91aff6c6d1a4267194a",
+    "path": "lib/subghz/protocols/hay21.c",
+    "source": "\"Mode\"",
+    "translation": "\"Rezim\"",
+    "context": "case 0 x5A : btn_name = ; break ; case 0 xC3 : btn_name = <TEXT> ; break ; case 0 x88 : btn_name",
+    "origin": "existing"
+  },
+  {
+    "id": "142e474f015e104ac40f5468f1b2ee483036c1c95adca623158716757a976061",
+    "path": "lib/subghz/protocols/hay21.c",
+    "source": "\"Hold\"",
+    "translation": "\"Podrzit\"",
+    "context": "case 0 xC3 : btn_name = ; break ; case 0 x88 : btn_name = <TEXT> ; break ; default : btn_name =",
+    "origin": "existing"
+  },
+  {
+    "id": "535aabbcb36e6476f034c84dc00174e708a847e9c425dffb6b558262f5cab911",
+    "path": "lib/subghz/protocols/hay21.c",
+    "source": "\"Unknown\"",
+    "translation": "\"Neznamy\"",
+    "context": "break ; case 0 x88 : btn_name = ; break ; default : btn_name = <TEXT> ; break ; } return btn_name ; }",
+    "origin": "existing"
+  },
+  {
+    "id": "eef1830a29a410af8a97123f0deea21f26af1d86f30834eeeff750add1aba18c",
+    "path": "lib/subghz/protocols/hollarm.c",
+    "source": "\"Unknown\"",
+    "translation": "\"Neznamy\"",
+    "context": "* subghz_protocol_hollarm_get_button_name ( uint8_t btn ) { const char * name_btn [ 16 ] = { <TEXT> , , , ,",
+    "origin": "existing"
+  },
+  {
+    "id": "7307862fff9172cb2f1dabc40905dde996bc3c883d1cbb564e03664622b2758a",
+    "path": "lib/subghz/protocols/hollarm.c",
+    "source": "\"Disarm\"",
+    "translation": "\"Deaktivovat\"",
+    "context": "( uint8_t btn ) { const char * name_btn [ 16 ] = { , <TEXT> , , , ,",
+    "origin": "existing"
+  },
+  {
+    "id": "88c9e972905ee51319b2e5dfcef5bf71990f51e615cfe09663bddaca24e2e882",
+    "path": "lib/subghz/protocols/hollarm.c",
+    "source": "\"Arm\"",
+    "translation": "\"Aktivovat\"",
+    "context": "btn ) { const char * name_btn [ 16 ] = { , , <TEXT> , , , ,",
+    "origin": "existing"
+  },
+  {
+    "id": "9ded0e9d8eb74f2be5b1687a4e1e5f7624799f92531a0a171a7987bc922d4c36",
+    "path": "lib/subghz/protocols/hollarm.c",
+    "source": "\"Ringtone/Alarm\"",
+    "translation": "\"Vyzvaneni/Alarm\"",
+    "context": "char * name_btn [ 16 ] = { , , , , <TEXT> , , , ,",
+    "origin": "existing"
+  },
+  {
+    "id": "00a6bf751c042bb92323c5ff127a1cbc2ebb4d27ad150d51a67afc7254578738",
+    "path": "lib/subghz/protocols/hollarm.c",
+    "source": "\"Ring\"",
+    "translation": "\"Zvonek\"",
+    "context": ", , , , , , , , <TEXT> , , , ,",
+    "origin": "existing"
+  },
+  {
+    "id": "1fabf9f0a5b3d86e69585ac581d6911510b469b6e1580583c8865e19ace0c287",
+    "path": "lib/subghz/protocols/hollarm.c",
+    "source": "\"Settings mode\"",
+    "translation": "\"Rezim nastaveni\"",
+    "context": ", , , , , , , , <TEXT> , , , ,",
+    "origin": "existing"
+  },
+  {
+    "id": "69546f4a4072144a6bdeb607a93fff1b348ce1e5859a69980c06c4748c32a0b8",
+    "path": "lib/subghz/protocols/hollarm.c",
+    "source": "\"Exit settings\"",
+    "translation": "\"Konec nastaveni\"",
+    "context": ", , , , , , , , <TEXT> , , , ,",
+    "origin": "existing"
+  },
+  {
+    "id": "be7bcfcf2a5985f14a7de40b08b9a03ff02e620a825b2b1c7491c5242ab94f7a",
+    "path": "lib/subghz/protocols/hollarm.c",
+    "source": "\"Vibro sens. setting\"",
+    "translation": "\"Citlivost vibraci\"",
+    "context": ", , , , , , , , <TEXT> , , , ,",
+    "origin": "existing"
+  },
+  {
+    "id": "6c65efb8943c2bb996a6fd7655fc205a00c4936a55dc76d7819bc14732ab1a82",
+    "path": "lib/subghz/protocols/hollarm.c",
+    "source": "\"Not used\\n(in settings)\"",
+    "translation": "\"Nepouzito\\n(v nastaveni)\"",
+    "context": ", , , , , , , , <TEXT> , , , } ;",
+    "origin": "existing"
+  },
+  {
+    "id": "c46a3a3a5242269d563575932aef1a1f12fa02afde0d17dfcc66f0ac219599ab",
+    "path": "lib/subghz/protocols/hollarm.c",
+    "source": "\"Volume setting\"",
+    "translation": "\"Nastaveni hlasitosti\"",
+    "context": ", , , , , , , , <TEXT> , , } ; return btn",
+    "origin": "existing"
+  },
+  {
+    "id": "1a6dbfa41142dd68aca79ab00165faf03a3e270cafe4cf0d41910362307a0257",
+    "path": "lib/subghz/protocols/holtek.c",
+    "source": "\"ON\\r\\n\"",
+    "translation": "\"ZAPNUTO\\r\\n\"",
+    "context": ". btn & 0 xF ) = = 0 xE ) { furi_string_cat_printf ( output , <TEXT> ) ; } else if ( ( instance",
+    "origin": "existing"
+  },
+  {
+    "id": "96fc767ef5c3510287276903d8e9f35f46151f359494167283101019164d34d8",
+    "path": "lib/subghz/protocols/holtek.c",
+    "source": "\"OFF\\r\\n\"",
+    "translation": "\"VYPNUTO\\r\\n\"",
+    "context": ". btn & 0 xF ) = = 0 xB ) { furi_string_cat_printf ( output , <TEXT> ) ; } }",
+    "origin": "existing"
+  },
+  {
+    "id": "fcee701617d6524e78c81894a54d645c60fdac5222a378aaa04e7bb8f4981bc6",
+    "path": "lib/subghz/protocols/honeywell.c",
+    "source": "\"open\"",
+    "translation": "\"otevreno\"",
+    "context": ", instance - > generic . serial , channel , battery_low , heartbeat , contact ? <TEXT> : , code_found_hi , code_found_lo , contact",
+    "origin": "existing"
+  },
+  {
+    "id": "a4cae74098c5ba7e2c7922d2f2740982c99fc42c7c1274245c7197c655abb80a",
+    "path": "lib/subghz/protocols/honeywell.c",
+    "source": "\"closed\"",
+    "translation": "\"zavreno\"",
+    "context": "- > generic . serial , channel , battery_low , heartbeat , contact ? : <TEXT> , code_found_hi , code_found_lo , contact , reed",
+    "origin": "existing"
+  },
+  {
+    "id": "13ec39a9dc1a0678aa54f89c4ba131c6b6938e9dfa39c22c616609ebc0f9f65c",
+    "path": "lib/subghz/protocols/marantec.c",
+    "source": "\"Valid\"",
+    "translation": "\"Platny\"",
+    "context": "& 0 xFFFFFFFF ) , instance - > generic . serial , crc , crc_ok ? <TEXT> : , instance - > generic .",
+    "origin": "existing"
+  },
+  {
+    "id": "a5b5a3c359e15b7b72b339613145f995660ac596cefaa9cc773f7caddc003a9d",
+    "path": "lib/subghz/protocols/marantec.c",
+    "source": "\"Invalid\"",
+    "translation": "\"Neplatny\"",
+    "context": "xFFFFFFFF ) , instance - > generic . serial , crc , crc_ok ? : <TEXT> , instance - > generic . btn )",
+    "origin": "existing"
+  },
+  {
+    "id": "53dd755f667034ab81b381f70b4576f2347b1d3d4f688ebd1da6de1ac58dfb3b",
+    "path": "lib/subghz/protocols/power_smart.c",
+    "source": "\"Unknown\"",
+    "translation": "\"Neznamy\"",
+    "context": "btn & = 0 x3 ; const char * name_btn [ 0 x4 ] = { <TEXT> , , , } ;",
+    "origin": "existing"
+  },
+  {
+    "id": "619817ccb2337304c6fa9d356e0bb810b8d92daf8e64a44c1fa1a32d41c40b5d",
+    "path": "lib/subghz/protocols/power_smart.c",
+    "source": "\"Down\"",
+    "translation": "\"Dolu\"",
+    "context": "= 0 x3 ; const char * name_btn [ 0 x4 ] = { , <TEXT> , , } ; return name_btn",
+    "origin": "existing"
+  },
+  {
+    "id": "2fff9fde7be4e6a7f9c81d3b7aedaa923da5928e2af738c16224a1a6a38a81b8",
+    "path": "lib/subghz/protocols/power_smart.c",
+    "source": "\"Up\"",
+    "translation": "\"Nahoru\"",
+    "context": "x3 ; const char * name_btn [ 0 x4 ] = { , , <TEXT> , } ; return name_btn [ btn",
+    "origin": "existing"
+  },
+  {
+    "id": "3a28fa2995f4d1f4ae65bf02389621b94c753e24acab2662b7fe44ef936a35c9",
+    "path": "lib/subghz/protocols/power_smart.c",
+    "source": "\"Stop\"",
+    "translation": "\"Zastavit\"",
+    "context": "const char * name_btn [ 0 x4 ] = { , , , <TEXT> } ; return name_btn [ btn ] ;",
+    "origin": "existing"
+  },
+  {
+    "id": "ae16860f2ad9801e70f7946f7e5030a5c687ea4a68c424f26ddb9b43ae9ea2fb",
+    "path": "lib/subghz/protocols/power_smart.c",
+    "source": "\"Channel:\"",
+    "translation": "\"Kanal:\"",
+    "context": "btn ; subghz_block_generic_global . btn_length_bit = 2 ; furi_string_cat_printf ( output , <TEXT> CHANNEL_PATTERN , instance - > generic .",
+    "origin": "existing"
+  },
+  {
+    "id": "81c04b0bd7e3696d594e1eee1aba956ccc49c5d256b22578c37d69c7d696b761",
+    "path": "lib/toolbox/cli/shell/cli_shell.c",
+    "source": "\"Available commands:\\r\\n\"",
+    "translation": "\"Dostupne prikazy:\\r\\n\"",
+    "context": "* registry = shell - > registry ; const size_t columns = 3 ; printf ( <TEXT> ANSI_FG_GREEN ) ; cli_registry_lock ( registry ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "41cc3972b73d4b766fe51ff7f655eec33093f27d50590ec574b8d2cc789cf419",
+    "path": "lib/toolbox/cli/shell/cli_shell.c",
+    "source": "\"\\r\\nIf you added a new external command and can't see it above, run `reload_ext_cmds`\"",
+    "translation": "\"\\r\\nPokud jsi pridal novy externi prikaz a nevidis ho vyse, spust `reload_ext_cmds`\"",
+    "context": "printf ( ) ; } if ( shell - > ext_config ) printf ( ANSI_RESET <TEXT> ) ; printf ( ANSI_RESET ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "3c834c84b3f81ec3e4ebc204cece4dc369239f73fc8bd5bf8f8798fbddf95d39",
+    "path": "lib/toolbox/cli/shell/cli_shell.c",
+    "source": "\"\\r\\nFind out more: https://docs.flipper.net/zero/development/cli\"",
+    "translation": "\"\\r\\nDalsi informace: https://docs.flipper.net/zero/development/cli\"",
+    "context": "if ( shell - > ext_config ) printf ( ANSI_RESET ) ; printf ( ANSI_RESET <TEXT> ) ; cli_registry_unlock ( registry ) ; }",
+    "origin": "existing"
+  },
+  {
+    "id": "be78402653459872b7a70def7ad2fbace0213d3f21041e79c908df5df6b47746",
+    "path": "lib/toolbox/cli/shell/cli_shell.c",
+    "source": "\"could not find command `%s`, try `help`\"",
+    "translation": "\"Prikaz `%s` nebyl nalezen, zkus `help`\"",
+    "context": "( cli_shell - > registry , command_name , & command_data ) ) { printf ( ANSI_FG_RED <TEXT> ANSI_RESET , furi_string_get_cstr ( command_name ) ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "6a7fa8722275f7e6fb5e9dc4bde74f55c2144e695598fae46f96315a03bf1e32",
+    "path": "lib/toolbox/cli/shell/cli_shell.c",
+    "source": "\"failed to load external command\"",
+    "translation": "\"nepodarilo se nacist externi prikaz\"",
+    "context": "furi_string_free ( path ) ; if ( error ! = PluginManagerErrorNone ) { printf ( ANSI_FG_RED <TEXT> ANSI_RESET ) ; break ; } const CliCommandDescriptor",
+    "origin": "existing"
+  },
+  {
+    "id": "87df2606e1f1137faa713bcb9f5b380f6ae1c2fc0eb375c038f46ba1b7405c92",
+    "path": "lib/toolbox/cli/shell/cli_shell.c",
+    "source": "\"this command cannot be run while an application is open\"",
+    "translation": "\"Tento prikaz nelze spustit, kdyz je otevrena aplikace\"",
+    "context": "loader_locked = loader_lock ( loader ) ; if ( ! loader_locked ) { printf ( ANSI_FG_RED <TEXT> ANSI_RESET ) ; break ; } } if",
+    "origin": "existing"
+  },
+  {
+    "id": "64038b54bf2a132ee89105cff989d43558cc5263db7c76f4d410417f448378b6",
+    "path": "lib/toolbox/cli/shell/cli_shell_completions.c",
+    "source": "\"no completions\"",
+    "translation": "\"zadne moznosti doplneni\"",
+    "context": "; } position + + ; } if ( ! position ) { printf ( ANSI_FG_RED <TEXT> ANSI_RESET ) ; } size_t total_rows = (",
+    "origin": "existing"
+  },
+  {
+    "id": "1c0554bae74488ebbcf25cfb135f678ee0601df06d3f8f4923980752fbaf8c7b",
+    "path": "targets/f7/furi_hal/furi_hal_bt.c",
+    "source": "\"BLE not ready\"",
+    "translation": "\"BLE neni pripraveno\"",
+    "context": "HCI_Revision , LMP_PAL_Version , Manufacturer_Name , LMP_PAL_Subversion ) ; } else { furi_string_cat_printf ( buffer , <TEXT> ) ; } } bool furi_hal_bt_is_alive ( void",
+    "origin": "existing"
+  },
+  {
+    "id": "520654be40371439916133f93dc677f03ece323c1b6492dc002f38823143ff9d",
+    "path": "targets/f7/src/dfu.c",
+    "source": "\"Update & Recovery Mode\"",
+    "translation": "\"Rezim aktualizace a obnovy\"",
+    "context": "64 - 50 , & I_DFU_128x50 ) ; canvas_draw_str ( canvas , 2 , 8 , <TEXT> ) ; canvas_draw_str ( canvas , 2 ,",
+    "origin": "existing"
+  },
+  {
+    "id": "eaa3322ceca39ed57e249e653c4d38f8d73025c26d5709b33e90afb9c3eeaead",
+    "path": "targets/f7/src/dfu.c",
+    "source": "\"DFU Started\"",
+    "translation": "\"DFU spusteno\"",
+    "context": ", 2 , 8 , ) ; canvas_draw_str ( canvas , 2 , 21 , <TEXT> ) ; canvas_commit ( canvas ) ; canvas_free",
+    "origin": "existing"
+  },
+  {
+    "id": "d764ca415612ef1b4dacadad70044235312ae8964ee6ed2fdbacc48e16e31ef0",
+    "path": "applications/main/nfc/helpers/protocol_support/texkom/texkom_render.c",
+    "context": ", data - > frame [ TEXKOM_FRAME_SIZE - 1 ] , crc_valid ? : <TEXT> ) ; uint8_t expected_crc = 0 ; if",
+    "source": "\"Invalid\"",
+    "translation": "\"Neplatne\"",
+    "origin": "stable-release"
+  },
+  {
+    "id": "8b26818874c3966f43e66e6ebd2765cabecf50cf1d10fd2a1201a24e1c3546b3",
+    "path": "applications/main/nfc/helpers/protocol_support/texkom/texkom_render.c",
+    "context": "crc_valid & & texkom_get_expected_crc ( data , & expected_crc ) ) { furi_string_cat_printf ( str , <TEXT> , expected_crc ) ; } if ( format_type",
+    "source": "\"\\nExpected CRC: %02X\"",
+    "translation": "\"\\nOcek. CRC: %02X\"",
+    "origin": "stable-release"
+  },
+  {
+    "id": "482a2e104756d9d78d8a193d72bc6a06d229aeac3821c0941d235a7cd43cf2d1",
+    "path": "applications/main/nfc/helpers/protocol_support/texkom/texkom_render.c",
+    "context": "expected_crc ) ; } if ( format_type = = NfcProtocolFormatTypeFull ) { furi_string_cat_printf ( str , <TEXT> ) ; for ( size_t i = 0",
+    "source": "\"\\nFrame:\"",
+    "translation": "\"\\nRamec:\"",
+    "origin": "stable-release"
+  },
+  {
+    "id": "becb57522a95c120a7090b08443baa3dc042f8268adbe0998f8622d6ea75e189",
+    "path": "applications/main/subghz/plugins/add_manually/subghz_scene_set_seed.c",
+    "context": "if ( subghz - > gen_info - > type = = GenNiceFlorS ) { header = <TEXT> ; } else if ( ( subghz -",
+    "source": "\"Enter IC in hex\"",
+    "translation": "\"Zadejte IC v hexu\"",
+    "origin": "stable-release"
+  },
+  {
+    "id": "742ee76ca16226b48151f55b5f32b6ac5e4d7f87f6a7c9acfae8852b2e08b3b6",
+    "path": "applications/system/nice_o_code/nice_o_code.c",
+    "context": "42 , buf ) ; elements_button_center ( canvas , ) ; elements_button_right ( canvas , <TEXT> ) ; } else { elements_multiline_text_aligned ( canvas",
+    "source": "\"New\"",
+    "translation": "\"Novy\"",
+    "origin": "stable-release"
+  },
+  {
+    "id": "42035931f3ae7cdbfbb15d8775acff8d4ccedbc1d1b282c13e855bc6477864de",
+    "path": "applications/system/nice_o_code/nice_o_code.c",
+    "context": ") ; app - > packets + + ; furi_string_set ( app - > status , <TEXT> ) ; furi_mutex_release ( app - > mutex",
+    "source": "\"Not O-Code, ignored\"",
+    "translation": "\"Neni O-Code, ignor.\"",
+    "origin": "stable-release"
+  },
+  {
+    "id": "7af78fa4e820932e8c6003d259801a3b72ad8c2a2c15e44ab008058e1976c9fc",
+    "path": "lib/nfc/protocols/texkom/texkom.c",
+    "context": "= { [ TexkomTypeUnknown ] = { . type_byte = 0 x00 , . full_name = <TEXT> , . type_name = , . uid_offset",
+    "source": "\"Texkom (unknown)\"",
+    "translation": "\"Texkom (neznamy)\"",
+    "origin": "stable-release"
+  },
+  {
+    "id": "aafa553634fef5d449f876d0d7589f825e637a80b35ce03ebc220c8a007afe23",
+    "path": "lib/subghz/protocols/nice_flor_s.c",
+    "context": ". cnt_is_available = false ; subghz_block_generic_global . btn_is_available = false ; furi_string_cat_printf ( output , <TEXT> , NICE_O_NAME , instance -",
+    "source": "\"Key:%013llX\\r\\n\"",
+    "translation": "\"Klic:%013llX\\r\\n\"",
+    "origin": "stable-release"
+  },
+  {
+    "id": "f7d0df76766cacbcf2963f9773f074fe037626a99f21fcdb41492a8c41cd94d7",
+    "path": "lib/subghz/protocols/nice_flor_s.c",
+    "context": "cnt_is_available = false ; subghz_block_generic_global . btn_is_available = false ; furi_string_cat_printf ( output , <TEXT> , NICE_O_NAME , instance - >",
+    "source": "\"No installer code\\r\\n\"",
+    "translation": "\"Chybi instal. kod\\r\\n\"",
+    "origin": "stable-release"
+  },
+  {
+    "id": "e9b8f1e0190221dc77b1f76defb2e2d7a922faac4e5036efeef234c82c4ce9a6",
+    "path": "lib/subghz/protocols/nice_flor_s.c",
+    "context": "= false ; subghz_block_generic_global . btn_is_available = false ; furi_string_cat_printf ( output , <TEXT> , NICE_O_NAME , instance - > generic",
+    "source": "\"Use Nice O-Code app\\r\\n\"",
+    "translation": "\"Pouzij Nice O-Code\\r\\n\"",
+    "origin": "stable-release"
+  },
+  {
+    "id": "26c18d6624014920995b9b6ab764186f5db37805e022ab51d4b734d01745d7ae",
+    "path": "lib/subghz/protocols/nice_flor_s.c",
+    "context": "false ; subghz_block_generic_global . btn_is_available = false ; furi_string_cat_printf ( output , <TEXT> , NICE_O_NAME , instance - > generic .",
+    "source": "\"to receive and decode\"",
+    "translation": "\"pro prijem a dekod.\"",
+    "origin": "stable-release"
+  },
+  {
+    "id": "ca6ba58f9f356982802239b6be8bd1bc49a7a6f14eb0beb63647e5ce2526a06d",
+    "path": "applications/debug/unit_tests/tests/infrared/infrared_test.c",
+    "source": "\"infrared/assets/projector.ir\"",
+    "translation": "\"infrared/assets/projectors.ir\"",
+    "context": "; } MU_TEST ( infrared_test_projector_database ) { infrared_brute_force_set_db_filename ( test - > brutedb , EXT_PATH ( <TEXT> ) ) ; uint32_t i = 0 ;",
+    "origin": "existing"
+  },
+  {
+    "id": "ec4bff81d93f0a599875cad7aec99d7804f2c8f255206a549b425147de715c36",
+    "path": "applications/main/lfrfid/scenes/lfrfid_scene_write.c",
+    "source": "\"[%s]\\nUnsaved Tag\"",
+    "translation": "\"[%s]\\nNeulozeny tag\"",
+    "context": ", target ) ; } else { snprintf ( app - > text_store , LFRFID_TEXT_STORE_SIZE , <TEXT> , proto ) ; } popup_set_text ( app",
+    "origin": "existing"
+  },
+  {
+    "id": "3465e3cd83644ff4e0bd402089edc58ae390379d80b173fe10ba529ab8195f01",
+    "path": "applications/main/subghz/plugins/add_manually/subghz_scene_set_counter.c",
+    "source": "\"Function requires\\nan SD card with\\nfresh databases.\"",
+    "translation": "\"Funkce vyzaduje\\nSD kartu s novymi\\ndatabazemi.\"",
+    "context": "= true ; if ( ! generated_protocol ) { furi_string_set ( subghz - > error_str , <TEXT> ) ; scene_manager_next_scene ( subghz - > scene_manager",
+    "origin": "existing"
+  },
+  {
+    "id": "8859df673335df7b3f76c9f4fa8f0dea72dd28048d545f4f69937f2958c83e26",
+    "path": "applications/main/subghz/plugins/add_manually/subghz_scene_set_key.c",
+    "source": "\"Function requires\\nan SD card with\\nfresh databases.\"",
+    "translation": "\"Funkce vyzaduje\\nSD kartu s novymi\\ndatabazemi.\"",
+    "context": "= true ; if ( ! generated_protocol ) { furi_string_set ( subghz - > error_str , <TEXT> ) ; scene_manager_next_scene ( subghz - > scene_manager",
+    "origin": "existing"
+  },
+  {
+    "id": "77df8aa5bafb498dcb8c20a49ac800b97ad97c2be017e2a9e9688dddcaccba00",
+    "path": "applications/main/subghz/plugins/add_manually/subghz_scene_set_seed.c",
+    "source": "\"Enter SEED in hex\"",
+    "translation": "\"Zadejte SEED v hexu\"",
+    "context": "; } ByteInput * byte_input = subghz - > byte_input ; const char * header = <TEXT> ; if ( subghz - > gen_info -",
+    "origin": "existing"
+  },
+  {
+    "id": "acd4ad520b9e5c2faa36ef4354a02b6f063f8a6f7796e993c9fef66e6104c7f5",
+    "path": "applications/main/subghz/plugins/add_manually/subghz_scene_set_seed.c",
+    "source": "\"Enter DISC. in hex\"",
+    "translation": "\"Zadejte DISC. v hexu\"",
+    "context": "- > keeloq_seed . manuf , ) = = 0 ) ) { header = <TEXT> ; } byte_input_set_header_text ( byte_input , header )",
+    "origin": "existing"
+  },
+  {
+    "id": "8d0ebec4e3952d116c8b78c8a498e61259da07c5bdbd377d318063dc3cf90444",
+    "path": "applications/main/subghz/plugins/add_manually/subghz_scene_set_seed.c",
+    "source": "\"Function requires\\nan SD card with\\nfresh databases.\"",
+    "translation": "\"Funkce vyzaduje\\nSD kartu s novymi\\ndatabazemi.\"",
+    "context": "= true ; if ( ! generated_protocol ) { furi_string_set ( subghz - > error_str , <TEXT> ) ; scene_manager_next_scene ( subghz - > scene_manager",
+    "origin": "existing"
+  },
+  {
+    "id": "988b708456234f5c5e48ba2275734946ee7beb9dce8519bb8e1fa5be0dba1116",
+    "path": "applications/main/subghz/plugins/add_manually/subghz_scene_set_type.c",
+    "source": "\"Function requires\\nan SD card with\\nfresh databases.\"",
+    "translation": "\"Funkce vyzaduje\\nSD kartu s novymi\\ndatabazemi.\"",
+    "context": "> scene_manager , SubGhzSceneSaveName ) ; } else { furi_string_set ( subghz - > error_str , <TEXT> ) ; scene_manager_next_scene ( subghz - > scene_manager",
+    "origin": "existing"
+  },
+  {
+    "id": "4c7d170c91b6c5bd1b823798ff8f8bb5767a00afbc90ecbe2a6a07fbee5c4351",
+    "path": "applications/system/nice_o_code/nice_o_code.c",
+    "source": "\"Save\"",
+    "translation": "\"Ulozit\"",
+    "context": "; canvas_draw_str ( canvas , 6 , 42 , buf ) ; elements_button_center ( canvas , <TEXT> ) ; elements_button_right ( canvas , )",
+    "origin": "existing"
+  },
+  {
+    "id": "1ae53913d2343dca22fc1ffbd4699421d78278453e03d1c6df83b3cda50e7893",
+    "path": "applications/system/nice_o_code/nice_o_code.c",
+    "source": "\"No rainbow table\"",
+    "translation": "\"Chybi rainbow tabulka\"",
+    "context": ", NICE_O_KEYSTORE ) ; if ( key = = 0 ) { nice_o_set_status ( app , <TEXT> ) ; return false ; } return nice_o_save_key",
+    "origin": "existing"
+  },
+  {
+    "id": "21444f59bba82deea513c6bdc6926b672ed2f77dfad6eb89c51e0a9387670203",
+    "path": "applications/debug/bt_debug_app/bt_debug_app.c",
+    "source": "\"Carrier test\"",
+    "translation": "\"Test nosne\"",
+    "context": "app - > submenu = submenu_alloc ( ) ; submenu_add_item ( app - > submenu , <TEXT> , BtDebugSubmenuIndexCarrierTest , bt_debug_submenu_callback , app ) ;",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "9b33e0a8bd1650c994c2623b2dfa8e1f7047cc9cc60a7e3b50c21896453181f8",
+    "path": "applications/debug/bt_debug_app/bt_debug_app.c",
+    "source": "\"Packet test\"",
+    "translation": "\"Test paketu\"",
+    "context": ", BtDebugSubmenuIndexCarrierTest , bt_debug_submenu_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , BtDebugSubmenuIndexPacketTest , bt_debug_submenu_callback , app ) ;",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "7aa5887a357b08feded8aa3bc9fd485c31d563cf85bc5e4b7b572d18c80a844e",
+    "path": "applications/debug/lfrfid_debug/scenes/lfrfid_debug_app_scene_start.c",
+    "source": "\"Tune\"",
+    "translation": "\"Ladeni\"",
+    "context": "= context ; Submenu * submenu = app - > submenu ; submenu_add_item ( submenu , <TEXT> , SubmenuIndexTune , lfrfid_debug_scene_start_submenu_callback , app ) ;",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "398f862cc0ed9e4be65537d2d7baa01de5e81fa862aad9510ebc59c780db795c",
+    "path": "applications/debug/loader_chaining_a/loader_chaining_a.c",
+    "source": "\"Launch B\"",
+    "translation": "\"Spustit B\"",
+    "context": "app - > submenu = submenu_alloc ( ) ; submenu_add_item ( app - > submenu , <TEXT> , LoaderChainingASubmenuLaunchB , loader_chaining_a_submenu_callback , app ) ;",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "cfc884505d265a265be3df450a30a7ae8f2513e395d43958b0ee6b5c6c042373",
+    "path": "applications/debug/loader_chaining_a/loader_chaining_a.c",
+    "source": "\"Launch B, then A\"",
+    "translation": "\"Spustit B, pak A\"",
+    "context": ", LoaderChainingASubmenuLaunchB , loader_chaining_a_submenu_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , LoaderChainingASubmenuLaunchBThenA , loader_chaining_a_submenu_callback , app ) ;",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "c53cb708bbda02bb32b5a74e7d2c3d8d85df97361d85c2089d4e051f9ffa65c5",
+    "path": "applications/debug/loader_chaining_a/loader_chaining_a.c",
+    "source": "\"Trigger error: silent\"",
+    "translation": "\"Vyvolat tichou chybu\"",
+    "context": ", LoaderChainingASubmenuLaunchBThenA , loader_chaining_a_submenu_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , LoaderChainingASubmenuLaunchNonexistentSilent , loader_chaining_a_submenu_callback , app ) ;",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "59ea394871f46997be44cb9a70c49c639077d418019b99e42501b612d1507f92",
+    "path": "applications/debug/loader_chaining_a/loader_chaining_a.c",
+    "source": "\"Trigger error: GUI\"",
+    "translation": "\"Vyvolat chybu GUI\"",
+    "context": ", LoaderChainingASubmenuLaunchNonexistentSilent , loader_chaining_a_submenu_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , LoaderChainingASubmenuLaunchNonexistentGui , loader_chaining_a_submenu_callback , app ) ;",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "54c810d02e29cd474c30fc1eeb04c975d7434e82ee492d03c022e0e6055c46a0",
+    "path": "applications/debug/loader_chaining_a/loader_chaining_a.c",
+    "source": "\"Error, then launch A\"",
+    "translation": "\"Chyba, pak spustit A\"",
+    "context": ", LoaderChainingASubmenuLaunchNonexistentGui , loader_chaining_a_submenu_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , LoaderChainingASubmenuLaunchNonexistentGuiThenA , loader_chaining_a_submenu_callback , app ) ;",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "7e2220654139d8a8c70d76e624db8923a87f9a00b226d88e7b1332924231a2d6",
+    "path": "applications/debug/subghz_test/scenes/subghz_test_scene_start.c",
+    "source": "\"Carrier\"",
+    "translation": "\"Nosna\"",
+    "context": "= context ; Submenu * submenu = app - > submenu ; submenu_add_item ( submenu , <TEXT> , SubmenuIndexSubGhzTestCarrier , subghz_test_scene_start_submenu_callback , app ) ;",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "ed45c10c65c1f82b20714e39f89efdcb1e3cae98deb859b4d29578dbb0045800",
+    "path": "applications/debug/subghz_test/scenes/subghz_test_scene_start.c",
+    "source": "\"Packet\"",
+    "translation": "\"Paket\"",
+    "context": "( submenu , , SubmenuIndexSubGhzTestCarrier , subghz_test_scene_start_submenu_callback , app ) ; submenu_add_item ( submenu , <TEXT> , SubmenuIndexSubGhzTestPacket , subghz_test_scene_start_submenu_callback , app ) ;",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "cf254e6edaaeade0995105bce5e69722effbf2c373fdfa5b38ca72ff1e9a3c45",
+    "path": "applications/debug/subghz_test/scenes/subghz_test_scene_start.c",
+    "source": "\"Static\"",
+    "translation": "\"Staticky\"",
+    "context": "( submenu , , SubmenuIndexSubGhzTestPacket , subghz_test_scene_start_submenu_callback , app ) ; submenu_add_item ( submenu , <TEXT> , SubmenuIndexSubGhzTestStatic , subghz_test_scene_start_submenu_callback , app ) ;",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "44b3d4846779448c3b29a1c3e4d7eb67715a387f52f25ad1ec8edadd063ce88a",
+    "path": "applications/debug/subghz_test/scenes/subghz_test_scene_start.c",
+    "source": "\"About\"",
+    "translation": "\"O aplikaci\"",
+    "context": "( submenu , , SubmenuIndexSubGhzTestStatic , subghz_test_scene_start_submenu_callback , app ) ; submenu_add_item ( submenu , <TEXT> , SubmenuIndexSubGhzTestAbout , subghz_test_scene_start_submenu_callback , app ) ;",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "d9b32c17d678f2efd89bc33bed70dfe29d26f12e271db3f0ebf471922c65f52f",
+    "path": "applications/examples/example_ble_beacon/scenes/scene_menu.c",
+    "source": "\"Set MAC\"",
+    "translation": "\"Nastavit MAC\"",
+    "context": "= context ; Submenu * submenu = ble_beacon - > submenu ; submenu_add_item ( submenu , <TEXT> , SubmenuIndexSetMac , ble_beacon_app_scene_menu_submenu_callback , ble_beacon ) ;",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "c36719f3aba708db64a363152ce9e3727ac1264883aca549e9d8449bfb281d43",
+    "path": "applications/examples/example_ble_beacon/scenes/scene_run_beacon.c",
+    "source": "\"Config\"",
+    "translation": "\"Nastaveni\"",
+    "context": "dialog_ex_set_icon ( dialog_ex , 93 , 20 , & I_lighthouse_35x44 ) ; dialog_ex_set_left_button_text ( dialog_ex , <TEXT> ) ; dialog_ex_set_center_button_text ( dialog_ex , ble_beacon -",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "2d58ccdeb4947ce0be16062a687db97b21c63d3a559357d8e31b8d2e80caba2d",
+    "path": "applications/examples/example_canvas_buffer/display.c",
+    "source": "\"run!\"",
+    "translation": "\"bez!\"",
+    "context": ", 2 , 9 , ) ; canvas_draw_str ( canvas , 92 , 9 , <TEXT> ) ; canvas_draw_str ( canvas , 4 ,",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "211b75b12d4d0e5b864254541f988e0e328f82949f98cc7b197120db709a228e",
+    "path": "applications/examples/example_canvas_buffer/display.c",
+    "source": "\"bonk!\"",
+    "translation": "\"bouch!\"",
+    "context": ", 92 , 9 , ) ; canvas_draw_str ( canvas , 4 , 38 , <TEXT> ) ; canvas_draw_str ( canvas , 99 ,",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "28256eb02f5a93c23cddcdd687c0d865a25a4959d2d4dfbf744e71b096383fcb",
+    "path": "applications/examples/example_canvas_buffer/display.c",
+    "source": "\"ouch!\"",
+    "translation": "\"au!\"",
+    "context": ", 4 , 38 , ) ; canvas_draw_str ( canvas , 99 , 38 , <TEXT> ) ; canvas_draw_str ( canvas , 20 ,",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "7652d2286253ac759313541b0324b67b1c662bdd17691918b8f6eaf5173b9144",
+    "path": "applications/examples/example_date_time_input/scenes/example_date_time_input_scene_show_date_time.c",
+    "source": "\"Date\"",
+    "translation": "\"Datum\"",
+    "context": ", buffer , 64 , 29 , AlignCenter , AlignCenter ) ; dialog_ex_set_left_button_text ( dialog_ex , <TEXT> ) ; dialog_ex_set_right_button_text ( dialog_ex , )",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "f3ed36fc6da50bef49284f0bb6c8388a4f103e63d39386829bde300bfd6e8ca7",
+    "path": "applications/examples/example_date_time_input/scenes/example_date_time_input_scene_show_date_time.c",
+    "source": "\"Time\"",
+    "translation": "\"Cas\"",
+    "context": "AlignCenter , AlignCenter ) ; dialog_ex_set_left_button_text ( dialog_ex , ) ; dialog_ex_set_right_button_text ( dialog_ex , <TEXT> ) ; dialog_ex_set_center_button_text ( dialog_ex , )",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "557aef5fa0f2aa808e78a647e89570a9369234dc38911b65fbeafec246b6c795",
+    "path": "applications/examples/example_date_time_input/scenes/example_date_time_input_scene_show_date_time.c",
+    "source": "\"Both\"",
+    "translation": "\"Oboji\"",
+    "context": "dialog_ex , ) ; dialog_ex_set_right_button_text ( dialog_ex , ) ; dialog_ex_set_center_button_text ( dialog_ex , <TEXT> ) ; dialog_ex_set_result_callback ( dialog_ex , example_date_time_input_scene_confirm_dialog_callback )",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "eb96e2e044086a349adb2a6f0fea11174f883ede0ed123953ae2c27236ed5f09",
+    "path": "applications/examples/example_gps/gps_click.c",
+    "source": "\"Latitude\"",
+    "translation": "\"Zemepisna sirka\"",
+    "context": ", FontPrimary ) ; canvas_draw_str_aligned ( canvas , 32 , 8 , AlignCenter , AlignBottom , <TEXT> ) ; canvas_draw_str_aligned ( canvas , 96 ,",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "4ff55d56cab23f2bf52dcd0878de645600ea55eb34675782ea88af3b683e6ebf",
+    "path": "applications/examples/example_gps/gps_click.c",
+    "source": "\"Longitude\"",
+    "translation": "\"Zemepisna delka\"",
+    "context": ", ) ; canvas_draw_str_aligned ( canvas , 96 , 8 , AlignCenter , AlignBottom , <TEXT> ) ; canvas_draw_str_aligned ( canvas , 21 ,",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "01fcfca14800b1c07bd7268b5249ba8aa08dd3830ab1c1142eace336d660def7",
+    "path": "applications/examples/example_gps/gps_click.c",
+    "source": "\"Course\"",
+    "translation": "\"Smer\"",
+    "context": ", ) ; canvas_draw_str_aligned ( canvas , 21 , 30 , AlignCenter , AlignBottom , <TEXT> ) ; canvas_draw_str_aligned ( canvas , 64 ,",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "e338a9f87605d0435aa9256e1f7297df5991a65a6f4286de8f758bd1d89bc024",
+    "path": "applications/examples/example_gps/gps_click.c",
+    "source": "\"Speed\"",
+    "translation": "\"Rychlost\"",
+    "context": ", ) ; canvas_draw_str_aligned ( canvas , 64 , 30 , AlignCenter , AlignBottom , <TEXT> ) ; canvas_draw_str_aligned ( canvas , 107 ,",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "421016f3a90923c99ae86f082183dca451b11925f70baf2cec1ab3e51e5fa4b5",
+    "path": "applications/examples/example_gps/gps_click.c",
+    "source": "\"Altitude\"",
+    "translation": "\"Nadmorska vyska\"",
+    "context": ", ) ; canvas_draw_str_aligned ( canvas , 107 , 30 , AlignCenter , AlignBottom , <TEXT> ) ; canvas_draw_str_aligned ( canvas , 32 ,",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "ae14dc3cf17f54d757729f137c86ce160f4f4f8f1a90c895e75f9b813bab92ac",
+    "path": "applications/examples/example_gps/gps_click.c",
+    "source": "\"Satellites\"",
+    "translation": "\"Druzice\"",
+    "context": ", ) ; canvas_draw_str_aligned ( canvas , 32 , 52 , AlignCenter , AlignBottom , <TEXT> ) ; canvas_draw_str_aligned ( canvas , 96 ,",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "a1cfffd94951b03aa7dbc1c2bb6cee009e4a86706f3b922f03926a11579c9686",
+    "path": "applications/examples/example_gps/gps_click.c",
+    "source": "\"Accuracy\"",
+    "translation": "\"Presnost\"",
+    "context": ", ) ; canvas_draw_str_aligned ( canvas , 96 , 52 , AlignCenter , AlignBottom , <TEXT> ) ; canvas_set_font ( canvas , FontSecondary )",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "df38cb4c001659376a7e94fe12dd47aeb674022e64921989f7f3133cd0d0f02f",
+    "path": "applications/examples/example_gps/gps_stream.c",
+    "source": "\"Permission denied\"",
+    "translation": "\"Pristup zamitnut\"",
+    "context": ", FontPrimary ) ; canvas_draw_str_aligned ( canvas , 64 , 32 , AlignCenter , AlignBottom , <TEXT> ) ; } else if ( gps_view -",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "307a5ae6110d30e465b8db07f23491c2dc107a7354686cd86e7124c477b81815",
+    "path": "applications/examples/example_gps/gps_stream.c",
+    "source": "\"Location disabled\"",
+    "translation": "\"Poloha je vypnuta\"",
+    "context": ", FontPrimary ) ; canvas_draw_str_aligned ( canvas , 64 , 32 , AlignCenter , AlignBottom , <TEXT> ) ; } else if ( gps_view -",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "e0e206902e676474ac5d8ca7520afad2bf95bb12c2f7440c17d159679745b1ed",
+    "path": "applications/examples/example_gps/gps_stream.c",
+    "source": "\"Latitude\"",
+    "translation": "\"Zemepisna sirka\"",
+    "context": ", FontPrimary ) ; canvas_draw_str_aligned ( canvas , 32 , 8 , AlignCenter , AlignBottom , <TEXT> ) ; canvas_draw_str_aligned ( canvas , 96 ,",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "95cdedb623eb92da89db1f838f2122fa0024fd9053aacdfa143e6d85adddc5c0",
+    "path": "applications/examples/example_gps/gps_stream.c",
+    "source": "\"Longitude\"",
+    "translation": "\"Zemepisna delka\"",
+    "context": ", ) ; canvas_draw_str_aligned ( canvas , 96 , 8 , AlignCenter , AlignBottom , <TEXT> ) ; canvas_draw_str_aligned ( canvas , 21 ,",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "d77476703a089db8b44cdf3e978755cb956ee8653cd6cd7598674d7a61558cef",
+    "path": "applications/examples/example_gps/gps_stream.c",
+    "source": "\"Course\"",
+    "translation": "\"Smer\"",
+    "context": ", ) ; canvas_draw_str_aligned ( canvas , 21 , 30 , AlignCenter , AlignBottom , <TEXT> ) ; canvas_draw_str_aligned ( canvas , 64 ,",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "1908da2f61e8810bc2e401aa5b4e0dc18e2b9a98801d198a7a725148c4cf1a85",
+    "path": "applications/examples/example_gps/gps_stream.c",
+    "source": "\"Speed\"",
+    "translation": "\"Rychlost\"",
+    "context": ", ) ; canvas_draw_str_aligned ( canvas , 64 , 30 , AlignCenter , AlignBottom , <TEXT> ) ; canvas_draw_str_aligned ( canvas , 107 ,",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "4d41b8c668e928c6a456b58d44c95894097cb65ac1aadc98b62cc6df260aeab2",
+    "path": "applications/examples/example_gps/gps_stream.c",
+    "source": "\"Altitude\"",
+    "translation": "\"Nadmorska vyska\"",
+    "context": ", ) ; canvas_draw_str_aligned ( canvas , 107 , 30 , AlignCenter , AlignBottom , <TEXT> ) ; canvas_draw_str_aligned ( canvas , 32 ,",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "a7dc0a19f8e8d8027fbbe212cd097bcfe77365655563fd88434d7dc0804fb391",
+    "path": "applications/examples/example_gps/gps_stream.c",
+    "source": "\"Satellites\"",
+    "translation": "\"Druzice\"",
+    "context": ", ) ; canvas_draw_str_aligned ( canvas , 32 , 52 , AlignCenter , AlignBottom , <TEXT> ) ; canvas_draw_str_aligned ( canvas , 96 ,",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "92cf8af774fbd264c1bf9c881995cb17071314ee044d445d74bd935339779d74",
+    "path": "applications/examples/example_gps/gps_stream.c",
+    "source": "\"Accuracy\"",
+    "translation": "\"Presnost\"",
+    "context": ", ) ; canvas_draw_str_aligned ( canvas , 96 , 52 , AlignCenter , AlignBottom , <TEXT> ) ; canvas_set_font ( canvas , FontSecondary )",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "655a58b4f096536e89e6f517897bc10ae778f8346916d9c55a71f28c180c39f4",
+    "path": "applications/examples/example_network/ping.c",
+    "source": "\"Opening UDP socket...\"",
+    "translation": "\"Oteviram UDP spojeni...\"",
+    "context": "- > state = = RunStateOpening ) { canvas_draw_str ( canvas , 0 , 63 , <TEXT> ) ; } else if ( app -",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "0ddccfaa4f54f93b8d492fa77e9f22a7136b1c47be7e315843a760756b9c336b",
+    "path": "applications/examples/example_number_input/scenes/example_number_input_scene_show_number.c",
+    "source": "\"Change\"",
+    "translation": "\"Zmenit\"",
+    "context": "dialog_ex , ) ; dialog_ex_set_right_button_text ( dialog_ex , ) ; dialog_ex_set_center_button_text ( dialog_ex , <TEXT> ) ; dialog_ex_set_result_callback ( dialog_ex , example_number_input_scene_confirm_dialog_callback )",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "a9f9b7bd5cd3f165f62e60b973998d56d4e4190a6c4284b112dae04ff245bdf2",
+    "path": "applications/examples/example_view_holder/example_view_holder.c",
+    "source": "\"ViewHolder is being used\\n\"",
+    "translation": "\"ViewHolder prave slouzi\\n\"",
+    "context": "( RECORD_GUI ) ; TextBox * text_box = text_box_alloc ( ) ; text_box_set_text ( text_box , <TEXT> ) ; ViewHolder * view_holder",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "ad10bf55d6cf5dfd512b7e26f14ecaf7e572888d174761b10fcd270cadbade3d",
+    "path": "applications/examples/example_view_holder/example_view_holder.c",
+    "source": "\"to show this TextBox view.\\n\\n\"",
+    "translation": "\"k zobrazeni TextBoxu.\\n\\n\"",
+    "context": "RECORD_GUI ) ; TextBox * text_box = text_box_alloc ( ) ; text_box_set_text ( text_box , <TEXT> ) ; ViewHolder * view_holder =",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "76b9bd6f34113f989d12c2d612718c42e926d384a0902c18ccec1defee5c0480",
+    "path": "applications/examples/example_view_holder/example_view_holder.c",
+    "source": "\"Scroll down to see more.\\n\\n\\n\"",
+    "translation": "\"Dalsi text je nize.\\n\\n\\n\"",
+    "context": ") ; TextBox * text_box = text_box_alloc ( ) ; text_box_set_text ( text_box , <TEXT> ) ; ViewHolder * view_holder = view_holder_alloc",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "bbd9acb8e32703bb030033663ede0b8ca03bab85519e99860e421b2af0037eaa",
+    "path": "applications/examples/example_view_holder/example_view_holder.c",
+    "source": "\"Press \\\"Back\\\" to exit.\"",
+    "translation": "\"Pro konec stiskni \\\"Zpet\\\".\"",
+    "context": "; TextBox * text_box = text_box_alloc ( ) ; text_box_set_text ( text_box , <TEXT> ) ; ViewHolder * view_holder = view_holder_alloc (",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "3e9e8593d9616b231d78cacecfd9484c48217eebc09543608ed59254b96c37d7",
+    "path": "applications/main/archive/helpers/archive_files.c",
+    "source": "\"Archive\"",
+    "translation": "\"Archiv\"",
+    "context": "# include # include # include # define TAG <TEXT> # define ASSETS_DIR void archive_set_file_type ( ArchiveFile_t",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "7a6ba40c64df71d4097d8b6be9f6ed31cfe0050ce3e3f3e0adf2be130b3955ff",
+    "path": "applications/main/archive/scenes/archive_scene_browser.c",
+    "source": "\"UpdaterApp\"",
+    "translation": "\"Aktualizator\"",
+    "context": "case ArchiveFileTypeU2f : return ; case ArchiveFileTypeT5577 : return T5577_APP_PATH ; case ArchiveFileTypeUpdateManifest : return <TEXT> ; case ArchiveFileTypeJS : return EXT_PATH (",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "964eda22d507ab4b8644e73cc6a2845800bb077255766bcbbd3a92e57b20840b",
+    "path": "applications/main/archive/scenes/archive_scene_info.c",
+    "source": "\"Archive\"",
+    "translation": "\"Archiv\"",
+    "context": "# include # include # define TAG <TEXT> void archive_scene_info_widget_callback ( GuiButtonType result , InputType type",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "b163cd42cc8942b37a7a9b0c885d4f69c98452f1dc80c774941beca1b805a03b",
+    "path": "applications/main/archive/scenes/archive_scene_rename.c",
+    "source": "\"Rename directory:\"",
+    "translation": "\"Prejmenovat slozku:\"",
+    "context": "- > text_store , furi_string_get_cstr ( path_name ) , MAX_NAME_LEN ) ; text_input_set_header_text ( text_input , <TEXT> ) ; } else { path_extract_filename ( current_path",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "320fab6a903d07a950fc3ac9e67815bb193e194cb028907e9c58b917f3de21d9",
+    "path": "applications/main/archive/scenes/archive_scene_rename.c",
+    "source": "\"Rename file:\"",
+    "translation": "\"Prejmenovat soubor:\"",
+    "context": "path_extract_extension ( current_path , archive - > file_extension , MAX_EXT_LEN ) ; text_input_set_header_text ( text_input , <TEXT> ) ; } path_extract_dirname ( furi_string_get_cstr ( current_path",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "d81aea44fe7a3604a5358a2ed366f08ce47f7bdc5e54fdbeed858d9eff51ade7",
+    "path": "applications/main/archive/scenes/archive_scene_show.c",
+    "source": "\"Archive\"",
+    "translation": "\"Archiv\"",
+    "context": "# include # include < storage / storage . h > # define TAG <TEXT> # define SHOW_MAX_FILE_SIZE 5000 # define SHOW_READ_CHUNK 128",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "d09775ad7d5e658c86f7f880ac28be313a35137bbd217da6fd08fbcd5d6dcd17",
+    "path": "applications/main/archive/views/archive_browser_view.c",
+    "source": "\"Archive\"",
+    "translation": "\"Archiv\"",
+    "context": "# include < furi . h > # include # include # define TAG <TEXT> # define SCROLL_INTERVAL ( 333 ) # define",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "e795bec159cca5a55e282148ad9a950134b00c463fa2c687eedfd841dee89a38",
+    "path": "applications/main/archive/views/archive_browser_view.c",
+    "source": "\"Pin\"",
+    "translation": "\"Pripnout\"",
+    "context": "( model - > context_menu ) = = 0 ) { const char * item_pin = <TEXT> ; ArchiveFile_t * selected = archive_is_item_in_array ( model",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "4385e423a0a6ab834d8d96733bab8030c36acb8ac17336ab226ac0afb4543668",
+    "path": "applications/main/archive/views/archive_browser_view.c",
+    "source": "\"Unpin\"",
+    "translation": "\"Odepnout\"",
+    "context": "| | ( model - > tab_idx = = ArchiveTabFavorites ) ) ) { item_pin = <TEXT> ; } if ( ! selected ) {",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "29122c859694e0c278b490159a583c709ac540a5568ed42dad0276d79dd6c2b1",
+    "path": "applications/main/archive/views/archive_browser_view.c",
+    "source": "\"Show\"",
+    "translation": "\"Zobrazit\"",
+    "context": "- > type ) ) { archive_menu_add_item ( menu_array_push_raw ( model - > context_menu ) , <TEXT> , ArchiveBrowserEventFileMenuShow ) ; } archive_menu_add_item ( menu_array_push_raw",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "5520bbb980a8ff2349483a0841e8d6152f0fd3c5bfa41dc139451c68e30987b1",
+    "path": "applications/main/archive/views/archive_browser_view.c",
+    "source": "\"Show\"",
+    "translation": "\"Zobrazit\"",
+    "context": "- > type ) ) { archive_menu_add_item ( menu_array_push_raw ( model - > context_menu ) , <TEXT> , ArchiveBrowserEventFileMenuShow ) ; } } } }",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "6c9b869177eb609dfe8a691908e4f08fd37965c5f0e0ccf1bd9f6408d5a55e19",
+    "path": "applications/main/ibutton/ibutton_cli.c",
+    "source": "\"Usage:\\r\\n\"",
+    "translation": "\"Pouziti:\\r\\n\"",
+    "context": "< notification / notification_messages . h > static void ibutton_cli_print_usage ( void ) { printf ( <TEXT> ) ; printf ( ) ; printf",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "81d68edb8d52905d8b80843021b6314105a8c53fa13010d431e82505e4957847",
+    "path": "applications/main/ibutton/scenes/ibutton_scene_write.c",
+    "source": "\"No blanks enabled.\\nEnable one in\\nSettings\"",
+    "translation": "\"Neni povolena zadna prazdna oblast.\\nPovol ji v\\nNastaveni\"",
+    "context": "write_mode = = iButtonWriteModeId & & enabled = = 0 ) { ibutton_scene_write_show_error ( ibutton , <TEXT> ) ; view_dispatcher_switch_to_view ( ibutton - > view_dispatcher",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "fdec71fc14072e907b8a5a30615a64d663e461b560f30bdd9db48fab7d7d8982",
+    "path": "applications/main/ibutton/scenes/ibutton_scene_write.c",
+    "source": "\"This key cannot be written\"",
+    "translation": "\"Tento klic nelze zapsat\"",
+    "context": "key , reason ) ; if ( furi_string_empty ( reason ) ) furi_string_set ( reason , <TEXT> ) ; ibutton_scene_write_show_error ( ibutton , furi_string_get_cstr (",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "2a4044e5a16ee0e28517688c74d0bb9fb8dc5bac3647c86d0288185c1860ba86",
+    "path": "applications/main/ibutton/scenes/ibutton_scene_write.c",
+    "source": "\"No enabled blank\\ncan write this key\"",
+    "translation": "\"Zadna povolena oblast\\nnepodporuje zapis tohoto klice\"",
+    "context": "} else if ( event . event = = iButtonCustomEventWorkerWriteNoEnabledTarget ) { ibutton_scene_write_show_error ( ibutton , <TEXT> ) ; } } return consumed ; }",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "46878d1cad09db872c8d7bd04dc92ff1f904b127c9cb4735b25421c6625ab77d",
+    "path": "applications/main/ibutton/scenes/ibutton_scene_write_success.c",
+    "source": "\"Successfully\\nwritten!\"",
+    "translation": "\"Uspesne\\nzapsano!\"",
+    "context": "90 , 1 , AlignCenter , AlignTop ) ; } else { popup_set_text ( popup , <TEXT> , 90 , 1 , AlignCenter , AlignTop",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "79478352ea2dadebf7b7725ca93652a75b5e79de1c37463dc294c8f6396a0810",
+    "path": "applications/main/infrared/infrared_cli.c",
+    "source": "\"Wrong arguments.\\r\\n\"",
+    "translation": "\"Nespravne argumenty.\\r\\n\"",
+    "context": "; if ( success ) { infrared_signal_transmit ( signal ) ; } else { printf ( <TEXT> ) ; infrared_cli_print_usage ( ) ; } infrared_signal_free",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "09d3e97fb7fc375982b2e6a4291a30452b4eaf9ed3d00700fbe4e9c60dff01d4",
+    "path": "applications/main/infrared/infrared_cli.c",
+    "source": "\"Wrong arguments.\\r\\n\"",
+    "translation": "\"Nespravne argumenty.\\r\\n\"",
+    "context": "; do { if ( ! args_read_probably_quoted_string_and_trim ( args , input_path ) ) { printf ( <TEXT> ) ; infrared_cli_print_usage ( ) ; break ;",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "8b48e5c46b99af16aacd81b8ff0e716153ad3889f595b263b7a8be9d6e5c9d99",
+    "path": "applications/main/infrared/infrared_cli.c",
+    "source": "\"Wrong arguments.\\r\\n\"",
+    "translation": "\"Nespravne argumenty.\\r\\n\"",
+    "context": "} while ( false ) ; if ( furi_string_empty ( arg1 ) ) { printf ( <TEXT> ) ; infrared_cli_print_usage ( ) ; } else",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "19a7bcf9c843bf9a6bb4b1dfa06d20b6155c24b597cf34dc26f7b73142232e52",
+    "path": "applications/main/infrared/scenes/infrared_scene_debug.c",
+    "source": "\"RAW\\n%d samples\\n\"",
+    "translation": "\"RAW\\n%d vzorku\\n\"",
+    "context": ") { const InfraredRawSignal * raw = infrared_signal_get_raw_signal ( signal ) ; infrared_debug_view_set_text ( debug_view , <TEXT> , raw - > timings_size ) ; printf",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "25cbe6d8306d41b26924e322d9f4bce150566c230f412bd9839c02278f059442",
+    "path": "applications/main/lfrfid/helpers/lfrfid_casi_format.c",
+    "source": "\"\\nor C10106: %06lu %06lu\"",
+    "translation": "\"\\nnebo C10106: %06lu %06lu\"",
+    "context": ", & credential , & card ) ) { return ; } furi_string_cat_printf ( result , <TEXT> , credential , card ) ; }",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "fc498c51566b2af48d902904906def3592a1326f3fcebed2607cb848f7e070d6",
+    "path": "applications/main/lfrfid/helpers/lfrfid_hid_format.c",
+    "source": "\"or \"",
+    "translation": "\"nebo \"",
+    "context": "& cn ) ) { continue ; } furi_string_cat_printf ( result , , matched ? <TEXT> : , format - > name )",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "412b68c07ac7b29154a380df5a40a73409aec66cb066b74cba27b45eef6f56e0",
+    "path": "applications/main/lfrfid/helpers/lfrfid_hid_format.c",
+    "source": "\"Card %llu\"",
+    "translation": "\"Karta %llu\"",
+    "context": "( result , , ( uint32_t ) fc ) ; } furi_string_cat_printf ( result , <TEXT> , cn ) ; matched + + ;",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "5a31bce879f3834be734b5d1978f405b4b2476900186446d87988832515c878d",
+    "path": "applications/main/lfrfid/helpers/lfrfid_manual_format.c",
+    "source": "\"Facility Code\"",
+    "translation": "\"Kod objektu\"",
+    "context": "; LfRfidManualFormatEncode encode ; } LfRfidManualFormatDescriptor ; static const LfRfidManualFormatField lfrfid_manual_format_fields_wiegand26 [ ] = { { <TEXT> , 0 , 0 xFF } , {",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "0dea0a60bc3d5b49d79fcdd0338a661b1f6740cef225a1fad2ec6afd8332f7cd",
+    "path": "applications/main/lfrfid/helpers/lfrfid_manual_format.c",
+    "source": "\"Card Number\"",
+    "translation": "\"Cislo karty\"",
+    "context": "LfRfidManualFormatField lfrfid_manual_format_fields_wiegand26 [ ] = { { , 0 , 0 xFF } , { <TEXT> , 0 , 0 xFFFF } , }",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "33a7ce56a3902e6e73b8e4e5e98248b1ecd3f865537f9d6fd637ebb661b9e1f1",
+    "path": "applications/main/lfrfid/helpers/lfrfid_manual_format.c",
+    "source": "\"Facility Code\"",
+    "translation": "\"Kod objektu\"",
+    "context": ", 0 xFFFF } , } ; static const LfRfidManualFormatField lfrfid_manual_format_fields_io_prox [ ] = { { <TEXT> , 0 , 0 xFF } , {",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "3d2c6217389188ea399a6f9acf1af3ea3079d5d372d634dc22248ea1446bd0a3",
+    "path": "applications/main/lfrfid/helpers/lfrfid_manual_format.c",
+    "source": "\"Card Number\"",
+    "translation": "\"Cislo karty\"",
+    "context": "LfRfidManualFormatField lfrfid_manual_format_fields_io_prox [ ] = { { , 0 , 0 xFF } , { <TEXT> , 0 , 0 xFFFF } , {",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "a23205a5766f1ae94a538bc47607473ddf5d692fd67adaeccfa9bc39cab6f0e7",
+    "path": "applications/main/lfrfid/helpers/lfrfid_manual_format.c",
+    "source": "\"Version\"",
+    "translation": "\"Verze\"",
+    "context": "0 , 0 xFF } , { , 0 , 0 xFFFF } , { <TEXT> , 0 , 0 xFF } , }",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "6c41ce7910bb9405fb7cd9c119a7e738d71656069c88d706685e474e12cf3906",
+    "path": "applications/main/lfrfid/helpers/lfrfid_manual_format.c",
+    "source": "\"Facility Code\"",
+    "translation": "\"Kod objektu\"",
+    "context": ", 0 xFF } , } ; static const LfRfidManualFormatField lfrfid_manual_format_fields_gallagher [ ] = { { <TEXT> , 0 , 0 xFFFF } , {",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "534570a09eb7ffe46dfd7c09be3bd8dd2d99b9ccfd90136037f662b8019f97ec",
+    "path": "applications/main/lfrfid/helpers/lfrfid_manual_format.c",
+    "source": "\"Card Number\"",
+    "translation": "\"Cislo karty\"",
+    "context": "LfRfidManualFormatField lfrfid_manual_format_fields_gallagher [ ] = { { , 0 , 0 xFFFF } , { <TEXT> , 0 , 0 xFFFFFF } , {",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "8514c4437313e40671da31478150d6af7f6150eb4928d5ee2e6bf574baf1f58a",
+    "path": "applications/main/lfrfid/helpers/lfrfid_manual_format.c",
+    "source": "\"Region Code\"",
+    "translation": "\"Kod oblasti\"",
+    "context": "0 , 0 xFFFF } , { , 0 , 0 xFFFFFF } , { <TEXT> , 0 , 0 xF } , {",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "9e9da372dd17e2d857ca289baa9c5a9c49b549fa7a2e6c6c8cecce3b8a7b2373",
+    "path": "applications/main/lfrfid/helpers/lfrfid_manual_format.c",
+    "source": "\"Issue Level\"",
+    "translation": "\"Vydani\"",
+    "context": "0 , 0 xFFFFFF } , { , 0 , 0 xF } , { <TEXT> , 0 , 0 xF } , }",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "33dac33b0c9d3ef69f3d37c2951476e656ca9c3e85c00d1f6d9e7bd4acc4c7a2",
+    "path": "applications/main/lfrfid/helpers/lfrfid_manual_format.c",
+    "source": "\"Credential\"",
+    "translation": "\"Identifikator\"",
+    "context": ", 0 xF } , } ; static const LfRfidManualFormatField lfrfid_manual_format_fields_casi [ ] = { { <TEXT> , LFRFID_CASI_CREDENTIAL_MIN , LFRFID_CASI_CREDENTIAL_MAX } , {",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "c3db77b7311cdf4b4114720f4d88c816180f3a944a19a05cbe42f29545070193",
+    "path": "applications/main/lfrfid/helpers/lfrfid_manual_format.c",
+    "source": "\"Card Number\"",
+    "translation": "\"Cislo karty\"",
+    "context": "const LfRfidManualFormatField lfrfid_manual_format_fields_casi [ ] = { { , LFRFID_CASI_CREDENTIAL_MIN , LFRFID_CASI_CREDENTIAL_MAX } , { <TEXT> , 0 , LFRFID_CASI_CARD_MAX } , } ;",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "5a013ca1f6aee24a0e5ea81e99e0bd5e56d860eb21ff4f1723a01f11d113913b",
+    "path": "applications/main/lfrfid/helpers/lfrfid_manual_format.c",
+    "source": "\"Facility Code\"",
+    "translation": "\"Kod objektu\"",
+    "context": "( hid_format ) & & index = = 0 ) { field - > name = <TEXT> ; field - > max = lfrfid_hid_format_get_facility_code_max (",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "dca9cfcd6113fce7bb98a4f493b280ec8f6f81f4e28baeb3b68369be1cfcc4f4",
+    "path": "applications/main/lfrfid/helpers/lfrfid_manual_format.c",
+    "source": "\"Card Number\"",
+    "translation": "\"Cislo karty\"",
+    "context": "> max = lfrfid_hid_format_get_facility_code_max ( hid_format ) ; } else { field - > name = <TEXT> ; field - > max = lfrfid_hid_format_get_card_number_max (",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "d3ba5885566bc20283ca84e996100af1415f8d254c2340ad414d02ae9a23debf",
+    "path": "applications/main/lfrfid/lfrfid.c",
+    "source": "\"No T5577 app\"",
+    "translation": "\"Chybi aplikace T5577\"",
+    "context": "! storage_file_exists ( app - > storage , T5577_APP_PATH ) ) { lfrfid_say ( app , <TEXT> , ) ; return false ; }",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "fe62bbcb9df418c9d1425e05208b4eff587bf314c9edf35cecda5e19667c0780",
+    "path": "applications/main/lfrfid/lfrfid.c",
+    "source": "\"It comes with the\\nfirmware - install its\\nresources to get it\"",
+    "translation": "\"Je soucasti firmwaru.\\nNainstaluj jeho\\nprostredky na SD.\"",
+    "context": "( app - > storage , T5577_APP_PATH ) ) { lfrfid_say ( app , , <TEXT> ) ; return false ; } Loader *",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "9f5304cfce27c4b850faf1526c69278dff0d7a5322f81b362f658b775e6bc4d8",
+    "path": "applications/main/lfrfid/scenes/lfrfid_scene_extra_actions.c",
+    "source": "\"Read ASK (Regular)\"",
+    "translation": "\"Cist ASK (bezne)\"",
+    "context": "= context ; Submenu * submenu = app - > submenu ; submenu_add_item ( submenu , <TEXT> , SubmenuIndexASK , lfrfid_scene_extra_actions_submenu_callback , app ) ;",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "8bfcc5e70e36b0354e8dc9951b5388c3b0f5692e1078af744bc0e93182ea8df6",
+    "path": "applications/main/lfrfid/scenes/lfrfid_scene_extra_actions.c",
+    "source": "\"Read FDX-B (Animals)\"",
+    "translation": "\"Cist FDX-B (zvirata)\"",
+    "context": "( submenu , , SubmenuIndexPSK , lfrfid_scene_extra_actions_submenu_callback , app ) ; submenu_add_item ( submenu , <TEXT> , SubmenuIndexASK134 , lfrfid_scene_extra_actions_submenu_callback , app ) ;",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "7ad15898277e926a873c240a1c30faa0e58fdc35aa7bed72dd08fff89b320e62",
+    "path": "applications/main/lfrfid/scenes/lfrfid_scene_raw_read.c",
+    "source": "\"Reading ASK\"",
+    "translation": "\"Ctu ASK\"",
+    "context": "} LfRfidReadRawPass ; static const LfRfidReadRawPass lfrfid_read_raw_passes [ ] = { { LFRFIDWorkerReadTypeASKOnly , LFRFID_APP_RAW_ASK_EXTENSION , <TEXT> , & sequence_blink_start_cyan } , { LFRFIDWorkerReadTypeASK134 ,",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "e5c324c5150eb2cf51c0c82a6a8e0c969cd7d72659862d7a66d7b4cb6fd79217",
+    "path": "applications/main/lfrfid/scenes/lfrfid_scene_raw_read.c",
+    "source": "\"Reading PSK\"",
+    "translation": "\"Ctu PSK\"",
+    "context": "{ LFRFIDWorkerReadTypeASK134 , LFRFID_APP_RAW_ASK134_EXTENSION , , & sequence_blink_start_magenta } , { LFRFIDWorkerReadTypePSKOnly , LFRFID_APP_RAW_PSK_EXTENSION , <TEXT> , & sequence_blink_start_yellow } , } ; static",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "4870c4ddffd834a95c689cbb5edb689d3dcaf57ba077a3429924af1bff7e53e2",
+    "path": "applications/main/lfrfid/scenes/lfrfid_scene_raw_read.c",
+    "source": "\"Don't move\\nfor 5 sec.\"",
+    "translation": "\"Nehybej se\\npo dobu 5 s.\"",
+    "context": "popup_set_icon ( popup , 0 , 0 , & I_NFC_dolphin_emulation_51x64 ) ; popup_set_text ( popup , <TEXT> , 91 , 29 , AlignCenter , AlignTop",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "db9cc5885043a0ca4c0b640f04a98b6bd6e6d392777b47ebd62cf0aa5cc2a435",
+    "path": "applications/main/lfrfid/scenes/lfrfid_scene_write.c",
+    "source": "\"Writing\"",
+    "translation": "\"Zapisuji\"",
+    "context": "popup_set_icon ( popup , 0 , 8 , & I_NFC_manual_60x50 ) ; popup_set_header ( popup , <TEXT> , 94 , 1 , AlignCenter , AlignTop",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "bb739114f47aff28ee9a4a89d815a50c5712af5e70055ae8413100feb4ad2995",
+    "path": "applications/main/lfrfid/scenes/lfrfid_scene_write_and_set_pass.c",
+    "source": "\"Error\"",
+    "translation": "\"Chyba\"",
+    "context": "} LfRfidSetPassVerdict ; static const LfRfidSetPassVerdict lfrfid_set_pass_verdicts [ ] = { { LFRFIDWorkerWriteProtocolCannotBeWritten , LfRfidEventWriteProtocolCannotBeWritten , <TEXT> , , & sequence_blink_start_red } , {",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "821de2b80c5f18123a6a2b454580888355083bdd31f5f2df5cb1d5da390a774f",
+    "path": "applications/main/lfrfid/scenes/lfrfid_scene_write_and_set_pass.c",
+    "source": "\"This protocol cannot\\nbe written with a\\npassword\"",
+    "translation": "\"Tento protokol\\nnelze zapsat\\ns heslem\"",
+    "context": "; static const LfRfidSetPassVerdict lfrfid_set_pass_verdicts [ ] = { { LFRFIDWorkerWriteProtocolCannotBeWritten , LfRfidEventWriteProtocolCannotBeWritten , , <TEXT> , & sequence_blink_start_red } , { LFRFIDWorkerWriteTooLongToWrite ,",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "35312b147f582ad81a1a45ac28929fd10a06cc98dcaccb6dc7a5b8526de617b0",
+    "path": "applications/main/lfrfid/scenes/lfrfid_scene_write_and_set_pass.c",
+    "source": "\"Still trying to write...\"",
+    "translation": "\"Stale se pokousim zapisovat...\"",
+    "context": ", LfRfidEventWriteProtocolCannotBeWritten , , , & sequence_blink_start_red } , { LFRFIDWorkerWriteTooLongToWrite , LfRfidEventWriteTooLongToWrite , <TEXT> , , & sequence_blink_start_yellow } , {",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "823bcf48b4aefbf9fbadbbe1e61e93e950f43a1e47ddd24a5ebd504b390ddb93",
+    "path": "applications/main/lfrfid/scenes/lfrfid_scene_write_and_set_pass.c",
+    "source": "\"Make sure this\\ncard is writable\\nand not\\nprotected.\"",
+    "translation": "\"Over, ze je\\nkarta zapisovatelna\\na neni\\nchranena.\"",
+    "context": ", , , & sequence_blink_start_red } , { LFRFIDWorkerWriteTooLongToWrite , LfRfidEventWriteTooLongToWrite , , <TEXT> , & sequence_blink_start_yellow } , { LFRFIDWorkerWriteCannotRead ,",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "dbc85bfdd8440f11fea1c1db00afabc36f0f0255e4c789a4dcb02ab64d5ea46d",
+    "path": "applications/main/lfrfid/scenes/lfrfid_scene_write_and_set_pass.c",
+    "source": "\"Cannot read it\"",
+    "translation": "\"Nelze precist\"",
+    "context": ", LfRfidEventWriteTooLongToWrite , , , & sequence_blink_start_yellow } , { LFRFIDWorkerWriteCannotRead , LfRfidEventWriteCannotRead , <TEXT> , , & sequence_blink_start_red } , {",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "16cec76ccd87dabafbf149fe107bd900a12f03e565122b2a63fad55ab0c6f83b",
+    "path": "applications/main/lfrfid/scenes/lfrfid_scene_write_and_set_pass.c",
+    "source": "\"Has a password\"",
+    "translation": "\"Ma heslo\"",
+    "context": ", LfRfidEventWriteCannotRead , , , & sequence_blink_start_red } , { LFRFIDWorkerWriteAlreadyProtected , LfRfidEventWriteAlreadyProtected , <TEXT> , , & sequence_blink_start_red } , {",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "c4c4fd30b6c231f53d24d4a23920f0c14d47383f67cc47b84d146da18acec53b",
+    "path": "applications/main/lfrfid/scenes/lfrfid_scene_write_and_set_pass.c",
+    "source": "\"Clear it first:\\nthe T5577 app,\\nClear Password\"",
+    "translation": "\"Nejdriv ho smaz:\\nv aplikaci T5577,\\nSmazat heslo\"",
+    "context": ", , , & sequence_blink_start_red } , { LFRFIDWorkerWriteAlreadyProtected , LfRfidEventWriteAlreadyProtected , , <TEXT> , & sequence_blink_start_red } , { LFRFIDWorkerWriteKeyNotStored ,",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "4eb9d7b8d492429f101b7bfba417edc02e822c98e1c3078f619cf3b4f00c33e2",
+    "path": "applications/main/lfrfid/scenes/lfrfid_scene_write_and_set_pass.c",
+    "source": "\"Not written\"",
+    "translation": "\"Nezapsano\"",
+    "context": ", LfRfidEventWriteAlreadyProtected , , , & sequence_blink_start_red } , { LFRFIDWorkerWriteKeyNotStored , LfRfidEventWriteKeyNotStored , <TEXT> , , & sequence_blink_start_red } , {",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "8bf5fa5b7356f10053bbe631a756d15aee9851946d698c8c251884121ece7cd2",
+    "path": "applications/main/lfrfid/scenes/lfrfid_scene_write_and_set_pass.c",
+    "source": "\"A block would not\\ntake the key, so the\\ntag holds part of it\\nand no password.\"",
+    "translation": "\"Blok neprijal klic.\\nNa cipu je jen cast\\nklice, heslo neni\\nnastaveno.\"",
+    "context": ", , , & sequence_blink_start_red } , { LFRFIDWorkerWriteKeyNotStored , LfRfidEventWriteKeyNotStored , , <TEXT> , & sequence_blink_start_red } , { LFRFIDWorkerWritePasswordNotStored ,",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "b28304d504b32f6a7113381987cbf7caf6aaf66ae87c0d2ef3c4e1a0982eb8a0",
+    "path": "applications/main/lfrfid/scenes/lfrfid_scene_write_and_set_pass.c",
+    "source": "\"Not protected\"",
+    "translation": "\"Nechraneno\"",
+    "context": ", LfRfidEventWriteKeyNotStored , , , & sequence_blink_start_red } , { LFRFIDWorkerWritePasswordNotStored , LfRfidEventWritePasswordNotStored , <TEXT> , , & sequence_blink_start_red } , {",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "d6424fe154496e5bdbcc1eeceece9576f035d8c61150ceb91fd354f0a6cee3d9",
+    "path": "applications/main/lfrfid/scenes/lfrfid_scene_write_and_set_pass.c",
+    "source": "\"Block 7 would not\\ntake the password.\\nThe key is written\\nand the tag is open.\"",
+    "translation": "\"Blok 7 neprijal\\nheslo. Klic zapsan,\\ncip zustava\\nodemceny.\"",
+    "context": ", , , & sequence_blink_start_red } , { LFRFIDWorkerWritePasswordNotStored , LfRfidEventWritePasswordNotStored , , <TEXT> , & sequence_blink_start_red } , { LFRFIDWorkerWriteProtectionRefused ,",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "e364186fdf7729ac7d7a1f32d5f2ab1d032b5f03af50d6b05bcbc409e83da470",
+    "path": "applications/main/lfrfid/scenes/lfrfid_scene_write_and_set_pass.c",
+    "source": "\"Not protected\"",
+    "translation": "\"Nechraneno\"",
+    "context": ", LfRfidEventWritePasswordNotStored , , , & sequence_blink_start_red } , { LFRFIDWorkerWriteProtectionRefused , LfRfidEventWriteProtectionRefused , <TEXT> , , & sequence_blink_start_red } , {",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "f186b3358513d5c0ce5ef637b8d4613cdd7818ad56bf1d88df1a7c12dc733cbb",
+    "path": "applications/main/lfrfid/scenes/lfrfid_scene_write_and_set_pass.c",
+    "source": "\"Block 7 holds the\\npassword, but the\\ntag refused to\\nturn it on.\"",
+    "translation": "\"Blok 7 ma heslo,\\nale cip odmitl\\nzapnout jeho\\nvyzadovani.\"",
+    "context": ", , , & sequence_blink_start_red } , { LFRFIDWorkerWriteProtectionRefused , LfRfidEventWriteProtectionRefused , , <TEXT> , & sequence_blink_start_red } , { LFRFIDWorkerWriteProtectionUnchecked ,",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "20e26bc3bf7b6cf298d4d871526c059008338b27df81de0815f1c9020aa01439",
+    "path": "applications/main/lfrfid/scenes/lfrfid_scene_write_and_set_pass.c",
+    "source": "\"Not confirmed\"",
+    "translation": "\"Nepotvrzeno\"",
+    "context": ", LfRfidEventWriteProtectionRefused , , , & sequence_blink_start_red } , { LFRFIDWorkerWriteProtectionUnchecked , LfRfidEventWriteProtectionUnchecked , <TEXT> , , & sequence_blink_start_yellow } , }",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "05a09452e70172e1a63d201d4efbe59b43257b9b5ac4bcb27ba687cb93c80105",
+    "path": "applications/main/lfrfid/scenes/lfrfid_scene_write_and_set_pass.c",
+    "source": "\"The password is on\\nthe tag. Whether it\\nasks for it yet was\\nnot read back.\"",
+    "translation": "\"Heslo je na cipu.\\nZpetnym ctenim\\nnelze overit jeho\\nvyzadovani.\"",
+    "context": ", , , & sequence_blink_start_red } , { LFRFIDWorkerWriteProtectionUnchecked , LfRfidEventWriteProtectionUnchecked , , <TEXT> , & sequence_blink_start_yellow } , } ; static",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "572bbf060b7dcaa26d9b975d5bac950e591cd65ad2994a41529b546daccae917",
+    "path": "applications/main/lfrfid/views/lfrfid_view_read.c",
+    "source": "\"Reading %d/%zu\"",
+    "translation": "\"Cteni %d/%zu\"",
+    "context": "{ char header [ 16 ] ; snprintf ( header , sizeof ( header ) , <TEXT> , active + 1 , COUNT_OF ( steps",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "a888181065ebf34124c77f41df532803fd30a2147b122b804f02f1887d3aebbe",
+    "path": "applications/main/lfrfid/views/lfrfid_view_read.c",
+    "source": "\"Don't move card\"",
+    "translation": "\"Nehybejte kartou\"",
+    "context": "} canvas_set_font ( canvas , FontSecondary ) ; canvas_draw_str ( canvas , 61 , 60 , <TEXT> ) ; } void lfrfid_view_read_enter ( void *",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "2da6009e0603d6d89f82ad6f3e0fb56ea7438b01a94e41156f1e47cb30b7a552",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_extra_scenes.c",
+    "source": "\"Wrong keys can\\nblock this card\"",
+    "translation": "\"Chybne klice mohou\\nzablokovat kartu\"",
+    "context": ", , 64 , 4 , AlignCenter , AlignTop ) ; dialog_ex_set_text ( dialog_ex , <TEXT> , 4 , 18 , AlignLeft , AlignTop",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "19b07dc4aef7afd5bcfdce8fbcae0530322e685f8cbb9c34b55adde5877a2389",
+    "path": "applications/main/nfc/scenes/nfc_scene_delete.c",
+    "source": "\"Cancel\"",
+    "translation": "\"Zrusit\"",
+    "context": "( temp_str ) , true ) ; widget_add_button_element ( nfc - > widget , GuiButtonTypeLeft , <TEXT> , nfc_scene_delete_widget_callback , nfc ) ; widget_add_button_element (",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "b73a4b72f748f4e3032b9c6c16dd6ecab83cd96713a55ed8da664ffc9b461aeb",
+    "path": "applications/main/nfc/scenes/nfc_scene_set_type.c",
+    "source": "\"NFC-A 7-bytes UID\"",
+    "translation": "\"NFC-A 7bajtove UID\"",
+    "context": "= context ; Submenu * submenu = instance - > submenu ; submenu_add_item ( submenu , <TEXT> , SubmenuIndexNFCA7 , nfc_protocol_support_common_submenu_callback , instance ) ;",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "ba7b8b3aaeac9bb1a4d1aee780328611b74e74a5666160c6b14b7ea71eca8f10",
+    "path": "applications/main/nfc/scenes/nfc_scene_set_type.c",
+    "source": "\"NFC-A 4-bytes UID\"",
+    "translation": "\"NFC-A 4bajtove UID\"",
+    "context": "( submenu , , SubmenuIndexNFCA7 , nfc_protocol_support_common_submenu_callback , instance ) ; submenu_add_item ( submenu , <TEXT> , SubmenuIndexNFCA4 , nfc_protocol_support_common_submenu_callback , instance ) ;",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "fa2626b968753d3840ab71e19088d4889a1bf6d2992111c7bdf309f99bbf67cb",
+    "path": "applications/main/subghz/plugins/add_manually/subghz_scene_set_gt.c",
+    "source": "\"Enter GT in TE\"",
+    "translation": "\"Zadej GT v TE\"",
+    "context": "> data . gt_max ) ; subghz_set_gt_input = number_input_alloc ( ) ; number_input_set_header_text ( subghz_set_gt_input , <TEXT> ) ; number_input_set_result_callback ( subghz_set_gt_input , subghz_scene_set_gt_number_input_callback ,",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "08c8b73d1cea2b16c8a8bfe6b9743f81cc445b3efbd8a689d173a029693b0713",
+    "path": "applications/main/subghz/plugins/add_manually/subghz_scene_set_gt.c",
+    "source": "\"Function requires\\nan SD card with\\nfresh databases.\"",
+    "translation": "\"Vloz SD kartu\\ns aktualnimi\\ndatabazemi.\"",
+    "context": "gen_info - > data . gt ) ) { furi_string_set ( subghz - > error_str , <TEXT> ) ; scene_manager_next_scene ( subghz - > scene_manager",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "4f5280887f687aa1d0a610bc90f3f314b0d16397445ba915e5001554b3a30fd0",
+    "path": "applications/main/subghz/plugins/add_manually/subghz_scene_set_seed.c",
+    "source": "\"Enter SEED in hex\"",
+    "translation": "\"Zadejte SEED v hexu\"",
+    "context": "} } ByteInput * byte_input = subghz - > byte_input ; const char * header = <TEXT> ; if ( subghz - > gen_info -",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "ccfaf6618ffb03c28e505e78550090662851b50afb58546f787cf35cd72b29bf",
+    "path": "applications/main/subghz/plugins/add_manually/subghz_scene_set_seed.c",
+    "source": "\"Enter CERT in hex\"",
+    "translation": "\"Zadej CERT hex\"",
+    "context": "subghz - > gen_info - > type = = GenNiceFlorS ) { header = second ? <TEXT> : ; } else if ( (",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "fce017f5704feeb64c779b1ce581b89f22993479b704c0771ee5255b359c2789",
+    "path": "applications/main/subghz/plugins/add_manually/subghz_scene_set_seed.c",
+    "source": "\"Enter IC in hex\"",
+    "translation": "\"Zadejte IC v hexu\"",
+    "context": "> gen_info - > type = = GenNiceFlorS ) { header = second ? : <TEXT> ; } else if ( ( subghz -",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "7e51885d9b048f44712c905d8008b9280abcc557dac99c158333483f69da8055",
+    "path": "applications/main/subghz/plugins/add_manually/subghz_scene_set_seed.c",
+    "source": "\"Enter DISC. in hex\"",
+    "translation": "\"Zadejte DISC. v hexu\"",
+    "context": "> keeloq_seed . manuf , ) = = 0 ) ) ) { header = <TEXT> ; } byte_input_set_header_text ( byte_input , header )",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "557aafbd68ce815bbf62c4aac20bdda24d4f5ab640cf61acfd20d41317e19451",
+    "path": "applications/main/subghz/plugins/add_manually/subghz_scene_set_te.c",
+    "source": "\"Enter TE in us\"",
+    "translation": "\"Zadej TE v us\"",
+    "context": "> data . te_max ) ; subghz_set_te_input = number_input_alloc ( ) ; number_input_set_header_text ( subghz_set_te_input , <TEXT> ) ; number_input_set_result_callback ( subghz_set_te_input , subghz_scene_set_te_number_input_callback ,",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "3f92556512fe595fcd57e5c34b07fc667d32e0c34baada8c5600a53a179c58bf",
+    "path": "applications/main/subghz/plugins/add_manually/subghz_scene_set_te.c",
+    "source": "\"Function requires\\nan SD card with\\nfresh databases.\"",
+    "translation": "\"Vloz SD kartu\\ns aktualnimi\\ndatabazemi.\"",
+    "context": "gen_info - > data . gt ) ) { furi_string_set ( subghz - > error_str , <TEXT> ) ; scene_manager_next_scene ( subghz - > scene_manager",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "2af7dec03e03e5800a093c973bf9f850a48faeaaf67f9c7dd0152ff932d8c807",
+    "path": "applications/main/subghz/scenes/subghz_scene_signal_settings.c",
+    "source": "\"System\"",
+    "translation": "\"Systemovy\"",
+    "context": "; # define COUNTER_MODE_COUNT 11 static const char * const counter_mode_text [ COUNTER_MODE_COUNT ] = { <TEXT> , , , ,",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "fa41067e1644f59c7f4ac92a8787d36aed145a8c359b03a285120415dd2be803",
+    "path": "applications/main/subghz/scenes/subghz_scene_signal_settings.c",
+    "source": "\"Mode 1\"",
+    "translation": "\"Rezim 1\"",
+    "context": "define COUNTER_MODE_COUNT 11 static const char * const counter_mode_text [ COUNTER_MODE_COUNT ] = { , <TEXT> , , , ,",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "4e41a17f5508da7f046f560725729cb2a21b0371c4555e53e2a29d363f2e5df2",
+    "path": "applications/main/subghz/scenes/subghz_scene_signal_settings.c",
+    "source": "\"Mode 2\"",
+    "translation": "\"Rezim 2\"",
+    "context": "11 static const char * const counter_mode_text [ COUNTER_MODE_COUNT ] = { , , <TEXT> , , , ,",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "2c290c86b3ce056e939896e7dd9769adb1b2ba99e3cc66520d8afc4fc0737090",
+    "path": "applications/main/subghz/scenes/subghz_scene_signal_settings.c",
+    "source": "\"Mode 4\"",
+    "translation": "\"Rezim 4\"",
+    "context": "* const counter_mode_text [ COUNTER_MODE_COUNT ] = { , , , , <TEXT> , , , ,",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "8b2cd4aa2132c750b323aa55b0a7233c87c925c5e75ab8e1041d670d697195c4",
+    "path": "applications/main/subghz/scenes/subghz_scene_signal_settings.c",
+    "source": "\"Mode 5\"",
+    "translation": "\"Rezim 5\"",
+    "context": "counter_mode_text [ COUNTER_MODE_COUNT ] = { , , , , , <TEXT> , , , ,",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "02f8ed56bb67a04bbd9419cb46929a05d5b7af30e7bb49a55ff00e3ec6318fb7",
+    "path": "applications/main/subghz/scenes/subghz_scene_signal_settings.c",
+    "source": "\"Mode 6\"",
+    "translation": "\"Rezim 6\"",
+    "context": "COUNTER_MODE_COUNT ] = { , , , , , , <TEXT> , , , ,",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "c3e4b29efd286dce4b895cddbc0f6a50c120c4228f5d007ef900f6bc7842ed72",
+    "path": "applications/main/subghz/scenes/subghz_scene_signal_settings.c",
+    "source": "\"Mode 7\"",
+    "translation": "\"Rezim 7\"",
+    "context": "= { , , , , , , , <TEXT> , , , , }",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "6d20b3a4a3575139e632b59966e639a6620d4995d9b3fd24d5cb8b49c378a661",
+    "path": "applications/main/subghz/scenes/subghz_scene_signal_settings.c",
+    "source": "\"Mode 8\"",
+    "translation": "\"Rezim 8\"",
+    "context": ", , , , , , , , <TEXT> , , , } ; static",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "faef89e08b09a11bef24757a2bd25135052fb815c0f24993118ead8cf5e15e65",
+    "path": "applications/main/subghz/scenes/subghz_scene_signal_settings.c",
+    "source": "\"Mode 9\"",
+    "translation": "\"Rezim 9\"",
+    "context": ", , , , , , , , <TEXT> , , } ; static const int32_t",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "5f87eb90af3defe0830174912a57bdbb4a138b2cd64fc7ab0fa40494c2760b56",
+    "path": "applications/main/subghz/scenes/subghz_scene_signal_settings.c",
+    "source": "\"Mode 10\"",
+    "translation": "\"Rezim 10\"",
+    "context": ", , , , , , , , <TEXT> , } ; static const int32_t counter_mode_value [",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "39386f261b760e3fb9ac326d0c37f05a3747019c0ef846aad5a5d6380ee99887",
+    "path": "applications/main/subghz/subghz_i.c",
+    "source": "\"Error in protocol\\nparameters\\ndescription\"",
+    "translation": "\"Chyba v popisu\\nparametru\\nprotokolu\"",
+    "context": "} switch ( state ) { case SubGhzTxRxStartTxStateErrorParserOthers : dialog_message_show_storage_error ( subghz - > dialogs , <TEXT> ) ; break ; case SubGhzTxRxStartTxStateErrorOnlyRx : subghz_dialog_message_freq_error",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "7d4b86fc69fca681e77d3a77d7b912e64f8bdb8c3b09bb8f85f62141e8f2c565",
+    "path": "applications/main/subghz/subghz_i.c",
+    "source": "\"Not enough memory\"",
+    "translation": "\"Malo pameti\"",
+    "context": "* subghz ) { DialogMessage * message = dialog_message_alloc ( ) ; dialog_message_set_header ( message , <TEXT> , 63 , 3 , AlignCenter , AlignTop",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "b7b10a4175b1001d60dff733cf21027213df3ac6a68a0ab4f2056859bcd22d48",
+    "path": "applications/main/subghz/subghz_i.c",
+    "source": "\"Signal can only\\nbe saved.\\nDelete old signals\\nto send it.\"",
+    "translation": "\"Signal lze jen\\nulozit.\\nPro vysilani smaz\\nstare signaly.\"",
+    "context": ", , 63 , 3 , AlignCenter , AlignTop ) ; dialog_message_set_text ( message , <TEXT> , 0 , 17 , AlignLeft , AlignTop",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "600c360075cb410cb95cef495f0819f7024666476489f90742ba6af418882270",
+    "path": "applications/services/bt/bt_service/bt.c",
+    "source": "\"Pairing code\\n%06lu\"",
+    "translation": "\"Parovaci kod\\n%06lu\"",
+    "context": ", 0 , & I_BLE_Pairing_128x64 ) ; snprintf ( pin_code_info , sizeof ( pin_code_info ) , <TEXT> , bt - > pin_code ) ; elements_multiline_text_aligned",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "3ee0a6201071b5d46a0b8c586d4443503cb7b27712b725d0278a9369779cec09",
+    "path": "applications/services/bt/bt_service/bt.c",
+    "source": "\"Quit\"",
+    "translation": "\"Zpet\"",
+    "context": ", 64 , 4 , AlignCenter , AlignTop , pin_code_info ) ; elements_button_left ( canvas , <TEXT> ) ; } static void bt_pin_code_view_port_input_callback ( InputEvent",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "ea2e0c23d47de6e6935809be40fc6b7828beafacc71e645425b475002f8d663b",
+    "path": "applications/services/bt/bt_service/bt.c",
+    "source": "\"Quit\"",
+    "translation": "\"Zpet\"",
+    "context": "64 , 28 , AlignCenter , AlignCenter ) ; dialog_message_set_buttons ( bt - > dialog_message , <TEXT> , NULL , NULL ) ; dialog_message_show (",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "aed3a99218984fbc1dd152aa8557b8c41c7e43428560653237a61c6918162018",
+    "path": "applications/services/crypto/crypto_cli.c",
+    "source": "\"Unable to load key from slot %d\"",
+    "translation": "\"Nepodarilo se nacist klic ze slotu %d\"",
+    "context": "break ; } if ( ! furi_hal_crypto_enclave_load_key ( key_slot , iv ) ) { printf ( <TEXT> , key_slot ) ; break ; } printf",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "8b836d81545606723079c6295f604ea687287c389a1298dcb6037827d729c843",
+    "path": "applications/services/gui/modules/file_browser.c",
+    "source": "\"Cannot read folder\"",
+    "translation": "\"Nelze cist slozku\"",
+    "context": "canvas_height ( canvas ) / 2 , AlignCenter , AlignCenter , model - > folder_error ? <TEXT> : ) ; } furi_string_free ( filename",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "2bf69fe2b5f76f44fff2c06655f3f3fea9bc6c53e32e0af655280802c45ce3e9",
+    "path": "applications/services/gui/modules/file_browser.c",
+    "source": "\"<Empty>\"",
+    "translation": "\"<Prazdne>\"",
+    "context": "canvas ) / 2 , AlignCenter , AlignCenter , model - > folder_error ? : <TEXT> ) ; } furi_string_free ( filename ) ;",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "a8a5d945b29fe55249868ec41a5212b122e464962584b62ba818afb03faf4e6b",
+    "path": "applications/services/rpc/rpc_gui.c",
+    "source": "\"Virtual Display\"",
+    "translation": "\"Virtualni displej\"",
+    "context": ", FontPrimary ) ; canvas_draw_str_aligned ( canvas , 64 , 20 , AlignCenter , AlignCenter , <TEXT> ) ; canvas_draw_str_aligned ( canvas , 64 ,",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "6336ebe51d1fd0136fd9d8fd755e0d09833b9c213275474a36de106ecc683107",
+    "path": "applications/services/storage/storage.c",
+    "source": "\"Storage\"",
+    "translation": "\"Uloziste\"",
+    "context": "define STORAGE_TICK 1000 # define ICON_SD_MOUNTED & I_SDcardMounted_11x8 # define ICON_SD_ERROR & I_SDcardFail_11x8 # define TAG <TEXT> static void storage_app_sd_icon_draw_callback ( Canvas * canvas ,",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "394c5b5630d15136567888e855bd3bb49ebe546496f4f2cde0174ddbb015e236",
+    "path": "applications/settings/clock_settings/views/clock_settings_module.c",
+    "source": "\"Alarm\"",
+    "translation": "\"Budik\"",
+    "context": "( canvas , FontPrimary ) ; canvas_draw_str ( canvas , 0 , ROW_2_Y + 9 , <TEXT> ) ; snprintf ( buffer , sizeof (",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "d9382856b1ed0a1d0a229bd2df56fba66b385251e6b66277b314aa7a2123a209",
+    "path": "applications/settings/notification_settings/notification_settings_app.c",
+    "source": "\" . End\"",
+    "translation": "\" . Konec\"",
+    "context": "= 1 ) , ) ; item = variable_item_list_add ( app - > variable_item_list , <TEXT> , NIGHT_SHIFT_END_COUNT , night_shift_end_changed , app ) ;",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "2bf1c51a23f40371c4de4c4375bc059d318add2fb5e6278b0226f81a817fc9d8",
+    "path": "applications/settings/notification_settings/notification_settings_app.c",
+    "source": "\"Vibro\"",
+    "translation": "\"Vibrace\"",
+    "context": "( furi_hal_rtc_is_flag_set ( FuriHalRtcFlagStealthMode ) ) { item = variable_item_list_add ( app - > variable_item_list , <TEXT> , 1 , NULL , app ) ;",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "94deaba2c1505e60c5ea561aa9aaca8ee46a111cdbef549d4b3804bac292f3cb",
+    "path": "applications/settings/notification_settings/notification_settings_app.c",
+    "source": "\"Vibro\"",
+    "translation": "\"Vibrace\"",
+    "context": ", ) ; } else { item = variable_item_list_add ( app - > variable_item_list , <TEXT> , VIBRO_COUNT , vibro_changed , app ) ;",
+    "origin": "dev-reviewed-2026-11-16"
+  }
+]

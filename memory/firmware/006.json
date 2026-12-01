@@ -1,0 +1,1602 @@
+[
+  {
+    "id": "3a2f1077e90a78ab8baa987ccc238a98c73803b07771f0b750fbc863a1cb80fe",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_plus/mf_plus_extra_scenes.c",
+    "source": "\"View Dump\"",
+    "translation": "\"Zobrazit dump\"",
+    "context": "; if ( data - > security_level = = MfPlusSecurityLevel3 ) { submenu_add_item ( submenu , <TEXT> , SubmenuIndexViewDump , nfc_protocol_support_common_submenu_callback , instance ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "186976e1b4d2297e3fe2d6c4067007cf5bb22fccb07a7fc8896e7aa262731d82",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_plus/mf_plus_extra_scenes.c",
+    "source": "\"ISO14443-4 Data\"",
+    "translation": "\"Data ISO14443-4\"",
+    "context": "submenu , , SubmenuIndexViewDump , nfc_protocol_support_common_submenu_callback , instance ) ; } submenu_add_item ( submenu , <TEXT> , SubmenuIndexIso14443 , nfc_protocol_support_common_submenu_callback , instance ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "03516212066d3ba5afc93a7fc1cf797fcdde5874b07e5a351a8cb19499adb3ff",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_plus/mf_plus_extra_scenes.c",
+    "source": "\"More\"",
+    "translation": "\"Vice\"",
+    "context": "instance - > text_box_store ) ) ; widget_add_button_element ( instance - > widget , GuiButtonTypeRight , <TEXT> , nfc_protocol_support_common_widget_callback , instance ) ; view_dispatcher_switch_to_view (",
+    "origin": "existing"
+  },
+  {
+    "id": "2587ee7bf5f390640f17c0acbac250ff971d6129db2a1016ba87683f63375182",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_plus/mf_plus_extra_scenes.c",
+    "source": "\"Use the source\\ncard only\"",
+    "translation": "\"Pouzijte jen\\nzdrojovou kartu\"",
+    "context": "popup = instance - > popup ; popup_reset ( popup ) ; popup_set_text ( popup , <TEXT> , 128 , 32 , AlignRight , AlignCenter",
+    "origin": "existing"
+  },
+  {
+    "id": "2fc083e469e40a1a1f539f8d42f0768be6c6c5b53da4f0451f650df4e62e97ea",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_plus/mf_plus_render.c",
+    "source": "\"\\nKeys Found: %u/%u\"",
+    "translation": "\"\\nNalezene klice: %u/%u\"",
+    "context": "; mf_plus_get_read_sectors_and_keys ( data , & sectors_read , & keys_found ) ; furi_string_cat_printf ( str , <TEXT> , keys_found , sectors_total * 2 ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "672d2f69068b5f08b26c9bc9df4da9c0f920dbf30a69aab02dfb06cf26171e03",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_plus/mf_plus_render.c",
+    "source": "\"\\nSectors Read: %u/%u\"",
+    "translation": "\"\\nNactene sektory: %u/%u\"",
+    "context": "( str , , keys_found , sectors_total * 2 ) ; furi_string_cat_printf ( str , <TEXT> , sectors_read , sectors_total ) ; } void",
+    "origin": "existing"
+  },
+  {
+    "id": "175f9bd0d601e7349fdca8a31ddd4c64a28e464347807892109b24e77b3e7c43",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_plus/mf_plus_render.c",
+    "source": "\"No block data: only an SL3 card exposes keys/blocks here.\\n\"",
+    "translation": "\"Zadna data bloku: klice a bloky jsou zde dostupne jen u karty SL3.\\n\"",
+    "context": "{ if ( data - > security_level ! = MfPlusSecurityLevel3 ) { furi_string_cat ( str , <TEXT> ) ; return ; } furi_string_reserve ( str",
+    "origin": "existing"
+  },
+  {
+    "id": "902566be6531a7810181fbacd97b68262d8922988c43765f94cbd325a352e4e9",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_plus/mf_plus_render.c",
+    "source": "\"This %s\"",
+    "translation": "\"Zarizeni: %s\"",
+    "context": "MfPlusSizeUnknown | | data - > security_level = = MfPlusSecurityLevelUnknown ) { furi_string_cat_printf ( str , <TEXT> , device_name ) ; furi_string_replace ( str ,",
+    "origin": "existing"
+  },
+  {
+    "id": "ee3fe89f3d61aec427197a024752d22bea6bc603251440c7180ffcb994dda086",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_plus/mf_plus_render.c",
+    "source": "\" does not support the GetVersion command, extra info unavailable\\n\"",
+    "translation": "\" nepodporuje prikaz GetVersion, dalsi informace nejsou dostupne\\n\"",
+    "context": ") ; } furi_string_replace ( str , , ) ; furi_string_cat ( str , <TEXT> ) ; } else { nfc_render_mf_plus_version ( &",
+    "origin": "existing"
+  },
+  {
+    "id": "5ee7d6b5c7e6c740393852df7e16b3ab8d3671de0cf85296c4cdee4f523df962",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_plus/mf_plus_render.c",
+    "source": "\"batch %02x:%02x:%02x:%02x:%02x\\n\"",
+    "translation": "\"sada %02x:%02x:%02x:%02x:%02x\\n\"",
+    "context": ", data - > sw_storage , data - > sw_proto ) ; furi_string_cat_printf ( str , <TEXT> , data - > batch [ 0",
+    "origin": "existing"
+  },
+  {
+    "id": "9372fd64ec728b38eb8339c4fba382b4eb976d2a92c8042644ebf821e8a7e6ae",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_plus/mf_plus_render.c",
+    "source": "\"week %d year %d\\n\"",
+    "translation": "\"tyden %d, rok %d\\n\"",
+    "context": "data - > sw_storage , data - > sw_proto ) ; furi_string_cat_printf ( str , <TEXT> , data - > batch [ 0 ]",
+    "origin": "existing"
+  },
+  {
+    "id": "f8542e7679fd4eb48552870700e61f8f2f6256a524d92a45255a2d4264d71a75",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight.c",
+    "source": "\"Raw Data\"",
+    "translation": "\"Surova data\"",
+    "context": "instance - > text_box_store ) ) ; widget_add_button_element ( instance - > widget , GuiButtonTypeRight , <TEXT> , nfc_protocol_support_common_widget_callback , instance ) ; widget_add_button_element (",
+    "origin": "existing"
+  },
+  {
+    "id": "2aa71e9e0e18f9fc810f56ef420d1d1ac0aecdc9fe43abfac80a7d75af92c502",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight.c",
+    "source": "\"Info\"",
+    "translation": "\"Informace\"",
+    "context": ", nfc_protocol_support_common_widget_callback , instance ) ; widget_add_button_element ( instance - > widget , GuiButtonTypeLeft , <TEXT> , nfc_protocol_support_common_widget_callback , instance ) ; } else",
+    "origin": "existing"
+  },
+  {
+    "id": "c586bbb2368bf0b100d20bc4bb25f4c719f9dab6248043502989213270ad482d",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight.c",
+    "source": "\"Write (Keep Key)\"",
+    "translation": "\"Zapsat (ponechat klic)\"",
+    "context": "= = MfUltralightTypeUltralightAES ) { submenu_remove_item ( submenu , SubmenuIndexCommonWrite ) ; submenu_add_item ( submenu , <TEXT> , SubmenuIndexWriteKeepKey , nfc_protocol_support_common_submenu_callback , instance ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "719c320c5046bbe3f2f24cf8cc0eb517dbc5baf14861e0719d1c1d0e8f801c4b",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight.c",
+    "source": "\"Write (Copy Key)\"",
+    "translation": "\"Zapsat (zkopirovat klic)\"",
+    "context": "( submenu , , SubmenuIndexWriteKeepKey , nfc_protocol_support_common_submenu_callback , instance ) ; submenu_add_item ( submenu , <TEXT> , SubmenuIndexWriteCopyKey , nfc_protocol_support_common_submenu_callback , instance ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "7c9791d708bbcad9936cb57763c40d9e2017184074ad28400b9d7d674a1fb87d",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight.c",
+    "source": "\"Unlock\"",
+    "translation": "\"Odemknout\"",
+    "context": ", nfc_protocol_support_common_submenu_callback , instance ) ; } if ( is_locked ) { submenu_add_item ( submenu , <TEXT> , SubmenuIndexUnlock , nfc_protocol_support_common_submenu_callback , instance ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "bb71839fcacbe50183a0f4512ad2a074c5bac8c248d2afdc0d22996470195a54",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight.c",
+    "source": "\"Unlock with Dictionary\"",
+    "translation": "\"Odemknout slovnikem\"",
+    "context": "MfUltralightTypeMfulC | | data - > type = = MfUltralightTypeUltralightAES ) { submenu_add_item ( submenu , <TEXT> , SubmenuIndexDictAttack , nfc_protocol_support_common_submenu_callback , instance ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "efa94ce0178f1b2181cbdb3fbaf62d1446d412c63ef092dadd165867d6473197",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight.c",
+    "source": "\"Reveal Real UID\"",
+    "translation": "\"Odhalit skutecne UID\"",
+    "context": "- > uid [ 0 ] = = 0 x08 ) { submenu_add_item ( submenu , <TEXT> , SubmenuIndexRevealUid , nfc_protocol_support_common_submenu_callback , instance ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "d92715bef0dd0223db68c36f00e53c1394200deb8e7e44292c66a5d1b0cd7252",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight.c",
+    "source": "\"Card protected by\\npassword, AUTH0\\nor lock bits\"",
+    "translation": "\"Karta je chranena\\nheslem, AUTH0 nebo\\nzamykacimi bity\"",
+    "context": "mf_ultralight_event - > type = = MfUltralightPollerEventTypeCardLocked ) { furi_string_set ( instance - > text_box_store , <TEXT> ) ; view_dispatcher_send_custom_event ( instance - > view_dispatcher",
+    "origin": "existing"
+  },
+  {
+    "id": "9a891b8f19b2d3a0395fc3f4001514441a2484da1ccdf287564d6d6cb36c2019",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight.c",
+    "source": "\"\\nApply the\\ntarget\\ncard now\"",
+    "translation": "\"\\nPrilozte\\ncilovou\\nkartu\"",
+    "context": "instance - > mf_ultralight_c_write_context . dict_state = NfcMfUltralightCWriteDictIdle ; furi_string_set ( instance - > text_box_store , <TEXT> ) ; instance - > poller = nfc_poller_alloc",
+    "origin": "existing"
+  },
+  {
+    "id": "e6327ebabfb545716c5d559139908da20404f348e9a6fce13567b646f9750732",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_extra_scenes.c",
+    "source": "\"MFUL C User Dictionary\"",
+    "translation": "\"Uzivatelsky slovnik MFUL C\"",
+    "context": ") ; state = DictAttackStateSystemDictInProgress ; break ; } dict_attack_set_header ( instance - > dict_attack , <TEXT> ) ; } while ( false ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "1ceb21ed73e599d7390561221df5f6f8bcd7cefc886209e2a05b5d453a979b6a",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_extra_scenes.c",
+    "source": "\"MFUL C System Dictionary\"",
+    "translation": "\"Systemovy slovnik MFUL C\"",
+    "context": ", KeysDictModeOpenExisting , sizeof ( MfUltralightC3DesAuthKey ) ) ; dict_attack_set_header ( instance - > dict_attack , <TEXT> ) ; } instance - > mf_ultralight_c_dict_context .",
+    "origin": "existing"
+  },
+  {
+    "id": "d672368e74f303e527b527ae56d7f2028e2def9d290b6452505587e70c26a6dc",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_extra_scenes.c",
+    "source": "\"MFUL AES User Dictionary\"",
+    "translation": "\"Uzivatelsky slovnik MFUL AES\"",
+    "context": "NULL ; state = DictAttackStateSystemDictInProgress ; break ; } dict_attack_set_header ( instance - > dict_attack , <TEXT> ) ; } while ( false ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "deb705e9ef1bef5f5639ea3203ce4c7c12eef1936080ef02904316a1d7d8cca4",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_extra_scenes.c",
+    "source": "\"MFUL AES System Dictionary\"",
+    "translation": "\"Systemovy slovnik MFUL AES\"",
+    "context": ", KeysDictModeOpenExisting , sizeof ( MfUltralightAesKey ) ) ; dict_attack_set_header ( instance - > dict_attack , <TEXT> ) ; } instance - > mf_ultralight_aes_dict_context .",
+    "origin": "existing"
+  },
+  {
+    "id": "72227fa4a1d730f811f41efe1c1a359b7f399f43eb1fab881e11df52a5ffc223",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_extra_scenes.c",
+    "source": "\"Unlock With Reader\"",
+    "translation": "\"Odemknout pomoci ctecky\"",
+    "context": "; if ( mfu_data - > type ! = MfUltralightTypeMfulC ) { submenu_add_item ( submenu , <TEXT> , SubmenuIndexMfUlUnlockMenuReader , mf_ultralight_scene_unlock_menu_submenu_callback , nfc ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "13a9ca4d0f7b8de8c68102d440dbeb81d4d8ca3ff0b5a6bcb6decb8e26b9e833",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_extra_scenes.c",
+    "source": "\"Auth As Ameebo\"",
+    "translation": "\"Autentizovat jako Ameebo\"",
+    "context": ", , SubmenuIndexMfUlUnlockMenuReader , mf_ultralight_scene_unlock_menu_submenu_callback , nfc ) ; } } submenu_add_item ( submenu , <TEXT> , SubmenuIndexMfUlUnlockMenuAmeebo , mf_ultralight_scene_unlock_menu_submenu_callback , nfc ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "b92937e9163a9b691cf91035dafc7586045ce550405715fb4721a52b5e047872",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_extra_scenes.c",
+    "source": "\"Auth As Xiaomi Air Purifier\"",
+    "translation": "\"Autentizovat jako cisticka Xiaomi\"",
+    "context": "( submenu , , SubmenuIndexMfUlUnlockMenuAmeebo , mf_ultralight_scene_unlock_menu_submenu_callback , nfc ) ; submenu_add_item ( submenu , <TEXT> , SubmenuIndexMfUlUnlockMenuXiaomi , mf_ultralight_scene_unlock_menu_submenu_callback , nfc ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "c2a3f2cb79bb156d95d8a67abddba3a50fadbb7e09b5c855268ed227bc308514",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_extra_scenes.c",
+    "source": "\"Enter Password Manually\"",
+    "translation": "\"Zadat heslo rucne\"",
+    "context": "( submenu , , SubmenuIndexMfUlUnlockMenuXiaomi , mf_ultralight_scene_unlock_menu_submenu_callback , nfc ) ; submenu_add_item ( submenu , <TEXT> , SubmenuIndexMfUlUnlockMenuManual , mf_ultralight_scene_unlock_menu_submenu_callback , nfc ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "c28a4e450a025cac77aed571f4ca092c145d7ec5b5bc914128fdc0af2693311a",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_extra_scenes.c",
+    "source": "\"Try to unlock the card with\\npassword: \"",
+    "translation": "\"Pokus o odemknuti karty\\nheslem: \"",
+    "context": "| | ( type = = MfUltralightAuthTypeManual ) ) { FuriString * password_str = furi_string_alloc_set_str ( <TEXT> ) ; for ( size_t i = 0",
+    "origin": "existing"
+  },
+  {
+    "id": "eebcf61b67bce68a07753ed6b96ffce6b596aefcecf15e08ae0317bf2831bcc7",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_extra_scenes.c",
+    "source": "\"\\nWarning: incorrect password\\nwill block the card!\"",
+    "translation": "\"\\nPozor: chybne heslo\\nkartu zablokuje!\"",
+    "context": "mf_ul_auth - > password . data [ i ] ) ; } furi_string_cat_str ( password_str , <TEXT> ) ; nfc_text_store_set ( nfc , furi_string_get_cstr (",
+    "origin": "existing"
+  },
+  {
+    "id": "8766b7ad1b5a48aabcb06f53e031f20df00a45f292c460ab9b99513acbddb642",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_extra_scenes.c",
+    "source": "\"Password Captured!\"",
+    "translation": "\"Heslo zachyceno!\"",
+    "context": "( password_str ) ; const char * message = ( type = = MfUltralightAuthTypeReader ) ? <TEXT> : ; dialog_ex_set_header ( dialog_ex , message",
+    "origin": "existing"
+  },
+  {
+    "id": "12a4cf02d151be9af28b6bc0eeb21ddd87394c0685c51dac592fb6f4bce6d9bc",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_extra_scenes.c",
+    "source": "\"Risky Action!\"",
+    "translation": "\"Rizikova akce!\"",
+    "context": ") ; const char * message = ( type = = MfUltralightAuthTypeReader ) ? : <TEXT> ; dialog_ex_set_header ( dialog_ex , message , 64",
+    "origin": "existing"
+  },
+  {
+    "id": "6901aab1119a388bea553d946caf74d9f45241341956e6645b3213b3859064c4",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_extra_scenes.c",
+    "source": "\"Cancel\"",
+    "translation": "\"Zrusit\"",
+    "context": "> text_store , 64 , 10 , AlignCenter , AlignTop ) ; dialog_ex_set_left_button_text ( dialog_ex , <TEXT> ) ; dialog_ex_set_right_button_text ( dialog_ex , )",
+    "origin": "existing"
+  },
+  {
+    "id": "5abdb53feea53e24adf429a7e787a00225ae890c83b8de7ff2499eacfc68eb5a",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_extra_scenes.c",
+    "source": "\"Continue\"",
+    "translation": "\"Pokracovat\"",
+    "context": "AlignCenter , AlignTop ) ; dialog_ex_set_left_button_text ( dialog_ex , ) ; dialog_ex_set_right_button_text ( dialog_ex , <TEXT> ) ; if ( type = = MfUltralightAuthTypeReader",
+    "origin": "existing"
+  },
+  {
+    "id": "b3187746bfc762feb313dccd53948257c9d09a577e79338d145da606cff048db",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_extra_scenes.c",
+    "source": "\"Risky action!\"",
+    "translation": "\"Rizikova akce!\"",
+    "context": "- > notifications , & sequence_set_green_255 ) ; } } else { dialog_ex_set_header ( dialog_ex , <TEXT> , 64 , 4 , AlignCenter , AlignTop",
+    "origin": "existing"
+  },
+  {
+    "id": "b82eaa574ef9e1a3a1c28bc11a141cebc61695c79bf779086bb4735a85fda392",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_extra_scenes.c",
+    "source": "\"Wrong password\\ncan block your\\ncard.\"",
+    "translation": "\"Spatne heslo muze\\nzablokovat vasi\\nkartu.\"",
+    "context": ", , 64 , 4 , AlignCenter , AlignTop ) ; dialog_ex_set_text ( dialog_ex , <TEXT> , 4 , 18 , AlignLeft , AlignTop",
+    "origin": "existing"
+  },
+  {
+    "id": "f0fba5e9088c010eb2dcfbc23835f3955b1864d4f604647fe7b754eebaa1663b",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_extra_scenes.c",
+    "source": "\"Enter the password in hex\"",
+    "translation": "\"Zadej heslo v hexadecimalnim tvaru\"",
+    "context": "nfc ) { ByteInput * byte_input = nfc - > byte_input ; byte_input_set_header_text ( byte_input , <TEXT> ) ; byte_input_set_result_callback ( byte_input , mf_ultralight_scene_key_input_byte_input_callback ,",
+    "origin": "existing"
+  },
+  {
+    "id": "87d9f1bb80c41e7a71d7f93be5aba3b1d932fb7a3ddd4133d546fb533e844949",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_extra_scenes.c",
+    "source": "\"Touch the\\nreader to get\\npassword...\"",
+    "translation": "\"Prilozte kartu\\nke ctecce pro ziskani\\nhesla...\"",
+    "context": "( instance - > widget , 54 , 30 , AlignLeft , AlignCenter , FontPrimary , <TEXT> ) ; widget_add_icon_element ( instance - > widget",
+    "origin": "existing"
+  },
+  {
+    "id": "65c1d7882d7dc02502dea4d7d04a20ee0d519ce6bc9b85632ff4f27452632edc",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_extra_scenes.c",
+    "source": "\"Risky action!\"",
+    "translation": "\"Rizikova akce!\"",
+    "context": "dialog_ex , nfc ) ; dialog_ex_set_result_callback ( dialog_ex , mf_ultralight_scene_aes_dict_attack_warn_dialog_callback ) ; dialog_ex_set_header ( dialog_ex , <TEXT> , 64 , 4 , AlignCenter , AlignTop",
+    "origin": "existing"
+  },
+  {
+    "id": "d383b5d866e107d1055ad7943d0063da9f9cc18a29308489bd12512ecb285d7a",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_extra_scenes.c",
+    "source": "\"Cancel\"",
+    "translation": "\"Zrusit\"",
+    "context": "dialog_ex_set_icon ( dialog_ex , 83 , 22 , & I_WarningDolphinFlip_45x42 ) ; dialog_ex_set_left_button_text ( dialog_ex , <TEXT> ) ; dialog_ex_set_right_button_text ( dialog_ex , )",
+    "origin": "existing"
+  },
+  {
+    "id": "75b4f4c1f3b818aa12a4c00206d6f26b65aa5df72efc8c6960f9bf224814d9bc",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_extra_scenes.c",
+    "source": "\"Continue\"",
+    "translation": "\"Pokracovat\"",
+    "context": ", & I_WarningDolphinFlip_45x42 ) ; dialog_ex_set_left_button_text ( dialog_ex , ) ; dialog_ex_set_right_button_text ( dialog_ex , <TEXT> ) ; view_dispatcher_switch_to_view ( nfc - > view_dispatcher",
+    "origin": "existing"
+  },
+  {
+    "id": "1c1e97cb3756d9f32afe3cc95c10f8c326877e8cbd5c2cdad9371b0d8064ecfb",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_render.c",
+    "source": "\"\\nPages Read: %u/%u\"",
+    "translation": "\"\\nPrectene stranky: %u/%u\"",
+    "context": "nfc_render_mf_ultralight_pages_count ( const MfUltralightData * data , FuriString * str ) { furi_string_cat_printf ( str , <TEXT> , data - > pages_read , data -",
+    "origin": "existing"
+  },
+  {
+    "id": "a7e7c44522bf08abe864458456d57cff38a10c76871ac5c671b02d5c3bdc8658",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_render.c",
+    "source": "\"\\nPassword-protected pages!\"",
+    "translation": "\"\\nStranky chranene heslem!\"",
+    "context": "data - > pages_read ! = data - > pages_total ) { furi_string_cat_printf ( str , <TEXT> ) ; } } static void nfc_render_mf_ultralight_counters (",
+    "origin": "existing"
+  },
+  {
+    "id": "f8c139b8cbed0d7fcf63afdce33d4739b4cca85c52d3c8fbe767e5517f42a4b2",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_render.c",
+    "source": "\"\\nCounter %u: %lu\"",
+    "translation": "\"\\nPocitadlo %u: %lu\"",
+    "context": "i = 0 ; i < MF_ULTRALIGHT_COUNTER_NUM ; i + + ) furi_string_cat_printf ( str , <TEXT> , i , data - > counter [",
+    "origin": "existing"
+  },
+  {
+    "id": "722bf8b522d4bcbcbfb99738ec2ea6b896fdea467789d76f041d69fb104842a2",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_render.c",
+    "source": "\"\\nPassword: \"",
+    "translation": "\"\\nHeslo: \"",
+    "context": "nfc_render_mf_ultralight_pwd_pack_lines ( const MfUltralightConfigPages * config , FuriString * str ) { furi_string_cat_printf ( str , <TEXT> ) ; nfc_render_iso14443_3a_format_bytes ( str , config -",
+    "origin": "existing"
+  },
+  {
+    "id": "a9294f84d61b0e70ebe7236f42c323f7c7a00e51dc76519e314f24486edb3db0",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_render.c",
+    "source": "\"\\nThis card does not support\\npassword protection!\"",
+    "translation": "\"\\nTato karta nepodporuje\\nochranu heslem!\"",
+    "context": "str , ) ; } if ( ! has_config ) { furi_string_cat_printf ( str , <TEXT> ) ; } else if ( mf_ultralight_is_pwd_pack_read (",
+    "origin": "existing"
+  },
+  {
+    "id": "83ffa26cdae3054e40df1399677d881bc5a9dfeb7292bfa3c86e6d953278ab4c",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_render.c",
+    "source": "\"\\nPassword not captured.\"",
+    "translation": "\"\\nHeslo nebylo zachyceno.\"",
+    "context": ") { nfc_render_mf_ultralight_pwd_pack_lines ( config , str ) ; } else { furi_string_cat_printf ( str , <TEXT> ) ; } nfc_render_mf_ultralight_pages_count ( data , str",
+    "origin": "existing"
+  },
+  {
+    "id": "e11739cb4e19a89a91b3b06074361d875a635de631bb4f64677eaa10cbf494d6",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_render.c",
+    "source": "\"\\nDataProtKey: \"",
+    "translation": "\"\\nKlic DataProt: \"",
+    "context": "= true ; break ; } } if ( has_key ) { furi_string_cat_printf ( str , <TEXT> ) ; nfc_render_iso14443_3a_format_bytes ( str , key ,",
+    "origin": "existing"
+  },
+  {
+    "id": "d0ba4e4e6a21c4b76a5f4bd795b87892fefa7807d138685498e1dcf0cdb05a18",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_render.c",
+    "source": "\"\\nReal UID:\"",
+    "translation": "\"\\nSkutecne UID:\"",
+    "context": ", p1 [ 2 ] , p1 [ 3 ] } ; furi_string_cat_printf ( str , <TEXT> ) ; nfc_render_iso14443_3a_format_bytes ( str , real_uid ,",
+    "origin": "existing"
+  },
+  {
+    "id": "5aa492b877b989b2e910d462a6c3ebbb78942a82615b3af7f2036866afcd1c7b",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_render.c",
+    "source": "\"\\nAuth from: page 0x%02X (%s)\"",
+    "translation": "\"\\nOvereni od stranky 0x%02X (%s)\"",
+    "context": ") ; } if ( auth0 < = 0 x3B ) { furi_string_cat_printf ( str , <TEXT> , auth0 , prot_rw ? :",
+    "origin": "existing"
+  },
+  {
+    "id": "ddea30b11a6884eef6544984db41fd6010c04404ee2b0aa0106becc1dd1eb3e0",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_render.c",
+    "source": "\"write\"",
+    "translation": "\"zapis\"",
+    "context": "0 x3B ) { furi_string_cat_printf ( str , , auth0 , prot_rw ? : <TEXT> ) ; } else { furi_string_cat_printf ( str",
+    "origin": "existing"
+  },
+  {
+    "id": "fb90fb222be1b823784f65dbffc4fa1af857db5d2d610c14ec68bf9048c15cbb",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_render.c",
+    "source": "\"\\nAuth from: off (open)\"",
+    "translation": "\"\\nOvereni: vypnuto (otevreno)\"",
+    "context": "auth0 , prot_rw ? : ) ; } else { furi_string_cat_printf ( str , <TEXT> ) ; } if ( authlim = =",
+    "origin": "existing"
+  },
+  {
+    "id": "fceee58f44d146c476fb00d85f5b24b79b82a465e6ce0ecd7db32dbacd8f6de7",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_render.c",
+    "source": "\"\\nAuth limit: unlimited\"",
+    "translation": "\"\\nLimit overeni: neomezeny\"",
+    "context": ") ; } if ( authlim = = 0 ) { furi_string_cat_printf ( str , <TEXT> ) ; } else { furi_string_cat_printf ( str",
+    "origin": "existing"
+  },
+  {
+    "id": "9b92adfcb57bcba4b6541e33a8bc5122fdb8b5a78e26f715af70ce334f39a1a1",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_render.c",
+    "source": "\"\\nAuth limit: %u (locks!)\"",
+    "translation": "\"\\nLimit overeni: %u (zamkne!)\"",
+    "context": ") { furi_string_cat_printf ( str , ) ; } else { furi_string_cat_printf ( str , <TEXT> , authlim ) ; } furi_string_cat_printf ( str",
+    "origin": "existing"
+  },
+  {
+    "id": "61f52129988d050ee6644fd76d8048151d6d8f6518740883d0abaae5bcaa110e",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_render.c",
+    "source": "\"\\nUser cfg: %s\"",
+    "translation": "\"\\nUzivatelska konfigurace: %s\"",
+    "context": "else { furi_string_cat_printf ( str , , authlim ) ; } furi_string_cat_printf ( str , <TEXT> , user_cfg_locked ? : ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "3c2db2d0fafbd52db86fc3a97be6f8c22c2bbe38bae8da62fac73ae1c194490a",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_render.c",
+    "source": "\"locked\"",
+    "translation": "\"zamceno\"",
+    "context": "str , , authlim ) ; } furi_string_cat_printf ( str , , user_cfg_locked ? <TEXT> : ) ; furi_string_cat_printf ( str ,",
+    "origin": "existing"
+  },
+  {
+    "id": "faf52d711fe233e64c3e34a52019b5fcd04552437f512e776df739dcb98d4e90",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_render.c",
+    "source": "\"open\"",
+    "translation": "\"otevreno\"",
+    "context": ", authlim ) ; } furi_string_cat_printf ( str , , user_cfg_locked ? : <TEXT> ) ; furi_string_cat_printf ( str , ,",
+    "origin": "existing"
+  },
+  {
+    "id": "8591451f7b6cf65de05035d19d036ad6463133cf862e415971798f97788539cf",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_render.c",
+    "source": "\"open\"",
+    "translation": "\"otevreno\"",
+    "context": ", user_cfg_locked ? : ) ; furi_string_cat_printf ( str , , cnt2_rd_open ? <TEXT> : , cnt2_inc_open ? :",
+    "origin": "existing"
+  },
+  {
+    "id": "a252db583360fac68a3f69b29925b567963e95ec19ae1137620e3d46d04526a9",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_render.c",
+    "source": "\"auth\"",
+    "translation": "\"autentizace\"",
+    "context": "? : ) ; furi_string_cat_printf ( str , , cnt2_rd_open ? : <TEXT> , cnt2_inc_open ? : ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "42b863e99501da7e25a3e7083de68ad8480835c50804107fdd5adb2d884b05dd",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_render.c",
+    "source": "\"open\"",
+    "translation": "\"otevreno\"",
+    "context": ") ; furi_string_cat_printf ( str , , cnt2_rd_open ? : , cnt2_inc_open ? <TEXT> : ) ; furi_string_cat_printf ( str ,",
+    "origin": "existing"
+  },
+  {
+    "id": "30e3497631851d1a29267346b30ac0660cf3ae33e4fc9e8c90d7e2c11ed27d56",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_render.c",
+    "source": "\"auth\"",
+    "translation": "\"autentizace\"",
+    "context": "furi_string_cat_printf ( str , , cnt2_rd_open ? : , cnt2_inc_open ? : <TEXT> ) ; furi_string_cat_printf ( str , ,",
+    "origin": "existing"
+  },
+  {
+    "id": "466d4ed202eb363eb8d9cb4aec8c4dfc6eb691e7d2df29309756e6000e68cb17",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_render.c",
+    "source": "\"\\nRandom ID: %s\"",
+    "translation": "\"\\nNahodne ID: %s\"",
+    "context": "? : , cnt2_inc_open ? : ) ; furi_string_cat_printf ( str , <TEXT> , random_id ? : ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "1f9983b02d81b39949dafb3b75d5d72c327ace15f0596ffc7cc9c3fc3dcbba44",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_render.c",
+    "source": "\"on\"",
+    "translation": "\"zapnuto\"",
+    "context": ", cnt2_inc_open ? : ) ; furi_string_cat_printf ( str , , random_id ? <TEXT> : ) ; furi_string_cat_printf ( str ,",
+    "origin": "existing"
+  },
+  {
+    "id": "6eec62b6e8daa3ec65569410062e57ffd49071ecac18ce0b1c9e398190f9c64f",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_render.c",
+    "source": "\"off\"",
+    "translation": "\"vypnuto\"",
+    "context": "? : ) ; furi_string_cat_printf ( str , , random_id ? : <TEXT> ) ; furi_string_cat_printf ( str , ,",
+    "origin": "existing"
+  },
+  {
+    "id": "92e7ffbb0fc8e1e9e6c98f81eeb7fe87b982f7e30bc2f718ff942210ca6ea746",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_render.c",
+    "source": "\"\\nSecure msg: %s\"",
+    "translation": "\"\\nZabezpecena zprava: %s\"",
+    "context": "( str , , random_id ? : ) ; furi_string_cat_printf ( str , <TEXT> , secure_msg ? : ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "b5c6eaca29c1444691582109e4246f5d15a83be348e51d27c006475951f4ef74",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_render.c",
+    "source": "\"on\"",
+    "translation": "\"zapnuto\"",
+    "context": ", random_id ? : ) ; furi_string_cat_printf ( str , , secure_msg ? <TEXT> : ) ; furi_string_cat_printf ( str ,",
+    "origin": "existing"
+  },
+  {
+    "id": "8d49a9ec8c911e3d123926b7ed9388439fd8635c8311114e4f3f491fb7ac0a0e",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_render.c",
+    "source": "\"off\"",
+    "translation": "\"vypnuto\"",
+    "context": "? : ) ; furi_string_cat_printf ( str , , secure_msg ? : <TEXT> ) ; furi_string_cat_printf ( str , ,",
+    "origin": "existing"
+  },
+  {
+    "id": "2ab5d71d1ab2feb3c542e7176cb96c3cda70a62e00eeeddd25658ece05529173",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_render.c",
+    "source": "\"\\nKey lock: DP %s / UID %s\"",
+    "translation": "\"\\nZamek klice: DP %s / UID %s\"",
+    "context": "( str , , secure_msg ? : ) ; furi_string_cat_printf ( str , <TEXT> , dp_key_locked ? : , uid_key_locked",
+    "origin": "existing"
+  },
+  {
+    "id": "1b57d66a749a3992da1ca5be9cb8c3322d73382316ae597c9e331c6b30041be8",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_render.c",
+    "source": "\"Y\"",
+    "translation": "\"A\"",
+    "context": ", secure_msg ? : ) ; furi_string_cat_printf ( str , , dp_key_locked ? <TEXT> : , uid_key_locked ? :",
+    "origin": "existing"
+  },
+  {
+    "id": "7a9355903064927bcc5d05d6b89cb5cd67c7de17427700393f081455fd7fafcd",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_render.c",
+    "source": "\"Y\"",
+    "translation": "\"A\"",
+    "context": ") ; furi_string_cat_printf ( str , , dp_key_locked ? : , uid_key_locked ? <TEXT> : ) ; } void nfc_render_mf_ultralight_info (",
+    "origin": "existing"
+  },
+  {
+    "id": "140f798af5000c2d1889c38e580c618ef720f02b62a2ffa0430c6b96d79d539c",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_render.c",
+    "source": "\"\\nPages Read: %u/%u\"",
+    "translation": "\"\\nPrectene stranky: %u/%u\"",
+    "context": "nfc_render_iso14443_3a_info ( data - > iso14443_3a_data , format_type , str ) ; furi_string_cat_printf ( str , <TEXT> , data - > pages_read , data -",
+    "origin": "existing"
+  },
+  {
+    "id": "5be50fadf0559bcf65dddf53d4f23ba8560f5991e9223328e919e1fc417c98c4",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_render.c",
+    "source": "\"\\nAES-protected pages!\"",
+    "translation": "\"\\nStranky chranene AES!\"",
+    "context": "data - > pages_read ! = data - > pages_total ) { furi_string_cat_printf ( str , <TEXT> ) ; } nfc_render_mf_ultralight_counters ( data , str",
+    "origin": "existing"
+  },
+  {
+    "id": "e03a15332ace3d2cdaaa14e9412fe0f718701f22343fee9b2c90426a3493679d",
+    "path": "applications/main/nfc/helpers/protocol_support/nfc_protocol_support.c",
+    "source": "\"Plugin Not Loaded\"",
+    "translation": "\"Plugin neni nacten\"",
+    "context": "( instance - > widget , 3 , 4 , AlignLeft , AlignTop , FontPrimary , <TEXT> ) ; widget_add_string_multiline_element ( instance - > widget",
+    "origin": "existing"
+  },
+  {
+    "id": "92308cb3656b0090c00328a02193638e9f1a776b50445392572e670e614a0f38",
+    "path": "applications/main/nfc/helpers/protocol_support/nfc_protocol_support.c",
+    "source": "\"Plugin file missing\\nor outdated. Update\\nthe firmware\\nresources.\"",
+    "translation": "\"Soubor pluginu chybi\\nnebo je zastaraly.\\nAktualizujte zdroje\\nfirmwaru.\"",
+    "context": "( instance - > widget , 4 , 17 , AlignLeft , AlignTop , FontSecondary , <TEXT> ) ; notification_message ( instance - > notifications",
+    "origin": "existing"
+  },
+  {
+    "id": "33fc6545ef8106172fa87d3fbc32cbace1e1d119b3134219ef7ecb31553ccd85",
+    "path": "applications/main/nfc/helpers/protocol_support/nfc_protocol_support.c",
+    "source": "\"More\"",
+    "translation": "\"Vice\"",
+    "context": ", instance , NfcProtocolFeatureMoreInfo ) ) { widget_add_button_element ( instance - > widget , GuiButtonTypeRight , <TEXT> , nfc_protocol_support_common_widget_callback , instance ) ; } view_dispatcher_switch_to_view",
+    "origin": "existing"
+  },
+  {
+    "id": "2360ac5f27cee897a17797830b7f84e28abd66e42f51d179cb1a345836655d1a",
+    "path": "applications/main/nfc/helpers/protocol_support/nfc_protocol_support.c",
+    "source": "\"Don't move\"",
+    "translation": "\"Nehybejte kartou\"",
+    "context": ". on_enter ( instance ) ; return ; } popup_set_header ( instance - > popup , <TEXT> , 85 , 27 , AlignCenter , AlignTop",
+    "origin": "existing"
+  },
+  {
+    "id": "d7bfaec08ef6803efa4bd28edafb9613fdfcc4adb49231f7e1847a8ec0fa373e",
+    "path": "applications/main/nfc/helpers/protocol_support/nfc_protocol_support.c",
+    "source": "\"Save\"",
+    "translation": "\"Ulozit\"",
+    "context": "return ; } Submenu * submenu = instance - > submenu ; submenu_add_item ( submenu , <TEXT> , SubmenuIndexCommonSave , nfc_protocol_support_common_submenu_callback , instance ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "42556eaad935b5a3240a1e9ea8f2bf6c5159dfd7bafbe759d08dd2cd8dd8b09c",
+    "path": "applications/main/nfc/helpers/protocol_support/nfc_protocol_support.c",
+    "source": "\"Change UID\"",
+    "translation": "\"Zmenit UID\"",
+    "context": "( scene_manager_has_previous_scene ( instance - > scene_manager , NfcSceneGenerateInfo ) ) { submenu_add_item ( submenu , <TEXT> , SubmenuIndexCommonEdit , nfc_protocol_support_common_submenu_callback , instance ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "5f82f53aabe704b8dd47aa8b0d13337ae8c43b1165743fdac51ff07779b397a5",
+    "path": "applications/main/nfc/helpers/protocol_support/nfc_protocol_support.c",
+    "source": "\"Emulate UID\"",
+    "translation": "\"Emulovat UID\"",
+    "context": "if ( nfc_protocol_support_has_feature ( protocol , instance , NfcProtocolFeatureEmulateUid ) ) { submenu_add_item ( submenu , <TEXT> , SubmenuIndexCommonEmulate , nfc_protocol_support_common_submenu_callback , instance ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "25ef65540b30fb26e82156374657a4037b6b93fc034ffac0a57325713bc69aa6",
+    "path": "applications/main/nfc/helpers/protocol_support/nfc_protocol_support.c",
+    "source": "\"Emulate\"",
+    "translation": "\"Emulovat\"",
+    "context": "if ( nfc_protocol_support_has_feature ( protocol , instance , NfcProtocolFeatureEmulateFull ) ) { submenu_add_item ( submenu , <TEXT> , SubmenuIndexCommonEmulate , nfc_protocol_support_common_submenu_callback , instance ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "d1c3132e508ce7304a73ee7db318e422a665b64032969949492f76a6c7dbdc15",
+    "path": "applications/main/nfc/helpers/protocol_support/nfc_protocol_support.c",
+    "source": "\"Write\"",
+    "translation": "\"Zapsat\"",
+    "context": "if ( nfc_protocol_support_has_feature ( protocol , instance , NfcProtocolFeatureWrite ) ) { submenu_add_item ( submenu , <TEXT> , SubmenuIndexCommonWrite , nfc_protocol_support_common_submenu_callback , instance ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "5350b459b0862c4ac499403a33869f9812d5f4fee3cccf7939b97d215e8e8858",
+    "path": "applications/main/nfc/helpers/protocol_support/nfc_protocol_support.c",
+    "source": "\"Info\"",
+    "translation": "\"Informace\"",
+    "context": "; } base - > scene_read_menu . on_enter ( instance ) ; submenu_add_item ( submenu , <TEXT> , SubmenuIndexCommonInfo , nfc_protocol_support_common_submenu_callback , instance ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "ab28a821fef9f4503db6f0d11c1d997abe67580f34f6b37626784ea7d815facc",
+    "path": "applications/main/nfc/helpers/protocol_support/nfc_protocol_support.c",
+    "source": "\"Parsing\"",
+    "translation": "\"Analyzuji\"",
+    "context": "Widget * widget = instance - > widget ; popup_set_header ( instance - > popup , <TEXT> , 85 , 27 , AlignCenter , AlignTop",
+    "origin": "existing"
+  },
+  {
+    "id": "e80191892072d6d63cc16031f66cbd130f724804e3c748389cbf017ef08b4d52",
+    "path": "applications/main/nfc/helpers/protocol_support/nfc_protocol_support.c",
+    "source": "\"Retry\"",
+    "translation": "\"Znovu\"",
+    "context": "( instance ) ; } furi_string_free ( temp_str ) ; widget_add_button_element ( widget , GuiButtonTypeLeft , <TEXT> , nfc_protocol_support_common_widget_callback , instance ) ; widget_add_button_element (",
+    "origin": "existing"
+  },
+  {
+    "id": "aec63136652ad58eac3b0af32b3b47635afcfa8f23760526a7a57660a091b8a7",
+    "path": "applications/main/nfc/helpers/protocol_support/nfc_protocol_support.c",
+    "source": "\"More\"",
+    "translation": "\"Vice\"",
+    "context": ", GuiButtonTypeLeft , , nfc_protocol_support_common_widget_callback , instance ) ; widget_add_button_element ( widget , GuiButtonTypeRight , <TEXT> , nfc_protocol_support_common_widget_callback , instance ) ; notification_message_block (",
+    "origin": "existing"
+  },
+  {
+    "id": "ccad125e93b16645457c3ab557c0240388d7e1d6d3d96472a0366a59a46231b9",
+    "path": "applications/main/nfc/helpers/protocol_support/nfc_protocol_support.c",
+    "source": "\"Edit UID\"",
+    "translation": "\"Upravit UID\"",
+    "context": "if ( nfc_protocol_support_has_feature ( protocol , instance , NfcProtocolFeatureEditUid ) ) { submenu_add_item ( submenu , <TEXT> , SubmenuIndexCommonEdit , nfc_protocol_support_common_submenu_callback , instance ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "1ccf7143c42d03b2efbddf01b16105cf06afff791ed236feb78ac13ce62a2f76",
+    "path": "applications/main/nfc/helpers/protocol_support/nfc_protocol_support.c",
+    "source": "\"Restore to Original State\"",
+    "translation": "\"Obnovit puvodni stav\"",
+    "context": "( instance ) ; if ( nfc_has_shadow_file ( instance ) ) { submenu_add_item ( submenu , <TEXT> , SubmenuIndexCommonRestore , nfc_protocol_support_common_submenu_callback , instance ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "5b376bbc455470a713d7b3970e75704ff0eb77d5ff44e0d3aa46cd555c93a0f2",
+    "path": "applications/main/nfc/helpers/protocol_support/nfc_protocol_support.c",
+    "source": "\"Rename\"",
+    "translation": "\"Prejmenovat\"",
+    "context": "submenu , , SubmenuIndexCommonRestore , nfc_protocol_support_common_submenu_callback , instance ) ; } submenu_add_item ( submenu , <TEXT> , SubmenuIndexCommonRename , nfc_protocol_support_common_submenu_callback , instance ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "51b0490675ff014ecf73c237e81330377d5e61355dc6938d3b51c92525f939d4",
+    "path": "applications/main/nfc/helpers/protocol_support/nfc_protocol_support.c",
+    "source": "\"Delete\"",
+    "translation": "\"Smazat\"",
+    "context": "( submenu , , SubmenuIndexCommonRename , nfc_protocol_support_common_submenu_callback , instance ) ; submenu_add_item ( submenu , <TEXT> , SubmenuIndexCommonDelete , nfc_protocol_support_common_submenu_callback , instance ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "39877c5cdeb5dc91e797df4539ed83fd837c7218228cc80fdd89faed921dee91",
+    "path": "applications/main/nfc/helpers/protocol_support/nfc_protocol_support.c",
+    "source": "\"Info\"",
+    "translation": "\"Informace\"",
+    "context": "( submenu , , SubmenuIndexCommonDelete , nfc_protocol_support_common_submenu_callback , instance ) ; submenu_add_item ( submenu , <TEXT> , SubmenuIndexCommonInfo , nfc_protocol_support_common_submenu_callback , instance ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "44f212351238cac4721979d80ced1023fe921b5f6a1d10710068cbda3f7f49ad",
+    "path": "applications/main/nfc/helpers/protocol_support/nfc_protocol_support.c",
+    "source": "\"Name the card\"",
+    "translation": "\"Zadej nazev karty\"",
+    "context": "furi_string_get_cstr ( instance - > file_path ) , folder_path ) ; } text_input_set_header_text ( text_input , <TEXT> ) ; text_input_set_result_callback ( text_input , nfc_protocol_support_common_text_input_done_callback ,",
+    "origin": "existing"
+  },
+  {
+    "id": "6e04726d4ad4ff2fdf80df11e745ce64a62e441bf6187e4637873163e1067d73",
+    "path": "applications/main/nfc/helpers/protocol_support/nfc_protocol_support.c",
+    "source": "\"Emulating UID\"",
+    "translation": "\"Emuluji UID\"",
+    "context": ") { widget_add_string_element ( widget , 90 , 26 , AlignCenter , AlignCenter , FontPrimary , <TEXT> ) ; size_t uid_len ; const uint8_t *",
+    "origin": "existing"
+  },
+  {
+    "id": "a6c638d7bc307b009bbd5e0ccbbce22115dfdd25224d5f972cd884530d681d9a",
+    "path": "applications/main/nfc/helpers/protocol_support/nfc_protocol_support.c",
+    "source": "\"Emulating\"",
+    "translation": "\"Emuluji\"",
+    "context": "else { widget_add_string_element ( widget , 90 , 26 , AlignCenter , AlignCenter , FontPrimary , <TEXT> ) ; if ( ! furi_string_empty ( instance",
+    "origin": "existing"
+  },
+  {
+    "id": "c1281513c26fbfd0fa600e19a6385bced7e1564ffa64d0dffcf469055ca31237",
+    "path": "applications/main/nfc/helpers/protocol_support/nfc_protocol_support.c",
+    "source": "\"Unsaved\\n%s\"",
+    "translation": "\"Neulozeno\\n%s\"",
+    "context": "furi_string_get_cstr ( instance - > file_name ) ) ; } else { furi_string_printf ( temp_str , <TEXT> , nfc_device_get_name ( instance - > nfc_device ,",
+    "origin": "existing"
+  },
+  {
+    "id": "8cb128ddfedc4c807f58b81471304460f84ec7f9d3a83fae8084ed9f9c017b49",
+    "path": "applications/main/nfc/helpers/protocol_support/nfc_protocol_support.c",
+    "source": "\"Log\"",
+    "translation": "\"Zaznam\"",
+    "context": "instance - > text_box_store ) ) { widget_add_button_element ( instance - > widget , GuiButtonTypeCenter , <TEXT> , nfc_protocol_support_common_widget_callback , instance ) ; scene_manager_set_scene_state (",
+    "origin": "existing"
+  },
+  {
+    "id": "97b0b67cc9ffa7aa0e6e5e278476eb18f3aee3bfb07c2508792708257275e3ab",
+    "path": "applications/main/nfc/helpers/protocol_support/nfc_protocol_support.c",
+    "source": "\"Writing\"",
+    "translation": "\"Zapisuji\"",
+    "context": "view = NfcViewPopup ; if ( state = = NfcSceneWriteStateSearching ) { popup_set_header ( popup , <TEXT> , 95 , 20 , AlignCenter , AlignCenter",
+    "origin": "existing"
+  },
+  {
+    "id": "bf64cff79566f36c305953889bad4b7492f5832a58abd4e965c4b34912f3a40d",
+    "path": "applications/main/nfc/helpers/protocol_support/nfc_protocol_support.c",
+    "source": "\"Writing\\nDon't move...\"",
+    "translation": "\"Zapisuji\\nNehybejte kartou...\"",
+    "context": ") ; } else if ( state = = NfcSceneWriteStateWriting ) { popup_set_header ( popup , <TEXT> , 52 , 32 , AlignLeft , AlignCenter",
+    "origin": "existing"
+  },
+  {
+    "id": "4667c39a5b4c59e1958b12d4f9de54f244faf540ef08932341fa5dbee667b312",
+    "path": "applications/main/nfc/helpers/protocol_support/nfc_protocol_support.c",
+    "source": "\"Successfully\\nwritten!\"",
+    "translation": "\"Zapsano\\nuspesne!\"",
+    "context": ") ; } else if ( state = = NfcSceneWriteStateSuccess ) { popup_set_header ( popup , <TEXT> , 126 , 2 , AlignRight , AlignTop",
+    "origin": "existing"
+  },
+  {
+    "id": "cefb63cf06ef3a237d949b2ad8d7ffab5a045e54ecc58ceb7fbd27a76269168e",
+    "path": "applications/main/nfc/helpers/protocol_support/nfc_protocol_support.c",
+    "source": "\"Writing gone wrong!\"",
+    "translation": "\"Chyba pri zapisu!\"",
+    "context": "NfcViewWidget ; widget_add_string_element ( widget , 7 , 4 , AlignLeft , AlignTop , FontPrimary , <TEXT> ) ; widget_add_string_multiline_element ( widget , 7 ,",
+    "origin": "existing"
+  },
+  {
+    "id": "39bb327e731949d5ea5b5a47b70f04cdcb80bf89806c8852ff98951b7c39318f",
+    "path": "applications/main/nfc/helpers/protocol_support/nfc_protocol_support.c",
+    "source": "\"Retry\"",
+    "translation": "\"Znovu\"",
+    "context": "widget , 83 , 22 , & I_WarningDolphinFlip_45x42 ) ; widget_add_button_element ( widget , GuiButtonTypeLeft , <TEXT> , nfc_protocol_support_scene_write_widget_callback , instance ) ; } else",
+    "origin": "existing"
+  },
+  {
+    "id": "7e50f80cac04728149fff68699e4f6d72266a0fe5834567b0fb14e5f09050f64",
+    "path": "applications/main/nfc/helpers/protocol_support/nfc_protocol_support.c",
+    "source": "\"Wrong card!\"",
+    "translation": "\"Spatna karta!\"",
+    "context": "NfcViewWidget ; widget_add_string_element ( widget , 3 , 4 , AlignLeft , AlignTop , FontPrimary , <TEXT> ) ; widget_add_string_multiline_element ( widget , 4 ,",
+    "origin": "existing"
+  },
+  {
+    "id": "c58f6cb22d67ceb5ca98c7035d256659d6fbb26bec3350d66ef0dd285b2f5473",
+    "path": "applications/main/nfc/helpers/protocol_support/nfc_protocol_support.c",
+    "source": "\"Retry\"",
+    "translation": "\"Znovu\"",
+    "context": "widget , 83 , 22 , & I_WarningDolphinFlip_45x42 ) ; widget_add_button_element ( widget , GuiButtonTypeLeft , <TEXT> , nfc_protocol_support_scene_write_widget_callback , instance ) ; } view_dispatcher_switch_to_view",
+    "origin": "existing"
+  },
+  {
+    "id": "5ec417961053353bfba50ed038ea5e8f7e676a629f00c1af1f955151cd815e33",
+    "path": "applications/main/nfc/helpers/protocol_support/nfc_protocol_support.c",
+    "source": "\"Cannot load protocol plugin\"",
+    "translation": "\"Nelze nacist plugin protokolu\"",
+    "context": "( instance - > rpc_ctx , RpcAppSystemErrorCodeInternalParse ) ; rpc_system_app_set_error_text ( instance - > rpc_ctx , <TEXT> ) ; } } else { rpc_system_app_set_error_code (",
+    "origin": "existing"
+  },
+  {
+    "id": "4aa22432b498ea572dec5b8f6665d914a382233c75ff1985f74dabd0431f6cfd",
+    "path": "applications/main/nfc/helpers/protocol_support/nfc_protocol_support.c",
+    "source": "\"Cannot load key file\"",
+    "translation": "\"Nelze nacist soubor s klicem\"",
+    "context": "( instance - > rpc_ctx , RpcAppSystemErrorCodeParseFile ) ; rpc_system_app_set_error_text ( instance - > rpc_ctx , <TEXT> ) ; } } rpc_system_app_confirm ( instance -",
+    "origin": "existing"
+  },
+  {
+    "id": "1426cc25f1104f939190320c2f22e1ae569fe12fed4ef746af36b65f0cfb7971",
+    "path": "applications/main/nfc/helpers/protocol_support/nfc_protocol_support_unlock_helper.c",
+    "source": "\"Unlocking\"",
+    "translation": "\"Odemykani\"",
+    "context": ", 0 , 8 , & I_NFC_manual_60x50 ) ; popup_set_header ( instance - > popup , <TEXT> , 97 , 15 , AlignCenter , AlignTop",
+    "origin": "existing"
+  },
+  {
+    "id": "d60d177caf7ef36ababbea7b81081f419a30eb2c894fc968069a9d704697aa87",
+    "path": "applications/main/nfc/helpers/protocol_support/nfc_protocol_support_unlock_helper.c",
+    "source": "\"Hold card next\\nto Flipper's back\"",
+    "translation": "\"Prilozte kartu\\nk zadni strane Flipperu\"",
+    "context": "97 , 15 , AlignCenter , AlignTop ) ; popup_set_text ( instance - > popup , <TEXT> , 94 , 27 , AlignCenter , AlignTop",
+    "origin": "existing"
+  },
+  {
+    "id": "b669ceadcb17e53e1ed042bbb9d4051ed05a4bb1608e091c60f0d1e7527f0a6c",
+    "path": "applications/main/nfc/helpers/protocol_support/nfc_protocol_support_unlock_helper.c",
+    "source": "\"Don't move\"",
+    "translation": "\"Nehybejte kartou\"",
+    "context": ", AlignCenter , AlignTop ) ; } else { popup_set_header ( instance - > popup , <TEXT> , 85 , 27 , AlignCenter , AlignTop",
+    "origin": "existing"
+  },
+  {
+    "id": "a009cec25f2a36764606cb6c5f3a2b3bc33ef35bee17c9c418688f38c9c50998",
+    "path": "applications/main/nfc/helpers/protocol_support/ntag4xx/ntag4xx_render.c",
+    "source": "\"Memory Size: unknown\"",
+    "translation": "\"Velikost pameti: nezname\"",
+    "context": "> version ) ; if ( type > = Ntag4xxTypeUnknown ) { furi_string_cat ( str , <TEXT> ) ; } else { size_t size_cc =",
+    "origin": "existing"
+  },
+  {
+    "id": "f8f5b80c3b3c349232d640fbd5e17d243398df48373cc49705b3d1b6685d96ed",
+    "path": "applications/main/nfc/helpers/protocol_support/ntag4xx/ntag4xx_render.c",
+    "source": "\"\\nMemory Size: %zu bytes\\n\"",
+    "translation": "\"\\nVelikost pameti: %zu bajtu\\n\"",
+    "context": "; size_proprietary = 128 ; break ; default : break ; } furi_string_cat_printf ( str , <TEXT> , size_cc + size_ndef + size_proprietary ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "8c7450030e35f38cc2017f9a5dc927c5919f2aff40709eb763c2fa97de088c3d",
+    "path": "applications/main/nfc/helpers/protocol_support/ntag4xx/ntag4xx_render.c",
+    "source": "\"Usable NDEF Size: %zu bytes\\n\"",
+    "translation": "\"Pouzitelna velikost NDEF: %zu bajtu\\n\"",
+    "context": "( str , , size_cc + size_ndef + size_proprietary ) ; furi_string_cat_printf ( str , <TEXT> , size_ndef - sizeof ( uint16_t ) )",
+    "origin": "existing"
+  },
+  {
+    "id": "26740adeefce710aa51675b4d2d5f51319ffc28ffbf8423ef72ec16d4fc58602",
+    "path": "applications/main/nfc/helpers/protocol_support/ntag4xx/ntag4xx_render.c",
+    "source": "\"Capability Cont.: %zu bytes\\n\"",
+    "translation": "\"Kontejner schopnosti: %zu bajtu\\n\"",
+    "context": "str , , size_ndef - sizeof ( uint16_t ) ) ; furi_string_cat_printf ( str , <TEXT> , size_cc ) ; if ( size_proprietary )",
+    "origin": "existing"
+  },
+  {
+    "id": "7caa240b140974f5eedd7baae36844eefc14dfe6c7602f2fe2380ba4b90d008e",
+    "path": "applications/main/nfc/helpers/protocol_support/ntag4xx/ntag4xx_render.c",
+    "source": "\"Proprietary File: %zu bytes\\n\"",
+    "translation": "\"Privatni soubor: %zu bajtu\\n\"",
+    "context": "str , , size_cc ) ; if ( size_proprietary ) { furi_string_cat_printf ( str , <TEXT> , size_proprietary ) ; } furi_string_cat_printf ( str",
+    "origin": "existing"
+  },
+  {
+    "id": "65876f5aad7a4feb14d3add3aed8db2df1986d617c7a2718dd1d4629c659e9ce",
+    "path": "applications/main/nfc/helpers/protocol_support/ntag4xx/ntag4xx_render.c",
+    "source": "\"TagTamper: %ssupported\"",
+    "translation": "\"TagTamper: %spodporovano\"",
+    "context": ") { furi_string_cat_printf ( str , , size_proprietary ) ; } furi_string_cat_printf ( str , <TEXT> , has_tagtamper ? : ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "7cd2e168a3b8282e633752a18def2375e98bebd7806c182ebd316390ddbef02e",
+    "path": "applications/main/nfc/helpers/protocol_support/ntag4xx/ntag4xx_render.c",
+    "source": "\"not \"",
+    "translation": "\"ne\"",
+    "context": ", size_proprietary ) ; } furi_string_cat_printf ( str , , has_tagtamper ? : <TEXT> ) ; } if ( format_type ! =",
+    "origin": "existing"
+  },
+  {
+    "id": "24e1d7f99d0dd21ec1567b8a835d7c2b99198c706f1af3d2daf8a8dbf8f20c26",
+    "path": "applications/main/nfc/helpers/protocol_support/ntag4xx/ntag4xx_render.c",
+    "source": "\"batch %02x:%02x:%02x:%02x:%01x\\n\"",
+    "translation": "\"sada %02x:%02x:%02x:%02x:%01x\\n\"",
+    "context": ", data - > sw_storage , data - > sw_proto ) ; furi_string_cat_printf ( str , <TEXT> , data - > batch [",
+    "origin": "existing"
+  },
+  {
+    "id": "422f1af88cc3b9f697656ed384129c9163ddcf4b7b890ac64d671190a69fa4c1",
+    "path": "applications/main/nfc/helpers/protocol_support/ntag4xx/ntag4xx_render.c",
+    "source": "\"week %d year %d\\n\"",
+    "translation": "\"tyden %d, rok %d\\n\"",
+    "context": "data - > sw_storage , data - > sw_proto ) ; furi_string_cat_printf ( str , <TEXT> , data - > batch [ 0",
+    "origin": "existing"
+  },
+  {
+    "id": "554ed95253d3449cff5f40c731fcf843386e71ab6814c3565a4775cbb46b2004",
+    "path": "applications/main/nfc/helpers/protocol_support/ntag4xx/ntag4xx_render.c",
+    "source": "\"fab key %02x id %02x\\n\"",
+    "translation": "\"vyrobni klic %02x, id %02x\\n\"",
+    "context": "- > sw_storage , data - > sw_proto ) ; furi_string_cat_printf ( str , <TEXT> , data - > batch [ 0 ]",
+    "origin": "existing"
+  },
+  {
+    "id": "7d65b2484630fa7d3bfa990edb4e981ab7e89fdb3655ab929edc08367204e2f3",
+    "path": "applications/main/nfc/helpers/protocol_support/slix/slix.c",
+    "source": "\"Timeout\"",
+    "translation": "\"Casovy limit\"",
+    "context": "{ const char * err_name ; switch ( error ) { case SlixErrorTimeout : err_name = <TEXT> ; break ; case SlixErrorFormat : err_name =",
+    "origin": "existing"
+  },
+  {
+    "id": "4cdf25b1849d6e028f0adaa3866d1324e6cd28217bba3fbcce8038b3b6f8b067",
+    "path": "applications/main/nfc/helpers/protocol_support/slix/slix.c",
+    "source": "\"Unknown\"",
+    "translation": "\"Nezname\"",
+    "context": "; break ; case SlixErrorWrongPassword : err_name = ; break ; default : err_name = <TEXT> ; break ; } furi_string_printf ( instance -",
+    "origin": "existing"
+  },
+  {
+    "id": "7b4da4b6789ee4a11c337040a400b2b00313b367cff4b18c09fe21af25cb809f",
+    "path": "applications/main/nfc/helpers/protocol_support/slix/slix.c",
+    "source": "\"Apply the\\ntarget card now\"",
+    "translation": "\"Prilozte\\ncilovou kartu\"",
+    "context": "static void nfc_scene_write_on_enter_slix ( NfcApp * instance ) { furi_string_set ( instance - > text_box_store , <TEXT> ) ; instance - > poller = nfc_poller_alloc",
+    "origin": "existing"
+  },
+  {
+    "id": "60631de57e979ec69667c4e3017708d4d68f86aaf069e8311d4af03b633895d2",
+    "path": "applications/main/nfc/helpers/protocol_support/slix/slix_extra_scenes.c",
+    "source": "\"Enter Password Manually\"",
+    "translation": "\"Zadat heslo rucne\"",
+    "context": "state = scene_manager_get_scene_state ( instance - > scene_manager , NfcSceneSlixUnlockMenu ) ; submenu_add_item ( submenu , <TEXT> , SubmenuIndexSlixUnlockMenuManual , slix_scene_unlock_menu_submenu_callback , instance ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "310d45027def54ec62a594435e8b744c4a946b7adc32b9ab75260b001871b1ec",
+    "path": "applications/main/nfc/helpers/protocol_support/slix/slix_extra_scenes.c",
+    "source": "\"Auth As TommyBox\"",
+    "translation": "\"Autentizovat jako TommyBox\"",
+    "context": "( submenu , , SubmenuIndexSlixUnlockMenuManual , slix_scene_unlock_menu_submenu_callback , instance ) ; submenu_add_item ( submenu , <TEXT> , SubmenuIndexSlixUnlockMenuTonieBox , slix_scene_unlock_menu_submenu_callback , instance ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "80d5d3b7d02663b0b3b07c0543c72c99f0f1ceb7768e1461ed2fce4b3d6a960d",
+    "path": "applications/main/nfc/helpers/protocol_support/slix/slix_extra_scenes.c",
+    "source": "\"Enter the password in hex\"",
+    "translation": "\"Zadejte heslo v hexu\"",
+    "context": "instance ) { ByteInput * byte_input = instance - > byte_input ; byte_input_set_header_text ( byte_input , <TEXT> ) ; byte_input_set_result_callback ( byte_input , slix_scene_key_input_byte_input_callback ,",
+    "origin": "existing"
+  },
+  {
+    "id": "aef2d52033a2492a84db2fbcaad813e454476a311d8eea78e00066b7464b9595",
+    "path": "applications/main/nfc/helpers/protocol_support/slix/slix_extra_scenes.c",
+    "source": "\"Unlocking\"",
+    "translation": "\"Odemykani\"",
+    "context": ", 0 , 8 , & I_NFC_manual_60x50 ) ; popup_set_header ( instance - > popup , <TEXT> , 97 , 15 , AlignCenter , AlignTop",
+    "origin": "existing"
+  },
+  {
+    "id": "6e6de5b8bdfd99c4e92b241d6d4df5aa7757b9c0e7dc30a210b15d838de2b6c2",
+    "path": "applications/main/nfc/helpers/protocol_support/slix/slix_extra_scenes.c",
+    "source": "\"Hold card next\\nto Flipper's back\"",
+    "translation": "\"Prilozte kartu\\nk zadni strane Flipperu\"",
+    "context": "97 , 15 , AlignCenter , AlignTop ) ; popup_set_text ( instance - > popup , <TEXT> , 94 , 27 , AlignCenter , AlignTop",
+    "origin": "existing"
+  },
+  {
+    "id": "3e3b6e7f2eb8d857c5df7a6769bef218b9cb0779077ba75a2787b0a1fb61fb43",
+    "path": "applications/main/nfc/helpers/protocol_support/slix/slix_extra_scenes.c",
+    "source": "\"SLIX Unlocked!\"",
+    "translation": "\"SLIX odemceno!\"",
+    "context": "widget ; widget_add_string_element ( widget , 0 , 0 , AlignLeft , AlignTop , FontPrimary , <TEXT> ) ; FuriString * temp_str = furi_string_alloc_set_str (",
+    "origin": "existing"
+  },
+  {
+    "id": "b360f38aedfcb4ce86dd37fd08345b276cc03e678ffbfe94e98245bf0fcc011e",
+    "path": "applications/main/nfc/helpers/protocol_support/slix/slix_extra_scenes.c",
+    "source": "\"\\nPrivacy Mode: Disabled\"",
+    "translation": "\"\\nRezim soukromi: vypnut\"",
+    "context": "( temp_str , , uid [ i ] ) ; } furi_string_cat_printf ( temp_str , <TEXT> ) ; widget_add_string_multiline_element ( widget , 0 ,",
+    "origin": "existing"
+  },
+  {
+    "id": "2817a27e120560f0115afe44469142424da53db7cec558b124e8762fbc9e2d83",
+    "path": "applications/main/nfc/helpers/protocol_support/slix/slix_extra_scenes.c",
+    "source": "\"Retry\"",
+    "translation": "\"Znovu\"",
+    "context": "( temp_str ) ) ; furi_string_free ( temp_str ) ; widget_add_button_element ( widget , GuiButtonTypeLeft , <TEXT> , slix_scene_unlock_success_widget_callback , instance ) ; widget_add_button_element (",
+    "origin": "existing"
+  },
+  {
+    "id": "e4bddbe64e4cf058968c7c41679d583fb071ce006673a33536ebca747366aa3c",
+    "path": "applications/main/nfc/helpers/protocol_support/slix/slix_extra_scenes.c",
+    "source": "\"More\"",
+    "translation": "\"Dalsi\"",
+    "context": ", GuiButtonTypeLeft , , slix_scene_unlock_success_widget_callback , instance ) ; widget_add_button_element ( widget , GuiButtonTypeRight , <TEXT> , slix_scene_unlock_success_widget_callback , instance ) ; view_dispatcher_switch_to_view (",
+    "origin": "existing"
+  },
+  {
+    "id": "5a5ddbe376ebaff0e703a17de1ee9d790e24331a272032a3a52b7214bff1751d",
+    "path": "applications/main/nfc/helpers/protocol_support/slix/slix_render.c",
+    "source": "\"\\n::::::::::::::::::[Passwords]:::::::::::::::::\\n\"",
+    "translation": "\"\\n::::::::::::::::::[Hesla]:::::::::::::::::\\n\"",
+    "context": ") return ; const SlixType slix_type = slix_get_type ( data ) ; furi_string_cat ( str , <TEXT> ) ; static const char * slix_password_names [",
+    "origin": "existing"
+  },
+  {
+    "id": "26bf5072b0fc5efb1494eaebc8b921d03522fa2bd5a3a4ad1e9513ef49071ae8",
+    "path": "applications/main/nfc/helpers/protocol_support/slix/slix_render.c",
+    "source": "\"Read\"",
+    "translation": "\"Cteni\"",
+    "context": "furi_string_cat ( str , ) ; static const char * slix_password_names [ ] = { <TEXT> , , , ,",
+    "origin": "existing"
+  },
+  {
+    "id": "6ad7d4c0099cc4e9c5403a92c420aba4bab629e70f0ef156eb24ef9208d8684f",
+    "path": "applications/main/nfc/helpers/protocol_support/slix/slix_render.c",
+    "source": "\"Write\"",
+    "translation": "\"Zapis\"",
+    "context": "str , ) ; static const char * slix_password_names [ ] = { , <TEXT> , , , , }",
+    "origin": "existing"
+  },
+  {
+    "id": "0c4775763d593713b6c1bb1a0e797fa3577480c6f544cc1fe5cdf50df4fef242",
+    "path": "applications/main/nfc/helpers/protocol_support/slix/slix_render.c",
+    "source": "\"Privacy\"",
+    "translation": "\"Soukromi\"",
+    "context": ") ; static const char * slix_password_names [ ] = { , , <TEXT> , , , } ; for",
+    "origin": "existing"
+  },
+  {
+    "id": "2435176edd26ad7aef04e6f1f25b6117ae782dd54289d80d0f5f82a7e61fcece",
+    "path": "applications/main/nfc/helpers/protocol_support/slix/slix_render.c",
+    "source": "\"Destroy\"",
+    "translation": "\"Znicit\"",
+    "context": "; static const char * slix_password_names [ ] = { , , , <TEXT> , , } ; for ( uint32_t",
+    "origin": "existing"
+  },
+  {
+    "id": "2166a56b58f77af21b8b2d08efd9f687c1b49f24c1b8c4c1c451b9f524522bf0",
+    "path": "applications/main/nfc/helpers/protocol_support/slix/slix_render.c",
+    "source": "\":::::::::::::::::::[Lock bits]::::::::::::::::::::\\n\"",
+    "translation": "\":::::::::::::::::::[Bity zamceni]::::::::::::::::::::\\n\"",
+    "context": ", data - > passwords [ i ] ) ; } } furi_string_cat ( str , <TEXT> ) ; if ( slix_type_has_features ( slix_type ,",
+    "origin": "existing"
+  },
+  {
+    "id": "36214ae1a44fb9b35e1cddec7fefd3f33122efb3fe98a9c22bdcef62f597799a",
+    "path": "applications/main/nfc/helpers/protocol_support/slix/slix_render.c",
+    "source": "\"EAS: %s locked\\n\"",
+    "translation": "\"EAS: %s zamceno\\n\"",
+    "context": ") ; if ( slix_type_has_features ( slix_type , SLIX_TYPE_FEATURE_EAS ) ) { furi_string_cat_printf ( str , <TEXT> , data - > system_info . lock_bits .",
+    "origin": "existing"
+  },
+  {
+    "id": "126979cec2a723add0e487971616e669130a1f6708915a18888aaaf5e3a858af",
+    "path": "applications/main/nfc/helpers/protocol_support/slix/slix_render.c",
+    "source": "\"not\"",
+    "translation": "\"neni\"",
+    "context": "( str , , data - > system_info . lock_bits . eas ? : <TEXT> ) ; } if ( slix_type_has_features ( slix_type",
+    "origin": "existing"
+  },
+  {
+    "id": "415dc2d8be9c00a09292fed9e2b4eb26ec32cb96f2c22a928d89510492c4e133",
+    "path": "applications/main/nfc/helpers/protocol_support/slix/slix_render.c",
+    "source": "\"PPL: %s locked\\n\"",
+    "translation": "\"PPL: %s zamceno\\n\"",
+    "context": "; } if ( slix_type_has_features ( slix_type , SLIX_TYPE_FEATURE_PROTECTION ) ) { furi_string_cat_printf ( str , <TEXT> , data - > system_info . lock_bits .",
+    "origin": "existing"
+  },
+  {
+    "id": "9c18fb7a061d3dbcead24a22ca5c41328eb9be4a62d67e4669d9dc5511686a0c",
+    "path": "applications/main/nfc/helpers/protocol_support/slix/slix_render.c",
+    "source": "\"not\"",
+    "translation": "\"neni\"",
+    "context": "( str , , data - > system_info . lock_bits . ppl ? : <TEXT> ) ; const SlixProtection protection = data -",
+    "origin": "existing"
+  },
+  {
+    "id": "9fc9feddfd50a90a83527356ed0eb1d3ccd6f1ecd90fb8026436a8c707eff87c",
+    "path": "applications/main/nfc/helpers/protocol_support/slix/slix_render.c",
+    "source": "\"::::::::::::[Page protection]::::::::::::\\n\"",
+    "translation": "\"::::::::::::[Ochrana stranek]::::::::::::\\n\"",
+    "context": "; const SlixProtection protection = data - > system_info . protection ; furi_string_cat ( str , <TEXT> ) ; furi_string_cat_printf ( str , ,",
+    "origin": "existing"
+  },
+  {
+    "id": "8387f401791fddfd9b65b50ad53f8871652cfa93770fdaa23dd8d41c8753425a",
+    "path": "applications/main/nfc/helpers/protocol_support/slix/slix_render.c",
+    "source": "\"Pointer: H >= %02X\\n\"",
+    "translation": "\"Ukazatel: H >= %02X\\n\"",
+    "context": "> system_info . protection ; furi_string_cat ( str , ) ; furi_string_cat_printf ( str , <TEXT> , protection . pointer ) ; const char",
+    "origin": "existing"
+  },
+  {
+    "id": "002e024ee4950cf5f37739db1b38a4ecd188f83b34acdfeece22ed84115f5663",
+    "path": "applications/main/nfc/helpers/protocol_support/slix/slix_render.c",
+    "source": "\"\"",
+    "translation": "\"chraneno\"",
+    "context": "pointer ) ; const char * rh = ( protection . condition & SLIX_PP_CONDITION_RH ) ? <TEXT> : ; const char * rl =",
+    "origin": "existing"
+  },
+  {
+    "id": "60bd99d96a5b53a6ec83b458ff96767f5555b0db50ee6263ff2defd17b7a2c24",
+    "path": "applications/main/nfc/helpers/protocol_support/slix/slix_render.c",
+    "source": "\"un\"",
+    "translation": "\"nechraneno\"",
+    "context": "; const char * rh = ( protection . condition & SLIX_PP_CONDITION_RH ) ? : <TEXT> ; const char * rl = ( protection",
+    "origin": "existing"
+  },
+  {
+    "id": "fe2d22ef17c3801e11713e74701693f176f26ddae065dad1959dde0724072708",
+    "path": "applications/main/nfc/helpers/protocol_support/slix/slix_render.c",
+    "source": "\"\"",
+    "translation": "\"chraneno\"",
+    "context": ": ; const char * rl = ( protection . condition & SLIX_PP_CONDITION_RL ) ? <TEXT> : ; const char * wh =",
+    "origin": "existing"
+  },
+  {
+    "id": "45654812ab5d1dc70cbd81b961eb00d7a54203d36b306aa5556d6c91ae1d139e",
+    "path": "applications/main/nfc/helpers/protocol_support/slix/slix_render.c",
+    "source": "\"un\"",
+    "translation": "\"nechraneno\"",
+    "context": "; const char * rl = ( protection . condition & SLIX_PP_CONDITION_RL ) ? : <TEXT> ; const char * wh = ( protection",
+    "origin": "existing"
+  },
+  {
+    "id": "51f1e9728dd37de09b8939f890207689e5f2a8ff9334cd3844ae0b7b2a81b467",
+    "path": "applications/main/nfc/helpers/protocol_support/slix/slix_render.c",
+    "source": "\"\"",
+    "translation": "\"chraneno\"",
+    "context": ": ; const char * wh = ( protection . condition & SLIX_PP_CONDITION_WH ) ? <TEXT> : ; const char * wl =",
+    "origin": "existing"
+  },
+  {
+    "id": "ddb538b453779f1070df8c18aec4682385976709e88093a61bb888855861b43b",
+    "path": "applications/main/nfc/helpers/protocol_support/slix/slix_render.c",
+    "source": "\"un\"",
+    "translation": "\"nechraneno\"",
+    "context": "; const char * wh = ( protection . condition & SLIX_PP_CONDITION_WH ) ? : <TEXT> ; const char * wl = ( protection",
+    "origin": "existing"
+  },
+  {
+    "id": "7fb2ec9332563f7370f0ec8db81d0c94ec6b1ec91fc705734f91546f242c947e",
+    "path": "applications/main/nfc/helpers/protocol_support/slix/slix_render.c",
+    "source": "\"\"",
+    "translation": "\"chraneno\"",
+    "context": ": ; const char * wl = ( protection . condition & SLIX_PP_CONDITION_WL ) ? <TEXT> : ; furi_string_cat_printf ( str ,",
+    "origin": "existing"
+  },
+  {
+    "id": "b41b4cc6402ecf730609b109535d6dd49bdf364365cdc8d5474e85626c56859d",
+    "path": "applications/main/nfc/helpers/protocol_support/slix/slix_render.c",
+    "source": "\"un\"",
+    "translation": "\"nechraneno\"",
+    "context": "; const char * wl = ( protection . condition & SLIX_PP_CONDITION_WL ) ? : <TEXT> ; furi_string_cat_printf ( str , , rh",
+    "origin": "existing"
+  },
+  {
+    "id": "b665dd9fbd78190bb37e02b4b31d93a7bc6205a9cc04b950d791e259da8fd255",
+    "path": "applications/main/nfc/helpers/protocol_support/slix/slix_render.c",
+    "source": "\"R:  H %sprotec. L %sprotec.\\n\"",
+    "translation": "\"C: H %s, L %s\\n\"",
+    "context": "( protection . condition & SLIX_PP_CONDITION_WL ) ? : ; furi_string_cat_printf ( str , <TEXT> , rh , rl ) ; furi_string_cat_printf (",
+    "origin": "existing"
+  },
+  {
+    "id": "2290a2b340f13c680ea79c367ead1f4ea97b4fd407768ef4e722e0c8ef4a1b08",
+    "path": "applications/main/nfc/helpers/protocol_support/slix/slix_render.c",
+    "source": "\"W: H %sprotec. L %sprotec.\\n\"",
+    "translation": "\"Z: H %s, L %s\\n\"",
+    "context": "; furi_string_cat_printf ( str , , rh , rl ) ; furi_string_cat_printf ( str , <TEXT> , wh , wl ) ; } if",
+    "origin": "existing"
+  },
+  {
+    "id": "3e625f9820520ba9b64147b6c8336283751365c535dfa0eb90827eca77997098",
+    "path": "applications/main/nfc/helpers/protocol_support/slix/slix_render.c",
+    "source": "\"::::::::::::::::::::[Privacy]::::::::::::::::::::::\\n\"",
+    "translation": "\"::::::::::::::::::::[Soukromi]::::::::::::::::::::::\\n\"",
+    "context": "; } if ( slix_type_has_features ( slix_type , SLIX_TYPE_FEATURE_PRIVACY ) ) { furi_string_cat ( str , <TEXT> ) ; furi_string_cat_printf ( str , ,",
+    "origin": "existing"
+  },
+  {
+    "id": "e781d05b0a023995d3d13660f633b1f67fba896ddc19034c618a035a3ece8491",
+    "path": "applications/main/nfc/helpers/protocol_support/slix/slix_render.c",
+    "source": "\"Privacy mode: %sabled\\n\"",
+    "translation": "\"Rezim soukromi: %s\\n\"",
+    "context": ", SLIX_TYPE_FEATURE_PRIVACY ) ) { furi_string_cat ( str , ) ; furi_string_cat_printf ( str , <TEXT> , data - > privacy ? :",
+    "origin": "existing"
+  },
+  {
+    "id": "73a0a35d79c87fd6b02cee4cdb461f501a807b338c0ec21d03860665d0ba79af",
+    "path": "applications/main/nfc/helpers/protocol_support/slix/slix_render.c",
+    "source": "\"en\"",
+    "translation": "\"zapnut\"",
+    "context": "str , ) ; furi_string_cat_printf ( str , , data - > privacy ? <TEXT> : ) ; } if ( slix_type_has_features",
+    "origin": "existing"
+  },
+  {
+    "id": "ab003df0a616051539eb7cacebdcce0634b0ed09c10b0071c31d3612a1fc9330",
+    "path": "applications/main/nfc/helpers/protocol_support/slix/slix_render.c",
+    "source": "\"dis\"",
+    "translation": "\"vypnut\"",
+    "context": ") ; furi_string_cat_printf ( str , , data - > privacy ? : <TEXT> ) ; } if ( slix_type_has_features ( slix_type",
+    "origin": "existing"
+  },
+  {
+    "id": "53cc3878eddf44ad98a438ccf2dd679b64fe76260a7f88affa11f7e3d70467d5",
+    "path": "applications/main/nfc/helpers/protocol_support/slix/slix_render.c",
+    "source": "\":::::::::::::::::::[Signature]::::::::::::::::::\\n\"",
+    "translation": "\":::::::::::::::::::[Podpis]::::::::::::::::::\\n\"",
+    "context": "; } if ( slix_type_has_features ( slix_type , SLIX_TYPE_FEATURE_SIGNATURE ) ) { furi_string_cat ( str , <TEXT> ) ; for ( uint32_t i = 0",
+    "origin": "existing"
+  },
+  {
+    "id": "673cf99a92815fd2a2956f30b6712ff19913f4b8d0433518f3ab7eb487ed230f",
+    "path": "applications/main/nfc/helpers/protocol_support/st25tb/st25tb_render.c",
+    "source": "\"\\nSys. OTP: %08lX\"",
+    "translation": "\"\\nSystemovy OTP: %08lX\"",
+    "context": "] ) ; } if ( format_type = = NfcProtocolFormatTypeFull ) { furi_string_cat_printf ( str , <TEXT> , ( uint32_t ) __bswap32 ( data -",
+    "origin": "existing"
+  },
+  {
+    "id": "e1be01511b2e0b28350cf3a3c97b6958f081821230640be457259c1d57f11826",
+    "path": "applications/main/nfc/helpers/protocol_support/type_4_tag/type_4_tag.c",
+    "source": "\"No NDEF data to show\"",
+    "translation": "\"Zadna data NDEF k zobrazeni\"",
+    "context": "- > ndef_data ) = = 0 ) { furi_string_cat_str ( instance - > text_box_store , <TEXT> ) ; } else { pretty_format_bytes_hex_canonical ( instance",
+    "origin": "existing"
+  },
+  {
+    "id": "b6716d7766a57bb37547b7ce04b1a114128013ab10f0d964c3defd8b2e2282cd",
+    "path": "applications/main/nfc/helpers/protocol_support/type_4_tag/type_4_tag.c",
+    "source": "\"Raw Data\"",
+    "translation": "\"Surova data\"",
+    "context": "instance - > text_box_store ) ) ; widget_add_button_element ( instance - > widget , GuiButtonTypeRight , <TEXT> , nfc_protocol_support_common_widget_callback , instance ) ; widget_add_button_element (",
+    "origin": "existing"
+  },
+  {
+    "id": "f0d00241398679700983f53f6714b6f71dc7b0c278e50dfd9c9061827ffd9fba",
+    "path": "applications/main/nfc/helpers/protocol_support/type_4_tag/type_4_tag.c",
+    "source": "\"Info\"",
+    "translation": "\"Informace\"",
+    "context": ", nfc_protocol_support_common_widget_callback , instance ) ; widget_add_button_element ( instance - > widget , GuiButtonTypeLeft , <TEXT> , nfc_protocol_support_common_widget_callback , instance ) ; } else",
+    "origin": "existing"
+  },
+  {
+    "id": "4af696d1c650b2528eeb3b9957050620c09c919bba41d5b20bdefa97ed6c603c",
+    "path": "applications/main/nfc/helpers/protocol_support/type_4_tag/type_4_tag.c",
+    "source": "\"Failed to\\nwrite new data\"",
+    "translation": "\"Zapis novych dat\\nse nezdaril\"",
+    "context": "* error_str = type_4_tag_event - > data - > error = = Type4TagErrorCardLocked ? : <TEXT> ; furi_string_set ( instance - > text_box_store ,",
+    "origin": "existing"
+  },
+  {
+    "id": "0f0a49150bf83bf29a156aad9f4e8bf25b9ea5326e8ff298d840ba7de9ff259b",
+    "path": "applications/main/nfc/helpers/protocol_support/type_4_tag/type_4_tag.c",
+    "source": "\"Apply card\\nto the back\"",
+    "translation": "\"Prilozte kartu\\nzezadu\"",
+    "context": "- > poller , nfc_scene_write_poller_callback_type_4_tag , instance ) ; furi_string_set ( instance - > text_box_store , <TEXT> ) ; } const NfcProtocolSupportBase nfc_protocol_support_type_4_tag = {",
+    "origin": "existing"
+  },
+  {
+    "id": "d2d99388e20e566a5762efb23a675ba2fcf62e0c654924a01b111159f95933c5",
+    "path": "applications/main/nfc/helpers/protocol_support/type_4_tag/type_4_tag_render.c",
+    "source": "\"\\n:::::::::::::::[Stored NDEF]:::::::::::::::\\n\"",
+    "translation": "\"\\n:::::::::::::::[Ulozena data NDEF]:::::::::::::::\\n\"",
+    "context": ") { nfc_render_iso14443_4a_brief ( type_4_tag_get_base_data ( data ) , str ) ; furi_string_cat ( str , <TEXT> ) ; furi_string_cat_printf ( str , ,",
+    "origin": "existing"
+  },
+  {
+    "id": "6682fb5e2aa354a3e62a606085d91eff1b629d211bb1472b5211f8d432cab1fd",
+    "path": "applications/main/nfc/helpers/protocol_support/type_4_tag/type_4_tag_render.c",
+    "source": "\"Current NDEF Size: %lu\"",
+    "translation": "\"Aktualni velikost NDEF: %lu\"",
+    "context": ") , str ) ; furi_string_cat ( str , ) ; furi_string_cat_printf ( str , <TEXT> , simple_array_get_count ( data - > ndef_data )",
+    "origin": "existing"
+  },
+  {
+    "id": "290e61df663f0aa7b011ac5fe6755fd95c6fd83702a59c31deb8192d2c758716",
+    "path": "applications/main/nfc/helpers/protocol_support/type_4_tag/type_4_tag_render.c",
+    "source": "\"\\n::::::::::::::::::[Tag Specs]::::::::::::::::::\\n\"",
+    "translation": "\"\\n::::::::::::::::::[Parametry tagu]::::::::::::::::::\\n\"",
+    "context": "ndef_data ) ) ; if ( data - > is_tag_specific ) { furi_string_cat ( str , <TEXT> ) ; furi_string_cat_printf ( str , ,",
+    "origin": "existing"
+  },
+  {
+    "id": "d80881ae5276fa86942e153e5408d176099d32afa66e0110e6cfd2ee13c88d76",
+    "path": "applications/main/nfc/helpers/protocol_support/type_4_tag/type_4_tag_render.c",
+    "source": "\"Card: %s\\n\"",
+    "translation": "\"Karta: %s\\n\"",
+    "context": "- > is_tag_specific ) { furi_string_cat ( str , ) ; furi_string_cat_printf ( str , <TEXT> , furi_string_empty ( data - > platform_name )",
+    "origin": "existing"
+  },
+  {
+    "id": "f383bd2708c235d489329e69e6d83df8aedeec985582a42c00e9ba3c77da19f7",
+    "path": "applications/main/nfc/helpers/protocol_support/type_4_tag/type_4_tag_render.c",
+    "source": "\"unknown\"",
+    "translation": "\"nezname\"",
+    "context": ") ; furi_string_cat_printf ( str , , furi_string_empty ( data - > platform_name ) ? <TEXT> : furi_string_get_cstr ( data - > platform_name )",
+    "origin": "existing"
+  },
+  {
+    "id": "a553380c104c934dbe35c7adba8370e77de87475dbb368c0a9c53d7a9747c56b",
+    "path": "applications/main/nfc/helpers/protocol_support/type_4_tag/type_4_tag_render.c",
+    "source": "\"T4T Mapping Version: %u.%u\\n\"",
+    "translation": "\"Verze mapovani T4T: %u.%u\\n\"",
+    "context": "? : furi_string_get_cstr ( data - > platform_name ) ) ; furi_string_cat_printf ( str , <TEXT> , data - > t4t_version . major ,",
+    "origin": "existing"
+  },
+  {
+    "id": "5a56f82f1dd567977eb0fcdc72d7a4621838a7207763b97e852f0342d249edce",
+    "path": "applications/main/nfc/helpers/protocol_support/type_4_tag/type_4_tag_render.c",
+    "source": "\"NDEF File ID: %04X\\n\"",
+    "translation": "\"ID souboru NDEF: %04X\\n\"",
+    "context": "t4t_version . major , data - > t4t_version . minor ) ; furi_string_cat_printf ( str , <TEXT> , data - > ndef_file_id ) ; furi_string_cat_printf",
+    "origin": "existing"
+  },
+  {
+    "id": "1eae1271af83b0fd13de707c96fceafeaa6d1153e539316469b64bbdd4896eae",
+    "path": "applications/main/nfc/helpers/protocol_support/type_4_tag/type_4_tag_render.c",
+    "source": "\"Max NDEF Size: %u\\n\"",
+    "translation": "\"Max. velikost NDEF: %u\\n\"",
+    "context": "furi_string_cat_printf ( str , , data - > ndef_file_id ) ; furi_string_cat_printf ( str , <TEXT> , data - > ndef_max_len ) ; furi_string_cat_printf",
+    "origin": "existing"
+  },
+  {
+    "id": "a0acc1cd7f43afd7a4ee836685b101af3711ef2f207674e3fa70c4e153d8e860",
+    "path": "applications/main/nfc/helpers/protocol_support/type_4_tag/type_4_tag_render.c",
+    "source": "\"APDU Sizes: R:%u W:%u\\n\"",
+    "translation": "\"Velikost APDU: cteni %u, zapis %u\\n\"",
+    "context": "furi_string_cat_printf ( str , , data - > ndef_max_len ) ; furi_string_cat_printf ( str , <TEXT> , data - > chunk_max_read , data -",
+    "origin": "existing"
+  },
+  {
+    "id": "d467fb4224e98f13f7b4d3245e00d3f145c65410461be8f0b40cbee6eb8d4395",
+    "path": "applications/main/nfc/helpers/protocol_support/type_4_tag/type_4_tag_render.c",
+    "source": "\"Read Lock: %02X%s\\n\"",
+    "translation": "\"Zamek cteni: %02X%s\\n\"",
+    "context": ", data - > chunk_max_read , data - > chunk_max_write ) ; furi_string_cat_printf ( str , <TEXT> , data - > ndef_read_lock , data -",
+    "origin": "existing"
+  },
+  {
+    "id": "f7b64bbed2b271bd1db582d8063d8e6af17c65e1537eefb35331ad809a6125c0",
+    "path": "applications/main/nfc/helpers/protocol_support/type_4_tag/type_4_tag_render.c",
+    "source": "\" (unlocked)\"",
+    "translation": "\" (odemceno)\"",
+    "context": ", , data - > ndef_read_lock , data - > ndef_read_lock = = 0 ? <TEXT> : ) ; furi_string_cat_printf ( str ,",
+    "origin": "existing"
+  },
+  {
+    "id": "7460006a7d3f163595eddfaa15916d1c065c489e8fa58b8b5fb209d3ae83a395",
+    "path": "applications/main/nfc/helpers/protocol_support/type_4_tag/type_4_tag_render.c",
+    "source": "\"Write Lock: %02X%s\"",
+    "translation": "\"Zamek zapisu: %02X%s\"",
+    "context": "- > ndef_read_lock = = 0 ? : ) ; furi_string_cat_printf ( str , <TEXT> , data - > ndef_write_lock , data -",
+    "origin": "existing"
+  },
+  {
+    "id": "cb0b2b84af118133b0a724ff6b86717d2d2727d058651ec006c1877e97873528",
+    "path": "applications/main/nfc/helpers/protocol_support/type_4_tag/type_4_tag_render.c",
+    "source": "\" (unlocked)\"",
+    "translation": "\" (odemceno)\"",
+    "context": ", , data - > ndef_write_lock , data - > ndef_write_lock = = 0 ? <TEXT> : ) ; } if ( format_type",
+    "origin": "existing"
+  },
+  {
+    "id": "9fbc074aac8f06711899f7a16a6f7ea6cbfcaf38cff1218a9ac22a56db7005d6",
+    "path": "applications/main/nfc/helpers/protocol_support/type_4_tag/type_4_tag_render.c",
+    "source": "\"No NDEF data to show\"",
+    "translation": "\"Zadna data NDEF k zobrazeni\"",
+    "context": "> ndef_data ) ; if ( ndef_len = = 0 ) { furi_string_cat_str ( str , <TEXT> ) ; return ; } const uint8_t *",
+    "origin": "existing"
+  },
+  {
+    "id": "658ccc865522618702384edf4fa06701e5a6ba101ac72bf19116600ff5ca8d3b",
+    "path": "applications/main/nfc/nfc_app.c",
+    "source": "\"Cannot create\\napp folder\"",
+    "translation": "\"Nelze vytvorit\\nslozku aplikace\"",
+    "context": "instance - > storage , NFC_APP_FOLDER ) ) { dialog_message_show_storage_error ( instance - > dialogs , <TEXT> ) ; } } bool nfc_save_file ( NfcApp",
+    "origin": "existing"
+  },
+  {
+    "id": "ac0aff991f589593c4e05a97b2aa98d840b63433fe3b9210621e03c05f28bf6e",
+    "path": "applications/main/nfc/nfc_app.c",
+    "source": "\"Cannot save\\nkey file\"",
+    "translation": "\"Nelze ulozit\\nsoubor klice\"",
+    "context": ") ) ; if ( ! result ) { dialog_message_show_storage_error ( instance - > dialogs , <TEXT> ) ; } return result ; } static",
+    "origin": "existing"
+  },
+  {
+    "id": "b2bc51bc2e6f2ed62d45aaa35f68b7418ed1e59fb798bf8664acbe37920e1a4c",
+    "path": "applications/main/nfc/nfc_app.c",
+    "source": "\"Cannot load\\nkey file\"",
+    "translation": "\"Nelze nacist\\nsoubor klice\"",
+    "context": "result ) & & ( show_dialog ) ) { dialog_message_show_storage_error ( instance - > dialogs , <TEXT> ) ; } furi_string_free ( load_path ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "8919d9ca8353a1a1e70470ed4e0d03cc5c38fbc9d3f5dc003f83e5bc8a6bc2b4",
+    "path": "applications/main/nfc/nfc_app.c",
+    "source": "\"Name: %s\\n\"",
+    "translation": "\"Nazev: %s\\n\"",
+    "context": "if ( ! furi_string_empty ( instance - > file_name ) ) { furi_string_cat_printf ( string , <TEXT> , furi_string_get_cstr ( instance - > file_name )",
+    "origin": "existing"
+  },
+  {
+    "id": "5295653eda0f477f8f9097c360c723d131993f6750599c171a93c7569ffbf90d",
+    "path": "applications/main/nfc/nfc_app.c",
+    "source": "\"Error: NFC Chip Failed\"",
+    "translation": "\"Chyba cipu NFC\"",
+    "context": "( RECORD_DIALOGS ) ; DialogMessage * message = dialog_message_alloc ( ) ; dialog_message_set_header ( message , <TEXT> , 64 , 0 , AlignCenter , AlignTop",
+    "origin": "existing"
+  },
+  {
+    "id": "89f22d9e8e5b37d4fe0d65f288d455955ac3745087e933b912cb06a4245ec7bb",
+    "path": "applications/main/nfc/nfc_app.c",
+    "source": "\"Send error photo via\\nsupport.flipper.net\"",
+    "translation": "\"Odeslete fotku chyby pres\\nsupport.flipper.net\"",
+    "context": ", , 64 , 0 , AlignCenter , AlignTop ) ; dialog_message_set_text ( message , <TEXT> , 0 , 63 , AlignLeft , AlignBottom",
+    "origin": "existing"
+  },
+  {
+    "id": "3d2963e059006befdb5fcc11f78e2e29a462882f60a8f7352b206a274e5f5de1",
+    "path": "applications/main/nfc/plugins/supported_cards/aic.c",
+    "source": "\"CRC check: %s\\n\"",
+    "translation": "\"Kontrola CRC: %s\\n\"",
+    "context": ", decrypted [ 4 ] , decrypted [ 5 ] ) ; furi_string_cat_printf ( parsed_data , <TEXT> , check_access_code_crc ( access_code , decrypted , crc",
+    "origin": "existing"
+  },
+  {
+    "id": "8f488d39ecc9341553489eea45118b2eeafe6c9e5795cfbd0fc94b65c53c49d3",
+    "path": "applications/main/nfc/plugins/supported_cards/aic.c",
+    "source": "\"Passed\"",
+    "translation": "\"Platny\"",
+    "context": "; furi_string_cat_printf ( parsed_data , , check_access_code_crc ( access_code , decrypted , crc ) ? <TEXT> : ) ; } bool aic_parse (",
+    "origin": "existing"
+  },
+  {
+    "id": "d15bd951f553469bb159abf21b264a03cb22262c873c6022494194503e35b1d8",
+    "path": "applications/main/nfc/plugins/supported_cards/aic.c",
+    "source": "\"Invalid\"",
+    "translation": "\"Neplatny\"",
+    "context": "( parsed_data , , check_access_code_crc ( access_code , decrypted , crc ) ? : <TEXT> ) ; } bool aic_parse ( const NfcDevice",
+    "origin": "existing"
+  },
+  {
+    "id": "b13e04bb95636c8b903a6bf83b3ba7151fe53ae9d33b25e5b98cd10f806d4dbc",
+    "path": "applications/main/nfc/plugins/supported_cards/aic.c",
+    "source": "\"\\nType:\\n\"",
+    "translation": "\"\\nTyp:\\n\"",
+    "context": "parsed_data , ) ; furi_string_cat_str ( parsed_data , ) ; furi_string_cat_str ( parsed_data , <TEXT> ) ; const uint8_t data_format_code_2 = data -",
+    "origin": "existing"
+  },
+  {
+    "id": "f55f6d61a1f39d79dbaddd05eee7ba292be9d6ffb61ee75983ebe6e060893f18",
+    "path": "applications/main/nfc/plugins/supported_cards/aic.c",
+    "source": "\"\\nAccess Code:\\n\"",
+    "translation": "\"\\nPristupovy kod:\\n\"",
+    "context": "= decrypted [ i + 6 ] & 0 x0F ; } furi_string_cat_str ( parsed_data , <TEXT> ) ; bool access_code_is_bcd = true ; for",
+    "origin": "existing"
+  },
+  {
+    "id": "901002f7ff584ddfeab480090cf1a5b39f8bc3791f35e57771e0f622ea226184",
+    "path": "applications/main/nfc/plugins/supported_cards/aic.c",
+    "source": "\"BCD valid: %s\\n\"",
+    "translation": "\"BCD platne: %s\\n\"",
+    "context": "access_code_is_bcd = false ; } furi_string_cat_str ( parsed_data , ) ; furi_string_cat_printf ( parsed_data , <TEXT> , access_code_is_bcd ? : ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "c26e0d03d1a6900ff0b46842b03345e63213a9e216529bc4a742a749c10e5c38",
+    "path": "applications/main/nfc/plugins/supported_cards/aic.c",
+    "source": "\"Yes\"",
+    "translation": "\"Ano\"",
+    "context": "} furi_string_cat_str ( parsed_data , ) ; furi_string_cat_printf ( parsed_data , , access_code_is_bcd ? <TEXT> : ) ; furi_string_cat_str ( parsed_data ,",
+    "origin": "existing"
+  },
+  {
+    "id": "006f50c7501a4f2965450677841f38f3c8e72af87fee12aff61fb5025e382aca",
+    "path": "applications/main/nfc/plugins/supported_cards/aic.c",
+    "source": "\"No\"",
+    "translation": "\"Ne\"",
+    "context": "( parsed_data , ) ; furi_string_cat_printf ( parsed_data , , access_code_is_bcd ? : <TEXT> ) ; furi_string_cat_str ( parsed_data , )",
+    "origin": "existing"
+  },
+  {
+    "id": "c6e80203971366ca2a2f7796a551438a981251e6d0fb0d1f424ed219ce717971",
+    "path": "applications/main/nfc/plugins/supported_cards/aic.c",
+    "source": "\"\\nAccess code preamble wrong: expected 5, got %d\\n\"",
+    "translation": "\"\\nChybna predpona pristupoveho kodu: ocekavano 5, nacteno %d\\n\"",
+    "context": ") ; parse_access_code ( access_code , parsed_data ) ; } else { furi_string_cat_printf ( parsed_data , <TEXT> , access_code [ 0 ] ) ; }",
+    "origin": "existing"
+  },
+  {
+    "id": "2c56052a6b763d43a19f22e192d92301cd75a64623fa328698d8901cc4fad0b5",
+    "path": "applications/main/nfc/plugins/supported_cards/aic.c",
+    "source": "\"\\nDecrypted S-PAD 0:\\n\"",
+    "translation": "\"\\nDesifrovane S-PAD 0:\\n\"",
+    "context": "0 ] ) ; } furi_string_cat_str ( parsed_data , ) ; furi_string_cat_str ( parsed_data , <TEXT> ) ; for ( int i = 0",
+    "origin": "existing"
+  },
+  {
+    "id": "9fb2861bdf804107655d73f8faa7a249c9a5e4c7b6654890404b2123d07c336f",
+    "path": "applications/main/nfc/plugins/supported_cards/bambu.c",
+    "source": "\"Type: %s\\n\"",
+    "translation": "\"Typ: %s\\n\"",
+    "context": "bambu_lookup_filament ( variant_id ) ; furi_string_cat_printf ( parsed_data , ) ; furi_string_cat_printf ( parsed_data , <TEXT> , detailed_type ) ; if ( filament_info !",
+    "origin": "existing"
+  },
+  {
+    "id": "87334bcb6742d61be16997e72ac8a99d3188185af9ea8a248d195c1fa0199c03",
+    "path": "applications/main/nfc/plugins/supported_cards/bambu.c",
+    "source": "\"Color: %s (#%02X%02X%02X)\\n\"",
+    "translation": "\"Barva: %s (#%02X%02X%02X)\\n\"",
+    "context": "NULL ) { if ( color_a = = 0 xFF ) { furi_string_cat_printf ( parsed_data , <TEXT> , filament_info - > color_name , color_r ,",
+    "origin": "existing"
+  },
+  {
+    "id": "f62d1ec6c1eebf4f51ff160a5a8150828ecb1afd623fd2f60953e2d481d93cca",
+    "path": "applications/main/nfc/plugins/supported_cards/bambu.c",
+    "source": "\"Color: %s (#%02X%02X%02X @ %u%%)\\n\"",
+    "translation": "\"Barva: %s (#%02X%02X%02X @ %u%%)\\n\"",
+    "context": "{ uint8_t alpha_percent = ( color_a * 100 ) / 255 ; furi_string_cat_printf ( parsed_data , <TEXT> , filament_info - > color_name , color_r ,",
+    "origin": "existing"
+  },
+  {
+    "id": "614c8a15a5900a8b97028bd648e47adc74bcd123d52a1751fd6c1a596058b1bf",
+    "path": "applications/main/nfc/plugins/supported_cards/bambu.c",
+    "source": "\"Color: #%02X%02X%02X\\n\"",
+    "translation": "\"Barva: #%02X%02X%02X\\n\"",
+    "context": "} else { if ( color_a = = 0 xFF ) { furi_string_cat_printf ( parsed_data , <TEXT> , color_r , color_g , color_b ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "e278a5bb8406d940ee6e86aaa8b4fc49807f092fc81af79eb774922188e572dd",
+    "path": "applications/main/nfc/plugins/supported_cards/bambu.c",
+    "source": "\"Color: #%02X%02X%02X @ %u%%\\n\"",
+    "translation": "\"Barva: #%02X%02X%02X @ %u%%\\n\"",
+    "context": "{ uint8_t alpha_percent = ( color_a * 100 ) / 255 ; furi_string_cat_printf ( parsed_data , <TEXT> , color_r , color_g , color_b , alpha_percent",
+    "origin": "existing"
+  },
+  {
+    "id": "e58e22e85b1731a47356bd6ff21ec4a340597c7723745bdd8c3ce49c9aceebc4",
+    "path": "applications/main/nfc/plugins/supported_cards/bambu.c",
+    "source": "\"Filament Code: %s\\n\"",
+    "translation": "\"Kod filamentu: %s\\n\"",
+    "context": ") ; } } if ( filament_info ! = NULL ) { furi_string_cat_printf ( parsed_data , <TEXT> , filament_info - > filament_code ) ; }",
+    "origin": "existing"
+  },
+  {
+    "id": "c856d578c8b91ff8bb2ef1b054d21dbec55df8ac934da0bbe66d6f8e97586d39",
+    "path": "applications/main/nfc/plugins/supported_cards/bambu.c",
+    "source": "\"Filament Code: Unknown (update lookup table)\\n\"",
+    "translation": "\"Kod filamentu: neznamy (aktualizujte vyhledavaci tabulku)\\n\"",
+    "context": ", , filament_info - > filament_code ) ; } else { furi_string_cat_printf ( parsed_data , <TEXT> ) ; furi_string_cat_printf ( parsed_data , ,",
+    "origin": "existing"
+  },
+  {
+    "id": "a73e58fa17f188072d3faf8191ea88facef2fa0e1f6baf31cbdf0073c80b762b",
+    "path": "applications/main/nfc/plugins/supported_cards/bambu.c",
+    "source": "\"Material ID: %s\\n\"",
+    "translation": "\"ID materialu: %s\\n\"",
+    "context": ") ; } else { furi_string_cat_printf ( parsed_data , ) ; furi_string_cat_printf ( parsed_data , <TEXT> , material_id ) ; furi_string_cat_printf ( parsed_data ,",
+    "origin": "existing"
+  }
+]

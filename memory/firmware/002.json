@@ -1,0 +1,1602 @@
+[
+  {
+    "id": "ab7a1bf4fb0e8c763adca46b08dc5a6d1267cd9cd2e973c92676224031b0135a",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/gui.js",
+    "source": "\"Exit app\"",
+    "translation": "\"Ukoncit aplikaci\"",
+    "context": ", , , , , , , , <TEXT> , ] ) , } ; if (",
+    "origin": "existing"
+  },
+  {
+    "id": "532018343d0e3b0b693792d701607eaff3d957ddc27b0037fadf844717a1da29",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/gui.js",
+    "source": "\"You selected:\\n\"",
+    "translation": "\"Vybral jsi:\\n\"",
+    "context": ") ; if ( path ) { views . helloDialog . set ( , <TEXT> + path ) ; } else { views",
+    "origin": "existing"
+  },
+  {
+    "id": "9e27bf4e1d777d6e12b8770bacd8145394e61bf4bfb25e1735762f155f15c7aa",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/gui.js",
+    "source": "\"You didn't select a file\"",
+    "translation": "\"Nevybral jsi zadny soubor\"",
+    "context": "+ path ) ; } else { views . helloDialog . set ( , <TEXT> ) ; } views . helloDialog . set",
+    "origin": "existing"
+  },
+  {
+    "id": "49420d11ff7b988cd21dd1ff3b0ef56ccd016b0dfee63fe5ca680c2292ac226c",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/gui.js",
+    "source": "\"Nice!\"",
+    "translation": "\"Prima!\"",
+    "context": "set ( , ) ; } views . helloDialog . set ( , <TEXT> ) ; gui . viewDispatcher . switchTo (",
+    "origin": "existing"
+  },
+  {
+    "id": "6b28133e3e029c4450e155ab7cf8191c20cf4ff4c35c4542d590f1321540f158",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/gui.js",
+    "source": "\"Hi \"",
+    "translation": "\"Ahoj \"",
+    "context": ". set ( , name ) ; views . helloDialog . set ( , <TEXT> + name + ) ; views .",
+    "origin": "existing"
+  },
+  {
+    "id": "2ceec150f134a550e76a1ee925ec7df45400725fdefaa80c94f8451c58854a3d",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/gui.js",
+    "source": "\"Hi Flipper! :)\"",
+    "translation": "\"Ahoj, Flippere! :)\"",
+    "context": ", + name + ) ; views . helloDialog . set ( , <TEXT> ) ; gui . viewDispatcher . switchTo (",
+    "origin": "existing"
+  },
+  {
+    "id": "4fdaf6720c942c5010be2f18707073509c78efb01dbb4829d79900a82561bb9f",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/gui.js",
+    "source": "\"You typed:\\n\"",
+    "translation": "\"Zadal jsi:\\n\"",
+    "context": "] . toString ( 16 ) ; } views . helloDialog . set ( , <TEXT> + text ) ; views . helloDialog .",
+    "origin": "existing"
+  },
+  {
+    "id": "0a017f55fdf6f3a9392c00681b0a9c3bcc46224673ef4c110ce6a29e3fe9fee6",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/gui.js",
+    "source": "\"Cool!\"",
+    "translation": "\"Super!\"",
+    "context": "( , + text ) ; views . helloDialog . set ( , <TEXT> ) ; gui . viewDispatcher . switchTo (",
+    "origin": "existing"
+  },
+  {
+    "id": "226d06d255ba8dee7deb5ad0acdabb59fcfdc6d2557cb879c4b1560a861b24b0",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/gui.js",
+    "source": "\"You selected #\"",
+    "translation": "\"Vybral jsi #\"",
+    "context": ", input , gui , views ) { views . helloDialog . set ( , <TEXT> + input . index . toString ( )",
+    "origin": "existing"
+  },
+  {
+    "id": "9b1f79c7acad1298aa5b06c91aaec5098218f75f13ab13096301aec2af68891a",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/gui.js",
+    "source": "\"Cool!\"",
+    "translation": "\"Super!\"",
+    "context": ". index . toString ( ) ) ; views . helloDialog . set ( , <TEXT> ) ; gui . viewDispatcher . switchTo (",
+    "origin": "existing"
+  },
+  {
+    "id": "7317f438c36d9952868b800ee272d71fdf15043677313c0ae1647a476780366d",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/gui.js",
+    "source": "\"You selected #\"",
+    "translation": "\"Vybral jsi #\"",
+    "context": ", index , gui , views ) { views . helloDialog . set ( , <TEXT> + index . toString ( ) ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "d0c702053c00537f23a75db06242144d67fc8fdd89e3b86877182797cfbd9325",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/gui.js",
+    "source": "\"Cool!\"",
+    "translation": "\"Super!\"",
+    "context": "+ index . toString ( ) ) ; views . helloDialog . set ( , <TEXT> ) ; gui . viewDispatcher . switchTo (",
+    "origin": "existing"
+  },
+  {
+    "id": "abb1ca705d5ad60d43e16ffdc452f1abae40753f2c2964da16b6aa12d309cd45",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/gui.js",
+    "source": "\"You typed \"",
+    "translation": "\"Zadal jsi \"",
+    "context": ", number , gui , views ) { views . helloDialog . set ( , <TEXT> + number . toString ( ) ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "de15f0637b69cec24ec3495f0f3b74af0e8e71bb1a8a4dccdd7789717aa6f1fa",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/gui.js",
+    "source": "\"Cool!\"",
+    "translation": "\"Super!\"",
+    "context": "+ number . toString ( ) ) ; views . helloDialog . set ( , <TEXT> ) ; gui . viewDispatcher . switchTo (",
+    "origin": "existing"
+  },
+  {
+    "id": "5be377c73de3e1bdc392fc57e9dd8f8a5b286a595b397eba74886ba2ae19e3fd",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/i2c.js",
+    "source": "\"I2C device not found\"",
+    "translation": "\"Zarizeni I2C nenalezeno\"",
+    "context": "i2c_find_first_device ( ) ; if ( addr = = = - 1 ) { print ( <TEXT> ) ; print ( ) ; print",
+    "origin": "existing"
+  },
+  {
+    "id": "a156c67406e19eaede4be5bd905bc064f79e7e610d993b48c0dba6a146d92b0f",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/i2c.js",
+    "source": "\"Please connect a 24C32N  EEPROM I2C device to the Flipper Zero.\"",
+    "translation": "\"Pripoj zarizeni 24C32N EEPROM I2C k Flipperu Zero.\"",
+    "context": "( addr = = = - 1 ) { print ( ) ; print ( <TEXT> ) ; print ( ) ; }",
+    "origin": "existing"
+  },
+  {
+    "id": "30b00712e8902d71a3cc22861addc1e1260eb8addbc7b64d1f473c1113547651",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/i2c.js",
+    "source": "\"SDA=pin 15, SCL=pin 16,  VCC=pin 9, GND=pin 8.\"",
+    "translation": "\"SDA=pin 15, SCL=pin 16, VCC=pin 9, GND=pin 8.\"",
+    "context": "- 1 ) { print ( ) ; print ( ) ; print ( <TEXT> ) ; } else { print (",
+    "origin": "existing"
+  },
+  {
+    "id": "da109136b476fa0bcb3b64b495d8fe38554d5cbcad24253cbbc4a9ed14b5ba81",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/i2c.js",
+    "source": "\"I2C device found at address: \"",
+    "translation": "\"Zarizeni I2C nalezeno na adrese: \"",
+    "context": "; print ( ) ; print ( ) ; } else { print ( <TEXT> + addr . toString ( 16 ) )",
+    "origin": "existing"
+  },
+  {
+    "id": "f789bff3495f6d1dd0c94df37cc1b20f88035570db862f12770f8dd2cfefc838",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/i2c.js",
+    "source": "\"Waiting for device to be ready...\"",
+    "translation": "\"Cekam, az bude zarizeni pripraveno...\"",
+    "context": "i2c . isDeviceReady ( addr , 9 ) = = = false ) { print ( <TEXT> ) ; } let data_buf = i2c .",
+    "origin": "existing"
+  },
+  {
+    "id": "10bf916944648efd5ec5b9beb4af761a38c0821d2f5a9911e03c73d5af49f681",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/i2c.js",
+    "source": "\"Read bytes: \"",
+    "translation": "\"Nactene bajty: \"",
+    "context": ", 3 , 100 ) ; let data = Uint8Array ( data_buf ) ; print ( <TEXT> + data . length . toString ( )",
+    "origin": "existing"
+  },
+  {
+    "id": "af35c3bd06b927e07f325e48ac531894479d684d5129a2680e2ed14f6b0f39c0",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/i2c.js",
+    "source": "\"Read bytes: \"",
+    "translation": "\"Nactene bajty: \"",
+    "context": "read ( addr , 2 ) ; data = Uint8Array ( data_buf ) ; print ( <TEXT> + data . length . toString ( )",
+    "origin": "existing"
+  },
+  {
+    "id": "ac23d6bfd3cea25ae9828d8df2434dded97657a143ae166188f9d0e505357c07",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/infrared-send.js",
+    "source": "\"Sending Samsung32 signal (lowers volume)...\"",
+    "translation": "\"Odesilam signal Samsung32 (snizeni hlasitosti)...\"",
+    "context": "( [ ] ) ; let infrared = require ( ) ; print ( <TEXT> ) ; infrared . sendSignal ( ,",
+    "origin": "existing"
+  },
+  {
+    "id": "8af5b4b7e24f256ca2446b1bfc42ab3665c56e4e72b5352bd48ecf0c6e1e9d7e",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/infrared-send.js",
+    "source": "\"Sending raw signal... (Fujitsu AC)\"",
+    "translation": "\"Odesilam surovy signal... (klimatizace Fujitsu)\"",
+    "context": ", 0 x00000007 , 0 x0000000b ) ; delay ( 1000 ) ; print ( <TEXT> ) ; infrared . sendRawSignal ( [ 3298",
+    "origin": "existing"
+  },
+  {
+    "id": "7c7aca302586559cb7e3b40253c9cef9cb6bf93faf15bf8ec616fcb7a31a7a9d",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/infrared-send.js",
+    "source": "\"Sending raw signal... (Fujitsu AC) with default frequency and duty cycle\"",
+    "translation": "\"Odesilam surovy signal... (klimatizace Fujitsu) s vychozi frekvenci a stridou\"",
+    "context": "dutyCycle : 0 . 33 } , ) ; delay ( 1000 ) ; print ( <TEXT> , ) ; infrared . sendRawSignal ( [",
+    "origin": "existing"
+  },
+  {
+    "id": "9a21dd29a3a94bfabec1a48b96f6cc1928de1fa5f7532320bb53b124862bfd45",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/infrared-send.js",
+    "source": "\"Success\"",
+    "translation": "\"Hotovo\"",
+    "context": ", 445 , 1180 , 443 , 1179 , 443 , ] ) ; print ( <TEXT> ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "76cd8c865d9c241ff6c191facdcd7320c4b3376b3871324d4919af1fae7686b7",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/interactive.js",
+    "source": "\"Interactive Console\"",
+    "translation": "\"Interaktivni konzole\"",
+    "context": ", } ; let views = { dialog : dialog . makeWith ( { header : <TEXT> , text : , center :",
+    "origin": "existing"
+  },
+  {
+    "id": "305265df85f1122890551d8ed52b7f5ac2430136da19817acb2307b48aced0ea",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/interactive.js",
+    "source": "\"Press OK to Start\"",
+    "translation": "\"Stiskni OK pro spusteni\"",
+    "context": "views = { dialog : dialog . makeWith ( { header : , text : <TEXT> , center : } ) , textInput",
+    "origin": "existing"
+  },
+  {
+    "id": "f0d0b7de4748f4ee7f9dbfbcfb5e2589aecc44bebb35559d8e893af778a79959",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/interactive.js",
+    "source": "\"Run Some JS\"",
+    "translation": "\"Spustit JS\"",
+    "context": ": dialog . makeWith ( { header : , text : , center : <TEXT> } ) , textInput : textInput . makeWith",
+    "origin": "existing"
+  },
+  {
+    "id": "c7b109b836569040f0f12da77fae0a3a16ce10d84d3392ec26f23fe61b2af5ad",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/interactive.js",
+    "source": "\"Type JavaScript Code:\"",
+    "translation": "\"Zadej kod JavaScriptu:\"",
+    "context": ", center : } ) , textInput : textInput . makeWith ( { header : <TEXT> , minLength : 0 , maxLength : 256",
+    "origin": "existing"
+  },
+  {
+    "id": "e906294adce0aaaa5fcb0ea635180d04bf0b86955db0d6b0b4577687ba9b138c",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/interactive.js",
+    "source": "\"unknown type: \"",
+    "translation": "\"neznamy typ: \"",
+    "context": "result = = = ) { result = ; } else { result = <TEXT> + typeof result ; } gui . viewDispatcher",
+    "origin": "existing"
+  },
+  {
+    "id": "fab4c0ed28e89aba7c3172ad8836a622fa91983e73e84c390472fd6d4fac34d5",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/interactive.js",
+    "source": "\"JS Returned:\"",
+    "translation": "\"Vysledek JS:\"",
+    "context": ". viewDispatcher . sendTo ( ) ; views . dialog . set ( , <TEXT> ) ; views . dialog . set (",
+    "origin": "existing"
+  },
+  {
+    "id": "db9b3ad4cbe3d165d55eddf460c3f5303f71c267b4127d617167f28fd64537c1",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/interactive.js",
+    "source": "\"If you're stuck here, something went wrong, re-run the script\"",
+    "translation": "\"Pokud se zde zaseknes, neco se pokazilo. Spust skript znovu.\"",
+    "context": "eventLoop ) ; gui . viewDispatcher . switchTo ( views . dialog ) ; print ( <TEXT> ) eventLoop . run ( ) ; print",
+    "origin": "existing"
+  },
+  {
+    "id": "f5cc427b19b45779b9caa6b6aed45eee059b85a9e297bcebe4bd8432fcc2753a",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/path.js",
+    "source": "\"script has __dirname of\"",
+    "translation": "\"adresar skriptu (__dirname): \"",
+    "context": "let storage = require ( ) ; print ( <TEXT> + __dirname ) ; print ( +",
+    "origin": "existing"
+  },
+  {
+    "id": "c76c3755504809402dc7104fc9c58f8479d80f1347dfe0458889e193fdf6ae9e",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/path.js",
+    "source": "\"script has __filename of\"",
+    "translation": "\"soubor skriptu (__filename): \"",
+    "context": "storage = require ( ) ; print ( + __dirname ) ; print ( <TEXT> + __filename ) ; if ( storage .",
+    "origin": "existing"
+  },
+  {
+    "id": "66889cc4b3cb6a117e76bd465ee2e5fb2eb0837a13ebdc78a19cfcc71124f0c8",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/path.js",
+    "source": "\"math.js exist here.\"",
+    "translation": "\"soubor math.js je tady.\"",
+    "context": ") ; if ( storage . fileExists ( __dirname + ) ) { print ( <TEXT> ) ; } else { print (",
+    "origin": "existing"
+  },
+  {
+    "id": "856c608249831f1a7041ffaa38f92b6a04bbb156c6425dab3b3b097a4884100b",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/path.js",
+    "source": "\"math.js does not exist here.\"",
+    "translation": "\"soubor math.js tu neni.\"",
+    "context": "__dirname + ) ) { print ( ) ; } else { print ( <TEXT> ) ; }",
+    "origin": "existing"
+  },
+  {
+    "id": "6d08bc44ca8ce008c27e8b3c4e9a23ebdea5cb5293fd7bb78ee40e12c8150ca0",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/spi.js",
+    "source": "\"SPI demo\\n\"",
+    "translation": "\"Ukazka SPI\\n\"",
+    "context": "require ( ) ; let textBoxView = require ( ) ; let text = <TEXT> ; let textBox = textBoxView . makeWith (",
+    "origin": "existing"
+  },
+  {
+    "id": "d4bf5878e5822232d8c870c989b2f65f162965371a17fac2ef6d68e0141ffdf4",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/spi.js",
+    "source": "\"Found Winbond device\\n\"",
+    "translation": "\"Nalezeno zarizeni Winbond\\n\"",
+    "context": "{ if ( data [ 4 ] = = = 0 xEF ) { addText ( <TEXT> ) ; if ( data [ 5 ]",
+    "origin": "existing"
+  },
+  {
+    "id": "4333c6f858eb064d4e95a0d8586cc84f71c04e811490a890236b19709d8c4ba6",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/spi.js",
+    "source": "\"Device ID: W25Q32\\n\"",
+    "translation": "\"ID zarizeni: W25Q32\\n\"",
+    "context": "; if ( data [ 5 ] = = = 0 x15 ) { addText ( <TEXT> ) ; } else { addText (",
+    "origin": "existing"
+  },
+  {
+    "id": "4c9c8f19e5f5f8a8588e01f8e4f8fc496d5e93a9ca180235c52f76b872cfccaf",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/spi.js",
+    "source": "\"Unknown device ID: \"",
+    "translation": "\"Nezname ID zarizeni: \"",
+    "context": "= = 0 x15 ) { addText ( ) ; } else { addText ( <TEXT> + data [ 5 ] . toString (",
+    "origin": "existing"
+  },
+  {
+    "id": "ed4a9cba2651ccacdb66388e0ab50303804f66f31f92d381927f0cb872f55185",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/spi.js",
+    "source": "\"Be sure Winbond W25Q32 is connected to Flipper Zero SPI pins.\\n\"",
+    "translation": "\"Pripoj Winbond W25Q32 ke SPI pinum Flipperu Zero.\\n\"",
+    "context": "else if ( data [ 4 ] = = = 0 x0 ) { addText ( <TEXT> ) ; } else { addText (",
+    "origin": "existing"
+  },
+  {
+    "id": "743a82643bab179660a01cb9f28dcf54a096c549ba1020a2316d44bd8af85b55",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/spi.js",
+    "source": "\"Unknown device. Manufacturer ID: \"",
+    "translation": "\"Nezname zarizeni. ID vyrobce: \"",
+    "context": "= = 0 x0 ) { addText ( ) ; } else { addText ( <TEXT> + data [ 4 ] . toString (",
+    "origin": "existing"
+  },
+  {
+    "id": "59bcb5587cf1cd5653409ec9a1a20d48871090eccbc5726b26fedf0d2981e03e",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/spi.js",
+    "source": "\"\\nReading JEDEC ID\\n\"",
+    "translation": "\"\\nCtu JEDEC ID\\n\"",
+    "context": "[ 4 ] . toString ( 16 ) + ) ; } } addText ( <TEXT> ) ; spi . acquire ( ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "0585ddf6c1a875b171facce56957aa24c928c286de20346a195e4afc72c95429",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/spi.js",
+    "source": "\"JEDEC MF ID: \"",
+    "translation": "\"ID vyrobce JEDEC: \"",
+    "context": "; spi . release ( ) ; data = Uint8Array ( data_buf ) ; addText ( <TEXT> + data [ 0 ] . toString (",
+    "origin": "existing"
+  },
+  {
+    "id": "ae9bfd5bb4707d7b6c72d830896e4c056fab0ff8bcf95890c7416568d6377d86",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/spi.js",
+    "source": "\"JEDEC Memory Type: \"",
+    "translation": "\"Typ pameti JEDEC: \"",
+    "context": "+ data [ 0 ] . toString ( 16 ) + ) ; addText ( <TEXT> + data [ 1 ] . toString (",
+    "origin": "existing"
+  },
+  {
+    "id": "a75e6962f71bccfe91976a11d088ccb95ee559e2f9ebeef7ff8d1e02a5766a3c",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/spi.js",
+    "source": "\"JEDEC Capacity ID: \"",
+    "translation": "\"ID kapacity JEDEC: \"",
+    "context": "+ data [ 1 ] . toString ( 16 ) + ) ; addText ( <TEXT> + data [ 2 ] . toString (",
+    "origin": "existing"
+  },
+  {
+    "id": "cd7156393658cad86ff1cae0bb2499cbbaec000bc232d39620b917031351ead1",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/spi.js",
+    "source": "\"Found Winbond device\\n\"",
+    "translation": "\"Nalezeno zarizeni Winbond\\n\"",
+    "context": "; if ( data [ 0 ] = = = 0 xEF ) { addText ( <TEXT> ) ; } let capacity = data [",
+    "origin": "existing"
+  },
+  {
+    "id": "9e0f988071e817262e689e9fc8c84a1735d510e8060c8aabe5bbb6bc01424ff6",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/spi.js",
+    "source": "\"Device: W25Q32\\n\"",
+    "translation": "\"Zarizeni: W25Q32\\n\"",
+    "context": "[ 2 ] ; if ( capacity = = = 0 x4016 ) { addText ( <TEXT> ) ; } else if ( capacity =",
+    "origin": "existing"
+  },
+  {
+    "id": "56a356f77d844902d5ec587e86bbe15c88aa47480e79a29ef18815ade528517a",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/spi.js",
+    "source": "\"Device: W25Q16\\n\"",
+    "translation": "\"Zarizeni: W25Q16\\n\"",
+    "context": ") ; } else if ( capacity = = = 0 x4015 ) { addText ( <TEXT> ) ; } else if ( capacity =",
+    "origin": "existing"
+  },
+  {
+    "id": "d6d0cf7cc3ef9d5c1ba005f2dad35ed4dc2f70dc4e59c2251631b2ac6f188e23",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/spi.js",
+    "source": "\"Device: W25Q80\\n\"",
+    "translation": "\"Zarizeni: W25Q80\\n\"",
+    "context": ") ; } else if ( capacity = = = 0 x4014 ) { addText ( <TEXT> ) ; } else { addText (",
+    "origin": "existing"
+  },
+  {
+    "id": "bd8ebb8d4ac14689bd3ac29fae0c09ec1231dad249462b33bf3f109208e57dac",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/spi.js",
+    "source": "\"Unknown device\\n\"",
+    "translation": "\"Neznama zarizeni\\n\"",
+    "context": "= = 0 x4014 ) { addText ( ) ; } else { addText ( <TEXT> ) ; } eventLoop . subscribe ( gui",
+    "origin": "existing"
+  },
+  {
+    "id": "55e7df36fbde4d70727033ce114fe867ab9dcc13e6d5232188b3ffc828ad0e4b",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/storage.js",
+    "source": "\"File exists:\"",
+    "translation": "\"Soubor existuje:\"",
+    "context": "let storage = require ( ) ; let path = ; print ( <TEXT> , storage . fileExists ( path ) )",
+    "origin": "existing"
+  },
+  {
+    "id": "be2857f5fa31cd36023e001b45eaebad148d9dc9c5a461174653bbe558186788",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/storage.js",
+    "source": "\"Writing...\"",
+    "translation": "\"Zapisuji...\"",
+    "context": "; print ( , storage . fileExists ( path ) ) ; print ( <TEXT> ) ; let file = storage . openFile",
+    "origin": "existing"
+  },
+  {
+    "id": "d1c456dcf228b7a61e2a128ceb9ebbdce8bcff873f0af0eb3d46e1cedcc6b688",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/storage.js",
+    "source": "\"File exists:\"",
+    "translation": "\"Soubor existuje:\"",
+    "context": "; file . write ( ) ; file . close ( ) ; print ( <TEXT> , storage . fileExists ( path ) )",
+    "origin": "existing"
+  },
+  {
+    "id": "a8ab0f526f98673c031039325d08df03c68ce8a5f31672b1f97123a987eef318",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/storage.js",
+    "source": "\"Reading...\"",
+    "translation": "\"Ctu...\"",
+    "context": "; file . write ( ) ; file . close ( ) ; print ( <TEXT> ) ; file = storage . openFile (",
+    "origin": "existing"
+  },
+  {
+    "id": "373127ec353728cc2a54aa671a13abad6514a10db65a3c74d95aafb1514134a4",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/storage.js",
+    "source": "\"Removing...\"",
+    "translation": "\"Odstranuji...\"",
+    "context": "128 ) ; file . close ( ) ; print ( text ) ; print ( <TEXT> ) storage . remove ( path ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "0a2755ef8bb32c7ec5d363826e2b683fb4983e65fac5ef6f712df7a6063adf2c",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/storage.js",
+    "source": "\"Done\"",
+    "translation": "\"Hotovo\"",
+    "context": "text ) ; print ( ) storage . remove ( path ) ; print ( <TEXT> )",
+    "origin": "existing"
+  },
+  {
+    "id": "0d427d650144339f42dd5286e7967380b93c45380408c018f8109e90547194bb",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/stringutils.js",
+    "source": "\"Length of text: \"",
+    "translation": "\"Delka textu: \"",
+    "context": "let sampleText = ; let lengthOfText = <TEXT> + sampleText . length . toString ( )",
+    "origin": "existing"
+  },
+  {
+    "id": "2dda0e690fe63fa312f3b23fab3ac2848e89ae0414b918c84c82ea71e086d5f0",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/subghz.js",
+    "source": "\"rssi: \"",
+    "translation": "\"Sila signalu: \"",
+    "context": ". getFrequency ( ) ; let ext = subghz . isExternal ( ) ; print ( <TEXT> , rssi , , , freq",
+    "origin": "existing"
+  },
+  {
+    "id": "2ed01ba933fcccc8b0a7a4df674ed083a95a6ec7349b5f56690aeb1aa3791373",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/subghz.js",
+    "source": "\"Sending 0.sub\"",
+    "translation": "\"Odesilam soubor 0.sub\"",
+    "context": "changeFrequency ( 433920000 ) ; printRXline ( ) ; delay ( 1000 ) ; print ( <TEXT> ) subghz . transmitFile ( ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "51b39b1f4611c0b6b5cd6bcbceaaa01d906a161e0f78f49919b714363bac4bd4",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/subghz.js",
+    "source": "\"Send success\"",
+    "translation": "\"Odeslani dokonceno\"",
+    "context": "1000 ) ; print ( ) subghz . transmitFile ( ) ; print ( <TEXT> ) ; delay ( 1000 ) ; changeFrequency",
+    "origin": "existing"
+  },
+  {
+    "id": "b16a5a9c646679207ddf1d1718a30572dad1f1b69d26b287aef202f8174c72f0",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/usbdisk.js",
+    "source": "\"Disk image '128MB' already exists\"",
+    "translation": "\"Obraz disku '128MB' uz existuje\"",
+    "context": "imageExisted = storage . fileExists ( imagePath ) ; if ( imageExisted ) { print ( <TEXT> ) ; } else { if ( doesSdkSupport",
+    "origin": "existing"
+  },
+  {
+    "id": "105fc691cf36c5dd0e7114467c8b2c5da7dd9d311557f456038a5c0a32adf59e",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/usbdisk.js",
+    "source": "\"Creating disk image '128MB'...\"",
+    "translation": "\"Vytvarim obraz disku '128MB'...\"",
+    "context": "; } else { if ( doesSdkSupport ( [ ] ) ) { print ( <TEXT> ) ; usbdisk . createImage ( imagePath ,",
+    "origin": "existing"
+  },
+  {
+    "id": "bc9ccaceb51fb964f3edcf3e2edec83f2a38a782db54ff155639d4a1cbbbb749",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/usbdisk.js",
+    "source": "\"Disk image '128MB' not present, can't auto-create\"",
+    "translation": "\"Obraz disku '128MB' neexistuje a nelze ho automaticky vytvorit\"",
+    "context": ") ; usbdisk . createImage ( imagePath , imageSize ) ; } else { die ( <TEXT> ) ; } } print ( )",
+    "origin": "existing"
+  },
+  {
+    "id": "067dfc0d302fc96b5d16f2caef17d0d98b57288d3267c058b9435e4146817bae",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/usbdisk.js",
+    "source": "\"Starting UsbDisk...\"",
+    "translation": "\"Spoustim UsbDisk...\"",
+    "context": ", imageSize ) ; } else { die ( ) ; } } print ( <TEXT> ) ; usbdisk . start ( )",
+    "origin": "existing"
+  },
+  {
+    "id": "81008db81fd3e9a2e1a573a9d434b48fc41713d833d07f32107c31c73cd924d7",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/usbdisk.js",
+    "source": "\"Started, waiting until ejected...\"",
+    "translation": "\"Spusteno, cekam na vysunuti...\"",
+    "context": "} } print ( ) ; usbdisk . start ( ) ; print ( <TEXT> ) ; while ( ! usbdisk . wasEjected",
+    "origin": "existing"
+  },
+  {
+    "id": "3e2a8b6c153418cc20b06169c13908e12840783d86124e5a6a8d1bd79f3d80c4",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/usbdisk.js",
+    "source": "\"Ejected, stopping UsbDisk...\"",
+    "translation": "\"Vysunuto, zastavuji UsbDisk...\"",
+    "context": "! usbdisk . wasEjected ( ) ) { delay ( 1000 ) ; } print ( <TEXT> ) ; usbdisk . stop ( ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "8cec86944f510d928894b659a1fbc8f9815113c554e54eb38513627232c81bed",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/usbdisk.js",
+    "source": "\"Removing disk image...\"",
+    "translation": "\"Odstranuji obraz disku...\"",
+    "context": ") ; usbdisk . stop ( ) ; if ( ! imageExisted ) { print ( <TEXT> ) ; storage . remove ( imagePath )",
+    "origin": "existing"
+  },
+  {
+    "id": "71520eacbf3127a62fe2a69cfc27fb07ebcd865e2d34ec2097298c4af973f482",
+    "path": "applications/main/extra_resources/resources/apps/Scripts/js_examples/usbdisk.js",
+    "source": "\"Done\"",
+    "translation": "\"Hotovo\"",
+    "context": "{ print ( ) ; storage . remove ( imagePath ) ; } print ( <TEXT> ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "7bfaebf1f31c3b594a3ddd370d32e76a5576689a49755c8e03ab1af867ddda87",
+    "path": "applications/main/gpio/gpio_items.c",
+    "source": "\"ALL\"",
+    "translation": "\"VSE\"",
+    "context": "+ 1 ) ; if ( index = = items - > count ) { return <TEXT> ; } else { return items - >",
+    "origin": "existing"
+  },
+  {
+    "id": "979deb73ad40f58ea92d1a65265141e2f36db2e5ba1ba9c295c6c9cb5ba99823",
+    "path": "applications/main/gpio/scenes/gpio_scene_start.c",
+    "source": "\"OFF\"",
+    "translation": "\"VYPNUTO\"",
+    "context": "GpioOtgOn , GpioOtgSettingsNum , } ; const char * const gpio_otg_text [ GpioOtgSettingsNum ] = { <TEXT> , , } ; static void gpio_scene_start_var_list_enter_callback",
+    "origin": "existing"
+  },
+  {
+    "id": "a353479b75ab37a79f4e9edf6f2265c9d4fce60b005287f70f76232330bc64e3",
+    "path": "applications/main/gpio/scenes/gpio_scene_start.c",
+    "source": "\"ON\"",
+    "translation": "\"ZAPNUTO\"",
+    "context": "GpioOtgSettingsNum , } ; const char * const gpio_otg_text [ GpioOtgSettingsNum ] = { , <TEXT> , } ; static void gpio_scene_start_var_list_enter_callback ( void",
+    "origin": "existing"
+  },
+  {
+    "id": "55452f85ac9ebe627b1c19973fb4b3405a264316815fc141801abdd8cd69c907",
+    "path": "applications/main/gpio/scenes/gpio_scene_start.c",
+    "source": "\"USB-UART Bridge\"",
+    "translation": "\"Most USB-UART\"",
+    "context": "* item ; variable_item_list_set_enter_callback ( var_item_list , gpio_scene_start_var_list_enter_callback , app ) ; variable_item_list_add ( var_item_list , <TEXT> , 0 , NULL , NULL ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "c99d84745dd37877aeac16ed7f099b293f1889399d255c09c6c628f4418b4bc2",
+    "path": "applications/main/gpio/scenes/gpio_scene_start.c",
+    "source": "\"GPIO Manual Control\"",
+    "translation": "\"Rucni ovladani GPIO\"",
+    "context": "( var_item_list , , 0 , NULL , NULL ) ; variable_item_list_add ( var_item_list , <TEXT> , 0 , NULL , NULL ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "71a3693e03493b5c4f9de513cd000255eceeb0a6bb6ebdaba872590ddeb575df",
+    "path": "applications/main/gpio/scenes/gpio_scene_start.c",
+    "source": "\"5V on GPIO\"",
+    "translation": "\"5 V na GPIO\"",
+    "context": ", , 0 , NULL , NULL ) ; item = variable_item_list_add ( var_item_list , <TEXT> , GpioOtgSettingsNum , gpio_scene_start_var_list_change_callback , app ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "16cce3eaeb25d4f048232dd34b653b1252ecbefb8f6462c9eb2b032ef176601c",
+    "path": "applications/main/gpio/scenes/gpio_scene_usb_uart.c",
+    "source": "\"Exit\"",
+    "translation": "\"Odejit\"",
+    "context": "app - > dialog ; dialog_ex_set_context ( dialog , app ) ; dialog_ex_set_left_button_text ( dialog , <TEXT> ) ; dialog_ex_set_right_button_text ( dialog , )",
+    "origin": "existing"
+  },
+  {
+    "id": "a63e80aeb042e444833ba8f1406501b695eeedf51442154066fc665ca8a37580",
+    "path": "applications/main/gpio/scenes/gpio_scene_usb_uart.c",
+    "source": "\"Stay\"",
+    "translation": "\"Zustat\"",
+    "context": "dialog , app ) ; dialog_ex_set_left_button_text ( dialog , ) ; dialog_ex_set_right_button_text ( dialog , <TEXT> ) ; dialog_ex_set_header ( dialog , ,",
+    "origin": "existing"
+  },
+  {
+    "id": "36ace0dd150f279fb92a28cb6ebe6e14de3cc6ea6ecba591d24db8d23bb6b9c3",
+    "path": "applications/main/gpio/scenes/gpio_scene_usb_uart.c",
+    "source": "\"Exit USB-UART?\"",
+    "translation": "\"Ukoncit USB-UART?\"",
+    "context": "dialog , ) ; dialog_ex_set_right_button_text ( dialog , ) ; dialog_ex_set_header ( dialog , <TEXT> , 22 , 12 , AlignLeft , AlignTop",
+    "origin": "existing"
+  },
+  {
+    "id": "8e69afc436ad58ac63d061ce561b4a6163e340d1b8ab171fac606156437a36f8",
+    "path": "applications/main/gpio/scenes/gpio_scene_usb_uart_close_rpc.c",
+    "source": "\"Connection\\nIs Active!\"",
+    "translation": "\"Spojeni\\nje aktivni!\"",
+    "context": "( app - > widget , 3 , 2 , AlignLeft , AlignTop , FontPrimary , <TEXT> ) ; widget_add_string_multiline_element ( app - > widget",
+    "origin": "existing"
+  },
+  {
+    "id": "cacb93933f451fc8cfdb2d76faa6f89139e57ae6f71995d2dfb7d586d793bf70",
+    "path": "applications/main/gpio/scenes/gpio_scene_usb_uart_close_rpc.c",
+    "source": "\"Disconnect from\\nPC or phone to\\nuse this function.\"",
+    "translation": "\"Pro pouziti funkce\\nodpoj PC nebo\\ntelefon.\"",
+    "context": "( app - > widget , 3 , 30 , AlignLeft , AlignTop , FontSecondary , <TEXT> ) ; view_dispatcher_switch_to_view ( app - > view_dispatcher",
+    "origin": "existing"
+  },
+  {
+    "id": "7a2ad833ac9f19c386cb447e2b8a007b3146ff4086cef1e08c341f88be57aa5c",
+    "path": "applications/main/gpio/scenes/gpio_scene_usb_uart_config.c",
+    "source": "\"None\"",
+    "translation": "\"Zadny\"",
+    "context": "= { , } ; static const char * flow_pins [ ] = { <TEXT> , , , } ;",
+    "origin": "existing"
+  },
+  {
+    "id": "db4c63c5d9a94c4c7eb968d20b3777d67d06be90e45bdd8d0b910732afb3a867",
+    "path": "applications/main/gpio/scenes/gpio_scene_usb_uart_config.c",
+    "source": "\"Host\"",
+    "translation": "\"Dle hostitele\"",
+    "context": ", , } ; static const char * baudrate_mode [ ] = { <TEXT> } ; static const uint32_t baudrate_list [ ]",
+    "origin": "existing"
+  },
+  {
+    "id": "e9ca33ae0eb67443e9eae6cbaf8fdfada7ca26c202d62722914cd89f0924d9fa",
+    "path": "applications/main/gpio/scenes/gpio_scene_usb_uart_config.c",
+    "source": "\"None\"",
+    "translation": "\"Zadny\"",
+    "context": ", 460800 , 921600 , } ; static const char * software_de_re [ ] = { <TEXT> , } ; bool gpio_scene_usb_uart_cfg_on_event ( void",
+    "origin": "existing"
+  },
+  {
+    "id": "a95a34a6a7d9ed0258dad0f344b1f843fdf6562f5d7beecdf4e0e6ce87741757",
+    "path": "applications/main/gpio/scenes/gpio_scene_usb_uart_config.c",
+    "source": "\"USB Channel\"",
+    "translation": "\"Kanal USB\"",
+    "context": "VariableItem * item ; char br_text [ 8 ] ; item = variable_item_list_add ( var_item_list , <TEXT> , 2 , line_vcp_cb , app ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "8591f42cba9affa9999296ca5c124748948981274304dda4f0cd8b634ab89c82",
+    "path": "applications/main/gpio/scenes/gpio_scene_usb_uart_config.c",
+    "source": "\"Baudrate\"",
+    "translation": "\"Rychlost\"",
+    "context": "app - > usb_uart_cfg - > vcp_ch ] ) ; item = variable_item_list_add ( var_item_list , <TEXT> , sizeof ( baudrate_list ) / sizeof (",
+    "origin": "existing"
+  },
+  {
+    "id": "f87a6b9d5ea0aa31fffca6c33ac895d0e0021e65f9a555624ece43ddfd0cb41d",
+    "path": "applications/main/gpio/scenes/gpio_scene_usb_uart_config.c",
+    "source": "\"UART Pins\"",
+    "translation": "\"Piny UART\"",
+    "context": "- > usb_uart_cfg - > baudrate_mode ] ) ; } item = variable_item_list_add ( var_item_list , <TEXT> , 2 , line_port_cb , app ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "ce4afbede4ebb22221cb94f007987ff75c7e0b17d359d9748b7a3c4dee5b20ac",
+    "path": "applications/main/gpio/scenes/gpio_scene_usb_uart_config.c",
+    "source": "\"RTS/DTR Pins\"",
+    "translation": "\"Piny RTS/DTR\"",
+    "context": "app - > usb_uart_cfg - > uart_ch ] ) ; item = variable_item_list_add ( var_item_list , <TEXT> , COUNT_OF ( flow_pins ) , line_flow_cb ,",
+    "origin": "existing"
+  },
+  {
+    "id": "0a6407057dc1542251a98f5326b29e638ac166d0c21ec43555e58b897cb4104e",
+    "path": "applications/main/gpio/scenes/gpio_scene_usb_uart_config.c",
+    "source": "\"DE/RE Pin\"",
+    "translation": "\"Pin DE/RE\"",
+    "context": "> var_item_flow = item ; line_ensure_flow_invariant ( app ) ; item = variable_item_list_add ( var_item_list , <TEXT> , COUNT_OF ( software_de_re ) , line_software_de_re_cb ,",
+    "origin": "existing"
+  },
+  {
+    "id": "0db194f84c13382139ce68e3a9c77f63d21cadbd73f617d89bd3b345da366675",
+    "path": "applications/main/gpio/views/gpio_test.c",
+    "source": "\"GPIO Output Mode Test\"",
+    "translation": "\"Test vystupniho rezimu GPIO\"",
+    "context": ", FontPrimary ) ; elements_multiline_text_aligned ( canvas , 64 , 2 , AlignCenter , AlignTop , <TEXT> ) ; canvas_set_font ( canvas , FontSecondary )",
+    "origin": "existing"
+  },
+  {
+    "id": "ffdd8137b0e2ef807fad8814e6bb7b0788c9ddf700575e900f392c1bb8c4dcde",
+    "path": "applications/main/gpio/views/gpio_test.c",
+    "source": "\"Press < or > to change pin\"",
+    "translation": "\"Stiskni < nebo > pro zmenu pinu\"",
+    "context": ", FontSecondary ) ; elements_multiline_text_aligned ( canvas , 64 , 16 , AlignCenter , AlignTop , <TEXT> ) ; elements_multiline_text_aligned ( canvas , 64 ,",
+    "origin": "existing"
+  },
+  {
+    "id": "6cd6adc6b4fc92dca533e5f62aeee25ee4b473dbec664b503ad616ae189409f4",
+    "path": "applications/main/gpio/views/gpio_usb_uart.c",
+    "source": "\"Config\"",
+    "translation": "\"Konfig.\"",
+    "context": "GpioUsbUartModel * model = _model ; char temp_str [ 18 ] ; elements_button_left ( canvas , <TEXT> ) ; canvas_draw_line ( canvas , 2 ,",
+    "origin": "existing"
+  },
+  {
+    "id": "222d92742fb0a61781988ff5bf8c57c3c4e1fd23e6c89be9be826f70ce27c5ab",
+    "path": "applications/main/gpio/views/gpio_usb_uart.c",
+    "source": "\"USB Serial\"",
+    "translation": "\"USB UART\"",
+    "context": "; canvas_set_font ( canvas , FontPrimary ) ; canvas_draw_str ( canvas , 2 , 9 , <TEXT> ) ; canvas_draw_str ( canvas , 3 ,",
+    "origin": "existing"
+  },
+  {
+    "id": "2f0d58efd02a95cefb0d3ebabb817deb966ecff5253d01f0754025dd6a2095a3",
+    "path": "applications/main/gpio/views/gpio_usb_uart.c",
+    "source": "\"Baud: ????\"",
+    "translation": "\"Rychl.: ????\"",
+    "context": "if ( model - > baudrate = = 0 ) snprintf ( temp_str , 18 , <TEXT> ) ; else snprintf ( temp_str , 18",
+    "origin": "existing"
+  },
+  {
+    "id": "2530d25b17d3fb0460ec78400b5d41a08d4827e39f38c7752db3709537c595af",
+    "path": "applications/main/gpio/views/gpio_usb_uart.c",
+    "source": "\"Baud: %lu\"",
+    "translation": "\"Rychl.: %lu\"",
+    "context": "snprintf ( temp_str , 18 , ) ; else snprintf ( temp_str , 18 , <TEXT> , model - > baudrate ) ; canvas_draw_str",
+    "origin": "existing"
+  },
+  {
+    "id": "4db2d2976f9a1fbc0b0ba3749b5b44902ab42530ae6565c27b59dae11f59fc7a",
+    "path": "applications/main/ibutton/ibutton.c",
+    "source": "\"Cannot create\\napp folder\"",
+    "translation": "\"Nelze vytvorit\\nslozku aplikace\"",
+    "context": "! storage_simply_mkdir ( storage , IBUTTON_APP_FOLDER ) ) { dialog_message_show_storage_error ( ibutton - > dialogs , <TEXT> ) ; } furi_record_close ( RECORD_STORAGE ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "8bc5b7a207d36235baf41f07251d29f991ea3d1ab7efdc39fcef9ded7d34e530",
+    "path": "applications/main/ibutton/ibutton.c",
+    "source": "\"Cannot load\\nkey file\"",
+    "translation": "\"Nelze nacist\\nsoubor klice\"",
+    "context": ") ; } else if ( show_error ) { dialog_message_show_storage_error ( ibutton - > dialogs , <TEXT> ) ; } return success ; } bool",
+    "origin": "existing"
+  },
+  {
+    "id": "423c5f03576856ac58487ff0d43344f2c2f775a0aecd880d05621094de8f240c",
+    "path": "applications/main/ibutton/ibutton.c",
+    "source": "\"Cannot save\\nkey file\"",
+    "translation": "\"Nelze ulozit\\nsoubor klice\"",
+    "context": ") ) ; if ( ! success ) { dialog_message_show_storage_error ( ibutton - > dialogs , <TEXT> ) ; } return success ; } bool",
+    "origin": "existing"
+  },
+  {
+    "id": "da60efbb9ef2ec34330e31e4e3614a423aa07f02d53e077711deb2237078494b",
+    "path": "applications/main/ibutton/ibutton_cli.c",
+    "source": "\"Usage:\\r\\n\"",
+    "translation": "\"Pouziti:\\r\\n\"",
+    "context": "< ibutton / ibutton_protocols . h > static void ibutton_cli_print_usage ( void ) { printf ( <TEXT> ) ; printf ( ) ; printf",
+    "origin": "existing"
+  },
+  {
+    "id": "ae6de0fe18c8b2d35f67fdc4d4ac43b30b8939030c6516099aaf7b5ab5be232b",
+    "path": "applications/main/ibutton/ibutton_cli.c",
+    "source": "\"\\t<key_type> choose from:\\r\\n\"",
+    "translation": "\"\\t<key_type> vyber z:\\r\\n\"",
+    "context": "( ) ; printf ( ) ; printf ( ) ; printf ( <TEXT> ) ; printf ( ) ; printf",
+    "origin": "existing"
+  },
+  {
+    "id": "e28b660d2818e1f26e164713791efe726953482f9e43b92f0b3a0b1bc4b3f09e",
+    "path": "applications/main/ibutton/ibutton_cli.c",
+    "source": "\"\\tDallas (8 bytes key_data)\\r\\n\"",
+    "translation": "\"\\tDallas (8 bajtu key_data)\\r\\n\"",
+    "context": "( ) ; printf ( ) ; printf ( ) ; printf ( <TEXT> ) ; printf ( ) ; printf",
+    "origin": "existing"
+  },
+  {
+    "id": "6b8207d942e87b1682e169653ed147373a352f0447f29d435c94c10013385d54",
+    "path": "applications/main/ibutton/ibutton_cli.c",
+    "source": "\"\\tCyfral (2 bytes key_data)\\r\\n\"",
+    "translation": "\"\\tCyfral (2 bajty key_data)\\r\\n\"",
+    "context": "( ) ; printf ( ) ; printf ( ) ; printf ( <TEXT> ) ; printf ( ) ; printf",
+    "origin": "existing"
+  },
+  {
+    "id": "d34ad2c7414862625c46e4c16f8a5058d6a15c131c413e9bc07ec551d9785732",
+    "path": "applications/main/ibutton/ibutton_cli.c",
+    "source": "\"\\tMetakom (4 bytes key_data), must contain correct parity\\r\\n\"",
+    "translation": "\"\\tMetakom (4 bajty key_data), musi mit spravnou paritu\\r\\n\"",
+    "context": "( ) ; printf ( ) ; printf ( ) ; printf ( <TEXT> ) ; printf ( ) ; }",
+    "origin": "existing"
+  },
+  {
+    "id": "a95dcd308e0f2f4317a87cf4114d67a8fbefd355f14aada75f81cfb229892cd0",
+    "path": "applications/main/ibutton/ibutton_cli.c",
+    "source": "\"\\t<key_data> are hex-formatted\\r\\n\"",
+    "translation": "\"\\t<key_data> je v hexadecimalnim tvaru\\r\\n\"",
+    "context": "( ) ; printf ( ) ; printf ( ) ; printf ( <TEXT> ) ; } static bool ibutton_cli_parse_key ( iButtonProtocols",
+    "origin": "existing"
+  },
+  {
+    "id": "5255166252130cbae151b6c556ad091f17227189b972881548615e504f957256",
+    "path": "applications/main/ibutton/ibutton_cli.c",
+    "source": "\"Reading iButton...\\r\\nPress Ctrl+C to abort\\r\\n\"",
+    "translation": "\"Ctu iButton...\\r\\nStiskni Ctrl+C pro preruseni\\r\\n\"",
+    "context": "ibutton_worker_start_thread ( worker ) ; ibutton_worker_read_set_callback ( worker , ibutton_cli_worker_read_cb , event ) ; printf ( <TEXT> ) ; ibutton_worker_read_start ( worker , key )",
+    "origin": "existing"
+  },
+  {
+    "id": "0504225eaefa407209a27fca3207fe472c7bc27c936416fc1e6f948f6a8aa2f2",
+    "path": "applications/main/ibutton/ibutton_cli.c",
+    "source": "\"Writing key \"",
+    "translation": "\"Zapisuji klic \"",
+    "context": ") ) & iButtonProtocolFeatureWriteId ) ) { ibutton_cli_print_usage ( ) ; break ; } printf ( <TEXT> ) ; ibutton_cli_print_key ( protocols , key )",
+    "origin": "existing"
+  },
+  {
+    "id": "1ae4ddb9c40d831b161d56984b64fa64c3389f629a89b3a97d5134af5d95402b",
+    "path": "applications/main/ibutton/ibutton_cli.c",
+    "source": "\"Press Ctrl+C to abort\\r\\n\"",
+    "translation": "\"Stiskni Ctrl+C pro preruseni\\r\\n\"",
+    "context": "; } printf ( ) ; ibutton_cli_print_key ( protocols , key ) ; printf ( <TEXT> ) ; ibutton_worker_set_write_targets ( worker , ibutton_settings_get_write_targets (",
+    "origin": "existing"
+  },
+  {
+    "id": "071c03c5888ac13842ead7d9bd15d9ffff21870c2602ff59ff14e5d34ebfe3f7",
+    "path": "applications/main/ibutton/ibutton_cli.c",
+    "source": "\"Write success\\r\\n\"",
+    "translation": "\"Zapis uspesny\\r\\n\"",
+    "context": "result = = iButtonWorkerWriteSameKey | | write_context . result = = iButtonWorkerWriteOK ) { printf ( <TEXT> ) ; break ; } else if (",
+    "origin": "existing"
+  },
+  {
+    "id": "dd9e8492528291e26fa3e6113b803fc6f7d973dba08cdc2cf95a9dcbd941ec08",
+    "path": "applications/main/ibutton/ibutton_cli.c",
+    "source": "\"Write fail\\r\\n\"",
+    "translation": "\"Zapis selhal\\r\\n\"",
+    "context": "break ; } else if ( write_context . result = = iButtonWorkerWriteCannotWrite ) { printf ( <TEXT> ) ; break ; } else if (",
+    "origin": "existing"
+  },
+  {
+    "id": "24855bbfce0298abeacc3279f7cc7ef4f1fc6e04bd1ab08f5afc024c2eebb321",
+    "path": "applications/main/ibutton/ibutton_cli.c",
+    "source": "\"Every blank that can write it is disabled in iButton -> Settings \"",
+    "translation": "\"Vsechny zapisovatelne klice jsou vypnute v iButton -> Nastaveni \"",
+    "context": "break ; } else if ( write_context . result = = iButtonWorkerWriteNoEnabledTarget ) { printf ( <TEXT> ) ; break ; } } if",
+    "origin": "existing"
+  },
+  {
+    "id": "4b8d9e2bb7e64b950b0bcc5c14dd32ff7523ab016138a41549cacb1b93583b23",
+    "path": "applications/main/ibutton/ibutton_cli.c",
+    "source": "\"-> Write Blanks.\\r\\n\"",
+    "translation": "\"-> Zapisovatelne klice.\\r\\n\"",
+    "context": "; } else if ( write_context . result = = iButtonWorkerWriteNoEnabledTarget ) { printf ( <TEXT> ) ; break ; } } if (",
+    "origin": "existing"
+  },
+  {
+    "id": "a4aed55507c788cc1d0c075366bf72461e3287e4dfb092c3a29fb3b5bc25dd89",
+    "path": "applications/main/ibutton/ibutton_cli.c",
+    "source": "\"Emulating key \"",
+    "translation": "\"Emuluji klic \"",
+    "context": ", key , args ) ) { ibutton_cli_print_usage ( ) ; break ; } printf ( <TEXT> ) ; ibutton_cli_print_key ( protocols , key )",
+    "origin": "existing"
+  },
+  {
+    "id": "99e59cac370c9ab644a1dc527fc6a378d1e41ac9e7e636cb4d483c5b3e005c67",
+    "path": "applications/main/ibutton/ibutton_cli.c",
+    "source": "\"Press Ctrl+C to abort\\r\\n\"",
+    "translation": "\"Stiskni Ctrl+C pro preruseni\\r\\n\"",
+    "context": "; } printf ( ) ; ibutton_cli_print_key ( protocols , key ) ; printf ( <TEXT> ) ; ibutton_worker_emulate_start ( worker , key )",
+    "origin": "existing"
+  },
+  {
+    "id": "608befea164203d4a9d4738594da9950378713d4366026cc0a41ff646aaacd21",
+    "path": "applications/main/ibutton/plugins/settings/ibutton_settings_write_targets.c",
+    "source": "\"ON\"",
+    "translation": "\"Zapnuto\"",
+    "context": "enabled = variable_item_get_current_value_index ( item ) ! = 0 ; variable_item_set_current_value_text ( item , enabled ? <TEXT> : ) ; if ( enabled )",
+    "origin": "existing"
+  },
+  {
+    "id": "f8f286de0c800c734324367aa1baa317e1d953348d69f6a572d9934a1a8ba8e1",
+    "path": "applications/main/ibutton/plugins/settings/ibutton_settings_write_targets.c",
+    "source": "\"OFF\"",
+    "translation": "\"Vypnuto\"",
+    "context": "variable_item_get_current_value_index ( item ) ! = 0 ; variable_item_set_current_value_text ( item , enabled ? : <TEXT> ) ; if ( enabled ) { page",
+    "origin": "existing"
+  },
+  {
+    "id": "fd85df60169dfd66fa12e9a158b58c3903f78f22964a14f173da8863efe9af03",
+    "path": "applications/main/ibutton/plugins/settings/ibutton_settings_write_targets.c",
+    "source": "\"ON\"",
+    "translation": "\"Zapnuto\"",
+    "context": "( item , enabled ? 1 : 0 ) ; variable_item_set_current_value_text ( item , enabled ? <TEXT> : ) ; } variable_item_list_set_enter_callback ( list",
+    "origin": "existing"
+  },
+  {
+    "id": "a1f6b34c1fa97d931845ef6bf0cb733afdaa0e2c7f7050864f94975e302b53fd",
+    "path": "applications/main/ibutton/plugins/settings/ibutton_settings_write_targets.c",
+    "source": "\"OFF\"",
+    "translation": "\"Vypnuto\"",
+    "context": ", enabled ? 1 : 0 ) ; variable_item_set_current_value_text ( item , enabled ? : <TEXT> ) ; } variable_item_list_set_enter_callback ( list , ibutton_settings_write_targets_entered",
+    "origin": "existing"
+  },
+  {
+    "id": "a3e2e7ba3a2668b92ebe6c2a5f0b35a9abc00c0d2661e0e56bb4590f9b2293c8",
+    "path": "applications/main/ibutton/scenes/ibutton_scene_add_value.c",
+    "source": "\"Enter the key\"",
+    "translation": "\"Zadej klic\"",
+    "context": "context ) { iButton * ibutton = context ; byte_input_set_header_text ( ibutton - > byte_input , <TEXT> ) ; iButtonEditableData editable_data ; ibutton_protocols_get_editable_data ( ibutton",
+    "origin": "existing"
+  },
+  {
+    "id": "34fbdcb807997aff2c05a52e5d27f9fe593a5c8cd630aa1e9c9eb61187acdfd5",
+    "path": "applications/main/ibutton/scenes/ibutton_scene_delete_confirm.c",
+    "source": "\"Back\"",
+    "translation": "\"Zpet\"",
+    "context": ") ; FuriString * uid = furi_string_alloc ( ) ; widget_add_button_element ( widget , GuiButtonTypeLeft , <TEXT> , ibutton_widget_callback , context ) ; widget_add_button_element (",
+    "origin": "existing"
+  },
+  {
+    "id": "49d2e3fae1994ad78b3859eeb7397b696f65bf8766362d0b4d1589f317ec8e8a",
+    "path": "applications/main/ibutton/scenes/ibutton_scene_delete_confirm.c",
+    "source": "\"Delete\"",
+    "translation": "\"Smazat\"",
+    "context": ", GuiButtonTypeLeft , , ibutton_widget_callback , context ) ; widget_add_button_element ( widget , GuiButtonTypeRight , <TEXT> , ibutton_widget_callback , context ) ; furi_string_printf (",
+    "origin": "existing"
+  },
+  {
+    "id": "eb1e225ae0a546f8597c223d0cae81abc157d35ff16fadf1689b3d505a630c75",
+    "path": "applications/main/ibutton/scenes/ibutton_scene_delete_confirm.c",
+    "source": "\"Cannot delete\\nkey file\"",
+    "translation": "\"Nelze smazat\\nsoubor klice\"",
+    "context": "( scene_manager , iButtonSceneDeleteSuccess ) ; } else { dialog_message_show_storage_error ( ibutton - > dialogs , <TEXT> ) ; scene_manager_previous_scene ( scene_manager ) ; }",
+    "origin": "existing"
+  },
+  {
+    "id": "ffac877c4023590bdf9153f4b05a761ac0ec6d970d5ec481ca89f9c96fe73275",
+    "path": "applications/main/ibutton/scenes/ibutton_scene_delete_success.c",
+    "source": "\"Deleted\"",
+    "translation": "\"Smazano\"",
+    "context": "popup_set_icon ( popup , 0 , 2 , & I_DolphinMafia_119x62 ) ; popup_set_header ( popup , <TEXT> , 80 , 19 , AlignLeft , AlignBottom",
+    "origin": "existing"
+  },
+  {
+    "id": "b81fe14e4e7ea6fb597d32357a1b96950f71dc36f79f5df6d4f3babc8d75f841",
+    "path": "applications/main/ibutton/scenes/ibutton_scene_emulate.c",
+    "source": "\"Unsaved Key\"",
+    "translation": "\"Neulozeny klic\"",
+    "context": "protocols , ibutton_key_get_protocol_id ( key ) ) , furi_string_empty ( ibutton - > file_path ) ? <TEXT> : ibutton - > key_name ) ; widget_add_text_box_element",
+    "origin": "existing"
+  },
+  {
+    "id": "3b993df5ea8a695156efdb25c606d6fc3029ae389b64fb29b0e5069b5bce76d8",
+    "path": "applications/main/ibutton/scenes/ibutton_scene_emulate.c",
+    "source": "\"Emulating\"",
+    "translation": "\"Emuluji\"",
+    "context": ") ; widget_add_string_multiline_element ( widget , 88 , 10 , AlignCenter , AlignTop , FontPrimary , <TEXT> ) ; ibutton_worker_emulate_set_callback ( ibutton - > worker",
+    "origin": "existing"
+  },
+  {
+    "id": "c4e19b7a1248af70f359401af763bed955bafe2a247f4de335304b89f5db7ff6",
+    "path": "applications/main/ibutton/scenes/ibutton_scene_exit_confirm.c",
+    "source": "\"Exit\"",
+    "translation": "\"Odejit\"",
+    "context": "; Widget * widget = ibutton - > widget ; widget_add_button_element ( widget , GuiButtonTypeLeft , <TEXT> , ibutton_scene_exit_confirm_widget_callback , ibutton ) ; widget_add_button_element (",
+    "origin": "existing"
+  },
+  {
+    "id": "561ed6cba99cd61708b386ddef910ca5284d6e1f484bc888bae2bc6d2005cd36",
+    "path": "applications/main/ibutton/scenes/ibutton_scene_exit_confirm.c",
+    "source": "\"Stay\"",
+    "translation": "\"Zustat\"",
+    "context": ", GuiButtonTypeLeft , , ibutton_scene_exit_confirm_widget_callback , ibutton ) ; widget_add_button_element ( widget , GuiButtonTypeRight , <TEXT> , ibutton_scene_exit_confirm_widget_callback , ibutton ) ; widget_add_string_element (",
+    "origin": "existing"
+  },
+  {
+    "id": "ce9db5b445ed046435a5288ad9f692683221758a7422ca1c95536d56f79cb3c5",
+    "path": "applications/main/ibutton/scenes/ibutton_scene_exit_confirm.c",
+    "source": "\"Exit to iButton Menu?\"",
+    "translation": "\"Opustit nabidku iButton?\"",
+    "context": ") ; widget_add_string_element ( widget , 64 , 19 , AlignCenter , AlignBottom , FontPrimary , <TEXT> ) ; widget_add_string_element ( widget , 64 ,",
+    "origin": "existing"
+  },
+  {
+    "id": "4e7bdcc7c31a0a7478fdeccbcbac0eea7aee42d2e79800989b26dd4e785e765d",
+    "path": "applications/main/ibutton/scenes/ibutton_scene_exit_confirm.c",
+    "source": "\"All unsaved data will be lost!\"",
+    "translation": "\"Neulozena data budou ztracena!\"",
+    "context": ") ; widget_add_string_element ( widget , 64 , 31 , AlignCenter , AlignBottom , FontSecondary , <TEXT> ) ; view_dispatcher_switch_to_view ( ibutton - > view_dispatcher",
+    "origin": "existing"
+  },
+  {
+    "id": "9405a8bf3f175b88eb99dfac4c8889479833d36e78e2daba95b5bc804ee316d7",
+    "path": "applications/main/ibutton/scenes/ibutton_scene_info.c",
+    "source": "\"More\"",
+    "translation": "\"Vice\"",
+    "context": "- > protocols , protocol_id ) & iButtonProtocolFeatureExtData ) { widget_add_button_element ( widget , GuiButtonTypeRight , <TEXT> , ibutton_widget_callback , context ) ; } view_dispatcher_switch_to_view",
+    "origin": "existing"
+  },
+  {
+    "id": "64af6740b47edaa490fa6d37bec155a2a302edf8c76bfdbd155993a026afbcec",
+    "path": "applications/main/ibutton/scenes/ibutton_scene_read.c",
+    "source": "\"Reading\"",
+    "translation": "\"Ctu\"",
+    "context": "> key ; iButtonWorker * worker = ibutton - > worker ; popup_set_header ( popup , <TEXT> , 95 , 26 , AlignCenter , AlignBottom",
+    "origin": "existing"
+  },
+  {
+    "id": "71824038052d09ade36d8821e6be3c37ef5c3dd80e224db052e9e6a19c0fee0c",
+    "path": "applications/main/ibutton/scenes/ibutton_scene_read.c",
+    "source": "\"Connect key\\nwith pogo pins\"",
+    "translation": "\"Pripoj klic\\npomoci pogo pinu\"",
+    "context": ", , 95 , 26 , AlignCenter , AlignBottom ) ; popup_set_text ( popup , <TEXT> , 95 , 30 , AlignCenter , AlignTop",
+    "origin": "existing"
+  },
+  {
+    "id": "e0a15afa2d5b5ac059730b5c5addf429ce1dffff09a05b4b44c0af7b6a88c55c",
+    "path": "applications/main/ibutton/scenes/ibutton_scene_read_error.c",
+    "source": "\"Retry\"",
+    "translation": "\"Znovu\"",
+    "context": "widget ; FuriString * tmp = furi_string_alloc ( ) ; widget_add_button_element ( widget , GuiButtonTypeLeft , <TEXT> , ibutton_widget_callback , context ) ; widget_add_button_element (",
+    "origin": "existing"
+  },
+  {
+    "id": "654bd972268e474a7bc14378ca98ec644f25567f9ca987c635e2079e93c19584",
+    "path": "applications/main/ibutton/scenes/ibutton_scene_read_error.c",
+    "source": "\"More\"",
+    "translation": "\"Vice\"",
+    "context": ", GuiButtonTypeLeft , , ibutton_widget_callback , context ) ; widget_add_button_element ( widget , GuiButtonTypeRight , <TEXT> , ibutton_widget_callback , context ) ; ibutton_protocols_render_error (",
+    "origin": "existing"
+  },
+  {
+    "id": "d5dfc704d650bbc9c89a379aae79d13496947fdafe81e7c4eef46df7a442baca",
+    "path": "applications/main/ibutton/scenes/ibutton_scene_read_key_menu.c",
+    "source": "\"Save\"",
+    "translation": "\"Ulozit\"",
+    "context": "features = ibutton_protocols_get_features ( ibutton - > protocols , protocol_id ) ; submenu_add_item ( submenu , <TEXT> , SubmenuIndexSave , ibutton_scene_read_key_menu_submenu_callback , ibutton ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "b5f1978935087ceaff5e01e611f99cd357ab7b54df3ea2da9494a619204beb74",
+    "path": "applications/main/ibutton/scenes/ibutton_scene_read_key_menu.c",
+    "source": "\"Emulate\"",
+    "translation": "\"Emulovat\"",
+    "context": "( submenu , , SubmenuIndexSave , ibutton_scene_read_key_menu_submenu_callback , ibutton ) ; submenu_add_item ( submenu , <TEXT> , SubmenuIndexEmulate , ibutton_scene_read_key_menu_submenu_callback , ibutton ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "39e5489671c28eea317f857b25f7320d761d2e5f1874111236c290aa3d814179",
+    "path": "applications/main/ibutton/scenes/ibutton_scene_read_key_menu.c",
+    "source": "\"Write ID\"",
+    "translation": "\"Zapsat ID\"",
+    "context": "ibutton_scene_read_key_menu_submenu_callback , ibutton ) ; if ( features & iButtonProtocolFeatureWriteId ) { submenu_add_item ( submenu , <TEXT> , SubmenuIndexWriteId , ibutton_scene_read_key_menu_submenu_callback , ibutton ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "405bab4d3f601dbaa3d8e43b4455ecb05bf0075c79c9271ac23d9347c5a71a6d",
+    "path": "applications/main/ibutton/scenes/ibutton_scene_read_key_menu.c",
+    "source": "\"Full Write on Same Type\"",
+    "translation": "\"Kompletni zapis stejneho typu\"",
+    "context": ", ibutton ) ; } if ( features & iButtonProtocolFeatureWriteCopy ) { submenu_add_item ( submenu , <TEXT> , SubmenuIndexWriteCopy , ibutton_scene_read_key_menu_submenu_callback , ibutton ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "2bf83cd31a054863c63c871cecfa35fb6aade9c7e29c3fcc2007fabf19bbed3b",
+    "path": "applications/main/ibutton/scenes/ibutton_scene_read_key_menu.c",
+    "source": "\"Data Info\"",
+    "translation": "\"Informace o datech\"",
+    "context": ", ibutton ) ; } if ( features & iButtonProtocolFeatureExtData ) { submenu_add_item ( submenu , <TEXT> , SubmenuIndexViewData , ibutton_scene_read_key_menu_submenu_callback , ibutton ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "06d0ad813c7f12cf691838a2f22b1226cc24a339d3154472d6cc178d72713b8c",
+    "path": "applications/main/ibutton/scenes/ibutton_scene_read_success.c",
+    "source": "\"Retry\"",
+    "translation": "\"Znovu\"",
+    "context": "; const iButtonProtocolId protocol_id = ibutton_key_get_protocol_id ( key ) ; widget_add_button_element ( widget , GuiButtonTypeLeft , <TEXT> , ibutton_widget_callback , context ) ; widget_add_button_element (",
+    "origin": "existing"
+  },
+  {
+    "id": "d1debebe31f26dc453c8554ad6a18dc866f5c4c8cc552ce4db95dbc98d01e630",
+    "path": "applications/main/ibutton/scenes/ibutton_scene_read_success.c",
+    "source": "\"More\"",
+    "translation": "\"Vice\"",
+    "context": ", GuiButtonTypeLeft , , ibutton_widget_callback , context ) ; widget_add_button_element ( widget , GuiButtonTypeRight , <TEXT> , ibutton_widget_callback , context ) ; furi_string_printf (",
+    "origin": "existing"
+  },
+  {
+    "id": "ca6dfb383b727f026a993fc2bfa00ad4247602ae6e8e247f18b686da1e6b629f",
+    "path": "applications/main/ibutton/scenes/ibutton_scene_retry_confirm.c",
+    "source": "\"Retry\"",
+    "translation": "\"Znovu\"",
+    "context": "; Widget * widget = ibutton - > widget ; widget_add_button_element ( widget , GuiButtonTypeLeft , <TEXT> , ibutton_scene_retry_confirm_widget_callback , ibutton ) ; widget_add_button_element (",
+    "origin": "existing"
+  },
+  {
+    "id": "55bd896c0bbcb9e70d315c7f2530f42ea428d4861f5a752ae202e8edf2d93aea",
+    "path": "applications/main/ibutton/scenes/ibutton_scene_retry_confirm.c",
+    "source": "\"Stay\"",
+    "translation": "\"Zustat\"",
+    "context": ", GuiButtonTypeLeft , , ibutton_scene_retry_confirm_widget_callback , ibutton ) ; widget_add_button_element ( widget , GuiButtonTypeRight , <TEXT> , ibutton_scene_retry_confirm_widget_callback , ibutton ) ; widget_add_string_element (",
+    "origin": "existing"
+  },
+  {
+    "id": "6e1e085be4c95b1f3051a3dc35f083ef8952306a48351be53c1cdb7b4af15107",
+    "path": "applications/main/ibutton/scenes/ibutton_scene_retry_confirm.c",
+    "source": "\"Retry Reading?\"",
+    "translation": "\"Opakovat cteni?\"",
+    "context": ") ; widget_add_string_element ( widget , 64 , 19 , AlignCenter , AlignBottom , FontPrimary , <TEXT> ) ; widget_add_string_element ( widget , 64 ,",
+    "origin": "existing"
+  },
+  {
+    "id": "2ef99ac4e55ccbf2f49e03400e955bb8547b4c7b89b39348c5578c6f1777085d",
+    "path": "applications/main/ibutton/scenes/ibutton_scene_retry_confirm.c",
+    "source": "\"All unsaved data will be lost!\"",
+    "translation": "\"Neulozena data budou ztracena!\"",
+    "context": ") ; widget_add_string_element ( widget , 64 , 29 , AlignCenter , AlignBottom , FontSecondary , <TEXT> ) ; view_dispatcher_switch_to_view ( ibutton - > view_dispatcher",
+    "origin": "existing"
+  },
+  {
+    "id": "1dd83f35c05cac30cf794e6fcb3d66fe45051f221ee028dcdcbeb226f2df67a8",
+    "path": "applications/main/ibutton/scenes/ibutton_scene_rpc.c",
+    "source": "\"Cannot load key file\"",
+    "translation": "\"Nelze nacist soubor klice\"",
+    "context": "( ibutton - > rpc , RpcAppSystemErrorCodeParseFile ) ; rpc_system_app_set_error_text ( ibutton - > rpc , <TEXT> ) ; } rpc_system_app_confirm ( ibutton - >",
+    "origin": "existing"
+  },
+  {
+    "id": "c22878dfadd8ea180183fade019d2c732a3e4d77fc955ff88f546d3d05fa4718",
+    "path": "applications/main/ibutton/scenes/ibutton_scene_save_name.c",
+    "source": "\"Name the key\"",
+    "translation": "\"Nazev klice\"",
+    "context": "( ibutton - > key_name , IBUTTON_KEY_NAME_SIZE , IBUTTON_APP_FILENAME_PREFIX ) ; } text_input_set_header_text ( text_input , <TEXT> ) ; text_input_set_result_callback ( text_input , ibutton_scene_save_name_text_input_callback ,",
+    "origin": "existing"
+  },
+  {
+    "id": "d9aa9f2ffcbaab6cacb0091084f7f239be71e28c87f5f4731e984bbccdcf6bb8",
+    "path": "applications/main/ibutton/scenes/ibutton_scene_save_name.c",
+    "source": "\"Failed to remove replaced key file\"",
+    "translation": "\"Nepodarilo se odstranit nahrazeny soubor klice\"",
+    "context": "! storage_simply_remove ( storage , furi_string_get_cstr ( replaced_path ) ) ) { FURI_LOG_E ( TAG , <TEXT> ) ; } furi_record_close ( RECORD_STORAGE ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "11b34ffce70bd75e433e57166ce5ef425da063ea2e7ccba6ea21eec999d9a802",
+    "path": "applications/main/ibutton/scenes/ibutton_scene_save_success.c",
+    "source": "\"Saved\"",
+    "translation": "\"Ulozeno\"",
+    "context": "popup_set_icon ( popup , 36 , 5 , & I_DolphinSaved_92x58 ) ; popup_set_header ( popup , <TEXT> , 15 , 19 , AlignLeft , AlignBottom",
+    "origin": "existing"
+  },
+  {
+    "id": "b681d27b1abaaa06be68932c37b52217d1c0a18d6ae7bd47953fe6a603c746c4",
+    "path": "applications/main/ibutton/scenes/ibutton_scene_saved_key_menu.c",
+    "source": "\"Emulate\"",
+    "translation": "\"Emulovat\"",
+    "context": "> protocols , ibutton_key_get_protocol_id ( ibutton - > key ) ) ; submenu_add_item ( submenu , <TEXT> , SubmenuIndexEmulate , ibutton_submenu_callback , ibutton ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "80a9d3b29d318e090e34803dd091775eb83dc4797935d9b4dadfe72d37bcd07f",
+    "path": "applications/main/ibutton/scenes/ibutton_scene_saved_key_menu.c",
+    "source": "\"Write ID\"",
+    "translation": "\"Zapsat ID\"",
+    "context": "ibutton_submenu_callback , ibutton ) ; if ( features & iButtonProtocolFeatureWriteId ) { submenu_add_item ( submenu , <TEXT> , SubmenuIndexWriteId , ibutton_submenu_callback , ibutton ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "7feb590b4f5d05459395f32e1fe2f9e7c489a64c3df476f114c2fcc719093139",
+    "path": "applications/main/ibutton/scenes/ibutton_scene_saved_key_menu.c",
+    "source": "\"Full Write on Same Type\"",
+    "translation": "\"Kompletni zapis\"",
+    "context": ", ibutton ) ; } if ( features & iButtonProtocolFeatureWriteCopy ) { submenu_add_item ( submenu , <TEXT> , SubmenuIndexWriteCopy , ibutton_submenu_callback , ibutton ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "056bf33518ebed2e10268a797d91ca7bef1287db0cf3ef5c6d6ff270ec4469c2",
+    "path": "applications/main/ibutton/scenes/ibutton_scene_saved_key_menu.c",
+    "source": "\"Edit\"",
+    "translation": "\"Upravit\"",
+    "context": "submenu , , SubmenuIndexWriteCopy , ibutton_submenu_callback , ibutton ) ; } submenu_add_item ( submenu , <TEXT> , SubmenuIndexEdit , ibutton_submenu_callback , ibutton ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "185b8161c686134f7c9b1a83adddedc450d1b95da5a817443d8f80fa5220babe",
+    "path": "applications/main/ibutton/scenes/ibutton_scene_saved_key_menu.c",
+    "source": "\"Rename\"",
+    "translation": "\"Prejmenovat\"",
+    "context": "( submenu , , SubmenuIndexEdit , ibutton_submenu_callback , ibutton ) ; submenu_add_item ( submenu , <TEXT> , SubmenuIndexRename , ibutton_submenu_callback , ibutton ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "a26e9ee9d2f9dbb3ab4c9cab4ac33f39a20f5d42400ce5b8c1fa14627df3f0f0",
+    "path": "applications/main/ibutton/scenes/ibutton_scene_saved_key_menu.c",
+    "source": "\"Delete\"",
+    "translation": "\"Smazat\"",
+    "context": "( submenu , , SubmenuIndexRename , ibutton_submenu_callback , ibutton ) ; submenu_add_item ( submenu , <TEXT> , SubmenuIndexDelete , ibutton_submenu_callback , ibutton ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "62d7d12e23a3601e2a36a44edf1b111bf02801e769353911f81848276933a3a1",
+    "path": "applications/main/ibutton/scenes/ibutton_scene_saved_key_menu.c",
+    "source": "\"Info\"",
+    "translation": "\"Informace\"",
+    "context": "( submenu , , SubmenuIndexDelete , ibutton_submenu_callback , ibutton ) ; submenu_add_item ( submenu , <TEXT> , SubmenuIndexInfo , ibutton_submenu_callback , ibutton ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "2d2652536e494b409415482c435b6b2594458f7c1c9e5f00fd6a773a39b5064b",
+    "path": "applications/main/ibutton/scenes/ibutton_scene_settings.c",
+    "source": "\"Write Blanks\"",
+    "translation": "\"Prazdne klice\"",
+    "context": "= context ; Submenu * submenu = ibutton - > submenu ; submenu_add_item ( submenu , <TEXT> , SubmenuIndexWriteTargets , ibutton_scene_settings_submenu_callback , ibutton ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "fb71ca2260477ab63d99ed614e9527ea4d2e4804412005ec7e58fe60ef9fbef5",
+    "path": "applications/main/ibutton/scenes/ibutton_scene_settings_write_targets.c",
+    "source": "\"Error\"",
+    "translation": "\"Chyba\"",
+    "context": ", 83 , 22 , & I_WarningDolphinFlip_45x42 ) ; popup_set_header ( ibutton - > popup , <TEXT> , 64 , 3 , AlignCenter , AlignTop",
+    "origin": "existing"
+  },
+  {
+    "id": "568ff8e992332b20b2352409014b8b8591d7b4ce264c41ca1785848a59c7896b",
+    "path": "applications/main/ibutton/scenes/ibutton_scene_settings_write_targets.c",
+    "source": "\"Settings page\\nmissing.\\nUpdate the\\nSD resources\"",
+    "translation": "\"Stranka nastaveni\\nchybi.\\nAktualizuj\\nobsah SD karty\"",
+    "context": "64 , 3 , AlignCenter , AlignTop ) ; popup_set_text ( ibutton - > popup , <TEXT> , 3 , 19 , AlignLeft , AlignTop",
+    "origin": "existing"
+  },
+  {
+    "id": "aad21b6685356bd497e18f4b51ea13629468b94a3a1fa90396ea300db3dab158",
+    "path": "applications/main/ibutton/scenes/ibutton_scene_settings_write_targets.c",
+    "source": "\"Cannot save\\nsettings\"",
+    "translation": "\"Nelze ulozit\\nnastaveni\"",
+    "context": "> write_targets - > on_save ( ) ) { dialog_message_show_storage_error ( ibutton - > dialogs , <TEXT> ) ; } settings_plugin = NULL ; }",
+    "origin": "existing"
+  },
+  {
+    "id": "3bc5bfe79cffddd3d026bc0eda52151b9672bea9e8aa1dec7b536cd0aedb4143",
+    "path": "applications/main/ibutton/scenes/ibutton_scene_start.c",
+    "source": "\"Read\"",
+    "translation": "\"Cist\"",
+    "context": "submenu = ibutton - > submenu ; ibutton_reset_key ( ibutton ) ; submenu_add_item ( submenu , <TEXT> , SubmenuIndexRead , ibutton_submenu_callback , ibutton ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "1b6fa7c5798d01559f0398c0544f66c29b1fa9a870c8bc34fe217aaf550adac9",
+    "path": "applications/main/ibutton/scenes/ibutton_scene_start.c",
+    "source": "\"Saved\"",
+    "translation": "\"Ulozene\"",
+    "context": "( submenu , , SubmenuIndexRead , ibutton_submenu_callback , ibutton ) ; submenu_add_item ( submenu , <TEXT> , SubmenuIndexSaved , ibutton_submenu_callback , ibutton ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "f03fc5cb15e7994892217df6b807c7373c71d54ae86e2d2b8962986b1da86e84",
+    "path": "applications/main/ibutton/scenes/ibutton_scene_start.c",
+    "source": "\"Add Manually\"",
+    "translation": "\"Pridat rucne\"",
+    "context": "( submenu , , SubmenuIndexSaved , ibutton_submenu_callback , ibutton ) ; submenu_add_item ( submenu , <TEXT> , SubmenuIndexAdd , ibutton_submenu_callback , ibutton ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "e77fa22b5acb974fc5c231ac8f444ce2b153c8951b32886ce929fa9811ac530f",
+    "path": "applications/main/ibutton/scenes/ibutton_scene_start.c",
+    "source": "\"Settings\"",
+    "translation": "\"Nastaveni\"",
+    "context": "( submenu , , SubmenuIndexAdd , ibutton_submenu_callback , ibutton ) ; submenu_add_item ( submenu , <TEXT> , SubmenuIndexSettings , ibutton_submenu_callback , ibutton ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "ae82bde70e86a669b00aeaff3985115896e11dd9f2b42ce57b0178c734c3f9fa",
+    "path": "applications/main/ibutton/scenes/ibutton_scene_write.c",
+    "source": "\"Unsaved Key\"",
+    "translation": "\"Neulozeny klic\"",
+    "context": ") ) ; const char * source = furi_string_empty ( ibutton - > file_path ) ? <TEXT> : ibutton - > key_name ; if (",
+    "origin": "existing"
+  },
+  {
+    "id": "19a2231ce27c2d8d60e5d65ea29e7ad7b377ac205f280aca517eb039eac70f85",
+    "path": "applications/main/ibutton/scenes/ibutton_scene_write.c",
+    "source": "\"Full Writing\"",
+    "translation": "\"Kompletni zapis\"",
+    "context": "5 , AlignCenter , AlignTop , FontPrimary , ibutton - > write_mode = = iButtonWriteModeCopy ? <TEXT> : ) ; } static void ibutton_scene_write_show_error",
+    "origin": "existing"
+  },
+  {
+    "id": "b06e80f1c6b82f1c92efc028fe3bb14c6a11887553e66d11338c395b15fd9dd6",
+    "path": "applications/main/ibutton/scenes/ibutton_scene_write.c",
+    "source": "\"Writing ID\"",
+    "translation": "\"Zapisuji ID\"",
+    "context": "AlignCenter , AlignTop , FontPrimary , ibutton - > write_mode = = iButtonWriteModeCopy ? : <TEXT> ) ; } static void ibutton_scene_write_show_error ( iButton",
+    "origin": "existing"
+  },
+  {
+    "id": "c010b4d55419ced16618c5b3a1cb8e52405343d79689572aa7523b074e8f0c90",
+    "path": "applications/main/ibutton/scenes/ibutton_scene_write.c",
+    "source": "\"Cannot Write\"",
+    "translation": "\"Nelze zapsat\"",
+    "context": "( ibutton - > widget , 64 , 4 , AlignCenter , AlignTop , FontPrimary , <TEXT> ) ; widget_add_text_box_element ( ibutton - > widget",
+    "origin": "existing"
+  },
+  {
+    "id": "1fc460a4f609ad8c3bb1bc95d455b7f6e7c428d085aa320a2a76c339f1f96143",
+    "path": "applications/main/ibutton/scenes/ibutton_scene_write.c",
+    "source": "\"No blanks enabled.\\nEnable one in\\nSettings\"",
+    "translation": "\"Neni povolena zadna prazdna oblast.\\nPovol ji v\\nNastaveni\"",
+    "context": "write_mode = = iButtonWriteModeId & & enabled = = 0 ) { ibutton_scene_write_show_error ( ibutton , <TEXT> ) ; ibutton_notification_message ( ibutton , iButtonNotificationMessageYellowBlink )",
+    "origin": "existing"
+  },
+  {
+    "id": "bca55fbc385cad4e115a58b36c2fe2bdc19c37800bb26cc880c0293a9561c24f",
+    "path": "applications/main/ibutton/scenes/ibutton_scene_write.c",
+    "source": "\"No enabled blank\\ncan write this key\"",
+    "translation": "\"Zadna povolena oblast\\nnepodporuje zapis tohoto klice\"",
+    "context": "} else if ( event . event = = iButtonCustomEventWorkerWriteNoEnabledTarget ) { ibutton_scene_write_show_error ( ibutton , <TEXT> ) ; ibutton_notification_message ( ibutton , iButtonNotificationMessageYellowBlink )",
+    "origin": "existing"
+  },
+  {
+    "id": "ff6a83c653881f495b55e691329344d9a79f4355507cb74df8b8e4149d290623",
+    "path": "applications/main/ibutton/scenes/ibutton_scene_write_success.c",
+    "source": "\"Written to\\n%s!\"",
+    "translation": "\"Zapsano do\\n%s!\"",
+    "context": "0 ] ! = '\\0' ) { snprintf ( ibutton - > text_store , IBUTTON_TEXT_STORE_SIZE , <TEXT> , chip ) ; popup_set_text ( popup ,",
+    "origin": "existing"
+  },
+  {
+    "id": "0c1d9bd3698d9c2a1c3648be0b7f0803e2c55b564318d166ae74d4ffb9c5241f",
+    "path": "applications/main/ibutton/scenes/ibutton_scene_write_success.c",
+    "source": "\"Successfully written!\"",
+    "translation": "\"Uspesne zapsano!\"",
+    "context": "40 , 12 , AlignLeft , AlignBottom ) ; } else { popup_set_text ( popup , <TEXT> , 40 , 12 , AlignLeft , AlignBottom",
+    "origin": "existing"
+  },
+  {
+    "id": "41042990eda9b00095acefd5b6189ee95733a2c5be8f698e45a82114d2a494fc",
+    "path": "applications/main/infrared/infrared_app.c",
+    "source": "\"Cannot create\\napp folder\"",
+    "translation": "\"Nelze vytvorit\\nslozku aplikace\"",
+    "context": "! storage_simply_mkdir ( infrared - > storage , INFRARED_APP_FOLDER ) ) { infrared_show_error_message ( infrared , <TEXT> ) ; } } static bool infrared_custom_event_callback (",
+    "origin": "existing"
+  },
+  {
+    "id": "3d1815152b42e4771e0505efcc456be5f1dc8a2af8d37c9fe965bcfc3e8e5a4c",
+    "path": "applications/main/infrared/infrared_app.c",
+    "source": "\"Library file\\n\\\"%s\\\" can't be openned as a remote\"",
+    "translation": "\"Soubor knihovny\\n\\\"%s\\\" nelze otevrit jako ovladac\"",
+    "context": "wrong_file_type = INFRARED_ERROR_CHECK ( error , InfraredErrorCodeWrongFileType ) ; const char * format = wrong_file_type ? <TEXT> : ; infrared_show_error_message ( infrared , format",
+    "origin": "existing"
+  },
+  {
+    "id": "1faabb0490ab680a3b05e9c01c305b0ce7dfaecb4c2bb6775082a6ef4adc9095",
+    "path": "applications/main/infrared/infrared_app.c",
+    "source": "\"Failed to load\\n\\\"%s\\\"\"",
+    "translation": "\"Nelze nacist\\n\\\"%s\\\"\"",
+    "context": "INFRARED_ERROR_CHECK ( error , InfraredErrorCodeWrongFileType ) ; const char * format = wrong_file_type ? : <TEXT> ; infrared_show_error_message ( infrared , format , file_path",
+    "origin": "existing"
+  },
+  {
+    "id": "07c3caf66c2a73cab6b91d4d5468a09803a036b944cbbb4c498ccbfad724a6b7",
+    "path": "applications/main/infrared/infrared_cli.c",
+    "source": "\"Usage:\\r\\n\"",
+    "translation": "\"Pouziti:\\r\\n\"",
+    "context": "; furi_record_close ( RECORD_STORAGE ) ; } static void infrared_cli_print_usage ( void ) { printf ( <TEXT> ) ; printf ( ) ; printf",
+    "origin": "existing"
+  },
+  {
+    "id": "ed05686a04f60500a43242d001c409e0a256ab22f2d81df71cac4a6a1afe6949",
+    "path": "applications/main/infrared/infrared_cli.c",
+    "source": "\"\\t<command> and <address> are hex-formatted\\r\\n\"",
+    "translation": "\"\\t<command> a <address> musi byt v sestnactkove soustave\\r\\n\"",
+    "context": "( ) ; printf ( ) ; printf ( ) ; printf ( <TEXT> ) ; printf ( ) ; for",
+    "origin": "existing"
+  },
+  {
+    "id": "920f3582bc3e2d42527ed68cfc7d6992b98f51f87f16655b8e18d5363db1a2b2",
+    "path": "applications/main/infrared/infrared_cli.c",
+    "source": "\"\\tAvailable protocols:\"",
+    "translation": "\"\\tDostupne protokoly:\"",
+    "context": "( ) ; printf ( ) ; printf ( ) ; printf ( <TEXT> ) ; for ( int i = 0",
+    "origin": "existing"
+  },
+  {
+    "id": "70e7dcbfbf0e46574d4214e43a9b4ff824b907b66a14921864fd2ee5830f6dcb",
+    "path": "applications/main/infrared/infrared_cli.c",
+    "source": "\"\\tRaw format:\\r\\n\"",
+    "translation": "\"\\tSurovy format:\\r\\n\"",
+    "context": "( ( InfraredProtocol ) i ) ) ; } printf ( ) ; printf ( <TEXT> ) ; printf ( ) ; printf",
+    "origin": "existing"
+  },
+  {
+    "id": "07883a4544354231900e8ca4db6028edc69a42002028b5c1a7b42fd33fde36b6",
+    "path": "applications/main/infrared/infrared_cli.c",
+    "source": "\"\\tFrequency (%d - %d), Duty cycle (0 - 100), max 512 samples\\r\\n\"",
+    "translation": "\"\\tFrekvence (%d - %d), strida (0 - 100), max. 512 vzorku\\r\\n\"",
+    "context": "( ) ; printf ( ) ; printf ( ) ; printf ( <TEXT> , INFRARED_MIN_FREQUENCY , INFRARED_MAX_FREQUENCY ) ; printf (",
+    "origin": "existing"
+  },
+  {
+    "id": "e0f2b4393849c93e159c46406c16dc495ab8bb4283c74d0890dbee9aedf7648c",
+    "path": "applications/main/infrared/infrared_cli.c",
+    "source": "\"\\tAvailable universal remotes: \"",
+    "translation": "\"\\tDostupne univerzalni ovladace: \"",
+    "context": "( ) ; printf ( ) ; printf ( ) ; printf ( <TEXT> ) ; infrared_cli_print_universal_remotes ( ) ; } static",
+    "origin": "existing"
+  },
+  {
+    "id": "f5265d6cd06b1dc293d289d9ad2a7cc1368cfcf4854de987d7fe78fbe0ef305e",
+    "path": "applications/main/infrared/infrared_cli.c",
+    "source": "\"Wrong arguments.\\r\\n\"",
+    "translation": "\"Nespravne argumenty.\\r\\n\"",
+    "context": "( args , ) ) { enable_decoding = false ; } else { printf ( <TEXT> ) ; infrared_cli_print_usage ( ) ; return ;",
+    "origin": "existing"
+  },
+  {
+    "id": "f3d431f966ca0bbf50d92bc56e369ae87870a8a99d6e34b3b35e0502289830d7",
+    "path": "applications/main/infrared/infrared_cli.c",
+    "source": "\"Receiving %s INFRARED...\\r\\nPress Ctrl+C to abort\\r\\n\"",
+    "translation": "\"Prijimam signal %s...\\r\\nStiskni Ctrl+C pro preruseni\\r\\n\"",
+    "context": "infrared_worker_rx_start ( worker ) ; infrared_worker_rx_set_received_signal_callback ( worker , signal_received_callback , pipe ) ; printf ( <TEXT> , enable_decoding ? : ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "9787ab95cb7064e73eb9921fc2feadef7315b210b4a897fad49dd81dd087e994",
+    "path": "applications/main/infrared/infrared_cli.c",
+    "source": "\"Failed to save signal: \\\"%s\\\" code: 0x%X index: 0x%02X\\r\\n\"",
+    "translation": "\"Nelze ulozit signal: \\\"%s\\\" kod: 0x%X index: 0x%02X\\r\\n\"",
+    "context": ", file , name ) ; if ( INFRARED_ERROR_PRESENT ( error ) ) { printf ( <TEXT> , name , INFRARED_ERROR_GET_CODE ( error ) ,",
+    "origin": "existing"
+  },
+  {
+    "id": "d15768a6a65932e385a675d4564c775adcb6eb0b28f5db36c628725b16d23f3f",
+    "path": "applications/main/infrared/infrared_cli.c",
+    "source": "\"Protocol: %s address: 0x%lX command: 0x%lX %s\\r\\n\"",
+    "translation": "\"Protokol: %s adresa: 0x%lX prikaz: 0x%lX %s\\r\\n\"",
+    "context": "[ i ] ) ; if ( message ) { is_decoded = true ; printf ( <TEXT> , infrared_get_protocol_name ( message - > protocol )",
+    "origin": "existing"
+  },
+  {
+    "id": "0dab222e26459addd9f7945da3f46ab5872b29151c82e84e4f85379971ae4857",
+    "path": "applications/main/infrared/infrared_cli.c",
+    "source": "\"Invalid signal\\r\\n\"",
+    "translation": "\"Neplatny signal\\r\\n\"",
+    "context": "{ ret = false ; if ( ! infrared_signal_is_valid ( signal ) ) { printf ( <TEXT> ) ; break ; } if ( !",
+    "origin": "existing"
+  },
+  {
+    "id": "df4e950e15df3c0fba3ae159e621deee258f91431d471142745bcf67b4bf61dc",
+    "path": "applications/main/infrared/infrared_cli.c",
+    "source": "\"Skipping decoded signal\\r\\n\"",
+    "translation": "\"Preskakuji dekodovany signal\\r\\n\"",
+    "context": "output_file , furi_string_get_cstr ( tmp ) ) ) { break ; } else { printf ( <TEXT> ) ; continue ; } } const InfraredRawSignal",
+    "origin": "existing"
+  },
+  {
+    "id": "311995ef456eb5022d716507e8d5ac55c3c6ac394fafe35d39959d4eb0f93943",
+    "path": "applications/main/infrared/infrared_cli.c",
+    "source": "\"Raw signal: %s, %zu samples\\r\\n\"",
+    "translation": "\"Surovy signal: %s, %zu vzorku\\r\\n\"",
+    "context": "continue ; } } const InfraredRawSignal * raw_signal = infrared_signal_get_raw_signal ( signal ) ; printf ( <TEXT> , furi_string_get_cstr ( tmp ) , raw_signal -",
+    "origin": "existing"
+  },
+  {
+    "id": "cc910670eb13aa9fcef58ad22a7a530066b9c4a4522776e8c23840575a637a2f",
+    "path": "applications/main/infrared/infrared_cli.c",
+    "source": "\"Failed to open file for reading: \\\"%s\\\"\\r\\n\"",
+    "translation": "\"Nelze otevrit soubor pro cteni: \\\"%s\\\"\\r\\n\"",
+    "context": "if ( ! flipper_format_buffered_file_open_existing ( input_file , furi_string_get_cstr ( input_path ) ) ) { printf ( <TEXT> , furi_string_get_cstr ( input_path ) ) ; break",
+    "origin": "existing"
+  },
+  {
+    "id": "b7389894ac75c4b26998e3e456750a3e2d9a9ecaf9db9db27e5255f807ede256",
+    "path": "applications/main/infrared/infrared_cli.c",
+    "source": "\"Invalid or corrupted input file: \\\"%s\\\"\\r\\n\"",
+    "translation": "\"Neplatny nebo poskozeny vstupni soubor: \\\"%s\\\"\\r\\n\"",
+    "context": "( header , ) ) | | version ! = 1 ) { printf ( <TEXT> , furi_string_get_cstr ( input_path ) ) ; break",
+    "origin": "existing"
+  },
+  {
+    "id": "accd44b2cb9d4186fac5d17599a304c59ae2bf7d54a768c16ba6d708672850f3",
+    "path": "applications/main/infrared/infrared_cli.c",
+    "source": "\"Writing output to file: \\\"%s\\\"\\r\\n\"",
+    "translation": "\"Zapisuji vystup do souboru: \\\"%s\\\"\\r\\n\"",
+    "context": ") ; break ; } if ( ! furi_string_empty ( output_path ) ) { printf ( <TEXT> , furi_string_get_cstr ( output_path ) ) ; output_file",
+    "origin": "existing"
+  },
+  {
+    "id": "71243640ae874c4bfbe2cf697723ba0da1a28095eb27ed681816611d4b5bbc13",
+    "path": "applications/main/infrared/infrared_cli.c",
+    "source": "\"Failed to open file for writing: \\\"%s\\\"\\r\\n\"",
+    "translation": "\"Nelze otevrit soubor pro zapis: \\\"%s\\\"\\r\\n\"",
+    "context": "& & ! flipper_format_file_open_always ( output_file , furi_string_get_cstr ( output_path ) ) ) { printf ( <TEXT> , furi_string_get_cstr ( output_path ) ) ; break",
+    "origin": "existing"
+  },
+  {
+    "id": "f8f6d51b842e6929318a8c3586e89453b3becddc6603100f4e39ba6ff5f6bcdb",
+    "path": "applications/main/infrared/infrared_cli.c",
+    "source": "\"Failed to write to the output file: \\\"%s\\\"\\r\\n\"",
+    "translation": "\"Nelze zapisovat do vystupniho souboru: \\\"%s\\\"\\r\\n\"",
+    "context": "output_file & & ! flipper_format_write_header ( output_file , header , version ) ) { printf ( <TEXT> , furi_string_get_cstr ( output_path ) ) ; break",
+    "origin": "existing"
+  },
+  {
+    "id": "7b7a4d7328dc5f19ea30e2c1289cfba52355dd3e7c6ac16f906c1f329fd10e4e",
+    "path": "applications/main/infrared/infrared_cli.c",
+    "source": "\"File successfully decoded.\\r\\n\"",
+    "translation": "\"Soubor byl uspesne dekodovan.\\r\\n\"",
+    "context": "if ( ! infrared_cli_decode_file ( input_file , output_file ) ) { break ; } printf ( <TEXT> ) ; } while ( false ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "488a992bcfc9cde74e583b90c75fd6eec88e2df9471903aad6d97cb9759e0692",
+    "path": "applications/main/infrared/infrared_cli.c",
+    "source": "\"Missing remote name.\\r\\n\"",
+    "translation": "\"Chybi nazev ovladace.\\r\\n\"",
+    "context": "( FuriString * remote_name ) { if ( furi_string_empty ( remote_name ) ) { printf ( <TEXT> ) ; return ; } Storage * storage",
+    "origin": "existing"
+  },
+  {
+    "id": "d4bd05e9ed37196423f883177d570eafdaed9544ff3e9c6b3a8c30052ad7a3e3",
+    "path": "applications/main/infrared/infrared_cli.c",
+    "source": "\"Invalid remote name.\\r\\n\"",
+    "translation": "\"Neplatny nazev ovladace.\\r\\n\"",
+    "context": "if ( ! flipper_format_buffered_file_open_existing ( ff , furi_string_get_cstr ( remote_path ) ) ) { printf ( <TEXT> ) ; break ; } dict_signals_t signals_dict ;",
+    "origin": "existing"
+  },
+  {
+    "id": "21a934c1eaa7179b44ca75fabba37cee86bc09c0b27c678aab4a330ebc5defba",
+    "path": "applications/main/infrared/infrared_cli.c",
+    "source": "\"Valid signals:\\r\\n\"",
+    "translation": "\"Platne signaly:\\r\\n\"",
+    "context": "key = furi_string_alloc ( ) ; FuriString * signal_name = furi_string_alloc ( ) ; printf ( <TEXT> ) ; int max = 1 ; while",
+    "origin": "existing"
+  },
+  {
+    "id": "da6d8ee260decd9402c4e96c19c594c101dda1598bb723bd6c67f4d8af239ba0",
+    "path": "applications/main/infrared/infrared_cli.c",
+    "source": "\"Missing signal name.\\r\\n\"",
+    "translation": "\"Chybi nazev signalu.\\r\\n\"",
+    "context": "signal_name ) ) ; do { if ( furi_string_empty ( signal_name ) ) { printf ( <TEXT> ) ; break ; } if ( infrared_brute_force_calculate_messages",
+    "origin": "existing"
+  },
+  {
+    "id": "07c642692f90e133258c860333fed0dbe08399b74e25eb184df50552c7670f7d",
+    "path": "applications/main/infrared/infrared_cli.c",
+    "source": "\"Invalid remote name.\\r\\n\"",
+    "translation": "\"Neplatny nazev ovladace.\\r\\n\"",
+    "context": "break ; } if ( infrared_brute_force_calculate_messages ( brute_force ) ! = InfraredErrorCodeNone ) { printf ( <TEXT> ) ; break ; } uint32_t signal_count ,",
+    "origin": "existing"
+  },
+  {
+    "id": "e7f8c7192be334f8af93f09fe63a5fd56216226a0041a7c2dfa2e327e85fffc6",
+    "path": "applications/main/infrared/infrared_cli.c",
+    "source": "\"Invalid signal name.\\r\\n\"",
+    "translation": "\"Neplatny nazev signalu.\\r\\n\"",
+    "context": "INFRARED_BRUTE_FORCE_DUMMY_INDEX , & signal_count ) ; if ( signal_count < = 0 ) { printf ( <TEXT> ) ; break ; } printf (",
+    "origin": "existing"
+  },
+  {
+    "id": "1cacbba46fbc37b38fe62080f4d19e240639bceb4c1a7ec26e7fd25fc1dbfa60",
+    "path": "applications/main/infrared/infrared_cli.c",
+    "source": "\"Sending %lu signal(s)...\\r\\n\"",
+    "translation": "\"Odesilam signaly (%lu)...\\r\\n\"",
+    "context": "signal_count < = 0 ) { printf ( ) ; break ; } printf ( <TEXT> , signal_count ) ; printf ( )",
+    "origin": "existing"
+  },
+  {
+    "id": "418ba86aad2a4af73dd40792823708b2433e975d9f121f6eecccf099ce0ec24e",
+    "path": "applications/main/infrared/infrared_cli.c",
+    "source": "\"Press Ctrl-C to stop.\\r\\n\"",
+    "translation": "\"Stiskni Ctrl+C pro zastaveni.\\r\\n\"",
+    "context": "( ) ; break ; } printf ( , signal_count ) ; printf ( <TEXT> ) ; while ( running ) { running",
+    "origin": "existing"
+  }
+]

@@ -1,0 +1,1602 @@
+[
+  {
+    "id": "b765f6779158bbc407897268951c4af04b790cadfb756ed8de16359c64207289",
+    "path": "applications/main/infrared/infrared_cli.c",
+    "source": "\"\\r%d%% complete.\"",
+    "translation": "\"\\r%d%% dokonceno.\"",
+    "context": "brute_force , current_signal ) ; if ( cli_is_pipe_broken_or_is_etx_next_char ( pipe ) ) break ; printf ( <TEXT> , ( int ) ( ( float )",
+    "origin": "existing"
+  },
+  {
+    "id": "c72eef31067805512b08ab4fef076ba8cfa0560a69b889bcdada3fd2c6c287e5",
+    "path": "applications/main/infrared/infrared_cli.c",
+    "source": "\"INFRARED is busy. Exiting.\"",
+    "translation": "\"Infrared je obsazene. Ukoncuji.\"",
+    "context": ") { UNUSED ( context ) ; if ( furi_hal_infrared_is_busy ( ) ) { printf ( <TEXT> ) ; return ; } FuriString * command",
+    "origin": "existing"
+  },
+  {
+    "id": "80cb92d5bc78dde1113e988d292fe09a61a8bfd04e0b46dc6f4b0ad608937d19",
+    "path": "applications/main/infrared/scenes/common/infrared_scene_universal_common.c",
+    "source": "\"Failed to read\\nthe signal\"",
+    "translation": "\"Signal se nepodarilo\\nnacist\"",
+    "context": ") ; scene_manager_next_scene ( scene_manager , InfraredSceneUniversalSave ) ; } else { infrared_show_error_message ( infrared , <TEXT> ) ; } break ; } case InfraredProgressViewInputSendSingle",
+    "origin": "existing"
+  },
+  {
+    "id": "f7b8427422419e863f7c60073137d4f738fc12e342caaf312ddc644987e99cfc",
+    "path": "applications/main/infrared/scenes/infrared_scene_ask_back.c",
+    "source": "\"Exit to Infrared Menu?\"",
+    "translation": "\"Odejit do menu infracerveneho?\"",
+    "context": "dialog_ex ; if ( infrared - > app_state . is_learning_new_remote ) { dialog_ex_set_header ( dialog_ex , <TEXT> , 64 , 11 , AlignCenter , AlignTop",
+    "origin": "existing"
+  },
+  {
+    "id": "5edff84b7943d234af1f9db9ba4fed3104f74d0e2681e5bdf1cb41ba4f276288",
+    "path": "applications/main/infrared/scenes/infrared_scene_ask_back.c",
+    "source": "\"Exit to Remote Menu?\"",
+    "translation": "\"Odejit do menu ovladace?\"",
+    "context": "64 , 11 , AlignCenter , AlignTop ) ; } else { dialog_ex_set_header ( dialog_ex , <TEXT> , 64 , 11 , AlignCenter , AlignTop",
+    "origin": "existing"
+  },
+  {
+    "id": "e42c4b257db9f1cb990dedc12b3a87dd655ef660f54ea7768b10419b3a6d81ab",
+    "path": "applications/main/infrared/scenes/infrared_scene_ask_back.c",
+    "source": "\"All unsaved data\\nwill be lost!\"",
+    "translation": "\"Neulozena data\\nbudou ztracena!\"",
+    "context": ", 64 , 11 , AlignCenter , AlignTop ) ; } dialog_ex_set_text ( dialog_ex , <TEXT> , 64 , 25 , AlignCenter , AlignTop",
+    "origin": "existing"
+  },
+  {
+    "id": "03b34ab9e1d70e9df290296ab5c6289806b649b44721186228c01d614683b0f5",
+    "path": "applications/main/infrared/scenes/infrared_scene_ask_back.c",
+    "source": "\"Exit\"",
+    "translation": "\"Odejit\"",
+    "context": "; dialog_ex_set_icon ( dialog_ex , 0 , 0 , NULL ) ; dialog_ex_set_left_button_text ( dialog_ex , <TEXT> ) ; dialog_ex_set_center_button_text ( dialog_ex , NULL )",
+    "origin": "existing"
+  },
+  {
+    "id": "e5a327870b9e7fb542540dc74d1c04143c79205e2ac1326aeda5f3c2954597b9",
+    "path": "applications/main/infrared/scenes/infrared_scene_ask_back.c",
+    "source": "\"Stay\"",
+    "translation": "\"Zustat\"",
+    "context": "dialog_ex , ) ; dialog_ex_set_center_button_text ( dialog_ex , NULL ) ; dialog_ex_set_right_button_text ( dialog_ex , <TEXT> ) ; dialog_ex_set_result_callback ( dialog_ex , infrared_scene_dialog_result_callback )",
+    "origin": "existing"
+  },
+  {
+    "id": "6cb38bb8555b509e5ed8bcf93a22582b5d283a3e8c5ad358bb6b5ccf2eb92c56",
+    "path": "applications/main/infrared/scenes/infrared_scene_ask_retry.c",
+    "source": "\"Retry Reading?\"",
+    "translation": "\"Opakovat cteni?\"",
+    "context": "= context ; DialogEx * dialog_ex = infrared - > dialog_ex ; dialog_ex_set_header ( dialog_ex , <TEXT> , 64 , 11 , AlignCenter , AlignTop",
+    "origin": "existing"
+  },
+  {
+    "id": "51d999db51543741dd7c2cf40150c346ff093325f82fd17de4230a760103dce6",
+    "path": "applications/main/infrared/scenes/infrared_scene_ask_retry.c",
+    "source": "\"All unsaved data\\nwill be lost!\"",
+    "translation": "\"Neulozena data\\nbudou ztracena!\"",
+    "context": ", , 64 , 11 , AlignCenter , AlignTop ) ; dialog_ex_set_text ( dialog_ex , <TEXT> , 64 , 25 , AlignCenter , AlignTop",
+    "origin": "existing"
+  },
+  {
+    "id": "234e7e6661804ae86564f5e85fc3d1ab1100e4f888cc1a5dcaf9a5db1090808e",
+    "path": "applications/main/infrared/scenes/infrared_scene_ask_retry.c",
+    "source": "\"Exit\"",
+    "translation": "\"Odejit\"",
+    "context": "; dialog_ex_set_icon ( dialog_ex , 0 , 0 , NULL ) ; dialog_ex_set_left_button_text ( dialog_ex , <TEXT> ) ; dialog_ex_set_center_button_text ( dialog_ex , NULL )",
+    "origin": "existing"
+  },
+  {
+    "id": "71b9f5831a6abde4535d48fbd7faab526120aafe6ad214559e0ec1b33d52326f",
+    "path": "applications/main/infrared/scenes/infrared_scene_ask_retry.c",
+    "source": "\"Stay\"",
+    "translation": "\"Zustat\"",
+    "context": "dialog_ex , ) ; dialog_ex_set_center_button_text ( dialog_ex , NULL ) ; dialog_ex_set_right_button_text ( dialog_ex , <TEXT> ) ; dialog_ex_set_result_callback ( dialog_ex , infrared_scene_dialog_result_callback )",
+    "origin": "existing"
+  },
+  {
+    "id": "625729ce795c4743e0dc3b50c479a3f338157668061277e6129953b5ad76c481",
+    "path": "applications/main/infrared/scenes/infrared_scene_debug.c",
+    "source": "\"Received signals\\nwill appear here\"",
+    "translation": "\"Prijate signaly\\nse zobrazi zde\"",
+    "context": ", true ) ; infrared_worker_rx_start ( worker ) ; infrared_debug_view_set_text ( infrared - > debug_view , <TEXT> ) ; view_dispatcher_switch_to_view ( infrared - > view_dispatcher",
+    "origin": "existing"
+  },
+  {
+    "id": "4c4ff1e62cf684d255b9e56df58fe4782cd9833a2bdc1d1738c79584f55cf405",
+    "path": "applications/main/infrared/scenes/infrared_scene_edit.c",
+    "source": "\"Add Button\"",
+    "translation": "\"Pridat tlacitko\"",
+    "context": "> submenu ; SceneManager * scene_manager = infrared - > scene_manager ; submenu_add_item ( submenu , <TEXT> , SubmenuIndexAddButton , infrared_scene_edit_submenu_callback , context ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "00f78f14d19ad6a1fa4f567b66d20fffecd584b27742e81fc4a47ea26eddd0f3",
+    "path": "applications/main/infrared/scenes/infrared_scene_edit.c",
+    "source": "\"Rename Button\"",
+    "translation": "\"Prejmenovat tlacitko\"",
+    "context": "( submenu , , SubmenuIndexAddButton , infrared_scene_edit_submenu_callback , context ) ; submenu_add_item ( submenu , <TEXT> , SubmenuIndexRenameButton , infrared_scene_edit_submenu_callback , context ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "976781d2b02dd413b742ef2145c70e65336e57783af46ec750dfcea43c535eb3",
+    "path": "applications/main/infrared/scenes/infrared_scene_edit.c",
+    "source": "\"Move Button\"",
+    "translation": "\"Presunout tlacitko\"",
+    "context": "( submenu , , SubmenuIndexRenameButton , infrared_scene_edit_submenu_callback , context ) ; submenu_add_item ( submenu , <TEXT> , SubmenuIndexMoveButton , infrared_scene_edit_submenu_callback , context ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "5fe03a6590dfdf9dd5adda92003b992af9b998f41e5fe86c397983d401d9efd8",
+    "path": "applications/main/infrared/scenes/infrared_scene_edit.c",
+    "source": "\"Delete Button\"",
+    "translation": "\"Smazat tlacitko\"",
+    "context": "( submenu , , SubmenuIndexMoveButton , infrared_scene_edit_submenu_callback , context ) ; submenu_add_item ( submenu , <TEXT> , SubmenuIndexDeleteButton , infrared_scene_edit_submenu_callback , context ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "8bdc2fe514caa86b0b892a59c768f458d06151d78d7613819532f3fa713fe565",
+    "path": "applications/main/infrared/scenes/infrared_scene_edit.c",
+    "source": "\"Rename Remote\"",
+    "translation": "\"Prejmenovat ovladac\"",
+    "context": "( submenu , , SubmenuIndexDeleteButton , infrared_scene_edit_submenu_callback , context ) ; submenu_add_item ( submenu , <TEXT> , SubmenuIndexRenameRemote , infrared_scene_edit_submenu_callback , context ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "c3df2dc11b78741e562b22e0d6aedb9caf5a33101aaea55ae38a0c041795ee12",
+    "path": "applications/main/infrared/scenes/infrared_scene_edit.c",
+    "source": "\"Delete Remote\"",
+    "translation": "\"Smazat ovladac\"",
+    "context": "( submenu , , SubmenuIndexRenameRemote , infrared_scene_edit_submenu_callback , context ) ; submenu_add_item ( submenu , <TEXT> , SubmenuIndexDeleteRemote , infrared_scene_edit_submenu_callback , context ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "745d1b655a0dc695169249dfdb9db19ab4e5a200b1db92d6f308517f8e153512",
+    "path": "applications/main/infrared/scenes/infrared_scene_edit_button_select.c",
+    "source": "\"Rename Button:\"",
+    "translation": "\"Prejmenovat tlacitko:\"",
+    "context": "; const char * header = infrared - > app_state . edit_mode = = InfraredEditModeRename ? <TEXT> : ; submenu_set_header ( submenu , header",
+    "origin": "existing"
+  },
+  {
+    "id": "3f3f37a97a1d8f5a0c2eb4db91d998f345c696927489f0ba60fe424154340c61",
+    "path": "applications/main/infrared/scenes/infrared_scene_edit_button_select.c",
+    "source": "\"Delete Button:\"",
+    "translation": "\"Smazat tlacitko:\"",
+    "context": "char * header = infrared - > app_state . edit_mode = = InfraredEditModeRename ? : <TEXT> ; submenu_set_header ( submenu , header ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "fd24cc5ffe27ecd4c3bb5056075ddb9abb5561b1bc8a413e53c58ef8b7b45c75",
+    "path": "applications/main/infrared/scenes/infrared_scene_edit_delete.c",
+    "source": "\"Delete Button?\"",
+    "translation": "\"Smazat tlacitko?\"",
+    "context": "app_state . edit_target ; if ( edit_target = = InfraredEditTargetButton ) { dialog_ex_set_header ( dialog_ex , <TEXT> , 64 , 0 , AlignCenter , AlignTop",
+    "origin": "existing"
+  },
+  {
+    "id": "b4e079bf6c99be7f0dd114ed175b702971b3835951dedaeafc52817de78ed733",
+    "path": "applications/main/infrared/scenes/infrared_scene_edit_delete.c",
+    "source": "\"Failed to delete\\n\\\"%s\\\" is too long.\\nTry to edit file from pc\"",
+    "translation": "\"Nelze smazat\\n\\\"%s\\\": nazev je prilis dlouhy.\\nUprav soubor v pocitaci\"",
+    "context": ") { const char * format = ( INFRARED_ERROR_CHECK ( error , InfraredErrorCodeSignalRawUnableToReadTooLongData ) ) ? <TEXT> : ; infrared_show_error_message ( infrared , format",
+    "origin": "existing"
+  },
+  {
+    "id": "78decd7c2c9d6a83a4fd5e524b289211c3f713ea4fe2bc46ed488869002f8dec",
+    "path": "applications/main/infrared/scenes/infrared_scene_edit_delete.c",
+    "source": "\"Failed to load\\n\\\"%s\\\"\"",
+    "translation": "\"Nelze nacist\\n\\\"%s\\\"\"",
+    "context": "const char * format = ( INFRARED_ERROR_CHECK ( error , InfraredErrorCodeSignalRawUnableToReadTooLongData ) ) ? : <TEXT> ; infrared_show_error_message ( infrared , format , infrared_remote_get_signal_name",
+    "origin": "existing"
+  },
+  {
+    "id": "a740b0670ebb82d2067e9c0d53a5bb715a362016b4c3c35c1ddea4490f999fba",
+    "path": "applications/main/infrared/scenes/infrared_scene_edit_delete.c",
+    "source": "\"%s\\nRAW\\n%zu samples\"",
+    "translation": "\"%s\\nRAW\\n%zu vzorku\"",
+    "context": "raw = infrared_signal_get_raw_signal ( infrared - > current_signal ) ; infrared_text_store_set ( infrared , 0 , <TEXT> , infrared_remote_get_signal_name ( remote , current_button_index ) ,",
+    "origin": "existing"
+  },
+  {
+    "id": "25d929242bcec3a5691f07d7bb74dd18e8c4b50ebaa4368c05e5b1e05e91522a",
+    "path": "applications/main/infrared/scenes/infrared_scene_edit_delete.c",
+    "source": "\"Delete Remote?\"",
+    "translation": "\"Smazat ovladac?\"",
+    "context": "; } } else if ( edit_target = = InfraredEditTargetRemote ) { dialog_ex_set_header ( dialog_ex , <TEXT> , 64 , 0 , AlignCenter , AlignTop",
+    "origin": "existing"
+  },
+  {
+    "id": "08b783a3b0a0277a671637913de00274a3ae923de51fd351dee774a90d5c16a2",
+    "path": "applications/main/infrared/scenes/infrared_scene_edit_delete.c",
+    "source": "\"%s\\n with %zu buttons\"",
+    "translation": "\"%s\\nPocet tlacitek: %zu\"",
+    "context": ", 64 , 0 , AlignCenter , AlignTop ) ; infrared_text_store_set ( infrared , 0 , <TEXT> , infrared_remote_get_name ( remote ) , infrared_remote_get_signal_count (",
+    "origin": "existing"
+  },
+  {
+    "id": "cf611bf1e84801dfa4661a02400f704fa07b6dd6f62efee09a54f5f9c8931de4",
+    "path": "applications/main/infrared/scenes/infrared_scene_edit_delete.c",
+    "source": "\"Cancel\"",
+    "translation": "\"Zrusit\"",
+    "context": "; dialog_ex_set_icon ( dialog_ex , 0 , 0 , NULL ) ; dialog_ex_set_left_button_text ( dialog_ex , <TEXT> ) ; dialog_ex_set_right_button_text ( dialog_ex , )",
+    "origin": "existing"
+  },
+  {
+    "id": "7733e2447aa5a3aa590450a2010b0daf8a274a940ecc1a9003f525cde487d5c0",
+    "path": "applications/main/infrared/scenes/infrared_scene_edit_delete.c",
+    "source": "\"Delete\"",
+    "translation": "\"Smazat\"",
+    "context": "0 , NULL ) ; dialog_ex_set_left_button_text ( dialog_ex , ) ; dialog_ex_set_right_button_text ( dialog_ex , <TEXT> ) ; dialog_ex_set_result_callback ( dialog_ex , infrared_scene_edit_delete_dialog_result_callback )",
+    "origin": "existing"
+  },
+  {
+    "id": "50a3444c4111b77196ea203158483b96b7504cdb63d2843d437773f0c170f62d",
+    "path": "applications/main/infrared/scenes/infrared_scene_edit_delete.c",
+    "source": "\"Failed to delete\\n\\\"%s\\\" is too long.\\nTry to edit file from pc\"",
+    "translation": "\"Nelze smazat\\n\\\"%s\\\" je prilis dlouhy.\\nUprav soubor v pocitaci\"",
+    "context": ") { const uint8_t index = INFRARED_ERROR_GET_INDEX ( task_error ) ; const char * format = <TEXT> ; infrared_show_error_message ( infrared , format , infrared_remote_get_signal_name",
+    "origin": "existing"
+  },
+  {
+    "id": "020bf9c5fdba0c3d7789254d06dfee57a866cb98af857f8c5ecfce6506f2129c",
+    "path": "applications/main/infrared/scenes/infrared_scene_edit_delete.c",
+    "source": "\"button\"",
+    "translation": "\"tlacitko\"",
+    "context": "} else { const char * edit_target_text = app_state - > edit_target = = InfraredEditTargetButton ? <TEXT> : ; infrared_show_error_message ( infrared ,",
+    "origin": "existing"
+  },
+  {
+    "id": "e0c5f60764b918f602f26dea8954ffd6327e9e80e0e7d4adb1e191fad5d5b5c1",
+    "path": "applications/main/infrared/scenes/infrared_scene_edit_delete.c",
+    "source": "\"file\"",
+    "translation": "\"soubor\"",
+    "context": "{ const char * edit_target_text = app_state - > edit_target = = InfraredEditTargetButton ? : <TEXT> ; infrared_show_error_message ( infrared , , edit_target_text",
+    "origin": "existing"
+  },
+  {
+    "id": "06f28ff21f44ff298ee8c829d3646d9ff7bf4a7c659d08d6d26f44a38f77d7ea",
+    "path": "applications/main/infrared/scenes/infrared_scene_edit_delete.c",
+    "source": "\"Failed to\\ndelete %s\"",
+    "translation": "\"Nelze smazat\\n%s\"",
+    "context": "app_state - > edit_target = = InfraredEditTargetButton ? : ; infrared_show_error_message ( infrared , <TEXT> , edit_target_text ) ; } const uint32_t possible_scenes",
+    "origin": "existing"
+  },
+  {
+    "id": "b13de7821fcb2a092218faf3346bbb644771bc2c9c114106e36b10a68c439e80",
+    "path": "applications/main/infrared/scenes/infrared_scene_edit_delete_done.c",
+    "source": "\"Deleted\"",
+    "translation": "\"Smazano\"",
+    "context": "popup_set_icon ( popup , 0 , 2 , & I_DolphinMafia_119x62 ) ; popup_set_header ( popup , <TEXT> , 80 , 19 , AlignLeft , AlignBottom",
+    "origin": "existing"
+  },
+  {
+    "id": "6291aed991899bf4b0946f83fc5aef257a22f5235e8a97d0e8342c3f4cf1bc70",
+    "path": "applications/main/infrared/scenes/infrared_scene_edit_move.c",
+    "source": "\"Failed to move\\n\\\"%s\\\"\"",
+    "translation": "\"Nelze presunout\\n\\\"%s\\\"\"",
+    "context": "infrared ) ; if ( INFRARED_ERROR_PRESENT ( task_error ) ) { const char * format = <TEXT> ; uint8_t signal_index = infrared - > app_state",
+    "origin": "existing"
+  },
+  {
+    "id": "3ed6d22d6c5218835287329c5104e7fc798efc69a1cf7a81d4fa4f66c5f25687",
+    "path": "applications/main/infrared/scenes/infrared_scene_edit_move.c",
+    "source": "\"Failed to move\\n\\\"%s\\\" is too long.\\nTry to edit file from pc\"",
+    "translation": "\"Nelze presunout\\n\\\"%s\\\" je prilis dlouhy.\\nUprav soubor v pocitaci\"",
+    "context": "( task_error , InfraredErrorCodeSignalRawUnableToReadTooLongData ) ) { signal_index = INFRARED_ERROR_GET_INDEX ( task_error ) ; format = <TEXT> ; } furi_assert ( format ) ; const",
+    "origin": "existing"
+  },
+  {
+    "id": "7ea671752a8b28e9d75dd6a3cd258b98e0be99a5a96d6de5053da9708479d63e",
+    "path": "applications/main/infrared/scenes/infrared_scene_edit_rename.c",
+    "source": "\"Name the button\"",
+    "translation": "\"Nazev tlacitka\"",
+    "context": "app_state . edit_target ; if ( edit_target = = InfraredEditTargetButton ) { text_input_set_header_text ( text_input , <TEXT> ) ; const int32_t current_button_index = infrared -",
+    "origin": "existing"
+  },
+  {
+    "id": "92f9475d223b47c7a9569330923cb970df2697a1d8b6186594f16833fc14d25d",
+    "path": "applications/main/infrared/scenes/infrared_scene_edit_rename.c",
+    "source": "\"Name the remote\"",
+    "translation": "\"Nazev ovladace\"",
+    "context": ") ; } else if ( edit_target = = InfraredEditTargetRemote ) { text_input_set_header_text ( text_input , <TEXT> ) ; enter_name_length = INFRARED_MAX_REMOTE_NAME_LENGTH ; strlcpy (",
+    "origin": "existing"
+  },
+  {
+    "id": "bca5792d0d8c431a677a0506210c153c87f0602db15f937f4d1e024b13d397ac",
+    "path": "applications/main/infrared/scenes/infrared_scene_edit_rename.c",
+    "source": "\"Failed to rename\\n%s\"",
+    "translation": "\"Nelze prejmenovat\\n%s\"",
+    "context": "{ bool long_signal = INFRARED_ERROR_CHECK ( task_error , InfraredErrorCodeSignalRawUnableToReadTooLongData ) ; const char * format = <TEXT> ; const char * target = infrared -",
+    "origin": "existing"
+  },
+  {
+    "id": "1022a3be545ed39edcdc3c7aedb7346f88d83306b4b5a8f774cffa081d3fbc53",
+    "path": "applications/main/infrared/scenes/infrared_scene_edit_rename.c",
+    "source": "\"button\"",
+    "translation": "\"tlacitko\"",
+    "context": "; const char * target = infrared - > app_state . edit_target = = InfraredEditTargetButton ? <TEXT> : ; if ( long_signal ) {",
+    "origin": "existing"
+  },
+  {
+    "id": "e674c4892ecf6aaf151c38b646d32241e472f862057dc7c96ba1f61c45f1d07a",
+    "path": "applications/main/infrared/scenes/infrared_scene_edit_rename.c",
+    "source": "\"file\"",
+    "translation": "\"soubor\"",
+    "context": "char * target = infrared - > app_state . edit_target = = InfraredEditTargetButton ? : <TEXT> ; if ( long_signal ) { format =",
+    "origin": "existing"
+  },
+  {
+    "id": "fb856996c770aae3e29303352c7a33f015df01374d9129e7a27cf6f29d0307ec",
+    "path": "applications/main/infrared/scenes/infrared_scene_edit_rename.c",
+    "source": "\"Failed to rename\\n\\\"%s\\\" is too long.\\nTry to edit file from pc\"",
+    "translation": "\"Nelze prejmenovat\\n\\\"%s\\\" je prilis dlouhy.\\nUprav soubor v pocitaci\"",
+    "context": "edit_target = = InfraredEditTargetButton ? : ; if ( long_signal ) { format = <TEXT> ; target = infrared_remote_get_signal_name ( infrared - >",
+    "origin": "existing"
+  },
+  {
+    "id": "eae598efc9d323032a3cc8b82e3faf71d81ada39ba58780979d92493cecaa73e",
+    "path": "applications/main/infrared/scenes/infrared_scene_edit_rename_done.c",
+    "source": "\"Saved\"",
+    "translation": "\"Ulozeno\"",
+    "context": "popup_set_icon ( popup , 36 , 5 , & I_DolphinSaved_92x58 ) ; popup_set_header ( popup , <TEXT> , 15 , 19 , AlignLeft , AlignBottom",
+    "origin": "existing"
+  },
+  {
+    "id": "e761872be57a114ac33d70a884cad95d94bbb29e7264238c694470ecd7ba1909",
+    "path": "applications/main/infrared/scenes/infrared_scene_error_databases.c",
+    "source": "\"Function requires\\nSD card with fresh\\ndatabases.\"",
+    "translation": "\"Tato funkce vyzaduje\\nSD kartu s aktualnimi\\ndatabazemi.\"",
+    "context": "popup_set_icon ( popup , 5 , 11 , & I_SDQuestion_35x43 ) ; popup_set_text ( popup , <TEXT> , 47 , 17 , AlignLeft , AlignTop",
+    "origin": "existing"
+  },
+  {
+    "id": "8673ac247fc960d9cd0dd4309902d3442e9bd1c4da3c1e57fc2d96a44db778e3",
+    "path": "applications/main/infrared/scenes/infrared_scene_gpio_settings.c",
+    "source": "\"Detect\"",
+    "translation": "\"Detekce\"",
+    "context": "# include static const char * infrared_scene_gpio_settings_pin_text [ ] = { , , <TEXT> , } ; static const char * infrared_scene_gpio_settings_otg_text",
+    "origin": "existing"
+  },
+  {
+    "id": "6ff2a38593d682da83a1ea621bf22fece02cb6252edc489b79b85acc1cd82536",
+    "path": "applications/main/infrared/scenes/infrared_scene_gpio_settings.c",
+    "source": "\"OFF\"",
+    "translation": "\"Vypnuto\"",
+    "context": ", , , } ; static const char * infrared_scene_gpio_settings_otg_text [ ] = { <TEXT> , , } ; static void infrared_scene_gpio_settings_pin_change_callback",
+    "origin": "existing"
+  },
+  {
+    "id": "c2f8dd0af1395ede25211e0b854f4260ce25ab30c294edac6a7f46f75fb2b345",
+    "path": "applications/main/infrared/scenes/infrared_scene_gpio_settings.c",
+    "source": "\"ON\"",
+    "translation": "\"Zapnuto\"",
+    "context": ", , } ; static const char * infrared_scene_gpio_settings_otg_text [ ] = { , <TEXT> , } ; static void infrared_scene_gpio_settings_pin_change_callback ( VariableItem",
+    "origin": "existing"
+  },
+  {
+    "id": "00d272a78a49fb927e5f5d179f38bf934a17a9f75db46ea83fb677d760b23e65",
+    "path": "applications/main/infrared/scenes/infrared_scene_gpio_settings.c",
+    "source": "\"Signal Output\"",
+    "translation": "\"Vystup signalu\"",
+    "context": "> var_item_list ; VariableItem * item ; uint8_t value_index ; item = variable_item_list_add ( var_item_list , <TEXT> , COUNT_OF ( infrared_scene_gpio_settings_pin_text ) , infrared_scene_gpio_settings_pin_change_callback ,",
+    "origin": "existing"
+  },
+  {
+    "id": "a78059446fbbe110c76555540050d42cf602b8a39faa1c891a3cee802a8c05f7",
+    "path": "applications/main/infrared/scenes/infrared_scene_gpio_settings.c",
+    "source": "\"5V on GPIO\"",
+    "translation": "\"5 V na GPIO\"",
+    "context": "variable_item_set_current_value_text ( item , infrared_scene_gpio_settings_pin_text [ value_index ] ) ; item = variable_item_list_add ( var_item_list , <TEXT> , COUNT_OF ( infrared_scene_gpio_settings_otg_text ) , infrared_scene_gpio_settings_otg_change_callback ,",
+    "origin": "existing"
+  },
+  {
+    "id": "21b46df2f9db061856ab0cf44a83b8d11a4e6e3b8fa4b2e31170381b944abb37",
+    "path": "applications/main/infrared/scenes/infrared_scene_gpio_settings.c",
+    "source": "\"Auto\"",
+    "translation": "\"Automaticky\"",
+    "context": "item , 1 ) ; variable_item_set_current_value_index ( item , 0 ) ; variable_item_set_current_value_text ( item , <TEXT> ) ; } } void infrared_scene_gpio_settings_on_enter ( void",
+    "origin": "existing"
+  },
+  {
+    "id": "c55b115ea31ba8c3849689aa749032c5ee6b0f59a5f4576e5bd0d96bb68151fd",
+    "path": "applications/main/infrared/scenes/infrared_scene_learn.c",
+    "source": "\"Point the remote at IR port\\nand push the button\"",
+    "translation": "\"Namir ovladac na IR port\\na stiskni tlacitko\"",
+    "context": ", NULL , 0 , 0 , AlignCenter , AlignCenter ) ; popup_set_text ( popup , <TEXT> , 5 , 10 , AlignLeft , AlignCenter",
+    "origin": "existing"
+  },
+  {
+    "id": "37586e593c25455a73512f67792687c10c51b010f6414addcb145fb09f42bf7b",
+    "path": "applications/main/infrared/scenes/infrared_scene_learn_done.c",
+    "source": "\"Success!\"",
+    "translation": "\"Uspech!\"",
+    "context": "popup_set_icon ( popup , 48 , 6 , & I_DolphinDone_80x58 ) ; popup_set_header ( popup , <TEXT> , 10 , 12 , AlignLeft , AlignTop",
+    "origin": "existing"
+  },
+  {
+    "id": "3a83ad43a3b40f7b0b85fd12bb6a9290f466872e051837b46a9fd9a3a6c335d1",
+    "path": "applications/main/infrared/scenes/infrared_scene_learn_done.c",
+    "source": "\"Saved\"",
+    "translation": "\"Ulozeno\"",
+    "context": "popup_set_icon ( popup , 36 , 5 , & I_DolphinSaved_92x58 ) ; popup_set_header ( popup , <TEXT> , 15 , 19 , AlignLeft , AlignBottom",
+    "origin": "existing"
+  },
+  {
+    "id": "caf79db809a309933f09119f12dcda436671d160c9593269795f1be47a7286f6",
+    "path": "applications/main/infrared/scenes/infrared_scene_learn_enter_name.c",
+    "source": "\"Name the button\"",
+    "translation": "\"Nazev tlacitka\"",
+    "context": ") , 4 ) , message - > command ) ; } text_input_set_header_text ( text_input , <TEXT> ) ; text_input_set_result_callback ( text_input , infrared_text_input_callback ,",
+    "origin": "existing"
+  },
+  {
+    "id": "553d6dfcd8af2da25cc779bd022a7c52bdfea46f92522733bc0ed0a04d5d7ac0",
+    "path": "applications/main/infrared/scenes/infrared_scene_learn_enter_name.c",
+    "source": "\"Failed to\\n%s\"",
+    "translation": "\"Nelze\\n%s\"",
+    "context": ", InfraredSceneLearnDone ) ; dolphin_deed ( DolphinDeedIrSave ) ; } else { infrared_show_error_message ( infrared , <TEXT> , infrared - > app_state . is_learning_new_remote ?",
+    "origin": "existing"
+  },
+  {
+    "id": "dcbf2449d5e2bd7a628795bde4e0f7730e3ec573fce888cf5fde560556e82a0f",
+    "path": "applications/main/infrared/scenes/infrared_scene_learn_enter_name.c",
+    "source": "\"create file\"",
+    "translation": "\"vytvorit soubor\"",
+    "context": "} else { infrared_show_error_message ( infrared , , infrared - > app_state . is_learning_new_remote ? <TEXT> : ) ; const uint32_t possible_scenes [",
+    "origin": "existing"
+  },
+  {
+    "id": "ca4a6a7691f22a112649b7be4cb81b2ec6614b56bdd837925359a3ace9d64251",
+    "path": "applications/main/infrared/scenes/infrared_scene_learn_enter_name.c",
+    "source": "\"add signal\"",
+    "translation": "\"pridat signal\"",
+    "context": "{ infrared_show_error_message ( infrared , , infrared - > app_state . is_learning_new_remote ? : <TEXT> ) ; const uint32_t possible_scenes [ ] =",
+    "origin": "existing"
+  },
+  {
+    "id": "7c1056c8d88acd88154a124a7997832358596ad256992c6990244064d09ec606",
+    "path": "applications/main/infrared/scenes/infrared_scene_learn_success.c",
+    "source": "\"Unknown\"",
+    "translation": "\"Neznamy\"",
+    "context": ") { const InfraredRawSignal * raw = infrared_signal_get_raw_signal ( signal ) ; dialog_ex_set_header ( dialog_ex , <TEXT> , 95 , 10 , AlignCenter , AlignCenter",
+    "origin": "existing"
+  },
+  {
+    "id": "ad598a89b3c7d34e88182b6998638e7f1c55f07c167d0d9576f8bf04f20335b6",
+    "path": "applications/main/infrared/scenes/infrared_scene_learn_success.c",
+    "source": "\"%zu samples\"",
+    "translation": "\"%zu vzorku\"",
+    "context": ", 95 , 10 , AlignCenter , AlignCenter ) ; infrared_text_store_set ( infrared , 0 , <TEXT> , raw - > timings_size ) ; dialog_ex_set_text",
+    "origin": "existing"
+  },
+  {
+    "id": "088e01b75787d074ed1546b91c5cbe613dbadd720232cf990d8d6bbeca38302c",
+    "path": "applications/main/infrared/scenes/infrared_scene_learn_success.c",
+    "source": "\"Retry\"",
+    "translation": "\"Znovu\"",
+    "context": "] , label_x_offset , 34 , AlignLeft , AlignCenter ) ; } dialog_ex_set_left_button_text ( dialog_ex , <TEXT> ) ; dialog_ex_set_right_button_text ( dialog_ex , )",
+    "origin": "existing"
+  },
+  {
+    "id": "5e324f991e90d3b98e16dfbf808a5706452338f8f8f0e5f8a93f00145a34cf73",
+    "path": "applications/main/infrared/scenes/infrared_scene_learn_success.c",
+    "source": "\"Save\"",
+    "translation": "\"Ulozit\"",
+    "context": ", AlignCenter ) ; } dialog_ex_set_left_button_text ( dialog_ex , ) ; dialog_ex_set_right_button_text ( dialog_ex , <TEXT> ) ; dialog_ex_set_center_button_text ( dialog_ex , )",
+    "origin": "existing"
+  },
+  {
+    "id": "81b8eb44dceb41ec1e8acaafe8b96b58010f6555fdbfe14db218aca4828020b2",
+    "path": "applications/main/infrared/scenes/infrared_scene_learn_success.c",
+    "source": "\"Send\"",
+    "translation": "\"Odeslat\"",
+    "context": "dialog_ex , ) ; dialog_ex_set_right_button_text ( dialog_ex , ) ; dialog_ex_set_center_button_text ( dialog_ex , <TEXT> ) ; dialog_ex_set_icon ( dialog_ex , 0 ,",
+    "origin": "existing"
+  },
+  {
+    "id": "2fa7085085373baeb1ba63094b43079bb8fed9921ee3f303923d17c3751c89b1",
+    "path": "applications/main/infrared/scenes/infrared_scene_remote.c",
+    "source": "\"Edit\"",
+    "translation": "\"Upravit\"",
+    "context": ", , ButtonIndexLearn , infrared_scene_remote_button_menu_callback , ButtonMenuItemTypeControl , context ) ; button_menu_add_item ( button_menu , <TEXT> , ButtonIndexEdit , infrared_scene_remote_button_menu_callback , ButtonMenuItemTypeControl , context",
+    "origin": "existing"
+  },
+  {
+    "id": "3d2fe60e6664c7df5d8079b5666ee392442ca40c1e0a7a589eca095f8fbae727",
+    "path": "applications/main/infrared/scenes/infrared_scene_remote.c",
+    "source": "\"Failed to load\\n\\\"%s\\\"\"",
+    "translation": "\"Nelze nacist\\n\\\"%s\\\"\"",
+    "context": ", button_index ) ; if ( INFRARED_ERROR_PRESENT ( error ) ) { infrared_show_error_message ( infrared , <TEXT> , infrared_remote_get_signal_name ( infrared - > remote ,",
+    "origin": "existing"
+  },
+  {
+    "id": "2632218478256a2457035f921ffd3afa7335c20c308b6d8219af9fe36c23992d",
+    "path": "applications/main/infrared/scenes/infrared_scene_remote_list.c",
+    "source": "\"Library file\\n\\\"%s\\\" can't be openned as a remote\"",
+    "translation": "\"Soubor knihovny\\n\\\"%s\\\" nelze otevrit jako ovladac\"",
+    "context": "wrong_file_type = INFRARED_ERROR_CHECK ( task_error , InfraredErrorCodeWrongFileType ) ; const char * format = wrong_file_type ? <TEXT> : ; infrared_show_error_message ( infrared , format",
+    "origin": "existing"
+  },
+  {
+    "id": "84441886c9c1833864761fc9382ff3ff07eb70338b584f16ae09a45db1fb69f1",
+    "path": "applications/main/infrared/scenes/infrared_scene_remote_list.c",
+    "source": "\"Failed to load\\n\\\"%s\\\"\"",
+    "translation": "\"Nelze nacist\\n\\\"%s\\\"\"",
+    "context": "INFRARED_ERROR_CHECK ( task_error , InfraredErrorCodeWrongFileType ) ; const char * format = wrong_file_type ? : <TEXT> ; infrared_show_error_message ( infrared , format , furi_string_get_cstr",
+    "origin": "existing"
+  },
+  {
+    "id": "e971f113c22d858c5046e77cfc09689c1fc7802b4ede527a85949f509790ce85",
+    "path": "applications/main/infrared/scenes/infrared_scene_rpc.c",
+    "source": "\"Infrared\"",
+    "translation": "\"Infracervene\"",
+    "context": "infrared ) { Popup * popup = infrared - > popup ; popup_set_header ( popup , <TEXT> , 89 , 42 , AlignCenter , AlignBottom",
+    "origin": "existing"
+  },
+  {
+    "id": "af2ffa4affb39ad7e2a4a314ea703df337a0cab6cb956e470de2c5fe43f95f72",
+    "path": "applications/main/infrared/scenes/infrared_scene_rpc.c",
+    "source": "\"RPC mode\"",
+    "translation": "\"Rezim RPC\"",
+    "context": ", , 89 , 42 , AlignCenter , AlignBottom ) ; popup_set_text ( popup , <TEXT> , 89 , 44 , AlignCenter , AlignTop",
+    "origin": "existing"
+  },
+  {
+    "id": "764286471ecdc859f4674db02bc37a3d5546393b0a788583be3a48d4e5549e2e",
+    "path": "applications/main/infrared/scenes/infrared_scene_rpc.c",
+    "source": "\"loaded\\n%s\"",
+    "translation": "\"nacteno\\n%s\"",
+    "context": "remote_name = infrared_remote_get_name ( infrared - > remote ) ; infrared_text_store_set ( infrared , 0 , <TEXT> , remote_name ) ; scene_manager_set_scene_state ( infrared -",
+    "origin": "existing"
+  },
+  {
+    "id": "ac36f1cc595aa97dfb6c7d0b41f137d9084c1e99ada41eebbab80ff2ebe0bec0",
+    "path": "applications/main/infrared/scenes/infrared_scene_rpc.c",
+    "source": "\"Failed to load\\n%s\"",
+    "translation": "\"Nacteni selhalo\\n%s\"",
+    "context": "; } else { FuriString * str = furi_string_alloc ( ) ; furi_string_printf ( str , <TEXT> , furi_string_get_cstr ( infrared - > file_path )",
+    "origin": "existing"
+  },
+  {
+    "id": "05b9e899d058922a44cbbe37d3ecad607d6e09d053ac2f19afb5a7e4a7d98f43",
+    "path": "applications/main/infrared/scenes/infrared_scene_rpc.c",
+    "source": "\"emulating\\n%s\"",
+    "translation": "\"emuluji\\n%s\"",
+    "context": "remote_name = infrared_remote_get_name ( infrared - > remote ) ; infrared_text_store_set ( infrared , 0 , <TEXT> , remote_name ) ; infrared_scene_rpc_show ( infrared )",
+    "origin": "existing"
+  },
+  {
+    "id": "799c590bd1a2369be9f231d958ccaa215a82aa919e2f76faa70caceda94ebd5d",
+    "path": "applications/main/infrared/scenes/infrared_scene_rpc.c",
+    "source": "\"Cannot load button data\"",
+    "translation": "\"Nelze nacist data tlacitka\"",
+    "context": "( infrared - > rpc_ctx , RpcAppSystemErrorCodeInternalParse ) ; rpc_system_app_set_error_text ( infrared - > rpc_ctx , <TEXT> ) ; result = false ; } }",
+    "origin": "existing"
+  },
+  {
+    "id": "bf82d415b977e485ec824bf8bdb8881d2b300d060991e11afba53ed112c56236",
+    "path": "applications/main/infrared/scenes/infrared_scene_start.c",
+    "source": "\"Universal Remotes\"",
+    "translation": "\"Univerzalni ovladace\"",
+    "context": "> submenu ; SceneManager * scene_manager = infrared - > scene_manager ; submenu_add_item ( submenu , <TEXT> , SubmenuIndexUniversalRemotes , infrared_scene_start_submenu_callback , infrared ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "9142bab841a830a21d0100076009e6346e2b537c4070e63148f17e6678293c68",
+    "path": "applications/main/infrared/scenes/infrared_scene_start.c",
+    "source": "\"Learn New Remote\"",
+    "translation": "\"Naucit novy ovladac\"",
+    "context": "( submenu , , SubmenuIndexUniversalRemotes , infrared_scene_start_submenu_callback , infrared ) ; submenu_add_item ( submenu , <TEXT> , SubmenuIndexLearnNewRemote , infrared_scene_start_submenu_callback , infrared ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "36916e447bd4fd90097cfd5db6bbe56323eb852d892e1766310942192c91ac8d",
+    "path": "applications/main/infrared/scenes/infrared_scene_start.c",
+    "source": "\"Saved Remotes\"",
+    "translation": "\"Ulozene ovladace\"",
+    "context": "( submenu , , SubmenuIndexLearnNewRemote , infrared_scene_start_submenu_callback , infrared ) ; submenu_add_item ( submenu , <TEXT> , SubmenuIndexSavedRemotes , infrared_scene_start_submenu_callback , infrared ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "d6fdb1808d6303a031e112cc2db52101c32579a3288fd2911ba79aa50bb6d90c",
+    "path": "applications/main/infrared/scenes/infrared_scene_start.c",
+    "source": "\"GPIO Settings\"",
+    "translation": "\"Nastaveni GPIO\"",
+    "context": "( submenu , , SubmenuIndexSavedRemotes , infrared_scene_start_submenu_callback , infrared ) ; submenu_add_item ( submenu , <TEXT> , SubmenuIndexGpioSettings , infrared_scene_start_submenu_callback , infrared ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "d7accc9563ec842abbdfd5878fabe87ddd75d145175bbcd710abc2fa2dcab525",
+    "path": "applications/main/infrared/scenes/infrared_scene_start.c",
+    "source": "\"Learn New Remote RAW\"",
+    "translation": "\"Naucit novy ovladac RAW\"",
+    "context": ") ; if ( infrared - > app_state . is_debug_enabled ) { submenu_add_item ( submenu , <TEXT> , SubmenuIndexLearnNewRemoteRaw , infrared_scene_start_submenu_callback , infrared ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "bf6dec6782f1f751aabdc52a6e820fbc7a42343d1cdc4f87ff680afa2adf4529",
+    "path": "applications/main/infrared/scenes/infrared_scene_start.c",
+    "source": "\"Debug RX\"",
+    "translation": "\"Ladeni prijmu\"",
+    "context": "( submenu , , SubmenuIndexLearnNewRemoteRaw , infrared_scene_start_submenu_callback , infrared ) ; submenu_add_item ( submenu , <TEXT> , SubmenuIndexDebug , infrared_scene_start_submenu_callback , infrared ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "8a1c0422c49fdfe66f706c33a9f10a0fbc062fe96ad8fbf6dd88f4c8a6178ed4",
+    "path": "applications/main/infrared/scenes/infrared_scene_universal.c",
+    "source": "\"TVs\"",
+    "translation": "\"Televizory\"",
+    "context": "= context ; Submenu * submenu = infrared - > submenu ; submenu_add_item ( submenu , <TEXT> , SubmenuIndexUniversalTV , infrared_scene_universal_submenu_callback , context ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "1b5e22774cedf7ca2bcd0971d3b86d18318ebb076ec67916082b0a3ec45c4511",
+    "path": "applications/main/infrared/scenes/infrared_scene_universal.c",
+    "source": "\"Projectors\"",
+    "translation": "\"Projektory\"",
+    "context": "( submenu , , SubmenuIndexUniversalAudio , infrared_scene_universal_submenu_callback , context ) ; submenu_add_item ( submenu , <TEXT> , SubmenuIndexUniversalProjector , infrared_scene_universal_submenu_callback , context ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "c393eb19d976286779df7ec65c4840c08724feb656e407b4fe1b3478afcc0143",
+    "path": "applications/main/infrared/scenes/infrared_scene_universal.c",
+    "source": "\"LEDs\"",
+    "translation": "\"LED svetla\"",
+    "context": "( submenu , , SubmenuIndexUniversalProjector , infrared_scene_universal_submenu_callback , context ) ; submenu_add_item ( submenu , <TEXT> , SubmenuIndexUniversalLEDs , infrared_scene_universal_submenu_callback , context ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "e7d5e9bbfdb3cb17742a8b7992b83da21bc8bdbc70cd432d3c60c300f983cbad",
+    "path": "applications/main/infrared/scenes/infrared_scene_universal.c",
+    "source": "\"Fans\"",
+    "translation": "\"Ventilatory\"",
+    "context": "( submenu , , SubmenuIndexUniversalLEDs , infrared_scene_universal_submenu_callback , context ) ; submenu_add_item ( submenu , <TEXT> , SubmenuIndexUniversalFan , infrared_scene_universal_submenu_callback , context ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "c8fb78ae4d6a1228f5818096fb5014de9f30153fac4089c87ca78756fd645ee7",
+    "path": "applications/main/infrared/scenes/infrared_scene_universal.c",
+    "source": "\"ACs\"",
+    "translation": "\"Klimatizace\"",
+    "context": "( submenu , , SubmenuIndexUniversalFan , infrared_scene_universal_submenu_callback , context ) ; submenu_add_item ( submenu , <TEXT> , SubmenuIndexUniversalAirConditioner , infrared_scene_universal_submenu_callback , context ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "fed132d8c9b71b0ea9d148faca0d5d6daf91380bf406131be22d0eb5ab00b0ab",
+    "path": "applications/main/infrared/scenes/infrared_scene_universal_ac.c",
+    "source": "\"Off\"",
+    "translation": "\"Vypnout\"",
+    "context": "10 , 37 , & I_off_text_12x5 ) ; infrared_brute_force_add_record ( brute_force , i + + , <TEXT> ) ; button_panel_add_item ( button_panel , i ,",
+    "origin": "existing"
+  },
+  {
+    "id": "e91c0fc7ed9fae85133e1096011fb98af41a260bbc8b5299d051ddded82f3030",
+    "path": "applications/main/infrared/scenes/infrared_scene_universal_ac.c",
+    "source": "\"Cool_hi\"",
+    "translation": "\"Chlazeni silne\"",
+    "context": "& I_max_hover_24x23 , infrared_scene_universal_common_item_callback , context ) ; infrared_brute_force_add_record ( brute_force , i + + , <TEXT> ) ; button_panel_add_item ( button_panel , i ,",
+    "origin": "existing"
+  },
+  {
+    "id": "721f3b50db1b9d19fb119f70f7543dae2766890ad6c9893c1d270338ace2f077",
+    "path": "applications/main/infrared/scenes/infrared_scene_universal_ac.c",
+    "source": "\"Heat_hi\"",
+    "translation": "\"Topeni silne\"",
+    "context": "& I_max_hover_24x23 , infrared_scene_universal_common_item_callback , context ) ; infrared_brute_force_add_record ( brute_force , i + + , <TEXT> ) ; if ( furi_hal_rtc_get_locale_units ( ) =",
+    "origin": "existing"
+  },
+  {
+    "id": "aeb68e97a2c8c58d867e1c9eef5bba44493678d0cde42d4f0bce8b6eee0ac5f9",
+    "path": "applications/main/infrared/scenes/infrared_scene_universal_ac.c",
+    "source": "\"Cool_lo\"",
+    "translation": "\"Chlazeni slabe\"",
+    "context": "I_fahren_hover_24x23 , infrared_scene_universal_common_item_callback , context ) ; } infrared_brute_force_add_record ( brute_force , i + + , <TEXT> ) ; if ( furi_hal_rtc_get_locale_units ( ) =",
+    "origin": "existing"
+  },
+  {
+    "id": "79eed8343bb80b8d0b99f77a94207e93ad5e3ca67c765e77002b77c1e7ddf29c",
+    "path": "applications/main/infrared/scenes/infrared_scene_universal_ac.c",
+    "source": "\"Heat_lo\"",
+    "translation": "\"Topeni slabe\"",
+    "context": "I_fahren_hover_24x23 , infrared_scene_universal_common_item_callback , context ) ; } infrared_brute_force_add_record ( brute_force , i + + , <TEXT> ) ; button_panel_add_icon ( button_panel , 0 ,",
+    "origin": "existing"
+  },
+  {
+    "id": "b7981ac27c2ca33ba7928678945331184bffc0b757ae108e1d556fefa0798194",
+    "path": "applications/main/infrared/scenes/infrared_scene_universal_audio.c",
+    "source": "\"Power\"",
+    "translation": "\"Napajeni\"",
+    "context": "4 , 35 , & I_power_text_24x5 ) ; infrared_brute_force_add_record ( brute_force , i + + , <TEXT> ) ; button_panel_add_item ( button_panel , i ,",
+    "origin": "existing"
+  },
+  {
+    "id": "52b95cf06d94cdbe5e0d15082769b4d544d4c9aa5555f83d4c0885a1f686374d",
+    "path": "applications/main/infrared/scenes/infrared_scene_universal_audio.c",
+    "source": "\"Mute\"",
+    "translation": "\"Ztlumit\"",
+    "context": "39 , 35 , & I_mute_text_19x5 ) ; infrared_brute_force_add_record ( brute_force , i + + , <TEXT> ) ; button_panel_add_item ( button_panel , i ,",
+    "origin": "existing"
+  },
+  {
+    "id": "c4165d09d538d0cdf83070759db454f83d3098fc5fd25953f7e98b8011374599",
+    "path": "applications/main/infrared/scenes/infrared_scene_universal_audio.c",
+    "source": "\"Play\"",
+    "translation": "\"Prehrat\"",
+    "context": "6 , 64 , & I_play_text_19x5 ) ; infrared_brute_force_add_record ( brute_force , i + + , <TEXT> ) ; button_panel_add_item ( button_panel , i ,",
+    "origin": "existing"
+  },
+  {
+    "id": "ae75a63b69e8570809ab1341c2709659893e9bde6d24f53430f0d2b8cfc6617f",
+    "path": "applications/main/infrared/scenes/infrared_scene_universal_audio.c",
+    "source": "\"Pause\"",
+    "translation": "\"Pauza\"",
+    "context": "4 , 93 , & I_pause_text_23x5 ) ; infrared_brute_force_add_record ( brute_force , i + + , <TEXT> ) ; button_panel_add_item ( button_panel , i ,",
+    "origin": "existing"
+  },
+  {
+    "id": "cbac7b8c7b695845c9614fead41946542b396a028dd5b261eb9a2a0ba4ca22f8",
+    "path": "applications/main/infrared/scenes/infrared_scene_universal_audio.c",
+    "source": "\"Prev\"",
+    "translation": "\"Predchozi\"",
+    "context": "6 , 123 , & I_prev_text_19x5 ) ; infrared_brute_force_add_record ( brute_force , i + + , <TEXT> ) ; button_panel_add_item ( button_panel , i ,",
+    "origin": "existing"
+  },
+  {
+    "id": "f025f5480bdff2ce44fa202b1b87e87f3eb28adb60046f8649db720ae386aa39",
+    "path": "applications/main/infrared/scenes/infrared_scene_universal_audio.c",
+    "source": "\"Next\"",
+    "translation": "\"Dalsi\"",
+    "context": "39 , 123 , & I_next_text_19x6 ) ; infrared_brute_force_add_record ( brute_force , i + + , <TEXT> ) ; button_panel_add_item ( button_panel , i ,",
+    "origin": "existing"
+  },
+  {
+    "id": "8075a9d0a267c23be161cf6eea5280886554beb0c3af0757b08363c74f87b25a",
+    "path": "applications/main/infrared/scenes/infrared_scene_universal_audio.c",
+    "source": "\"Vol_dn\"",
+    "translation": "\"Hlasitost dolu\"",
+    "context": "& I_voldown_hover_24x21 , infrared_scene_universal_common_item_callback , context ) ; infrared_brute_force_add_record ( brute_force , i + + , <TEXT> ) ; button_panel_add_item ( button_panel , i ,",
+    "origin": "existing"
+  },
+  {
+    "id": "1f8aa1918b084d6103951fa76909b7b9f7229a798a452380c68728b637414f2a",
+    "path": "applications/main/infrared/scenes/infrared_scene_universal_audio.c",
+    "source": "\"Vol_up\"",
+    "translation": "\"Hlasitost nahoru\"",
+    "context": "& I_volup_hover_24x21 , infrared_scene_universal_common_item_callback , context ) ; infrared_brute_force_add_record ( brute_force , i + + , <TEXT> ) ; button_panel_add_label ( button_panel , 1 ,",
+    "origin": "existing"
+  },
+  {
+    "id": "b477bb2a265780272c6ee0c4132432a7eb61045dfa474865af18f3911181c94d",
+    "path": "applications/main/infrared/scenes/infrared_scene_universal_audio.c",
+    "source": "\"Audio player\"",
+    "translation": "\"Prehravac audia\"",
+    "context": "+ + , ) ; button_panel_add_label ( button_panel , 1 , 10 , FontPrimary , <TEXT> ) ; button_panel_add_icon ( button_panel , 34 ,",
+    "origin": "existing"
+  },
+  {
+    "id": "e80660d6cfaeabf723f4679eb0a7bc4c6187d1ef4475050d8386808afc2037bc",
+    "path": "applications/main/infrared/scenes/infrared_scene_universal_fan.c",
+    "source": "\"Power\"",
+    "translation": "\"Napajeni\"",
+    "context": "& I_power_hover_19x20 , infrared_scene_universal_common_item_callback , context ) ; infrared_brute_force_add_record ( brute_force , i + + , <TEXT> ) ; button_panel_add_icon ( button_panel , 4 ,",
+    "origin": "existing"
+  },
+  {
+    "id": "bf40e7660b989317caabc55f05f143b705d2aa1b9aa86052ad43c4695bbc570a",
+    "path": "applications/main/infrared/scenes/infrared_scene_universal_fan.c",
+    "source": "\"Mode\"",
+    "translation": "\"Rezim\"",
+    "context": "& I_mode_hover_19x20 , infrared_scene_universal_common_item_callback , context ) ; infrared_brute_force_add_record ( brute_force , i + + , <TEXT> ) ; button_panel_add_icon ( button_panel , 39 ,",
+    "origin": "existing"
+  },
+  {
+    "id": "d21523fece58f08569297c11d4f6d39b8594c70894be9d3f63fe366a17b981f9",
+    "path": "applications/main/infrared/scenes/infrared_scene_universal_fan.c",
+    "source": "\"Speed_up\"",
+    "translation": "\"Zvysit rychlost\"",
+    "context": "& I_volup_hover_24x21 , infrared_scene_universal_common_item_callback , context ) ; infrared_brute_force_add_record ( brute_force , i + + , <TEXT> ) ; button_panel_add_item ( button_panel , i ,",
+    "origin": "existing"
+  },
+  {
+    "id": "41d582ba0ae3c8d82c466c9994d4c47da14f00cbeaf02bd0a464fa33c54133a1",
+    "path": "applications/main/infrared/scenes/infrared_scene_universal_fan.c",
+    "source": "\"Speed_dn\"",
+    "translation": "\"Snizit rychlost\"",
+    "context": "& I_voldown_hover_24x21 , infrared_scene_universal_common_item_callback , context ) ; infrared_brute_force_add_record ( brute_force , i + + , <TEXT> ) ; button_panel_add_item ( button_panel , i ,",
+    "origin": "existing"
+  },
+  {
+    "id": "5a1c11a242b1dfe1e0644eebc52704682e2e026165abda063479eefba0eafc62",
+    "path": "applications/main/infrared/scenes/infrared_scene_universal_fan.c",
+    "source": "\"Rotate\"",
+    "translation": "\"Otaceni\"",
+    "context": "& I_rotate_hover_19x20 , infrared_scene_universal_common_item_callback , context ) ; infrared_brute_force_add_record ( brute_force , i + + , <TEXT> ) ; button_panel_add_icon ( button_panel , 4 ,",
+    "origin": "existing"
+  },
+  {
+    "id": "254a2bf0fbe2668c87c7ec642e85b617bef5ce63d029dc27b5589375de1beef4",
+    "path": "applications/main/infrared/scenes/infrared_scene_universal_fan.c",
+    "source": "\"Timer\"",
+    "translation": "\"Casovac\"",
+    "context": "& I_timer_hover_19x20 , infrared_scene_universal_common_item_callback , context ) ; infrared_brute_force_add_record ( brute_force , i + + , <TEXT> ) ; button_panel_add_icon ( button_panel , 4 ,",
+    "origin": "existing"
+  },
+  {
+    "id": "d330dbd7b0ff47fbfed22136e323643c0a90a65fe9e98d97b5d1701a565684c8",
+    "path": "applications/main/infrared/scenes/infrared_scene_universal_fan.c",
+    "source": "\"Fan remote\"",
+    "translation": "\"Ovladac vetraku\"",
+    "context": "109 , & I_timer_text_23x5 ) ; button_panel_add_label ( button_panel , 5 , 11 , FontPrimary , <TEXT> ) ; button_panel_add_icon ( button_panel , 34 ,",
+    "origin": "existing"
+  },
+  {
+    "id": "a7ad55878d399144c2571ccc3ed82ec9a6b2e7a08de6238c4182559057f7456f",
+    "path": "applications/main/infrared/scenes/infrared_scene_universal_leds.c",
+    "source": "\"Power_on\"",
+    "translation": "\"Zapnout\"",
+    "context": "15 , 34 , & I_on_text_9x5 ) ; infrared_brute_force_add_record ( brute_force , i + + , <TEXT> ) ; button_panel_add_item ( button_panel , i ,",
+    "origin": "existing"
+  },
+  {
+    "id": "8d7da3c6e1281423e417209433c23e04300be0a88cc1262765390bcb5c1a521b",
+    "path": "applications/main/infrared/scenes/infrared_scene_universal_leds.c",
+    "source": "\"Power_off\"",
+    "translation": "\"Vypnout\"",
+    "context": "38 , 34 , & I_off_text_12x5 ) ; infrared_brute_force_add_record ( brute_force , i + + , <TEXT> ) ; button_panel_add_item ( button_panel , i ,",
+    "origin": "existing"
+  },
+  {
+    "id": "0b08069581e87962f3f6ae7e7fb2d5c8322f293abec398ed175d38ec59f24988",
+    "path": "applications/main/infrared/scenes/infrared_scene_universal_leds.c",
+    "source": "\"Brightness_up\"",
+    "translation": "\"Zvysit jas\"",
+    "context": "& I_plus_hover_19x20 , infrared_scene_universal_common_item_callback , context ) ; infrared_brute_force_add_record ( brute_force , i + + , <TEXT> ) ; button_panel_add_item ( button_panel , i ,",
+    "origin": "existing"
+  },
+  {
+    "id": "c0cc623194214817ab08f62a453f93f1f595a857bac6e8b5aa73e620574f3ee5",
+    "path": "applications/main/infrared/scenes/infrared_scene_universal_leds.c",
+    "source": "\"Brightness_dn\"",
+    "translation": "\"Snizit jas\"",
+    "context": "12 , 64 , & I_brightness_text_40x5 ) ; infrared_brute_force_add_record ( brute_force , i + + , <TEXT> ) ; button_panel_add_item ( button_panel , i ,",
+    "origin": "existing"
+  },
+  {
+    "id": "d31f2a9e494fada3fbc6ec70e1abf22f6c0bb5c1127d6703dbb04a6211cb3990",
+    "path": "applications/main/infrared/scenes/infrared_scene_universal_leds.c",
+    "source": "\"Red\"",
+    "translation": "\"Cervena\"",
+    "context": "& I_red_hover_19x20 , infrared_scene_universal_common_item_callback , context ) ; infrared_brute_force_add_record ( brute_force , i + + , <TEXT> ) ; button_panel_add_item ( button_panel , i ,",
+    "origin": "existing"
+  },
+  {
+    "id": "f16ddf81f73be9ecf41184888c7674184cebeb903f5476294e69e615bec450e5",
+    "path": "applications/main/infrared/scenes/infrared_scene_universal_leds.c",
+    "source": "\"Green\"",
+    "translation": "\"Zelena\"",
+    "context": "& I_green_hover_19x20 , infrared_scene_universal_common_item_callback , context ) ; infrared_brute_force_add_record ( brute_force , i + + , <TEXT> ) ; button_panel_add_item ( button_panel , i ,",
+    "origin": "existing"
+  },
+  {
+    "id": "d012013765a6ffe35afb453d7fcd57d20e862a3c284d69bbd7e9f4f6442120cf",
+    "path": "applications/main/infrared/scenes/infrared_scene_universal_leds.c",
+    "source": "\"Blue\"",
+    "translation": "\"Modra\"",
+    "context": "& I_blue_hover_19x20 , infrared_scene_universal_common_item_callback , context ) ; infrared_brute_force_add_record ( brute_force , i + + , <TEXT> ) ; button_panel_add_item ( button_panel , i ,",
+    "origin": "existing"
+  },
+  {
+    "id": "eeabb709f60fc85d5dc32bfbb579268ac195b3b81bccc490e9827a77c6c98a09",
+    "path": "applications/main/infrared/scenes/infrared_scene_universal_leds.c",
+    "source": "\"White\"",
+    "translation": "\"Bila\"",
+    "context": "19 , 121 , & I_color_text_24x5 ) ; infrared_brute_force_add_record ( brute_force , i + + , <TEXT> ) ; button_panel_add_label ( button_panel , 20 ,",
+    "origin": "existing"
+  },
+  {
+    "id": "6f0dcdef78cf540bb5c97e7daa23a6123d3a54187b0cfb18b3322962f3567f49",
+    "path": "applications/main/infrared/scenes/infrared_scene_universal_leds.c",
+    "source": "\"LEDs\"",
+    "translation": "\"LED svetla\"",
+    "context": "+ + , ) ; button_panel_add_label ( button_panel , 20 , 9 , FontPrimary , <TEXT> ) ; infrared_scene_universal_common_on_enter ( context ) ; }",
+    "origin": "existing"
+  },
+  {
+    "id": "6a6c6ff15d32b268fb7c98d1aba4c6b5b9640f4f589db5e377d20401471ae4a6",
+    "path": "applications/main/infrared/scenes/infrared_scene_universal_projector.c",
+    "source": "\"Power\"",
+    "translation": "\"Napajeni\"",
+    "context": "4 , 46 , & I_power_text_24x5 ) ; infrared_brute_force_add_record ( brute_force , i + + , <TEXT> ) ; button_panel_add_item ( button_panel , i ,",
+    "origin": "existing"
+  },
+  {
+    "id": "409b64a5f80dc229d69b49199d1c98509ebfb2a9e59233e189a881b9acbe9ad5",
+    "path": "applications/main/infrared/scenes/infrared_scene_universal_projector.c",
+    "source": "\"Mute\"",
+    "translation": "\"Ztlumit\"",
+    "context": "39 , 46 , & I_mute_text_19x5 ) ; infrared_brute_force_add_record ( brute_force , i + + , <TEXT> ) ; button_panel_add_item ( button_panel , i ,",
+    "origin": "existing"
+  },
+  {
+    "id": "ec507dbc9cca9a05c181f254a31f9b744c70e2938636a0bd540b1d1c0845f8ac",
+    "path": "applications/main/infrared/scenes/infrared_scene_universal_projector.c",
+    "source": "\"Vol_up\"",
+    "translation": "\"Hlasitost nahoru\"",
+    "context": "& I_volup_hover_24x21 , infrared_scene_universal_common_item_callback , context ) ; infrared_brute_force_add_record ( brute_force , i + + , <TEXT> ) ; button_panel_add_item ( button_panel , i ,",
+    "origin": "existing"
+  },
+  {
+    "id": "a1423af51e32ff6fb4ff587db7b8f7dc2e23829e7491e800ec164b923bfdb68d",
+    "path": "applications/main/infrared/scenes/infrared_scene_universal_projector.c",
+    "source": "\"Vol_dn\"",
+    "translation": "\"Hlasitost dolu\"",
+    "context": "& I_voldown_hover_24x21 , infrared_scene_universal_common_item_callback , context ) ; infrared_brute_force_add_record ( brute_force , i + + , <TEXT> ) ; button_panel_add_item ( button_panel , i ,",
+    "origin": "existing"
+  },
+  {
+    "id": "f5fb3ccaa321675b6318992cfa225972714a2c01a43b80bbba150336c8711517",
+    "path": "applications/main/infrared/scenes/infrared_scene_universal_projector.c",
+    "source": "\"Play\"",
+    "translation": "\"Prehrat\"",
+    "context": "& I_play_hover_19x20 , infrared_scene_universal_common_item_callback , context ) ; infrared_brute_force_add_record ( brute_force , i + + , <TEXT> ) ; button_panel_add_icon ( button_panel , 6 ,",
+    "origin": "existing"
+  },
+  {
+    "id": "3f8265c1998198cb8299a8797c683c16a11d90b879e44101ff77d1f88b6737a0",
+    "path": "applications/main/infrared/scenes/infrared_scene_universal_projector.c",
+    "source": "\"Pause\"",
+    "translation": "\"Pauza\"",
+    "context": "& I_pause_hover_19x20 , infrared_scene_universal_common_item_callback , context ) ; infrared_brute_force_add_record ( brute_force , i + + , <TEXT> ) ; button_panel_add_icon ( button_panel , 4 ,",
+    "origin": "existing"
+  },
+  {
+    "id": "36d78a58a1d8f2cda3822cb5d53a34f7b53f491ca6cbce6125e96e2980a98aa9",
+    "path": "applications/main/infrared/scenes/infrared_scene_universal_projector.c",
+    "source": "\"Projector\"",
+    "translation": "\"Projektor\"",
+    "context": "109 , & I_pause_text_23x5 ) ; button_panel_add_label ( button_panel , 10 , 11 , FontPrimary , <TEXT> ) ; button_panel_add_icon ( button_panel , 34 ,",
+    "origin": "existing"
+  },
+  {
+    "id": "a73e96caf9afb909f31f7147769aef9778bdb57152ecd621e29b3b11b4d08733",
+    "path": "applications/main/infrared/scenes/infrared_scene_universal_save.c",
+    "source": "\"Failed to add to\\n\\\"%s\\\"\"",
+    "translation": "\"Nelze pridat do\\n\\\"%s\\\"\"",
+    "context": "] ) ; } if ( INFRARED_ERROR_PRESENT ( error ) ) { infrared_show_error_message ( infrared , <TEXT> , furi_string_get_cstr ( infrared - > file_path )",
+    "origin": "existing"
+  },
+  {
+    "id": "a93195bd2baef9c647690271441351d37db102e5b2e6e74eed219cae9b1669f2",
+    "path": "applications/main/infrared/scenes/infrared_scene_universal_save.c",
+    "source": "\"Save as New Remote\"",
+    "translation": "\"Ulozit jako novy ovladac\"",
+    "context": "( submenu , infrared - > text_store [ 1 ] ) ; submenu_add_item ( submenu , <TEXT> , SubmenuIndexSaveAsNewRemote , infrared_scene_universal_save_submenu_callback , context ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "b96fc88303bd88080b813e42cb2a49f1ce359e5ff30f29323d37b70aff726382",
+    "path": "applications/main/infrared/scenes/infrared_scene_universal_save.c",
+    "source": "\"Add to Existing Remote\"",
+    "translation": "\"Pridat do existujiciho ovladace\"",
+    "context": "( submenu , , SubmenuIndexSaveAsNewRemote , infrared_scene_universal_save_submenu_callback , context ) ; submenu_add_item ( submenu , <TEXT> , SubmenuIndexAddToExistingRemote , infrared_scene_universal_save_submenu_callback , context ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "c98dc7f4a3ae7524fc35823ab2df78131101628723f7d2774d3e2d5e157b37cd",
+    "path": "applications/main/infrared/scenes/infrared_scene_universal_save_done.c",
+    "source": "\"Saved\"",
+    "translation": "\"Ulozeno\"",
+    "context": "popup_set_icon ( popup , 36 , 5 , & I_DolphinSaved_92x58 ) ; popup_set_header ( popup , <TEXT> , 15 , 19 , AlignLeft , AlignBottom",
+    "origin": "existing"
+  },
+  {
+    "id": "09c0657543fbc9404b67e1afccedd426fa71f9bc0449334a548e57fdde108050",
+    "path": "applications/main/infrared/scenes/infrared_scene_universal_save_name.c",
+    "source": "\"Name the remote\"",
+    "translation": "\"Nazev ovladace\"",
+    "context": ", furi_string_get_cstr ( remote_name ) ) ; furi_string_free ( remote_name ) ; text_input_set_header_text ( text_input , <TEXT> ) ; text_input_set_result_callback ( text_input , infrared_text_input_callback ,",
+    "origin": "existing"
+  },
+  {
+    "id": "40d6446b9d8feae94c4ac2df765f3faa27a80a07f20d7ac540602f915f03c908",
+    "path": "applications/main/infrared/scenes/infrared_scene_universal_save_name.c",
+    "source": "\"Failed to\\ncreate file\"",
+    "translation": "\"Nelze\\nvytvorit soubor\"",
+    "context": "( infrared - > scene_manager , InfraredSceneUniversalSaveDone ) ; } else { infrared_show_error_message ( infrared , <TEXT> ) ; scene_manager_previous_scene ( infrared - > scene_manager",
+    "origin": "existing"
+  },
+  {
+    "id": "22606b2ac8c3bf70982b28f62e8cab1be95a77b7e46907f8af1e13911aa6db6a",
+    "path": "applications/main/infrared/views/infrared_debug_view.c",
+    "source": "\"INFRARED monitor\\n\"",
+    "translation": "\"Monitor IR\\n\"",
+    "context": ", FontPrimary ) ; elements_multiline_text_aligned ( canvas , 64 , 0 , AlignCenter , AlignTop , <TEXT> ) ; canvas_set_font ( canvas , FontKeyboard )",
+    "origin": "existing"
+  },
+  {
+    "id": "dd317bb909a6b89d6d7111fb0da8538075f15002ab6455d05794ed44f7a6bf24",
+    "path": "applications/main/infrared/views/infrared_move_view.c",
+    "source": "\"Select a Button to Move\"",
+    "translation": "\"Vyber tlacitko k presunuti\"",
+    "context": "( canvas , canvas_width ( canvas ) / 2 , 0 , AlignCenter , AlignTop , <TEXT> ) ; const size_t btn_number = InfraredMoveViewItemArray_size (",
+    "origin": "existing"
+  },
+  {
+    "id": "85d5f759d167382306efeab5e4a3b2ebd21f2d740bed5e03ad2a2349bd66d80b",
+    "path": "applications/main/infrared/views/infrared_progress_view.c",
+    "source": "\"Paused\"",
+    "translation": "\"Pozastaveno\"",
+    "context": "+ 32 , y + 9 , AlignCenter , AlignCenter , model - > is_paused ? <TEXT> : ) ; float progress_value = (",
+    "origin": "existing"
+  },
+  {
+    "id": "f10912514037d4d4882db473a7a5fb5928022e3a41c875eeade68fc7bdd73a97",
+    "path": "applications/main/infrared/views/infrared_progress_view.c",
+    "source": "\"Sending...\"",
+    "translation": "\"Vysilam...\"",
+    "context": ", y + 9 , AlignCenter , AlignCenter , model - > is_paused ? : <TEXT> ) ; float progress_value = ( float )",
+    "origin": "existing"
+  },
+  {
+    "id": "8b4b258dc89050e81479c016b7da7fbed4c33a01a5c3a02b00e2a2cc647bfa25",
+    "path": "applications/main/infrared/views/infrared_progress_view.c",
+    "source": "\"resume\"",
+    "translation": "\"pokrac.\"",
+    "context": "( canvas , buttons_x + 14 , buttons_y + 8 , model - > is_paused ? <TEXT> : ) ; canvas_draw_icon ( canvas ,",
+    "origin": "existing"
+  },
+  {
+    "id": "1b1f9f822fe4d1d14380bcf9386e2c729080704173e045964d5e83078f037457",
+    "path": "applications/main/infrared/views/infrared_progress_view.c",
+    "source": "\"stop\"",
+    "translation": "\"zastav.\"",
+    "context": ", buttons_x + 14 , buttons_y + 8 , model - > is_paused ? : <TEXT> ) ; canvas_draw_icon ( canvas , buttons_x +",
+    "origin": "existing"
+  },
+  {
+    "id": "aeef8d81f769633256eef2b0a8b9c0adfacf9e2964744a38e9c32facaafe1b94",
+    "path": "applications/main/infrared/views/infrared_progress_view.c",
+    "source": "\"send 1\"",
+    "translation": "\"odeslat 1\"",
+    "context": "( canvas , buttons_x + 14 , buttons_y + 17 , model - > is_paused ? <TEXT> : ) ; if ( model -",
+    "origin": "existing"
+  },
+  {
+    "id": "f7494764defc2d74c5133f97380d62f9a966c45d6a7f7ed28a2b67516fb3c899",
+    "path": "applications/main/infrared/views/infrared_progress_view.c",
+    "source": "\"pause\"",
+    "translation": "\"pauza\"",
+    "context": ", buttons_x + 14 , buttons_y + 17 , model - > is_paused ? : <TEXT> ) ; if ( model - > is_paused",
+    "origin": "existing"
+  },
+  {
+    "id": "992b00d340dffcb6f2580ab4aed923c5f6599352fb1b096fd07465ba704b01a2",
+    "path": "applications/main/infrared/views/infrared_progress_view.c",
+    "source": "\"select\"",
+    "translation": "\"vybrat\"",
+    "context": "& I_ButtonRightSmall_3x5 ) ; canvas_draw_str ( canvas , buttons_x + 14 , buttons_y + 26 , <TEXT> ) ; canvas_draw_icon ( canvas , buttons_x +",
+    "origin": "existing"
+  },
+  {
+    "id": "a93960dd067e297221e04c447c3ce13d874104f25241eaae0daebaaece50c757",
+    "path": "applications/main/infrared/views/infrared_progress_view.c",
+    "source": "\"save\"",
+    "translation": "\"ulozit\"",
+    "context": "& I_SmallArrowDown_3x5 ) ; canvas_draw_str ( canvas , buttons_x + 14 , buttons_y + 35 , <TEXT> ) ; } } bool infrared_progress_view_set_progress ( InfraredProgressView",
+    "origin": "existing"
+  },
+  {
+    "id": "0f75f349ad4a2b4b51a96e631101fc26b36d97aa9ee2563db4e47bb116fea6f1",
+    "path": "applications/main/lfrfid/lfrfid.c",
+    "source": "\"Cannot load\\nkey file\"",
+    "translation": "\"Nelze nacist\\nsoubor klice\"",
+    "context": "result ) & & ( show_dialog ) ) { dialog_message_show_storage_error ( app - > dialogs , <TEXT> ) ; } return result ; } bool",
+    "origin": "existing"
+  },
+  {
+    "id": "043c9b44cafec9d93bee19f4e72090a08ff58f03097047718701ed4d14b59e29",
+    "path": "applications/main/lfrfid/lfrfid.c",
+    "source": "\"Cannot save\\nkey file\"",
+    "translation": "\"Nelze ulozit\\nsoubor klice\"",
+    "context": ") ) ; if ( ! result ) { dialog_message_show_storage_error ( app - > dialogs , <TEXT> ) ; } return result ; } void",
+    "origin": "existing"
+  },
+  {
+    "id": "ebdd50c772fe6ec5bff0fa67127e84a06aafaf40d041b134b3345a245e196937",
+    "path": "applications/main/lfrfid/lfrfid.c",
+    "source": "\"Cannot create\\napp folder\"",
+    "translation": "\"Nelze vytvorit\\nslozku aplikace\"",
+    "context": "app - > storage , LFRFID_APP_FOLDER ) ) { dialog_message_show_storage_error ( app - > dialogs , <TEXT> ) ; } } void lfrfid_text_store_set ( LfRfid",
+    "origin": "existing"
+  },
+  {
+    "id": "7cb9a1f39430866de4180d23fe79e8f9f5855b14226c6a73495bc84b42fcf1d2",
+    "path": "applications/main/lfrfid/lfrfid_cli.c",
+    "source": "\"Usage:\\r\\n\"",
+    "translation": "\"Pouziti:\\r\\n\"",
+    "context": "/ pulse_protocols / pulse_glue . h > static void lfrfid_cli_print_usage ( void ) { printf ( <TEXT> ) ; printf ( ) ; printf",
+    "origin": "existing"
+  },
+  {
+    "id": "a0c3a695eab054aed837a5d87b86ca8758cf5de039b334ec5068022203eac5b1",
+    "path": "applications/main/lfrfid/lfrfid_cli.c",
+    "source": "\"rfid read <optional: normal | indala>         - read in ASK/PSK mode\\r\\n\"",
+    "translation": "\"rfid read <nepovinne: normal | indala>         - cti v rezimu ASK/PSK\\r\\n\"",
+    "context": "h > static void lfrfid_cli_print_usage ( void ) { printf ( ) ; printf ( <TEXT> ) ; printf ( ) ; printf",
+    "origin": "existing"
+  },
+  {
+    "id": "16dafec7094e4001cca924b9dbd36da0d81ca7d80b375c363260d2be405a8e6d",
+    "path": "applications/main/lfrfid/lfrfid_cli.c",
+    "source": "\"rfid <write | emulate> <key_type> <key_data>  - write or emulate a card\\r\\n\"",
+    "translation": "\"rfid <write | emulate> <key_type> <key_data>  - zapis nebo emuluj kartu\\r\\n\"",
+    "context": "( void ) { printf ( ) ; printf ( ) ; printf ( <TEXT> ) ; printf ( ) ; printf",
+    "origin": "existing"
+  },
+  {
+    "id": "ceaf7f45973edce730c9f9819d211204049d3d749c953977f361adf6141f7279",
+    "path": "applications/main/lfrfid/lfrfid_cli.c",
+    "source": "\"rfid raw_read <ask | psk> <filename>          - read and save raw data to a file\\r\\n\"",
+    "translation": "\"rfid raw_read <ask | psk> <filename>          - cti a uloz surova data do souboru\\r\\n\"",
+    "context": "( ) ; printf ( ) ; printf ( ) ; printf ( <TEXT> ) ; printf ( ) ; printf",
+    "origin": "existing"
+  },
+  {
+    "id": "d03b00f42be88f11d03580df8167b8356e5cc9ba2fe82260dc436693f97ddebc",
+    "path": "applications/main/lfrfid/lfrfid_cli.c",
+    "source": "\"rfid raw_emulate <filename>                   - emulate raw data (not very useful, but helps debug protocols)\\r\\n\"",
+    "translation": "\"rfid raw_emulate <filename>                   - emuluj surova data (uzitecne pro ladeni protokolu)\\r\\n\"",
+    "context": "( ) ; printf ( ) ; printf ( ) ; printf ( <TEXT> ) ; printf ( ) ; }",
+    "origin": "existing"
+  },
+  {
+    "id": "3c6b4406b39b05b86c806932db4ed1aba91a0cd36e195fa315d7dbf619db5ce9",
+    "path": "applications/main/lfrfid/lfrfid_cli.c",
+    "source": "\"rfid raw_analyze <filename>                   - outputs raw data to the cli and tries to decode it (useful for protocol development)\\r\\n\"",
+    "translation": "\"rfid raw_analyze <filename>                   - vypise surova data do CLI a pokusi se je dekodovat (uzitecne pro vyvoj protokolu)\\r\\n\"",
+    "context": "( ) ; printf ( ) ; printf ( ) ; printf ( <TEXT> ) ; } typedef struct { ProtocolId protocol",
+    "origin": "existing"
+  },
+  {
+    "id": "7242fed2659fe52b8977f750e6d322a7dfacd61cca5bf8dacef8ca62c2399ace",
+    "path": "applications/main/lfrfid/lfrfid_cli.c",
+    "source": "\"Reading RFID...\\r\\nPress Ctrl+C to abort\\r\\n\"",
+    "translation": "\"Ctu RFID...\\r\\nStiskni Ctrl+C pro preruseni\\r\\n\"",
+    "context": "; context . event = furi_event_flag_alloc ( ) ; lfrfid_worker_start_thread ( worker ) ; printf ( <TEXT> ) ; const uint32_t available_flags = ( 1",
+    "origin": "existing"
+  },
+  {
+    "id": "79eccf94e979b89583aa8b02d56675a35b89712d29446d82aad3b517869eb828",
+    "path": "applications/main/lfrfid/lfrfid_cli.c",
+    "source": "\"Reading stopped\\r\\n\"",
+    "translation": "\"Cteni zastaveno\\r\\n\"",
+    "context": ", furi_string_get_cstr ( info ) ) ; } furi_string_free ( info ) ; } printf ( <TEXT> ) ; protocol_dict_free ( dict ) ; furi_event_flag_free",
+    "origin": "existing"
+  },
+  {
+    "id": "7acffc72288e5e5efdb3c90c90070de0aff462a3402e4d00bba9c4a757005733",
+    "path": "applications/main/lfrfid/lfrfid_cli.c",
+    "source": "\"Unknown protocol: %s\\r\\n\"",
+    "translation": "\"Neznamy protokol: %s\\r\\n\"",
+    "context": "( protocol_name ) ) ; if ( * protocol = = PROTOCOL_NO ) { printf ( <TEXT> , furi_string_get_cstr ( protocol_name ) ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "f62d42dc35235cf06191d68c561e8fceda7f22021aadac6348247bc022132f67",
+    "path": "applications/main/lfrfid/lfrfid_cli.c",
+    "source": "\"Available protocols:\\r\\n\"",
+    "translation": "\"Dostupne protokoly:\\r\\n\"",
+    "context": "protocol_name ) ) ; if ( * protocol = = PROTOCOL_NO ) { printf ( <TEXT> , furi_string_get_cstr ( protocol_name ) ) ; for",
+    "origin": "existing"
+  },
+  {
+    "id": "fc26a2648bda0beb9b7b5229bb5fe215667247cc26109d3aa65b2d0f23d22ae3",
+    "path": "applications/main/lfrfid/lfrfid_cli.c",
+    "source": "\"\\t%s, %zu bytes long\\r\\n\"",
+    "translation": "\"\\t%s, delka %zu bajtu\\r\\n\"",
+    "context": "ProtocolId i = 0 ; i < LFRFIDProtocolMax ; i + + ) { printf ( <TEXT> , protocol_dict_get_name ( dict , i ) ,",
+    "origin": "existing"
+  },
+  {
+    "id": "ac52aceec80964cf5e5ca7c1c0d2efc9f034640992e7ae1da64d01493febca91",
+    "path": "applications/main/lfrfid/lfrfid_cli.c",
+    "source": "\"%s data needs to be %zu bytes long\\r\\n\"",
+    "translation": "\"Data %s musi mit delku %zu bajtu\\r\\n\"",
+    "context": "; if ( ! args_read_hex_bytes ( data_text , data , data_size ) ) { printf ( <TEXT> , protocol_dict_get_name ( dict , * protocol )",
+    "origin": "existing"
+  },
+  {
+    "id": "6e1375e3cc347eed517a247e75dfb2df0582631341e369a5335aa4b00fcec04e",
+    "path": "applications/main/lfrfid/lfrfid_cli.c",
+    "source": "\"Writing RFID...\\r\\nPress Ctrl+C to abort\\r\\n\"",
+    "translation": "\"Zapisuji RFID...\\r\\nStiskni Ctrl+C pro preruseni\\r\\n\"",
+    "context": "worker ) ; lfrfid_worker_write_start ( worker , protocol , lfrfid_cli_write_callback , event ) ; printf ( <TEXT> ) ; const uint32_t available_flags = ( 1",
+    "origin": "existing"
+  },
+  {
+    "id": "68d6eba2e9ea495cea1c422127dd45b7e3f255246ae5448787f23379e89f1dcf",
+    "path": "applications/main/lfrfid/lfrfid_cli.c",
+    "source": "\"Written!\\r\\n\"",
+    "translation": "\"Zapsano!\\r\\n\"",
+    "context": ") FuriFlagErrorTimeout ) { if ( FURI_BIT ( flags , LFRFIDWorkerWriteOK ) ) { printf ( <TEXT> ) ; break ; } if ( FURI_BIT",
+    "origin": "existing"
+  },
+  {
+    "id": "5f3651b42eef6a4a3df2bbdf8f285fa3539343323ac5538174cf768a3c048dfc",
+    "path": "applications/main/lfrfid/lfrfid_cli.c",
+    "source": "\"This protocol cannot be written.\\r\\n\"",
+    "translation": "\"Tento protokol nelze zapsat.\\r\\n\"",
+    "context": "; break ; } if ( FURI_BIT ( flags , LFRFIDWorkerWriteProtocolCannotBeWritten ) ) { printf ( <TEXT> ) ; break ; } if ( FURI_BIT",
+    "origin": "existing"
+  },
+  {
+    "id": "8743643383e460dee722a494d86a0ffaf43cd4ac3927f8846cf8cd0fd39254ff",
+    "path": "applications/main/lfrfid/lfrfid_cli.c",
+    "source": "\"Every chip that can write it is disabled in RFID -> Settings -> Write \"",
+    "translation": "\"Vsechny cipy schopne zapisu jsou vypnute v RFID -> Nastaveni -> Zapis \"",
+    "context": "; break ; } if ( FURI_BIT ( flags , LFRFIDWorkerWriteNoEnabledTarget ) ) { printf ( <TEXT> ) ; break ; } if (",
+    "origin": "existing"
+  },
+  {
+    "id": "913ab84878b69f2e9f51c5cc7efdbfe7898ad41e980330dae42c96a39a4b7880",
+    "path": "applications/main/lfrfid/lfrfid_cli.c",
+    "source": "\"Chips.\\r\\n\"",
+    "translation": "\"Cipy.\\r\\n\"",
+    "context": "break ; } if ( FURI_BIT ( flags , LFRFIDWorkerWriteNoEnabledTarget ) ) { printf ( <TEXT> ) ; break ; } if ( FURI_BIT",
+    "origin": "existing"
+  },
+  {
+    "id": "4096b0edb986a5942c29b050d9144b39b80444b6b58e097f144c05fd7378aec4",
+    "path": "applications/main/lfrfid/lfrfid_cli.c",
+    "source": "\"Seems this fob cannot be written.\\r\\n\"",
+    "translation": "\"Tento privesek zrejme nelze zapsat.\\r\\n\"",
+    "context": "; break ; } if ( FURI_BIT ( flags , LFRFIDWorkerWriteFobCannotBeWritten ) ) { printf ( <TEXT> ) ; } if ( FURI_BIT ( flags",
+    "origin": "existing"
+  },
+  {
+    "id": "56954797d2b4fa6cc7ff8e68751bd3091cf533b8dca70e7624d6bf1a07a1fca8",
+    "path": "applications/main/lfrfid/lfrfid_cli.c",
+    "source": "\"Still trying. Make sure the card is writable and not protected.\\r\\n\"",
+    "translation": "\"Stale zkousim. Over, ze karta podporuje zapis a neni chranena.\\r\\n\"",
+    "context": ") ; } if ( FURI_BIT ( flags , LFRFIDWorkerWriteTooLongToWrite ) ) { printf ( <TEXT> ) ; } } } printf (",
+    "origin": "existing"
+  },
+  {
+    "id": "bfc28cdfd2e17f60c2858691150c1b166158a1c6c05ea4c77bfc010e3de3a203",
+    "path": "applications/main/lfrfid/lfrfid_cli.c",
+    "source": "\"Writing stopped\\r\\n\"",
+    "translation": "\"Zapis zastaven\\r\\n\"",
+    "context": "flags , LFRFIDWorkerWriteTooLongToWrite ) ) { printf ( ) ; } } } printf ( <TEXT> ) ; lfrfid_worker_stop ( worker ) ; lfrfid_worker_stop_thread",
+    "origin": "existing"
+  },
+  {
+    "id": "b1fefa3330343bd60d6846f869709f7f6492f7ee3b192473ebe129d20bf9a5bc",
+    "path": "applications/main/lfrfid/lfrfid_cli.c",
+    "source": "\"Emulating RFID...\\r\\nPress Ctrl+C to abort\\r\\n\"",
+    "translation": "\"Emuluji RFID...\\r\\nStiskni Ctrl+C pro preruseni\\r\\n\"",
+    "context": ") ; lfrfid_worker_start_thread ( worker ) ; lfrfid_worker_emulate_start ( worker , protocol ) ; printf ( <TEXT> ) ; while ( ! cli_is_pipe_broken_or_is_etx_next_char ( pipe",
+    "origin": "existing"
+  },
+  {
+    "id": "54c4332e1c32266ee3616ca3c6de1caf8eec438d89a8dfedb18c81181ffc871e",
+    "path": "applications/main/lfrfid/lfrfid_cli.c",
+    "source": "\"Emulation stopped\\r\\n\"",
+    "translation": "\"Emulace zastavena\\r\\n\"",
+    "context": "( ! cli_is_pipe_broken_or_is_etx_next_char ( pipe ) ) { furi_delay_ms ( 100 ) ; } printf ( <TEXT> ) ; lfrfid_worker_stop ( worker ) ; lfrfid_worker_stop_thread",
+    "origin": "existing"
+  },
+  {
+    "id": "53c2c6553d031fb5bdd07926e21578f3511e2925ebd145b03d4e47f25a631ed9",
+    "path": "applications/main/lfrfid/lfrfid_cli.c",
+    "source": "\"Failed to open file\\r\\n\"",
+    "translation": "\"Soubor se nepodarilo otevrit\\r\\n\"",
+    "context": "if ( ! lfrfid_raw_file_open_read ( file , furi_string_get_cstr ( filepath ) ) ) { printf ( <TEXT> ) ; break ; } if ( !",
+    "origin": "existing"
+  },
+  {
+    "id": "abf98cd196c63acd96f5f36592b3a3ea125ff52a1f57328feb8cfe7aea73d8b8",
+    "path": "applications/main/lfrfid/lfrfid_cli.c",
+    "source": "\"Invalid header\\r\\n\"",
+    "translation": "\"Neplatna hlavicka\\r\\n\"",
+    "context": "( ! lfrfid_raw_file_read_header ( file , & frequency , & duty_cycle ) ) { printf ( <TEXT> ) ; break ; } bool file_end =",
+    "origin": "existing"
+  },
+  {
+    "id": "31115cb5cf757519520dba193f6a2773407558abe006aacb7e6dade01208bdf7",
+    "path": "applications/main/lfrfid/lfrfid_cli.c",
+    "source": "\" <FOUND %s>\"",
+    "translation": "\" <NALEZENO %s>\"",
+    "context": "duration - pulse ) ; } if ( total_protocol ! = PROTOCOL_NO ) { printf ( <TEXT> , protocol_dict_get_name ( dict , total_protocol ) )",
+    "origin": "existing"
+  },
+  {
+    "id": "da661da6d26c47b1c0c75a030dbd804dc8bfb3314130bfffbbd1a0d10dda0f2b",
+    "path": "applications/main/lfrfid/lfrfid_cli.c",
+    "source": "\"Failed to read pair\\r\\n\"",
+    "translation": "\"Nepodarilo se precist dvojici\\r\\n\"",
+    "context": "if ( total_protocol ! = PROTOCOL_NO ) { break ; } } else { printf ( <TEXT> ) ; break ; } } printf (",
+    "origin": "existing"
+  },
+  {
+    "id": "c3991c3b5ef99f85a992ce469c0a64a45c023e052b15cbffefce0177e8e8d2d2",
+    "path": "applications/main/lfrfid/lfrfid_cli.c",
+    "source": "\"   Frequency: %f\\r\\n\"",
+    "translation": "\"   Frekvence: %f\\r\\n\"",
+    "context": "; } } else { printf ( ) ; break ; } } printf ( <TEXT> , ( double ) frequency ) ; printf",
+    "origin": "existing"
+  },
+  {
+    "id": "27c0ab9bce16236c26115ae57cced7e16055ef643639b5e91d6e3697a7e115fc",
+    "path": "applications/main/lfrfid/lfrfid_cli.c",
+    "source": "\"  Duty Cycle: %f\\r\\n\"",
+    "translation": "\"Strida: %f\\r\\n\"",
+    "context": "break ; } } printf ( , ( double ) frequency ) ; printf ( <TEXT> , ( double ) duty_cycle ) ; printf",
+    "origin": "existing"
+  },
+  {
+    "id": "630748216d368214cd65b8a95554f5c91f53e7710f0dccdf5f17b98c2809d309",
+    "path": "applications/main/lfrfid/lfrfid_cli.c",
+    "source": "\"       Warns: %lu\\r\\n\"",
+    "translation": "\"Varovani: %lu\\r\\n\"",
+    "context": ") frequency ) ; printf ( , ( double ) duty_cycle ) ; printf ( <TEXT> , total_warns ) ; printf ( ,",
+    "origin": "existing"
+  },
+  {
+    "id": "610726feba6f0340ad92b59c4804ad37fb25528c7c9172826882e054c0ae3bc4",
+    "path": "applications/main/lfrfid/lfrfid_cli.c",
+    "source": "\"   Pulse sum: %lu\\r\\n\"",
+    "translation": "\"Soucet pulzu: %lu\\r\\n\"",
+    "context": ", ( double ) duty_cycle ) ; printf ( , total_warns ) ; printf ( <TEXT> , total_pulse ) ; printf ( ,",
+    "origin": "existing"
+  },
+  {
+    "id": "6b8f8a3636b4f0d7cb7587afa7171cb678543f52e0fb179dbf462a1e968d22a7",
+    "path": "applications/main/lfrfid/lfrfid_cli.c",
+    "source": "\"Duration sum: %lu\\r\\n\"",
+    "translation": "\"Soucet trvani: %lu\\r\\n\"",
+    "context": "printf ( , total_warns ) ; printf ( , total_pulse ) ; printf ( <TEXT> , total_duration ) ; printf ( ,",
+    "origin": "existing"
+  },
+  {
+    "id": "130f0e15b42c3f07d9b5fda7cb51ff02af24ffb0a04e329a2739ff8eae07e108",
+    "path": "applications/main/lfrfid/lfrfid_cli.c",
+    "source": "\"     Average: %f\\r\\n\"",
+    "translation": "\"Prumer: %f\\r\\n\"",
+    "context": "printf ( , total_pulse ) ; printf ( , total_duration ) ; printf ( <TEXT> , ( double ) ( ( float )",
+    "origin": "existing"
+  },
+  {
+    "id": "6a45a5a0282e58b3480d4dc88782716f3f2f48a4dbcc36c3eb3068e05a1bd328",
+    "path": "applications/main/lfrfid/lfrfid_cli.c",
+    "source": "\"    Protocol: \"",
+    "translation": "\"    Protokol: \"",
+    "context": ") ( ( float ) total_pulse / ( float ) total_duration ) ) ; printf ( <TEXT> ) ; if ( total_protocol ! = PROTOCOL_NO",
+    "origin": "existing"
+  },
+  {
+    "id": "f5abf8c5b8790d8ae356b3313e6be5b98f9264216e638b2a06234a3a17fa513a",
+    "path": "applications/main/lfrfid/lfrfid_cli.c",
+    "source": "\"not found\\r\\n\"",
+    "translation": "\"nenalezeno\\r\\n\"",
+    "context": "furi_string_get_cstr ( info_string ) ) ; free ( data ) ; } else { printf ( <TEXT> ) ; } protocol_dict_free ( dict ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "dac1bcdecf5318ecd15c67606aca7e17f1f990e3d6adfb60ab09994c0a80e1eb",
+    "path": "applications/main/lfrfid/lfrfid_cli.c",
+    "source": "\"File is not RFID raw file\\r\\n\"",
+    "translation": "\"Soubor neni raw RFID soubor\\r\\n\"",
+    "context": ") FuriFlagErrorTimeout ) { if ( FURI_BIT ( flags , LFRFIDWorkerReadRawFileError ) ) { printf ( <TEXT> ) ; break ; } if ( FURI_BIT",
+    "origin": "existing"
+  },
+  {
+    "id": "e107712909c7244287640643a849821d4cdb5559859a4edcd792be7fb3d49aa9",
+    "path": "applications/main/lfrfid/lfrfid_cli.c",
+    "source": "\"Overrun\\r\\n\"",
+    "translation": "\"Preteceni\\r\\n\"",
+    "context": "FURI_BIT ( flags , LFRFIDWorkerReadRawOverrun ) ) { if ( ! overrun ) { printf ( <TEXT> ) ; overrun = true ; } }",
+    "origin": "existing"
+  },
+  {
+    "id": "c13e8a8c685d1ebf6275a92488f8a55f1d7e66691f49e5f39ea8a73077f12c07",
+    "path": "applications/main/lfrfid/lfrfid_cli.c",
+    "source": "\"An overrun occurred during read\\r\\n\"",
+    "translation": "\"Behem cteni doslo k preteceni\\r\\n\"",
+    "context": "( cli_is_pipe_broken_or_is_etx_next_char ( pipe ) ) break ; } if ( overrun ) { printf ( <TEXT> ) ; } lfrfid_worker_stop ( worker ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "a64d6b97e8d88c413753a16865421a53402b913c229e2fb08965c5b7e91584e3",
+    "path": "applications/main/lfrfid/lfrfid_cli.c",
+    "source": "\"File not found: \\\"%s\\\"\\r\\n\"",
+    "translation": "\"Soubor nenalezen: \\\"%s\\\"\\r\\n\"",
+    "context": "if ( ! storage_file_exists ( storage , furi_string_get_cstr ( filepath ) ) ) { printf ( <TEXT> , furi_string_get_cstr ( filepath ) ) ; break",
+    "origin": "existing"
+  },
+  {
+    "id": "c2def9725b043ae8a02d099d02133302f546c1aa834031c397d34b47bad38f59",
+    "path": "applications/main/lfrfid/lfrfid_cli.c",
+    "source": "\"File is not RFID raw file\\r\\n\"",
+    "translation": "\"Soubor neni surovy RFID soubor\\r\\n\"",
+    "context": ") FuriFlagErrorTimeout ) { if ( FURI_BIT ( flags , LFRFIDWorkerEmulateRawFileError ) ) { printf ( <TEXT> ) ; break ; } if ( FURI_BIT",
+    "origin": "existing"
+  },
+  {
+    "id": "e9473ec2e76b19e12406b1a45531453337e356b57efe9343b27fe3d19a8c0ad1",
+    "path": "applications/main/lfrfid/lfrfid_cli.c",
+    "source": "\"Overrun\\r\\n\"",
+    "translation": "\"Preteceni bufferu\\r\\n\"",
+    "context": "FURI_BIT ( flags , LFRFIDWorkerEmulateRawOverrun ) ) { if ( ! overrun ) { printf ( <TEXT> ) ; overrun = true ; } }",
+    "origin": "existing"
+  },
+  {
+    "id": "00b81ad8dc6ac5c6f2563c9168b43cef074e1d1e5787a831038b85d9cdf70a1a",
+    "path": "applications/main/lfrfid/lfrfid_cli.c",
+    "source": "\"An overrun occurred during emulation\\r\\n\"",
+    "translation": "\"Behem emulace doslo k preteceni\\r\\n\"",
+    "context": "( cli_is_pipe_broken_or_is_etx_next_char ( pipe ) ) break ; } if ( overrun ) { printf ( <TEXT> ) ; } lfrfid_worker_stop ( worker ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "1c6da350bf990a45543b2daf65fa533e26ac2500b29143124593eefecf2cea68",
+    "path": "applications/main/lfrfid/plugins/settings/lfrfid_settings_write_targets.c",
+    "source": "\"ON\"",
+    "translation": "\"ZAP\"",
+    "context": "enabled = variable_item_get_current_value_index ( item ) ! = 0 ; variable_item_set_current_value_text ( item , enabled ? <TEXT> : ) ; if ( enabled )",
+    "origin": "existing"
+  },
+  {
+    "id": "c7c46d52826df38b7c33567700168fe38880c86a15f433cdc44b6b90ae6ad22e",
+    "path": "applications/main/lfrfid/plugins/settings/lfrfid_settings_write_targets.c",
+    "source": "\"OFF\"",
+    "translation": "\"VYP\"",
+    "context": "variable_item_get_current_value_index ( item ) ! = 0 ; variable_item_set_current_value_text ( item , enabled ? : <TEXT> ) ; if ( enabled ) { page",
+    "origin": "existing"
+  },
+  {
+    "id": "8258c3d6cc3f3c90ca51ea67c6a81cdeac07196b62171e596177e33c96de0dd4",
+    "path": "applications/main/lfrfid/plugins/settings/lfrfid_settings_write_targets.c",
+    "source": "\"ON\"",
+    "translation": "\"ZAP\"",
+    "context": "( item , enabled ? 1 : 0 ) ; variable_item_set_current_value_text ( item , enabled ? <TEXT> : ) ; } variable_item_list_set_enter_callback ( list",
+    "origin": "existing"
+  },
+  {
+    "id": "435ed5ff239c67e60312df5e84e50358891c5d631d67138dd435efcac3349fd3",
+    "path": "applications/main/lfrfid/plugins/settings/lfrfid_settings_write_targets.c",
+    "source": "\"OFF\"",
+    "translation": "\"VYP\"",
+    "context": ", enabled ? 1 : 0 ) ; variable_item_set_current_value_text ( item , enabled ? : <TEXT> ) ; } variable_item_list_set_enter_callback ( list , lfrfid_settings_write_targets_entered",
+    "origin": "existing"
+  },
+  {
+    "id": "a07bd74e825ce1575cec45d46b4e7e03bcc252a8fe2fc397bdd2354a1cecffab",
+    "path": "applications/main/lfrfid/scenes/lfrfid_scene_clear_t5577.c",
+    "source": "\"Removing\\npassword\"",
+    "translation": "\"Odstranuji\\nheslo\"",
+    "context": "; const uint32_t * default_passwords = lfrfid_get_t5577_default_passwords ( & default_passwords_len ) ; popup_set_header ( popup , <TEXT> , 90 , 36 , AlignCenter , AlignCenter",
+    "origin": "existing"
+  },
+  {
+    "id": "8513c3f0692dc70dc948fa3b899b25a7d92a0068b547a8a4939aba6a0d2b86e4",
+    "path": "applications/main/lfrfid/scenes/lfrfid_scene_clear_t5577.c",
+    "source": "\"Custom password\"",
+    "translation": "\"Vlastni heslo\"",
+    "context": "- > password , 4 ) ; snprintf ( curr_buf , sizeof ( curr_buf ) , <TEXT> ) ; view_dispatcher_switch_to_view ( app - > view_dispatcher",
+    "origin": "existing"
+  },
+  {
+    "id": "76ca29783a2b1df6089ceeb26d65e958418f750ad65719da80dbde4a80eaf151",
+    "path": "applications/main/lfrfid/scenes/lfrfid_scene_clear_t5577.c",
+    "source": "\"Pass %d of %d\"",
+    "translation": "\"Heslo %d z %d\"",
+    "context": "default_passwords_len ; i + + ) { snprintf ( curr_buf , sizeof ( curr_buf ) , <TEXT> , i , default_passwords_len ) ; view_dispatcher_switch_to_view (",
+    "origin": "existing"
+  },
+  {
+    "id": "9af395014ed4e64a8091384bb619360e3c26426939f923663ec4cf524deefdc1",
+    "path": "applications/main/lfrfid/scenes/lfrfid_scene_clear_t5577.c",
+    "source": "\"Success!\"",
+    "translation": "\"Hotovo!\"",
+    "context": "; notification_message ( app - > notifications , & sequence_success ) ; popup_set_header ( popup , <TEXT> , 75 , 10 , AlignLeft , AlignTop",
+    "origin": "existing"
+  },
+  {
+    "id": "475ef9be76414214ac79aee20c25b073c9a8bd2be5971312e0bd6b6625c41cce",
+    "path": "applications/main/lfrfid/scenes/lfrfid_scene_clear_t5577_confirm.c",
+    "source": "\"Exit\"",
+    "translation": "\"Zpet\"",
+    "context": "; Widget * widget = app - > widget ; widget_add_button_element ( widget , GuiButtonTypeLeft , <TEXT> , lfrfid_widget_callback , app ) ; widget_add_button_element (",
+    "origin": "existing"
+  },
+  {
+    "id": "4e2058ca5ab4e55b67ff88af4b598fd5f8e7deadd3f2ae8030b44177c0a3ec8f",
+    "path": "applications/main/lfrfid/scenes/lfrfid_scene_clear_t5577_confirm.c",
+    "source": "\"Start\"",
+    "translation": "\"Spustit\"",
+    "context": ", GuiButtonTypeLeft , , lfrfid_widget_callback , app ) ; widget_add_button_element ( widget , GuiButtonTypeRight , <TEXT> , lfrfid_widget_callback , app ) ; widget_add_string_multiline_element (",
+    "origin": "existing"
+  },
+  {
+    "id": "6afe54d98e5b8dfc18b1f60f2983ae43db87199c35a84ac878804e41c52a1f3a",
+    "path": "applications/main/lfrfid/scenes/lfrfid_scene_clear_t5577_confirm.c",
+    "source": "\"Apply tag to\\nFlipper's back\"",
+    "translation": "\"Priloz tag\\nna zadni stranu Flipperu\"",
+    "context": ") ; widget_add_string_multiline_element ( widget , 64 , 22 , AlignCenter , AlignBottom , FontPrimary , <TEXT> ) ; widget_add_string_multiline_element ( widget , 64 ,",
+    "origin": "existing"
+  },
+  {
+    "id": "a993f5f1f93a63c691bad87cc9a4de6447e07ab12ad9724ba2b536eb88af71c5",
+    "path": "applications/main/lfrfid/scenes/lfrfid_scene_clear_t5577_confirm.c",
+    "source": "\"And don't move it\\nwhile process is running\"",
+    "translation": "\"Behem procesu\\ns tagem nehybej\"",
+    "context": ") ; widget_add_string_multiline_element ( widget , 64 , 45 , AlignCenter , AlignBottom , FontSecondary , <TEXT> ) ; view_dispatcher_switch_to_view ( app - > view_dispatcher",
+    "origin": "existing"
+  },
+  {
+    "id": "85e8143c5fc245b184436da3647834fea31edda57bdfa7e2c2da843de819f801",
+    "path": "applications/main/lfrfid/scenes/lfrfid_scene_delete_confirm.c",
+    "source": "\"Cancel\"",
+    "translation": "\"Zrusit\"",
+    "context": "AlignTop , furi_string_get_cstr ( display_text ) , true ) ; widget_add_button_element ( widget , GuiButtonTypeLeft , <TEXT> , lfrfid_widget_callback , app ) ; widget_add_button_element (",
+    "origin": "existing"
+  },
+  {
+    "id": "9429c01f010c1288788a21d95dd84085ad62de0261e05f542ec29e37910d4cb0",
+    "path": "applications/main/lfrfid/scenes/lfrfid_scene_delete_confirm.c",
+    "source": "\"Delete\"",
+    "translation": "\"Smazat\"",
+    "context": ", GuiButtonTypeLeft , , lfrfid_widget_callback , app ) ; widget_add_button_element ( widget , GuiButtonTypeRight , <TEXT> , lfrfid_widget_callback , app ) ; view_dispatcher_switch_to_view (",
+    "origin": "existing"
+  },
+  {
+    "id": "58002b5a41a49b461f9df83529bf5b22329272d8061c32c4e99df7008e867c5b",
+    "path": "applications/main/lfrfid/scenes/lfrfid_scene_delete_success.c",
+    "source": "\"Deleted\"",
+    "translation": "\"Smazano\"",
+    "context": "popup_set_icon ( popup , 0 , 2 , & I_DolphinMafia_119x62 ) ; popup_set_header ( popup , <TEXT> , 80 , 19 , AlignLeft , AlignBottom",
+    "origin": "existing"
+  },
+  {
+    "id": "a2789c07b12fe0619b5174059932ccf716b2c1b68ec0a1bd8face7f3470fc443",
+    "path": "applications/main/lfrfid/scenes/lfrfid_scene_emulate.c",
+    "source": "\"Unsaved Tag\"",
+    "translation": "\"Neulozeny tag\"",
+    "context": "dict , app - > protocol_id ) , furi_string_empty ( app - > file_name ) ? <TEXT> : furi_string_get_cstr ( app - > file_name )",
+    "origin": "existing"
+  },
+  {
+    "id": "85c3953c89ec825230b154c80c2776cf11f60a07dccbf5259b0d3a000711e136",
+    "path": "applications/main/lfrfid/scenes/lfrfid_scene_enter_password.c",
+    "source": "\"Enter the password in hex\"",
+    "translation": "\"Zadej heslo v sestnactkove soustave\"",
+    "context": "( pass , 4 , app - > password ) ; } byte_input_set_header_text ( byte_input , <TEXT> ) ; byte_input_set_result_callback ( byte_input , lfrfid_text_input_callback ,",
+    "origin": "existing"
+  },
+  {
+    "id": "d08db2a4670a1d15677edab327443169485037d70d20667bee0a27fdadc99461",
+    "path": "applications/main/lfrfid/scenes/lfrfid_scene_exit_confirm.c",
+    "source": "\"Exit\"",
+    "translation": "\"Odejit\"",
+    "context": "; Widget * widget = app - > widget ; widget_add_button_element ( widget , GuiButtonTypeLeft , <TEXT> , lfrfid_widget_callback , app ) ; widget_add_button_element (",
+    "origin": "existing"
+  },
+  {
+    "id": "1639d60589c8f250e03a44850df52bfd7d09a88f52a283adfa27432f95f91bb3",
+    "path": "applications/main/lfrfid/scenes/lfrfid_scene_exit_confirm.c",
+    "source": "\"Stay\"",
+    "translation": "\"Zustat\"",
+    "context": ", GuiButtonTypeLeft , , lfrfid_widget_callback , app ) ; widget_add_button_element ( widget , GuiButtonTypeRight , <TEXT> , lfrfid_widget_callback , app ) ; widget_add_string_element (",
+    "origin": "existing"
+  },
+  {
+    "id": "81c278711f117adb73e33c29bcda1f0b9e9d77956b8118194add7e69da267956",
+    "path": "applications/main/lfrfid/scenes/lfrfid_scene_exit_confirm.c",
+    "source": "\"Exit to RFID Menu?\"",
+    "translation": "\"Odejit do nabidky RFID?\"",
+    "context": ") ; widget_add_string_element ( widget , 64 , 0 , AlignCenter , AlignTop , FontPrimary , <TEXT> ) ; widget_add_string_element ( widget , 64 ,",
+    "origin": "existing"
+  }
+]

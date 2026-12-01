@@ -1,0 +1,1602 @@
+[
+  {
+    "id": "a2cfbc5149708667fdd640d1f99488e5ce4d1b0409f9d92359359eebfa311cea",
+    "path": "applications/services/network/network.h",
+    "source": "\"Unknown error\"",
+    "translation": "\"Neznama chyba\"",
+    "context": "; case NetworkErrorInvalidUrl : return ; case NetworkErrorFileError : return ; default : return <TEXT> ; } } static inline const char *",
+    "origin": "existing"
+  },
+  {
+    "id": "5c999f640aae6fc1fea83402a0f72c5203fc17b47f53f948a7f04e47eb02776e",
+    "path": "applications/services/network/network.h",
+    "source": "\"Disconnected\"",
+    "translation": "\"Odpojeno\"",
+    "context": "* network_state_to_string ( NetworkState state ) { switch ( state ) { case NetworkStateDisconnected : return <TEXT> ; case NetworkStateConnecting : return ; case",
+    "origin": "existing"
+  },
+  {
+    "id": "544df003e39c681275c7ca43659cb282578c774781122027f21be5187e54831e",
+    "path": "applications/services/network/network.h",
+    "source": "\"Connected\"",
+    "translation": "\"Pripojeno\"",
+    "context": "case NetworkStateDisconnected : return ; case NetworkStateConnecting : return ; case NetworkStateConnected : return <TEXT> ; case NetworkStateError : return ; default",
+    "origin": "existing"
+  },
+  {
+    "id": "d766df7192fcfe055a5bcb09956e2e6b8d82440cd928b5abcecfc411f5e41d77",
+    "path": "applications/services/network/network.h",
+    "source": "\"Error\"",
+    "translation": "\"Chyba\"",
+    "context": "case NetworkStateConnecting : return ; case NetworkStateConnected : return ; case NetworkStateError : return <TEXT> ; default : return ; } }",
+    "origin": "existing"
+  },
+  {
+    "id": "ce2deccba90dd3326dfaed5427c19f68e790bc047091e3adf5c982fe3db10284",
+    "path": "applications/services/network/network.h",
+    "source": "\"Unknown\"",
+    "translation": "\"Neznamy\"",
+    "context": "; case NetworkStateConnected : return ; case NetworkStateError : return ; default : return <TEXT> ; } } static inline bool network_state_is_terminal (",
+    "origin": "existing"
+  },
+  {
+    "id": "50e6444e273511d8557643de0a321f3ed8def221a549b357fd78bdcf92c9b866",
+    "path": "applications/services/power/power_cli.c",
+    "source": "\"\\toff\\t - shutdown power\\r\\n\"",
+    "translation": "\"\\toff\\t - vypnout napajeni\\r\\n\"",
+    "context": "( ) ; printf ( ) ; printf ( ) ; printf ( <TEXT> ) ; printf ( ) ; printf",
+    "origin": "existing"
+  },
+  {
+    "id": "be00a81da5c5b058f3d75a2831ece68d4d9c8ca518a954d843fb345d591147a7",
+    "path": "applications/services/power/power_cli.c",
+    "source": "\"\\t5v <0 or 1>\\t - enable or disable 5v ext\\r\\n\"",
+    "translation": "\"\\t5v <0 or 1>\\t - zapnout nebo vypnout externi 5V\\r\\n\"",
+    "context": "( ) ; printf ( ) ; printf ( ) ; printf ( <TEXT> ) ; if ( furi_hal_rtc_is_flag_set ( FuriHalRtcFlagDebug )",
+    "origin": "existing"
+  },
+  {
+    "id": "5f5a476bdaaf2f296ac50fe8fd38ecf9c9cdbd249591da35020686246cc1bf11",
+    "path": "applications/services/power/power_cli.c",
+    "source": "\"\\t3v3 <0 or 1>\\t - enable or disable 3v3 ext\\r\\n\"",
+    "translation": "\"\\t3v3 <0 or 1>\\t - zapnout nebo vypnout externi 3,3V\\r\\n\"",
+    "context": "; printf ( ) ; if ( furi_hal_rtc_is_flag_set ( FuriHalRtcFlagDebug ) ) { printf ( <TEXT> ) ; } } void power_cli ( PipeSide",
+    "origin": "existing"
+  },
+  {
+    "id": "18232f31c38519f720514bae9059254e12dd8a36d2ba06a0dadb8af21c400d69",
+    "path": "applications/services/power/power_service/views/power_off.c",
+    "source": "\"Battery low!\"",
+    "translation": "\"Slaba baterie!\"",
+    "context": ", FontPrimary ) ; canvas_draw_str_aligned ( canvas , 64 , 1 , AlignCenter , AlignTop , <TEXT> ) ; canvas_draw_icon ( canvas , 0 ,",
+    "origin": "existing"
+  },
+  {
+    "id": "8240849a58f8a8a9eb2e0f080a3005b0c74742e18754f2c10e0cda4faeb3e9bd",
+    "path": "applications/services/power/power_service/views/power_off.c",
+    "source": "\"Charge me!\\nOff in %lus!\"",
+    "translation": "\"Nabij me!\\nVypnu se za %lus!\"",
+    "context": "> response = = PowerOffResponseDefault ) { snprintf ( buff , sizeof ( buff ) , <TEXT> , model - > time_left_sec ) ; elements_multiline_text_aligned",
+    "origin": "existing"
+  },
+  {
+    "id": "d491ddf0c4178248ab1d7c4d732f31d216c6e0bac8fe772918f22316e36e6c9b",
+    "path": "applications/services/power/power_service/views/power_off.c",
+    "source": "\"Cancel\"",
+    "translation": "\"Zrusit\"",
+    "context": ", 70 , 23 , AlignLeft , AlignTop , buff ) ; elements_button_left ( canvas , <TEXT> ) ; elements_button_center ( canvas , )",
+    "origin": "existing"
+  },
+  {
+    "id": "89de6ccc15b9b4bc7d0b891cdd9c776d80fcf8f87086a43f9751eeb6662121cc",
+    "path": "applications/services/power/power_service/views/power_off.c",
+    "source": "\"Hide\"",
+    "translation": "\"Skryt\"",
+    "context": "canvas , ) ; elements_button_center ( canvas , ) ; elements_button_right ( canvas , <TEXT> ) ; } else { snprintf ( buff",
+    "origin": "existing"
+  },
+  {
+    "id": "66a9d980ee14fefabb9260207c0b0668be9eb2b2f64d3fe6f69f44ece94787b2",
+    "path": "applications/services/power/power_service/views/power_off.c",
+    "source": "\"Charge me!\\nDon't forget!\"",
+    "translation": "\"Nabij me!\\nNezapomen!\"",
+    "context": ", ) ; } else { snprintf ( buff , sizeof ( buff ) , <TEXT> ) ; elements_multiline_text_aligned ( canvas , 70 ,",
+    "origin": "existing"
+  },
+  {
+    "id": "135c00988e34f0d7fc35be22b40ea31483685cf7e9a547051722791d590ce02c",
+    "path": "applications/services/power/power_service/views/power_off.c",
+    "source": "\"Hold a second...\"",
+    "translation": "\"Chvili podrzte...\"",
+    "context": ", buff ) ; canvas_draw_str_aligned ( canvas , 64 , 60 , AlignCenter , AlignBottom , <TEXT> ) ; } } static bool power_off_input_callback (",
+    "origin": "existing"
+  },
+  {
+    "id": "c771b008f48821e5acb4b9c0d7503e4a1f27f430e8ceafb208e3c0a5569eb79d",
+    "path": "applications/services/power/power_service/views/power_unplug_usb.c",
+    "source": "\"It's now safe to unplug\\nthe USB cable\"",
+    "translation": "\"Nyni muzes bezpecne\\nodpojit USB kabel\"",
+    "context": ", FontPrimary ) ; elements_multiline_text_aligned ( canvas , 64 , 32 , AlignCenter , AlignCenter , <TEXT> ) ; } PowerUnplugUsb * power_unplug_usb_alloc ( void",
+    "origin": "existing"
+  },
+  {
+    "id": "b28d9220a403d5f2fb80e52eb01babcf306bf420333dfe178d8d3dbd3d7f29b8",
+    "path": "applications/services/rpc/rpc_cli.c",
+    "source": "\"Session start error\\r\\n\"",
+    "translation": "\"Chyba pri zahajeni relace\\r\\n\"",
+    "context": "( rpc , RpcOwnerUsb ) ; if ( rpc_session = = NULL ) { printf ( <TEXT> ) ; furi_hal_usb_unlock ( ) ; return ;",
+    "origin": "existing"
+  },
+  {
+    "id": "bb5950b2107aeb642bb2d29eb92eade6e8116834ad6cfb29724f26005352c67d",
+    "path": "applications/services/rpc/rpc_gui.c",
+    "source": "\"Waiting for frames...\"",
+    "translation": "\"Cekam na snimky...\"",
+    "context": ", ) ; canvas_draw_str_aligned ( canvas , 64 , 36 , AlignCenter , AlignCenter , <TEXT> ) ; return ; } canvas_draw_xbm ( canvas",
+    "origin": "existing"
+  },
+  {
+    "id": "a9a86c724357a5ce3f0555c2fb4175d0cbd543dfa992fe6f27b53069a1434625",
+    "path": "applications/services/storage/filesystem_api.c",
+    "source": "\"unknown error\"",
+    "translation": "\"neznama chyba\"",
+    "context": "h > const char * filesystem_api_error_get_desc ( FS_Error error_id ) { const char * result = <TEXT> ; switch ( error_id ) { case (",
+    "origin": "existing"
+  },
+  {
+    "id": "2a5e1a27323e66b7cb014a45180f0dd7ab4aa65dcfc8853ec6810bcfaf93cbd2",
+    "path": "applications/services/storage/filesystem_api.c",
+    "source": "\"filesystem not ready\"",
+    "translation": "\"souborovy system neni pripraven\"",
+    "context": "FSE_OK ) : result = ; break ; case ( FSE_NOT_READY ) : result = <TEXT> ; break ; case ( FSE_EXIST ) :",
+    "origin": "existing"
+  },
+  {
+    "id": "98f105745457ca8b9f6bb81cf31a0c07e93d784166efd9cebda2a1b5f751cc9f",
+    "path": "applications/services/storage/filesystem_api.c",
+    "source": "\"file/dir already exist\"",
+    "translation": "\"soubor/adresar jiz existuje\"",
+    "context": "FSE_NOT_READY ) : result = ; break ; case ( FSE_EXIST ) : result = <TEXT> ; break ; case ( FSE_NOT_EXIST ) :",
+    "origin": "existing"
+  },
+  {
+    "id": "1940d09362612f3a46c3419fe1fe329b539309a5c6ed9da85968c8b256b3ceca",
+    "path": "applications/services/storage/filesystem_api.c",
+    "source": "\"file/dir not exist\"",
+    "translation": "\"soubor/adresar neexistuje\"",
+    "context": "FSE_EXIST ) : result = ; break ; case ( FSE_NOT_EXIST ) : result = <TEXT> ; break ; case ( FSE_INVALID_PARAMETER ) :",
+    "origin": "existing"
+  },
+  {
+    "id": "d17a71b5e86394c7f90f72d2cb46c45c06aa13341d62098355ba17a9f64358cc",
+    "path": "applications/services/storage/filesystem_api.c",
+    "source": "\"invalid parameter\"",
+    "translation": "\"neplatny parametr\"",
+    "context": "FSE_NOT_EXIST ) : result = ; break ; case ( FSE_INVALID_PARAMETER ) : result = <TEXT> ; break ; case ( FSE_DENIED ) :",
+    "origin": "existing"
+  },
+  {
+    "id": "887abfdc241aaa4c1b4027064f585574a0e5947273154f2d90ddc4c9f87b7501",
+    "path": "applications/services/storage/filesystem_api.c",
+    "source": "\"invalid name/path\"",
+    "translation": "\"neplatny nazev/cesta\"",
+    "context": "FSE_DENIED ) : result = ; break ; case ( FSE_INVALID_NAME ) : result = <TEXT> ; break ; case ( FSE_INTERNAL ) :",
+    "origin": "existing"
+  },
+  {
+    "id": "eb9f9b821c0923e4b80ff36f9666ea4e14fa3b023d08038dceae38197829fd78",
+    "path": "applications/services/storage/filesystem_api.c",
+    "source": "\"internal error\"",
+    "translation": "\"interni chyba\"",
+    "context": "FSE_INVALID_NAME ) : result = ; break ; case ( FSE_INTERNAL ) : result = <TEXT> ; break ; case ( FSE_NOT_IMPLEMENTED ) :",
+    "origin": "existing"
+  },
+  {
+    "id": "5231c94ebee6df6007726f0069fc3fd0a3518955f3f6f97c2ef5da41b8974d11",
+    "path": "applications/services/storage/filesystem_api.c",
+    "source": "\"file is already open\"",
+    "translation": "\"soubor je jiz otevren\"",
+    "context": "FSE_NOT_IMPLEMENTED ) : result = ; break ; case ( FSE_ALREADY_OPEN ) : result = <TEXT> ; break ; } return result ; }",
+    "origin": "existing"
+  },
+  {
+    "id": "1a0d6861a187951c2d0837cfa61f1440b6b07c84230ae6a71f625856a420fccc",
+    "path": "applications/services/storage/storage_cli.c",
+    "source": "\"Storage error: %s\\r\\n\"",
+    "translation": "\"Chyba uloziste: %s\\r\\n\"",
+    "context": "void storage_cli_print_usage ( void ) ; static void storage_cli_print_error ( FS_Error error ) { printf ( <TEXT> , storage_error_get_desc ( error ) ) ; }",
+    "origin": "existing"
+  },
+  {
+    "id": "311df887cff08c8904e27199dc6126a29d56060617582ab2e1d622df06a38928",
+    "path": "applications/services/storage/storage_cli.c",
+    "source": "\"Label: %s\\r\\nType: Virtual\\r\\n%luKiB total\\r\\n%luKiB free\\r\\n\"",
+    "translation": "\"Nazev: %s\\r\\nTyp: virtualni\\r\\nCelkem %lu KiB\\r\\nVolno %lu KiB\\r\\n\"",
+    "context": "error ! = FSE_OK ) { storage_cli_print_error ( error ) ; } else { printf ( <TEXT> , furi_hal_version_get_name_ptr ( ) ? furi_hal_version_get_name_ptr ( )",
+    "origin": "existing"
+  },
+  {
+    "id": "f7472b874975c0811b9fca82cefec1dd914a9aecfa2f54f2799a88879799a1bd",
+    "path": "applications/services/storage/storage_cli.c",
+    "source": "\"Unknown\"",
+    "translation": "\"Neznamy\"",
+    "context": "; } else { printf ( , furi_hal_version_get_name_ptr ( ) ? furi_hal_version_get_name_ptr ( ) : <TEXT> , ( uint32_t ) ( total_space / 1024",
+    "origin": "existing"
+  },
+  {
+    "id": "96209ee6792b5576c5a6a65650003e84e19c0a0d10db9f1e99a18cb1ab8b4501",
+    "path": "applications/services/storage/storage_cli.c",
+    "source": "\"Label: %s\\r\\nType: %s\\r\\n%luKiB total\\r\\n%luKiB free\\r\\n\"",
+    "translation": "\"Nazev: %s\\r\\nTyp: %s\\r\\nCelkem %lu KiB\\r\\nVolno %lu KiB\\r\\n\"",
+    "context": "error ! = FSE_OK ) { storage_cli_print_error ( error ) ; } else { printf ( <TEXT> , sd_info . label , sd_api_get_fs_type_text (",
+    "origin": "existing"
+  },
+  {
+    "id": "8253ec88bc445e12576617365d9bbd53d1e8d682b175d1820cb8b747bfca0187",
+    "path": "applications/services/storage/storage_cli.c",
+    "source": "\"Formatting SD card, All data will be lost! Are you sure (y/n)?\\r\\n\"",
+    "translation": "\"Formatuji SD kartu. Vsechna data budou ztracena! Pokracovat (y/n)?\\r\\n\"",
+    "context": "else if ( furi_string_cmp_str ( path , STORAGE_EXT_PATH_PREFIX ) = = 0 ) { printf ( <TEXT> ) ; char answer = getchar ( )",
+    "origin": "existing"
+  },
+  {
+    "id": "5b84c4645fea432bcc88a7a7f85c3456c1d5a6acf3b1357d2c72d1070bd6167e",
+    "path": "applications/services/storage/storage_cli.c",
+    "source": "\"Formatting, please wait...\\r\\n\"",
+    "translation": "\"Formatuji, cekej...\\r\\n\"",
+    "context": "= = 'Y' ) { Storage * api = furi_record_open ( RECORD_STORAGE ) ; printf ( <TEXT> ) ; FS_Error error = storage_sd_format ( api",
+    "origin": "existing"
+  },
+  {
+    "id": "5d5fa1826513e3e1a3026245e7fd09280ba7c20295d994e610bb51632165f564",
+    "path": "applications/services/storage/storage_cli.c",
+    "source": "\"SD card was successfully formatted.\\r\\n\"",
+    "translation": "\"SD karta byla uspesne naformatovana.\\r\\n\"",
+    "context": "error ! = FSE_OK ) { storage_cli_print_error ( error ) ; } else { printf ( <TEXT> ) ; } furi_record_close ( RECORD_STORAGE ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "1721cb80bf338c4e1ea8bb1ceb3234ad2b81b1a5d115726c0e0eb0b92eb4c883",
+    "path": "applications/services/storage/storage_cli.c",
+    "source": "\"Cancelled.\\r\\n\"",
+    "translation": "\"Zruseno.\\r\\n\"",
+    "context": "printf ( ) ; } furi_record_close ( RECORD_STORAGE ) ; } else { printf ( <TEXT> ) ; } } else { storage_cli_print_usage (",
+    "origin": "existing"
+  },
+  {
+    "id": "4b8fb1f3212e87d0c9b2b576c693838d15db50f06661095f34b3f68d37816185",
+    "path": "applications/services/storage/storage_cli.c",
+    "source": "\"\\tEmpty\\r\\n\"",
+    "translation": "\"\\tPrazdne\\r\\n\"",
+    "context": "fileinfo . size ) ) ; } } if ( ! read_done ) { printf ( <TEXT> ) ; } } else { storage_cli_print_error (",
+    "origin": "existing"
+  },
+  {
+    "id": "7d61bdc85a6cd6f66160809e51182c7f0669da96a6dde111439ff1fd2264a1c3",
+    "path": "applications/services/storage/storage_cli.c",
+    "source": "\"Size: %lu\\r\\n\"",
+    "translation": "\"Velikost: %lu\\r\\n\"",
+    "context": "size_t read_size = 0 ; uint8_t * data = malloc ( buffer_size ) ; printf ( <TEXT> , ( uint32_t ) storage_file_size ( file )",
+    "origin": "existing"
+  },
+  {
+    "id": "b0b0bbe7bc393c5e111110de226797d2d0ea4180129aa03154a21aed63d67473",
+    "path": "applications/services/storage/storage_cli.c",
+    "source": "\"Just write your text data. New line by Ctrl+Enter, exit by Ctrl+C.\\r\\n\"",
+    "translation": "\"Zadej text. Novy radek pomoci Ctrl+Enter, konec pomoci Ctrl+C.\\r\\n\"",
+    "context": "( file , furi_string_get_cstr ( path ) , FSAM_WRITE , FSOM_OPEN_APPEND ) ) { printf ( <TEXT> ) ; uint32_t read_index = 0 ; while",
+    "origin": "existing"
+  },
+  {
+    "id": "ce86db000b96f6d9b1d19abcc91886d8889364bc09f3d1b029be9bd383545323",
+    "path": "applications/services/storage/storage_cli.c",
+    "source": "\"Size: %llu\\r\\n\"",
+    "translation": "\"Velikost: %llu\\r\\n\"",
+    "context": "FSAM_READ , FSOM_OPEN_EXISTING ) ) { uint64_t file_size = storage_file_size ( file ) ; printf ( <TEXT> , file_size ) ; if ( buffer_size )",
+    "origin": "existing"
+  },
+  {
+    "id": "32cede6b031a68a7ce2682f02d7a91c185a0be0a9ce1c6f2c662bfe8827b65c0",
+    "path": "applications/services/storage/storage_cli.c",
+    "source": "\"\\r\\nReady?\\r\\n\"",
+    "translation": "\"\\r\\nPripraveno?\\r\\n\"",
+    "context": "data = malloc ( buffer_size ) ; while ( file_size > 0 ) { printf ( <TEXT> ) ; getchar ( ) ; size_t read_size",
+    "origin": "existing"
+  },
+  {
+    "id": "e141e3824622d969ef605133c59d7452f46fec200f474ca7603f90a0962bf5ef",
+    "path": "applications/services/storage/storage_cli.c",
+    "source": "\"Ready\\r\\n\"",
+    "translation": "\"Pripraveno\\r\\n\"",
+    "context": "( file , furi_string_get_cstr ( path ) , FSAM_WRITE , FSOM_OPEN_APPEND ) ) { printf ( <TEXT> ) ; const size_t buffer_size = 1024 ;",
+    "origin": "existing"
+  },
+  {
+    "id": "3a790eb31ea91f5be06882fe4825487dddedb78b789c5b1ee6131f8e681e9a60",
+    "path": "applications/services/storage/storage_cli.c",
+    "source": "\"Storage\\r\\n\"",
+    "translation": "\"Uloziste\\r\\n\"",
+    "context": "; if ( furi_string_cmp_str ( path , ) = = 0 ) { printf ( <TEXT> ) ; } else if ( furi_string_cmp_str (",
+    "origin": "existing"
+  },
+  {
+    "id": "7bb1129275ba471c9599af133f3a1a9a91d90d0188d5e632de6dadc7bea8e957",
+    "path": "applications/services/storage/storage_cli.c",
+    "source": "\"Storage, %luKiB total, %luKiB free\\r\\n\"",
+    "translation": "\"Uloziste: celkem %lu KiB, volno %lu KiB\\r\\n\"",
+    "context": "error ! = FSE_OK ) { storage_cli_print_error ( error ) ; } else { printf ( <TEXT> , ( uint32_t ) ( total_space / 1024",
+    "origin": "existing"
+  },
+  {
+    "id": "690fbd26545415815fd9a97b1e51ed850cd7eecaa3bdd2cdea4e27f97bc3c04f",
+    "path": "applications/services/storage/storage_cli.c",
+    "source": "\"Directory\\r\\n\"",
+    "translation": "\"Adresar\\r\\n\"",
+    "context": "= = FSE_OK ) { if ( file_info_is_dir ( & fileinfo ) ) { printf ( <TEXT> ) ; } else { printf (",
+    "origin": "existing"
+  },
+  {
+    "id": "8e59bbaddfcf3be381ad79d9c39a8d342c2fb08c3046aa822ccafb73b5b88fa1",
+    "path": "applications/services/storage/storage_cli.c",
+    "source": "\"File, size: %lub\\r\\n\"",
+    "translation": "\"Soubor, velikost: %lub\\r\\n\"",
+    "context": "( & fileinfo ) ) { printf ( ) ; } else { printf ( <TEXT> , ( uint32_t ) ( fileinfo . size",
+    "origin": "existing"
+  },
+  {
+    "id": "56f1570477c1a20a1177d366eb74cf0766ae02005e40da683571275091ab5d39",
+    "path": "applications/services/storage/storage_cli.c",
+    "source": "\"Invalid arguments\\r\\n\"",
+    "translation": "\"Neplatne argumenty\\r\\n\"",
+    "context": ") , & timestamp ) ; if ( error ! = FSE_OK ) { printf ( <TEXT> ) ; } else { printf (",
+    "origin": "existing"
+  },
+  {
+    "id": "3baf8f4a1c02e381f52022e2e4be7ff5aa871763caf427e494bed15ef4a963f3",
+    "path": "applications/services/storage/storage_cli.c",
+    "source": "\"Timestamp %lu\\r\\n\"",
+    "translation": "\"Casove razitko %lu\\r\\n\"",
+    "context": "error ! = FSE_OK ) { printf ( ) ; } else { printf ( <TEXT> , timestamp ) ; } furi_record_close ( RECORD_STORAGE",
+    "origin": "existing"
+  },
+  {
+    "id": "e133a4ce22d4e0a3bb65a59c4aec8b78fbeed36deae91e3de55bacfd5b6b8811",
+    "path": "applications/services/storage/storage_cli.c",
+    "source": "\"Failed to open archive\\r\\n\"",
+    "translation": "\"Archiv se nepodarilo otevrit\\r\\n\"",
+    "context": "! tar_archive_open ( archive , furi_string_get_cstr ( old_path ) , tar_mode ) ) { printf ( <TEXT> ) ; break ; } uint32_t start_tick =",
+    "origin": "existing"
+  },
+  {
+    "id": "45b858a357f31c712ae14026f441b5a344f3d91cee2aab0bd0e0cc25b1c1cd2c",
+    "path": "applications/services/storage/storage_cli.c",
+    "source": "\"Unpacking to %s\\r\\n\"",
+    "translation": "\"Rozbaluji do %s\\r\\n\"",
+    "context": "= furi_get_tick ( ) ; tar_archive_set_file_callback ( archive , tar_extract_file_callback , NULL ) ; printf ( <TEXT> , furi_string_get_cstr ( new_path ) ) ; bool",
+    "origin": "existing"
+  },
+  {
+    "id": "8d2eea1ebee1d380dbc93e33c5f6c13e8cd9c28abd149ebc3cc5e08722bbcc64",
+    "path": "applications/services/storage/storage_cli.c",
+    "source": "\"Decompression %s in %lu ticks \\r\\n\"",
+    "translation": "\"Rozbaleni %s za %lu tiku \\r\\n\"",
+    "context": "( new_path ) , NULL ) ; uint32_t end_tick = furi_get_tick ( ) ; printf ( <TEXT> , success ? : , end_tick",
+    "origin": "existing"
+  },
+  {
+    "id": "f999620a6e93541890640870420c427f2b97f541ca17cfda1aba17e6801a4751",
+    "path": "applications/services/storage/storage_cli.c",
+    "source": "\"success\"",
+    "translation": "\"uspesne\"",
+    "context": "NULL ) ; uint32_t end_tick = furi_get_tick ( ) ; printf ( , success ? <TEXT> : , end_tick - start_tick ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "8d05f331e6ec7024249e4b8c34ed679872fe57c2fba7cd11936a1970b1f3464a",
+    "path": "applications/services/storage/storage_cli.c",
+    "source": "\"failed\"",
+    "translation": "\"selhalo\"",
+    "context": "; uint32_t end_tick = furi_get_tick ( ) ; printf ( , success ? : <TEXT> , end_tick - start_tick ) ; } while",
+    "origin": "existing"
+  },
+  {
+    "id": "cae2eff12b126987003caba4b89d86b532c3d87cf60037f2d611da065e4a8e21",
+    "path": "applications/services/storage/storage_cli.c",
+    "source": "\"read data from cli and append it to file, <args> should contain how many bytes you want to write\"",
+    "translation": "\"cti data z CLI a pridej je do souboru, <args> urcuje pocet bajtu k zapisu\"",
+    "context": "impl ; } StorageCliCommand ; static const StorageCliCommand storage_cli_commands [ ] = { { , <TEXT> , & storage_cli_write_chunk , } , {",
+    "origin": "existing"
+  },
+  {
+    "id": "0953f8dc28e0514a1054875d321c66ad69b0606194c6aec5b7bb2dd7d6b82b7d",
+    "path": "applications/services/storage/storage_cli.c",
+    "source": "\"read data from file and print file size and content to cli, <args> should contain how many bytes you want to read in block\"",
+    "translation": "\"cti data ze souboru a vypis velikost i obsah do CLI, <args> udava pocet bajtu v bloku\"",
+    "context": "] = { { , , & storage_cli_write_chunk , } , { , <TEXT> , & storage_cli_read_chunks , } , {",
+    "origin": "existing"
+  },
+  {
+    "id": "2c2be79efd06abc266b62523ca4d8c1b6e302dfb1df72c6360528787755e8ff2",
+    "path": "applications/services/storage/storage_cli.c",
+    "source": "\"list files and dirs\"",
+    "translation": "\"vypis soubory a adresare\"",
+    "context": ", } , { , , & storage_cli_read_chunks , } , { , <TEXT> , & storage_cli_list , } , {",
+    "origin": "existing"
+  },
+  {
+    "id": "d062e5d913185198e83c729c25499d0ade42e132d0677899ffc32d07043e9491",
+    "path": "applications/services/storage/storage_cli.c",
+    "source": "\"md5 hash of the file\"",
+    "translation": "\"hash MD5 souboru\"",
+    "context": ", } , { , , & storage_cli_list , } , { , <TEXT> , & storage_cli_md5 , } , {",
+    "origin": "existing"
+  },
+  {
+    "id": "0b90fcb55308e0a63282b1956629d21ff58412456dc2900a11b216f8bd78f073",
+    "path": "applications/services/storage/storage_cli.c",
+    "source": "\"info about file or dir\"",
+    "translation": "\"informace o souboru nebo adresari\"",
+    "context": ", } , { , , & storage_cli_md5 , } , { , <TEXT> , & storage_cli_stat , } , {",
+    "origin": "existing"
+  },
+  {
+    "id": "edf8f49b135c561802434186088264c96447232edfcbd385968cac90fe5e4d82",
+    "path": "applications/services/storage/storage_cli.c",
+    "source": "\"get FS info\"",
+    "translation": "\"ziskej informace o souborovem systemu\"",
+    "context": ", } , { , , & storage_cli_stat , } , { , <TEXT> , & storage_cli_info , } , {",
+    "origin": "existing"
+  },
+  {
+    "id": "76fc566877ad216cde8d6f6b561970a6995558868cb9374a8aae210249ddfca9",
+    "path": "applications/services/storage/storage_cli.c",
+    "source": "\"list files and dirs, recursive\"",
+    "translation": "\"rekurzivne vypis soubory a adresare\"",
+    "context": ", } , { , , & storage_cli_info , } , { , <TEXT> , & storage_cli_tree , } , {",
+    "origin": "existing"
+  },
+  {
+    "id": "fa93902396c3b0529ff7d53d9c33d8941a97cc9def28558863067fb7677146c9",
+    "path": "applications/services/storage/storage_cli.c",
+    "source": "\"read text from file and print file size and content to cli\"",
+    "translation": "\"cti text ze souboru a vypis velikost i obsah do CLI\"",
+    "context": ", } , { , , & storage_cli_tree , } , { , <TEXT> , & storage_cli_read , } , {",
+    "origin": "existing"
+  },
+  {
+    "id": "6a63b918f07c5569149bca071f15e39a66dc7e938cdc0ea0f0abb7b26aeecffd",
+    "path": "applications/services/storage/storage_cli.c",
+    "source": "\"read text from cli and append it to file, stops by ctrl+c\"",
+    "translation": "\"cti text z CLI a pridej ho do souboru, ukonci pomoci Ctrl+C\"",
+    "context": ", } , { , , & storage_cli_read , } , { , <TEXT> , & storage_cli_write , } , {",
+    "origin": "existing"
+  },
+  {
+    "id": "420839b149198356a58841eeddcf7bd82ebce6c816a2f399b60b2b3ed62b392d",
+    "path": "applications/services/storage/storage_cli.c",
+    "source": "\"copy file to new file, <args> must contain new path\"",
+    "translation": "\"zkopiruj soubor, <args> musi obsahovat novou cestu\"",
+    "context": ", } , { , , & storage_cli_write , } , { , <TEXT> , & storage_cli_copy , } , {",
+    "origin": "existing"
+  },
+  {
+    "id": "ffe2d995e53b44e7f35de4d9fc1b09f83f569b9430fc14924646a2d59ce0db0d",
+    "path": "applications/services/storage/storage_cli.c",
+    "source": "\"delete the file or directory\"",
+    "translation": "\"smaz soubor nebo adresar\"",
+    "context": ", } , { , , & storage_cli_copy , } , { , <TEXT> , & storage_cli_remove , } , {",
+    "origin": "existing"
+  },
+  {
+    "id": "5849361ace7581b3632a7810981d159c801fd41b7326f500c5cfdd49a58d9967",
+    "path": "applications/services/storage/storage_cli.c",
+    "source": "\"move file to new file, <args> must contain new path\"",
+    "translation": "\"presun soubor, <args> musi obsahovat novou cestu\"",
+    "context": ", } , { , , & storage_cli_remove , } , { , <TEXT> , & storage_cli_rename , } , {",
+    "origin": "existing"
+  },
+  {
+    "id": "332a0470c7f44f6fad63d26900ed77553c179d2fd183c65f47911920eb1f9772",
+    "path": "applications/services/storage/storage_cli.c",
+    "source": "\"creates a new directory\"",
+    "translation": "\"vytvori novy adresar\"",
+    "context": ", } , { , , & storage_cli_rename , } , { , <TEXT> , & storage_cli_mkdir , } , {",
+    "origin": "existing"
+  },
+  {
+    "id": "6ae851a517da351c938eb3d204bfaa34935b71597b838d52c866ac958e70fe36",
+    "path": "applications/services/storage/storage_cli.c",
+    "source": "\"last modification timestamp\"",
+    "translation": "\"cas posledni upravy\"",
+    "context": ", } , { , , & storage_cli_mkdir , } , { , <TEXT> , & storage_cli_timestamp , } , {",
+    "origin": "existing"
+  },
+  {
+    "id": "c542e7354aa212e04667aed6df449f9a2dd7d6707eb1f68f616ff8c08c0050bc",
+    "path": "applications/services/storage/storage_cli.c",
+    "source": "\"extract tar archive to destination\"",
+    "translation": "\"rozbal archiv TAR do cilove slozky\"",
+    "context": ", } , { , , & storage_cli_timestamp , } , { , <TEXT> , & storage_cli_extract , } , {",
+    "origin": "existing"
+  },
+  {
+    "id": "d68a86f90d1e80d40d5ede95bff307dc445e0a4eafdbb4192e36bc88626075a1",
+    "path": "applications/services/storage/storage_cli.c",
+    "source": "\"format filesystem\"",
+    "translation": "\"naformatuje souborovy system\"",
+    "context": ", } , { , , & storage_cli_extract , } , { , <TEXT> , & storage_cli_format , } , } ;",
+    "origin": "existing"
+  },
+  {
+    "id": "bf95b0932baa388d2e8f6d6243347af920ad48b2265ed9a9ffbf5cfac43cc5ca",
+    "path": "applications/services/storage/storage_cli.c",
+    "source": "\"Usage:\\r\\n\"",
+    "translation": "\"Pouziti:\\r\\n\"",
+    "context": "& storage_cli_format , } , } ; static void storage_cli_print_usage ( void ) { printf ( <TEXT> ) ; printf ( ) ; printf",
+    "origin": "existing"
+  },
+  {
+    "id": "f46e7b1a2566017dab0e8ce8c4ed7b763ab368f4d7f4bd55b355c44e7bc61ad9",
+    "path": "applications/services/storage/storage_cli.c",
+    "source": "\"The path must start with /int or /ext\\r\\n\"",
+    "translation": "\"Cesta musi zacinat /int nebo /ext\\r\\n\"",
+    "context": "( void ) { printf ( ) ; printf ( ) ; printf ( <TEXT> ) ; printf ( ) ; for",
+    "origin": "existing"
+  },
+  {
+    "id": "911f7b34ef51e404d05410d386bc0bce3c34b8f581f03f406dbe37ce2a8101aa",
+    "path": "applications/services/storage/storage_cli.c",
+    "source": "\"Cmd list:\\r\\n\"",
+    "translation": "\"Seznam prikazu:\\r\\n\"",
+    "context": "( ) ; printf ( ) ; printf ( ) ; printf ( <TEXT> ) ; for ( size_t i = 0",
+    "origin": "existing"
+  },
+  {
+    "id": "86b59bd73b9ecb4b1851c9bab3a59282456642db69221e288c2096687d6d8dbb",
+    "path": "applications/services/storage/storage_cli.c",
+    "source": "\"All data will be lost! Are you sure (y/n)?\\r\\n\"",
+    "translation": "\"Vsechna data budou ztracena! Opravdu pokracovat (y/n)?\\r\\n\"",
+    "context": "( pipe ) ; UNUSED ( args ) ; UNUSED ( context ) ; printf ( <TEXT> ) ; char c = getchar ( )",
+    "origin": "existing"
+  },
+  {
+    "id": "931ad9da752130a19430ef6b48fd2c1c02d7bace8740806d0bb25185e891475c",
+    "path": "applications/services/storage/storage_cli.c",
+    "source": "\"Data will be wiped after reboot.\\r\\n\"",
+    "translation": "\"Data budou smazana po restartu.\\r\\n\"",
+    "context": "if ( c = = 'y' | | c = = 'Y' ) { printf ( <TEXT> ) ; furi_hal_rtc_reset_registers ( ) ; furi_hal_rtc_set_flag (",
+    "origin": "existing"
+  },
+  {
+    "id": "0f981c33d4efea799dcfb1ebaa34fc562b7347722950d1f83766698b9d86d398",
+    "path": "applications/services/storage/storage_cli.c",
+    "source": "\"Safe choice.\\r\\n\"",
+    "translation": "\"Bezpecna volba.\\r\\n\"",
+    "context": "( RECORD_POWER ) ; power_reboot ( power , PowerBootModeNormal ) ; } else { printf ( <TEXT> ) ; } } void storage_on_system_start ( void",
+    "origin": "existing"
+  },
+  {
+    "id": "4b4eabdceb0ed23236c39b826b6bc4cba478ff24ff35c8e2e90615b482503f6c",
+    "path": "applications/settings/about/about.c",
+    "source": "\"Product: %s\\n\"",
+    "translation": "\"Produkt: %s\\n\"",
+    "context": "dialogs , DialogMessage * message ) { DialogMessageButton result ; FuriString * screen_header = furi_string_alloc_printf ( <TEXT> , furi_hal_version_get_model_name ( ) , furi_hal_version_get_model_code (",
+    "origin": "existing"
+  },
+  {
+    "id": "cb40a7727869af9f401f7426fa4183cfa39a0701b28903aa5cc42a193eec26b0",
+    "path": "applications/settings/about/about.c",
+    "source": "\"For all compliance\\n\"",
+    "translation": "\"Certifikaty shody najdes\\n\"",
+    "context": "* dialogs , DialogMessage * message ) { DialogMessageButton result ; const char * screen_text = <TEXT> ; dialog_message_set_text ( message , screen_text",
+    "origin": "existing"
+  },
+  {
+    "id": "2f69a0f35800427ca8662dc2bb559c0865e2a11fd0c5971b79851490a37e1e5c",
+    "path": "applications/settings/about/about.c",
+    "source": "\"certificates, please visit:\\n\"",
+    "translation": "\"na teto adrese:\\n\"",
+    "context": "dialogs , DialogMessage * message ) { DialogMessageButton result ; const char * screen_text = <TEXT> ; dialog_message_set_text ( message , screen_text ,",
+    "origin": "existing"
+  },
+  {
+    "id": "d3191cb9ef68818329513f3e92226efb741e9a318ed992e0b0788107b8480a59",
+    "path": "applications/settings/about/about.c",
+    "source": "\"Is for experimental purposes\\nonly \"",
+    "translation": "\"Je urcen pouze k experimentum\\n\"",
+    "context": "{ DialogMessageButton result ; const char * screen_header = ; const char * screen_text = <TEXT> ; dialog_message_set_header ( message , screen_header",
+    "origin": "existing"
+  },
+  {
+    "id": "127ca29a282d12ab19a86b22faa69d85f289e2600d06ddcd65e4f545b4162221",
+    "path": "applications/settings/about/about.c",
+    "source": "\"and is not meant for any\\nillegal use! \"",
+    "translation": "\"a nesmi byt pouzivan k\\nnezakonnym ucelum. \"",
+    "context": "DialogMessageButton result ; const char * screen_header = ; const char * screen_text = <TEXT> ; dialog_message_set_header ( message , screen_header ,",
+    "origin": "existing"
+  },
+  {
+    "id": "839249b94e90bf3cb6469787c1c11ab88bdecd87f9d87223f2ec08ad6e61740f",
+    "path": "applications/settings/about/about.c",
+    "source": "\"We do not condone\\nany illegal activity.\"",
+    "translation": "\"Nepodporujeme zadne\\nprotipravni jednani.\"",
+    "context": "result ; const char * screen_header = ; const char * screen_text = <TEXT> ; dialog_message_set_header ( message , screen_header , 0",
+    "origin": "existing"
+  },
+  {
+    "id": "cf04b61d8a1cf3c8067c3520137a806c0ee233d0969a138836dad396d6a4d412",
+    "path": "applications/settings/about/about.c",
+    "source": "\"This firmware is free and\\ndistributed under\\nthe OpenSource license.\\n\"",
+    "translation": "\"Tento firmware je zdarma a\\ndistribuovan pod licenci\\nOpen Source.\\n\"",
+    "context": "* dialogs , DialogMessage * message ) { DialogMessageButton result ; const char * screen_text = <TEXT> ; dialog_message_set_text ( message , screen_text ,",
+    "origin": "existing"
+  },
+  {
+    "id": "27524d72c58c2f1cf376e3907d076355a9473dae06c57a19fcbcb717c28b684d",
+    "path": "applications/settings/about/about.c",
+    "source": "\"If you paid any money for it\\n- you got scammed.\"",
+    "translation": "\"Pokud jsi za nej zaplatil,\\nbyl jsi podveden.\"",
+    "context": "dialogs , DialogMessage * message ) { DialogMessageButton result ; const char * screen_text = <TEXT> ; dialog_message_set_text ( message , screen_text , 0",
+    "origin": "existing"
+  },
+  {
+    "id": "c76afe79b81c5c73279d615e047563b1fc4aecb2f659645014a07e8a268c6f03",
+    "path": "applications/settings/about/about.c",
+    "source": "\"For updates and more visit:\\n\"",
+    "translation": "\"Aktualizace a dalsi info:\\n\"",
+    "context": "dialogs , DialogMessage * message ) { DialogMessageButton result ; const char * screen_text = <TEXT> ; dialog_message_set_text ( message , screen_text ,",
+    "origin": "existing"
+  },
+  {
+    "id": "f3263ad186d6cc7938aa25f8ec7f295221c783e6741a4034dcab18fe0f2beac6",
+    "path": "applications/settings/about/about.c",
+    "source": "\"Unknown\"",
+    "translation": "\"Neznamy\"",
+    "context": "furi_hal_version_get_hw_body ( ) , furi_hal_version_get_hw_connect ( ) , furi_hal_version_get_hw_region_name_otp ( ) , my_name ? my_name : <TEXT> ) ; furi_string_cat_printf ( buffer , )",
+    "origin": "existing"
+  },
+  {
+    "id": "926b449262a976ce1a5d8dbb8dcff963d1fa392901bd9c63c999872cc27c3c15",
+    "path": "applications/settings/about/about.c",
+    "source": "\"Serial Number:\\n\"",
+    "translation": "\"Seriove cislo:\\n\"",
+    "context": ", furi_hal_version_get_hw_region_name_otp ( ) , my_name ? my_name : ) ; furi_string_cat_printf ( buffer , <TEXT> ) ; const uint8_t * uid = furi_hal_version_uid",
+    "origin": "existing"
+  },
+  {
+    "id": "7747afa744efdfd5c24715dd19a4cb92e4cbb55321f8118ae15be6cbcc184b16",
+    "path": "applications/settings/about/about.c",
+    "source": "\"HW Version Info:\"",
+    "translation": "\"Informace o verzi HW:\"",
+    "context": "( buffer , , uid [ i ] ) ; } dialog_message_set_header ( message , <TEXT> , 0 , 0 , AlignLeft , AlignTop",
+    "origin": "existing"
+  },
+  {
+    "id": "8de188a8a4e761e701b9d8edb4c456df2f784408f86506cf0d42591d6a855979",
+    "path": "applications/settings/about/about.c",
+    "source": "\"No info\\n\"",
+    "translation": "\"Bez informaci\\n\"",
+    "context": "c2_ver = ble_glue_get_c2_info ( ) ; if ( ! ver ) { furi_string_cat_printf ( buffer , <TEXT> ) ; } else { uint16_t api_major ,",
+    "origin": "existing"
+  },
+  {
+    "id": "c7e49c2280e0f9bafbf7fd14d6980b595e6cc7b081db40bbccf6a9cc2f9e140e",
+    "path": "applications/settings/about/about.c",
+    "source": "\"<none>\"",
+    "translation": "\"<zadne>\"",
+    "context": "version_get_githash ( ver ) , api_major , api_minor , c2_ver ? c2_ver - > StackTypeString : <TEXT> , version_get_target ( ver ) , version_get_gitbranch (",
+    "origin": "existing"
+  },
+  {
+    "id": "a555d1e9a782566e35e70ae156a58c7b85466efa331b1e7c2cf54bac34775dae",
+    "path": "applications/settings/about/about.c",
+    "source": "\"FW Version Info:\"",
+    "translation": "\"Informace o verzi FW:\"",
+    "context": "version_get_target ( ver ) , version_get_gitbranch ( ver ) ) ; } dialog_message_set_header ( message , <TEXT> , 0 , 0 , AlignLeft , AlignTop",
+    "origin": "existing"
+  },
+  {
+    "id": "c8acd9aac12a564606e5e24229dcf0c3c855472bb617fb309b700581b7b8594b",
+    "path": "applications/settings/about/about.c",
+    "source": "\"Prev.\"",
+    "translation": "\"Predchozi\"",
+    "context": "( screen_index > = COUNT_OF ( about_screens ) - 1 ) { dialog_message_set_buttons ( message , <TEXT> , NULL , NULL ) ; } else",
+    "origin": "existing"
+  },
+  {
+    "id": "be7b9fb4a78248eede4158bd4c79066b213d93ddfa3ce956c74d3571c8af83e2",
+    "path": "applications/settings/about/about.c",
+    "source": "\"Next\"",
+    "translation": "\"Dalsi\"",
+    "context": "if ( screen_index = = 0 ) { dialog_message_set_buttons ( message , NULL , NULL , <TEXT> ) ; } else { dialog_message_set_buttons ( message",
+    "origin": "existing"
+  },
+  {
+    "id": "113ca6347f39f5121fce851cb02347053b61495ee768eeda7569a1251188030e",
+    "path": "applications/settings/about/about.c",
+    "source": "\"Prev.\"",
+    "translation": "\"Predchozi\"",
+    "context": "message , NULL , NULL , ) ; } else { dialog_message_set_buttons ( message , <TEXT> , NULL , ) ; } screen_result",
+    "origin": "existing"
+  },
+  {
+    "id": "bb8b23c7372c197d5aa031bf451e7293d56e735dc49c9955e77f4adbd1f6ecff",
+    "path": "applications/settings/about/about.c",
+    "source": "\"Next\"",
+    "translation": "\"Dalsi\"",
+    "context": "NULL , ) ; } else { dialog_message_set_buttons ( message , , NULL , <TEXT> ) ; } screen_result = about_screens [ screen_index",
+    "origin": "existing"
+  },
+  {
+    "id": "b568b57cbff8f24ece00c5eae7c7761f675960a8a098575f1c852ee8fa63651a",
+    "path": "applications/settings/bt_settings_app/scenes/bt_settings_scene_forget_dev_confirm.c",
+    "source": "\"Unpair All Devices?\"",
+    "translation": "\"Zrusit parovani vsech zarizeni?\"",
+    "context": "= context ; DialogEx * dialog = app - > dialog ; dialog_ex_set_header ( dialog , <TEXT> , 64 , 0 , AlignCenter , AlignTop",
+    "origin": "existing"
+  },
+  {
+    "id": "414f14fe84291f15436272be02627e02d7640d826fae6470ea703681d1b31414",
+    "path": "applications/settings/bt_settings_app/scenes/bt_settings_scene_forget_dev_confirm.c",
+    "source": "\"All previous pairings\\nwill be lost!\"",
+    "translation": "\"Vsechna predchozi parovani\\nbudou ztracena!\"",
+    "context": ", , 64 , 0 , AlignCenter , AlignTop ) ; dialog_ex_set_text ( dialog , <TEXT> , 64 , 14 , AlignCenter , AlignTop",
+    "origin": "existing"
+  },
+  {
+    "id": "ff2174307f83d8cf64895aa154b86481f17fe48fb59b9f087cd997851fc9a101",
+    "path": "applications/settings/bt_settings_app/scenes/bt_settings_scene_forget_dev_confirm.c",
+    "source": "\"Cancel\"",
+    "translation": "\"Zrusit\"",
+    "context": ", , 64 , 14 , AlignCenter , AlignTop ) ; dialog_ex_set_left_button_text ( dialog , <TEXT> ) ; dialog_ex_set_right_button_text ( dialog , )",
+    "origin": "existing"
+  },
+  {
+    "id": "105cd8b834bc45fea7666a547239b4d1535d1c0554574ed6d06f75fc9666722e",
+    "path": "applications/settings/bt_settings_app/scenes/bt_settings_scene_forget_dev_confirm.c",
+    "source": "\"Unpair\"",
+    "translation": "\"Zrusit parovani\"",
+    "context": "AlignCenter , AlignTop ) ; dialog_ex_set_left_button_text ( dialog , ) ; dialog_ex_set_right_button_text ( dialog , <TEXT> ) ; dialog_ex_set_context ( dialog , app )",
+    "origin": "existing"
+  },
+  {
+    "id": "62975e00cfc71fbb58a36f327af206e3ad15cebde52c796f3933ae051b5b1ea7",
+    "path": "applications/settings/bt_settings_app/scenes/bt_settings_scene_forget_dev_success.c",
+    "source": "\"Done\"",
+    "translation": "\"Hotovo\"",
+    "context": "popup_set_icon ( popup , 48 , 6 , & I_DolphinDone_80x58 ) ; popup_set_header ( popup , <TEXT> , 14 , 15 , AlignLeft , AlignTop",
+    "origin": "existing"
+  },
+  {
+    "id": "ec656ef2af7fa4635dacff5e9e8807783dd6605ce0623f0ef9af5f024d2c90a8",
+    "path": "applications/settings/bt_settings_app/scenes/bt_settings_scene_start.c",
+    "source": "\"OFF\"",
+    "translation": "\"Vypnuto\"",
+    "context": "BtSettingIndexSwitchBt , BtSettingIndexForgetDev , } ; const char * const bt_settings_text [ BtSettingNum ] = { <TEXT> , , } ; static void bt_settings_scene_start_var_list_change_callback",
+    "origin": "existing"
+  },
+  {
+    "id": "f46db31fc9d563bce746749838cdd7821bdb454ce00f06fc401400a84973f486",
+    "path": "applications/settings/bt_settings_app/scenes/bt_settings_scene_start.c",
+    "source": "\"ON\"",
+    "translation": "\"Zapnuto\"",
+    "context": "BtSettingIndexForgetDev , } ; const char * const bt_settings_text [ BtSettingNum ] = { , <TEXT> , } ; static void bt_settings_scene_start_var_list_change_callback ( VariableItem",
+    "origin": "existing"
+  },
+  {
+    "id": "3dbed8e8e6b9e17cf2e082b0b47e2a5e107823690fc92a281a7f54e4b45fe2f7",
+    "path": "applications/settings/bt_settings_app/scenes/bt_settings_scene_start.c",
+    "source": "\"Unpair All Devices\"",
+    "translation": "\"Zrusit sparovani vsech zarizeni\"",
+    "context": "; variable_item_set_current_value_text ( item , bt_settings_text [ BtSettingOff ] ) ; } variable_item_list_add ( var_item_list , <TEXT> , 1 , NULL , NULL ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "f3a6812ec7b7a9448a3f4d851accdccc94d6de199718a4881f09a8abc0e9b97f",
+    "path": "applications/settings/bt_settings_app/scenes/bt_settings_scene_start.c",
+    "source": "\"Broken\"",
+    "translation": "\"Chyba\"",
+    "context": "( var_item_list , , 1 , NULL , NULL ) ; variable_item_set_current_value_text ( item , <TEXT> ) ; } view_dispatcher_switch_to_view ( app - >",
+    "origin": "existing"
+  },
+  {
+    "id": "46e8d3c83066ba9df8f1ed4ef67f5a0ce2db6ba00879317bd788a5dd80d7019c",
+    "path": "applications/settings/clock_settings/clock_settings_alarm.c",
+    "source": "\"Snooze\"",
+    "translation": "\"Odlozit\"",
+    "context": ", 0 ) ; canvas_draw_str_aligned ( canvas , 20 , 50 , AlignLeft , AlignTop , <TEXT> ) ; } static void clock_settings_alarm_input_callback ( InputEvent",
+    "origin": "existing"
+  },
+  {
+    "id": "0218812c0e533de2955a31ffb59484c406ff7ed88236016c2ff51fd4cfa7e6ab",
+    "path": "applications/settings/clock_settings/views/clock_settings_module.c",
+    "source": "\"Time\"",
+    "translation": "\"Cas\"",
+    "context": "( canvas , FontPrimary ) ; canvas_draw_str ( canvas , 0 , ROW_0_Y + 15 , <TEXT> ) ; snprintf ( buffer , sizeof (",
+    "origin": "existing"
+  },
+  {
+    "id": "9b5d381fde8b400ff6b3e8b2d9d88f3418433cf0fc37e489d7021a35c0787658",
+    "path": "applications/settings/clock_settings/views/clock_settings_module.c",
+    "source": "\"Date\"",
+    "translation": "\"Datum\"",
+    "context": "( canvas , FontPrimary ) ; canvas_draw_str ( canvas , 0 , ROW_1_Y + 9 , <TEXT> ) ; snprintf ( buffer , sizeof (",
+    "origin": "existing"
+  },
+  {
+    "id": "d230eeeba5f00e1b08503f51cbf58d334b30bf55c532f66b79203e9337d1cbac",
+    "path": "applications/settings/clock_settings/views/clock_settings_module.c",
+    "source": "\"On\"",
+    "translation": "\"Zapnuto\"",
+    "context": "FontPrimary , get_state ( model , 2 , 2 ) , model - > alarm_enabled ? <TEXT> : ) ; } static void clock_settings_module_draw_callback",
+    "origin": "existing"
+  },
+  {
+    "id": "151fc563dc4948f87244c690a188352ea3bc201403b5ea126d8d43f4368686f1",
+    "path": "applications/settings/clock_settings/views/clock_settings_module.c",
+    "source": "\"Off\"",
+    "translation": "\"Vypnuto\"",
+    "context": "get_state ( model , 2 , 2 ) , model - > alarm_enabled ? : <TEXT> ) ; } static void clock_settings_module_draw_callback ( Canvas",
+    "origin": "existing"
+  },
+  {
+    "id": "90094a4d6ac9e0a2a5ac04449cfbee3d01e39084726f7231ed37f7c6dc7185db",
+    "path": "applications/settings/desktop_settings/desktop_settings_app.c",
+    "source": "\"Name\"",
+    "translation": "\"Nazev\"",
+    "context": "file , NAMECHANGER_HEADER , NAMECHANGER_VERSION ) ) break ; if ( ! flipper_format_write_string_cstr ( file , <TEXT> , app - > device_name ) ) break",
+    "origin": "existing"
+  },
+  {
+    "id": "65c8654bef68355bc2bc78b1837e032807d1afda0a989a67fbf4c5c95a27bbce",
+    "path": "applications/settings/desktop_settings/scenes/desktop_settings_scene_change_name.c",
+    "source": "\"Please only\\nenter letters\\nand numbers!\"",
+    "translation": "\"Zadej pouze\\npismena a\\ncislice!\"",
+    "context": "( c < 'a' | | c > 'z' ) ) { furi_string_printf ( error , <TEXT> ) ; return false ; } } return",
+    "origin": "existing"
+  },
+  {
+    "id": "de3f638f95cb85faef37fb5af0b23ae8da8a25e172811297dac24adc254ed886",
+    "path": "applications/settings/desktop_settings/scenes/desktop_settings_scene_change_name.c",
+    "source": "\"Leave empty for default\"",
+    "translation": "\"Pro vychozi nazev ponech prazdne\"",
+    "context": "= context ; TextInput * text_input = app - > text_input ; text_input_set_header_text ( text_input , <TEXT> ) ; text_input_set_validator ( text_input , desktop_settings_scene_change_name_validator ,",
+    "origin": "existing"
+  },
+  {
+    "id": "38e792af3943813efe4c9e425767371361253c4d42a164ffdef850959aeb76c4",
+    "path": "applications/settings/desktop_settings/scenes/desktop_settings_scene_favorite.c",
+    "source": "\"Apps Menu (Default)\"",
+    "translation": "\"Nabidka aplikaci (vychozi)\"",
+    "context": "APPS_COUNT ( FLIPPER_APPS_COUNT + FLIPPER_EXTERNAL_APPS_COUNT ) # define DEFAULT_INDEX ( 0 ) # define EXTERNAL_BROWSER_NAME ( <TEXT> ) # define PASSPORT_NAME ( ) #",
+    "origin": "existing"
+  },
+  {
+    "id": "8a3f0ed751de5e7bad3f9d1d0368dd40f0ed29b744fd3dadfab4042d67b0d28a",
+    "path": "applications/settings/desktop_settings/scenes/desktop_settings_scene_favorite.c",
+    "source": "\"Passport (Default)\"",
+    "translation": "\"Pas (vychozi)\"",
+    "context": "# define DEFAULT_INDEX ( 0 ) # define EXTERNAL_BROWSER_NAME ( ) # define PASSPORT_NAME ( <TEXT> ) # define NONE_APPLICATION_INDEX ( 1 ) #",
+    "origin": "existing"
+  },
+  {
+    "id": "c7ed210c2663f310875f3c404d6a405c02caf39e7356eac00ab8565f3a0f932b",
+    "path": "applications/settings/desktop_settings/scenes/desktop_settings_scene_favorite.c",
+    "source": "\"None (disable)\"",
+    "translation": "\"Zadne (vypnout)\"",
+    "context": ") # define PASSPORT_NAME ( ) # define NONE_APPLICATION_INDEX ( 1 ) # define NONE_APPLICATION_NAME <TEXT> # define LOCK_APPLICATION_NAME # define EXTERNAL_APPLICATION_INDEX (",
+    "origin": "existing"
+  },
+  {
+    "id": "b4e92fcd97cf8d82591eb0bbc54106bdc439d30c65f31e9b2219b6df3834d927",
+    "path": "applications/settings/desktop_settings/scenes/desktop_settings_scene_favorite.c",
+    "source": "\"Lock Flipper\"",
+    "translation": "\"Zamknout Flipper\"",
+    "context": "( ) # define NONE_APPLICATION_INDEX ( 1 ) # define NONE_APPLICATION_NAME # define LOCK_APPLICATION_NAME <TEXT> # define EXTERNAL_APPLICATION_INDEX ( 2 ) # define",
+    "origin": "existing"
+  },
+  {
+    "id": "63bfb42c0ed16a437ba24e7ede5c4bbc87f2baa07b22033fc4aec9f55bcf4af3",
+    "path": "applications/settings/desktop_settings/scenes/desktop_settings_scene_favorite.c",
+    "source": "\"[Select App]\"",
+    "translation": "\"[Vybrat aplikaci]\"",
+    "context": "NONE_APPLICATION_NAME # define LOCK_APPLICATION_NAME # define EXTERNAL_APPLICATION_INDEX ( 2 ) # define EXTERNAL_APPLICATION_NAME ( <TEXT> ) # define MAIN_LIST_APPLICATION_OFFSET ( 3 ) #",
+    "origin": "existing"
+  },
+  {
+    "id": "6993c88e445d43469dbbbea9f182ecd6154c1bdf618945fbf71ddd767e8bf8a7",
+    "path": "applications/settings/desktop_settings/scenes/desktop_settings_scene_favorite.c",
+    "source": "\"Dummy Mode App\"",
+    "translation": "\"Aplikace rezimu Dummy\"",
+    "context": "} else { pre_select_item = EXTERNAL_APPLICATION_INDEX ; } } submenu_set_header ( submenu , is_dummy_app ? ( <TEXT> ) : ( ) ) ; submenu_set_selected_item",
+    "origin": "existing"
+  },
+  {
+    "id": "4495c0a4742d886925ef5b9dd9b7610f77a21ab75aa7c5e0b490c9fbb805dd52",
+    "path": "applications/settings/desktop_settings/scenes/desktop_settings_scene_favorite.c",
+    "source": "\"Favorite App\"",
+    "translation": "\"Oblibena aplikace\"",
+    "context": "= EXTERNAL_APPLICATION_INDEX ; } } submenu_set_header ( submenu , is_dummy_app ? ( ) : ( <TEXT> ) ) ; submenu_set_selected_item ( submenu , pre_select_item",
+    "origin": "existing"
+  },
+  {
+    "id": "9beae61accff24c5189611084baa45c162675ca643f3d38457fdab5da9f5b555",
+    "path": "applications/settings/desktop_settings/scenes/desktop_settings_scene_happy_mode.c",
+    "source": "\"Happy Mode\"",
+    "translation": "\"Vesely rezim\"",
+    "context": "& settings ) ; furi_record_close ( RECORD_DOLPHIN ) ; dialog_ex_set_header ( app - > dialog_ex , <TEXT> , 64 , 0 , AlignCenter , AlignTop",
+    "origin": "existing"
+  },
+  {
+    "id": "63c147f82f2702cbd1aaf1117553bf7971edcbde1ee2085391bae262a605ad07",
+    "path": "applications/settings/desktop_settings/scenes/desktop_settings_scene_happy_mode.c",
+    "source": "\"I will never get angry at you\\nfor not spending time with me\\nas long as this mode is enabled\"",
+    "translation": "\"Nebudu se zlobit, kdyz se mi\\nnebudes venovat, dokud bude\\ntento rezim zapnuty\"",
+    "context": "64 , 0 , AlignCenter , AlignTop ) ; dialog_ex_set_text ( app - > dialog_ex , <TEXT> , 64 , 30 , AlignCenter , AlignCenter",
+    "origin": "existing"
+  },
+  {
+    "id": "8c34fdac584761b119256d2b1b7dfa70ff925c05e4636391f752ae73e1575477",
+    "path": "applications/settings/desktop_settings/scenes/desktop_settings_scene_happy_mode.c",
+    "source": "\"Disable\"",
+    "translation": "\"Vypnout\"",
+    "context": "AlignCenter , AlignCenter ) ; dialog_ex_set_left_button_text ( app - > dialog_ex , settings . happy_mode ? <TEXT> : ) ; dialog_ex_set_right_button_text ( app -",
+    "origin": "existing"
+  },
+  {
+    "id": "af797d957d3ff7fbbc968ebdc90528ab6fa2fd974a2cbd03dbea54dc69f09247",
+    "path": "applications/settings/desktop_settings/scenes/desktop_settings_scene_happy_mode.c",
+    "source": "\"Go back\"",
+    "translation": "\"Zpet\"",
+    "context": "AlignCenter ) ; dialog_ex_set_left_button_text ( app - > dialog_ex , settings . happy_mode ? : <TEXT> ) ; dialog_ex_set_right_button_text ( app - > dialog_ex",
+    "origin": "existing"
+  },
+  {
+    "id": "449c6f08c525242fc181b3217eba73d362da45e3c72c8df6b1ab9f45d8910603",
+    "path": "applications/settings/desktop_settings/scenes/desktop_settings_scene_happy_mode.c",
+    "source": "\"Keep enabled\"",
+    "translation": "\"Ponechat zapnuto\"",
+    "context": ": ) ; dialog_ex_set_right_button_text ( app - > dialog_ex , settings . happy_mode ? <TEXT> : ) ; dialog_ex_set_result_callback ( app -",
+    "origin": "existing"
+  },
+  {
+    "id": "b9897670ee65f982a2e4acb24d9074dae2ae4a290eec4bb8f532f8eb84097325",
+    "path": "applications/settings/desktop_settings/scenes/desktop_settings_scene_happy_mode.c",
+    "source": "\"Enable\"",
+    "translation": "\"Zapnout\"",
+    "context": ") ; dialog_ex_set_right_button_text ( app - > dialog_ex , settings . happy_mode ? : <TEXT> ) ; dialog_ex_set_result_callback ( app - > dialog_ex",
+    "origin": "existing"
+  },
+  {
+    "id": "ff3f537a2d38ba8ac6b07bb23aa9fcf1ecbf58e41c7dc3473d1a66d9308a4ec3",
+    "path": "applications/settings/desktop_settings/scenes/desktop_settings_scene_name_popup.c",
+    "source": "\"Name is set!\"",
+    "translation": "\"Nazev byl nastaven!\"",
+    "context": "( app - > popup , name_popup_back_callback ) ; popup_set_header ( app - > popup , <TEXT> , 64 , 20 , AlignCenter , AlignCenter",
+    "origin": "existing"
+  },
+  {
+    "id": "99d0dbc8e52eb1a4af7da2b1235c13919e305040dd8dbb9ab794f2d743a2edb6",
+    "path": "applications/settings/desktop_settings/scenes/desktop_settings_scene_name_popup.c",
+    "source": "\"Your Flipper will be\\nrestarted on exit.\"",
+    "translation": "\"Flipper se po ukonceni\\nrestartuje.\"",
+    "context": "64 , 20 , AlignCenter , AlignCenter ) ; popup_set_text ( app - > popup , <TEXT> , 64 , 40 , AlignCenter , AlignCenter",
+    "origin": "existing"
+  },
+  {
+    "id": "4c56e1345dbc0bde683356fff98548319448102aec44a5ad48aa39f7c40e03c4",
+    "path": "applications/settings/desktop_settings/scenes/desktop_settings_scene_pin_auth.c",
+    "source": "\"Enter your current PIN:\"",
+    "translation": "\"Zadej aktualni PIN:\"",
+    "context": "0 , NULL ) ; desktop_view_pin_input_set_label_secondary ( app - > pin_input_view , 0 , 8 , <TEXT> ) ; desktop_view_pin_input_reset_pin ( app - > pin_input_view",
+    "origin": "existing"
+  },
+  {
+    "id": "b0d367ea6a6ecb4bd957f595bd160971cb84ec32e68c3740dea0dd097465f52d",
+    "path": "applications/settings/desktop_settings/scenes/desktop_settings_scene_pin_disable.c",
+    "source": "\"Removed\"",
+    "translation": "\"Odebrano\"",
+    "context": ", 0 , 2 , & I_DolphinMafia_119x62 ) ; popup_set_header ( app - > popup , <TEXT> , 100 , 10 , AlignCenter , AlignTop",
+    "origin": "existing"
+  },
+  {
+    "id": "61ffa82da779934129d7e0215e85085083faddc82157dbb49d9f48fb493542a4",
+    "path": "applications/settings/desktop_settings/scenes/desktop_settings_scene_pin_error.c",
+    "source": "\"PIN mismatch!\"",
+    "translation": "\"PIN se neshoduje!\"",
+    "context": "= = SCENE_STATE_PIN_ERROR_MISMATCH ) { desktop_view_pin_input_set_label_primary ( app - > pin_input_view , 29 , 8 , <TEXT> ) ; } else if ( state =",
+    "origin": "existing"
+  },
+  {
+    "id": "5b6712f00e298cec011c452c35d40b45f6c6ed89492c2b5d827084afc9b10dec",
+    "path": "applications/settings/desktop_settings/scenes/desktop_settings_scene_pin_error.c",
+    "source": "\"Wrong PIN!\"",
+    "translation": "\"Spatny PIN!\"",
+    "context": "= = SCENE_STATE_PIN_ERROR_WRONG ) { desktop_view_pin_input_set_label_primary ( app - > pin_input_view , 35 , 8 , <TEXT> ) ; } else { furi_crash ( )",
+    "origin": "existing"
+  },
+  {
+    "id": "8e1abbba6548997381ff65c3fae52ee51077af2b9e3cce9d3591c16aff9b016e",
+    "path": "applications/settings/desktop_settings/scenes/desktop_settings_scene_pin_error.c",
+    "source": "\"Retry\"",
+    "translation": "\"Zkusit znovu\"",
+    "context": "pin_input_view , 0 , 8 , NULL ) ; desktop_view_pin_input_set_label_button ( app - > pin_input_view , <TEXT> ) ; desktop_view_pin_input_lock_input ( app - > pin_input_view",
+    "origin": "existing"
+  },
+  {
+    "id": "4fbdef45810696d91d389e5045daebcae5c0f0421d3f484829a476bfd77799e7",
+    "path": "applications/settings/desktop_settings/scenes/desktop_settings_scene_pin_menu.c",
+    "source": "\"Set PIN\"",
+    "translation": "\"Nastavit PIN\"",
+    "context": "( submenu ) ; if ( ! desktop_pin_code_is_set ( ) ) { submenu_add_item ( submenu , <TEXT> , DesktopSettingsCustomEventSetPin , desktop_settings_scene_pin_menu_submenu_callback , app ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "62d708d2ddf12cd68be19c4146d3cc58fefdec96207c28f62e8882927fd3ef46",
+    "path": "applications/settings/desktop_settings/scenes/desktop_settings_scene_pin_menu.c",
+    "source": "\"Change PIN\"",
+    "translation": "\"Zmenit PIN\"",
+    "context": ", DesktopSettingsCustomEventSetPin , desktop_settings_scene_pin_menu_submenu_callback , app ) ; } else { submenu_add_item ( submenu , <TEXT> , DesktopSettingsCustomEventChangePin , desktop_settings_scene_pin_menu_submenu_callback , app ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "4c55bb919132cb17b62716647d1b35e0e941d6311f6362ecfbf12246ffd3bb7e",
+    "path": "applications/settings/desktop_settings/scenes/desktop_settings_scene_pin_menu.c",
+    "source": "\"Remove PIN\"",
+    "translation": "\"Odebrat PIN\"",
+    "context": "( submenu , , DesktopSettingsCustomEventChangePin , desktop_settings_scene_pin_menu_submenu_callback , app ) ; submenu_add_item ( submenu , <TEXT> , DesktopSettingsCustomEventDisablePin , desktop_settings_scene_pin_menu_submenu_callback , app ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "b30da1ed4c2e06dd56548258c9cdbb0491025eb3fb40defe943689030c17dd54",
+    "path": "applications/settings/desktop_settings/scenes/desktop_settings_scene_pin_menu.c",
+    "source": "\"PIN Code Settings\"",
+    "translation": "\"Nastaveni PINu\"",
+    "context": ", DesktopSettingsCustomEventDisablePin , desktop_settings_scene_pin_menu_submenu_callback , app ) ; } submenu_set_header ( app - > submenu , <TEXT> ) ; submenu_set_selected_item ( app - > submenu",
+    "origin": "existing"
+  },
+  {
+    "id": "ff1a017856d37bbb15b86af7f4236a13dfbec0aae7a2340afeb7f447e0127b00",
+    "path": "applications/settings/desktop_settings/scenes/desktop_settings_scene_pin_setup.c",
+    "source": "\"Enter from 4 to 10 arrows:\"",
+    "translation": "\"Zadej 4 az 10 kroku sipkami:\"",
+    "context": "0 , NULL ) ; desktop_view_pin_input_set_label_secondary ( app - > pin_input_view , 0 , 8 , <TEXT> ) ; desktop_view_pin_input_reset_pin ( app - > pin_input_view",
+    "origin": "existing"
+  },
+  {
+    "id": "725cd7199163fe05d3795ea029f932767677855f1175e01b37d9da123fde1d05",
+    "path": "applications/settings/desktop_settings/scenes/desktop_settings_scene_pin_setup.c",
+    "source": "\"Confirm your PIN:\"",
+    "translation": "\"Potvrd svuj PIN:\"",
+    "context": "0 , NULL ) ; desktop_view_pin_input_set_label_secondary ( app - > pin_input_view , 0 , 8 , <TEXT> ) ; desktop_view_pin_input_reset_pin ( app - > pin_input_view",
+    "origin": "existing"
+  },
+  {
+    "id": "b52e6e4b772d2e65ed630c32d7d381cc87425ea340a51b9feeedb1ab41fe95cd",
+    "path": "applications/settings/desktop_settings/scenes/desktop_settings_scene_pin_setup_done.c",
+    "source": "\"Done\"",
+    "translation": "\"Hotovo\"",
+    "context": "pin_input_view , & app - > pincode_buffer ) ; desktop_view_pin_input_set_label_button ( app - > pin_input_view , <TEXT> ) ; desktop_view_pin_input_set_label_primary ( app - > pin_input_view",
+    "origin": "existing"
+  },
+  {
+    "id": "ac494ef89d534b6ad698e0c46941bc196fc4d788e8121efcf9ea64b5fe3b2244",
+    "path": "applications/settings/desktop_settings/scenes/desktop_settings_scene_pin_setup_done.c",
+    "source": "\"PIN Activated!\"",
+    "translation": "\"PIN aktivovan!\"",
+    "context": "pin_input_view , ) ; desktop_view_pin_input_set_label_primary ( app - > pin_input_view , 29 , 8 , <TEXT> ) ; desktop_view_pin_input_set_label_secondary ( app - > pin_input_view",
+    "origin": "existing"
+  },
+  {
+    "id": "a58fa50c683bc17c09c888ac50187acea34ecdeb3468a758ee5def10c73d4d05",
+    "path": "applications/settings/desktop_settings/scenes/desktop_settings_scene_pin_setup_done.c",
+    "source": "\"Remember or write it down\"",
+    "translation": "\"Zapamatuj si ho nebo si ho zapis\"",
+    "context": "8 , ) ; desktop_view_pin_input_set_label_secondary ( app - > pin_input_view , 7 , 45 , <TEXT> ) ; desktop_view_pin_input_lock_input ( app - > pin_input_view",
+    "origin": "existing"
+  },
+  {
+    "id": "7379976ec4a8d4ba6661a9c5579fb4d5e96b7f1418b64aeb967d342ca05ebec3",
+    "path": "applications/settings/desktop_settings/scenes/desktop_settings_scene_start.c",
+    "source": "\"OFF\"",
+    "translation": "\"Vypnuto\"",
+    "context": "DesktopSettingsEntry ; # define AUTO_LOCK_DELAY_COUNT 9 const char * const auto_lock_delay_text [ AUTO_LOCK_DELAY_COUNT ] = { <TEXT> , , , ,",
+    "origin": "existing"
+  },
+  {
+    "id": "f03d849a3ec5e12adabc7a7634c4703b8cf2c4e1677ff69903a425bb79cf9094",
+    "path": "applications/settings/desktop_settings/scenes/desktop_settings_scene_start.c",
+    "source": "\"OFF\"",
+    "translation": "\"Vypnuto\"",
+    "context": "} ; # define USB_INHIBIT_AUTO_LOCK_DELAY_COUNT 2 const char * const usb_inhibit_auto_lock_delay_text [ USB_INHIBIT_AUTO_LOCK_DELAY_COUNT ] = { <TEXT> , , } ; const uint32_t usb_inhibit_auto_lock_delay_value",
+    "origin": "existing"
+  },
+  {
+    "id": "c82cf6867f03a0e790d7c2055a4b13f35b001def0db2b633e8b2769255c99536",
+    "path": "applications/settings/desktop_settings/scenes/desktop_settings_scene_start.c",
+    "source": "\"ON\"",
+    "translation": "\"Zapnuto\"",
+    "context": "# define USB_INHIBIT_AUTO_LOCK_DELAY_COUNT 2 const char * const usb_inhibit_auto_lock_delay_text [ USB_INHIBIT_AUTO_LOCK_DELAY_COUNT ] = { , <TEXT> , } ; const uint32_t usb_inhibit_auto_lock_delay_value [ USB_INHIBIT_AUTO_LOCK_DELAY_COUNT",
+    "origin": "existing"
+  },
+  {
+    "id": "84801786aeb24d199e50484ff2246e7af48e5fa46d0c7fa17547f477191868f7",
+    "path": "applications/settings/desktop_settings/scenes/desktop_settings_scene_start.c",
+    "source": "\"OFF\"",
+    "translation": "\"Vypnuto\"",
+    "context": "} ; # define CLOCK_ENABLE_COUNT 2 const char * const clock_enable_text [ CLOCK_ENABLE_COUNT ] = { <TEXT> , , } ; const uint32_t clock_enable_value",
+    "origin": "existing"
+  },
+  {
+    "id": "929f4067735644526366cfa65fa53685302979422ddf3eb735ac8e5e4b7a7066",
+    "path": "applications/settings/desktop_settings/scenes/desktop_settings_scene_start.c",
+    "source": "\"ON\"",
+    "translation": "\"Zapnuto\"",
+    "context": "# define CLOCK_ENABLE_COUNT 2 const char * const clock_enable_text [ CLOCK_ENABLE_COUNT ] = { , <TEXT> , } ; const uint32_t clock_enable_value [ CLOCK_ENABLE_COUNT",
+    "origin": "existing"
+  },
+  {
+    "id": "4c675432c2536641d43b2a674c38f6a59ce079762d5375f4ae8814e750a1eae5",
+    "path": "applications/settings/desktop_settings/scenes/desktop_settings_scene_start.c",
+    "source": "\"Default\"",
+    "translation": "\"Vychozi\"",
+    "context": "( item ) ; if ( index = = 0 ) { variable_item_set_current_value_text ( item , <TEXT> ) ; app - > settings . menu_style",
+    "origin": "existing"
+  },
+  {
+    "id": "fdc222f76cf98f86257bf1f614cbd5f97c4d5a0972a4121dbe6a2ec4bde14f6d",
+    "path": "applications/settings/desktop_settings/scenes/desktop_settings_scene_start.c",
+    "source": "\"PIN Setup\"",
+    "translation": "\"Nastaveni PINu\"",
+    "context": "app - > view_dispatcher ) ; desktop_settings_menu_styles_load ( app ) ; } variable_item_list_add ( variable_item_list , <TEXT> , 1 , NULL , NULL ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "150989419f8467c043a6d225cdb92070c129988ae40ab229f2ae86fdf0d82b38",
+    "path": "applications/settings/desktop_settings/scenes/desktop_settings_scene_start.c",
+    "source": "\"Auto Lock Time\"",
+    "translation": "\"Doba automatickeho zamknuti\"",
+    "context": ", , 1 , NULL , NULL ) ; item = variable_item_list_add ( variable_item_list , <TEXT> , AUTO_LOCK_DELAY_COUNT , desktop_settings_scene_start_auto_lock_delay_changed , app ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "0c02ed6d85a26b57eaa424a03e2092dfb4d6985ac547b58de729dc07cf0626f9",
+    "path": "applications/settings/desktop_settings/scenes/desktop_settings_scene_start.c",
+    "source": "\"Auto Lock disarm by active USB session\"",
+    "translation": "\"Automaticke odemknuti pri aktivni relaci USB\"",
+    "context": "variable_item_set_current_value_text ( item , auto_lock_delay_text [ value_index ] ) ; item = variable_item_list_add ( variable_item_list , <TEXT> , USB_INHIBIT_AUTO_LOCK_DELAY_COUNT , desktop_settings_scene_start_usb_inhibit_auto_lock_delay_changed , app ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "ed90b4e4eac6598f9cdb6e9924c03f64a1d16a7cf247d84223b9a2032c9791b5",
+    "path": "applications/settings/desktop_settings/scenes/desktop_settings_scene_start.c",
+    "source": "\"Battery View\"",
+    "translation": "\"Zobrazeni baterie\"",
+    "context": "variable_item_set_current_value_text ( item , usb_inhibit_auto_lock_delay_text [ value_index ] ) ; item = variable_item_list_add ( variable_item_list , <TEXT> , BATTERY_VIEW_COUNT , desktop_settings_scene_start_battery_view_changed , app ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "26ea59110449d2eb153d968c79a13a560bcde71660af330387ce20882ae8b43f",
+    "path": "applications/settings/desktop_settings/scenes/desktop_settings_scene_start.c",
+    "source": "\"Show Clock\"",
+    "translation": "\"Zobrazit hodiny\"",
+    "context": "variable_item_set_current_value_text ( item , battery_view_count_text [ value_index ] ) ; item = variable_item_list_add ( variable_item_list , <TEXT> , CLOCK_ENABLE_COUNT , desktop_settings_scene_start_clock_enable_changed , app ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "acaa8674fbe7e0686e294b067f3f536f0fd8e41007e6330e39655df92d779c02",
+    "path": "applications/settings/desktop_settings/scenes/desktop_settings_scene_start.c",
+    "source": "\"Menu Style\"",
+    "translation": "\"Styl nabidky\"",
+    "context": "variable_item_set_current_value_text ( item , clock_enable_text [ value_index ] ) ; item = variable_item_list_add ( variable_item_list , <TEXT> , app - > menu_styles_count + 1 ,",
+    "origin": "existing"
+  },
+  {
+    "id": "34f1535cdbce5a5d76dfa39fb47f6d2bf5c9058c085eebbf684c14f0efdb9fdc",
+    "path": "applications/settings/desktop_settings/scenes/desktop_settings_scene_start.c",
+    "source": "\"Default\"",
+    "translation": "\"Vychozi\"",
+    "context": "break ; } } variable_item_set_current_value_index ( item , value_index ) ; const char * menu_style_text = <TEXT> ; if ( value_index ) { menu_style_text =",
+    "origin": "existing"
+  },
+  {
+    "id": "9e60b8822cadcb6262ddf63781f24426d7aea7806e16d8041696b651156920c8",
+    "path": "applications/settings/desktop_settings/scenes/desktop_settings_scene_start.c",
+    "source": "\"Missing\"",
+    "translation": "\"Chybi\"",
+    "context": "> settings . menu_style [ 0 ] ) { menu_style_text = app - > menu_styles_loaded ? <TEXT> : ; } variable_item_set_current_value_text ( item ,",
+    "origin": "existing"
+  },
+  {
+    "id": "1e018b798208a660018058bda004996e7c9056f4a04022a19bcefe9581c12e15",
+    "path": "applications/settings/desktop_settings/scenes/desktop_settings_scene_start.c",
+    "source": "\"Unknown\"",
+    "translation": "\"Neznamy\"",
+    "context": ". menu_style [ 0 ] ) { menu_style_text = app - > menu_styles_loaded ? : <TEXT> ; } variable_item_set_current_value_text ( item , menu_style_text )",
+    "origin": "existing"
+  },
+  {
+    "id": "f1db223b6102f726aa147a60303df7398f7a0c4877b276af07a86055daf75a07",
+    "path": "applications/settings/desktop_settings/scenes/desktop_settings_scene_start.c",
+    "source": "\"Change Flipper Name\"",
+    "translation": "\"Zmenit nazev Flipperu\"",
+    "context": ": ; } variable_item_set_current_value_text ( item , menu_style_text ) ; variable_item_list_add ( variable_item_list , <TEXT> , 0 , NULL , app ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "1344e942cbf7e3234d337a9ff389b75ff9880a26e9e690497fee9147edb049aa",
+    "path": "applications/settings/desktop_settings/scenes/desktop_settings_scene_start.c",
+    "source": "\"Happy Mode\"",
+    "translation": "\"Vesely rezim\"",
+    "context": "( variable_item_list , , 0 , NULL , app ) ; variable_item_list_add ( variable_item_list , <TEXT> , 1 , NULL , NULL ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "d68beff61a569eecd757a3957fd44d69ab92dd315744ee737b570ac73e800dff",
+    "path": "applications/settings/desktop_settings/scenes/desktop_settings_scene_start.c",
+    "source": "\"Favorite App - Left Short\"",
+    "translation": "\"Oblibena aplikace - kratky stisk vlevo\"",
+    "context": "( variable_item_list , , 1 , NULL , NULL ) ; variable_item_list_add ( variable_item_list , <TEXT> , 1 , NULL , NULL ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "44c1afd000f1a95e0c9e7b1111b0895d505fc0c93a122eec61d73b1b8c12568f",
+    "path": "applications/settings/desktop_settings/scenes/desktop_settings_scene_start.c",
+    "source": "\"Favorite App - Left Long\"",
+    "translation": "\"Oblibena aplikace - dlouhy stisk vlevo\"",
+    "context": "( variable_item_list , , 1 , NULL , NULL ) ; variable_item_list_add ( variable_item_list , <TEXT> , 1 , NULL , NULL ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "49a424c5a117c490186df698ed2e3a04e5e3ba4fe2b3de452dc95ce6ad1a3aca",
+    "path": "applications/settings/desktop_settings/scenes/desktop_settings_scene_start.c",
+    "source": "\"Favorite App - Right Short\"",
+    "translation": "\"Oblibena aplikace - kratky stisk vpravo\"",
+    "context": "( variable_item_list , , 1 , NULL , NULL ) ; variable_item_list_add ( variable_item_list , <TEXT> , 1 , NULL , NULL ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "90206ee69e7000e016fc90916074f3f4be8aabfbfcf92a53ce47463350b5fec3",
+    "path": "applications/settings/desktop_settings/scenes/desktop_settings_scene_start.c",
+    "source": "\"Favorite App - Right Long\"",
+    "translation": "\"Oblibena aplikace - dlouhy stisk vpravo\"",
+    "context": "( variable_item_list , , 1 , NULL , NULL ) ; variable_item_list_add ( variable_item_list , <TEXT> , 1 , NULL , NULL ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "a2c064749a5a73296a868542a2c6dff6d808e17d32195115c30a74dc42b10f74",
+    "path": "applications/settings/desktop_settings/scenes/desktop_settings_scene_start.c",
+    "source": "\"Favorite App - Ok Long\"",
+    "translation": "\"Oblibena aplikace - dlouhy stisk OK\"",
+    "context": "( variable_item_list , , 1 , NULL , NULL ) ; variable_item_list_add ( variable_item_list , <TEXT> , 1 , NULL , NULL ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "be250dab053a64f6b68cd8a2538198f419a0e737ed2b052b7d4dcffeacc13e85",
+    "path": "applications/settings/desktop_settings/scenes/desktop_settings_scene_start.c",
+    "source": "\"DummyMode - Left\"",
+    "translation": "\"Dummy rezim - vlevo\"",
+    "context": "( variable_item_list , , 1 , NULL , NULL ) ; variable_item_list_add ( variable_item_list , <TEXT> , 1 , NULL , NULL ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "91f08b0ac100d59482340885418a1c845d3b97440458b2eaa5d96613c37f6486",
+    "path": "applications/settings/desktop_settings/scenes/desktop_settings_scene_start.c",
+    "source": "\"DummyMode - Left Long\"",
+    "translation": "\"Dummy rezim - dlouhy stisk vlevo\"",
+    "context": "( variable_item_list , , 1 , NULL , NULL ) ; variable_item_list_add ( variable_item_list , <TEXT> , 1 , NULL , NULL ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "c7fb342fcb401f75bc44f8f9922cb1b751fc16e1d5fbb2bbb8815939c291104d",
+    "path": "applications/settings/desktop_settings/scenes/desktop_settings_scene_start.c",
+    "source": "\"DummyMode - Right\"",
+    "translation": "\"Dummy rezim - vpravo\"",
+    "context": "( variable_item_list , , 1 , NULL , NULL ) ; variable_item_list_add ( variable_item_list , <TEXT> , 1 , NULL , NULL ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "58ecf967b91da2c7b99819c1bbd5e838c92c60857eba9e6b23d600b058a7a7f5",
+    "path": "applications/settings/desktop_settings/scenes/desktop_settings_scene_start.c",
+    "source": "\"DummyMode - Right Long\"",
+    "translation": "\"Dummy rezim - dlouhy stisk vpravo\"",
+    "context": "( variable_item_list , , 1 , NULL , NULL ) ; variable_item_list_add ( variable_item_list , <TEXT> , 1 , NULL , NULL ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "8b840ab29987f6417203b15b28b29a59fe112292bc37ac79755d83f92b0af55e",
+    "path": "applications/settings/desktop_settings/scenes/desktop_settings_scene_start.c",
+    "source": "\"DummyMode - Up Long\"",
+    "translation": "\"Dummy rezim - dlouhy stisk nahoru\"",
+    "context": "( variable_item_list , , 1 , NULL , NULL ) ; variable_item_list_add ( variable_item_list , <TEXT> , 1 , NULL , NULL ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "f69c04c850a4d22f1cf45748a906c245f139f817353707d99a50be3daab1f04b",
+    "path": "applications/settings/desktop_settings/scenes/desktop_settings_scene_start.c",
+    "source": "\"DummyMode - Down\"",
+    "translation": "\"Dummy rezim - dolu\"",
+    "context": "( variable_item_list , , 1 , NULL , NULL ) ; variable_item_list_add ( variable_item_list , <TEXT> , 1 , NULL , NULL ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "3f228ddc31ffe3ef3c8c3c15063623b63ed7073be0dcb19b5dae8764ad7dad6e",
+    "path": "applications/settings/desktop_settings/scenes/desktop_settings_scene_start.c",
+    "source": "\"DummyMode - Down Long\"",
+    "translation": "\"Dummy rezim - dlouhy stisk dolu\"",
+    "context": "( variable_item_list , , 1 , NULL , NULL ) ; variable_item_list_add ( variable_item_list , <TEXT> , 1 , NULL , NULL ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "5042f93707b59346e02400f1295053dbac35cdbfc7e31c73bd3d6c67c2668e67",
+    "path": "applications/settings/desktop_settings/scenes/desktop_settings_scene_start.c",
+    "source": "\"DummyMode - Ok\"",
+    "translation": "\"Dummy rezim - OK\"",
+    "context": "( variable_item_list , , 1 , NULL , NULL ) ; variable_item_list_add ( variable_item_list , <TEXT> , 1 , NULL , NULL ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "16d37482cb3c359d07546a524b8562f1ff88c84f8a8cbc00e35c1bcd6715e643",
+    "path": "applications/settings/desktop_settings/scenes/desktop_settings_scene_start.c",
+    "source": "\"DummyMode - Ok Long\"",
+    "translation": "\"Dummy rezim - dlouhy stisk OK\"",
+    "context": "( variable_item_list , , 1 , NULL , NULL ) ; variable_item_list_add ( variable_item_list , <TEXT> , 1 , NULL , NULL ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "4b095ccb5b133a441c53e2efa09f5b51d35ed58ee9778c12c2adb3e3f9e8bf22",
+    "path": "applications/settings/desktop_settings/views/desktop_settings_view_pin_setup_howto.c",
+    "source": "\"Next\"",
+    "translation": "\"Dalsi\"",
+    "context": "canvas_draw_icon ( canvas , 16 , 18 , & I_Pin_attention_dpad_29x29 ) ; elements_button_right ( canvas , <TEXT> ) ; canvas_set_font ( canvas , FontPrimary )",
+    "origin": "existing"
+  },
+  {
+    "id": "965a89b53f0fd62b1b737539a5c8ba8bbca555068c8a23795b8078c8fd344e02",
+    "path": "applications/settings/desktop_settings/views/desktop_settings_view_pin_setup_howto.c",
+    "source": "\"Setting Up PIN\"",
+    "translation": "\"Nastaveni PINu\"",
+    "context": ", FontPrimary ) ; elements_multiline_text_aligned ( canvas , 64 , 0 , AlignCenter , AlignTop , <TEXT> ) ; canvas_set_font ( canvas , FontSecondary )",
+    "origin": "existing"
+  },
+  {
+    "id": "3681d66480c401df8fc5c40f98d85b54ddc45ac6f17aec903314a76c0fd37f9b",
+    "path": "applications/settings/desktop_settings/views/desktop_settings_view_pin_setup_howto.c",
+    "source": "\"Prepare to use\\narrows as\\nPIN symbols\"",
+    "translation": "\"Priprav se pouzivat\\nsipky jako symboly\\nPINu\"",
+    "context": "; canvas_set_font ( canvas , FontSecondary ) ; elements_multiline_text ( canvas , 58 , 24 , <TEXT> ) ; } static bool desktop_settings_view_pin_setup_howto_input ( InputEvent",
+    "origin": "existing"
+  },
+  {
+    "id": "16c5ff20e2a3743de919e102105a1a880b297b32dd8de47c5e8f7cf846afc446",
+    "path": "applications/settings/desktop_settings/views/desktop_settings_view_pin_setup_howto2.c",
+    "source": "\"Forgotten PIN can only be\\n\"",
+    "translation": "\"Zapomenuty PIN lze jen\\n\"",
+    "context": ", FontSecondary ) ; elements_multiline_text_aligned ( canvas , 64 , 0 , AlignCenter , AlignTop , <TEXT> ) ; elements_button_right ( canvas ,",
+    "origin": "existing"
+  },
+  {
+    "id": "38a6b5d0cb551ba6c8632fb327202cad779602c782d5637dabf4fb832d5f7653",
+    "path": "applications/settings/desktop_settings/views/desktop_settings_view_pin_setup_howto2.c",
+    "source": "\"reset with entire device.\\n\"",
+    "translation": "\"obnovit resetem zarizeni.\\n\"",
+    "context": "FontSecondary ) ; elements_multiline_text_aligned ( canvas , 64 , 0 , AlignCenter , AlignTop , <TEXT> ) ; elements_button_right ( canvas ,",
+    "origin": "existing"
+  },
+  {
+    "id": "c649348564c57538e81a5b6c5839129e72a248110a3aea1bf915934cf31a4788",
+    "path": "applications/settings/desktop_settings/views/desktop_settings_view_pin_setup_howto2.c",
+    "source": "\"Read docs How to reset PIN.\"",
+    "translation": "\"Precti si dokumentaci: Jak resetovat PIN.\"",
+    "context": ") ; elements_multiline_text_aligned ( canvas , 64 , 0 , AlignCenter , AlignTop , <TEXT> ) ; elements_button_right ( canvas , )",
+    "origin": "existing"
+  },
+  {
+    "id": "50cf303e788507b9732040a6e27da0a0358c4f4fd22a026312c0e8da240fc367",
+    "path": "applications/settings/desktop_settings/views/desktop_settings_view_pin_setup_howto2.c",
+    "source": "\"Cancel\"",
+    "translation": "\"Zrusit\"",
+    "context": ") ; elements_button_right ( canvas , ) ; elements_button_left ( canvas , <TEXT> ) ; } static bool desktop_settings_view_pin_setup_howto2_input ( InputEvent",
+    "origin": "existing"
+  },
+  {
+    "id": "d3e4dcb1ad6f0b22ca1a4f007b317e5b96df327c98c59016c8b50e1c984219ab",
+    "path": "applications/settings/dolphin_passport/passport.c",
+    "source": "\"Mood: Happy\"",
+    "translation": "\"Nalada: Stastny\"",
+    "context": "butthurt < = 4 ) { mood = 0 ; snprintf ( mood_str , 20 , <TEXT> ) ; } else if ( stats -",
+    "origin": "existing"
+  },
+  {
+    "id": "646f73b9e642d83edefda59962350fc643e8488e8e60151d7c179e90f195408d",
+    "path": "applications/settings/dolphin_passport/passport.c",
+    "source": "\"Mood: Ok\"",
+    "translation": "\"Nalada: V pohode\"",
+    "context": "butthurt < = 9 ) { mood = 1 ; snprintf ( mood_str , 20 , <TEXT> ) ; } else { mood = 2",
+    "origin": "existing"
+  },
+  {
+    "id": "702fb526e92213a08c431bfddd8d14e9c8326cdf6b25fa1ffc49fc0ed739e7e0",
+    "path": "applications/settings/dolphin_passport/passport.c",
+    "source": "\"Mood: Angry\"",
+    "translation": "\"Nalada: Nastvany\"",
+    "context": ") ; } else { mood = 2 ; snprintf ( mood_str , 20 , <TEXT> ) ; } uint32_t xp_progress = 0 ;",
+    "origin": "existing"
+  },
+  {
+    "id": "a6efb2473a4786293a12c33278ffe6e9321f8ab244f281a7d3ec381bbf574a3a",
+    "path": "applications/settings/dolphin_passport/passport.c",
+    "source": "\"Level: %hu\"",
+    "translation": "\"Uroven: %hu\"",
+    "context": "; const char * my_name = furi_hal_version_get_name_ptr ( ) ; snprintf ( level_str , 20 , <TEXT> , stats - > level ) ; canvas_draw_str",
+    "origin": "existing"
+  },
+  {
+    "id": "6263ef2bccc0118cef2a4c7ace446b09eb6e33bbe8dc56038a53d18c22a24fe3",
+    "path": "applications/settings/dolphin_passport/passport.c",
+    "source": "\"Unknown\"",
+    "translation": "\"Neznamy\"",
+    "context": "> level ) ; canvas_draw_str ( canvas , 58 , 12 , my_name ? my_name : <TEXT> ) ; canvas_draw_str ( canvas , 58 ,",
+    "origin": "existing"
+  },
+  {
+    "id": "1db8d825fc42026f6a179b1201e68815c829f55b41b833bd16991078b4019406",
+    "path": "applications/settings/expansion_settings_app/expansion_settings_app.c",
+    "source": "\"None\"",
+    "translation": "\"Zadny\"",
+    "context": "include static const char * const expansion_uart_text [ ] = { , , <TEXT> , } ; static void expansion_settings_app_uart_changed ( VariableItem",
+    "origin": "existing"
+  },
+  {
+    "id": "ab586036e3f23a35c65d405d4dd54664c99fe0373ebac6340a113383cc159787",
+    "path": "applications/settings/expansion_settings_app/expansion_settings_app.c",
+    "source": "\"Listen UART\"",
+    "translation": "\"Naslouchat UART\"",
+    "context": "VariableItem * item ; uint8_t value_index ; item = variable_item_list_add ( app - > var_item_list , <TEXT> , COUNT_OF ( expansion_uart_text ) , expansion_settings_app_uart_changed ,",
+    "origin": "existing"
+  },
+  {
+    "id": "67d2281647929f7b392ee02c7da9767e4654d34af0809663bc4d9be1e56d10e8",
+    "path": "applications/settings/input_settings_app/input_settings_app.c",
+    "source": "\"OFF\"",
+    "translation": "\"Vypnuto\"",
+    "context": "VIBRO_TOUCH_LEVEL_COUNT 10 # define VIBRO_TOUCH_TRIGGER_MASK_COUNT 3 const char * const vibro_touch_level_text [ VIBRO_TOUCH_LEVEL_COUNT ] = { <TEXT> , , , ,",
+    "origin": "existing"
+  },
+  {
+    "id": "d6117f4f31acd023b4d43fff764d291bfe3a448bd458456e55cd63d6c64d7d8a",
+    "path": "applications/settings/input_settings_app/input_settings_app.c",
+    "source": "\"Press\"",
+    "translation": "\"Stiskni\"",
+    "context": ", 33 , 36 } ; const char * const vibro_touch_trigger_mask_text [ VIBRO_TOUCH_TRIGGER_MASK_COUNT ] = { <TEXT> , , , } ; const",
+    "origin": "existing"
+  },
+  {
+    "id": "8aa8a697f12c4df0d98dc97fe03e5c26b025dc003ae4fed9d1556bc767afc0db",
+    "path": "applications/settings/input_settings_app/input_settings_app.c",
+    "source": "\"Release\"",
+    "translation": "\"Uvolnit\"",
+    "context": ", 36 } ; const char * const vibro_touch_trigger_mask_text [ VIBRO_TOUCH_TRIGGER_MASK_COUNT ] = { , <TEXT> , , } ; const uint32_t vibro_touch_trigger_mask_value",
+    "origin": "existing"
+  },
+  {
+    "id": "1b58ab2a95e190c1d9d8d590ee63f1e16c3748781875f396836fc21d19fda0c7",
+    "path": "applications/settings/input_settings_app/input_settings_app.c",
+    "source": "\"Both\"",
+    "translation": "\"Oboji\"",
+    "context": "} ; const char * const vibro_touch_trigger_mask_text [ VIBRO_TOUCH_TRIGGER_MASK_COUNT ] = { , , <TEXT> , } ; const uint32_t vibro_touch_trigger_mask_value [ VIBRO_TOUCH_TRIGGER_MASK_COUNT",
+    "origin": "existing"
+  },
+  {
+    "id": "8fb2537e173986c5b3f6390aca0d932ebff2f5138c2ffd2ea77a56ce2c69a71b",
+    "path": "applications/settings/input_settings_app/input_settings_app.c",
+    "source": "\"Buttons Vibro\"",
+    "translation": "\"Vibrace tlacitek\"",
+    "context": "VariableItem * item ; uint8_t value_index ; item = variable_item_list_add ( app - > variable_item_list , <TEXT> , VIBRO_TOUCH_LEVEL_COUNT , input_settings_vibro_touch_level_changed , app ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "73511d528e6a5367b67ac77ae46656dfcb5159120aac819314c3a95c1441cc63",
+    "path": "applications/settings/input_settings_app/input_settings_app.c",
+    "source": "\"Vibro Trigger\"",
+    "translation": "\"Spoustec vibraci\"",
+    "context": ", vibro_touch_level_text [ value_index ] ) ; item = variable_item_list_add ( app - > variable_item_list , <TEXT> , VIBRO_TOUCH_TRIGGER_MASK_COUNT , input_settings_vibro_touch_trigger_mask_changed , app ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "ced5788721d47d967a3a76c05a42c6a5da953688c067bc058bf0b8254ccef430",
+    "path": "applications/settings/notification_settings/notification_settings_app.c",
+    "source": "\"Always ON\"",
+    "translation": "\"Vzdy zapnuto\"",
+    "context": "} ; # define DELAY_COUNT 12 const char * const delay_text [ DELAY_COUNT ] = { <TEXT> , , , ,",
+    "origin": "existing"
+  },
+  {
+    "id": "992fd2e193eecb45c7545be534218927d5d67dc713bc7f805388e35239ae9f1f",
+    "path": "applications/settings/notification_settings/notification_settings_app.c",
+    "source": "\"OFF\"",
+    "translation": "\"Vypnuto\"",
+    "context": "} ; # define VIBRO_COUNT 2 const char * const vibro_text [ VIBRO_COUNT ] = { <TEXT> , , } ; const bool vibro_value",
+    "origin": "existing"
+  },
+  {
+    "id": "7af0c6c5a34b8493b3e121c0342616135abfc105860a0bdfc00f20fe4468e79a",
+    "path": "applications/settings/notification_settings/notification_settings_app.c",
+    "source": "\"ON\"",
+    "translation": "\"Zapnuto\"",
+    "context": "# define VIBRO_COUNT 2 const char * const vibro_text [ VIBRO_COUNT ] = { , <TEXT> , } ; const bool vibro_value [ VIBRO_COUNT",
+    "origin": "existing"
+  },
+  {
+    "id": "f9a78e4886bbac9548d825c5bd3cb1a4c21544fea374a3435b341cc1cf1b53c1",
+    "path": "applications/settings/notification_settings/notification_settings_app.c",
+    "source": "\"OFF\"",
+    "translation": "\"Vypnuto\"",
+    "context": "} ; # define RGB_BACKLIGHT_INSTALLED_COUNT 2 const char * const rgb_backlight_installed_text [ RGB_BACKLIGHT_INSTALLED_COUNT ] = { <TEXT> , , } ; const bool rgb_backlight_installed_value",
+    "origin": "existing"
+  },
+  {
+    "id": "4cfeab96b0e3e8de36bc958bf14d967214d1ca64aced2a7bc9634cc9b96f2e46",
+    "path": "applications/settings/notification_settings/notification_settings_app.c",
+    "source": "\"ON\"",
+    "translation": "\"Zapnuto\"",
+    "context": "# define RGB_BACKLIGHT_INSTALLED_COUNT 2 const char * const rgb_backlight_installed_text [ RGB_BACKLIGHT_INSTALLED_COUNT ] = { , <TEXT> , } ; const bool rgb_backlight_installed_value [ RGB_BACKLIGHT_INSTALLED_COUNT",
+    "origin": "existing"
+  },
+  {
+    "id": "bdbf9a3791eb9fac456c5b68abb718e2456717345ba1752152b1238eb04c6cc6",
+    "path": "applications/settings/notification_settings/notification_settings_app.c",
+    "source": "\"OFF\"",
+    "translation": "\"Vypnuto\"",
+    "context": "} ; # define RGB_BACKLIGHT_RAINBOW_MODE_COUNT 3 const char * const rgb_backlight_rainbow_mode_text [ RGB_BACKLIGHT_RAINBOW_MODE_COUNT ] = { <TEXT> , , , } ; const",
+    "origin": "existing"
+  },
+  {
+    "id": "d5677f274a5074a73f016686bb7a5a83b9269c14fd3494cce7043de67a62db97",
+    "path": "applications/settings/notification_settings/notification_settings_app.c",
+    "source": "\"Rainbow\"",
+    "translation": "\"Duhovy\"",
+    "context": "# define RGB_BACKLIGHT_RAINBOW_MODE_COUNT 3 const char * const rgb_backlight_rainbow_mode_text [ RGB_BACKLIGHT_RAINBOW_MODE_COUNT ] = { , <TEXT> , , } ; const uint32_t rgb_backlight_rainbow_mode_value",
+    "origin": "existing"
+  },
+  {
+    "id": "10512513bde8b9873b42ae501071a792892672f82efa4529e016c660d5067408",
+    "path": "applications/settings/notification_settings/notification_settings_app.c",
+    "source": "\"Wave\"",
+    "translation": "\"Vlna\"",
+    "context": "RGB_BACKLIGHT_RAINBOW_MODE_COUNT 3 const char * const rgb_backlight_rainbow_mode_text [ RGB_BACKLIGHT_RAINBOW_MODE_COUNT ] = { , , <TEXT> , } ; const uint32_t rgb_backlight_rainbow_mode_value [ RGB_BACKLIGHT_RAINBOW_MODE_COUNT",
+    "origin": "existing"
+  },
+  {
+    "id": "356d75f184dd5f18f1ffd83cc7e9d4c5586f1fb8d9c61e33b8480fc83aa2a026",
+    "path": "applications/settings/notification_settings/notification_settings_app.c",
+    "source": "\"OFF\"",
+    "translation": "\"Vypnuto\"",
+    "context": "ViewId ; # define NIGHT_SHIFT_COUNT 7 const char * const night_shift_text [ NIGHT_SHIFT_COUNT ] = { <TEXT> , , , ,",
+    "origin": "existing"
+  },
+  {
+    "id": "12b8a98aa01cea2f4391d8408f35703c9ba52b1048623a1e47f9b38a64ed76e7",
+    "path": "applications/settings/notification_settings/notification_settings_app.c",
+    "source": "\"OFF\"",
+    "translation": "\"Vypnuto\"",
+    "context": "} ; # define LCD_INVERSION_COUNT 2 const char * const lcd_inversion_text [ LCD_INVERSION_COUNT ] = { <TEXT> , , } ; const bool lcd_inversion_value",
+    "origin": "existing"
+  },
+  {
+    "id": "5fc58e1c5cdfd5b4ea6cd4e89830aa116c6ec5c87b2590991731963b77b79670",
+    "path": "applications/settings/notification_settings/notification_settings_app.c",
+    "source": "\"ON\"",
+    "translation": "\"Zapnuto\"",
+    "context": "# define LCD_INVERSION_COUNT 2 const char * const lcd_inversion_text [ LCD_INVERSION_COUNT ] = { , <TEXT> , } ; const bool lcd_inversion_value [ LCD_INVERSION_COUNT",
+    "origin": "existing"
+  },
+  {
+    "id": "f21b0f23983ed7a52256275450c03318b02cf473f8d54029f01b39da36bc5dee",
+    "path": "applications/settings/notification_settings/notification_settings_app.c",
+    "source": "\"RGB\\nOFF!\"",
+    "translation": "\"RGB\\nVYP!\"",
+    "context": ") ; if ( index = = 0 ) { variable_item_set_locked ( t_item , true , <TEXT> ) ; } else { variable_item_set_locked ( t_item",
+    "origin": "existing"
+  }
+]
