@@ -17,6 +17,7 @@ jobs:
       - run: python3 scripts/fetch_sdk.py work/sdk
       - run: python3 scripts/publish.py work/output
       - uses: actions/upload-artifact@v6
+        if: always()
         with:
-          name: publication-candidate
+          name: publication-diagnostics
           path: work/output/

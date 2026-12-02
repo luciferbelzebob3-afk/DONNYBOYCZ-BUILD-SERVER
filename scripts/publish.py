@@ -25,6 +25,11 @@ if len(csvs)!=1:
 version,exports=load(csvs[0])
 report=check(fap.read_bytes(),exports,version)
 (root/"fap-validation.json").write_text(json.dumps(report,indent=2))
+from publication_gate import review
+registry=json.loads(Path("config/publication-approvals.json").read_text())
+gate=review(meta,report,registry)
+(root/"publication-gate.json").write_text(json.dumps(gate,indent=2))
+print(json.dumps(gate))
 # The current build artifact cannot establish trusted provenance, ABI,
 # translation coverage or license compliance. Never grant write access here.
 raise SystemExit("Publication blocked: trusted validation and license bundle required")
