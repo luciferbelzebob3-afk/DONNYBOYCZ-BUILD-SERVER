@@ -1,0 +1,15 @@
+name: DONNY BOY CZ - distribution check
+on:
+  workflow_dispatch:
+  workflow_call:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - run: python3 scripts/distribution_catalog.py --check
+      - run: python3 -m unittest discover -s tests -p test_distribution_catalog.py

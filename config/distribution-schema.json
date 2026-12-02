@@ -21,7 +21,10 @@
           "sha256",
           "download_url",
           "license",
-          "source_url"
+          "source_url",
+          "firmware",
+          "target",
+          "license_url"
         ],
         "properties": {
           "id": {
@@ -50,6 +53,16 @@
             "type": "string"
           },
           "source_url": {
+            "type": "string",
+            "pattern": "^https://"
+          },
+          "firmware": {
+            "type": "string"
+          },
+          "target": {
+            "const": "f7"
+          },
+          "license_url": {
             "type": "string",
             "pattern": "^https://"
           }
