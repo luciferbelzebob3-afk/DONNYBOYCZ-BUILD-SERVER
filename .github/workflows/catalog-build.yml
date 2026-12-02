@@ -106,6 +106,8 @@ jobs:
         env:
           DONNY_LAZY_QWEN: '1'
         run: python3 translator/automatic.py work/app work/translation-report.json --trial
+      - name: Analyze translated app dependencies
+        run: python3 scripts/dependency_resolver.py work/app work/sdk/headers work/dependencies.json
       - name: Compute exact binary cache identity
         id: identity
         env:
@@ -144,6 +146,7 @@ jobs:
             work/translation-report-coverage.json
             work/translation-memory.json
             work/translation-report-syntax.json
+            work/dependencies.json
             work/porting-report.json
             work/sdk-normalization.json
             work/ufbt-init.log
