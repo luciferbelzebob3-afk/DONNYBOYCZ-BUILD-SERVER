@@ -1,9 +1,13 @@
 name: DONNY BOY CZ - catalog build
+run-name: catalog ${{ inputs.request_id || 'scheduled' }}
 on:
   schedule:
     - cron: '17 */6 * * *'
   workflow_dispatch:
     inputs:
+      request_id:
+        type: string
+        default: ''
       batch_size:
         description: Applications per run (1-256)
         type: number
@@ -56,6 +60,7 @@ jobs:
           include-hidden-files: true
       - id: select
         env:
+          REQUEST_ID: ${{ inputs.request_id }}
           BATCH: ${{ inputs.batch_size || 12 }}
         run: |
           python3 scripts/queue_workflow.py select catalog-agent-report.json work/sdk/verified.json "$BATCH"

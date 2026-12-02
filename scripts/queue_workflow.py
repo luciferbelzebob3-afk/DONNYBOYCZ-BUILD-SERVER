@@ -20,7 +20,15 @@ def main():
         catalog,receipt,limit=args
         key=policy(receipt)
         state=reconcile(json.loads(Path(catalog).read_text()),json.loads(STATE.read_text()),key)
-        rows=batch(state,int(limit))
+        request=os.environ.get("REQUEST_ID","")
+        if request:
+            from request_identity import identity as request_identity
+            matches=[k for k in state["active"] if request_identity(state["entries"][k]["app"],json.loads(Path(receipt).read_text())["sdk_sha256"])==request]
+            if len(matches)!=1:raise ValueError("Request not uniquely present in eligible catalog")
+            k=matches[0]
+            rows=[dict(state["entries"][k]["app"],queue_id=k)]
+        else:
+            rows=batch(state,int(limit))
         save(STATE,state);save(Path("selected.json"),rows)
         with open(os.environ["GITHUB_OUTPUT"],"a") as out:
             print("policy="+key,file=out)
