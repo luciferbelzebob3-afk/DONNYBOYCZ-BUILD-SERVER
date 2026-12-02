@@ -29,6 +29,10 @@ def main(argv=None):
     if bool(a.font_metrics)!=bool(a.layout_budgets):p.error('Both pixel inputs are required')
     rows = extract(a.source)
     classify(a.source, rows)
+    # Exact reviewed format strings only; preserve all conversion tokens.
+    for row in rows:
+        if row["reason"]=="formatted_text_needs_dataflow" and row["source"] in {"%u m (new best)","Best: %u m, Tot: $%u"} and row["path"]=="jetpack.c":
+            row.update(decision="ui",reason="reviewed_jetpack_format")
     from syntax_analysis import analyze
     syntax = analyze(a.source, rows)
     a.report.with_name(a.report.stem + '-syntax.json').write_text(json.dumps(syntax,indent=2))

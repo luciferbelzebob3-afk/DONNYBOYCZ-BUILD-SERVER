@@ -192,5 +192,14 @@
   "Progress: %d%%": "Prubeh: %d%%",
   "Open\\nSettings": "Otevrit\\nNastaveni",
   "Hello {name}": "Ahoj {name}",
-  "File %s: %u bytes": "Soubor %s: %u bajtu"
+  "File %s: %u bytes": "Soubor %s: %u bajtu",
+  "Solitaire": "Soliter",
+  "Congratulations!": "Gratulujeme!",
+  "Solve time:": "Cas reseni:",
+  "Jetpack Game": "Jetpack",
+  "You flew": "Uletel jsi",
+  "and collected": "a sebral jsi",
+  "%u m (new best)": "%u m (rekord)",
+  "Best: %u m, Tot: $%u": "Rek: %u m, Cel: $%u",
+  "Klondike Solitaire card game": "Karetni hra Klondike"
 }

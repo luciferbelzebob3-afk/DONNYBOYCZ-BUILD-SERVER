@@ -52,6 +52,10 @@ def classify(root,rows):
                 row.update(decision="ui",reason="direct_ui_argument")
             elif Path(name).suffix==".fam" and fn=="App" and re.search(r"\bname\s*=\s*$",prefix):
                 row.update(decision="ui",reason="manifest_display_name",max_chars=31)
+            elif Path(name).suffix==".fam" and fn=="App" and re.search(r"\b(?:appid|entry_point|fap_icon|fap_icon_assets|fap_category|fap_author|fap_weburl|fap_version|requires|provides|cdefines)\s*=\s*$",prefix):
+                row.update(decision="non_ui",reason="manifest_metadata")
+            elif Path(name).suffix==".fam" and fn=="App" and re.search(r"\bfap_description\s*=\s*$",prefix):
+                row.update(decision="ui",reason="manifest_description",max_chars=128)
             elif re.fullmatch(r"\s*#\s*(?:error|warning)\s*",line):
                 row.update(decision="non_ui",reason="compiler_diagnostic")
             elif re.search(r"\b(?:FURI_LOG_[A-Z]|furi_log_print_format)\s*\(",prefix) and fn.startswith("FURI_LOG_"):

@@ -164,6 +164,10 @@ jobs:
         with:
           path: work/output
           key: ${{ steps.identity.outputs.key }}
+      - name: Package source and license evidence
+        env:
+          SUBDIR: ${{ matrix.subdir }}
+        run: python3 scripts/license_bundle.py upstream-source work/app "$SUBDIR" work
       - uses: actions/upload-artifact@v6
         if: always()
         with:
@@ -171,6 +175,7 @@ jobs:
           path: |
             work/output/
             work/license-evidence.json
+            work/license-bundle-report.json
             work/translation-report.json
             work/translation-report-coverage.json
             work/translation-memory.json
