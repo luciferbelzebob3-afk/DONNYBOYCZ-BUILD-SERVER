@@ -1,0 +1,30 @@
+name: Refresh source catalog only
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '5 */6 * * *'
+permissions:
+  contents: read
+jobs:
+  scan:
+    uses: ./.github/workflows/catalog-sync.yml
+  publish:
+    needs: scan
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - uses: actions/download-artifact@v7
+        with:
+          name: catalog-pending
+      - run: |
+          python3 scripts/source_catalog.py catalog-agent-report.json
+          git add distribution/source-catalog.json distribution/install-catalog.json
+          if ! git diff --cached --quiet; then
+            git -c user.name=donny-build -c user.email=donny-build@users.noreply.github.com commit -m "Refresh source catalog and categories"
+            git push origin HEAD:main
+          fi
