@@ -1,0 +1,2 @@
+Android client endpoint: https://raw.githubusercontent.com/luciferbelzebob3-afk/DONNYBOYCZ-BUILD-SERVER/main/distribution/install-catalog.json
+Use install_mode, install_url, warning and direct_install. open_upstream opens the original repository in browser; it is not a direct FAP installer. download_fap is reserved for approved DONNY BOY releases. Never proxy or translate unlicensed source for distribution. Client integration and upstream compatible asset discovery remain separate work.
