@@ -1,6 +1,9 @@
 name: Refresh source catalog only
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/source-index.yml', 'scripts/source_catalog.py']
   schedule:
     - cron: '5 */6 * * *'
 permissions:
