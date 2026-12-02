@@ -7,3 +7,9 @@ class_name = "Queue"
 [[migrations]]
 tag = "v1"
 new_sqlite_classes = ["Queue"]
+
+[observability.logs]
+enabled = true
+invocation_logs = true
+head_sampling_rate = 1
+persist = true

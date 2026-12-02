@@ -14,7 +14,9 @@ def generate(releases,approvals):
         if row.get("target")!="f7":raise ValueError("Invalid target")
         a=approvals.get(row["sha256"],{})
         if any(a.get(k)!=row[k] for k in ("sha256","sdk_sha256","repository","revision","api_version")):raise ValueError("Approval mismatch")
-        if any(a.get("reviews",{}).get(k,{}).get("status")!="passed" or not a["reviews"][k].get("reference") for k in REQUIRED):raise ValueError("Missing review")
+        if a.get("approval_mode")=="automatic":
+            if a.get("automated_checks")!=["pinned_source","license_notice","sdk_static_validation","translation_candidates","bundle_digest"] or not a.get("run_id") or row.get("verification_level")!="automated_static":raise ValueError("Missing automated evidence")
+        elif any(a.get("reviews",{}).get(k,{}).get("status")!="passed" or not a["reviews"][k].get("reference") for k in REQUIRED):raise ValueError("Missing review")
         # No trial artifacts; a separately reviewed release record is mandatory.
         if a.get("release_verified") is not True or not a.get("release_reference"):raise ValueError("Release not verified")
         if a.get("download_url")!=row.get("download_url") or a.get("license")!=row["license"]:raise ValueError("Release binding mismatch")

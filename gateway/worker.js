@@ -48,19 +48,22 @@ export class Queue {
  const job=await this.ctx.storage.get("job:"+id);if(!job)return json({error:"not_found"},404);
  try{
  const releases=await (await fetch(raw+"distribution/catalog.json")).json();
- const ready=releases.applications.find(a=>a.id===job.app.id&&a.repository===job.app.repository&&a.revision===job.app.revision&&a.sdk_sha256===this.env.SDK_SHA256);
+ const ready=releases.applications.find(a=>a.id===job.app.id&&a.repository===job.app.repository&&a.revision===job.app.revision&&(a.subdir||".")===job.app.subdir&&a.sdk_sha256===this.env.SDK_SHA256);
  if(ready)return json({...job,state:"ready",download_url:ready.download_url,sha256:ready.sha256});
  const runs=await gh(this.env,"actions/workflows/catalog-build.yml/runs?event=workflow_dispatch&per_page=100");
  const run=runs.workflow_runs.find(r=>r.display_title==="catalog "+id&&Date.parse(r.created_at)>=job.created-60000);
  if(!run)return json(job);
  const jobs=await gh(this.env,"actions/runs/"+run.id+"/jobs?per_page=100");
+ const publication=jobs.jobs.find(j=>j.name==="publish");
  const build=jobs.jobs.find(j=>j.name.startsWith("trial-"));
  let state=run.status==="completed"?(run.conclusion==="success"?"awaiting_publication":"failed"):"preparing";
  let step=null;
- if(build&&run.status!=="completed"){
+ if(publication?.status==="in_progress"){state="awaiting_publication";step="Publish eligible translated FAPs";}
+ else if(build&&run.status!=="completed"){
  step=build.steps.find(s=>s.status==="in_progress")?.name||null;
  state=step==="Translate"?"translating":step==="Build translated FAP"?"compiling":step==="Validate FAP including cache hits"?"validating":"preparing";
  }
+ if(run.status==="completed"&&run.conclusion==="success"&&publication?.conclusion==="success"){state="publication_blocked";}
  return json({...job,state,step,run_id:run.id});
  }catch{return json({...job,status_unavailable:true});}
  }
