@@ -18,14 +18,14 @@ ROOT = Path(__file__).resolve().parents[1]
 UI = re.compile(r'\b(?:dialog_message_set_text|dialog_message_set_header|widget_add_string_element|widget_add_string_multiline_element|canvas_draw_str|canvas_draw_str_aligned|submenu_add_item|variable_item_list_add|text_input_set_header_text|popup_set_header|popup_set_text)\s*\([^;{}"]*$', re.S)
 NON_UI = re.compile(r'^\s*#\s*include\s*$', re.M)
 
-def main():
+def main(argv=None):
     p = argparse.ArgumentParser()
     p.add_argument("source", type=Path)
     p.add_argument("report", type=Path)
     p.add_argument("--trial", action="store_true", help="Compile partial translations for diagnostics only")
     p.add_argument('--font-metrics',type=Path)
     p.add_argument('--layout-budgets',type=Path)
-    a = p.parse_args()
+    a = p.parse_args(argv)
     if bool(a.font_metrics)!=bool(a.layout_budgets):p.error('Both pixel inputs are required')
     rows = extract(a.source)
     classify(a.source, rows)
@@ -56,7 +56,8 @@ def main():
         if row["decision"] == "ui":
             candidate = row.get("candidate","")
             row["approved"] = bool(row.get("review") in {"agreement","validated"} and
-                                   candidate and candidate.isascii() and
+                                   candidate and candidate.isascii() and all(32<=ord(c)<127 for c in candidate) and
+                                   row.get("pixel_validation",{}).get("status")!="overflow" and
                                    (candidate.strip().casefold() != row["source"].strip().casefold() or row.get("origin") == "glossary") and
                                    TOKEN.findall(candidate) == TOKEN.findall(row["source"]) and
                                    len(candidate) <= row.get("max_chars", max(len(row["source"]), 16)))

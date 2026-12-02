@@ -12,25 +12,25 @@ def attach(rows,metrics_path,layout_path):
         raise ValueError("Layout metrics hash mismatch")
     index={}
     for item in layout["entries"]:
-        key=(item["path"],item["start"],item["source"])
+        key=(item["path"],item["start"],item["source"],item["source_sha256"])
         if key in index:raise ValueError("Duplicate layout entry")
         if not item.get("review_reference") or type(item["max_pixels"]) is not int or not 1<=item["max_pixels"]<=128:
             raise ValueError("Invalid reviewed layout budget")
         index[key]=item
     for row in rows:
-        item=index.get((row["path"],row["start"],row["source"]))
+        item=index.get((row["path"],row["start"],row["source"],row["hash"]))
         if row["decision"]=="ui" and item:
             row["pixel_budget"]={"font":item["font"],"max_pixels":item["max_pixels"],"glyphs":metrics["fonts"][item["font"]]}
 def measure(row,value):
     budget=row.get("pixel_budget")
     if not budget:return {"status":"unknown_layout"}
     # Dynamic substitutions have unknown runtime widths. Only literal percent and newline are supported.
-    if any(t not in ("%%",r"\n") for t in TOKEN.findall(value)):
+    if any(t not in (r"\n",) for t in TOKEN.findall(value)):
         return {"status":"unknown_dynamic_width"}
     if "\\" in value.replace(r"\n",""):
         return {"status":"unknown_escape"}
     try:
-        pixels=max(width(line,budget["glyphs"]) for line in value.replace("%%","%").split(r"\n"))
+        pixels=max(width(line,budget["glyphs"]) for line in value.split(r"\n"))
     except KeyError as exc:
         raise ValueError("Missing font glyph: "+str(exc)) from exc
     return {"status":"fits" if pixels<=budget["max_pixels"] else "overflow","pixels":pixels,"limit":budget["max_pixels"]}

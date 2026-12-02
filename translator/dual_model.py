@@ -20,7 +20,11 @@ def propose(rows,primary=marian,repair=qwen,prepare_repair=None):
         if row["decision"]!="ui":continue
         if "candidate" in row:
             try:
-                check_pixels(row,row["candidate"])
+                value=row["candidate"]
+                if row.get("origin")=="glossary" and value==row["source"]:
+                    check_pixels(row,value)
+                else:
+                    check(row,value)
             except ValueError as exc:
                 row["marian_error"]=str(exc)
                 row["rejected_cached_candidate"]=row.pop("candidate")
@@ -36,7 +40,11 @@ def propose(rows,primary=marian,repair=qwen,prepare_repair=None):
         except Exception as exc:
             row["marian_error"]=str(exc)
             queue.append(row)
-    if queue and prepare_repair:prepare_repair()
+    if queue and prepare_repair:
+        try:prepare_repair()
+        except Exception as exc:
+            for row in queue:row.update(review="error",error="Repair initialization failed: "+str(exc))
+            return rows
     for row in queue:
         try:
             context=row["context"]+"\nRejected Marian candidate: "+str(row.get("marian_candidate",row.get("rejected_cached_candidate","")))+"\nValidation error: "+row["marian_error"]+repair_hint(row)
