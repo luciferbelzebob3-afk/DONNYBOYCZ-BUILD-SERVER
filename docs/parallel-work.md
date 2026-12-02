@@ -1,0 +1,5 @@
+# Parallel sessions
+Base: 4cf9f59bf33c1b9f0bee31cf3be88dd3deaafd9b
+A: work/translation-quality. Own translator/, dictionary/, memory/, models/, translation-specific tests and workflows. First fix firmware memory context matching, then test dual-model routing, measure font widths from actual firmware font assets, and improve coverage. Do not edit catalog-build.yml or translate.yml without coordination.
+B: work/fap-distribution. Own scripts/catalog*, scripts/build_fap.py, SDK/ABI/porting/license/distribution scripts and catalog/build/publish workflows. First inspect actual catalog artifacts and compatibility evidence; implement dependency resolution and persistent queue. Do not edit translator/ or translation workflows. Preserve publication gates.
+Both: fetch current branch before each commit; use expected SHA; no force pushes, no builds or workflow dispatch without explicit permission. Shared workflow changes require coordination. No merge to main until review. Chat branches do not themselves run background agents. In a newly branched chat, user OK means start B only; in original chat continue A explicitly. Report commit IDs and blockers.
