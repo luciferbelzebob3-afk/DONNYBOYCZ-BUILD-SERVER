@@ -1,5 +1,6 @@
 """Two passes: Marian first, Qwen only for rejected candidates."""
 import re
+from pixel_validation import check_pixels,repair_hint
 from model import translate as qwen,validate
 from marian import translate as marian
 # Context-specific known bad outputs observed in benchmark; not a general semantic detector.
@@ -12,11 +13,21 @@ def check(row,value):
         raise ValueError("Known misleading UI translation")
     if not re.fullmatch(r'(?:\\.|[^"\\\n])*',value) or re.search(r'\\(?![nrt\\"0-7x])',value):
         raise ValueError("Unsafe C literal")
-    return value
+    return check_pixels(row,value)
 def propose(rows,primary=marian,repair=qwen,prepare_repair=None):
     queue=[]
     for row in rows:
-        if row["decision"]!="ui" or "candidate" in row:continue
+        if row["decision"]!="ui":continue
+        if "candidate" in row:
+            try:
+                check_pixels(row,row["candidate"])
+            except ValueError as exc:
+                row["marian_error"]=str(exc)
+                row["rejected_cached_candidate"]=row.pop("candidate")
+                row["rejected_origin"]=row.pop("origin",None)
+                row.pop("second_candidate",None)
+                queue.append(row)
+            continue
         try:
             value=primary(row["source"],row["context"],row.get("max_chars",max(len(row["source"]),16)))
             row["marian_candidate"]=value
@@ -28,8 +39,15 @@ def propose(rows,primary=marian,repair=qwen,prepare_repair=None):
     if queue and prepare_repair:prepare_repair()
     for row in queue:
         try:
-            context=row["context"]+"\nRejected Marian candidate: "+str(row.get("marian_candidate",""))+"\nValidation error: "+row["marian_error"]
-            value=check(row,repair(row["source"],context,row.get("max_chars",max(len(row["source"]),16))))
+            context=row["context"]+"\nRejected Marian candidate: "+str(row.get("marian_candidate",row.get("rejected_cached_candidate","")))+"\nValidation error: "+row["marian_error"]+repair_hint(row)
+            limit=row.get("max_chars",max(len(row["source"]),16))
+            for attempt in range(3):
+                try:
+                    value=check(row,repair(row["source"],context,limit))
+                    break
+                except ValueError as exc:
+                    if row.get("pixel_validation",{}).get("status")!="overflow" or attempt==2:raise
+                    context+="\nPrevious repair rejected: "+str(exc)+". Choose a shorter equivalent."
             row.update(candidate=value,review="validated",origin="qwen_repair")
         except Exception as exc:
             row.update(review="error",error=str(exc))
