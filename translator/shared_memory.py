@@ -1,13 +1,19 @@
-"""Persistent firmware evidence and explicitly promoted app proposals."""
+"""Reuse firmware translations only for matching UI function and argument."""
 import json,re
 from pathlib import Path
-from model import validate,TOKEN
+from model import validate
+from coverage import UI_ARGS
 ROOT=Path(__file__).resolve().parents[1]
-# Restrict cross-app reuse to simple, recognizable display calls.
-SINK=re.compile(r'\b(?:popup_set_header|popup_set_text|dialog_message_set_header|dialog_message_set_text|canvas_draw_str|canvas_draw_str_aligned|text_input_set_header_text|submenu_add_item|widget_add_string_element|widget_add_string_multiline_element)\s*\([^();{}]*$')
-def sink(context):
-    m=SINK.search(context)
-    return m.group().split("(")[0].strip() if m else None
+LITERAL=re.compile(r'"(?:\\.|[^"\\\n])*"')
+def slot(context):
+    if context.count("<TEXT>")!=1:return None
+    prefix=context.split("<TEXT>",1)[0]
+    m=re.search(r'\b([A-Za-z_]\w*)\s*\(([^();{}]*)$',prefix)
+    if not m:return None
+    fn,arg=m.group(1),m.group(2).count(",")
+    if UI_ARGS.get(fn,-99)==arg or (fn=="dialog_message_set_buttons" and arg in (1,2,3)):
+        return fn,arg
+    return None
 class FirmwareMemory:
     def __init__(self,root=ROOT):
         self.index={}
@@ -17,17 +23,14 @@ class FirmwareMemory:
             for row in json.loads((root/path).read_text()):
                 count+=1
                 source,target=row["source"],row["translation"]
-                if not all(re.fullmatch(r'"(?:\\.|[^"\\\n])*"',v) for v in (source,target)):continue
-                key=(source[1:-1],sink(row["context"].split("<TEXT>",1)[0]))
-                if key[1]:self.index.setdefault(key,set()).add(target[1:-1])
+                if not all(LITERAL.fullmatch(v) for v in (source,target)):continue
+                position=slot(row["context"])
+                if position is not None:
+                    self.index.setdefault((source[1:-1],*position),set()).add(target[1:-1])
         if count!=meta["entries"]:raise ValueError("Incomplete firmware memory")
     def lookup(self,row):
-        if row.get("decision")!="ui":return None
-        # The lexical context contains the source literal; use its exact location.
-        context=row["context"]
-        prefix=context[:min(row["start"],120)]
-        name=sink(prefix)
-        choices=self.index.get((row["source"],name),set())
+        if row.get("decision")!="ui" or row.get("reason")!="ast_direct_ui_argument":return None
+        choices=self.index.get((row["source"],row.get("call"),row.get("argument")),set())
         if len(choices)!=1:return None
         value=next(iter(choices))
         try:

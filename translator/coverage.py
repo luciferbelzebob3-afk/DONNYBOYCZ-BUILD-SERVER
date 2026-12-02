@@ -3,6 +3,7 @@ import re
 from collections import Counter
 from pathlib import Path
 UI_ARGS={
+"dialog_ex_set_header":1,"dialog_ex_set_text":1,"dialog_ex_set_left_button_text":1,"dialog_ex_set_right_button_text":1,"dialog_ex_set_center_button_text":1,
 "dialog_message_set_text":1,"dialog_message_set_header":1,"popup_set_header":1,
 "popup_set_text":1,"canvas_draw_str":3,"canvas_draw_str_aligned":5,
 "submenu_add_item":1,"variable_item_list_add":1,"variable_item_set_current_value_text":1,
