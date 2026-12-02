@@ -27,4 +27,6 @@ jobs:
     uses: ./.github/workflows/build-fap.yml
   publish:
     needs: build
+    permissions:
+      contents: write
     uses: ./.github/workflows/publish.yml

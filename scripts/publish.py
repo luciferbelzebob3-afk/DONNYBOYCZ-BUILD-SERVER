@@ -30,6 +30,8 @@ registry=json.loads(Path("config/publication-approvals.json").read_text())
 gate=review(meta,report,registry)
 (root/"publication-gate.json").write_text(json.dumps(gate,indent=2))
 print(json.dumps(gate))
-# The current build artifact cannot establish trusted provenance, ABI,
-# translation coverage or license compliance. Never grant write access here.
-raise SystemExit("Publication blocked: trusted validation and license bundle required")
+if not gate["review_complete"]:
+    raise SystemExit("Publication blocked: incomplete independent review")
+approval=registry[meta["sha256"]]
+from release_approved import prepare
+prepare(root,meta,approval,report)

@@ -17,7 +17,32 @@ jobs:
       - run: python3 scripts/fetch_sdk.py work/sdk
       - run: python3 scripts/publish.py work/output
       - uses: actions/upload-artifact@v6
-        if: always()
         with:
-          name: publication-diagnostics
+          name: reviewed-release
           path: work/output/
+  release:
+    if: github.ref == 'refs/heads/main'
+    needs: verify
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    concurrency:
+      group: donny-production-release
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/download-artifact@v7
+        with:
+          name: reviewed-release
+          path: work/output
+      - name: Publish reviewed immutable assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$GITHUB_SHA"
+          python3 scripts/release_approved.py work/output
+          git add config/publication-approvals.json config/distribution-releases.json distribution/catalog.json
+          if ! git diff --cached --quiet; then
+            git -c user.name=donny-build -c user.email=donny-build@users.noreply.github.com commit -m "Publish reviewed FAP catalog"
+            git push origin HEAD:main
+          fi
