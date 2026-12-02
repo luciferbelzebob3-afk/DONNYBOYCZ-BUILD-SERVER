@@ -3,6 +3,10 @@ import re
 from collections import Counter
 from pathlib import Path
 UI_ARGS={
+"submenu_add_item_ex":1,"submenu_change_item_label":2,"submenu_set_header":1,
+"variable_item_set_item_label":1,"variable_item_set_locked":2,"button_menu_set_header":1,"number_input_set_header_text":1,
+"submenu_add_lockable_item":1,
+"dialog_ex_set_header":1,"dialog_ex_set_text":1,"dialog_ex_set_left_button_text":1,"dialog_ex_set_right_button_text":1,"dialog_ex_set_center_button_text":1,
 "dialog_message_set_text":1,"dialog_message_set_header":1,"popup_set_header":1,
 "popup_set_text":1,"canvas_draw_str":3,"canvas_draw_str_aligned":5,
 "submenu_add_item":1,"variable_item_list_add":1,"variable_item_set_current_value_text":1,
@@ -16,6 +20,8 @@ UI_ARGS={
 "elements_progress_bar_with_text":5,"elements_multiline_text_framed":3,"elements_bubble_str":3,
 "elements_scrollable_text_line_str":4,"elements_text_box":7,"dialog_message_set_buttons":-2,"file_browser_set_ext":-1,
 "notification_message":-1,"furi_string_set_str":-1}
+def is_ui_argument(fn,arg):
+    return arg>=0 and (UI_ARGS.get(fn)==arg or (fn=="dialog_message_set_buttons" and arg in (1,2,3)) or (fn=="submenu_add_lockable_item" and arg==6))
 LEX=re.compile(r'//[^\n]*|/\*[\s\S]*?\*/|"(?:\\.|[^"\\\n])*"|\'(?:\\.|[^\'\\\n])*\'|[A-Za-z_]\w*|[(),;{}=]')
 def contexts(text):
     stack=[];prev="";out={}
@@ -42,7 +48,7 @@ def classify(root,rows):
             row.update(decision="pending",reason="unresolved_literal",call=fn,argument=arg)
             if re.fullmatch(r"\s*#\s*include\s*",line):
                 row.update(decision="non_ui",reason="include_path")
-            elif fn in UI_ARGS and (UI_ARGS[fn]==arg or (fn=="dialog_message_set_buttons" and arg in (1,2,3))):
+            elif fn in UI_ARGS and is_ui_argument(fn,arg):
                 row.update(decision="ui",reason="direct_ui_argument")
             elif Path(name).suffix==".fam" and fn=="App" and re.search(r"\bname\s*=\s*$",prefix):
                 row.update(decision="ui",reason="manifest_display_name",max_chars=31)

@@ -10,7 +10,7 @@ def walk(node):
 def analyze(root,rows):
     from tree_sitter import Language,Parser
     import tree_sitter_c,tree_sitter_cpp
-    from coverage import UI_ARGS
+    from coverage import is_ui_argument
     parsers={False:Parser(Language(tree_sitter_c.language())),True:Parser(Language(tree_sitter_cpp.language()))}
     grouped={}
     for row in rows:grouped.setdefault(row["path"],[]).append(row)
@@ -31,12 +31,27 @@ def analyze(root,rows):
                 continue
             matched.add(key)
             parent=node.parent
+            # A literal in either branch of a conditional is UI only if the entire
+            # conditional is a direct argument to a known UI sink.
+            expr=node
+            while expr.parent and expr.parent.type in {"parenthesized_expression","conditional_expression"}:
+                outer=expr.parent
+                if outer.type=="conditional_expression" and expr not in (outer.child_by_field_name("consequence"),outer.child_by_field_name("alternative")):break
+                expr=outer
+            if expr!=node and expr.parent and expr.parent.type=="argument_list" and expr.parent.parent.type=="call_expression" and not tree.root_node.has_error:
+                args=expr.parent
+                fn=args.parent.child_by_field_name("function")
+                index=next((i for i,n in enumerate(args.named_children) if n==expr),-1)
+                name_fn=fn.text.decode() if fn and fn.type=="identifier" else ""
+                if is_ui_argument(name_fn,index):
+                    row.update(decision="ui",reason="ast_ui_conditional_branch",call=name_fn,argument=index)
+                    continue
             if parent and parent.type=="argument_list" and parent.parent.type=="call_expression":
                 call=parent.parent
                 fn=call.child_by_field_name("function")
                 arg=next((i for i,n in enumerate(parent.named_children) if n==node),-1)
                 name_fn=fn.text.decode() if fn and fn.type=="identifier" else ""
-                if not tree.root_node.has_error and (UI_ARGS.get(name_fn,-99)==arg or (name_fn=="dialog_message_set_buttons" and arg in (1,2,3))):
+                if not tree.root_node.has_error and is_ui_argument(name_fn,arg):
                     row.update(decision="ui",reason="ast_direct_ui_argument",call=name_fn,argument=arg)
                 elif row.get("reason")=="direct_ui_argument":
                     row.update(decision="pending",reason="ast_unconfirmed_argument")

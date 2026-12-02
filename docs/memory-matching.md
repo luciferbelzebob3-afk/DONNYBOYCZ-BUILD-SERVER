@@ -1,0 +1,1 @@
+Firmware lookup now uses AST-confirmed function and argument rather than an absolute source offset inside a clipped context. Historical context is parsed conservatively; ambiguous translations are rejected. Added dialog_ex UI sinks (signatures still need firmware verification). No semantic proof or live workflow run.

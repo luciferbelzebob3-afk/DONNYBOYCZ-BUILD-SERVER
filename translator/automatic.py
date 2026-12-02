@@ -5,6 +5,7 @@ import re
 from pathlib import Path
 from pipeline import extract, apply
 from dual_model import propose
+from pixel_validation import attach
 import subprocess,os
 from coverage import classify, summarize
 from model import TOKEN, glossary_lookup
@@ -17,12 +18,15 @@ ROOT = Path(__file__).resolve().parents[1]
 UI = re.compile(r'\b(?:dialog_message_set_text|dialog_message_set_header|widget_add_string_element|widget_add_string_multiline_element|canvas_draw_str|canvas_draw_str_aligned|submenu_add_item|variable_item_list_add|text_input_set_header_text|popup_set_header|popup_set_text)\s*\([^;{}"]*$', re.S)
 NON_UI = re.compile(r'^\s*#\s*include\s*$', re.M)
 
-def main():
+def main(argv=None):
     p = argparse.ArgumentParser()
     p.add_argument("source", type=Path)
     p.add_argument("report", type=Path)
     p.add_argument("--trial", action="store_true", help="Compile partial translations for diagnostics only")
-    a = p.parse_args()
+    p.add_argument('--font-metrics',type=Path)
+    p.add_argument('--layout-budgets',type=Path)
+    a = p.parse_args(argv)
+    if bool(a.font_metrics)!=bool(a.layout_budgets):p.error('Both pixel inputs are required')
     rows = extract(a.source)
     classify(a.source, rows)
     from syntax_analysis import analyze
@@ -43,15 +47,17 @@ def main():
     for row in rows:
         if row["decision"] == "ui" and "candidate" not in row:
             memory.restore(row)
+    if a.font_metrics:attach(rows,a.font_metrics,a.layout_budgets)
     def prepare_repair():
         if os.environ.get("DONNY_LAZY_QWEN")=="1":
             subprocess.run(["bash",str(ROOT/"models/start-qwen.sh")],check=True,cwd=ROOT)
-    propose([r for r in rows if "candidate" not in r],prepare_repair=prepare_repair)
+    propose(rows,prepare_repair=prepare_repair)
     for row in rows:
         if row["decision"] == "ui":
             candidate = row.get("candidate","")
             row["approved"] = bool(row.get("review") in {"agreement","validated"} and
-                                   candidate and candidate.isascii() and
+                                   candidate and candidate.isascii() and all(32<=ord(c)<127 for c in candidate) and
+                                   row.get("pixel_validation",{}).get("status")!="overflow" and
                                    (candidate.strip().casefold() != row["source"].strip().casefold() or row.get("origin") == "glossary") and
                                    TOKEN.findall(candidate) == TOKEN.findall(row["source"]) and
                                    len(candidate) <= row.get("max_chars", max(len(row["source"]), 16)))
@@ -63,6 +69,8 @@ def main():
     summary["model_counts"] = {name:sum(r.get("origin")==name for r in rows) for name in ("glossary","firmware_memory","memory","marian","qwen_repair")}
     summary["repair_queue"] = sum("marian_error" in r for r in rows)
     summary["semantic_review_verified"] = False
+    summary["pixel_status"] = {s:sum(r.get("pixel_validation",{}).get("status","unknown_layout")==s for r in rows if r["decision"]=="ui") for s in ("fits","overflow","unknown_layout","unknown_dynamic_width","unknown_escape")}
+    summary["full_pixel_coverage_verified"] = False
     if syntax['parse_errors'] or syntax['unmatched_literals']:
         summary['candidate_coverage_complete'] = False
     summary['syntax_parse_errors'] = syntax['parse_errors']
