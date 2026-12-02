@@ -2,14 +2,13 @@ name: DONNY BOY CZ - catalog build trial
 on:
   workflow_dispatch:
     inputs:
-      offset:
-        description: Offset in deterministic catalog queue
-        type: number
-        default: 0
       batch_size:
         description: Applications per run (1-256)
         type: number
         default: 12
+concurrency:
+  group: catalog-queue-${{ github.ref }}
+  cancel-in-progress: false
 permissions:
   contents: read
 jobs:
@@ -23,6 +22,8 @@ jobs:
     runs-on: ubuntu-24.04
     outputs:
       matrix: ${{ steps.select.outputs.matrix }}
+      count: ${{ steps.select.outputs.count }}
+      policy: ${{ steps.select.outputs.policy }}
     steps:
       - uses: actions/checkout@v5
         with:
@@ -30,17 +31,24 @@ jobs:
       - uses: actions/download-artifact@v7
         with:
           name: catalog-pending
+      - run: python3 scripts/fetch_sdk.py work/sdk
       - id: select
         env:
-          OFFSET: ${{ inputs.offset }}
           BATCH: ${{ inputs.batch_size }}
         run: |
-          python3 scripts/select_catalog_tests.py catalog-agent-report.json selected.json
-          python3 -c 'import json,os; o=int(os.environ["OFFSET"]); b=int(os.environ["BATCH"]); assert o>=0 and 1<=b<=256; rows=json.load(open("selected.json"))[o:o+b]; assert rows; print("matrix="+json.dumps({"include":[dict(r,slot=i) for i,r in enumerate(rows)]},separators=(",",":")),file=open(os.environ["GITHUB_OUTPUT"],"a"))'
+          python3 scripts/queue_workflow.py select catalog-agent-report.json work/sdk/verified.json "$BATCH"
+      - uses: actions/upload-artifact@v6
+        with:
+          name: queue-selection
+          path: |
+            config/build-queue.json
+            selected.json
   build:
     needs: select
+    if: needs.select.outputs.count != '0'
     runs-on: ubuntu-24.04
     timeout-minutes: 180
+    name: trial-${{ matrix.queue_id }}
     strategy:
       fail-fast: false
       max-parallel: 2
@@ -76,6 +84,10 @@ jobs:
           mkdir -p work
           python3 scripts/catalog_build.py prepare upstream-source "$SUBDIR" "$REVISION" work/app
       - run: python3 scripts/fetch_sdk.py work/sdk
+      - name: Verify queue policy
+        env:
+          POLICY: ${{ needs.select.outputs.policy }}
+        run: python3 scripts/queue_workflow.py verify work/sdk/verified.json "$POLICY"
       - uses: actions/cache@v5
         with:
           path: ~/.cache/huggingface
@@ -114,6 +126,7 @@ jobs:
         if: steps.cache.outputs.cache-hit != 'true'
         run: python3 scripts/build_fap.py work/app work/output
       - name: Validate FAP including cache hits
+        id: validated
         run: python3 scripts/catalog_build.py verify work/output work/sdk
       - uses: actions/cache/save@v5
         if: steps.cache.outputs.cache-hit != 'true'
@@ -135,3 +148,32 @@ jobs:
             work/sdk-normalization.json
             work/ufbt-init.log
           if-no-files-found: warn
+  persist:
+    needs: [select, build]
+    if: always() && needs.select.result == 'success' && !cancelled()
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/download-artifact@v7
+        with:
+          name: queue-selection
+          path: queue-selection
+      - name: Record trial outcomes from GitHub job metadata
+        env:
+          GH_TOKEN: ${{ github.token }}
+          POLICY: ${{ needs.select.outputs.policy }}
+          RUN_ID: ${{ github.run_id }}
+          RUN_ATTEMPT: ${{ github.run_attempt }}
+        run: |
+          gh api --paginate "repos/$GITHUB_REPOSITORY/actions/runs/$RUN_ID/attempts/$RUN_ATTEMPT/jobs?per_page=100" --jq '.jobs[]' > jobs.jsonl
+          python3 scripts/queue_workflow.py persist queue-selection jobs.jsonl "$POLICY" "$RUN_ID"
+          git add config/build-queue.json
+          if ! git diff --cached --quiet; then
+            git -c user.name=donny-build -c user.email=donny-build@users.noreply.github.com commit -m "Update trial queue"
+            git push origin "HEAD:$GITHUB_REF"
+          fi
