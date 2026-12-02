@@ -1,0 +1,1 @@
+Compiler diagnostics are classified by location and error kind. Reviewed SDK-specific header substitutions are restricted to the reported source file. API/type/member diagnostics are advisory only. No reviewed active rules currently exist; no speculative API replacements are applied. Tests not executed.

@@ -156,6 +156,7 @@ jobs:
             work/translation-report-syntax.json
             work/dependencies.json
             work/porting-report.json
+            work/porting-diagnostics.json
             work/sdk-normalization.json
             work/ufbt-init.log
           if-no-files-found: warn
