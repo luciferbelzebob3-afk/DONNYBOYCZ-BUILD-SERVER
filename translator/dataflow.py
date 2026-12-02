@@ -5,6 +5,7 @@ DECL=re.compile(r'\b(?:static\s+)?const\s+char\s*\*\s*const\s+([A-Za-z_]\w*)\s*=
 def mask(text):
     return MASK.sub(lambda m:"".join("\n" if c=="\n" else " " for c in m.group()),text)
 def resolve(root,rows,ui_args):
+    from coverage import is_ui_argument
     groups={}
     for row in rows:groups.setdefault(row["path"],[]).append(row)
     for path,group in groups.items():
@@ -29,7 +30,7 @@ def resolve(root,rows,ui_args):
                 fn=call[1];args=call[2]
                 if args.rsplit(",",1)[-1].strip():break
                 index=args.count(",")
-                if ui_args.get(fn)!=index and not(fn=="dialog_message_set_buttons" and index in (1,2,3)):break
+                if not is_ui_argument(fn,index):break
                 proven.append(fn)
             if len(proven)==len(refs):
                 # External linkage could hide other uses in other translation units.

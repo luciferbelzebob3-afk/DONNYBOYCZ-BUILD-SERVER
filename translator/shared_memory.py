@@ -2,7 +2,7 @@
 import json,re
 from pathlib import Path
 from model import validate
-from coverage import UI_ARGS
+from coverage import is_ui_argument
 ROOT=Path(__file__).resolve().parents[1]
 LITERAL=re.compile(r'"(?:\\.|[^"\\\n])*"')
 def slot(context):
@@ -11,7 +11,7 @@ def slot(context):
     m=re.search(r'\b([A-Za-z_]\w*)\s*\(([^();{}]*)$',prefix)
     if not m:return None
     fn,arg=m.group(1),m.group(2).count(",")
-    if UI_ARGS.get(fn,-99)==arg or (fn=="dialog_message_set_buttons" and arg in (1,2,3)):
+    if is_ui_argument(fn,arg):
         return fn,arg
     return None
 class FirmwareMemory:
