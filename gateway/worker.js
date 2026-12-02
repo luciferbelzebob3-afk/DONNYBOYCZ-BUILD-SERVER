@@ -12,13 +12,13 @@ export default {async fetch(req,env){
  if(u.pathname==="/v1/jobs"&&req.method==="POST"){
   if(Number(req.headers.get("content-length")||0)>4096)return json({error:"too_large"},413);
   let b;try{const t=await req.text();if(t.length>4096)return json({error:"too_large"},413);b=JSON.parse(t);}catch{return json({error:"invalid_json"},400);}
-  if(!b||typeof b.id!=="string"||typeof b.repository!=="string"||typeof b.revision!=="string"||typeof b.subdir!=="string"||b.sdk_sha256!==env.SDK_SHA256)return json({error:"invalid_identity"},400);
+  if(!b||typeof b.id!=="string"||typeof b.repository!=="string"||typeof b.revision!=="string"||typeof b.subdir!=="string"||(b.sdk_sha256!=null&&b.sdk_sha256!==env.SDK_SHA256)||! /^[a-f0-9]{64}$/.test(env.SDK_SHA256||""))return json({error:"invalid_identity"},400);
   const c=await (await fetch(raw+"distribution/source-catalog.json")).json();
   const matches=c.applications.filter(a=>a.id===b.id&&a.repository===b.repository&&a.revision===b.revision&&a.subdir===b.subdir);
   if(matches.length!==1)return json({error:"unknown_application"},404);
   const a=matches[0];
   if(!["MIT","BSD-2-Clause","BSD-3-Clause","ISC","BSL-1.0","Unlicense","CC0-1.0","0BSD","Apache-2.0","BSD-4-Clause","Zlib","GPL-2.0-only","GPL-2.0-or-later","GPL-3.0-only","GPL-3.0-or-later","AGPL-3.0-only","AGPL-3.0-or-later","MPL-2.0","LGPL-2.1-only","LGPL-2.1-or-later","LGPL-3.0-only","LGPL-3.0-or-later"].includes(a.license))return json({error:"license_not_verified"},403);
-  const id=await hash([a.repository.toLowerCase(),a.revision,a.subdir,b.sdk_sha256,"cs"]);
+  const id=await hash([a.repository.toLowerCase(),a.revision,a.subdir,env.SDK_SHA256,"cs"]);
   return env.QUEUE.get(env.QUEUE.idFromName("global")).fetch("https://internal/jobs/"+id,{method:"POST",body:JSON.stringify(a)});
  }
  if(req.method==="GET"&&/^\/v1\/jobs\/[a-f0-9]{64}$/.test(u.pathname))return env.QUEUE.get(env.QUEUE.idFromName("global")).fetch("https://internal"+u.pathname.slice(3));
@@ -49,7 +49,7 @@ export class Queue {
  try{
  const releases=await (await fetch(raw+"distribution/catalog.json")).json();
  const ready=releases.applications.find(a=>a.id===job.app.id&&a.repository===job.app.repository&&a.revision===job.app.revision&&(a.subdir||".")===job.app.subdir&&a.sdk_sha256===this.env.SDK_SHA256);
- if(ready)return json({...job,state:"ready",download_url:ready.download_url,sha256:ready.sha256});
+ if(ready)return json({...job,state:"ready",download_url:ready.download_url,sha256:ready.sha256,api_version:ready.api_version,target:ready.target});
  const runs=await gh(this.env,"actions/workflows/catalog-build.yml/runs?event=workflow_dispatch&per_page=100");
  const run=runs.workflow_runs.find(r=>r.display_title==="catalog "+id&&Date.parse(r.created_at)>=job.created-60000);
  if(!run)return json(job);

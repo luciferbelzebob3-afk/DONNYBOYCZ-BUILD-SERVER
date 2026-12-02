@@ -23,8 +23,29 @@ jobs:
   catalog:
     needs: preflight
     uses: ./.github/workflows/catalog-sync.yml
-  select:
+  refresh-index:
     needs: catalog
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - uses: actions/download-artifact@v7
+        with:
+          name: catalog-pending
+      - run: |
+          python3 scripts/source_catalog.py catalog-agent-report.json
+          git add distribution/source-catalog.json distribution/install-catalog.json
+          if ! git diff --cached --quiet; then
+            git -c user.name=donny-build -c user.email=donny-build@users.noreply.github.com commit -m "Refresh unified source catalog"
+            git push origin HEAD:main
+          fi
+  select:
+    needs: [catalog, refresh-index]
+    if: always() && needs.catalog.result == 'success' && (needs.refresh-index.result == 'success' || needs.refresh-index.result == 'skipped')
     runs-on: ubuntu-24.04
     outputs:
       matrix: ${{ steps.select.outputs.matrix }}
