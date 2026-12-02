@@ -23,6 +23,7 @@ jobs:
     outputs:
       matrix: ${{ steps.select.outputs.matrix }}
       count: ${{ steps.select.outputs.count }}
+      sdk: ${{ steps.seed.outputs.sdk }}
       policy: ${{ steps.select.outputs.policy }}
     steps:
       - uses: actions/checkout@v5
@@ -36,6 +37,21 @@ jobs:
           path: ~/.cache/donny-sdk
           key: donny-sdk-v2-${{ hashFiles('config/sdk.json') }}
       - run: python3 scripts/fetch_sdk.py work/sdk
+      - name: Install compiler bootstrap
+        run: python3 -m pip install ufbt==0.2.6
+      - id: seed
+        run: |
+          echo "sdk=$(python3 -c 'import json;print(json.load(open("work/sdk/verified.json"))["sdk_sha256"])')" >> "$GITHUB_OUTPUT"
+      - uses: actions/cache@v5
+        with:
+          path: work/compiler-seed
+          key: compiler-seed-v1-${{ runner.os }}-${{ runner.arch }}-${{ steps.seed.outputs.sdk }}
+      - run: python3 scripts/compiler_cache.py work/sdk work/compiler-seed
+      - uses: actions/upload-artifact@v6
+        with:
+          name: compiler-seed
+          path: work/compiler-seed/
+          include-hidden-files: true
       - id: select
         env:
           BATCH: ${{ inputs.batch_size }}
@@ -132,9 +148,14 @@ jobs:
         with:
           path: work/output
           key: ${{ steps.identity.outputs.key }}
+      - uses: actions/download-artifact@v7
+        if: steps.cache.outputs.cache-hit != 'true'
+        with:
+          name: compiler-seed
+          path: work/compiler-seed
       - name: Build translated FAP
         if: steps.cache.outputs.cache-hit != 'true'
-        run: python3 scripts/build_fap.py work/app work/output --verified-sdk work/sdk
+        run: python3 scripts/build_fap.py work/app work/output --verified-sdk work/sdk --compiler-seed work/compiler-seed --trial-porting
       - name: Validate FAP including cache hits
         id: validated
         run: python3 scripts/catalog_build.py verify work/output work/sdk

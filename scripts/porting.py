@@ -8,13 +8,13 @@ ROOT = Path(__file__).resolve().parents[1]
 HEADER = re.compile(r"[A-Za-z0-9_./-]+\.h")
 MISSING = re.compile(r"fatal error:\s*([A-Za-z0-9_./-]+\.h):\s*No such file or directory")
 
-def repair(app, log, sdk_hash, history):
+def repair(app, log, sdk_hash, history, trial=False):
     policy = json.loads((ROOT / "config/porting.json").read_text())
     missing = set(MISSING.findall(log))
     from porting_diagnostics import diagnostics
     findings = diagnostics(log)
     (app.parent / "porting-diagnostics.json").write_text(json.dumps(findings,indent=2))
-    for rule in policy["rules"]:
+    for rule in policy["rules"] + (policy.get("trial_rules",[]) if trial else []):
         old, new = rule["old_header"], rule["new_header"]
         if rule.get("sdk_sha256") != sdk_hash or not rule.get("review_reference"):
             continue
@@ -36,7 +36,7 @@ def repair(app, log, sdk_hash, history):
             if updated != data:
                 history.append({"file":str(path.relative_to(app)), "old":old,"new":new,
                                 "before":hashlib.sha256(data).hexdigest(),"after":hashlib.sha256(updated).hexdigest(),
-                                "review_reference":rule["review_reference"]})
+                                "trial_only":rule.get("trial_only",False), "review_reference":rule["review_reference"]})
                 path.write_bytes(updated)
                 return True
     return False

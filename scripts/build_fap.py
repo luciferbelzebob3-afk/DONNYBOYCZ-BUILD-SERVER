@@ -21,6 +21,8 @@ def main():
     p = argparse.ArgumentParser()
     p.add_argument("source", type=Path)
     p.add_argument("output", type=Path)
+    p.add_argument("--trial-porting",action="store_true")
+    p.add_argument("--compiler-seed",type=Path)
     p.add_argument("--verified-sdk",type=Path)
     p.add_argument("--compatibility-cache",type=Path)
     p.add_argument("--source-revision")
@@ -46,6 +48,9 @@ def main():
             (output.parent/"compatibility-advisory.json").write_text(json.dumps(evidence,indent=2))
         env = {k:v for k,v in os.environ.items() if k in {"PATH","HOME","LANG","LC_ALL","TMPDIR","SYSTEMROOT"}}
         env["UFBT_HOME"] = str(Path(temp) / "ufbt")
+        if a.compiler_seed:
+            from compiler_cache import restore_seed
+            restore_seed(a.compiler_seed,Path(env["UFBT_HOME"]),sha,config["target"])
         init = subprocess.run(["ufbt","update","--hw-target",config["target"],"--local",str(sdk)],cwd=temp,env=env,capture_output=True,text=True,errors="replace",timeout=300)
         (output.parent / "ufbt-init.log").write_text(init.stdout+init.stderr)
         print(init.stdout+init.stderr)
@@ -65,7 +70,7 @@ def main():
                                          "publication_allowed":False},indent=2))
             if result.returncode == 0:
                 break
-            if attempt >= min(3, max(0, int(policy["max_attempts"]))) or not repair(app,result.stdout,sha,history):
+            if attempt >= min(3, max(0, int(policy["max_attempts"]))) or not repair(app,result.stdout,sha,history,trial=a.trial_porting):
                 raise SystemExit("Build failed; no approved porting rule available")
             if (app / "dist").is_symlink():
                 raise SystemExit("Unexpected dist symlink")
