@@ -13,7 +13,7 @@ def generate(report):
         known=isinstance(spdx,str) and spdx not in {"NOASSERTION","NONE","OTHER"} and bool(re.fullmatch(r"[A-Za-z0-9.+-]+",spdx))
         owner=repo.split("/")[0]
         row={"id":str(a.get("id","")),"repository":repo,"revision":rev,"subdir":sub,"source_url":"https://github.com/"+repo,"source_revision_url":"https://github.com/"+repo+"/tree/"+rev,"repository_owner":owner,"repository_owner_url":"https://github.com/"+owner,"license":spdx if known else None,"license_information":("Licence repozitare: "+spdx) if known else "Licence nebyla nalezena nebo overena","distribution_mode":"source_link","owner_approved":True}
-        row.update(language="original",translated=False,install_mode="open_upstream",install_url=row["source_url"],install_label="Instalovat z puvodniho zdroje",warning="Tato aplikace neni prelozena do cestiny. Opravneni k uprave nebo redistribuci nebylo dolozeno. Otevre se puvodni zdroj aplikace.",direct_install=False)
+        row.update(language="original",translated=False,install_mode="original_provider",install_url=None,install_label="Instalovat",warning="Tato aplikace neni prelozena do cestiny. Opravneni k uprave nebo redistribuci nebylo dolozeno. Instalace probiha v aplikaci, pokud je dostupny kompatibilni FAP.",direct_install=False)
         rows[(repo.lower(),rev,sub,row["id"])]=row
     return {"schema_version":1,"applications":[rows[k] for k in sorted(rows)]}
 def combined(source,released):

@@ -17,7 +17,7 @@ export default {async fetch(req,env){
   const matches=c.applications.filter(a=>a.id===b.id&&a.repository===b.repository&&a.revision===b.revision&&a.subdir===b.subdir);
   if(matches.length!==1)return json({error:"unknown_application"},404);
   const a=matches[0];
-  if(!["MIT","Apache-2.0","BSD-2-Clause","BSD-3-Clause","GPL-2.0-only","GPL-2.0-or-later","GPL-3.0-only","GPL-3.0-or-later","MPL-2.0"].includes(a.license))return json({error:"license_not_verified"},403);
+  if(!["MIT","BSD-2-Clause","BSD-3-Clause","ISC","BSL-1.0","Unlicense","CC0-1.0","0BSD","Apache-2.0","BSD-4-Clause","Zlib","GPL-2.0-only","GPL-2.0-or-later","GPL-3.0-only","GPL-3.0-or-later","AGPL-3.0-only","AGPL-3.0-or-later","MPL-2.0","LGPL-2.1-only","LGPL-2.1-or-later","LGPL-3.0-only","LGPL-3.0-or-later"].includes(a.license))return json({error:"license_not_verified"},403);
   const id=await hash([a.repository.toLowerCase(),a.revision,a.subdir,b.sdk_sha256,"cs"]);
   return env.QUEUE.get(env.QUEUE.idFromName("global")).fetch("https://internal/jobs/"+id,{method:"POST",body:JSON.stringify(a)});
  }

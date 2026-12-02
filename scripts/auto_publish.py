@@ -19,7 +19,8 @@ def process(app,folder,sdk):
     coverage=read(folder/"translation-report-coverage.json")
     if not coverage.get("ui_total") or coverage.get("ui_approved")!=coverage["ui_total"] or coverage.get("syntax_parse_errors") or coverage.get("syntax_unmatched_literals"):raise ValueError("Incomplete recognized UI translation")
     lic=license_check(app)
-    if lic.get("spdx") not in {"MIT","BSD-2-Clause","BSD-3-Clause"}:raise ValueError("Automatic license policy requires permissive license")
+    from license_policy import publication_requirements
+    publication_requirements(lic.get("spdx"))
     evidence=read(folder/"license-bundle-report.json")
     if evidence["repository"]!=app["repository"] or evidence["revision"]!=app["sha"] or not evidence["owner_approved"]:raise ValueError("Provenance mismatch")
     if lic.get("path") not in evidence["notices"]:raise ValueError("Missing applicable license notice")
