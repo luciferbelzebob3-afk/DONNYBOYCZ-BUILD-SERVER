@@ -1,0 +1,26 @@
+name: DONNY BOY - firmware font metrics
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  extract:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/checkout@v5
+        with:
+          repository: luciferbelzebob3-afk/DONNYBOYCZ
+          ref: 8419d4acfaa03dcecdcf0bf263b31abcacda96c7
+          path: firmware
+          persist-credentials: false
+          sparse-checkout: |
+            applications/services/gui/canvas.c
+            lib/u8g2
+          sparse-checkout-cone-mode: false
+      - run: python3 -m unittest discover -s tests -p test_font_metrics.py -v
+      - run: python3 translator/font_metrics.py firmware font-metrics.json
+      - uses: actions/upload-artifact@v6
+        with:
+          name: firmware-font-metrics
+          path: font-metrics.json
