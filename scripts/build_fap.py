@@ -13,7 +13,7 @@ from validate_abi import inspect
 from compatibility_cache import lookup
 from ufbt_setup import normalize
 from extra_catalog import external_apps
-import urllib.request
+from sdk_reuse import verified_archive
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -21,6 +21,7 @@ def main():
     p = argparse.ArgumentParser()
     p.add_argument("source", type=Path)
     p.add_argument("output", type=Path)
+    p.add_argument("--verified-sdk",type=Path)
     p.add_argument("--compatibility-cache",type=Path)
     p.add_argument("--source-revision")
     p.add_argument("--source-app")
@@ -39,18 +40,7 @@ def main():
     if any(output.iterdir()):
         raise SystemExit("Output directory must be empty")
     with tempfile.TemporaryDirectory() as temp:
-        sdk = Path(temp) / config["sdk_url"].rsplit("/", 1)[-1]
-        with urllib.request.urlopen(config["checksums_url"], timeout=60) as response:
-            sums = response.read().decode()
-        matches = [line.split()[0] for line in sums.splitlines()
-                   if len(line.split()) >= 2 and line.split()[-1].lstrip("*").rsplit("/",1)[-1] == sdk.name]
-        if len(matches) != 1 or not re.fullmatch(r"[a-fA-F0-9]{64}", matches[0]):
-            raise SystemExit("SDK checksum missing or ambiguous")
-        with urllib.request.urlopen(config["sdk_url"], timeout=120) as response:
-            sdk.write_bytes(response.read())
-        sha = hashlib.sha256(sdk.read_bytes()).hexdigest()
-        if sha != matches[0].lower():
-            raise SystemExit("SDK checksum mismatch")
+        sdk, sha = verified_archive(a.verified_sdk, Path(temp), config)
         if a.source_revision and a.source_app:
             evidence=lookup(a.compatibility_cache,sha,a.source_revision,a.source_app)
             (output.parent/"compatibility-advisory.json").write_text(json.dumps(evidence,indent=2))

@@ -31,6 +31,10 @@ jobs:
       - uses: actions/download-artifact@v7
         with:
           name: catalog-pending
+      - uses: actions/cache@v5
+        with:
+          path: ~/.cache/donny-sdk
+          key: donny-sdk-v2-${{ hashFiles('config/sdk.json') }}
       - run: python3 scripts/fetch_sdk.py work/sdk
       - id: select
         env:
@@ -83,6 +87,10 @@ jobs:
         run: |
           mkdir -p work
           python3 scripts/catalog_build.py prepare upstream-source "$SUBDIR" "$REVISION" work/app
+      - uses: actions/cache@v5
+        with:
+          path: ~/.cache/donny-sdk
+          key: donny-sdk-v2-${{ hashFiles('config/sdk.json') }}
       - run: python3 scripts/fetch_sdk.py work/sdk
       - name: Verify queue policy
         env:
@@ -114,11 +122,11 @@ jobs:
           REPO: ${{ matrix.repository }}
           REVISION: ${{ matrix.sha }}
           SUBDIR: ${{ matrix.subdir }}
-          RULES: ${{ github.sha }}
+          RULES: ${{ needs.select.outputs.policy }}
         run: |
           python3 -m pip install ufbt==0.2.6
           export SOURCE_HASH="$(python3 scripts/catalog_build.py fingerprint work/app)"
-          python3 -c 'import os,json,hashlib; r=json.load(open("work/sdk/verified.json")); k=hashlib.sha256(json.dumps([r["sdk_sha256"]]+[os.environ[x] for x in ("REPO","REVISION","SUBDIR","RULES","SOURCE_HASH")]+["ufbt-0.2.6","ubuntu-24.04"],separators=(",",":")).encode()).hexdigest(); print("key=fap-trial-v1-"+k,file=open(os.environ["GITHUB_OUTPUT"],"a"))'
+          python3 -c 'import os,json,hashlib; r=json.load(open("work/sdk/verified.json")); k=hashlib.sha256(json.dumps([r["sdk_sha256"]]+[os.environ[x] for x in ("REPO","REVISION","SUBDIR","RULES","SOURCE_HASH")]+["ufbt-0.2.6","ubuntu-24.04"],separators=(",",":")).encode()).hexdigest(); print("key=fap-trial-v2-"+k,file=open(os.environ["GITHUB_OUTPUT"],"a"))'
       - uses: actions/cache/restore@v5
         id: cache
         with:
@@ -126,7 +134,7 @@ jobs:
           key: ${{ steps.identity.outputs.key }}
       - name: Build translated FAP
         if: steps.cache.outputs.cache-hit != 'true'
-        run: python3 scripts/build_fap.py work/app work/output
+        run: python3 scripts/build_fap.py work/app work/output --verified-sdk work/sdk
       - name: Validate FAP including cache hits
         id: validated
         run: python3 scripts/catalog_build.py verify work/output work/sdk
