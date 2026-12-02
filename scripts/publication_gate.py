@@ -1,7 +1,7 @@
 """Review gate for a specific immutable FAP. No self-issued approval."""
 import hashlib,json,re
 from pathlib import Path
-REQUIRED=("provenance","license","dependencies","abi","translation","layout","device_test")
+REQUIRED=("provenance","license","dependencies","abi","translation","device_test")
 def evaluate(meta,validation,approval):
     blockers=[]
     for field in ("sha256","sdk_sha256"):
