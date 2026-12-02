@@ -1,0 +1,1602 @@
+[
+  {
+    "id": "cdca16fcf75f38e55e388960cbcae6a6b55d65c159afe8aec770577e7aa3fd47",
+    "path": "lib/lfrfid/protocols/protocol_fdx_b.c",
+    "source": "\"Unknown\"",
+    "translation": "\"Nezname\"",
+    "context": ", country_code , national_code , country_code , ( country_found ) ? furi_string_get_cstr ( country_two_letter ) : <TEXT> ) ; float temperature ; if ( protocol_fdx_b_get_temp",
+    "origin": "existing"
+  },
+  {
+    "id": "a767b1d4353654a88a89b0f004f755430d67ffb5d9e85d109e1950561348c80c",
+    "path": "lib/lfrfid/protocols/protocol_hid_ex_generic.c",
+    "source": "\"Data: Unknown\"",
+    "translation": "\"Data: Neznama\"",
+    "context": ", FuriString * result ) { UNUSED ( protocol ) ; furi_string_set ( result , <TEXT> ) ; } const ProtocolBase protocol_hid_ex_generic = {",
+    "origin": "existing"
+  },
+  {
+    "id": "61740af6b80b128366a5f41617afd038f6ca4092da899c87733fc198d1eb5cdc",
+    "path": "lib/lfrfid/protocols/protocol_nexwatch.c",
+    "source": "\"Unknown\"",
+    "translation": "\"Nezname\"",
+    "context": "type = m_idx < COUNT_OF ( magic_items ) ? magic_items [ m_idx ] . desc : <TEXT> ; if ( brief ) { furi_string_printf (",
+    "origin": "existing"
+  },
+  {
+    "id": "ddbf72442428a732c51bce4c85e851542f1dac545659290b733955807992d4bd",
+    "path": "applications/main/subghz/plugins/radio_settings/subghz_scene_radio_settings.c",
+    "source": "\"Internal\"",
+    "translation": "\"Interni\"",
+    "context": "h > # define RADIO_DEVICE_COUNT 2 const char * const radio_device_text [ RADIO_DEVICE_COUNT ] = { <TEXT> , , } ; const uint32_t radio_device_value",
+    "origin": "existing"
+  },
+  {
+    "id": "6028884cf3931688e4d17ac67c34b2c431def152e26ca2a5e289831d2568819c",
+    "path": "applications/main/subghz/plugins/radio_settings/subghz_scene_radio_settings.c",
+    "source": "\"External\"",
+    "translation": "\"Externi\"",
+    "context": "# define RADIO_DEVICE_COUNT 2 const char * const radio_device_text [ RADIO_DEVICE_COUNT ] = { , <TEXT> , } ; const uint32_t radio_device_value [ RADIO_DEVICE_COUNT",
+    "origin": "existing"
+  },
+  {
+    "id": "5bf9e60ff607adad7640bafa733369505c5ae664501528d77ac6858065000f93",
+    "path": "applications/main/subghz/plugins/radio_settings/subghz_scene_radio_settings.c",
+    "source": "\"OFF\"",
+    "translation": "\"Vypnuto\"",
+    "context": "} ; # define ON_OFF_COUNT 2 const char * const on_off_text [ ON_OFF_COUNT ] = { <TEXT> , , } ; # define DEBUG_P_COUNT",
+    "origin": "existing"
+  },
+  {
+    "id": "b295a13e7b37d8d29e4e8d1cdb6a42dad35cdbf5969da411e8f20a8c850fcf68",
+    "path": "applications/main/subghz/plugins/radio_settings/subghz_scene_radio_settings.c",
+    "source": "\"ON\"",
+    "translation": "\"Zapnuto\"",
+    "context": "# define ON_OFF_COUNT 2 const char * const on_off_text [ ON_OFF_COUNT ] = { , <TEXT> , } ; # define DEBUG_P_COUNT 2 const",
+    "origin": "existing"
+  },
+  {
+    "id": "51cfec8d7592e43d8ff1966b0e17c118fb6159f47d75252be25e67865bba5810",
+    "path": "applications/main/subghz/plugins/radio_settings/subghz_scene_radio_settings.c",
+    "source": "\"OFF\"",
+    "translation": "\"VYP\"",
+    "context": "} ; # define DEBUG_P_COUNT 2 const char * const debug_pin_text [ DEBUG_P_COUNT ] = { <TEXT> , , } ; # define DEBUG_COUNTER_COUNT",
+    "origin": "existing"
+  },
+  {
+    "id": "b2e3d69077d484a739436569606cf4ad12b1be1d110a6a72a6355f89f35330ca",
+    "path": "applications/main/subghz/plugins/radio_settings/subghz_scene_radio_settings.c",
+    "source": "\"No\"",
+    "translation": "\"Ne\"",
+    "context": ", , , , , , , , <TEXT> , , , ,",
+    "origin": "existing"
+  },
+  {
+    "id": "3a257ffbf0946015cb6215e9ad82a52c838210f20bab5ee5943e6c3c7d3b8d2c",
+    "path": "applications/main/subghz/plugins/radio_settings/subghz_scene_radio_settings.c",
+    "source": "\"Preset\"",
+    "translation": "\"Predvolba\"",
+    "context": "} ; # define TX_POWER_COUNT 9 const char * const tx_power_text [ TX_POWER_COUNT ] = { <TEXT> , , , ,",
+    "origin": "existing"
+  },
+  {
+    "id": "8f51bd971b5ea6ab942c5bfdaa5ab3f69bbbf0dce682519b6b38dc0d764823b1",
+    "path": "applications/main/subghz/plugins/radio_settings/subghz_scene_radio_settings.c",
+    "source": "\"Module\"",
+    "translation": "\"Modul\"",
+    "context": "SUBGHZ_DEVICE_CC1101_EXT_NAME ) ) value_count_device = 1 ; item = variable_item_list_add ( subghz - > variable_item_list , <TEXT> , value_count_device , subghz_scene_radio_settings_set_device , subghz ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "d43c8c4a8f44d870cb12090086ce605220ba718b9c302f6f97b2838a1a71f5b5",
+    "path": "applications/main/subghz/plugins/radio_settings/subghz_scene_radio_settings.c",
+    "source": "\"TX Power\"",
+    "translation": "\"Vykon vysilani\"",
+    "context": ", radio_device_text [ value_index ] ) ; item = variable_item_list_add ( subghz - > variable_item_list , <TEXT> , TX_POWER_COUNT , subghz_scene_radio_settings_set_tx_power , subghz ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "9b463b4e9f40d3bcbca5c517f19fd0ad341dcb7f44f0a625f22601c858f718cf",
+    "path": "applications/main/subghz/plugins/radio_settings/subghz_scene_radio_settings.c",
+    "source": "\"Protocol Names\"",
+    "translation": "\"Nazvy protokolu\"",
+    "context": "variable_item_set_current_value_text ( item , tx_power_text [ value_index ] ) ; item = variable_item_list_add ( variable_item_list , <TEXT> , ON_OFF_COUNT , subghz_scene_receiver_config_set_timestamp_file_names , subghz ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "239121781b2705eeac0cab84808cbf38ae85d06ffff3ac9483e4c556ca9effc1",
+    "path": "applications/main/subghz/plugins/radio_settings/subghz_scene_radio_settings.c",
+    "source": "\"Counter Incr.\"",
+    "translation": "\"Krok pocitadla\"",
+    "context": "variable_item_set_current_value_text ( item , on_off_text [ value_index ] ) ; item = variable_item_list_add ( variable_item_list , <TEXT> , furi_hal_rtc_is_flag_set ( FuriHalRtcFlagDebug ) ? DEBUG_COUNTER_COUNT :",
+    "origin": "existing"
+  },
+  {
+    "id": "d8f2316cc276e341f758547160edfd21c113abbbf5b7707670eed14ec722f278",
+    "path": "applications/main/subghz/plugins/radio_settings/subghz_scene_radio_settings.c",
+    "source": "\"Ext Amp & LEDs\"",
+    "translation": "\"Externi zesilovac a LED\"",
+    "context": ") ; if ( furi_hal_rtc_is_flag_set ( FuriHalRtcFlagDebug ) ) { item = variable_item_list_add ( variable_item_list , <TEXT> , ON_OFF_COUNT , subghz_scene_reciever_config_set_ext_amp_leds_control , subghz ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "a370ed61fee6e93b2ffcd1fa49f507abfb3aff3d94440ffadfbda65fb04bbc03",
+    "path": "applications/main/subghz/plugins/radio_settings/subghz_scene_radio_settings.c",
+    "source": "\"Debug Pin\"",
+    "translation": "\"Debug pin\"",
+    "context": "variable_item_set_current_value_text ( item , on_off_text [ value_index ] ) ; item = variable_item_list_add ( variable_item_list , <TEXT> , DEBUG_P_COUNT , subghz_scene_receiver_config_set_debug_pin , subghz ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "430abc5b168553bf920a9b0b48d0ebfe832200ccd1a65d83b8192ee704e749ae",
+    "path": "applications/main/subghz/plugins/signal_settings/subghz_scene_signal_settings.c",
+    "source": "\"System\"",
+    "translation": "\"Systemovy\"",
+    "context": "; # define COUNTER_MODE_COUNT 8 static const char * const counter_mode_text [ COUNTER_MODE_COUNT ] = { <TEXT> , , , ,",
+    "origin": "existing"
+  },
+  {
+    "id": "de2ca8ebbe8120bccfba9fde74488a0c3d8e911818b38df2421c2539d1872e7b",
+    "path": "applications/main/subghz/plugins/signal_settings/subghz_scene_signal_settings.c",
+    "source": "\"Mode 1\"",
+    "translation": "\"Rezim 1\"",
+    "context": "define COUNTER_MODE_COUNT 8 static const char * const counter_mode_text [ COUNTER_MODE_COUNT ] = { , <TEXT> , , , ,",
+    "origin": "existing"
+  },
+  {
+    "id": "9e57784991a8d4c138790e3d72be9009c4c00e4f541cb76d83c1e15b67566926",
+    "path": "applications/main/subghz/plugins/signal_settings/subghz_scene_signal_settings.c",
+    "source": "\"Mode 2\"",
+    "translation": "\"Rezim 2\"",
+    "context": "8 static const char * const counter_mode_text [ COUNTER_MODE_COUNT ] = { , , <TEXT> , , , ,",
+    "origin": "existing"
+  },
+  {
+    "id": "c0850a6ba9dc5e7dac0d776dd87c1e09b82a0a6193c79f4b0a0a4143db70be77",
+    "path": "applications/main/subghz/plugins/signal_settings/subghz_scene_signal_settings.c",
+    "source": "\"Mode 3\"",
+    "translation": "\"Rezim 3\"",
+    "context": "const char * const counter_mode_text [ COUNTER_MODE_COUNT ] = { , , , <TEXT> , , , ,",
+    "origin": "existing"
+  },
+  {
+    "id": "3182431c14770202e6210cc33473421b1d1d0cbe464b8c03ced9b4244a6087b3",
+    "path": "applications/main/subghz/plugins/signal_settings/subghz_scene_signal_settings.c",
+    "source": "\"Mode 4\"",
+    "translation": "\"Rezim 4\"",
+    "context": "* const counter_mode_text [ COUNTER_MODE_COUNT ] = { , , , , <TEXT> , , , , }",
+    "origin": "existing"
+  },
+  {
+    "id": "47571be5cebef8453c52fe5de025984f8032943042bc941d51a685436e267776",
+    "path": "applications/main/subghz/plugins/signal_settings/subghz_scene_signal_settings.c",
+    "source": "\"Mode 5\"",
+    "translation": "\"Rezim 5\"",
+    "context": "counter_mode_text [ COUNTER_MODE_COUNT ] = { , , , , , <TEXT> , , , } ; static",
+    "origin": "existing"
+  },
+  {
+    "id": "912e7a74cfc98e32af422a98c20c05bf0c54e3d936874c12c61fbb6c23d17282",
+    "path": "applications/main/subghz/plugins/signal_settings/subghz_scene_signal_settings.c",
+    "source": "\"Mode 6\"",
+    "translation": "\"Rezim 6\"",
+    "context": "COUNTER_MODE_COUNT ] = { , , , , , , <TEXT> , , } ; static const int32_t",
+    "origin": "existing"
+  },
+  {
+    "id": "57100041f6cde0bcf90b077c81af571ea6c52145039d6c796055747f41b59f28",
+    "path": "applications/main/subghz/plugins/signal_settings/subghz_scene_signal_settings.c",
+    "source": "\"Mode 7\"",
+    "translation": "\"Rezim 7\"",
+    "context": "= { , , , , , , , <TEXT> , } ; static const int32_t counter_mode_value [",
+    "origin": "existing"
+  },
+  {
+    "id": "91fe365e4ed70f953cc519af2b32666e374909bc3a234e39a55c169047ac867a",
+    "path": "applications/main/subghz/plugins/signal_settings/subghz_scene_signal_settings.c",
+    "source": "\"-bits counter in HEX\"",
+    "translation": "\"-bitovy citac v HEX\"",
+    "context": "; furi_string_cat_printf ( byte_input_text , , subghz_block_generic_global . cnt_length_bit ) ; furi_string_cat_str ( byte_input_text , <TEXT> ) ; ByteInput * byte_input = subghz -",
+    "origin": "existing"
+  },
+  {
+    "id": "5d9e18c2d6e872ec51266b6012d734aa5429c79ca906c2eb772b47852a8ec694",
+    "path": "applications/main/subghz/plugins/signal_settings/subghz_scene_signal_settings.c",
+    "source": "\"-bits button in HEX\"",
+    "translation": "\"-bitove tlacitko v HEX\"",
+    "context": "; furi_string_cat_printf ( byte_input_text , , subghz_block_generic_global . btn_length_bit ) ; furi_string_cat_str ( byte_input_text , <TEXT> ) ; ByteInput * byte_input = subghz -",
+    "origin": "existing"
+  },
+  {
+    "id": "39170bbf8b7355ee6a857ca6b57602954ffcf0702a62d02ae9bd42273c7f65bb",
+    "path": "applications/main/subghz/plugins/signal_settings/subghz_scene_signal_settings.c",
+    "source": "\"Enter \"",
+    "translation": "\"Zadejte \"",
+    "context": ") ; flipper_format_free ( fff_data_file ) ; furi_record_close ( RECORD_STORAGE ) ; byte_input_text = furi_string_alloc_set_str ( <TEXT> ) ; bool counter_not_available = true ; bool",
+    "origin": "existing"
+  },
+  {
+    "id": "21d6841eb6d4238bbae05ee339b4c3e817525b8b23457d6ab157fbccde746979",
+    "path": "applications/main/subghz/plugins/signal_settings/subghz_scene_signal_settings.c",
+    "source": "\"Counter Mode\"",
+    "translation": "\"Rezim citace\"",
+    "context": "; variable_item_list_set_enter_callback ( variable_item_list , subghz_scene_signal_settings_variable_item_list_enter_callback , subghz ) ; item = variable_item_list_add ( variable_item_list , <TEXT> , mode_count , subghz_scene_signal_settings_counter_mode_changed , subghz ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "918a0fcfb089df941daf4a0c02ca47c078c35c63147e6bbab1ca92efd7e372d2",
+    "path": "applications/main/subghz/plugins/signal_settings/subghz_scene_signal_settings.c",
+    "source": "\"Not available\\nfor this\\nprotocol !\"",
+    "translation": "\"Pro tento\\nprotokol neni\\ndostupne!\"",
+    "context": "value_index ] ) ; variable_item_set_locked ( item , ( counter_mode = = 0 xff ) , <TEXT> ) ; SubGhzProtocolDecoderBase * decoder = subghz_txrx_get_decoder (",
+    "origin": "existing"
+  },
+  {
+    "id": "d002d6abc462b53e51d4e4f30da2c39ff9c23716bd1b1308b8ef758f40e249c7",
+    "path": "applications/main/subghz/plugins/signal_settings/subghz_scene_signal_settings.c",
+    "source": "\"Edit Counter\"",
+    "translation": "\"Upravit citac\"",
+    "context": ") & counter16 ; cnt_byte_count = 2 ; } } item = variable_item_list_add ( variable_item_list , <TEXT> , 1 , NULL , subghz ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "1aecf718a9881dd89ba7c4cbd0e5ec549a8cc3a6278297b4cb48ae4a7fec69fd",
+    "path": "applications/main/subghz/plugins/signal_settings/subghz_scene_signal_settings.c",
+    "source": "\"Not available\\nfor this\\nprotocol !\"",
+    "translation": "\"Pro tento\\nprotokol neni\\ndostupne!\"",
+    "context": "item , furi_string_get_cstr ( tmp_text ) ) ; variable_item_set_locked ( item , ( counter_not_available ) , <TEXT> ) ; if ( ! subghz_block_generic_global . btn_is_available",
+    "origin": "existing"
+  },
+  {
+    "id": "17ca3e35c38045bffe787eeefcfd0fc187ca065a6eb19dd8abb6065b11ae02cd",
+    "path": "applications/main/subghz/plugins/signal_settings/subghz_scene_signal_settings.c",
+    "source": "\"Edit Button\"",
+    "translation": "\"Upravit tlacitko\"",
+    "context": "btn_byte_ptr = ( uint8_t * ) & button ; } item = variable_item_list_add ( variable_item_list , <TEXT> , 1 , NULL , subghz ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "5ae3ca4e5f71ef6a8f5b587bb62087a15d59027fe8af31a20b8ffe8b7d3f1686",
+    "path": "applications/main/subghz/plugins/signal_settings/subghz_scene_signal_settings.c",
+    "source": "\"Not available\\nfor this\\nprotocol !\"",
+    "translation": "\"Pro tento\\nprotokol neni\\ndostupne!\"",
+    "context": "item , furi_string_get_cstr ( tmp_text ) ) ; variable_item_set_locked ( item , ( button_not_available ) , <TEXT> ) ; furi_assert ( cnt_byte_ptr ) ; furi_assert",
+    "origin": "existing"
+  },
+  {
+    "id": "0807daa8cbb66499c3ba58dcd77f526e3676c36be4d41b3f8887f1480fce6995",
+    "path": "applications/main/subghz/plugins/signal_settings/subghz_scene_signal_settings.c",
+    "source": "\"System\"",
+    "translation": "\"Systemovy\"",
+    "context": "; # define COUNTER_MODE_COUNT 11 static const char * const counter_mode_text [ COUNTER_MODE_COUNT ] = { <TEXT> , , , ,",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "204b75cbe0f50f69d61feca85649d72c4e5f060b83ec37d7d1c5ba0d62bdbd6e",
+    "path": "applications/main/subghz/plugins/signal_settings/subghz_scene_signal_settings.c",
+    "source": "\"Mode 1\"",
+    "translation": "\"Rezim 1\"",
+    "context": "define COUNTER_MODE_COUNT 11 static const char * const counter_mode_text [ COUNTER_MODE_COUNT ] = { , <TEXT> , , , ,",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "2fad4eede449f892e8d6805da07431d0e6deb0c630a5e6e87a0bd41da834f0ce",
+    "path": "applications/main/subghz/plugins/signal_settings/subghz_scene_signal_settings.c",
+    "source": "\"Mode 2\"",
+    "translation": "\"Rezim 2\"",
+    "context": "11 static const char * const counter_mode_text [ COUNTER_MODE_COUNT ] = { , , <TEXT> , , , ,",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "8b0abe6e33e704722daf2d9a0856982cf8b3a8b5ffd6012c6eb703c169e8bf06",
+    "path": "applications/main/subghz/plugins/signal_settings/subghz_scene_signal_settings.c",
+    "source": "\"Mode 4\"",
+    "translation": "\"Rezim 4\"",
+    "context": "* const counter_mode_text [ COUNTER_MODE_COUNT ] = { , , , , <TEXT> , , , ,",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "165106fdd5042f05750728bf92156363658f12406d07d033290ac83c536e0d29",
+    "path": "applications/main/subghz/plugins/signal_settings/subghz_scene_signal_settings.c",
+    "source": "\"Mode 5\"",
+    "translation": "\"Rezim 5\"",
+    "context": "counter_mode_text [ COUNTER_MODE_COUNT ] = { , , , , , <TEXT> , , , ,",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "c895aca76f81eceb6a93d98b54b40421451b7e70763728f85e137bf6e66254cc",
+    "path": "applications/main/subghz/plugins/signal_settings/subghz_scene_signal_settings.c",
+    "source": "\"Mode 6\"",
+    "translation": "\"Rezim 6\"",
+    "context": "COUNTER_MODE_COUNT ] = { , , , , , , <TEXT> , , , ,",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "8cbe664f9f2af6dae858fe6ad8aadde51053e17a4fa57daa2fd1a57c0bbe5b3b",
+    "path": "applications/main/subghz/plugins/signal_settings/subghz_scene_signal_settings.c",
+    "source": "\"Mode 7\"",
+    "translation": "\"Rezim 7\"",
+    "context": "= { , , , , , , , <TEXT> , , , , }",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "d7e26fd6feaabfb0e470aaed93800c4f05aeb9e20d35839db03cb95311efcd96",
+    "path": "applications/main/subghz/plugins/signal_settings/subghz_scene_signal_settings.c",
+    "source": "\"Mode 8\"",
+    "translation": "\"Rezim 8\"",
+    "context": ", , , , , , , , <TEXT> , , , } ; static",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "d52bbc20422bf8daa2ba074de9a4c62a9cb1aaa9c6b24bb9a893252e66bb6a8c",
+    "path": "applications/main/subghz/plugins/signal_settings/subghz_scene_signal_settings.c",
+    "source": "\"Mode 9\"",
+    "translation": "\"Rezim 9\"",
+    "context": ", , , , , , , , <TEXT> , , } ; static const int32_t",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "bafa70e2e7fe21188e910c232c725449a2a0a5c110c6e8f17e606d8a6ea3d109",
+    "path": "applications/main/subghz/plugins/signal_settings/subghz_scene_signal_settings.c",
+    "source": "\"Mode 10\"",
+    "translation": "\"Rezim 10\"",
+    "context": ", , , , , , , , <TEXT> , } ; static const int32_t counter_mode_value [",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "1c8de5ce5af1da2c01af9374ac8cd79ca8155f13f63f1929771b19feccc3e180",
+    "path": "applications/main/bad_usb/helpers/ducky_script_commands.c",
+    "source": "\"Native .kl supports ASCII, not UTF-8\"",
+    "translation": "\"Mapa .kl podporuje ASCII, ne UTF-8\"",
+    "context": "] ; if ( ! ducky_layout_ascii_string ( line ) ) { return ducky_error ( bad_usb , <TEXT> ) ; } furi_string_set_str ( bad_usb - >",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "2421cd207fba52377b7a1a03aa84f73507fb25842cab0bc706e1a3a063d63cb7",
+    "path": "applications/main/subghz/helpers/subghz_scene_plugin.c",
+    "source": "\"Settings plugin\\nis missing or\\noutdated. Update\\nresources.\"",
+    "translation": "\"Plugin nastaveni\\nchybi nebo je\\nzastaraly. Aktualizuj\\nSD prostredky.\"",
+    "context": "scene_plugin = subghz_feature_plugin_load ( subghz , & subghz - > scene_plugin_manager , SUBGHZ_SCENE_PLUGIN_APP_ID , path , <TEXT> ) ; if ( subghz - > scene_plugin",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "80a934a184dc6be4ef67722f803cc9be6ca71c55dbec4cb5c5d163148ef90730",
+    "path": "applications/main/subghz/scenes/subghz_scene_more_raw.c",
+    "source": "\"Edit\"",
+    "translation": "\"Upravit\"",
+    "context": ") ; if ( subghz_scene_more_raw_editor_available ( ) ) { submenu_add_item ( subghz - > submenu , <TEXT> , SubmenuIndexRawEditor , subghz_scene_more_raw_submenu_callback , subghz ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "d49b769739782a4de7bfd616b8fe29cafe017e985be3d2b7e641fc747cc7c297",
+    "path": "applications/services/bt/bt_service/bt.c",
+    "source": "\"Verify code\\n%06lu\"",
+    "translation": "\"Over kod\\n%06lu\"",
+    "context": "- > dialog_message , & I_BLE_Pairing_128x64 , 0 , 0 ) ; pin_str = furi_string_alloc_printf ( <TEXT> , pin ) ; dialog_message_set_text ( bt -",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "530d46320b9a2ac9d2e444a094d012006f26aa29a413e6815a904ee08fcd0d09",
+    "path": "applications/services/network/network.h",
+    "source": "\"Connection refused\"",
+    "translation": "\"Spojeni odmitnuto\"",
+    "context": "case NetworkErrorDnsFailed : return ; case NetworkErrorTimeout : return ; case NetworkErrorConnectionRefused : return <TEXT> ; case NetworkErrorNetworkUnreachable : return ; case",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "23b14f26b24b32c0f23e7ac9924e9bc520b795cf7c604b77e2ea16bf7857407b",
+    "path": "applications/services/network/network.h",
+    "source": "\"Host unreachable\"",
+    "translation": "\"Host nedostupny\"",
+    "context": "case NetworkErrorConnectionRefused : return ; case NetworkErrorNetworkUnreachable : return ; case NetworkErrorHostUnreachable : return <TEXT> ; case NetworkErrorInvalidConnection : return ; case",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "32cd97cd4a2e6878a759af1f0b6d297aa7fd587a1f16268655f17b1331d5b407",
+    "path": "applications/services/network/network.h",
+    "source": "\"Too many connections\"",
+    "translation": "\"Prilis mnoho spojeni\"",
+    "context": "case NetworkErrorSendFailed : return ; case NetworkErrorReceiveFailed : return ; case NetworkErrorMaxConnections : return <TEXT> ; case NetworkErrorInvalidProtocol : return ; case",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "3449d424949a48df4eb5470f8f425b9fa977057ca5af804082bdd4cdf8c89687",
+    "path": "applications/system/js_app/js_modules.c",
+    "source": "\"Incompatible script\"",
+    "translation": "\"Nekompatibilni skript\"",
+    "context": "; if ( ! js_internal_compat_ask_user ( message ) ) { JS_ERROR_AND_RETURN ( mjs , MJS_NOT_IMPLEMENTED_ERROR , <TEXT> ) ; } } } static const char",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "03d072e43f0ed58833b41dcba16227974d8e3245b4f3693a6ad704521ff8eeec",
+    "path": "applications/system/js_app/js_modules.c",
+    "source": "\"Incompatible script\"",
+    "translation": "\"Nekompatibilni skript\"",
+    "context": "; if ( ! js_internal_compat_ask_user ( ) ) { JS_ERROR_AND_RETURN ( mjs , MJS_NOT_IMPLEMENTED_ERROR , <TEXT> ) ; } } }",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "6f724b13df4b629de1e7868589a503fdeb24b964796419370bcef40fcab07679",
+    "path": "applications/system/js_app/modules/js_subghz/js_subghz.c",
+    "source": "\"Missing Preset\"",
+    "translation": "\"Chybi preset\"",
+    "context": "flipper_format_read_string ( fff_file , , temp_str ) ) { mjs_prepend_errorf ( mjs , MJS_INTERNAL_ERROR , <TEXT> ) ; break ; } FuriHalSubGhzPreset preset =",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "1b5d4b23e23365fd5e57c606b74d20e661972bc77a8a11f3928a05a750a7c604",
+    "path": "applications/system/js_app/modules/js_subghz/js_subghz.c",
+    "source": "\"Radio is already setup\"",
+    "translation": "\"Radio je jiz nastaveno\"",
+    "context": ") ; if ( js_subghz - > radio_device ) { mjs_prepend_errorf ( mjs , MJS_INTERNAL_ERROR , <TEXT> ) ; mjs_return ( mjs , MJS_UNDEFINED )",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "344e1a082cecfb02826e1e3433369c817c50b96731147fc5ab1fbd815896a25d",
+    "path": "applications/system/js_app/modules/js_usbdisk/js_usbdisk.c",
+    "source": "\"SCSI is already started\"",
+    "translation": "\"SCSI jiz bezi\"",
+    "context": ") ; if ( usbdisk - > usb ) { mjs_prepend_errorf ( mjs , MJS_INTERNAL_ERROR , <TEXT> ) ; mjs_return ( mjs , MJS_UNDEFINED )",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "cf9a73a0062a61dd698d6f1f19c065d133093526e0d07333c2b9f1972b7b274b",
+    "path": "applications/system/js_app/modules/js_usbdisk/js_usbdisk.c",
+    "source": "\"Wrong argument count\"",
+    "translation": "\"Chybny pocet argumentu\"",
+    "context": "; do { if ( mjs_nargs ( mjs ) ! = 2 ) { error = <TEXT> ; break ; } mjs_val_t path_arg = mjs_arg",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "9776cffc2b3fcb939f7c13725fdf135eb3b1ee0093de2656a2afcae7eb3e0fc8",
+    "path": "applications/system/js_app/modules/js_usbdisk/js_usbdisk.c",
+    "source": "\"Path must be a string\"",
+    "translation": "\"Cesta musi byt retezec\"",
+    "context": "mjs , 0 ) ; if ( ! mjs_is_string ( path_arg ) ) { error = <TEXT> ; break ; } size_t path_len = 0",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "75ff992ed0a9e3f0e2532d91320ff160fce98d38e4783201f4ab7b3ac2957c2c",
+    "path": "applications/system/js_app/modules/js_usbdisk/js_usbdisk.c",
+    "source": "\"Bad path argument\"",
+    "translation": "\"Chybny argument cesty\"",
+    "context": "= = 0 ) | | ( path = = NULL ) ) { error = <TEXT> ; break ; } furi_string_set_str ( image_path ,",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "2b7a39554571db7b2f3868a26e8807280b38b49982a3ab0eda6c69eb1cc0bb72",
+    "path": "applications/system/js_app/modules/js_usbdisk/js_usbdisk.c",
+    "source": "\"Size must be a number\"",
+    "translation": "\"Velikost musi byt cislo\"",
+    "context": "mjs , 1 ) ; if ( ! mjs_is_number ( size_arg ) ) { error = <TEXT> ; break ; } double requested = mjs_get_double",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "4fa30d8cf68593f65a1f9fad4833fb625e5a607d0e4a204fbe461c0ffd7a8b4c",
+    "path": "applications/system/js_app/modules/js_usbdisk/js_usbdisk.c",
+    "source": "\"Size out of range\"",
+    "translation": "\"Velikost mimo rozsah\"",
+    "context": "SCSI_BLOCK_SIZE ) | | ( requested > ( double ) UINT32_MAX ) ) { error = <TEXT> ; break ; } uint32_t size = (",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "b0a2f461f198f9429330e875421a3f47359e5221b2fd8dcaaf7fd8d4cd988589",
+    "path": "applications/system/js_app/modules/js_usbdisk/js_usbdisk.c",
+    "source": "\"Not enough space for the image\"",
+    "translation": "\"Malo mista pro obraz\"",
+    "context": ") | | ( storage_file_tell ( image ) ! = size ) ) { error = <TEXT> ; break ; } uint8_t * zeros =",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "401c94e752c52ebb0bb38ddd4354e1d44beb5c3ac070d7ae37d5eca057f4aa55",
+    "path": "applications/system/js_app/modules/js_usbdisk/js_usbdisk.c",
+    "source": "\"Wrong argument count\"",
+    "translation": "\"Chybny pocet argumentu\"",
+    "context": "; do { if ( mjs_nargs ( mjs ) ! = 1 ) { error = <TEXT> ; break ; } mjs_val_t path_arg = mjs_arg",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "aaca418d4fcf9f8bd051b6d6924f924c3f506fd5b2feb89c7c4863f68c952152",
+    "path": "applications/system/js_app/modules/js_usbdisk/js_usbdisk.c",
+    "source": "\"Bad path argument\"",
+    "translation": "\"Chybny argument cesty\"",
+    "context": "= = 0 ) | | ( path = = NULL ) ) { error = <TEXT> ; break ; } usbdisk - > path",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "f2edbaec67f157762db6734d1d723e002cf97746c283f994b7ee19d33f7099f4",
+    "path": "applications/system/sim800/helpers/sim800_at.c",
+    "source": "\"Not registered\"",
+    "translation": "\"Neprihlaseno\"",
+    "context": ", FuriString * out ) { static const char * const text [ ] = { <TEXT> , , , ,",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "7f95435375525d168ce1d8dc514681696b2b36c94ea465380c53de73eef72ace",
+    "path": "applications/system/sim800/helpers/sim800_at.c",
+    "source": "\"Home network\"",
+    "translation": "\"Domaci sit\"",
+    "context": "* out ) { static const char * const text [ ] = { , <TEXT> , , , ,",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "3997366dc9a48e468d2efdacab20cd17d41c38b328750d81ed91c0694729c369",
+    "path": "applications/system/sim800/helpers/sim800_at.c",
+    "source": "\"Searching\"",
+    "translation": "\"Hledani\"",
+    "context": ") { static const char * const text [ ] = { , , <TEXT> , , , , }",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "300cde8617e0e9249a6ed97aec186ba1d8d31a28ce8c802d1d57ca77e85f280f",
+    "path": "applications/system/sim800/helpers/sim800_at.c",
+    "source": "\"Denied\"",
+    "translation": "\"Odmitnuto\"",
+    "context": "static const char * const text [ ] = { , , , <TEXT> , , , } ; FuriString",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "c1e49dfd5747b8d3f712fdfd7abba907b3c7c5324e7316d86d3ef31fb33b3e79",
+    "path": "applications/system/sim800/helpers/sim800_at.c",
+    "source": "\"Unknown\"",
+    "translation": "\"Nezname\"",
+    "context": "char * const text [ ] = { , , , , <TEXT> , , } ; FuriString * value",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "b4034eabb885463e9c9f18f7fcee38faa618842ea3b331403ed4495e954624d0",
+    "path": "applications/system/sim800/helpers/sim800_at.c",
+    "source": "\"Unknown\"",
+    "translation": "\"Nezname\"",
+    "context": "out , ( stat < COUNT_OF ( text ) ) ? text [ stat ] : <TEXT> ) ; } } furi_string_free ( value )",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "ab0c6139bfcf6d3af03e3c4293340c1375752c294580626914920db55fcfa4f2",
+    "path": "applications/system/sim800/helpers/sim800_at.c",
+    "source": "\"Ready\"",
+    "translation": "\"Pripraveno\"",
+    "context": "( furi_string_cmp_str ( value , ) = = 0 ) { furi_string_set_str ( out , <TEXT> ) ; } else { furi_string_set ( out",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "98473f23e3b0be7fbc592e9d07e80523439b0762b26f4a0b3b627edaadc04154",
+    "path": "applications/system/sim800/helpers/sim800_at.c",
+    "source": "\"No SIM\"",
+    "translation": "\"Chybi SIM\"",
+    "context": "{ furi_string_set ( out , value ) ; } } else { furi_string_set_str ( out , <TEXT> ) ; } furi_string_free ( value ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "24abc4ece8e71f5ae654e78c3c30887b6cd7f4f10f50b0abd3925ecbede3cada",
+    "path": "applications/system/sim800/helpers/sim800_settings.c",
+    "source": "\"Off\"",
+    "translation": "\"Vyp\"",
+    "context": ", , } ; const char * const sim800_settings_pwrkey_names [ SIM800_PWRKEY_COUNT ] = { <TEXT> , , , ,",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "204f7e131bbe7c902c8687d21229a88ba3ead6e89f010415b8ad8a63fd9ffdb6",
+    "path": "applications/system/sim800/plugins/sim800_sms_plugin.c",
+    "source": "\"SMS inbox (%u)\"",
+    "translation": "\"Prijate SMS (%u)\"",
+    "context": "- > count > 0 ) { snprintf ( header , sizeof ( header ) , <TEXT> , ( unsigned ) inbox - > count",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "abbf3e19e7a1e4e622ef24d99ba3cbcc0ac4dcfc141e549fc4d9ced98be1ceed",
+    "path": "applications/system/sim800/plugins/sim800_sms_plugin.c",
+    "source": "\"SMS inbox\"",
+    "translation": "\"Prijate SMS\"",
+    "context": "> count ) ; } else { snprintf ( header , sizeof ( header ) , <TEXT> ) ; } canvas_set_font ( canvas , FontPrimary",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "5ee4cab60c2b4f84e0a2a069b5235e58c5796f0eb99a77f7d47dff8dd8661a63",
+    "path": "applications/system/sim800/plugins/sim800_sms_plugin.c",
+    "source": "\"Inbox is empty\"",
+    "translation": "\"Zadne prijate SMS\"",
+    "context": "= ( status_text & & status_text [ 0 ] ! = '\\0' ) ? status_text : <TEXT> ; sim800_utf8_layout ( msg , SMS_READER_COLS , canvas",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "160a155d1fd9585bc3a2b37ed36e61b96024d8594fc5bce062b10464be3807ec",
+    "path": "applications/system/sim800/plugins/sim800_sms_plugin.c",
+    "source": "\"Refresh\"",
+    "translation": "\"Obnovit\"",
+    "context": "canvas , ColorBlack ) ; canvas_set_font ( canvas , FontSecondary ) ; elements_button_right ( canvas , <TEXT> ) ; } static uint16_t sim800_sms_draw_reader ( Canvas",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "6280098474bba368f2be9992b15694a82d0b2a5ab6a4e503d3742e0019439a0c",
+    "path": "applications/system/sim800/plugins/sim800_sms_plugin.c",
+    "source": "\"Reply\"",
+    "translation": "\"Odpoved\"",
+    "context": "+ 1 ) ; } canvas_set_font ( canvas , FontSecondary ) ; elements_button_left ( canvas , <TEXT> ) ; elements_button_right ( canvas , )",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "e592d42c788b4171d08ff6a8153d8c0f4aa09f62586cf2f867782b6d2143fa76",
+    "path": "applications/system/sim800/plugins/sim800_sms_plugin.c",
+    "source": "\"Delete\"",
+    "translation": "\"Smazat\"",
+    "context": "canvas , FontSecondary ) ; elements_button_left ( canvas , ) ; elements_button_right ( canvas , <TEXT> ) ; } return total ; } static",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "3cfe9a9de492ccc262d66064f85b90427acc36bef9d4b04e427587f50d343ae5",
+    "path": "applications/system/sim800/scenes/sim800_scene_advanced.c",
+    "source": "\"Advanced\"",
+    "translation": "\"Pokrocile\"",
+    "context": "; submenu_reset ( app - > submenu ) ; submenu_set_header ( app - > submenu , <TEXT> ) ; submenu_add_item ( app - > submenu",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "a711998880dee001720026c4d16b7ff3cb2e18aca5fec56678535aad48a44129",
+    "path": "applications/system/sim800/scenes/sim800_scene_advanced.c",
+    "source": "\"Device info\"",
+    "translation": "\"Info zarizeni\"",
+    "context": "( app - > submenu , ) ; submenu_add_item ( app - > submenu , <TEXT> , SubmenuIndexDeviceInfo , sim800_submenu_callback , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "244eaae8b443be24021ccc1073092faead687eed47ebe3f2f2daab7893112883",
+    "path": "applications/system/sim800/scenes/sim800_scene_advanced.c",
+    "source": "\"Network info\"",
+    "translation": "\"Info site\"",
+    "context": ", SubmenuIndexDeviceInfo , sim800_submenu_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , SubmenuIndexNetworkInfo , sim800_submenu_callback , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "abffa108aecbf2251f2819b7a8d58408454cf85b52b6add95796e469823a15c0",
+    "path": "applications/system/sim800/scenes/sim800_scene_advanced.c",
+    "source": "\"SMS inbox\"",
+    "translation": "\"Prijate SMS\"",
+    "context": ", SubmenuIndexNetworkInfo , sim800_submenu_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , SubmenuIndexInbox , sim800_submenu_callback , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "2955581a730a754bb78a65d2d87b2749c8a8a7e34be4608566edb7445db74b62",
+    "path": "applications/system/sim800/scenes/sim800_scene_advanced.c",
+    "source": "\"History\"",
+    "translation": "\"Historie\"",
+    "context": ", SubmenuIndexInbox , sim800_submenu_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , SubmenuIndexHistory , sim800_submenu_callback , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "a11b5b98e16e05ba341a798836783a8c8f68d2996754872462bfbf24fcd29ace",
+    "path": "applications/system/sim800/scenes/sim800_scene_advanced.c",
+    "source": "\"USSD code\"",
+    "translation": "\"Kod USSD\"",
+    "context": ", SubmenuIndexHistory , sim800_submenu_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , SubmenuIndexUssd , sim800_submenu_callback , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "554072aae894c0b846260aa1a64c5b2c6499498030d1b9b73185aaa7cfdc1daa",
+    "path": "applications/system/sim800/scenes/sim800_scene_advanced.c",
+    "source": "\"DTMF tones\"",
+    "translation": "\"Tony DTMF\"",
+    "context": ", SubmenuIndexUssd , sim800_submenu_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , SubmenuIndexDtmf , sim800_submenu_callback , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "9cbe29984f4201ca960c0113973749f7e380019e371602eac08c7a77424a8e2e",
+    "path": "applications/system/sim800/scenes/sim800_scene_advanced.c",
+    "source": "\"Audio\"",
+    "translation": "\"Zvuk\"",
+    "context": ", SubmenuIndexDtmf , sim800_submenu_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , SubmenuIndexAudio , sim800_submenu_callback , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "0eef854f73cd60079991ec33b21014c709e23b66f40acf52f7d8281df9e4b79f",
+    "path": "applications/system/sim800/scenes/sim800_scene_advanced.c",
+    "source": "\"AT terminal\"",
+    "translation": "\"Terminal AT\"",
+    "context": ", SubmenuIndexAudio , sim800_submenu_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , SubmenuIndexTerminal , sim800_submenu_callback , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "c962a18b177ed9efe60b7cb451a6e02685cabfe5f01374d0729af5d34e0900cb",
+    "path": "applications/system/sim800/scenes/sim800_scene_advanced.c",
+    "source": "\"Detect baud\"",
+    "translation": "\"Zjistit rychlost\"",
+    "context": ", SubmenuIndexTerminal , sim800_submenu_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , SubmenuIndexDetect , sim800_submenu_callback , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "81a68825906f59469f460d73a401a2d92d66d064d666f6387810d8926269bb73",
+    "path": "applications/system/sim800/scenes/sim800_scene_advanced.c",
+    "source": "\"Set module baud\"",
+    "translation": "\"Rychlost modulu\"",
+    "context": ", SubmenuIndexDetect , sim800_submenu_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , SubmenuIndexSetBaud , sim800_submenu_callback , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "d21d5c24456fe794f658f9ae1ecbeb309ec6b2e0ebeb103b9ee5b67aeb47eb77",
+    "path": "applications/system/sim800/scenes/sim800_scene_advanced.c",
+    "source": "\"Power & reset\"",
+    "translation": "\"Napajeni a reset\"",
+    "context": ", SubmenuIndexSetBaud , sim800_submenu_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , SubmenuIndexPower , sim800_submenu_callback , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "8cde7e501ab9071bfad0ddacc51f66178d446b1baabd8d986cb80729eb2419fd",
+    "path": "applications/system/sim800/scenes/sim800_scene_audio.c",
+    "source": "\"Main\"",
+    "translation": "\"Hlavni\"",
+    "context": ", AudioIndexChannel , } AudioIndex ; static const char * const audio_channel_names [ ] = { <TEXT> , } ; static uint8_t sim800_audio_read (",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "8c7362be9d2c9ad1ffb3c10434aa6cba9545a071e306cca1c5c00b0ad7cf2cb7",
+    "path": "applications/system/sim800/scenes/sim800_scene_audio.c",
+    "source": "\"Aux\"",
+    "translation": "\"Pomocny\"",
+    "context": ", } AudioIndex ; static const char * const audio_channel_names [ ] = { , <TEXT> } ; static uint8_t sim800_audio_read ( Sim800App *",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "612fbf8c60d7093167e347e957fb7434e02e7d1378c387118e6ba27b91e72f7d",
+    "path": "applications/system/sim800/scenes/sim800_scene_audio.c",
+    "source": "\"Speaker\"",
+    "translation": "\"Hlasitost\"",
+    "context": "> 10 ) vol_idx = 10 ; item = variable_item_list_add ( app - > var_item_list , <TEXT> , 11 , sim800_audio_volume_changed , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "17bb63550cd07df23ff3fee711f24d0457fd31ee7f009650071519061c83f2a6",
+    "path": "applications/system/sim800/scenes/sim800_scene_audio.c",
+    "source": "\"Ringer\"",
+    "translation": "\"Vyzvaneni\"",
+    "context": "> 10 ) ringer_idx = 10 ; item = variable_item_list_add ( app - > var_item_list , <TEXT> , 11 , sim800_audio_ringer_changed , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "ca7ab2c5f86d566da05308ac23f8656aa33857b32944691d7c61671cfa7fb050",
+    "path": "applications/system/sim800/scenes/sim800_scene_audio.c",
+    "source": "\"Mic gain\"",
+    "translation": "\"Zisk mikr.\"",
+    "context": "variable_item_set_current_value_text ( item , text ) ; item = variable_item_list_add ( app - > var_item_list , <TEXT> , 16 , sim800_audio_mic_changed , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "f7c4926a7aff5b9f4d94c7c6f36fa15a0838578b9fbe9c9236a585e6f030e359",
+    "path": "applications/system/sim800/scenes/sim800_scene_audio.c",
+    "source": "\"Channel\"",
+    "translation": "\"Kanal\"",
+    "context": "variable_item_set_current_value_text ( item , text ) ; item = variable_item_list_add ( app - > var_item_list , <TEXT> , COUNT_OF ( audio_channel_names ) , sim800_audio_channel_changed ,",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "f7696269f7cd40cc5c0ee13ccd61125598623c7a833a5eff5db09a4b35279582",
+    "path": "applications/system/sim800/scenes/sim800_scene_audio.c",
+    "source": "\"Audio\"",
+    "translation": "\"Zvuk\"",
+    "context": "scene_manager_set_scene_state ( app - > scene_manager , Sim800SceneAudio , 0 ) ; sim800_show_busy ( app , <TEXT> , ) ; sim800_task_start ( app ,",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "955adbdb993c4514c8ba96d473eece398501b2f6b0a1518659787b1f0a491f42",
+    "path": "applications/system/sim800/scenes/sim800_scene_audio.c",
+    "source": "\"Reading...\"",
+    "translation": "\"Nacitam...\"",
+    "context": "app - > scene_manager , Sim800SceneAudio , 0 ) ; sim800_show_busy ( app , , <TEXT> ) ; sim800_task_start ( app , sim800_audio_task )",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "3fe47b21bb3a905d61182046492b87f79b88392164205ab6879f00d4663f11f7",
+    "path": "applications/system/sim800/scenes/sim800_scene_basic.c",
+    "source": "\"Basic\"",
+    "translation": "\"Zakladni\"",
+    "context": "; submenu_reset ( app - > submenu ) ; submenu_set_header ( app - > submenu , <TEXT> ) ; submenu_add_item ( app - > submenu",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "adbf5bcf3bcaf7e1eb526d2473bede0ce363e1be97a0ce7185ec96628e55029c",
+    "path": "applications/system/sim800/scenes/sim800_scene_basic.c",
+    "source": "\"Call\"",
+    "translation": "\"Volat\"",
+    "context": "( app - > submenu , ) ; submenu_add_item ( app - > submenu , <TEXT> , SubmenuIndexCall , sim800_submenu_callback , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "bcf1603cead52f14f9a22d2b587abe18972106080005b82e8ec6855701a63178",
+    "path": "applications/system/sim800/scenes/sim800_scene_basic.c",
+    "source": "\"Status\"",
+    "translation": "\"Stav\"",
+    "context": ", SubmenuIndexSms , sim800_submenu_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , SubmenuIndexStatus , sim800_submenu_callback , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "3e51284f85bdffa0aac1994422c4551d8fc131bdb3f05ecd0662e4757707b648",
+    "path": "applications/system/sim800/scenes/sim800_scene_detect.c",
+    "source": "\"Detecting\"",
+    "translation": "\"Hledam\"",
+    "context": "( void * context ) { Sim800App * app = context ; sim800_show_busy ( app , <TEXT> , ) ; sim800_task_start ( app ,",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "e18434e5618fdc5fde83ec9c3aca470dc13e07c092999570782af1bba109a92e",
+    "path": "applications/system/sim800/scenes/sim800_scene_detect.c",
+    "source": "\"Trying baud rates...\"",
+    "translation": "\"Zkousim rychlosti...\"",
+    "context": "* context ) { Sim800App * app = context ; sim800_show_busy ( app , , <TEXT> ) ; sim800_task_start ( app , sim800_detect_task )",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "7559c610cbf17bf3407a794a846b66b5adcb9c65f5d27a951fbe9902cb982583",
+    "path": "applications/system/sim800/scenes/sim800_scene_detect.c",
+    "source": "\"Found\"",
+    "translation": "\"Nalezeno\"",
+    "context": "> popup ) ; popup_set_header ( app - > popup , app - > last_ok ? <TEXT> : , 64 , 18 , AlignCenter",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "d5e93ae8a3f9115cb5821a42b20d4dfedbadbb19e904764d6aab6216a3af4937",
+    "path": "applications/system/sim800/scenes/sim800_scene_detect.c",
+    "source": "\"No module\"",
+    "translation": "\"Zadny modul\"",
+    "context": ") ; popup_set_header ( app - > popup , app - > last_ok ? : <TEXT> , 64 , 18 , AlignCenter , AlignTop",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "f2a55bb7c5b5c112884c189b7b7bc3e41e1696ba1f2f22d8b573ddbc412648a1",
+    "path": "applications/system/sim800/scenes/sim800_scene_detect.c",
+    "source": "\"Check wiring and power\"",
+    "translation": "\"Over zapojeni a napajeni\"",
+    "context": "( app - > popup , app - > last_ok ? app - > popup_text : <TEXT> , 64 , 36 , AlignCenter , AlignTop",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "1b8d7b385882a3727f17e9571d91b86131684546bd0d5d3e6c78cd3684afa804",
+    "path": "applications/system/sim800/scenes/sim800_scene_device_info.c",
+    "source": "\"No module on the UART.\\nCheck Settings.\"",
+    "translation": "\"Na UART neni modul.\\nOver nastaveni.\"",
+    "context": "uart ) ; if ( ! app - > last_ok ) { furi_string_set_str ( out , <TEXT> ) ; return ; } FuriString * value",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "ca21e7056112febd50966c939b51c1c6dc6a876c8b2c41dc222ed701c6b5cb97",
+    "path": "applications/system/sim800/scenes/sim800_scene_device_info.c",
+    "source": "\"Maker: \"",
+    "translation": "\"Vyrobce: \"",
+    "context": "; return ; } FuriString * value = furi_string_alloc ( ) ; sim800_info_row ( out , <TEXT> , app - > uart , )",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "c824729f092cde5cf61274568caeee86d4aa40ac08654746646a7ae51cf409a3",
+    "path": "applications/system/sim800/scenes/sim800_scene_device_info.c",
+    "source": "\"Power: %s\\n\"",
+    "translation": "\"Napajeni: %s\\n\"",
+    "context": ") ; sim800_at_power ( app - > uart , value ) ; furi_string_cat_printf ( out , <TEXT> , furi_string_get_cstr ( value ) ) ; furi_string_free",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "d8e7ff9a43d6def7b0c72e3ae1df8ec5dec1aab691b7b9c3a94ace6ebac60426",
+    "path": "applications/system/sim800/scenes/sim800_scene_device_info.c",
+    "source": "\"Device info\"",
+    "translation": "\"Info zarizeni\"",
+    "context": "( void * context ) { Sim800App * app = context ; sim800_show_busy ( app , <TEXT> , ) ; sim800_task_start ( app ,",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "24bf39c7eb89352c97c17d32160f77facacdcc4e042565fbdfff0bb936a5a8de",
+    "path": "applications/system/sim800/scenes/sim800_scene_device_info.c",
+    "source": "\"Reading...\"",
+    "translation": "\"Nacitam...\"",
+    "context": "* context ) { Sim800App * app = context ; sim800_show_busy ( app , , <TEXT> ) ; sim800_task_start ( app , sim800_device_info_task )",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "3cae8dd37fb6cf08ac3fa69208e16b171ecf843881513c0b34261aea199e37a6",
+    "path": "applications/system/sim800/scenes/sim800_scene_dtmf.c",
+    "source": "\"DTMF digits\"",
+    "translation": "\"Znaky DTMF\"",
+    "context": "; sim800_text_input_reset ( app - > text_input ) ; sim800_text_input_set_header_text ( app - > text_input , <TEXT> ) ; sim800_text_input_set_minimum_length ( app - > text_input",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "9bdabdc7c90686bd748ad0b3e6562de2d8916586beb9a4367ca865fa0dd3a7f4",
+    "path": "applications/system/sim800/scenes/sim800_scene_dtmf.c",
+    "source": "\"Sent\"",
+    "translation": "\"Odeslano\"",
+    "context": "( app - > popup , ( app - > task_result = = Sim800AtResultOk ) ? <TEXT> : , 64 , 20 , AlignCenter",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "b6732c48ebdbf36410b347276407410fff228dcfdf083f18c536774f3cb1843a",
+    "path": "applications/system/sim800/scenes/sim800_scene_dtmf.c",
+    "source": "\"Failed\"",
+    "translation": "\"Selhalo\"",
+    "context": "- > popup , ( app - > task_result = = Sim800AtResultOk ) ? : <TEXT> , 64 , 20 , AlignCenter , AlignTop",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "b9d872d3f235ac84ca9af8de10193c9b385b4e969da0b712d2eb9caa9711bddc",
+    "path": "applications/system/sim800/scenes/sim800_scene_dtmf.c",
+    "source": "\"Tones need an active call\"",
+    "translation": "\"Tony vyzaduji hovor\"",
+    "context": "( app - > popup , ( app - > task_result = = Sim800AtResultOk ) ? <TEXT> : sim800_at_result_text ( app - > task_result )",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "c5a2959476ad189056b485cf38abdc6aa5a58975821f5b937e62ec891c764c3d",
+    "path": "applications/system/sim800/scenes/sim800_scene_entry_edit.c",
+    "source": "\"Delete entry?\"",
+    "translation": "\"Smazat zaznam?\"",
+    "context": "* app ) { DialogMessage * message = dialog_message_alloc ( ) ; dialog_message_set_header ( message , <TEXT> , 64 , 4 , AlignCenter , AlignTop",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "7a9dba518db2c997b0b07e5529aa757d215c3aa4db76928870c83a40f40a4ed7",
+    "path": "applications/system/sim800/scenes/sim800_scene_entry_edit.c",
+    "source": "\"Cancel\"",
+    "translation": "\"Zrusit\"",
+    "context": "entry_name ) , 64 , 28 , AlignCenter , AlignCenter ) ; dialog_message_set_buttons ( message , <TEXT> , NULL , ) ; DialogMessageButton answer",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "8b3cda71558b2db1c1e231e470f6ca89c0a8c4ae8011308f62935913de2dd472",
+    "path": "applications/system/sim800/scenes/sim800_scene_entry_edit.c",
+    "source": "\"Delete\"",
+    "translation": "\"Smazat\"",
+    "context": ", 28 , AlignCenter , AlignCenter ) ; dialog_message_set_buttons ( message , , NULL , <TEXT> ) ; DialogMessageButton answer = dialog_message_show ( app",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "38cb9ebfa463a1dc7337efe5dab066525f18e7bda9db77d8c77da293ce77611a",
+    "path": "applications/system/sim800/scenes/sim800_scene_entry_edit.c",
+    "source": "\"Change number\"",
+    "translation": "\"Zmenit cislo\"",
+    "context": "furi_string_get_cstr ( app - > entry_name ) ) ; submenu_add_item ( app - > submenu , <TEXT> , SubmenuIndexChangeNumber , sim800_submenu_callback , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "941a84f72b27f28660b93547f2c4eaac9a47e32ef0c6624fbefb3e25a7cffbfc",
+    "path": "applications/system/sim800/scenes/sim800_scene_entry_edit.c",
+    "source": "\"Rename\"",
+    "translation": "\"Prejmenovat\"",
+    "context": ", SubmenuIndexChangeNumber , sim800_submenu_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , SubmenuIndexRename , sim800_submenu_callback , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "ae262fc3b574eb7a1029246f5c2aee9b8dc69d487c604b00a5d33071fd7b5adb",
+    "path": "applications/system/sim800/scenes/sim800_scene_entry_edit.c",
+    "source": "\"Delete\"",
+    "translation": "\"Smazat\"",
+    "context": ", SubmenuIndexRename , sim800_submenu_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , SubmenuIndexDelete , sim800_submenu_callback , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "b80bff86b574bd6a7213c894e79b0a5a1d7b58acd070506eb22897eeaaa72f1f",
+    "path": "applications/system/sim800/scenes/sim800_scene_history.c",
+    "source": "\"History\"",
+    "translation": "\"Historie\"",
+    "context": "{ submenu_reset ( app - > submenu ) ; submenu_set_header ( app - > submenu , <TEXT> ) ; submenu_add_item ( app - > submenu",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "554af6632024a5b572fa66e568e89d01f0a634830e09ab34061d5045ef02b38a",
+    "path": "applications/system/sim800/scenes/sim800_scene_history.c",
+    "source": "\"Incoming calls\"",
+    "translation": "\"Prichozi hovory\"",
+    "context": "( app - > submenu , ) ; submenu_add_item ( app - > submenu , <TEXT> , SubmenuIndexCalls , sim800_submenu_callback , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "a9592c249ea3d1fedb172721375f898ebaaeac26157a7cabfb82121d155913fa",
+    "path": "applications/system/sim800/scenes/sim800_scene_history.c",
+    "source": "\"Incoming SMS\"",
+    "translation": "\"Prichozi SMS\"",
+    "context": ", SubmenuIndexCalls , sim800_submenu_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , SubmenuIndexSms , sim800_submenu_callback , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "d509bc4cee8ef3adf05c902ebf74e720acc57ae35346de8753072d2180ae1ad9",
+    "path": "applications/system/sim800/scenes/sim800_scene_history.c",
+    "source": "\"Clear history\"",
+    "translation": "\"Smazat historii\"",
+    "context": ", SubmenuIndexSms , sim800_submenu_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , SubmenuIndexClear , sim800_submenu_callback , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "d89924b926399b261efc4156c1e8aa1fb40de6c0a20c6d86c9197dd02e595eef",
+    "path": "applications/system/sim800/scenes/sim800_scene_history.c",
+    "source": "\"Nothing logged yet.\"",
+    "translation": "\"Historie je prazdna.\"",
+    "context": "text_box_store , ( int32_t ) kind ) ) { furi_string_set_str ( app - > text_box_store , <TEXT> ) ; } scene_manager_set_scene_state ( app - >",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "58d1a453c411a920352365ed3b5174bdf3370998d68b65b9390c0bde2b87d768",
+    "path": "applications/system/sim800/scenes/sim800_scene_history.c",
+    "source": "\"Incoming SMS\"",
+    "translation": "\"Prichozi SMS\"",
+    "context": "- > sms_view , NULL , NULL ) ; sim800_sms_view_set_text ( app - > sms_view , <TEXT> , furi_string_get_cstr ( app - > text_box_store )",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "321e7973f998c7bebedca46f87e1683464c08afa5fdd2e88dd1b7ea36d8d1dda",
+    "path": "applications/system/sim800/scenes/sim800_scene_inbox.c",
+    "source": "\"Reading %lu/%lu...\"",
+    "translation": "\"Ctu %lu/%lu...\"",
+    "context": "} snprintf ( app - > popup_text , sizeof ( app - > popup_text ) , <TEXT> , ( unsigned long ) found_slots , (",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "495faa1c5e90a9146f0de54343151047fde44d9dcd203cde1ecf4bc6aebbb690",
+    "path": "applications/system/sim800/scenes/sim800_scene_inbox.c",
+    "source": "\"Inbox is empty\"",
+    "translation": "\"Zadne prijate SMS\"",
+    "context": "task_result = = Sim800AtResultOk | | app - > inbox_loaded ) { furi_string_set_str ( out , <TEXT> ) ; return ; } furi_string_set ( out",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "c1417ead98d134693089f5da416083dbfa94cd2880b1b343c7173ef088b9b05b",
+    "path": "applications/system/sim800/scenes/sim800_scene_inbox.c",
+    "source": "\"SMS inbox\"",
+    "translation": "\"Prijate SMS\"",
+    "context": "} submenu_reset ( app - > submenu ) ; submenu_set_header ( app - > submenu , <TEXT> ) ; submenu_add_item ( app - > submenu",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "fb88fba1ba83b733af5ad167eea8a7503f4c92688b980b1b03f71dc38bf1b366",
+    "path": "applications/system/sim800/scenes/sim800_scene_inbox.c",
+    "source": "\"Refresh\"",
+    "translation": "\"Obnovit\"",
+    "context": "( app - > submenu , ) ; submenu_add_item ( app - > submenu , <TEXT> , SIM800_INBOX_REFRESH_ITEM , sim800_submenu_callback , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "55ea3c8daf3b6edeff0dadfa82a357460bacf9150d130448a39ce7386be5378e",
+    "path": "applications/system/sim800/scenes/sim800_scene_inbox.c",
+    "source": "\"Reading...\"",
+    "translation": "\"Nacitam...\"",
+    "context": "; snprintf ( app - > popup_text , sizeof ( app - > popup_text ) , <TEXT> ) ; sim800_show_busy ( app , ,",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "b36fcc605502e1907473bb17d679fe2ef49a3c59b7e9364d72b7abe6ef3a43a4",
+    "path": "applications/system/sim800/scenes/sim800_scene_inbox.c",
+    "source": "\"SMS inbox\"",
+    "translation": "\"Prijate SMS\"",
+    "context": ", sizeof ( app - > popup_text ) , ) ; sim800_show_busy ( app , <TEXT> , app - > popup_text ) ; sim800_task_start",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "58dd80989181651838adb7880faafe276ea7c4e589b0f2c73442cee338013d83",
+    "path": "applications/system/sim800/scenes/sim800_scene_network_info.c",
+    "source": "\"No module on the UART.\\nCheck Settings.\"",
+    "translation": "\"Na UART neni modul.\\nOver nastaveni.\"",
+    "context": "uart ) ; if ( ! app - > last_ok ) { furi_string_set_str ( out , <TEXT> ) ; return ; } FuriString * value",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "7e6ca0c2dc403919250a7c847c45087535aecf7bc11c988fc5a93556da1a6bfe",
+    "path": "applications/system/sim800/scenes/sim800_scene_network_info.c",
+    "source": "\"Carrier: %s\\n\"",
+    "translation": "\"Operator: %s\\n\"",
+    "context": ") ; sim800_at_operator ( app - > uart , value ) ; furi_string_cat_printf ( out , <TEXT> , furi_string_get_cstr ( value ) ) ; uint8_t",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "5050c89b8f0047bfce661dc73514d21f9801b551d680d95a4b53450c43ce4d55",
+    "path": "applications/system/sim800/scenes/sim800_scene_network_info.c",
+    "source": "\"Signal: no reading\\n\"",
+    "translation": "\"Signal: bez udaju\\n\"",
+    "context": "- > uart ) ; if ( rssi > 31 ) { furi_string_cat_str ( out , <TEXT> ) ; } else { furi_string_cat_printf ( out",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "3446eb403f9e8ffa02024ff1864477f908724249584f4e3a8d3ff76100234aff",
+    "path": "applications/system/sim800/scenes/sim800_scene_network_info.c",
+    "source": "\"Network: %s\\n\"",
+    "translation": "\"Sit: %s\\n\"",
+    "context": "; } sim800_at_registration ( app - > uart , value ) ; furi_string_cat_printf ( out , <TEXT> , furi_string_get_cstr ( value ) ) ; if",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "7326e7385ad1f89d24b6364512931dbd0ff7e323f1b236380f4f1ce95578733d",
+    "path": "applications/system/sim800/scenes/sim800_scene_network_info.c",
+    "source": "\"Time: %s\\n\"",
+    "translation": "\"Cas: %s\\n\"",
+    "context": ", , value ) ) { sim800_unquote ( value ) ; furi_string_cat_printf ( out , <TEXT> , furi_string_get_cstr ( value ) ) ; }",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "2ad23f6c22835ec463ecdd7803e00547bfc9e449406f227ccb799ecd272b789c",
+    "path": "applications/system/sim800/scenes/sim800_scene_network_info.c",
+    "source": "\"Own number: %s\\n\"",
+    "translation": "\"Vlastni cislo: %s\\n\"",
+    "context": "( furi_string_get_cstr ( value ) , 1 , number ) ) { furi_string_cat_printf ( out , <TEXT> , furi_string_get_cstr ( number ) ) ; }",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "61de798500b0adadaf04401e950a983632b6c9a4fa836a34cb2d9391e0d6e103",
+    "path": "applications/system/sim800/scenes/sim800_scene_network_info.c",
+    "source": "\"SMS centre: %s\\n\"",
+    "translation": "\"SMS centrum: %s\\n\"",
+    "context": "( furi_string_get_cstr ( value ) , 0 , centre ) ) { furi_string_cat_printf ( out , <TEXT> , furi_string_get_cstr ( centre ) ) ; }",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "e2a6b8af821676136613b8bde97c371e60999732a922e1af89984179a9cb2e12",
+    "path": "applications/system/sim800/scenes/sim800_scene_network_info.c",
+    "source": "\"Power: %s\\n\"",
+    "translation": "\"Napajeni: %s\\n\"",
+    "context": "; } sim800_at_power ( app - > uart , value ) ; furi_string_cat_printf ( out , <TEXT> , furi_string_get_cstr ( value ) ) ; furi_string_free",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "97427be2b6217775484752f1f3c3d8efbf4ea6810b1192835a4b6ae75e5e92f9",
+    "path": "applications/system/sim800/scenes/sim800_scene_network_info.c",
+    "source": "\"Network info\"",
+    "translation": "\"Info site\"",
+    "context": "( void * context ) { Sim800App * app = context ; sim800_show_busy ( app , <TEXT> , ) ; sim800_task_start ( app ,",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "63dea0c28162cf7ccf535875701cf888c7145b515bb51c2bb2cafe1a1840c9b2",
+    "path": "applications/system/sim800/scenes/sim800_scene_network_info.c",
+    "source": "\"Reading...\"",
+    "translation": "\"Nacitam...\"",
+    "context": "* context ) { Sim800App * app = context ; sim800_show_busy ( app , , <TEXT> ) ; sim800_task_start ( app , sim800_network_info_task )",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "92750bd334342e80dc17bae5099811e5213892af7618a54c874a7abe52d1d777",
+    "path": "applications/system/sim800/scenes/sim800_scene_number_input.c",
+    "source": "\"Number for SMS\"",
+    "translation": "\"Cislo pro SMS\"",
+    "context": "SIM800_NUMBER_MAX ) ; sim800_text_input_reset ( app - > text_input ) ; const char * header = <TEXT> ; if ( app - > mode =",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "09745df6f0f6eb2c6752d8538b2f7bc5ec4be5e0d360bf68f9fdccc22aa77a5f",
+    "path": "applications/system/sim800/scenes/sim800_scene_number_input.c",
+    "source": "\"Number to call\"",
+    "translation": "\"Volane cislo\"",
+    "context": "= ; if ( app - > mode = = Sim800ModeCall ) { header = <TEXT> ; } else if ( app - >",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "ef7f71e29aff712f24bfdd59547a024b83654ae9eb6062374650bce443b6ab3b",
+    "path": "applications/system/sim800/scenes/sim800_scene_number_input.c",
+    "source": "\"Change number\"",
+    "translation": "\"Zmenit cislo\"",
+    "context": "; } else if ( app - > mode = = Sim800ModeEditNumber ) { header = <TEXT> ; } else if ( app - >",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "295c5683fc39541a88cd808b116fef23d37f9045fac62a28763dafdefd1ccac0",
+    "path": "applications/system/sim800/scenes/sim800_scene_number_input.c",
+    "source": "\"New number\"",
+    "translation": "\"Nove cislo\"",
+    "context": "; } else if ( app - > mode = = Sim800ModeNewEntry ) { header = <TEXT> ; } sim800_text_input_set_header_text ( app - > text_input",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "9f1c093decf32e9b1847272f79f3c197f662421eb5864400f3e39fdae952c796",
+    "path": "applications/system/sim800/scenes/sim800_scene_number_source.c",
+    "source": "\"Type a number\"",
+    "translation": "\"Zadat cislo\"",
+    "context": "( app - > submenu , ) ; submenu_add_item ( app - > submenu , <TEXT> , SubmenuIndexType , sim800_submenu_callback , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "004dd36712bf5ee077ce03d5813b0c97286fa9e94ec32c5bb40412636859c442",
+    "path": "applications/system/sim800/scenes/sim800_scene_number_source.c",
+    "source": "\"Saved numbers\"",
+    "translation": "\"Ulozena cisla\"",
+    "context": ", SubmenuIndexType , sim800_submenu_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , SubmenuIndexSaved , sim800_submenu_callback , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "443bc99038e2ba2ee65f81e637234841e0b7ad74a4612d17f2a035f8b2f4d1fe",
+    "path": "applications/system/sim800/scenes/sim800_scene_power.c",
+    "source": "\"Power & reset\"",
+    "translation": "\"Napajeni a reset\"",
+    "context": "{ submenu_reset ( app - > submenu ) ; submenu_set_header ( app - > submenu , <TEXT> ) ; submenu_add_item ( app - > submenu",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "8a5890350c4de2b192cb910b6c095a7c64ab3bcb4e0959246faf7f27477d276f",
+    "path": "applications/system/sim800/scenes/sim800_scene_power.c",
+    "source": "\"Power on (PWRKEY)\"",
+    "translation": "\"Zapnout (PWRKEY)\"",
+    "context": "( app - > submenu , ) ; submenu_add_item ( app - > submenu , <TEXT> , SubmenuIndexPwrkey , sim800_submenu_callback , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "08ac5ef4436e5cf35356c006d5523855b022e79bf6561d748b216f46bb629372",
+    "path": "applications/system/sim800/scenes/sim800_scene_power.c",
+    "source": "\"Reset module\"",
+    "translation": "\"Restart modulu\"",
+    "context": ", SubmenuIndexPwrkey , sim800_submenu_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , SubmenuIndexReset , sim800_submenu_callback , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "c6fb12c68ea1c773bdf5345dcea350bbcd3086f5cdcdf7c0e5393dc8eecc3c55",
+    "path": "applications/system/sim800/scenes/sim800_scene_power.c",
+    "source": "\"Flight mode on\"",
+    "translation": "\"Letovy rezim zap.\"",
+    "context": ", SubmenuIndexReset , sim800_submenu_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , SubmenuIndexFlightOn , sim800_submenu_callback , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "50ff3159102e41d5b10e58b4a231fd83dca92d4215c9b5cfc1dbe11aca0cb12e",
+    "path": "applications/system/sim800/scenes/sim800_scene_power.c",
+    "source": "\"Flight mode off\"",
+    "translation": "\"Letovy rezim vyp.\"",
+    "context": ", SubmenuIndexFlightOn , sim800_submenu_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , SubmenuIndexFlightOff , sim800_submenu_callback , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "f16a7097a2240fa1694242ed9141d99e5c0e71eb08be46368154a64e8c458e44",
+    "path": "applications/system/sim800/scenes/sim800_scene_power.c",
+    "source": "\"Power off\"",
+    "translation": "\"Vypnout\"",
+    "context": ", SubmenuIndexFlightOff , sim800_submenu_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , SubmenuIndexPowerOff , sim800_submenu_callback , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "a45af6ddb894b93c8f3aadceb169acf8f7ce0b52d6999ef9204bad0a9b56484e",
+    "path": "applications/system/sim800/scenes/sim800_scene_power.c",
+    "source": "\"Factory defaults\"",
+    "translation": "\"Tovarni nastaveni\"",
+    "context": ", SubmenuIndexPowerOff , sim800_submenu_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , SubmenuIndexFactory , sim800_submenu_callback , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "0e409c6df04d0ea6da60fdfb0f3afc3a758bbc4d4e2fae8d9595f2f62ff01905",
+    "path": "applications/system/sim800/scenes/sim800_scene_power.c",
+    "source": "\"Store settings\"",
+    "translation": "\"Ulozit nastaveni\"",
+    "context": ", SubmenuIndexFactory , sim800_submenu_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , SubmenuIndexStore , sim800_submenu_callback , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "54fb461a9763d19af78e23bacfb4c35c620cd25101912136922bc3a4648083c9",
+    "path": "applications/system/sim800/scenes/sim800_scene_power.c",
+    "source": "\"No PWRKEY pin\"",
+    "translation": "\"Chybi pin PWRKEY\"",
+    "context": "( app - > popup ) ; popup_set_header ( app - > popup , no_pin ? <TEXT> : , 64 , 16 , AlignCenter",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "3985b0357c8b902965ddf37bce64c68b7e3f847f6ded27e27a87942b04bf749d",
+    "path": "applications/system/sim800/scenes/sim800_scene_power.c",
+    "source": "\"Pin in use\"",
+    "translation": "\"Pin se pouziva\"",
+    "context": "- > popup ) ; popup_set_header ( app - > popup , no_pin ? : <TEXT> , 64 , 16 , AlignCenter , AlignTop",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "7c85cd6bf3212e7eff11315d26fed2544976350b9a85f28715de7b9f5f9fc695",
+    "path": "applications/system/sim800/scenes/sim800_scene_power.c",
+    "source": "\"Assign one in Settings\"",
+    "translation": "\"Zvol pin v Nastaveni\"",
+    "context": "16 , AlignCenter , AlignTop ) ; popup_set_text ( app - > popup , no_pin ? <TEXT> : , 64 , 34 , AlignCenter",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "3f475e691fda9f239c05857d390b2cac8b559282ee526333428c74ef780cf250",
+    "path": "applications/system/sim800/scenes/sim800_scene_power.c",
+    "source": "\"That pin is the UART's\"",
+    "translation": "\"Pin uz pouziva UART\"",
+    "context": "AlignCenter , AlignTop ) ; popup_set_text ( app - > popup , no_pin ? : <TEXT> , 64 , 34 , AlignCenter , AlignTop",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "6da08cdda07d57ea673732c42640f3d358c85aa767c96715caf9c5e6009f8f26",
+    "path": "applications/system/sim800/scenes/sim800_scene_power.c",
+    "source": "\"Holding low...\"",
+    "translation": "\"Drzim uroven L...\"",
+    "context": "> view_dispatcher , Sim800ViewPopup ) ; return true ; } sim800_show_busy ( app , , <TEXT> ) ; scene_manager_set_scene_state ( app - > scene_manager",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "65b8b0319184b424b2442d9c9fba63994d137bff5c522fc8e4eb6f1f72d6e183",
+    "path": "applications/system/sim800/scenes/sim800_scene_power.c",
+    "source": "\"Running\"",
+    "translation": "\"Provadim\"",
+    "context": "text_store , power_commands [ event . event ] , SIM800_AT_CMD_MAX ) ; sim800_show_busy ( app , <TEXT> , app - > text_store ) ; scene_manager_set_scene_state",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "42aee02b57d5f92a8fff5aab0e4372ac933e010785849c815e03b130de6ecd55",
+    "path": "applications/system/sim800/scenes/sim800_scene_power.c",
+    "source": "\"Done\"",
+    "translation": "\"Hotovo\"",
+    "context": "( app - > popup , ( app - > task_result = = Sim800AtResultOk ) ? <TEXT> : , 64 , 20 , AlignCenter",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "da0982b6eee218b2b6a3f6abe5589ad64b10a4acc2257f6488ab147ee22f2616",
+    "path": "applications/system/sim800/scenes/sim800_scene_power.c",
+    "source": "\"Failed\"",
+    "translation": "\"Selhalo\"",
+    "context": "- > popup , ( app - > task_result = = Sim800AtResultOk ) ? : <TEXT> , 64 , 20 , AlignCenter , AlignTop",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "d8ab7665248c62e10aa711da10d50ab456c4997ee48436b99c1630cfa62d3197",
+    "path": "applications/system/sim800/scenes/sim800_scene_preset_menu.c",
+    "source": "\"Send to number\"",
+    "translation": "\"Odeslat na cislo\"",
+    "context": "furi_string_get_cstr ( app - > entry_name ) ) ; submenu_add_item ( app - > submenu , <TEXT> , SubmenuIndexSend , sim800_submenu_callback , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "cd67f9c6a75928f048abb27e6363adaba4b2ae35117cda0ee87ee56e1259bb49",
+    "path": "applications/system/sim800/scenes/sim800_scene_preset_menu.c",
+    "source": "\"View text\"",
+    "translation": "\"Zobrazit text\"",
+    "context": ", SubmenuIndexSend , sim800_submenu_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , SubmenuIndexView , sim800_submenu_callback , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "55d89456bbb257ce12a1e3ca6b398e19907a871ee230ec2cbdf52f37bb1e0d13",
+    "path": "applications/system/sim800/scenes/sim800_scene_preset_menu.c",
+    "source": "\"Edit text\"",
+    "translation": "\"Upravit text\"",
+    "context": ", SubmenuIndexView , sim800_submenu_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , SubmenuIndexEdit , sim800_submenu_callback , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "5608de374479a6294b903d9a91bd9ec85f9c1e55daabb71e3776f954472ea811",
+    "path": "applications/system/sim800/scenes/sim800_scene_preset_menu.c",
+    "source": "\"Rename\"",
+    "translation": "\"Prejmenovat\"",
+    "context": ", SubmenuIndexEdit , sim800_submenu_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , SubmenuIndexRename , sim800_submenu_callback , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "8dffa1cabcc0029b4510362ea064e5ef9c9ff4143f5c0eda8e8d5cb4f0016b45",
+    "path": "applications/system/sim800/scenes/sim800_scene_preset_menu.c",
+    "source": "\"Delete\"",
+    "translation": "\"Smazat\"",
+    "context": ", SubmenuIndexRename , sim800_submenu_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , SubmenuIndexDelete , sim800_submenu_callback , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "a2bb58113c4cebfe49850986e9cd45efee6fcd933cd99c56e733ee8fed11fc1f",
+    "path": "applications/system/sim800/scenes/sim800_scene_preset_text.c",
+    "source": "\"Preset text\"",
+    "translation": "\"Text vzoru\"",
+    "context": "; sim800_text_input_reset ( app - > text_input ) ; sim800_text_input_set_header_text ( app - > text_input , <TEXT> ) ; sim800_text_input_set_minimum_length ( app - > text_input",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "a1eb93f69e550887e60e97eb2aade01bda4407256aa8eeb05f9465dda5e00856",
+    "path": "applications/system/sim800/scenes/sim800_scene_presets.c",
+    "source": "\"SMS presets\"",
+    "translation": "\"Vzory SMS\"",
+    "context": "; submenu_reset ( app - > submenu ) ; submenu_set_header ( app - > submenu , <TEXT> ) ; submenu_add_item ( app - > submenu",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "9cfbb712b7fd831dab45fa2f3abe8f7752fb29c4757e68889d9b16d2510da439",
+    "path": "applications/system/sim800/scenes/sim800_scene_presets.c",
+    "source": "\"New preset\"",
+    "translation": "\"Novy vzor\"",
+    "context": "( app - > submenu , ) ; submenu_add_item ( app - > submenu , <TEXT> , PRESET_INDEX_NEW , sim800_submenu_callback , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "b8fac0312c60bbefe815b79d40f3faedc7ab7663619f965f230da336e2d9bc1f",
+    "path": "applications/system/sim800/scenes/sim800_scene_save_name.c",
+    "source": "\"Preset\"",
+    "translation": "\"Vzor\"",
+    "context": "sim800_save_name_is_preset ( app - > save_target ) ) { strlcpy ( app - > text_store , <TEXT> , SIM800_NAME_MAX ) ; } else if (",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "14344c6a3c47e21b5143db23f54d607e0602a73724da332690ea53b06a84171c",
+    "path": "applications/system/sim800/scenes/sim800_scene_save_name.c",
+    "source": "\"Preset name\"",
+    "translation": "\"Nazev vzoru\"",
+    "context": "; sim800_text_input_set_header_text ( app - > text_input , sim800_save_name_is_preset ( app - > save_target ) ? <TEXT> : ) ; sim800_text_input_set_minimum_length ( app -",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "9588639dbe6e4d2fb42a29e5fb4d54a1fbfd42f367980acef762606c1792439d",
+    "path": "applications/system/sim800/scenes/sim800_scene_save_name.c",
+    "source": "\"Entry name\"",
+    "translation": "\"Nazev zaznamu\"",
+    "context": "( app - > text_input , sim800_save_name_is_preset ( app - > save_target ) ? : <TEXT> ) ; sim800_text_input_set_minimum_length ( app - > text_input",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "5914f4c681c37516cd337de0aef01144bffae284cb32b8b6cdbca67d714cb148",
+    "path": "applications/system/sim800/scenes/sim800_scene_set_baud.c",
+    "source": "\"No answer from module\"",
+    "translation": "\"Modul neodpovida\"",
+    "context": "{ snprintf ( app - > popup_text , sizeof ( app - > popup_text ) , <TEXT> ) ; app - > task_result = Sim800AtResultTimeout",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "a29d708158f579b89bd00acfefc85078d86ba232f084defbc0d94bfde10e1a00",
+    "path": "applications/system/sim800/scenes/sim800_scene_set_baud.c",
+    "source": "\"No answer at %lu\"",
+    "translation": "\"Bez odezvy pri %lu\"",
+    "context": "; snprintf ( app - > popup_text , sizeof ( app - > popup_text ) , <TEXT> , app - > pending_baud ) ; app",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "43b8ba563e5927bb87b8a7247bf40d2eebbf0a0ba7f4c987046c125ac73a2058",
+    "path": "applications/system/sim800/scenes/sim800_scene_set_baud.c",
+    "source": "\"Now at %lu\"",
+    "translation": "\"Nyni %lu\"",
+    "context": "{ snprintf ( app - > popup_text , sizeof ( app - > popup_text ) , <TEXT> , app - > pending_baud ) ; }",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "344e9ac9b060027fcd6afa150c22005d8cb579ad91454f98a85c313ca1a0e6f8",
+    "path": "applications/system/sim800/scenes/sim800_scene_set_baud.c",
+    "source": "\"%lu, not stored\"",
+    "translation": "\"%lu, neulozeno\"",
+    "context": "{ snprintf ( app - > popup_text , sizeof ( app - > popup_text ) , <TEXT> , app - > pending_baud ) ; }",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "f9580755316bd5d79161aed7e8ca07100f7e0799910b4ef9db563b6e2abd96c4",
+    "path": "applications/system/sim800/scenes/sim800_scene_set_baud.c",
+    "source": "\"Set module baud\"",
+    "translation": "\"Rychlost modulu\"",
+    "context": "; submenu_reset ( app - > submenu ) ; submenu_set_header ( app - > submenu , <TEXT> ) ; for ( size_t i = 0",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "aefdf2b91ffa6ce323ff65ff7debac76d90f7c35e6cee2ab62771938442eb165",
+    "path": "applications/system/sim800/scenes/sim800_scene_set_baud.c",
+    "source": "\"Set baud\"",
+    "translation": "\"Zvolit rychlost\"",
+    "context": "app - > pending_baud = sim800_settings_baudrates [ event . event ] ; sim800_show_busy ( app , <TEXT> , sim800_settings_baudrate_names [ event . event ] )",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "cb62e2efd6e356db4d714f00501e63b97572211af41d8accdfde1e8db2e43481",
+    "path": "applications/system/sim800/scenes/sim800_scene_set_baud.c",
+    "source": "\"Done\"",
+    "translation": "\"Hotovo\"",
+    "context": "> popup ) ; popup_set_header ( app - > popup , app - > last_ok ? <TEXT> : , 64 , 18 , AlignCenter",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "3bf7dc21c023cb723522fc2a0dac9fc92ffe721f6223f436d19dc3fbb13db0e5",
+    "path": "applications/system/sim800/scenes/sim800_scene_set_baud.c",
+    "source": "\"Failed\"",
+    "translation": "\"Selhalo\"",
+    "context": ") ; popup_set_header ( app - > popup , app - > last_ok ? : <TEXT> , 64 , 18 , AlignCenter , AlignTop",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "24de261fe61cf22c09a9a1e44347a9dc6c65228b7c586f92a0149fff9e51f04d",
+    "path": "applications/system/sim800/scenes/sim800_scene_settings.c",
+    "source": "\"ON\"",
+    "translation": "\"ZAP\"",
+    "context": ") = = 1 ; variable_item_set_current_value_text ( item , app - > settings . notify ? <TEXT> : ) ; } static void sim800_settings_echo_changed",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "4113386e451bd049709eddcf1a415fc598aa9d287c6adf549ac97abd1c3d7f5e",
+    "path": "applications/system/sim800/scenes/sim800_scene_settings.c",
+    "source": "\"OFF\"",
+    "translation": "\"VYP\"",
+    "context": "= 1 ; variable_item_set_current_value_text ( item , app - > settings . notify ? : <TEXT> ) ; } static void sim800_settings_echo_changed ( VariableItem",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "e998b179078b4f3144a34875c68efb6e762ee035d1fdfd6ef1f30c7096d79ecc",
+    "path": "applications/system/sim800/scenes/sim800_scene_settings.c",
+    "source": "\"PWRKEY pin\"",
+    "translation": "\"Pin PWRKEY\"",
+    "context": ", sim800_settings_baudrate_names [ baud_index ] ) ; item = variable_item_list_add ( app - > var_item_list , <TEXT> , SIM800_PWRKEY_COUNT , sim800_settings_pwrkey_changed , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "b4db6e50e723d0e1b77b030b984899faf6775b426ad9adfc59dd6d9482995232",
+    "path": "applications/system/sim800/scenes/sim800_scene_settings.c",
+    "source": "\"ON\"",
+    "translation": "\"ZAP\"",
+    "context": "1 : 0 ) ; variable_item_set_current_value_text ( item , app - > settings . notify ? <TEXT> : ) ; item = variable_item_list_add (",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "2a7978986a598d52b0342dc3fe9068e4d0229720b53eaacc8353de3738966117",
+    "path": "applications/system/sim800/scenes/sim800_scene_settings.c",
+    "source": "\"OFF\"",
+    "translation": "\"VYP\"",
+    "context": "0 ) ; variable_item_set_current_value_text ( item , app - > settings . notify ? : <TEXT> ) ; item = variable_item_list_add ( app -",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "f15306666a3d4c44157a9dc24fe74f13916d77ff87ddff87a4c3e02e625b9f1a",
+    "path": "applications/system/sim800/scenes/sim800_scene_settings.c",
+    "source": "\"ON\"",
+    "translation": "\"ZAP\"",
+    "context": "1 : 0 ) ; variable_item_set_current_value_text ( item , app - > settings . echo ? <TEXT> : ) ; view_dispatcher_switch_to_view ( app -",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "0dd5762322c8db1a885982dfdcd58367c4511376f7f336950df4d46908c1a7b4",
+    "path": "applications/system/sim800/scenes/sim800_scene_settings.c",
+    "source": "\"OFF\"",
+    "translation": "\"VYP\"",
+    "context": "0 ) ; variable_item_set_current_value_text ( item , app - > settings . echo ? : <TEXT> ) ; view_dispatcher_switch_to_view ( app - > view_dispatcher",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "766eb52d6c2770b1d1db8c714a7d6c5b578eb30dd21ab413d84aebdabdfa3048",
+    "path": "applications/system/sim800/scenes/sim800_scene_sms_read.c",
+    "source": "\"Remove all %u parts\\nfrom SIM?\"",
+    "translation": "\"Smazat %u casti\\nze SIM?\"",
+    "context": "sms_full . part_count > 1 ) { snprintf ( detail , sizeof ( detail ) , <TEXT> , ( unsigned ) app - > sms_full",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "e9b80aa2de645430d5ca310f179f2b68f28127a39e55660b0d3706f89fd31952",
+    "path": "applications/system/sim800/scenes/sim800_scene_sms_read.c",
+    "source": "\"Remove from SIM?\"",
+    "translation": "\"Smazat ze SIM?\"",
+    "context": "date ) ) ; } else { snprintf ( detail , sizeof ( detail ) , <TEXT> ) ; } DialogMessage * message = dialog_message_alloc",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "364b87834110460b9cbd43bb970e2a8e142f72ee1ad70bccca7de1c7e7d3a16b",
+    "path": "applications/system/sim800/scenes/sim800_scene_sms_read.c",
+    "source": "\"Delete SMS?\"",
+    "translation": "\"Smazat SMS?\"",
+    "context": ") ; } DialogMessage * message = dialog_message_alloc ( ) ; dialog_message_set_header ( message , <TEXT> , 64 , 4 , AlignCenter , AlignTop",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "816cf47e695198718d6982729b564ae4f61144549ce378c0606c6c32916f227c",
+    "path": "applications/system/sim800/scenes/sim800_scene_sms_read.c",
+    "source": "\"Cancel\"",
+    "translation": "\"Zrusit\"",
+    "context": ", detail , 64 , 28 , AlignCenter , AlignCenter ) ; dialog_message_set_buttons ( message , <TEXT> , NULL , ) ; DialogMessageButton answer",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "45342ce10f25b17a339b69eecc90c6cb50a354c9e7d53570736173b000d1ec99",
+    "path": "applications/system/sim800/scenes/sim800_scene_sms_read.c",
+    "source": "\"Delete\"",
+    "translation": "\"Smazat\"",
+    "context": ", 28 , AlignCenter , AlignCenter ) ; dialog_message_set_buttons ( message , , NULL , <TEXT> ) ; DialogMessageButton answer = dialog_message_show ( app",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "0a082e98fd269099225c70a3635f4bffb328f1db303699a33fc7886fe9887dd5",
+    "path": "applications/system/sim800/scenes/sim800_scene_sms_read.c",
+    "source": "\"Delete\"",
+    "translation": "\"Smazat\"",
+    "context": "app - > text_box_store ) ) ; widget_add_button_element ( app - > widget , GuiButtonTypeRight , <TEXT> , sim800_widget_button_callback , app ) ; widget_add_button_element (",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "00bad76af098260899fa0db0e1d779e49d0388d280a20b1cd68b7d1f352b88eb",
+    "path": "applications/system/sim800/scenes/sim800_scene_sms_read.c",
+    "source": "\"Reply\"",
+    "translation": "\"Odpoved\"",
+    "context": ", sim800_widget_button_callback , app ) ; widget_add_button_element ( app - > widget , GuiButtonTypeLeft , <TEXT> , sim800_widget_button_callback , app ) ; view_dispatcher_switch_to_view (",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "906fd2f6846304857ae63a90edee02f91ba5bb47717de3d587a9c329e07d8f4e",
+    "path": "applications/system/sim800/scenes/sim800_scene_sms_read.c",
+    "source": "\"Loading...\"",
+    "translation": "\"Nacitam...\"",
+    "context": "* app = context ; sim800_sms_plugin_load ( app ) ; sim800_show_busy ( app , , <TEXT> ) ; sim800_task_start ( app , sim800_sms_read_task )",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "ebe73c3ca50ee6536d106e651b76b3ebef67327fcde1c0808c358dc34929d187",
+    "path": "applications/system/sim800/scenes/sim800_scene_sms_result.c",
+    "source": "\"SMS sent\"",
+    "translation": "\"SMS odeslana\"",
+    "context": "- > widget , 64 , 10 , AlignCenter , AlignBottom , FontPrimary , sent ? <TEXT> : ) ; widget_add_string_element ( app -",
+    "origin": "reviewed-dev-20261202"
+  }
+]
