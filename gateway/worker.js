@@ -72,7 +72,7 @@ export class Queue {
  step=build.steps.find(s=>s.status==="in_progress")?.name||null;
  state=step==="Translate"?"translating":step==="Build translated FAP"?"compiling":step==="Validate FAP including cache hits"?"validating":"preparing";
  }
- if(run.status==="completed"&&run.conclusion==="success"&&publication?.conclusion==="success"){state="publication_blocked";}
+ if(run.status==="completed"&&build?.conclusion==="success"&&["success","failure"].includes(publication?.conclusion)){state="publication_blocked";}
  return json({...job,state,step,run_id:run.id});
  }catch{return json({...job,status_unavailable:true});}
  }

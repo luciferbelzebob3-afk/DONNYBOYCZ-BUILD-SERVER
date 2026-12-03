@@ -51,5 +51,6 @@ def main():
             print(f"Publication blocked for {app['id']}: {exc}")
             failures.append(app["id"])
     write(Path("distribution/install-catalog.json"),combined(read(Path("distribution/source-catalog.json")),read(Path("distribution/catalog.json"))))
+    write(Path("publication-outcomes.json"), {"blocked": failures})
     print("Blocked:",failures)
 if __name__=="__main__":main()

@@ -196,23 +196,17 @@ jobs:
         env:
           SUBDIR: ${{ matrix.subdir }}
         run: python3 scripts/license_bundle.py upstream-source work/app "$SUBDIR" work
+      - name: Stage trial artifact with stable directory layout
+        if: always()
+        run: |
+          mkdir -p trial-artifact/output
+          if [ -d work/output ]; then cp -a work/output/. trial-artifact/output/; fi
+          find work -maxdepth 1 -type f -exec cp -t trial-artifact {} +
       - uses: actions/upload-artifact@v6
         if: always()
         with:
           name: catalog-trial-${{ matrix.slot }}
-          path: |
-            work/output/
-            work/license-evidence.json
-            work/license-bundle-report.json
-            work/translation-report.json
-            work/translation-report-coverage.json
-            work/translation-memory.json
-            work/translation-report-syntax.json
-            work/dependencies.json
-            work/porting-report.json
-            work/porting-diagnostics.json
-            work/sdk-normalization.json
-            work/ufbt-init.log
+          path: trial-artifact/
           if-no-files-found: warn
   publish:
     needs: [select, build]
@@ -250,6 +244,7 @@ jobs:
             git -c user.name=donny-build -c user.email=donny-build@users.noreply.github.com commit -m "Publish automatically validated FAPs"
             git push origin HEAD:main
           fi
+          python3 -c 'import json; d=json.load(open("publication-outcomes.json")); assert not d["blocked"], d["blocked"]'
   persist:
     needs: [select, build, publish]
     if: always() && needs.select.result == 'success' && !cancelled()
