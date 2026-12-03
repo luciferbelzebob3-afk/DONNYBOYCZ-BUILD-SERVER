@@ -8940,9 +8940,15 @@
         "status": "pending_license_and_validation",
         "subdir": "."
       },
-      "attempts": 0,
+      "attempts": 1,
       "policy": "ee9be8ae775bbf61d2598e476d6caaa6c363664b1050dc4d77104a8a60e6586a",
-      "status": "pending"
+      "publication_allowed": false,
+      "receipt": {
+        "conclusion": "success",
+        "job_id": 144218065321,
+        "run_id": 47095003776
+      },
+      "status": "trial_job_passed"
     },
     "14eeda33243e28f4744511154f2c74c35aafd305a9475489a660570404df55e3": {
       "app": {
