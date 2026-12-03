@@ -9,7 +9,7 @@ async function gh(env,path,options={}) {
 async function hash(v){return Array.from(new Uint8Array(await crypto.subtle.digest("SHA-256",new TextEncoder().encode(JSON.stringify(v))))).map(x=>x.toString(16).padStart(2,"0")).join("");}
 export default {async fetch(req,env){
  const u=new URL(req.url);
- if(u.pathname==='/health'&&req.method==='GET')return json({service:'donny-build-api',version:2,configured:!!env.GITHUB_TOKEN&&/^[a-f0-9]{64}$/.test(env.SDK_SHA256||'')});
+ if(u.pathname==='/health'&&req.method==='GET')return json({service:'donny-build-api',version:2,configured:!!env.GITHUB_TOKEN&&/^[a-f0-9]{64}$/.test(env.SDK_SHA256||''),github_token_configured:!!env.GITHUB_TOKEN,sdk_digest_configured:/^[a-f0-9]{64}$/.test(env.SDK_SHA256||'')});
  if(u.pathname==="/v1/jobs"&&req.method==="POST"){
   if(Number(req.headers.get("content-length")||0)>4096)return json({error:"too_large"},413);
   let b;try{const t=await req.text();if(t.length>4096)return json({error:"too_large"},413);b=JSON.parse(t);}catch{return json({error:"invalid_json"},400);}
