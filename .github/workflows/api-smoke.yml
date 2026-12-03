@@ -3,18 +3,26 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['.github/workflows/api-smoke.yml', 'gateway/worker.js']
+    paths: ['.github/workflows/api-smoke.yml']
+  workflow_run:
+    workflows: ['DONNY BOY API Deploy']
+    types: [completed]
+    branches: [main]
 permissions:
   contents: read
 jobs:
   probe:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v5
+        with:
+          ref: main
       - run: node --input-type=module --check < gateway/worker.js
       - name: Check deployed API
         run: |
           curl --fail-with-body --retry 3 --max-time 30 https://donny-build-api.luciferbelzebob.workers.dev/health -o health.json
+          cat health.json
           python3 -c 'import json; d=json.load(open("health.json")); assert d["version"] == 2 and d["configured"] is True'
       - name: Submit one catalog application
         run: |
