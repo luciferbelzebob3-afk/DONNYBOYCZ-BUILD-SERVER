@@ -9,6 +9,7 @@ async function gh(env,path,options={}) {
 async function hash(v){return Array.from(new Uint8Array(await crypto.subtle.digest("SHA-256",new TextEncoder().encode(JSON.stringify(v))))).map(x=>x.toString(16).padStart(2,"0")).join("");}
 export default {async fetch(req,env){
  const u=new URL(req.url);
+ if(u.pathname==='/health'&&req.method==='GET')return json({service:'donny-build-api',version:2,configured:!!env.GITHUB_TOKEN&&/^[a-f0-9]{64}$/.test(env.SDK_SHA256||'')});
  if(u.pathname==="/v1/jobs"&&req.method==="POST"){
   if(Number(req.headers.get("content-length")||0)>4096)return json({error:"too_large"},413);
   let b;try{const t=await req.text();if(t.length>4096)return json({error:"too_large"},413);b=JSON.parse(t);}catch{return json({error:"invalid_json"},400);}
@@ -17,7 +18,15 @@ export default {async fetch(req,env){
   const matches=c.applications.filter(a=>a.id===b.id&&a.repository===b.repository&&a.revision===b.revision&&a.subdir===b.subdir);
   if(matches.length!==1)return json({error:"unknown_application"},404);
   const a=matches[0];
-  if(!["MIT","BSD-2-Clause","BSD-3-Clause","ISC","BSL-1.0","Unlicense","CC0-1.0","0BSD","Apache-2.0","BSD-4-Clause","Zlib","GPL-2.0-only","GPL-2.0-or-later","GPL-3.0-only","GPL-3.0-or-later","AGPL-3.0-only","AGPL-3.0-or-later","MPL-2.0","LGPL-2.1-only","LGPL-2.1-or-later","LGPL-3.0-only","LGPL-3.0-or-later"].includes(a.license))return json({error:"license_not_verified"},403);
+  const allowed=["MIT","BSD-2-Clause","BSD-3-Clause","ISC","BSL-1.0","Unlicense","CC0-1.0","0BSD","Apache-2.0","BSD-4-Clause","Zlib","GPL-2.0-only","GPL-2.0-or-later","GPL-3.0-only","GPL-3.0-or-later","AGPL-3.0-only","AGPL-3.0-or-later","MPL-2.0","LGPL-2.1-only","LGPL-2.1-or-later","LGPL-3.0-only","LGPL-3.0-or-later"];
+  if(!allowed.includes(a.license)){
+   const r=await fetch("https://api.github.com/repos/"+a.repository+"/license?ref="+encodeURIComponent(a.revision),{headers:{"Authorization":"Bearer "+env.GITHUB_TOKEN,"User-Agent":"DonnyBuildGateway","Accept":"application/vnd.github+json"}});
+   if(r.status===404)return json({error:"license_not_verified"},403);
+   if(!r.ok)return json({error:"license_check_unavailable"},503);
+   const evidence=await r.json();
+   if(!allowed.includes(evidence.license?.spdx_id))return json({error:"license_not_verified"},403);
+   a.license=evidence.license.spdx_id;
+  }
   const id=await hash([a.repository.toLowerCase(),a.revision,a.subdir,env.SDK_SHA256,"cs"]);
   return env.QUEUE.get(env.QUEUE.idFromName("global")).fetch("https://internal/jobs/"+id,{method:"POST",body:JSON.stringify(a)});
  }

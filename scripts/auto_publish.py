@@ -23,6 +23,7 @@ def process(app,folder,sdk):
     publication_requirements(lic.get("spdx"))
     evidence=read(folder/"license-bundle-report.json")
     if evidence["repository"]!=app["repository"] or evidence["revision"]!=app["sha"] or not evidence["owner_approved"]:raise ValueError("Provenance mismatch")
+    if evidence.get("blockers"):raise ValueError("Unresolved license obligations: "+str(evidence["blockers"]))
     if lic.get("path") not in evidence["notices"]:raise ValueError("Missing applicable license notice")
     if app.get("subdir",".")!=".":raise ValueError("Nested app requires separate license evidence")
     bundle=root/"source-license.zip"

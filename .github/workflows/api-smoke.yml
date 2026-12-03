@@ -1,0 +1,38 @@
+name: Production API smoke check
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/api-smoke.yml', 'gateway/worker.js']
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v5
+      - run: node --input-type=module --check < gateway/worker.js
+      - name: Check deployed API
+        run: |
+          curl --fail-with-body --retry 3 --max-time 30 https://donny-build-api.luciferbelzebob.workers.dev/health -o health.json
+          python3 -c 'import json; d=json.load(open("health.json")); assert d["version"] == 2 and d["configured"] is True'
+      - name: Submit one catalog application
+        run: |
+          python3 -c 'import json; a=next(x for x in json.load(open("distribution/source-catalog.json"))["applications"] if x["license"]=="MIT" and x["subdir"]=="."); print(json.dumps({k:a[k] for k in ("id","repository","revision","subdir")}))' > request.json
+          curl --fail-with-body --max-time 60 -H 'Content-Type: application/json' --data @request.json https://donny-build-api.luciferbelzebob.workers.dev/v1/jobs -o job.json
+          python3 -c 'import json,re; d=json.load(open("job.json")); assert re.fullmatch("[a-f0-9]{64}",d["id"]); print(d["id"])'
+      - name: Wait for verified publication
+        timeout-minutes: 180
+        run: |
+          id=$(python3 -c 'import json; print(json.load(open("job.json"))["id"])')
+          for i in $(seq 1 700); do
+            curl --fail-with-body --max-time 30 "https://donny-build-api.luciferbelzebob.workers.dev/v1/jobs/$id" -o status.json
+            state=$(python3 -c 'import json; print(json.load(open("status.json"))["state"])')
+            echo "$state"
+            case "$state" in
+              ready) python3 -c 'import json; d=json.load(open("status.json")); assert d["download_url"].startswith("https://github.com/luciferbelzebob3-afk/DONNYBOYCZ-BUILD-SERVER/releases/download/"); assert d["download_url"].endswith(".fap")'; exit 0;;
+              failed|publication_blocked) exit 1;;
+            esac
+            sleep 15
+          done
+          exit 1
