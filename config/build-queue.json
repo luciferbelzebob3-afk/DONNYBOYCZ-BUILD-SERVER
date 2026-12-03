@@ -18483,9 +18483,15 @@
         "status": "pending_license_and_validation",
         "subdir": "games/hanoi_towers"
       },
-      "attempts": 0,
+      "attempts": 1,
       "policy": "5b242801447b7fd1850429f3e4a4326ca5e6555cb8e5945643b6a05f7df92396",
-      "status": "pending"
+      "publication_allowed": false,
+      "receipt": {
+        "conclusion": "success",
+        "job_id": 143986937443,
+        "run_id": 47027279071
+      },
+      "status": "trial_job_passed"
     },
     "495b788ba16543bcdd7a6e557e232cfd6507c45f20d0bbf607a608001e620c04": {
       "app": {
