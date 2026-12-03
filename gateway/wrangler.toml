@@ -13,3 +13,6 @@ enabled = true
 invocation_logs = true
 head_sampling_rate = 1
 persist = true
+
+[vars]
+SDK_SHA256 = "d4485c6e919a431b1119a2eec2a196a293961c9e7d9a8d328d27bee55f7d7acc"
