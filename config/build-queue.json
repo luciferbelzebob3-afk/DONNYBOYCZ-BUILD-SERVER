@@ -4372,9 +4372,15 @@
         "status": "pending_license_and_validation",
         "subdir": "applications/external/arkanoid"
       },
-      "attempts": 0,
+      "attempts": 1,
       "policy": "ee9be8ae775bbf61d2598e476d6caaa6c363664b1050dc4d77104a8a60e6586a",
-      "status": "pending"
+      "publication_allowed": false,
+      "receipt": {
+        "conclusion": "success",
+        "job_id": 146235600966,
+        "run_id": 47697657040
+      },
+      "status": "trial_job_passed"
     },
     "0592db296d0446b4d3101c84d5b3e15b204d02870c89134dedf1ad2e8327717b": {
       "app": {
@@ -4478,9 +4484,15 @@
         "status": "pending_license_and_validation",
         "subdir": "applications/external/san_morse"
       },
-      "attempts": 0,
+      "attempts": 1,
       "policy": "ee9be8ae775bbf61d2598e476d6caaa6c363664b1050dc4d77104a8a60e6586a",
-      "status": "pending"
+      "publication_allowed": false,
+      "receipt": {
+        "conclusion": "success",
+        "job_id": 146235600992,
+        "run_id": 47697657040
+      },
+      "status": "trial_job_passed"
     },
     "05eb41f78a065854addce8e73ae0831f4a7ad0e6fc160cabcadda7207f77c67d": {
       "app": {
@@ -4559,9 +4571,15 @@
         "status": "pending_license_and_validation",
         "subdir": "applications/external/ld2410_human_det"
       },
-      "attempts": 0,
+      "attempts": 1,
       "policy": "ee9be8ae775bbf61d2598e476d6caaa6c363664b1050dc4d77104a8a60e6586a",
-      "status": "pending"
+      "publication_allowed": false,
+      "receipt": {
+        "conclusion": "success",
+        "job_id": 146235600917,
+        "run_id": 47697657040
+      },
+      "status": "trial_job_passed"
     },
     "05fee65f58212de2e6c5298b4c471cb39f4768243d0963ed3f3e49188a471d8e": {
       "app": {
@@ -4739,9 +4757,15 @@
         "status": "pending_license_and_validation",
         "subdir": "applications/external/neoclima_ac_remote"
       },
-      "attempts": 0,
+      "attempts": 1,
       "policy": "ee9be8ae775bbf61d2598e476d6caaa6c363664b1050dc4d77104a8a60e6586a",
-      "status": "pending"
+      "publication_allowed": false,
+      "receipt": {
+        "conclusion": "success",
+        "job_id": 146235600942,
+        "run_id": 47697657040
+      },
+      "status": "trial_job_passed"
     },
     "066e3db8f93ac46eac90475702fe5206a7cdc39977a9564228063e6f32a9b7f6": {
       "app": {
@@ -4773,9 +4797,15 @@
         "status": "pending_license_and_validation",
         "subdir": "applications/external/logic_analyzer"
       },
-      "attempts": 0,
+      "attempts": 1,
       "policy": "ee9be8ae775bbf61d2598e476d6caaa6c363664b1050dc4d77104a8a60e6586a",
-      "status": "pending"
+      "publication_allowed": false,
+      "receipt": {
+        "conclusion": "success",
+        "job_id": 146235600937,
+        "run_id": 47697657040
+      },
+      "status": "trial_job_passed"
     },
     "068ab7a1d51d646ad2ca1943c87167a4a549a15a25fd8bb8ff55c008356c38ea": {
       "app": {
@@ -4827,9 +4857,15 @@
         "status": "pending_license_and_validation",
         "subdir": "applications/external/mayhem_qrcode"
       },
-      "attempts": 0,
+      "attempts": 1,
       "policy": "ee9be8ae775bbf61d2598e476d6caaa6c363664b1050dc4d77104a8a60e6586a",
-      "status": "pending"
+      "publication_allowed": false,
+      "receipt": {
+        "conclusion": "success",
+        "job_id": 146235600933,
+        "run_id": 47697657040
+      },
+      "status": "trial_job_passed"
     },
     "0697f635763187df025d0c93c7b5859890e336505bf578cdf9ce8c1fa3754721": {
       "app": {
@@ -5139,9 +5175,15 @@
         "status": "pending_license_and_validation",
         "subdir": "applications/external/r60afd1_radar"
       },
-      "attempts": 0,
+      "attempts": 1,
       "policy": "ee9be8ae775bbf61d2598e476d6caaa6c363664b1050dc4d77104a8a60e6586a",
-      "status": "pending"
+      "publication_allowed": false,
+      "receipt": {
+        "conclusion": "success",
+        "job_id": 146235600975,
+        "run_id": 47697657040
+      },
+      "status": "trial_job_passed"
     },
     "0792478cb05a27724be638fc020ad476541f999c8e9399b407052e3e71f443c9": {
       "app": {
@@ -5156,9 +5198,15 @@
         "status": "pending_license_and_validation",
         "subdir": "applications/external/varta"
       },
-      "attempts": 0,
+      "attempts": 1,
       "policy": "ee9be8ae775bbf61d2598e476d6caaa6c363664b1050dc4d77104a8a60e6586a",
-      "status": "pending"
+      "publication_allowed": false,
+      "receipt": {
+        "conclusion": "failure",
+        "job_id": 146235600963,
+        "run_id": 47697657040
+      },
+      "status": "failed"
     },
     "0795c28fb3ce817a48aafe7abc3783e67bb605382f031eae29bff6d7948b6804": {
       "app": {
@@ -5309,9 +5357,15 @@
         "status": "pending_license_and_validation",
         "subdir": "applications/external/nfc_canary"
       },
-      "attempts": 0,
+      "attempts": 1,
       "policy": "ee9be8ae775bbf61d2598e476d6caaa6c363664b1050dc4d77104a8a60e6586a",
-      "status": "pending"
+      "publication_allowed": false,
+      "receipt": {
+        "conclusion": "success",
+        "job_id": 146235600938,
+        "run_id": 47697657040
+      },
+      "status": "trial_job_passed"
     },
     "07f37e6b6a8b165429c2fa8d0d3890224c1744dfe7e9c367e8c569897bc75562": {
       "app": {
@@ -5394,9 +5448,15 @@
         "status": "pending_license_and_validation",
         "subdir": "applications/external/shapshup"
       },
-      "attempts": 0,
+      "attempts": 1,
       "policy": "ee9be8ae775bbf61d2598e476d6caaa6c363664b1050dc4d77104a8a60e6586a",
-      "status": "pending"
+      "publication_allowed": false,
+      "receipt": {
+        "conclusion": "failure",
+        "job_id": 146235600982,
+        "run_id": 47697657040
+      },
+      "status": "failed"
     },
     "085f003fa1ac7355d410e30d43ef70498db6100d25cfea6dd20db0b272c06454": {
       "app": {
@@ -5411,9 +5471,15 @@
         "status": "pending_license_and_validation",
         "subdir": "applications/external/dolphin_dash"
       },
-      "attempts": 0,
+      "attempts": 1,
       "policy": "ee9be8ae775bbf61d2598e476d6caaa6c363664b1050dc4d77104a8a60e6586a",
-      "status": "pending"
+      "publication_allowed": false,
+      "receipt": {
+        "conclusion": "success",
+        "job_id": 146235600905,
+        "run_id": 47697657040
+      },
+      "status": "trial_job_passed"
     },
     "0862a3fcffb748e8ef1480b37b16a3aa3415dfd4cb63a1e7afde4dc039704d8a": {
       "app": {
@@ -5610,9 +5676,15 @@
         "status": "pending_license_and_validation",
         "subdir": "."
       },
-      "attempts": 0,
+      "attempts": 1,
       "policy": "ee9be8ae775bbf61d2598e476d6caaa6c363664b1050dc4d77104a8a60e6586a",
-      "status": "pending"
+      "publication_allowed": false,
+      "receipt": {
+        "conclusion": "success",
+        "job_id": 146235600924,
+        "run_id": 47697657040
+      },
+      "status": "trial_job_passed"
     },
     "08c724bb0db23f6c9659f7683da8848ba14d5dc93db3fcc2b9935c3b70ef2208": {
       "app": {
