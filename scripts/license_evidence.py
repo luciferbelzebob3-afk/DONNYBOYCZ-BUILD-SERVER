@@ -6,7 +6,7 @@ from agent_checks import license_check
 LICENSE_NAMES=("license","licence","copying","notice","copyright","third_party_licenses","third-party-licenses")
 def is_license_file(path):
     name=path.name.lower()
-    return name.startswith(LICENSE_NAMES) or name in {"authors","patents"}
+    return name.startswith(LICENSE_NAMES)
 
 def main():
     root=Path(sys.argv[1]).resolve();out=Path(sys.argv[2])
