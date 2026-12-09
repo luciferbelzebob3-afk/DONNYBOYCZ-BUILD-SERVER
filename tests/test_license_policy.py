@@ -14,6 +14,12 @@ class LicensePolicyTest(unittest.TestCase):
     def test_reciprocal_license_is_blocked_pending_review(self):
         self.assertEqual(classify("GPL-3.0-only")["class"],"source")
         with self.assertRaises(ValueError):publication_requirements("GPL-3.0-only")
+    def test_github_legacy_gpl_identifiers_are_classified_as_copyleft(self):
+        for spdx in ("GPL-3.0", "GPL-2.0"):
+            row=classify(spdx)
+            self.assertEqual(row["class"],"source")
+            self.assertEqual(row["status"],"blocked_pending_review")
+            with self.assertRaises(ValueError):publication_requirements(spdx)
     def test_unknown_license_is_blocked(self):
         self.assertEqual(classify("NOASSERTION")["status"],"blocked")
         self.assertEqual(classify("MadeUp-License")["status"],"blocked")
