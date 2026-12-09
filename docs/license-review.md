@@ -1,5 +1,7 @@
 # License review and redistribution gates
 
+The repository-level source index is maintained in [source-license-registry.md](source-license-registry.md), with machine-readable entries in `config/source-license-registry.json`. It is a discovery and triage aid only; the revision-bound per-app audit below remains authoritative.
+
 The build server separates administrative permission from technical/legal evidence. The owner's blanket approval does not establish that a third-party app or its assets may be redistributed.
 
 ## Automated evidence
