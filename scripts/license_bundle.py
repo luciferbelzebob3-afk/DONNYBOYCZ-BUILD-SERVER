@@ -28,7 +28,8 @@ def build(root,app,subdir,out):
         "spdx":audit.get("spdx"),"license_class":audit.get("license_class"),
         "notices":[p.relative_to(root).as_posix() for p in notices],
         "license_audit_status":audit.get("status"),"blockers":sorted(set(blockers)),
-        "publication_allowed":False}
+        "publication_allowed":bool(policy["owner_approval"]=="all_catalog_applications"
+            and audit.get("publication_allowed") is True and not blockers)}
     bundle=out/"output/source-license.zip"
     bundle.parent.mkdir(parents=True,exist_ok=True)
     with zipfile.ZipFile(bundle,"w",zipfile.ZIP_DEFLATED) as z:
