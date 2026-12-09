@@ -160,6 +160,10 @@ jobs:
         run: python3 translator/automatic.py work/app work/translation-report.json --trial
       - name: Analyze translated app dependencies
         run: python3 scripts/dependency_resolver.py work/app work/sdk/headers work/dependencies.json
+      - name: Audit application license evidence
+        env:
+          SUBDIR: ${{ matrix.subdir }}
+        run: python3 scripts/license_audit.py work/license-evidence.json work/dependencies.json work/license-audit.json "$SUBDIR"
       - name: Compute exact binary cache identity
         id: identity
         env:
