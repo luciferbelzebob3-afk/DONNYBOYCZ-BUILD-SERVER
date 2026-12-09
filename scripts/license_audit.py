@@ -19,7 +19,7 @@ def main():
     classification=classify(spdx)
     counts=dependencies.get("counts",{})
     unresolved={k:int(counts.get(k,0)) for k in ("candidate_only","unresolved","ambiguous")}
-    key=evidence.get("repository","")+"@"+evidence.get("revision","")
+    key=evidence.get("repository","")+"@"+evidence.get("revision","")+"#"+subdir
     approval=approvals.get(key,{})
     evidence_hash=file_sha(evidence_path)
     dependency_hash=file_sha(dependency_path)
