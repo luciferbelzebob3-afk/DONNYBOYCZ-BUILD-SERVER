@@ -20,7 +20,8 @@ def process(app,folder,sdk):
     if not coverage.get("ui_total") or coverage.get("ui_approved")!=coverage["ui_total"] or coverage.get("syntax_parse_errors") or coverage.get("syntax_unmatched_literals"):raise ValueError("Incomplete recognized UI translation")
     lic=license_check(app)
     from license_policy import publication_requirements
-    publication_requirements(lic.get("spdx"))
+    audit=read(folder/"license-audit.json")
+    publication_requirements(lic.get("spdx"),audit)
     evidence=read(folder/"license-bundle-report.json")
     if evidence["repository"]!=app["repository"] or evidence["revision"]!=app["sha"] or not evidence["owner_approved"]:raise ValueError("Provenance mismatch")
     if evidence.get("blockers"):raise ValueError("Unresolved license obligations: "+str(evidence["blockers"]))
