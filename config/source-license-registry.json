@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "registry_name": "DONNY BOY CZ source license registry",
+  "checked_at": "2026-12-09",
+  "policy": {
+    "repository_license_is_not_app_license": "Repository-level SPDX metadata is only an initial signal. Each FAP, subdirectory, dependency, font, image, binary asset, submodule and generated file must be reviewed at its pinned revision.",
+    "translation_preparation": "A repository-level license may support preliminary source review, but it does not automatically clear every application for modification.",
+    "redistribution": "Blocked until the exact app revision passes the existing license evidence, dependency, asset and obligations review.",
+    "unknown_license": "Do not infer permission from a README, repository name, catalog listing or upstream firmware license."
+  },
+  "sources": [
+    {
+      "repository": "flipperdevices/flipper-application-catalog",
+      "branch": "main",
+      "kind": "manifest_catalog",
+      "repository_spdx": null,
+      "repository_license_status": "unverified",
+      "translation_status": "metadata_only",
+      "redistribution_status": "blocked",
+      "notes": "Catalog manifest index. Its contribution guide requires submitted apps to use a license allowing catalog build and binary distribution; this does not establish a license for the catalog repository or every listed app.",
+      "evidence_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/main/documentation/Contributing.md"
+    },
+    {
+      "repository": "xMasterX/all-the-plugins",
+      "branch": "dev",
+      "kind": "community_source_collection",
+      "repository_spdx": "GPL-3.0",
+      "repository_license_status": "confirmed_repository_level",
+      "translation_status": "conditional_per_app_review",
+      "redistribution_status": "blocked_pending_revision_review",
+      "notes": "Root repository is GPL-3.0. Individual apps, submodules, assets and dependencies still require a pinned per-app review."
+    },
+    {
+      "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+      "branch": "420",
+      "kind": "firmware_and_apps",
+      "repository_spdx": "GPL-3.0",
+      "repository_license_status": "confirmed_repository_level",
+      "translation_status": "conditional_per_app_review",
+      "redistribution_status": "blocked_pending_revision_review",
+      "notes": "Root repository is GPL-3.0. Do not assume every bundled app or asset has identical licensing."
+    },
+    {
+      "repository": "Next-Flip/Momentum-Firmware",
+      "branch": "dev",
+      "kind": "firmware_and_apps",
+      "repository_spdx": "GPL-3.0",
+      "repository_license_status": "confirmed_repository_level",
+      "translation_status": "conditional_per_app_review",
+      "redistribution_status": "blocked_pending_revision_review",
+      "notes": "Root repository is GPL-3.0. Do not assume every bundled app or asset has identical licensing."
+    },
+    {
+      "repository": "flipperdevices/flipperzero-good-faps",
+      "branch": "dev",
+      "kind": "fap_source_collection",
+      "repository_spdx": "GPL-3.0",
+      "repository_license_status": "confirmed_repository_level",
+      "translation_status": "conditional_per_app_review",
+      "redistribution_status": "blocked_pending_revision_review",
+      "notes": "Root repository is GPL-3.0. Each app and bundled resource still requires scope and dependency review."
+    },
+    {
+      "repository": "djsime1/awesome-flipperzero",
+      "branch": "main",
+      "kind": "discovery_index",
+      "repository_spdx": "CC0-1.0",
+      "repository_license_status": "confirmed_repository_level",
+      "translation_status": "discovery_only",
+      "redistribution_status": "links_only_unless_source_license_verified",
+      "notes": "CC0 applies to the index repository content; linked projects retain their own licenses. Do not copy linked source/assets based on this entry."
+    },
+    {
+      "repository": "123fzero/flipper-zero-awesome",
+      "branch": "main",
+      "kind": "discovery_index",
+      "repository_spdx": null,
+      "repository_license_status": "unverified",
+      "translation_status": "discovery_only",
+      "redistribution_status": "links_only_unless_source_license_verified",
+      "notes": "No repository-level SPDX license was returned by GitHub API. Treat as a discovery index only until evidence is checked."
+    },
+    {
+      "repository": "RogueMaster/awesome-flipperzero-withModules",
+      "branch": "rogue_main",
+      "kind": "discovery_index",
+      "repository_spdx": "CC0-1.0",
+      "repository_license_status": "confirmed_repository_level",
+      "translation_status": "discovery_only",
+      "redistribution_status": "links_only_unless_source_license_verified",
+      "notes": "CC0 applies to the index repository content; linked projects and modules must be reviewed under their own licenses."
+    }
+  ],
+  "mandatory_per_app_fields": [
+    "repository",
+    "pinned_revision",
+    "app_subdirectory",
+    "app_license_spdx",
+    "app_license_file_paths_and_sha256",
+    "source_origin",
+    "dependency_report",
+    "asset_provenance",
+    "license_obligations_review",
+    "review_status"
+  ],
+  "statuses": {
+    "translation": "not_reviewed | source_scope_confirmed | translation_prepared",
+    "redistribution": "blocked | review_required | cleared_for_exact_revision"
+  }
+}
