@@ -16,7 +16,7 @@ def build(root,app,subdir,out):
         if p.parent==root or p.is_relative_to(original):
             if sha(p)!=item["sha256"]:raise ValueError("Notice changed")
             notices.append(p)
-    local=[p for p in notices if p.parent==original]
+    local=[p for p in notices if p.is_relative_to(original)]
     blockers=list(audit.get("blockers",[]))
     if not local and "no_license_or_notice_file_inside_app_scope" not in blockers:
         blockers.append("no_app_license")
