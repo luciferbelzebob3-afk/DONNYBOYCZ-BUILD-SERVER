@@ -112,6 +112,10 @@ jobs:
           path: upstream-source
           persist-credentials: false
           submodules: false
+      - name: Fetch pinned submodules
+        working-directory: upstream-source
+        run: |
+          git -c protocol.file.allow=never -c protocol.ext.allow=never -c protocol.ssh.allow=never -c protocol.http.allow=never submodule update --init --recursive --depth 1
       - name: License evidence
         env:
           GH_TOKEN: ${{ github.token }}
@@ -120,10 +124,6 @@ jobs:
         run: |
           mkdir -p work
           python3 scripts/license_evidence.py upstream-source work/license-evidence.json
-      - name: Fetch pinned submodules
-        working-directory: upstream-source
-        run: |
-          git -c protocol.file.allow=never -c protocol.ext.allow=never -c protocol.ssh.allow=never -c protocol.http.allow=never submodule update --init --recursive --depth 1
       - name: Prepare app
         env:
           SUBDIR: ${{ matrix.subdir }}
