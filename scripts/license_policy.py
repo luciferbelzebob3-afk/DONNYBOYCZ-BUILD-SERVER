@@ -18,8 +18,12 @@ def classify(spdx):
         return {"status":"blocked_pending_review","class":group,"reason":"Additional attribution, notice, or source conditions require explicit review"}
     return {"status":"blocked_pending_review","class":group,"reason":"Reciprocal/source-disclosure obligations require explicit review"}
     
-def publication_requirements(spdx):
+def publication_requirements(spdx,audit=None):
     result=classify(spdx)
-    if result["status"]!="review_required":
+    if result["status"]=="blocked":
         raise ValueError(result["reason"]+": "+str(spdx))
+    if not isinstance(audit,dict) or audit.get("publication_allowed") is not True:
+        raise ValueError("Revision-bound dependency, asset, and license-obligation review is required: "+str(spdx))
+    if audit.get("spdx")!=spdx or audit.get("license_class",{}).get("class")!=result["class"]:
+        raise ValueError("License audit identity mismatch")
     return result
