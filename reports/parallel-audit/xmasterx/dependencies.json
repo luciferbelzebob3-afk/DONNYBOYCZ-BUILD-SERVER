@@ -1,0 +1,3335 @@
+{
+  "schema_version": "1.0.0",
+  "source": {
+    "repository": "https://github.com/xMasterX/all-the-plugins",
+    "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe"
+  },
+  "counts": {
+    "applications": 390,
+    "submodules": 6,
+    "apps_with_vendored_library_dirs": 47
+  },
+  "submodules": [
+    {
+      "path": "base_pack/filter-scout",
+      "commit_sha": "e536e27449d64dd53018c0ff705cb38a9b83d16f"
+    },
+    {
+      "path": "base_pack/flipper-dallas-tester",
+      "commit_sha": "4e5efb3aba12f2ac499dfb9ad03a4dc6c27e3ec6"
+    },
+    {
+      "path": "base_pack/multi_fuzzer",
+      "commit_sha": "4a91b5be7bf72f52e76404750bb9c992887e1849"
+    },
+    {
+      "path": "base_pack/subbrute",
+      "commit_sha": "f05b7d0368d34ba2c154a34d930f99345a9c7e18"
+    },
+    {
+      "path": "base_pack/super-sniffer-card",
+      "commit_sha": "14bb1ca1a99fdbc87b6f4593f738fca530be4ee4"
+    },
+    {
+      "path": "base_pack/varta",
+      "commit_sha": "1c4f32d046a71f2a9b714a3eb8fcffc136faa3c4"
+    }
+  ],
+  "applications": [
+    {
+      "app_id": "4inrow_game",
+      "source_path": "apps_source_code/4inrow_game",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "Snake_2",
+      "source_path": "apps_source_code/Snake_2",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "airmon",
+      "source_path": "apps_source_code/airmon",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "bluetooth-trigger",
+      "source_path": "apps_source_code/bluetooth-trigger",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "bpmtapper",
+      "source_path": "apps_source_code/bpmtapper",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "brainfuck",
+      "source_path": "apps_source_code/brainfuck",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "caesarcipher",
+      "source_path": "apps_source_code/caesarcipher",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "calculator",
+      "source_path": "apps_source_code/calculator",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "color_guess",
+      "source_path": "apps_source_code/color_guess",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "counter",
+      "source_path": "apps_source_code/counter",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "dice",
+      "source_path": "apps_source_code/dice",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "esubghz_chat",
+      "source_path": "apps_source_code/esubghz_chat",
+      "declared_requires": null,
+      "vendored_libraries": [
+        "lib/parity"
+      ],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "eth_troubleshooter",
+      "source_path": "apps_source_code/eth_troubleshooter",
+      "declared_requires": null,
+      "vendored_libraries": [
+        "lib/ioLibrary_Driver"
+      ],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "flipp_pomodoro",
+      "source_path": "apps_source_code/flipp_pomodoro",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "flipper-asteroids",
+      "source_path": "apps_source_code/flipper-asteroids",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "flipper-dcf77",
+      "source_path": "apps_source_code/flipper-dcf77",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "flipper-flashlight",
+      "source_path": "apps_source_code/flipper-flashlight",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "flipper-xbox-controller",
+      "source_path": "apps_source_code/flipper-xbox-controller",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "flipper_analog_clock",
+      "source_path": "apps_source_code/flipper_analog_clock",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "flipper_geiger",
+      "source_path": "apps_source_code/flipper_geiger",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "flipper_passgen",
+      "source_path": "apps_source_code/flipper_passgen",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "flipper_pong",
+      "source_path": "apps_source_code/flipper_pong",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "flipperzero-slots",
+      "source_path": "apps_source_code/flipperzero-slots",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "flipperzero-text2sam",
+      "source_path": "apps_source_code/flipperzero-text2sam",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "flipperzero-tuning-fork",
+      "source_path": "apps_source_code/flipperzero-tuning-fork",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "flipperzero-yatzee-main",
+      "source_path": "apps_source_code/flipperzero-yatzee-main",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "fpz_cntdown_timer-main",
+      "source_path": "apps_source_code/fpz_cntdown_timer-main",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "fz-em4100-generator",
+      "source_path": "apps_source_code/fz-em4100-generator",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "fz-reaction-game",
+      "source_path": "apps_source_code/fz-reaction-game",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "game_of_life",
+      "source_path": "apps_source_code/game_of_life",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "gpio_7segment",
+      "source_path": "apps_source_code/gpio_7segment",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "gpio_controller",
+      "source_path": "apps_source_code/gpio_controller",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "gpio_pins_reader",
+      "source_path": "apps_source_code/gpio_pins_reader",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "hex_editor",
+      "source_path": "apps_source_code/hex_editor",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "ir_intervalometer",
+      "source_path": "apps_source_code/ir_intervalometer",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "logic_analyzer",
+      "source_path": "apps_source_code/logic_analyzer",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "mandelbrot",
+      "source_path": "apps_source_code/mandelbrot",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "mifare_fuzzer",
+      "source_path": "apps_source_code/mifare_fuzzer",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "montyhall",
+      "source_path": "apps_source_code/montyhall",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "musictracker",
+      "source_path": "apps_source_code/musictracker",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "nfc_apdu_runner",
+      "source_path": "apps_source_code/nfc_apdu_runner",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "nupogodi_game",
+      "source_path": "apps_source_code/nupogodi_game",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "ocarina",
+      "source_path": "apps_source_code/ocarina",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "paint",
+      "source_path": "apps_source_code/paint",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "pomodoro",
+      "source_path": "apps_source_code/pomodoro",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "racegame",
+      "source_path": "apps_source_code/racegame",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "resistors",
+      "source_path": "apps_source_code/resistors",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "reversi",
+      "source_path": "apps_source_code/reversi",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "rootoflife",
+      "source_path": "apps_source_code/rootoflife",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "rubiks_cube_scrambler",
+      "source_path": "apps_source_code/rubiks_cube_scrambler",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "scorched_tanks",
+      "source_path": "apps_source_code/scorched_tanks",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "segment_clock",
+      "source_path": "apps_source_code/segment_clock",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "servotester",
+      "source_path": "apps_source_code/servotester",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "sub_analyzer",
+      "source_path": "apps_source_code/sub_analyzer",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "t-rex-runner",
+      "source_path": "apps_source_code/t-rex-runner",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "t5577_multiwriter",
+      "source_path": "apps_source_code/t5577_multiwriter",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "timelapse",
+      "source_path": "apps_source_code/timelapse",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "tpms_receiver",
+      "source_path": "apps_source_code/tpms_receiver",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "uhf_rfid",
+      "source_path": "apps_source_code/uhf_rfid",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "usb_hid_autofire",
+      "source_path": "apps_source_code/usb_hid_autofire",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "usping",
+      "source_path": "apps_source_code/usping",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "videopoker",
+      "source_path": "apps_source_code/videopoker",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "wire_tester",
+      "source_path": "apps_source_code/wire_tester",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "ws2812b_tester",
+      "source_path": "apps_source_code/ws2812b_tester",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "air_arkanoid",
+      "source_path": "base_pack/air_arkanoid",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "air_mouse_ofw",
+      "source_path": "base_pack/air_mouse_ofw",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "arkanoid",
+      "source_path": "base_pack/arkanoid",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "avr_isp_programmer",
+      "source_path": "base_pack/avr_isp_programmer",
+      "declared_requires": null,
+      "vendored_libraries": [
+        "lib/driver"
+      ],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "barcode_gen",
+      "source_path": "base_pack/barcode_gen",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "blackjack",
+      "source_path": "base_pack/blackjack",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "ble_spam",
+      "source_path": "base_pack/ble_spam",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "bomberduck",
+      "source_path": "base_pack/bomberduck",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "camera_suite",
+      "source_path": "base_pack/camera_suite",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "dap_link",
+      "source_path": "base_pack/dap_link",
+      "declared_requires": null,
+      "vendored_libraries": [
+        "lib/free-dap"
+      ],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "doom",
+      "source_path": "base_pack/doom",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "dtmf_dolphin",
+      "source_path": "base_pack/dtmf_dolphin",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "esp8266_deauth",
+      "source_path": "base_pack/esp8266_deauth",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "flappy_bird",
+      "source_path": "base_pack/flappy_bird",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "flip_tdi",
+      "source_path": "base_pack/flip_tdi",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "flipnote",
+      "source_path": "base_pack/flipnote",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "flipper_i2ctools",
+      "source_path": "base_pack/flipper_i2ctools",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "flipper_share",
+      "source_path": "base_pack/flipper_share",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "flipper_share_ir",
+      "source_path": "base_pack/flipper_share_ir",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "flipper_share_nfc",
+      "source_path": "base_pack/flipper_share_nfc",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "game15",
+      "source_path": "base_pack/game15",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "game_2048",
+      "source_path": "base_pack/game_2048",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "gps_nmea_uart",
+      "source_path": "base_pack/gps_nmea_uart",
+      "declared_requires": null,
+      "vendored_libraries": [
+        "lib/minmea"
+      ],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "hc_sr04",
+      "source_path": "base_pack/hc_sr04",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "heap_defence_game",
+      "source_path": "base_pack/heap_defence_game",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "hex_viewer",
+      "source_path": "base_pack/hex_viewer",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "ibutton_converter",
+      "source_path": "base_pack/ibutton_converter",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "il_check",
+      "source_path": "base_pack/il_check",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "ir_scope",
+      "source_path": "base_pack/ir_scope",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "jetpack_joyride",
+      "source_path": "base_pack/jetpack_joyride",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "lightmeter",
+      "source_path": "base_pack/lightmeter",
+      "declared_requires": null,
+      "vendored_libraries": [
+        "lib/BH1750",
+        "lib/MAX44009"
+      ],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "mass_storage",
+      "source_path": "base_pack/mass_storage",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "metronome",
+      "source_path": "base_pack/metronome",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "mfc_editor",
+      "source_path": "base_pack/mfc_editor",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "minesweeper",
+      "source_path": "base_pack/minesweeper",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "morse_code",
+      "source_path": "base_pack/morse_code",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "mousejacker",
+      "source_path": "base_pack/mousejacker",
+      "declared_requires": null,
+      "vendored_libraries": [
+        "lib/nrf24"
+      ],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "multi_converter",
+      "source_path": "base_pack/multi_converter",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "music_player",
+      "source_path": "base_pack/music_player",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "nearby_files",
+      "source_path": "base_pack/nearby_files",
+      "declared_requires": null,
+      "vendored_libraries": [
+        "lib/minmea"
+      ],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "nfc_eink",
+      "source_path": "base_pack/nfc_eink",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "nfc_magic",
+      "source_path": "base_pack/nfc_magic",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "nfc_maker",
+      "source_path": "base_pack/nfc_maker",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "nfc_rfid_detector",
+      "source_path": "base_pack/nfc_rfid_detector",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "nrfsniff",
+      "source_path": "base_pack/nrfsniff",
+      "declared_requires": null,
+      "vendored_libraries": [
+        "lib/nrf24"
+      ],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "picopass",
+      "source_path": "base_pack/picopass",
+      "declared_requires": null,
+      "vendored_libraries": [
+        "lib/asn1",
+        "lib/loclass"
+      ],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "playlist",
+      "source_path": "base_pack/playlist",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "pocketlab",
+      "source_path": "base_pack/pocketlab",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "pocsag_pager",
+      "source_path": "base_pack/pocsag_pager",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "protopirate",
+      "source_path": "base_pack/protopirate",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "protoview",
+      "source_path": "base_pack/protoview",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "quac",
+      "source_path": "base_pack/quac",
+      "declared_requires": null,
+      "vendored_libraries": [
+        "lib/loclass"
+      ],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "radio_scanner",
+      "source_path": "base_pack/radio_scanner",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "rolling_flaws",
+      "source_path": "base_pack/rolling_flaws",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "sentry_safe",
+      "source_path": "base_pack/sentry_safe",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "signal_generator",
+      "source_path": "base_pack/signal_generator",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "solitaire",
+      "source_path": "base_pack/solitaire",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "spectrum_analyzer",
+      "source_path": "base_pack/spectrum_analyzer",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "spi_mem_manager",
+      "source_path": "base_pack/spi_mem_manager",
+      "declared_requires": null,
+      "vendored_libraries": [
+        "lib/spi"
+      ],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "subghz-scheduler",
+      "source_path": "base_pack/subghz-scheduler",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "subghz_wardriving",
+      "source_path": "base_pack/subghz_wardriving",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "swd_probe",
+      "source_path": "base_pack/swd_probe",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "tetris_game",
+      "source_path": "base_pack/tetris_game",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "text_viewer",
+      "source_path": "base_pack/text_viewer",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "tictactoe_game",
+      "source_path": "base_pack/tictactoe_game",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "totp",
+      "source_path": "base_pack/totp",
+      "declared_requires": null,
+      "vendored_libraries": [
+        "lib/base32",
+        "lib/polyfills",
+        "lib/roll_value",
+        "lib/wolfssl"
+      ],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "uart_terminal",
+      "source_path": "base_pack/uart_terminal",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "uni_temp",
+      "source_path": "base_pack/uni_temp",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "usb_i2s",
+      "source_path": "base_pack/usb_i2s",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "video_game_module_tool",
+      "source_path": "base_pack/video_game_module_tool",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "wav_player",
+      "source_path": "base_pack/wav_player",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "weather_station",
+      "source_path": "base_pack/weather_station",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "wifi_marauder_companion",
+      "source_path": "base_pack/wifi_marauder_companion",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "wifi_scanner",
+      "source_path": "base_pack/wifi_scanner",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "zombiez",
+      "source_path": "base_pack/zombiez",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "24cxxprog",
+      "source_path": "non_catalog_apps/24cxxprog",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "DVD-Bounce",
+      "source_path": "non_catalog_apps/DVD-Bounce",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "FlipBIP",
+      "source_path": "non_catalog_apps/FlipBIP",
+      "declared_requires": null,
+      "vendored_libraries": [
+        "lib/crypto"
+      ],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "Flipper-Zero-Space-Impact-II",
+      "source_path": "non_catalog_apps/Flipper-Zero-Space-Impact-II",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "FlipperATM",
+      "source_path": "non_catalog_apps/FlipperATM",
+      "declared_requires": null,
+      "vendored_libraries": [
+        "lib/ATMlib.h",
+        "lib/Vol.h"
+      ],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "FlipperArduventure",
+      "source_path": "non_catalog_apps/FlipperArduventure",
+      "declared_requires": null,
+      "vendored_libraries": [
+        "lib/ATMlib.h",
+        "lib/Arduboy2.h",
+        "lib/ArduboyAudio.h",
+        "lib/ArduboyFX.h",
+        "lib/ArduboyTones.h",
+        "lib/ArduboyTonesPitches.h",
+        "lib/Arduino.h",
+        "lib/EEPROM.h",
+        "lib/LICENSE",
+        "lib/Print.h",
+        "lib/Sprites.h",
+        "lib/SpritesB.h",
+        "lib/Tinyfont.h",
+        "lib/include",
+        "lib/pgmspace.h",
+        "lib/runtime.h",
+        "lib/scr"
+      ],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "FlipperCatacombs",
+      "source_path": "non_catalog_apps/FlipperCatacombs",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "FlipperDrivin",
+      "source_path": "non_catalog_apps/FlipperDrivin",
+      "declared_requires": null,
+      "vendored_libraries": [
+        "lib/Arduboy2.h",
+        "lib/ArduboyAudio.h",
+        "lib/ArduboyFX.h",
+        "lib/ArduboyTones.h",
+        "lib/ArduboyTonesPitches.h",
+        "lib/Arduino.h",
+        "lib/flipper.h",
+        "lib/pgmspace.h"
+      ],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "FlipperGolf",
+      "source_path": "non_catalog_apps/FlipperGolf",
+      "declared_requires": null,
+      "vendored_libraries": [
+        "lib/Arduboy2.h",
+        "lib/ArduboyAudio.h",
+        "lib/ArduboyFX.h",
+        "lib/ArduboyTones.h",
+        "lib/ArduboyTonesPitches.h",
+        "lib/Arduino.h",
+        "lib/EEPROM.h"
+      ],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "FlipperMysticBalloon",
+      "source_path": "non_catalog_apps/FlipperMysticBalloon",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "FlipperPrinceOfArabia",
+      "source_path": "non_catalog_apps/FlipperPrinceOfArabia",
+      "declared_requires": null,
+      "vendored_libraries": [
+        "lib/Arduboy2.h",
+        "lib/ArduboyFX.h",
+        "lib/ArduboyTones.h",
+        "lib/ArduboyTonesPitches.h",
+        "lib/Arduino.h",
+        "lib/EEPROM.h",
+        "lib/Print.h",
+        "lib/Sprites.h",
+        "lib/flipper.h",
+        "lib/pgmspace.h"
+      ],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "FlipperWolfenstein",
+      "source_path": "non_catalog_apps/FlipperWolfenstein",
+      "declared_requires": null,
+      "vendored_libraries": [
+        "lib/Arduboy2.h",
+        "lib/ArduboyFX.h",
+        "lib/ArduboyTones.h",
+        "lib/ArduboyTonesPitches.h",
+        "lib/Arduino.h",
+        "lib/EEPROM.h",
+        "lib/Tools"
+      ],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "LORA_term",
+      "source_path": "non_catalog_apps/LORA_term",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "Matagotchi",
+      "source_path": "non_catalog_apps/Matagotchi",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "ServoTesterApp",
+      "source_path": "non_catalog_apps/ServoTesterApp",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "SimonSays",
+      "source_path": "non_catalog_apps/SimonSays",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "TagTinker",
+      "source_path": "non_catalog_apps/TagTinker",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "ac_detector",
+      "source_path": "non_catalog_apps/ac_detector",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "ai_composer",
+      "source_path": "non_catalog_apps/ai_composer",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "air_labyrinth",
+      "source_path": "non_catalog_apps/air_labyrinth",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "airmouse",
+      "source_path": "non_catalog_apps/airmouse",
+      "declared_requires": null,
+      "vendored_libraries": [
+        "lib/bmi160-api",
+        "lib/lsm6ds3tr-api",
+        "lib/lsm6dso-api"
+      ],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "allstar_firefly",
+      "source_path": "non_catalog_apps/allstar_firefly",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "ami_tool",
+      "source_path": "non_catalog_apps/ami_tool",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "badusb_msc",
+      "source_path": "non_catalog_apps/badusb_msc",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "ballu_ac_remote",
+      "source_path": "non_catalog_apps/ballu_ac_remote",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "battery_reader",
+      "source_path": "non_catalog_apps/battery_reader",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "bc_scanner_emulator",
+      "source_path": "non_catalog_apps/bc_scanner_emulator",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "bettermouse",
+      "source_path": "non_catalog_apps/bettermouse",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "bounce",
+      "source_path": "non_catalog_apps/bounce",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "bt_hid_kodi",
+      "source_path": "non_catalog_apps/bt_hid_kodi",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "calendar",
+      "source_path": "non_catalog_apps/calendar",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "can_commander",
+      "source_path": "non_catalog_apps/can_commander",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "can_tools",
+      "source_path": "non_catalog_apps/can_tools",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "carrier_ac_remote",
+      "source_path": "non_catalog_apps/carrier_ac_remote",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "cfs_tag_writer_plus",
+      "source_path": "non_catalog_apps/cfs_tag_writer_plus",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "chess",
+      "source_path": "non_catalog_apps/chess",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "chess_clock",
+      "source_path": "non_catalog_apps/chess_clock",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "chief_cooker",
+      "source_path": "non_catalog_apps/chief_cooker",
+      "declared_requires": null,
+      "vendored_libraries": [
+        "lib/FlipperDolphin.hpp",
+        "lib/HandlerContext.hpp",
+        "lib/String.hpp",
+        "lib/file",
+        "lib/hardware",
+        "lib/ui"
+      ],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "citybloxx",
+      "source_path": "non_catalog_apps/citybloxx",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "claude_remote_ble",
+      "source_path": "non_catalog_apps/claude_remote_ble",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "coffee_eeprom",
+      "source_path": "non_catalog_apps/coffee_eeprom",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "combocracker",
+      "source_path": "non_catalog_apps/combocracker",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "controller_ducky",
+      "source_path": "non_catalog_apps/controller_ducky",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "coolix_ac_remote",
+      "source_path": "non_catalog_apps/coolix_ac_remote",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "crane_remote",
+      "source_path": "non_catalog_apps/crane_remote",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "cross_remote",
+      "source_path": "non_catalog_apps/cross_remote",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "crypto_dictionary_book",
+      "source_path": "non_catalog_apps/crypto_dictionary_book",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "daikin_ac_remote",
+      "source_path": "non_catalog_apps/daikin_ac_remote",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "dcf77_clock_spoof",
+      "source_path": "non_catalog_apps/dcf77_clock_spoof",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "delonghi_ac_remote",
+      "source_path": "non_catalog_apps/delonghi_ac_remote",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "drifter",
+      "source_path": "non_catalog_apps/drifter",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "droidbeacon",
+      "source_path": "non_catalog_apps/droidbeacon",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "esp_flasher",
+      "source_path": "non_catalog_apps/esp_flasher",
+      "declared_requires": null,
+      "vendored_libraries": [
+        "lib/esp-serial-flasher"
+      ],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "etch-a-sketch",
+      "source_path": "non_catalog_apps/etch-a-sketch",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "fake_chip_detector",
+      "source_path": "non_catalog_apps/fake_chip_detector",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "fdxb-maker",
+      "source_path": "non_catalog_apps/fdxb-maker",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "flame_rng",
+      "source_path": "non_catalog_apps/flame_rng",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "flipIRFreq",
+      "source_path": "non_catalog_apps/flipIRFreq",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "flip_rob",
+      "source_path": "non_catalog_apps/flip_rob",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "flipagotchi",
+      "source_path": "non_catalog_apps/flipagotchi",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "flipcraft",
+      "source_path": "non_catalog_apps/flipcraft",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "flipcrypt",
+      "source_path": "non_catalog_apps/flipcrypt",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "flipjump",
+      "source_path": "non_catalog_apps/flipjump",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "flipper-fighter-jet",
+      "source_path": "non_catalog_apps/flipper-fighter-jet",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "flipper-keyller",
+      "source_path": "non_catalog_apps/flipper-keyller",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "flipper-race-game",
+      "source_path": "non_catalog_apps/flipper-race-game",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "flipper-rfid-metal-detector",
+      "source_path": "non_catalog_apps/flipper-rfid-metal-detector",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "flipper-theme-manager",
+      "source_path": "non_catalog_apps/flipper-theme-manager",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "flipper-tina",
+      "source_path": "non_catalog_apps/flipper-tina",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "flipper_atomicdiceroller",
+      "source_path": "non_catalog_apps/flipper_atomicdiceroller",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "flipper_ccid_app",
+      "source_path": "non_catalog_apps/flipper_ccid_app",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "flipper_chronometer",
+      "source_path": "non_catalog_apps/flipper_chronometer",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "flipper_evil_portal",
+      "source_path": "non_catalog_apps/flipper_evil_portal",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "flipper_hero",
+      "source_path": "non_catalog_apps/flipper_hero",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "flipper_letterbeacon",
+      "source_path": "non_catalog_apps/flipper_letterbeacon",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "flipper_longwave_clock",
+      "source_path": "non_catalog_apps/flipper_longwave_clock",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "flipper_plane",
+      "source_path": "non_catalog_apps/flipper_plane",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "flipper_radsens",
+      "source_path": "non_catalog_apps/flipper_radsens",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "flipper_sub_dup",
+      "source_path": "non_catalog_apps/flipper_sub_dup",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "flipper_task_tracker",
+      "source_path": "non_catalog_apps/flipper_task_tracker",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "flipper_tesla_mod",
+      "source_path": "non_catalog_apps/flipper_tesla_mod",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "esp32",
+      "source_path": "non_catalog_apps/flipper_tesla_mod/esp32",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "flipper_wedge",
+      "source_path": "non_catalog_apps/flipper_wedge",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "flipperscope",
+      "source_path": "non_catalog_apps/flipperscope",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "flipperzero-camera",
+      "source_path": "non_catalog_apps/flipperzero-camera",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "flipperzero-qrcode",
+      "source_path": "non_catalog_apps/flipperzero-qrcode",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "flipperzero_gpioreader",
+      "source_path": "non_catalog_apps/flipperzero_gpioreader",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "flipperzero_mp3_player",
+      "source_path": "non_catalog_apps/flipperzero_mp3_player",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "flipperzero_vb_migrate",
+      "source_path": "non_catalog_apps/flipperzero_vb_migrate",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "flizzer_tracker",
+      "source_path": "non_catalog_apps/flizzer_tracker",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "fm_radio_controller",
+      "source_path": "non_catalog_apps/fm_radio_controller",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "fmf_to_sub",
+      "source_path": "non_catalog_apps/fmf_to_sub",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "fmtx",
+      "source_path": "non_catalog_apps/fmtx",
+      "declared_requires": null,
+      "vendored_libraries": [
+        "lib/fmtx_vfo",
+        "lib/minimp3"
+      ],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "fn_test",
+      "source_path": "non_catalog_apps/fn_test",
+      "declared_requires": null,
+      "vendored_libraries": [
+        "lib/fn"
+      ],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "freq_analyzer_ext",
+      "source_path": "non_catalog_apps/freq_analyzer_ext",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "fujitsu_ac_remote",
+      "source_path": "non_catalog_apps/fujitsu_ac_remote",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "furious-birds",
+      "source_path": "non_catalog_apps/furious-birds",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "fz_fordradiocodes",
+      "source_path": "non_catalog_apps/fz_fordradiocodes",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "fzreader",
+      "source_path": "non_catalog_apps/fzreader",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "gb-pokemon-trading",
+      "source_path": "non_catalog_apps/gb-pokemon-trading",
+      "declared_requires": null,
+      "vendored_libraries": [
+        "lib/flipper-gblink"
+      ],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "gbhobbytech_pot_tester",
+      "source_path": "non_catalog_apps/gbhobbytech_pot_tester",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "gbhobbytech_sh1106_test",
+      "source_path": "non_catalog_apps/gbhobbytech_sh1106_test",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "genie-recorder",
+      "source_path": "non_catalog_apps/genie-recorder",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "ghost_esp_app",
+      "source_path": "non_catalog_apps/ghost_esp_app",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "goodweather_ac_remote",
+      "source_path": "non_catalog_apps/goodweather_ac_remote",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "gps_rpc",
+      "source_path": "non_catalog_apps/gps_rpc",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "gps_track",
+      "source_path": "non_catalog_apps/gps_track",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "gree_ac_remote",
+      "source_path": "non_catalog_apps/gree_ac_remote",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "gta_vi_companion",
+      "source_path": "non_catalog_apps/gta_vi_companion",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "guess_the_number",
+      "source_path": "non_catalog_apps/guess_the_number",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "haier_ac_remote",
+      "source_path": "non_catalog_apps/haier_ac_remote",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "hangman_game",
+      "source_path": "non_catalog_apps/hangman_game",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "hid_file_transfer",
+      "source_path": "non_catalog_apps/hid_file_transfer",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "hitachi_ac_remote",
+      "source_path": "non_catalog_apps/hitachi_ac_remote",
+      "declared_requires": null,
+      "vendored_libraries": [
+        "lib/hvac_hitachi"
+      ],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "hotspot_arcade",
+      "source_path": "non_catalog_apps/hotspot_arcade",
+      "declared_requires": null,
+      "vendored_libraries": [
+        "lib/esp-serial-flasher"
+      ],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "htw_ac_remote",
+      "source_path": "non_catalog_apps/htw_ac_remote",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "iconedit",
+      "source_path": "non_catalog_apps/iconedit",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "ifttt",
+      "source_path": "non_catalog_apps/ifttt",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "ir_raw_edit",
+      "source_path": "non_catalog_apps/ir_raw_edit",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "ir_remote",
+      "source_path": "non_catalog_apps/ir_remote",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "iso15693_nfc_writer",
+      "source_path": "non_catalog_apps/iso15693_nfc_writer",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "kelon_ac_remote",
+      "source_path": "non_catalog_apps/kelon_ac_remote",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "kelvinator_ac_remote",
+      "source_path": "non_catalog_apps/kelvinator_ac_remote",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "key_copier",
+      "source_path": "non_catalog_apps/key_copier",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "kyberwrite",
+      "source_path": "non_catalog_apps/kyberwrite",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "laser_tag_game",
+      "source_path": "non_catalog_apps/laser_tag_game",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "ld_toypad_emulator",
+      "source_path": "non_catalog_apps/ld_toypad_emulator",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "lg_ac_remote",
+      "source_path": "non_catalog_apps/lg_ac_remote",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "lidar_emulator",
+      "source_path": "non_catalog_apps/lidar_emulator",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "magspoof_flipper",
+      "source_path": "non_catalog_apps/magspoof_flipper",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "marauder_gui",
+      "source_path": "non_catalog_apps/marauder_gui",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "mazeofdoom",
+      "source_path": "non_catalog_apps/mazeofdoom",
+      "declared_requires": null,
+      "vendored_libraries": [
+        "lib/EEPROM.h",
+        "lib/flipper.h"
+      ],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "meal_pager",
+      "source_path": "non_catalog_apps/meal_pager",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "memsic_2125",
+      "source_path": "non_catalog_apps/memsic_2125",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "metroflip",
+      "source_path": "non_catalog_apps/metroflip",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "mh_z19",
+      "source_path": "non_catalog_apps/mh_z19",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "microcity",
+      "source_path": "non_catalog_apps/microcity",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "microtd",
+      "source_path": "non_catalog_apps/microtd",
+      "declared_requires": null,
+      "vendored_libraries": [
+        "lib/ATMlib.h",
+        "lib/Arduboy2.h",
+        "lib/ArduboyAudio.h",
+        "lib/ArduboyFX.h",
+        "lib/ArduboyTones.h",
+        "lib/ArduboyTonesPitches.h",
+        "lib/Arduino.h",
+        "lib/EEPROM.h",
+        "lib/LICENSE",
+        "lib/Print.h",
+        "lib/Sprites.h",
+        "lib/SpritesB.h",
+        "lib/Tinyfont.h",
+        "lib/include",
+        "lib/pgmspace.h",
+        "lib/runtime.h",
+        "lib/scr"
+      ],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "midea_ac_remote",
+      "source_path": "non_catalog_apps/midea_ac_remote",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "mitsubishi_ac_remote",
+      "source_path": "non_catalog_apps/mitsubishi_ac_remote",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "mitsubishi_ac_remote_new_protocol",
+      "source_path": "non_catalog_apps/mitsubishi_ac_remote_new_protocol",
+      "declared_requires": null,
+      "vendored_libraries": [
+        "lib/hvac_mitsubishi"
+      ],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "mitsubishi_ac_remote_old",
+      "source_path": "non_catalog_apps/mitsubishi_ac_remote_old",
+      "declared_requires": null,
+      "vendored_libraries": [
+        "lib/hvac_mitsubishi"
+      ],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "mitsubishi_heavy_ac_remote",
+      "source_path": "non_catalog_apps/mitsubishi_heavy_ac_remote",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "morse_flipper",
+      "source_path": "non_catalog_apps/morse_flipper",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "morse_master",
+      "source_path": "non_catalog_apps/morse_master",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "morse_trainer",
+      "source_path": "non_catalog_apps/morse_trainer",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "mousejacker_ms",
+      "source_path": "non_catalog_apps/mousejacker_ms",
+      "declared_requires": null,
+      "vendored_libraries": [
+        "lib/nrf24"
+      ],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "mp_flipper",
+      "source_path": "non_catalog_apps/mp_flipper",
+      "declared_requires": null,
+      "vendored_libraries": [
+        "lib/micropython-port",
+        "lib/micropython"
+      ],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "mq3_alcometer",
+      "source_path": "non_catalog_apps/mq3_alcometer",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "mtools",
+      "source_path": "non_catalog_apps/mtools",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "multi_counter",
+      "source_path": "non_catalog_apps/multi_counter",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "music_beeper",
+      "source_path": "non_catalog_apps/music_beeper",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "name-gen",
+      "source_path": "non_catalog_apps/name-gen",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "neoclima_ac_remote",
+      "source_path": "non_catalog_apps/neoclima_ac_remote",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "net_calculator",
+      "source_path": "non_catalog_apps/net_calculator",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "nfc_apdu_spy",
+      "source_path": "non_catalog_apps/nfc_apdu_spy",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "nfc_canary",
+      "source_path": "non_catalog_apps/nfc_canary",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "nfc_comparator",
+      "source_path": "non_catalog_apps/nfc_comparator",
+      "declared_requires": null,
+      "vendored_libraries": [
+        "lib/compare_checks",
+        "lib/finder_worker",
+        "lib/led_worker",
+        "lib/reader_worker"
+      ],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "nfc_login",
+      "source_path": "non_catalog_apps/nfc_login",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "nfc_mfp_reader",
+      "source_path": "non_catalog_apps/nfc_mfp_reader",
+      "declared_requires": null,
+      "vendored_libraries": [
+        "lib/aes"
+      ],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "nfc_playlist",
+      "source_path": "non_catalog_apps/nfc_playlist",
+      "declared_requires": null,
+      "vendored_libraries": [
+        "lib/led_worker",
+        "lib/playlist_worker"
+      ],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "nfc_stock",
+      "source_path": "non_catalog_apps/nfc_stock",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "nrf24-batch",
+      "source_path": "non_catalog_apps/nrf24-batch",
+      "declared_requires": null,
+      "vendored_libraries": [
+        "lib/nrf24"
+      ],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "nrf24channelscanner",
+      "source_path": "non_catalog_apps/nrf24channelscanner",
+      "declared_requires": null,
+      "vendored_libraries": [
+        "lib/nrf24"
+      ],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "nrf24scan",
+      "source_path": "non_catalog_apps/nrf24scan",
+      "declared_requires": null,
+      "vendored_libraries": [
+        "lib/nrf24"
+      ],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "nrf24tool",
+      "source_path": "non_catalog_apps/nrf24tool",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "nrfsniff_ms",
+      "source_path": "non_catalog_apps/nrfsniff_ms",
+      "declared_requires": null,
+      "vendored_libraries": [
+        "lib/nrf24"
+      ],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "oregon_trail",
+      "source_path": "non_catalog_apps/oregon_trail",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "panasonic_ac_remote",
+      "source_path": "non_catalog_apps/panasonic_ac_remote",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "passy",
+      "source_path": "non_catalog_apps/passy",
+      "declared_requires": null,
+      "vendored_libraries": [
+        "lib/asn1"
+      ],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "pause_timer",
+      "source_path": "non_catalog_apps/pause_timer",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "pc_monitor",
+      "source_path": "non_catalog_apps/pc_monitor",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "pinball0",
+      "source_path": "non_catalog_apps/pinball0",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "prog_calculator",
+      "source_path": "non_catalog_apps/prog_calculator",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "pulse_bpm",
+      "source_path": "non_catalog_apps/pulse_bpm",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "pwnpal",
+      "source_path": "non_catalog_apps/pwnpal",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "quadrastic",
+      "source_path": "non_catalog_apps/quadrastic",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "rc2014_coleco",
+      "source_path": "non_catalog_apps/rc2014_coleco",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "rcwl_0516",
+      "source_path": "non_catalog_apps/rcwl_0516",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "saflip",
+      "source_path": "non_catalog_apps/saflip",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "samsung_ac_remote",
+      "source_path": "non_catalog_apps/samsung_ac_remote",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "samsung_ac_remote_old",
+      "source_path": "non_catalog_apps/samsung_ac_remote_old",
+      "declared_requires": null,
+      "vendored_libraries": [
+        "lib/hvac_samsung"
+      ],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "schip",
+      "source_path": "non_catalog_apps/schip",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "sd_info",
+      "source_path": "non_catalog_apps/sd_info",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "sd_spi",
+      "source_path": "non_catalog_apps/sd_spi",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "seader",
+      "source_path": "non_catalog_apps/seader",
+      "declared_requires": null,
+      "vendored_libraries": [
+        "lib/asn1",
+        "lib/loclass"
+      ],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "secret_toggle",
+      "source_path": "non_catalog_apps/secret_toggle",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "seos",
+      "source_path": "non_catalog_apps/seos",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "shapshup",
+      "source_path": "non_catalog_apps/shapshup",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "simultaneous_rfid_reader",
+      "source_path": "non_catalog_apps/simultaneous_rfid_reader",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "sokoban",
+      "source_path": "non_catalog_apps/sokoban",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "sonicare",
+      "source_path": "non_catalog_apps/sonicare",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "specter",
+      "source_path": "non_catalog_apps/specter",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "spi_terminal",
+      "source_path": "non_catalog_apps/spi_terminal",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "ssd1306_test",
+      "source_path": "non_catalog_apps/ssd1306_test",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "ssh_runner",
+      "source_path": "non_catalog_apps/ssh_runner",
+      "declared_requires": null,
+      "vendored_libraries": [
+        "lib/proto"
+      ],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "stack_attack",
+      "source_path": "non_catalog_apps/stack_attack",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "stack_game",
+      "source_path": "non_catalog_apps/stack_game",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "step_counter",
+      "source_path": "non_catalog_apps/step_counter",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "subghz_editor",
+      "source_path": "non_catalog_apps/subghz_editor",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "subghz_playlist_creator",
+      "source_path": "non_catalog_apps/subghz_playlist_creator",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "subghz_signal_generator",
+      "source_path": "non_catalog_apps/subghz_signal_generator",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "sudoku",
+      "source_path": "non_catalog_apps/sudoku",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "t5577_raw_writer",
+      "source_path": "non_catalog_apps/t5577_raw_writer",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "tama_p1",
+      "source_path": "non_catalog_apps/tama_p1",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "tanksgame",
+      "source_path": "non_catalog_apps/tanksgame",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "tarot",
+      "source_path": "non_catalog_apps/tarot",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "tcl_ac_remote",
+      "source_path": "non_catalog_apps/tcl_ac_remote",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "telemetro",
+      "source_path": "non_catalog_apps/telemetro",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "telink_sws",
+      "source_path": "non_catalog_apps/telink_sws",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "the_c_programming_language_book",
+      "source_path": "non_catalog_apps/the_c_programming_language_book",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "timed-remote",
+      "source_path": "non_catalog_apps/timed-remote",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "tone_gen",
+      "source_path": "non_catalog_apps/tone_gen",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "toshiba_ac_remote",
+      "source_path": "non_catalog_apps/toshiba_ac_remote",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "tpms_bridge",
+      "source_path": "non_catalog_apps/tpms_bridge",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "uart_logger",
+      "source_path": "non_catalog_apps/uart_logger",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "ublox",
+      "source_path": "non_catalog_apps/ublox",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "uhf_expansion",
+      "source_path": "non_catalog_apps/uhf_expansion",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "ulc_brute",
+      "source_path": "non_catalog_apps/ulc_brute",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "ulc_relay",
+      "source_path": "non_catalog_apps/ulc_relay",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "ulcfkey",
+      "source_path": "non_catalog_apps/ulcfkey",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "ulcfkey_next",
+      "source_path": "non_catalog_apps/ulcfkey_next",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "ultimate_tic_tac_toe",
+      "source_path": "non_catalog_apps/ultimate_tic_tac_toe",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "usb_cdrom",
+      "source_path": "non_catalog_apps/usb_cdrom",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "usb_consumer_control",
+      "source_path": "non_catalog_apps/usb_consumer_control",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "usb_floppy",
+      "source_path": "non_catalog_apps/usb_floppy",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "usb_midi",
+      "source_path": "non_catalog_apps/usb_midi",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "vario",
+      "source_path": "non_catalog_apps/vario",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "vexed",
+      "source_path": "non_catalog_apps/vexed",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "vgm_console",
+      "source_path": "non_catalog_apps/vgm_console",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "video_player",
+      "source_path": "non_catalog_apps/video_player",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "vin_decoder",
+      "source_path": "non_catalog_apps/vin_decoder",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "vk_thermo",
+      "source_path": "non_catalog_apps/vk_thermo",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "volt_probe",
+      "source_path": "non_catalog_apps/volt_probe",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "w5500_lan_analyse",
+      "source_path": "non_catalog_apps/w5500_lan_analyse",
+      "declared_requires": null,
+      "vendored_libraries": [
+        "lib/ioLibrary_Driver"
+      ],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "wave_game",
+      "source_path": "non_catalog_apps/wave_game",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "wch_swio_flasher",
+      "source_path": "non_catalog_apps/wch_swio_flasher",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "weebo",
+      "source_path": "non_catalog_apps/weebo",
+      "declared_requires": null,
+      "vendored_libraries": [
+        "lib/amiitool"
+      ],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "wiegand",
+      "source_path": "non_catalog_apps/wiegand",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "wifi-map",
+      "source_path": "non_catalog_apps/wifi-map",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "wifi_deauther",
+      "source_path": "non_catalog_apps/wifi_deauther",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "wii_ec_anal",
+      "source_path": "non_catalog_apps/wii_ec_anal",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "wmbuster",
+      "source_path": "non_catalog_apps/wmbuster",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "xiaomi_filter_reset",
+      "source_path": "non_catalog_apps/xiaomi_filter_reset",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "xinput",
+      "source_path": "non_catalog_apps/xinput",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "xremote",
+      "source_path": "non_catalog_apps/xremote",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "yrm100x_pro",
+      "source_path": "non_catalog_apps/yrm100x_pro",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "z5flip",
+      "source_path": "non_catalog_apps/z5flip",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "zero",
+      "source_path": "non_catalog_apps/zero",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "zero_buster",
+      "source_path": "non_catalog_apps/zero_buster",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    },
+    {
+      "app_id": "zerofido",
+      "source_path": "non_catalog_apps/zerofido",
+      "declared_requires": null,
+      "vendored_libraries": [],
+      "submodules": [],
+      "unresolved": "Dependency manifests and license texts need per-app inspection."
+    }
+  ]
+}
