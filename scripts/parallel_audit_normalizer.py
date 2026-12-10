@@ -59,7 +59,10 @@ def normalize(kind, raw):
           ["Oficiální audit je neúplný index Code Search, nikoli úplná inventura.",
            "Licence, závislosti a práva k assetům nebyly upstream ověřeny.",
            "Původní záznam je zachován v source_record."])
-        row["catalog_manifest_path"]=a.get("manifest_path")\n        row["app_path"]="UPSTREAM_PATH_UNRESOLVED/"+str(a.get("app_id") or "UNKNOWN")\n        row["review_notes"].append("Cesta zdrojového kódu v upstream repozitáři nebyla zjištěna; manifest katalogu je evidován odděleně.")\n        row["license_evidence"]["evidence_urls"]=urls
+        row["catalog_manifest_path"]=a.get("manifest_path")
+        row["app_path"]="UPSTREAM_PATH_UNRESOLVED/"+str(a.get("app_id") or "UNKNOWN")
+        row["review_notes"].append("Cesta zdrojového kódu v upstream repozitáři nebyla zjištěna; manifest katalogu je evidován odděleně.")
+        row["license_evidence"]["evidence_urls"]=urls
         result.append(row)
     elif kind=="xmasterx":
       src=raw.get("source") or {}; repo=repo_from_url(src.get("repository")) or "xMasterX/all-the-plugins"
