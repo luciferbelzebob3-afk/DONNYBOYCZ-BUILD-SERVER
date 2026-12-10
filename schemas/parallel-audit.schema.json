@@ -301,6 +301,12 @@
           "type": "object",
           "description": "Unmodified source audit record retained for traceability",
           "additionalProperties": true
+        },
+        "catalog_manifest_path": {
+          "type": [
+            "string",
+            "null"
+          ]
         }
       }
     }
