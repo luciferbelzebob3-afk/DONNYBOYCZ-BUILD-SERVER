@@ -112,6 +112,10 @@ jobs:
           path: upstream-source
           persist-credentials: false
           submodules: false
+      - name: Fetch pinned submodules
+        working-directory: upstream-source
+        run: |
+          git -c protocol.file.allow=never -c protocol.ext.allow=never -c protocol.ssh.allow=never -c protocol.http.allow=never submodule update --init --recursive --depth 1
       - name: License evidence
         env:
           GH_TOKEN: ${{ github.token }}
@@ -120,10 +124,6 @@ jobs:
         run: |
           mkdir -p work
           python3 scripts/license_evidence.py upstream-source work/license-evidence.json
-      - name: Fetch pinned submodules
-        working-directory: upstream-source
-        run: |
-          git -c protocol.file.allow=never -c protocol.ext.allow=never -c protocol.ssh.allow=never -c protocol.http.allow=never submodule update --init --recursive --depth 1
       - name: Prepare app
         env:
           SUBDIR: ${{ matrix.subdir }}
@@ -160,6 +160,10 @@ jobs:
         run: python3 translator/automatic.py work/app work/translation-report.json --trial
       - name: Analyze translated app dependencies
         run: python3 scripts/dependency_resolver.py work/app work/sdk/headers work/dependencies.json
+      - name: Audit application license evidence
+        env:
+          SUBDIR: ${{ matrix.subdir }}
+        run: python3 scripts/license_audit.py work/license-evidence.json work/dependencies.json work/license-audit.json "$SUBDIR"
       - name: Compute exact binary cache identity
         id: identity
         env:
