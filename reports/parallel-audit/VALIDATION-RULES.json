@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "identity_key": ["source_repository", "source_commit", "app_path"],
+  "translation_statuses": ["TRANSLATION_ALLOWED", "TRANSLATION_REVIEW_REQUIRED", "TRANSLATION_BLOCKED"],
+  "redistribution_statuses": ["REDISTRIBUTION_ALLOWED", "REDISTRIBUTION_REVIEW_REQUIRED", "REDISTRIBUTION_BLOCKED"],
+  "translation_gate": {
+    "allowed_requires": ["known_app_license", "license_evidence.modification_permission=true"],
+    "independent_from_redistribution": true,
+    "default_when_unproven": "TRANSLATION_REVIEW_REQUIRED"
+  },
+  "redistribution_gate": {
+    "allowed_requires": [
+      "known_app_license",
+      "exact_revision_bound_approval",
+      "copyright_preservation=true",
+      "notice_review=true",
+      "source_disclosure_review=true",
+      "compatibility_review=true",
+      "dependency_review=passed",
+      "asset_review=passed",
+      "obligations_review=passed"
+    ],
+    "default_when_unproven": "REDISTRIBUTION_BLOCKED",
+    "repository_license_alone_is_sufficient": false
+  },
+  "merge_policy": {
+    "merge_only_after_all_three_audits_are_present": true,
+    "preserve_audit_source_and_revision_metadata": true,
+    "deduplicate_by": ["source_repository", "source_commit", "app_path"],
+    "same_app_different_commit_is_distinct_revision": true,
+    "duplicate_identity_is_error": true,
+    "do_not_silently_prefer_one_conflicting_record": true,
+    "conflicting_records_require_manual_review": true
+  },
+  "warning_codes": ["LICENSE_MISSING", "PROVENANCE_INCOMPLETE", "DEPENDENCY_LICENSE_MISSING", "ASSET_PROVENANCE_INCOMPLETE"],
+  "error_codes": ["JSON_SYNTAX", "SCHEMA_INVALID", "DUPLICATE_APP", "TRANSLATION_PERMISSION_MISSING", "REDISTRIBUTION_OBLIGATIONS_INCOMPLETE", "REVISION_APPROVAL_MISSING", "REVISION_APPROVAL_MISMATCH", "LICENSE_POLICY_CONFLICT"]
+}
