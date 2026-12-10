@@ -23,7 +23,9 @@ GOOD = {
                              "source_disclosure_review": True, "compatibility_review": True,
                              "review_approval": {"publication_allowed": True, "source_repository": "example/apps",
                                "source_commit": COMMIT, "app_path": "applications/example",
-                               "dependency_review": "passed", "asset_review": "passed", "obligations_review": "passed",\n                               "license_evidence_sha256": "b" * 64, "dependency_report_sha256": "c" * 64,\n                               "reviewer": "reviewer", "reviewed_at": "2026-12-10T12:00:00Z"}},
+                               "dependency_review": "passed", "asset_review": "passed", "obligations_review": "passed",
+                               "license_evidence_sha256": "b" * 64, "dependency_report_sha256": "c" * 64,
+                               "reviewer": "reviewer", "reviewed_at": "2026-12-10T12:00:00Z"}},
         "dependencies": [], "assets": [], "translation_status": "TRANSLATION_ALLOWED",
         "redistribution_status": "REDISTRIBUTION_ALLOWED", "review_notes": []
     }]

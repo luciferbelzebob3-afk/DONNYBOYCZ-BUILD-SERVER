@@ -212,7 +212,7 @@ def main():
     rendered = json.dumps(result, ensure_ascii=False, indent=2)
     print(rendered)
     if args.report:
-        Path(args.report).write_text(rendered + "\\n", encoding="utf-8")
+        Path(args.report).write_text(rendered + "\n", encoding="utf-8")
     return 0 if result["valid"] else 1
 
 
