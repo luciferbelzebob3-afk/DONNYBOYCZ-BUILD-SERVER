@@ -140,6 +140,16 @@ def validate_document(document, policy=None):
 
 
 def _check_distribution(app, evidence, errors, ident):
+    for dependency in app.get("dependencies", []) if isinstance(app.get("dependencies"), list) else []:
+        if not isinstance(dependency, dict) or _unknown(dependency.get("license_spdx")):
+            _issue(errors, "error", "DISTRIBUTION_DEPENDENCY_INCOMPLETE", ident,
+                   "Distribuci nelze povolit: závislost nemá doloženou licenci.")
+            break
+    for asset in app.get("assets", []) if isinstance(app.get("assets"), list) else []:
+        if not isinstance(asset, dict) or _unknown(asset.get("license_spdx")) or not asset.get("origin"):
+            _issue(errors, "error", "DISTRIBUTION_ASSET_INCOMPLETE", ident,
+                   "Distribuci nelze povolit: asset nemá doloženou licenci a původ.")
+            break
     required_true = ("copyright_preservation", "notice_review", "source_disclosure_review",
                      "compatibility_review")
     missing = [field for field in required_true if evidence.get(field) is not True]
