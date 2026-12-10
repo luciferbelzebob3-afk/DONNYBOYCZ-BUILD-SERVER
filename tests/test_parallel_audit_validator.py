@@ -18,7 +18,7 @@ GOOD = {
         "source_branch": "main", "source_commit": COMMIT, "upstream_url": "https://github.com/example/apps",
         "author": "Author", "app_path": "applications/example", "license_spdx": "MIT",
         "license_evidence": {"evidence_urls": ["https://github.com/example/apps/blob/" + COMMIT + "/LICENSE"],
-                             "license_files": [], "modification_permission": True,
+                             "license_files": [], "license_evidence_sha256": "b" * 64, "dependency_report_sha256": "c" * 64, "modification_permission": True,
                              "copyright_preservation": True, "notice_review": True,
                              "source_disclosure_review": True, "compatibility_review": True,
                              "review_approval": {"publication_allowed": True, "source_repository": "example/apps",
