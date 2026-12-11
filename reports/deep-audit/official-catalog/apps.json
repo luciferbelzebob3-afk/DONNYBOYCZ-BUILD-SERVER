@@ -8,7 +8,7 @@
   "completeness": "INCOMPLETE",
   "counts": {
     "legacy_search_candidates": 95,
-    "exact_catalog_manifests_fetched": 41,
+    "exact_catalog_manifests_fetched": 51,
     "source_commits_partially_reviewed": 11,
     "source_commits_not_audited": 566,
     "fully_cleared_for_translation": 0,
@@ -17,10 +17,10 @@
     "unresolved": 95,
     "source_commits_with_license_file_checked": 11,
     "translation_license_candidates": 11,
-    "manifest_verified": 41,
+    "manifest_verified": 51,
     "catalog_manifest_paths_verified": 577,
-    "catalog_manifest_contents_fetched": 41,
-    "catalog_manifest_contents_pending": 536,
+    "catalog_manifest_contents_fetched": 51,
+    "catalog_manifest_contents_pending": 526,
     "unresolved_catalog_applications": 577
   },
   "methodology": [
@@ -4286,52 +4286,82 @@
       {
         "path": "applications/GPIO/catdriver/manifest.yml",
         "git_blob_sha": "245929f4992f346af54a849ec646db101500343e",
-        "manifest_content_status": "NOT_FETCHED"
+        "manifest_content_status": "FETCHED",
+        "upstream_origin": "https://github.com/EVL87/catwardrive.git",
+        "upstream_commit_sha": "81158c3e3428adbb2f5335771c23e20e934677f0",
+        "source_subdir": "fap"
       },
       {
         "path": "applications/GPIO/co2_detector_mh_z19/manifest.yml",
         "git_blob_sha": "34507c922aa1a75a59b6fbd9a39f1aa6038b4217",
-        "manifest_content_status": "NOT_FETCHED"
+        "manifest_content_status": "FETCHED",
+        "upstream_origin": "https://github.com/razerhome/flipper-zero-co2-mh-z19.git",
+        "upstream_commit_sha": "00fd95d7c37099703537e9878629519bc64eba11",
+        "source_subdir": null
       },
       {
         "path": "applications/GPIO/co2_logger/manifest.yml",
         "git_blob_sha": "ae54652c3bab5b28976f084c6aae638d5193deb7",
-        "manifest_content_status": "NOT_FETCHED"
+        "manifest_content_status": "FETCHED",
+        "upstream_origin": "https://github.com/harryob2/co2_logger.git",
+        "upstream_commit_sha": "435c27ac592f96d12283328cb549fbe3670571aa",
+        "source_subdir": null
       },
       {
         "path": "applications/GPIO/dap_link/manifest.yml",
         "git_blob_sha": "12b62bad989846758b4367b21ca17ba72df230c4",
-        "manifest_content_status": "NOT_FETCHED"
+        "manifest_content_status": "FETCHED",
+        "upstream_origin": "https://github.com/flipperdevices/flipperzero-good-faps.git",
+        "upstream_commit_sha": "55328b486971e49078a955a7c086e4463fa6843b",
+        "source_subdir": "dap_link"
       },
       {
         "path": "applications/GPIO/drmosfet_can/manifest.yml",
         "git_blob_sha": "1a46c71b8aa36c65656d49d64644d5e4a1500f2f",
-        "manifest_content_status": "NOT_FETCHED"
+        "manifest_content_status": "FETCHED",
+        "upstream_origin": "https://github.com/kamylwnb/DrMosfetCan.git",
+        "upstream_commit_sha": "8e0e7d2141d979f50ae64e933e21c947747e30ba",
+        "source_subdir": null
       },
       {
         "path": "applications/GPIO/esp32_wifi_marauder/manifest.yml",
         "git_blob_sha": "4c48cc305f2ebf7e72f4199c6625a5769b17fccb",
-        "manifest_content_status": "NOT_FETCHED"
+        "manifest_content_status": "FETCHED",
+        "upstream_origin": "https://github.com/0xchocolate/flipperzero-wifi-marauder.git",
+        "upstream_commit_sha": "5dc2fd6828a0ceede3145ca434e1d6c36747a723",
+        "source_subdir": null
       },
       {
         "path": "applications/GPIO/esp_flasher/manifest.yml",
         "git_blob_sha": "09d1a3fcf857041031066cebd34be0c4b3de9411",
-        "manifest_content_status": "NOT_FETCHED"
+        "manifest_content_status": "FETCHED",
+        "upstream_origin": "https://github.com/0xchocolate/flipperzero-esp-flasher.git",
+        "upstream_commit_sha": "91bfde3f0c42f4330728fe1308a69a420d4380c1",
+        "source_subdir": null
       },
       {
         "path": "applications/GPIO/eth_troubleshooter/manifest.yml",
         "git_blob_sha": "bbe0d41f797d02c304c86c7f3a42d72711ff0da5",
-        "manifest_content_status": "NOT_FETCHED"
+        "manifest_content_status": "FETCHED",
+        "upstream_origin": "https://github.com/xMasterX/all-the-plugins.git",
+        "upstream_commit_sha": "1066d17ad1e8fbf75cea5c6612d79ba539ec8a33",
+        "source_subdir": "apps_source_code/eth_troubleshooter"
       },
       {
         "path": "applications/GPIO/fake_chip_detector/manifest.yml",
         "git_blob_sha": "f5e65f7155cfca6e10ab0fae8e1aa7b59dec028f",
-        "manifest_content_status": "NOT_FETCHED"
+        "manifest_content_status": "FETCHED",
+        "upstream_origin": "https://github.com/hleserg/flipper-fake-chip-detector.git",
+        "upstream_commit_sha": "596862c52646cd5a4b461edb8fc81d9ff430418c",
+        "source_subdir": "fake_chip_detector"
       },
       {
         "path": "applications/GPIO/fcom/manifest.yml",
         "git_blob_sha": "7200fc53b28f182b633d07c9ccc1c904f471d7ff",
-        "manifest_content_status": "FETCHED"
+        "manifest_content_status": "FETCHED",
+        "upstream_origin": "https://github.com/TylerWilley/flipper-f-com",
+        "upstream_commit_sha": "36fd7080ba98871b50ae6925feb50826dd8d3c7f",
+        "source_subdir": null
       },
       {
         "path": "applications/GPIO/fencing_testbox/manifest.yml",
@@ -7020,8 +7050,8 @@
       }
     ],
     "manifest_content_status_counts": {
-      "fetched": 41,
-      "not_fetched": 536
+      "fetched": 51,
+      "not_fetched": 526
     }
   }
 }
