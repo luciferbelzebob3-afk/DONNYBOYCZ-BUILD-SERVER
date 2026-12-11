@@ -24,13 +24,13 @@ Jednoznačný klíč aplikace je trojice:
 
 ## Překlad není distribuce
 
-`TRANSLATION_ALLOWED` vyžaduje doložené oprávnění k úpravám v `license_evidence.modification_permission=true`. Samotná existence SPDX identifikátoru ani licence kořenového repozitáře nestačí.
+`TRANSLATION_ALLOWED` vyžaduje známou aplikacní licenci přijatou centrální `license_policy.py`, doložené oprávnění k úpravám v `license_evidence.modification_permission=true`, přesný 40znakový commit zdrojového repozitáře, vyřešenou cestu aplikace a URL licenčního důkazu nebo hash licenčního souboru. Neznámá či politikou blokovaná licence, chybějící původ nebo placeholder `UPSTREAM_PATH_UNRESOLVED/*` znamenají chybu validace. Samotná existence SPDX identifikátoru ani licence kořenového repozitáře nestačí.
 
 `TRANSLATION_REVIEW_REQUIRED` znamená, že je možné pokračovat v technickém přezkumu, ale oprávnění není dostatečně doloženo. `TRANSLATION_BLOCKED` se používá při doložené překážce nebo zákazu. Validátor neodvozuje oprávnění k úpravám pouze z názvu licence.
 
 ## Distribuce
 
-`REDISTRIBUTION_ALLOWED` je možné použít pouze při splnění všech kontrol:
+`REDISTRIBUTION_REVIEW_REQUIRED` je výchozí stav, pokud podklady ještě nejsou úplné. `REDISTRIBUTION_BLOCKED` se používá při doložené překážce nebo zákazu. `REDISTRIBUTION_ALLOWED` je možné použít pouze při splnění všech kontrol:
 - licence konkrétní aplikace a přesná revize jsou doložené;
 - schválení je svázáno s `source_repository`, `source_commit` a `app_path`;
 - jsou prověřené povinnosti zachování copyrightu, NOTICE, zpřístupnění zdrojového kódu a kompatibilita licencí;
@@ -64,6 +64,9 @@ Výstup obsahuje `valid`, seznam `errors`, seznam `warnings` a souhrnné počty.
 | `LICENSE_MISSING` | Chybí licence aplikace. |
 | `PROVENANCE_INCOMPLETE` | Chybí ověřitelný původ nebo přesná revize. |
 | `TRANSLATION_PERMISSION_MISSING` | Překlad je povolen bez doloženého oprávnění k úpravám. |
+| `TRANSLATION_LICENSE_POLICY_BLOCKED` | Licence je neznámá nebo blokovaná centrální politikou. |
+| `TRANSLATION_LICENSE_POLICY_UNAVAILABLE` | Centrální licenční politika není dostupná. |
+| `TRANSLATION_PROVENANCE_INCOMPLETE` | Překladu chybí přesný původ, cesta aplikace nebo licenční důkaz. |
 | `DISTRIBUTION_OBLIGATIONS_INCOMPLETE` | Nejsou potvrzené povinnosti copyright/NOTICE/source/kompatibility. |
 | `REVISION_APPROVAL_MISSING` | Chybí schválení pro přesnou revizi. |
 | `REVISION_APPROVAL_MISMATCH` | Schválení patří jiné revizi nebo cestě. |
