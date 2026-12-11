@@ -5,8 +5,8 @@
     "total_declared_subtree_apps": 238,
     "manifests_read": 40,
     "manifests_not_yet_read": 198,
-    "upstream_urls_declared_in_read_manifests": 40,
-    "manifests_with_explicit_commit_token": 12,
+    "upstream_urls_declared_in_read_manifests": 41,
+    "manifests_with_explicit_commit_token": 13,
     "upstream_commit_objects_independently_verified": 0,
     "full_app_content_correspondence_verified": 0
   },
