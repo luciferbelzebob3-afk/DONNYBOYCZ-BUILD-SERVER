@@ -6,7 +6,7 @@
     "dependency_graphs_reviewed": 0,
     "partially_reviewed": 1,
     "unknown": 95,
-    "applications_with_root_license_check": 10,
+    "applications_with_root_license_check": 11,
     "applications_with_dependency_notice_review": 1
   },
   "policy": "Dependency licenses are separate from the application license. Vendored code, submodules, SDK/runtime requirements and build tools must be distinguished.",
