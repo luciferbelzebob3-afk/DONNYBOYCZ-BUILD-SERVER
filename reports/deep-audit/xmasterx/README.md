@@ -108,3 +108,12 @@ Byly načteny manifesty `flipcrypt`, `flipjump`, `flipper-fighter-jet`, `flipper
 Zvláštní nálezy: `flipcrypt` obsahuje 78 zdrojových souborů a tři Dolphin-themed obrazové assety; `flipper_ccid_app` obsahuje vendored `ccid_protocol.h` s explicitní Apache-2.0 notice uvnitř app-root GPL-3.0 projektu; `flipper-tina` má GPLv3 notice i v `app.c`; `flipper_atomicdiceroller` deklaruje `mbedtls`. Všechny tyto případy vyžadují další kontrolu zdrojů, závislostí a assetů.
 
 Po dávce 7: 200/390 manifestů a 110/390 app-root licenčních textů obsahově načteno; reprezentativní zdrojový soubor načten u 56 aplikací. Překlad ALLOWED: 0. Redistribuce ALLOWED: 0. Detailní dependency review a asset rights zůstávají otevřené.
+
+
+## Navazující dávka 8 – dalších 10 manifestů, licencí a zdrojů
+
+Byly načteny manifesty `flipper_chronometer`, `flipper_evil_portal`, `flipper_hero`, `flipper_letterbeacon`, `flipper_longwave_clock`, `flipper_plane`, `flipper_radsens`, `flipper_sub_dup`, `flipper_task_tracker` a `flipper_tesla_mod`. Šest aplikací má app-root LICENSE (2× MIT, 3× GPL-3.0 a 1× AGPL-3.0); u čtyř nebyla přesná root LICENSE nalezena. Dva zdrojové soubory obsahují CC0-1.0 notice, evidované pouze jako zdrojová hlavička, nikoli potvrzení rozsahu pro všechny komponenty. Bylo načteno deset reprezentativních zdrojových souborů.
+
+Bezpečnostní výjimky: lokalizace `flipper_evil_portal` je pozastavena kvůli funkci captive-portal, která může usnadňovat získávání přihlašovacích údajů; `flipper_tesla_mod` je pozastaven kvůli popsaným funkcím obcházení omezení FSD a potlačení upozornění řidiče. Nejde o licenční rozhodnutí, ale o samostatnou bezpečnostní bránu.
+
+Další nálezy: `flipper_hero` přebírá zvukový kód Doom a výslovně odkazuje na svolení MMX, které je nutné doložit; `flipper_longwave_clock` používá AGPL-3.0. Po dávce 8: 210/390 manifestů, 116/390 app-root licenčních textů a 66 reprezentativních zdrojových souborů. Překlad ALLOWED: 0. Redistribuce ALLOWED: 0.
