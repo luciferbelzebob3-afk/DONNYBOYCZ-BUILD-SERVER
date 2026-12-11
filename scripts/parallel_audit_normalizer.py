@@ -107,6 +107,20 @@ def normalize(kind, raw):
         result.append(row)
     return result
 
+def make_document(kind, raw):
+    branch, commit, label = AUDITS[kind]
+    return {
+        "schema_version": 1,
+        "audit_source": label,
+        "audit_generated_at": audit_timestamp(raw),
+        "source_repository": AUDIT_REPO,
+        "source_branch": branch,
+        "source_commit": commit,
+        "source_metadata": {k: v for k, v in raw.items() if k != "applications"},
+        "applications": normalize(kind, raw),
+    }
+
+
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     for name in AUDITS: p.add_argument("--"+name,required=True,type=Path)
@@ -115,11 +129,8 @@ def main():
     summary={}
     for kind,(branch,commit,label) in AUDITS.items():
       raw=json.loads(getattr(args,kind).read_text(encoding="utf-8"))
-      apps=normalize(kind,raw)
-      doc={"schema_version":1,"audit_source":label,"audit_generated_at":audit_timestamp(raw),
-        "source_repository":AUDIT_REPO,"source_branch":branch,"source_commit":commit,
-        "source_metadata":{k:v for k,v in raw.items() if k != "applications"},
-        "applications":apps}
+      doc=make_document(kind,raw)
+      apps=doc["applications"]
       out=args.output_dir/(kind+".normalized.json")
       out.write_text(json.dumps(doc,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
       summary[kind]={"output":str(out),"applications":len(apps),
