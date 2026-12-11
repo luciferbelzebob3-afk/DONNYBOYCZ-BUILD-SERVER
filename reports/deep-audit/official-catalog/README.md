@@ -38,13 +38,12 @@ The hashes in these reports are Git blob SHAs returned by GitHub, not SHA-256 ch
 
 ## Required unresolved work
 
-1. Obtain the complete recursive Git tree for the catalog revision and enumerate every `applications/**/manifest.yml` path. Do not rely on Code Search.
-2. Fetch every raw manifest and record the full origin, commit SHA and subdirectory.
-3. Audit every source repository at its exact pinned commit, including LICENSE, LICENCE, COPYING, NOTICE, file headers and nested directories.
-4. Inspect dependency manifests, submodules, vendored code and SDK/build dependencies.
-5. Inventory all icons, images, screenshots, animations, fonts, audio and binary assets with provenance and rights.
-6. Determine translation and redistribution permissions separately per app and per asset.
-7. Update unknown values only when supported by revision-pinned evidence.
+1. Fetch the remaining 566 manifest blobs and record full origin, commit SHA and subdirectory.
+2. Audit each of the 577 source repositories/revisions, including LICENSE, LICENCE, COPYING, NOTICE, file headers and nested directories.
+3. Inspect dependency manifests, submodules, vendored code and SDK/build dependencies.
+4. Inventory all icons, images, screenshots, animations, fonts, audio and binary assets with provenance and rights.
+5. Determine translation and redistribution permissions separately per app and per asset.
+6. Update unknown values only when supported by revision-pinned evidence.
 
 ## Files
 
@@ -62,7 +61,7 @@ No builds, tests, GitHub Actions, merges, firmware changes, or application forks
 
 ## Supplemental evidence pass (2026-12-11)
 
-The candidate set was extended by fetching 10 additional catalog manifests at the same pinned catalog revision. Together with HAM, **11 exact manifests** and **11 root LICENSE files** were fetched at their manifest-pinned upstream commits. This is still only a subset of the 95 legacy Code Search candidates, and it does not establish the catalog's complete recursive manifest count.
+The candidate set was extended by fetching 10 additional catalog manifests at the same pinned catalog revision. Together with HAM, **11 exact manifests** and **11 root LICENSE files** were fetched at their manifest-pinned upstream commits. A subsequent complete recursive Git tree scan established that the catalog contains **577 manifest paths**; all 577 paths and blob SHAs are now recorded in `apps.json`. Only 11 manifest contents have been fetched, leaving 566 manifest contents and upstream pins pending.
 
 ### Additional source-license findings
 
@@ -100,12 +99,18 @@ At the same catalog revision, root `LICENSE`, `LICENCE`, `COPYING` and `NOTICE` 
 
 ### Updated counts
 
-- 95 legacy Code Search candidate records retained.
-- 11 exact catalog manifests fetched from that candidate set.
+- 577 exact manifest paths inventoried from a complete, non-truncated recursive Git tree.
+- 95 legacy Code Search candidate records retained as a subset/index, not the catalog total.
+- 11 exact manifest contents fetched; 566 remain pending.
 - 11 upstream root LICENSE files checked at pinned commits.
 - 1 app (HAM) has source-text translation permission identified under MIT; 10 additional apps are translation candidates subject to license conditions. This does not clear their complete packages or assets.
 - 1 dependency-notice/submodule/asset-provenance review performed in depth (DFC).
 - 0 applications fully cleared for complete-package redistribution.
-- 95 candidates remain unresolved for full translation + package/asset/dependency clearance.
+- All 577 catalog entries remain subject to complete per-app source/dependency/asset review; the 95 legacy candidate records remain unresolved in the current detailed audit tables.
 
 No builds, tests, GitHub Actions, merges or changes to the original audit files were made.
+
+
+## Complete recursive inventory update (2026-12-11)
+
+The Git Trees API returned the full recursive tree for catalog commit `40bb074ceff19981ebf0936eb751c43b101224a7` with `truncated: false` and 1,513 entries. A path filter for `applications/**/manifest.yml` found exactly **577** manifests (no `manifest.yaml` files). The complete path + Git blob SHA inventory, with an explicit fetched/not-fetched marker for each manifest, is embedded in `apps.json`. Exactly 11 contents were previously fetched and verified; 566 remain not fetched. This closes the inventory-count uncertainty, but does not constitute a 577-app license or rights audit.
