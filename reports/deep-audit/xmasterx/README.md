@@ -32,12 +32,12 @@ Další otevřené závislosti: `totp` deklaruje wolfssl, base32, polyfills a ro
 
 ## Souhrn
 
-**390/390 aplikací je zachováno v registru. 170/390 má načtený obsah manifestu, 90/390 má načtený app-root licenční text; 0/390 je povoleno k překladu a 0/390 k redistribuci.** Zbývajících 220 aplikací nemá v tomto běhu obsahově prověřený manifest. Původní inventura uvádí 260 aplikací s přímým licenčním souborem a 130 bez něj; samotná přítomnost souboru není schválením.
+**390/390 aplikací je zachováno v registru. 180/390 má načtený obsah manifestu, 93/390 má načtený app-root licenční text; 0/390 je povoleno k překladu a 0/390 k redistribuci.** Zbývajících 210 aplikací nemá v tomto běhu obsahově prověřený manifest. Původní inventura uvádí 260 aplikací s přímým licenčním souborem a 130 bez něj; samotná přítomnost souboru není schválením.
 
 - **Překlad:** žádná aplikace zatím nemá doložené kompletní oprávnění pro změnu všech relevantních zdrojů a assetů.
 - **Redistribuce:** žádná aplikace zatím nemá doložený úplný řetězec práv včetně závislostí a assetů.
 - **Assety:** 3 125 souborů; práva a původ nejsou individuálně doloženy.
-- **Závislosti:** 171 záznamů závislostí z manifestů je zaznamenáno; detailní zdrojový dependency review zůstává otevřen pro všech 390 aplikací.
+- **Závislosti:** 181 záznamů závislostí z manifestů je zaznamenáno; detailní zdrojový dependency review zůstává otevřen pro všech 390 aplikací.
 - **Překladové řetězce:** systematické extrahování UI textů zatím nebylo dokončeno pro žádnou aplikaci.
 - Root GPL-3.0 není automaticky přenesena na jednotlivé aplikace.
 
