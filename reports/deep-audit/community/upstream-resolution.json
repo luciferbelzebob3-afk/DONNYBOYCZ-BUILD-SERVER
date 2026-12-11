@@ -1,0 +1,676 @@
+{
+  "schema_version": "1.0",
+  "audit_date": "2026-12-11",
+  "summary": {
+    "total_declared_root_subtree_apps": 238,
+    "root_manifests_read": 238,
+    "root_manifests_not_yet_read": 0,
+    "nested_dependency_manifests_discovered": 16,
+    "nested_dependency_manifests_content_audited": 16,
+    "manifest_blob_identities_indexed": 238,
+    "individually_recorded_manifest_declarations_in_detail": 40,
+    "previously_recorded_upstream_urls_in_detail": 41,
+    "previously_recorded_explicit_commit_tokens_in_detail": 13,
+    "upstream_commit_objects_verified_in_detailed_sample": 4,
+    "exact_full_app_content_correspondence_verified": 0,
+    "additional_commit_tokens_checked_in_continuation": 10,
+    "commit_objects_retrievable_in_continuation_sample": 9,
+    "commit_tokens_not_found_in_continuation_sample": 1,
+    "nested_dependency_commit_tokens": 16,
+    "nested_dependency_commit_objects_retrievable": 14,
+    "nested_dependency_commit_checks_inconclusive_or_unavailable": 2
+  },
+  "method": "All 238 root application .gitsubtree manifests at the pinned Momentum-Apps tree were fetched and read. The separate manifest-scan-index.json records all root paths and blob SHAs. The detailed parsed declaration records below remain a 40-manifest evidence sample; do not treat them as a complete per-app upstream mapping. Nested dependency manifests are separately indexed but not yet read.",
+  "resolved": [],
+  "declared_but_unresolved": [
+    {
+      "example": {
+        "path": "2048/.gitsubtree",
+        "content": "https://github.com/eugene-kirzhanov/flipper-zero-2048-game main /",
+        "upstreamRepository": "eugene-kirzhanov/flipper-zero-2048-game",
+        "upstreamRef": "main",
+        "subdirectory": "/",
+        "declared": true,
+        "upstreamCommitResolved": false,
+        "verifiedAgainstHistory": false
+      },
+      "remaining_count": 237
+    }
+  ],
+  "not_identified_count": 1011,
+  "policy": "Do not infer upstream or commit from app name, manifest similarity, firmware commit, or Momentum submodule gitlink.",
+  "read_manifest_records": [
+    {
+      "application": "2048",
+      "manifest_path": "2048/.gitsubtree",
+      "declared_upstream_repository": "eugene-kirzhanov/flipper-zero-2048-game",
+      "declared_ref": "main",
+      "declared_subdirectory": "/",
+      "declared_upstream_commit_token": null,
+      "commit_object_verified": false,
+      "content_correspondence_verified": false,
+      "provenance_status": "UPSTREAM_AND_REF_DECLARED_COMMIT_UNPINNED"
+    },
+    {
+      "application": "4inrow",
+      "manifest_path": "4inrow/.gitsubtree",
+      "declared_upstream_repository": "leo-need-more-coffee/flipperzero-4inrow",
+      "declared_ref": "main",
+      "declared_subdirectory": "/",
+      "declared_upstream_commit_token": null,
+      "commit_object_verified": false,
+      "content_correspondence_verified": false,
+      "provenance_status": "UPSTREAM_AND_REF_DECLARED_COMMIT_UNPINNED"
+    },
+    {
+      "application": "air_arkanoid",
+      "manifest_path": "air_arkanoid/.gitsubtree",
+      "declared_upstream_repository": "flipperdevices/flipperzero-good-faps",
+      "declared_ref": "dev",
+      "declared_subdirectory": "air_arkanoid",
+      "declared_upstream_commit_token": "b791dea234f855155027bb46215dc60f3ddeb243",
+      "commit_object_verified": true,
+      "content_correspondence_verified": false,
+      "provenance_status": "DECLARED_COMMIT_OBJECT_EXISTS"
+    },
+    {
+      "application": "air_labyrinth",
+      "manifest_path": "air_labyrinth/.gitsubtree",
+      "declared_upstream_repository": "jamisonderek/flipper-zero-tutorials",
+      "declared_ref": "main",
+      "declared_subdirectory": "vgm/apps/air_labyrinth",
+      "declared_upstream_commit_token": "ae42dc8f84f211002f13d37f49526194e6b599d7",
+      "commit_object_verified": false,
+      "content_correspondence_verified": false,
+      "provenance_status": "DECLARED_COMMIT_TOKEN_NOT_VERIFIED"
+    },
+    {
+      "application": "airmouse",
+      "manifest_path": "airmouse/.gitsubtree",
+      "declared_upstream_repository": "ginkage/FlippAirMouse",
+      "declared_ref": "main",
+      "declared_subdirectory": "/",
+      "declared_upstream_commit_token": null,
+      "commit_object_verified": false,
+      "content_correspondence_verified": false,
+      "provenance_status": "UPSTREAM_AND_REF_DECLARED_COMMIT_UNPINNED"
+    },
+    {
+      "application": "ami_tool",
+      "manifest_path": "ami_tool/.gitsubtree",
+      "declared_upstream_repository": "Firefox2100/flipper-amiibo-toolkit",
+      "declared_ref": "main",
+      "declared_subdirectory": "/",
+      "declared_upstream_commit_token": null,
+      "commit_object_verified": false,
+      "content_correspondence_verified": false,
+      "provenance_status": "UPSTREAM_AND_REF_DECLARED_COMMIT_UNPINNED"
+    },
+    {
+      "application": "arkanoid",
+      "manifest_path": "arkanoid/.gitsubtree",
+      "declared_upstream_repository": "xMasterX/all-the-plugins",
+      "declared_ref": "dev",
+      "declared_subdirectory": "base_pack/arkanoid",
+      "declared_upstream_commit_token": "34f0a42a3fe539d73cda4a3879c4bbfa8e023e8c",
+      "commit_object_verified": true,
+      "content_correspondence_verified": false,
+      "provenance_status": "DECLARED_COMMIT_OBJECT_EXISTS"
+    },
+    {
+      "application": "asteroids",
+      "manifest_path": "asteroids/.gitsubtree",
+      "declared_upstream_repository": "SimplyMinimal/FlipperZero-Asteroids",
+      "declared_ref": "main",
+      "declared_subdirectory": "/",
+      "declared_upstream_commit_token": null,
+      "commit_object_verified": false,
+      "content_correspondence_verified": false,
+      "provenance_status": "UPSTREAM_AND_REF_DECLARED_COMMIT_UNPINNED"
+    },
+    {
+      "application": "atomicdiceroller",
+      "manifest_path": "atomicdiceroller/.gitsubtree",
+      "declared_upstream_repository": "nmrr/flipperzero-atomicdiceroller",
+      "declared_ref": "main",
+      "declared_subdirectory": "flipper_atomicdiceroller",
+      "declared_upstream_commit_token": "f222880d23ba031cfe8fc151d951415b315db995",
+      "commit_object_verified": false,
+      "content_correspondence_verified": false,
+      "provenance_status": "DECLARED_COMMIT_TOKEN_NOT_VERIFIED"
+    },
+    {
+      "application": "avr_isp",
+      "manifest_path": "avr_isp/.gitsubtree",
+      "declared_upstream_repository": "flipperdevices/flipperzero-good-faps",
+      "declared_ref": "dev",
+      "declared_subdirectory": "avr_isp_programmer",
+      "declared_upstream_commit_token": "a9c6700663c0eb8b9bed884eff5545c4ab818358",
+      "commit_object_verified": false,
+      "content_correspondence_verified": false,
+      "provenance_status": "DECLARED_COMMIT_TOKEN_NOT_VERIFIED"
+    },
+    {
+      "application": "barcode_gen",
+      "manifest_path": "barcode_gen/.gitsubtree",
+      "declared_upstream_repository": "Kingal1337/flipper-barcode-generator",
+      "declared_ref": "master",
+      "declared_subdirectory": "/",
+      "declared_upstream_commit_token": null,
+      "commit_object_verified": false,
+      "content_correspondence_verified": false,
+      "provenance_status": "UPSTREAM_AND_REF_DECLARED_COMMIT_UNPINNED"
+    },
+    {
+      "application": "blackjack",
+      "manifest_path": "blackjack/.gitsubtree",
+      "declared_upstream_repository": "doofy-dev/flipper_blackjack",
+      "declared_ref": "main",
+      "declared_subdirectory": "/",
+      "declared_upstream_commit_token": null,
+      "commit_object_verified": false,
+      "content_correspondence_verified": false,
+      "provenance_status": "UPSTREAM_AND_REF_DECLARED_COMMIT_UNPINNED"
+    },
+    {
+      "application": "bomberduck",
+      "manifest_path": "bomberduck/.gitsubtree",
+      "declared_upstream_repository": "leo-need-more-coffee/flipperzero-bomberduck",
+      "declared_ref": "main",
+      "declared_subdirectory": "/",
+      "declared_upstream_commit_token": null,
+      "commit_object_verified": false,
+      "content_correspondence_verified": false,
+      "provenance_status": "UPSTREAM_AND_REF_DECLARED_COMMIT_UNPINNED"
+    },
+    {
+      "application": "bpmtapper",
+      "manifest_path": "bpmtapper/.gitsubtree",
+      "declared_upstream_repository": "ezod/flipperzero-bpm-tapper",
+      "declared_ref": "main",
+      "declared_subdirectory": "/",
+      "declared_upstream_commit_token": null,
+      "commit_object_verified": false,
+      "content_correspondence_verified": false,
+      "provenance_status": "UPSTREAM_AND_REF_DECLARED_COMMIT_UNPINNED"
+    },
+    {
+      "application": "bt_trigger",
+      "manifest_path": "bt_trigger/.gitsubtree",
+      "declared_upstream_repository": "Nem0oo/flipper-zero-bluetooth-trigger",
+      "declared_ref": "main",
+      "declared_subdirectory": "/",
+      "declared_upstream_commit_token": null,
+      "commit_object_verified": false,
+      "content_correspondence_verified": false,
+      "provenance_status": "UPSTREAM_AND_REF_DECLARED_COMMIT_UNPINNED"
+    },
+    {
+      "application": "caesarcipher",
+      "manifest_path": "caesarcipher/.gitsubtree",
+      "declared_upstream_repository": "panki27/caesar-cipher",
+      "declared_ref": "master",
+      "declared_subdirectory": "/",
+      "declared_upstream_commit_token": null,
+      "commit_object_verified": false,
+      "content_correspondence_verified": false,
+      "provenance_status": "UPSTREAM_AND_REF_DECLARED_COMMIT_UNPINNED"
+    },
+    {
+      "application": "calculator",
+      "manifest_path": "calculator/.gitsubtree",
+      "declared_upstream_repository": "xMasterX/all-the-plugins",
+      "declared_ref": "dev",
+      "declared_subdirectory": "apps_source_code/calculator",
+      "declared_upstream_commit_token": "34f0a42a3fe539d73cda4a3879c4bbfa8e023e8c",
+      "commit_object_verified": false,
+      "content_correspondence_verified": false,
+      "provenance_status": "DECLARED_COMMIT_TOKEN_NOT_VERIFIED"
+    },
+    {
+      "application": "camera_suite",
+      "manifest_path": "camera_suite/.gitsubtree",
+      "declared_upstream_repository": "CodyTolene/Flipper-Zero-Camera-Suite",
+      "declared_ref": "main",
+      "declared_subdirectory": "fap",
+      "declared_upstream_commit_token": "c17777396da92cad1e0ece372b6c3934e2937e91",
+      "commit_object_verified": true,
+      "content_correspondence_verified": false,
+      "provenance_status": "DECLARED_COMMIT_OBJECT_EXISTS"
+    },
+    {
+      "application": "can_commander",
+      "manifest_path": "can_commander/.gitsubtree",
+      "declared_upstream_repository": "MatthewKuKanich/CAN_Commander",
+      "declared_ref": "main",
+      "declared_subdirectory": "CAN_Commander_FlipperZero/can_commander",
+      "declared_upstream_commit_token": "6079fe05d5a340b445317e89998d78b390e90a62",
+      "commit_object_verified": true,
+      "content_correspondence_verified": false,
+      "provenance_status": "DECLARED_COMMIT_OBJECT_EXISTS"
+    },
+    {
+      "application": "can_tools",
+      "manifest_path": "can_tools/.gitsubtree",
+      "declared_upstream_repository": "MatthewKuKanich/FlipperCANTools",
+      "declared_ref": "main",
+      "declared_subdirectory": "can_tools",
+      "declared_upstream_commit_token": "8fa1fcf043c308921be4818f7e4e80bfe062a438",
+      "commit_object_verified": false,
+      "content_correspondence_verified": false,
+      "provenance_status": "DECLARED_COMMIT_TOKEN_NOT_VERIFIED"
+    },
+    {
+      "application": "checkers",
+      "manifest_path": "checkers/.gitsubtree",
+      "declared_upstream_repository": "H4W9/FlipCheckers",
+      "declared_ref": "main",
+      "declared_subdirectory": "/",
+      "declared_upstream_commit_token": null,
+      "commit_object_verified": false,
+      "content_correspondence_verified": false,
+      "provenance_status": "UPSTREAM_AND_REF_DECLARED_COMMIT_UNPINNED"
+    },
+    {
+      "application": "chess",
+      "manifest_path": "chess/.gitsubtree",
+      "declared_upstream_repository": "xtruan/flipper-chess",
+      "declared_ref": "main",
+      "declared_subdirectory": "/",
+      "declared_upstream_commit_token": null,
+      "commit_object_verified": false,
+      "content_correspondence_verified": false,
+      "provenance_status": "UPSTREAM_AND_REF_DECLARED_COMMIT_UNPINNED"
+    },
+    {
+      "application": "chief_cooker",
+      "manifest_path": "chief_cooker/.gitsubtree",
+      "declared_upstream_repository": "denr01/FZ-ChiefCooker",
+      "declared_ref": "master",
+      "declared_subdirectory": "/",
+      "declared_upstream_commit_token": null,
+      "commit_object_verified": false,
+      "content_correspondence_verified": false,
+      "provenance_status": "UPSTREAM_AND_REF_DECLARED_COMMIT_UNPINNED"
+    },
+    {
+      "application": "cli_bridge",
+      "manifest_path": "cli_bridge/.gitsubtree",
+      "declared_upstream_repository": "ranchordo/flipperzero-cli-bridge",
+      "declared_ref": "main",
+      "declared_subdirectory": "/",
+      "declared_upstream_commit_token": null,
+      "commit_object_verified": false,
+      "content_correspondence_verified": false,
+      "provenance_status": "UPSTREAM_AND_REF_DECLARED_COMMIT_UNPINNED"
+    },
+    {
+      "application": "cntdown_timer",
+      "manifest_path": "cntdown_timer/.gitsubtree",
+      "declared_upstream_repository": "0w0mewo/fpz_cntdown_timer",
+      "declared_ref": "main",
+      "declared_subdirectory": "/",
+      "declared_upstream_commit_token": null,
+      "commit_object_verified": false,
+      "content_correspondence_verified": false,
+      "provenance_status": "UPSTREAM_AND_REF_DECLARED_COMMIT_UNPINNED"
+    },
+    {
+      "application": "co2_logger",
+      "manifest_path": "co2_logger/.gitsubtree",
+      "declared_upstream_repository": "harryob2/co2_logger",
+      "declared_ref": "main",
+      "declared_subdirectory": "/",
+      "declared_upstream_commit_token": null,
+      "commit_object_verified": false,
+      "content_correspondence_verified": false,
+      "provenance_status": "UPSTREAM_AND_REF_DECLARED_COMMIT_UNPINNED"
+    },
+    {
+      "application": "color_guess",
+      "manifest_path": "color_guess/.gitsubtree",
+      "declared_upstream_repository": "leedave/flipper-zero-color-guess",
+      "declared_ref": "main",
+      "declared_subdirectory": "/",
+      "declared_upstream_commit_token": null,
+      "commit_object_verified": false,
+      "content_correspondence_verified": false,
+      "provenance_status": "UPSTREAM_AND_REF_DECLARED_COMMIT_UNPINNED"
+    },
+    {
+      "application": "combo_cracker",
+      "manifest_path": "combo_cracker/.gitsubtree",
+      "declared_upstream_repository": "CharlesTheGreat77/ComboCracker-FZ",
+      "declared_ref": "main",
+      "declared_subdirectory": "/",
+      "declared_upstream_commit_token": null,
+      "commit_object_verified": false,
+      "content_correspondence_verified": false,
+      "provenance_status": "UPSTREAM_AND_REF_DECLARED_COMMIT_UNPINNED"
+    },
+    {
+      "application": "counter",
+      "manifest_path": "counter/.gitsubtree",
+      "declared_upstream_repository": "Krulknul/dolphin-counter",
+      "declared_ref": "main",
+      "declared_subdirectory": "/",
+      "declared_upstream_commit_token": null,
+      "commit_object_verified": false,
+      "content_correspondence_verified": false,
+      "provenance_status": "UPSTREAM_AND_REF_DECLARED_COMMIT_UNPINNED"
+    },
+    {
+      "application": "cross_remote",
+      "manifest_path": "cross_remote/.gitsubtree",
+      "declared_upstream_repository": "leedave/flipper-zero-cross-remote",
+      "declared_ref": "main",
+      "declared_subdirectory": "/",
+      "declared_upstream_commit_token": null,
+      "commit_object_verified": false,
+      "content_correspondence_verified": false,
+      "provenance_status": "UPSTREAM_AND_REF_DECLARED_COMMIT_UNPINNED"
+    },
+    {
+      "application": "cyborg_detector",
+      "manifest_path": "cyborg_detector/.gitsubtree",
+      "declared_upstream_repository": "RocketGod-git/Flipper-Zero-Cyborg-Detector",
+      "declared_ref": "main",
+      "declared_subdirectory": "/",
+      "declared_upstream_commit_token": null,
+      "commit_object_verified": false,
+      "content_correspondence_verified": false,
+      "provenance_status": "UPSTREAM_AND_REF_DECLARED_COMMIT_UNPINNED"
+    },
+    {
+      "application": "dap_link",
+      "manifest_path": "dap_link/.gitsubtree",
+      "declared_upstream_repository": "flipperdevices/flipperzero-good-faps",
+      "declared_ref": "dev",
+      "declared_subdirectory": "dap_link",
+      "declared_upstream_commit_token": "b791dea234f855155027bb46215dc60f3ddeb243",
+      "commit_object_verified": false,
+      "content_correspondence_verified": false,
+      "provenance_status": "DECLARED_COMMIT_TOKEN_NOT_VERIFIED"
+    },
+    {
+      "application": "doom",
+      "manifest_path": "doom/.gitsubtree",
+      "declared_upstream_repository": "xMasterX/all-the-plugins",
+      "declared_ref": "dev",
+      "declared_subdirectory": "base_pack/doom",
+      "declared_upstream_commit_token": "34f0a42a3fe539d73cda4a3879c4bbfa8e023e8c",
+      "commit_object_verified": false,
+      "content_correspondence_verified": false,
+      "provenance_status": "DECLARED_COMMIT_TOKEN_NOT_VERIFIED"
+    },
+    {
+      "application": "dtmf_dolphin",
+      "manifest_path": "dtmf_dolphin/.gitsubtree",
+      "declared_upstream_repository": "litui/dtmf_dolphin",
+      "declared_ref": "main",
+      "declared_subdirectory": "/",
+      "declared_upstream_commit_token": null,
+      "commit_object_verified": false,
+      "content_correspondence_verified": false,
+      "provenance_status": "UPSTREAM_AND_REF_DECLARED_COMMIT_UNPINNED"
+    },
+    {
+      "application": "em4100_generator",
+      "manifest_path": "em4100_generator/.gitsubtree",
+      "declared_upstream_repository": "Milk-Cool/fz-em4100-generator",
+      "declared_ref": "main",
+      "declared_subdirectory": "/",
+      "declared_upstream_commit_token": null,
+      "commit_object_verified": false,
+      "content_correspondence_verified": false,
+      "provenance_status": "UPSTREAM_AND_REF_DECLARED_COMMIT_UNPINNED"
+    },
+    {
+      "application": "esp8266_deauth",
+      "manifest_path": "esp8266_deauth/.gitsubtree",
+      "declared_upstream_repository": "xMasterX/all-the-plugins",
+      "declared_ref": "dev",
+      "declared_subdirectory": "base_pack/esp8266_deauth",
+      "declared_upstream_commit_token": "4558d74c9da36abc851edd96a95d18f7d5511a75",
+      "commit_object_verified": false,
+      "content_correspondence_verified": false,
+      "provenance_status": "DECLARED_COMMIT_TOKEN_NOT_VERIFIED"
+    },
+    {
+      "application": "esp_flasher",
+      "manifest_path": "esp_flasher/.gitsubtree",
+      "declared_upstream_repository": "0xchocolate/flipperzero-esp-flasher",
+      "declared_ref": "main",
+      "declared_subdirectory": "/",
+      "declared_upstream_commit_token": null,
+      "commit_object_verified": false,
+      "content_correspondence_verified": false,
+      "provenance_status": "UPSTREAM_AND_REF_DECLARED_COMMIT_UNPINNED"
+    },
+    {
+      "application": "esubghz_chat",
+      "manifest_path": "esubghz_chat/.gitsubtree",
+      "declared_upstream_repository": "twisted-pear/esubghz_chat",
+      "declared_ref": "main",
+      "declared_subdirectory": "/",
+      "declared_upstream_commit_token": null,
+      "commit_object_verified": false,
+      "content_correspondence_verified": false,
+      "provenance_status": "UPSTREAM_AND_REF_DECLARED_COMMIT_UNPINNED"
+    },
+    {
+      "application": "etch_a_sketch",
+      "manifest_path": "etch_a_sketch/.gitsubtree",
+      "declared_upstream_repository": "SimplyMinimal/FlipperZero-Etch-A-Sketch",
+      "declared_ref": "main",
+      "declared_subdirectory": "etch-a-sketch",
+      "declared_upstream_commit_token": "c25b81c4c6d073625724cedb8ef38826403c10a8",
+      "commit_object_verified": false,
+      "content_correspondence_verified": false,
+      "provenance_status": "DECLARED_COMMIT_TOKEN_NOT_VERIFIED"
+    },
+    {
+      "application": "eth_troubleshooter",
+      "manifest_path": "eth_troubleshooter/.gitsubtree",
+      "declared_upstream_repository": "arag0re/fz-eth-troubleshooter",
+      "declared_ref": "master",
+      "declared_subdirectory": "/",
+      "declared_upstream_commit_token": null,
+      "commit_object_verified": false,
+      "content_correspondence_verified": false,
+      "provenance_status": "UPSTREAM_AND_REF_DECLARED_COMMIT_UNPINNED"
+    }
+  ],
+  "remaining_declared_subtree_apps": 198,
+  "manifest_scan_index": "reports/deep-audit/community/manifest-scan-index.json",
+  "notes": [
+    "Manifest read coverage is complete for 238 root application manifests at the pinned source tree.",
+    "16 nested .gitsubtree files were discovered in dependency/library subdirectories; their contents remain unaudited.",
+    "The detailed declaration list below contains only the initial 40-manifest sample, not all 238 declarations.",
+    "Commit existence checks prove only that a Git commit object is retrievable in the declared repository. They do not prove exact application-content correspondence or ancestry.",
+    "Translation and redistribution remain unapproved pending individual license, dependency, and asset review.",
+    "All 16 nested dependency .gitsubtree manifest contents have now been read. Their declared commit objects were retrievable for 14 of 16 entries; one check was inconclusive due to a connector error and one source is hosted on GitLab and was not verified through the GitHub commit endpoint. No dependency license or content correspondence is approved."
+  ],
+  "commit_check_sample": [
+    {
+      "repository": "leedave/flipper-zero-evil-portal",
+      "sha": "735b84d6d24578551fe92d69657899350800db1a",
+      "result": "COMMIT_OBJECT_RETRIEVABLE"
+    },
+    {
+      "repository": "xMasterX/all-the-plugins",
+      "sha": "34f0a42a3fe539d73cda4a3879c4bbfa8e023e8c",
+      "result": "COMMIT_OBJECT_RETRIEVABLE"
+    },
+    {
+      "repository": "jamisonderek/flipboard",
+      "sha": "a2b670ea3b6387f6aab1f33b5b9b57f92e1f13e8",
+      "result": "COMMIT_OBJECT_RETRIEVABLE"
+    },
+    {
+      "repository": "lomalkin/flipper-zero-apps",
+      "sha": "ec79fc5b6ea2f9e655c69eec587460cbc3e7bcda",
+      "result": "COMMIT_OBJECT_RETRIEVABLE"
+    },
+    {
+      "repository": "ginkage/FlippAirMouse",
+      "sha": "628593fa346f63f561a23c9c5cf1259ad08b7a46",
+      "result": "COMMIT_NOT_FOUND_FOR_DECLARED_SHA"
+    },
+    {
+      "repository": "nmrr/flipperzero-geigercounter",
+      "sha": "4940ce4fb01e0d539f6695dc7286492ca71407d0",
+      "result": "COMMIT_OBJECT_RETRIEVABLE"
+    },
+    {
+      "repository": "oleksiikutuzov/flipperzero-lightmeter",
+      "sha": "671723ddba0eb8f0089fcd2e9901e0a535bb8724",
+      "result": "COMMIT_OBJECT_RETRIEVABLE"
+    },
+    {
+      "repository": "EstebanFuentealba/MALVEKE-Flipper-Zero",
+      "sha": "3e3a4aacbf3fffc741957a2a8bb19e4b9917966c",
+      "result": "COMMIT_OBJECT_RETRIEVABLE"
+    },
+    {
+      "repository": "eried/flipperzero-mayhem",
+      "sha": "4551109e79fd65a0f7530f31d8beb6fdc09118a3",
+      "result": "COMMIT_OBJECT_RETRIEVABLE"
+    },
+    {
+      "repository": "flipperdevices/flipperzero-good-faps",
+      "sha": "b791dea234f855155027bb46215dc60f3ddeb243",
+      "result": "COMMIT_OBJECT_RETRIEVABLE"
+    }
+  ],
+  "nested_dependency_commit_evidence": [
+    {
+      "manifest_path": "air_arkanoid/engine/.gitsubtree",
+      "declared_upstream_repository": "flipperdevices/flipperzero-game-engine",
+      "declared_upstream_commit": "e9ae35c61243982d06c9b06d8c65dea133129cf5",
+      "commit_check": "COMMIT_OBJECT_RETRIEVABLE",
+      "content_correspondence_verified": false,
+      "license_review": "PENDING"
+    },
+    {
+      "manifest_path": "air_labyrinth/engine/.gitsubtree",
+      "declared_upstream_repository": "flipperdevices/flipperzero-game-engine",
+      "declared_upstream_commit": "1444d665d83be0fff504c1ac3447071612b994fe",
+      "commit_check": "COMMIT_OBJECT_RETRIEVABLE",
+      "content_correspondence_verified": false,
+      "license_review": "PENDING"
+    },
+    {
+      "manifest_path": "airmouse/lib/bmi160-api/.gitsubtree",
+      "declared_upstream_repository": "boschsensortec/BMI160_SensorAPI",
+      "declared_upstream_commit": "a15536688c2ee246975673bd3067e3d00f68410b",
+      "commit_check": "COMMIT_OBJECT_RETRIEVABLE",
+      "content_correspondence_verified": false,
+      "license_review": "PENDING"
+    },
+    {
+      "manifest_path": "airmouse/lib/lsm6ds3tr-api/.gitsubtree",
+      "declared_upstream_repository": "STMicroelectronics/lsm6ds3tr-c-pid",
+      "declared_upstream_commit": "6344d2a64dfcbfbe6aec3037b6e232d641f211ad",
+      "commit_check": "COMMIT_OBJECT_RETRIEVABLE",
+      "content_correspondence_verified": false,
+      "license_review": "PENDING"
+    },
+    {
+      "manifest_path": "airmouse/lib/lsm6dso-api/.gitsubtree",
+      "declared_upstream_repository": "STMicroelectronics/stm32-lsm6dso",
+      "declared_upstream_commit": "24788033c89e3148989e8d99d7e417edde0ae477",
+      "commit_check": "COMMIT_OBJECT_RETRIEVABLE",
+      "content_correspondence_verified": false,
+      "license_review": "PENDING"
+    },
+    {
+      "manifest_path": "blackjack/common/.gitsubtree",
+      "declared_upstream_repository": "teeebor/flipper_helpers",
+      "declared_upstream_commit": "4ef796c450428521fc576c8e5c993d027061414d",
+      "commit_check": "CHECK_INCONCLUSIVE_TOOL_ERROR",
+      "content_correspondence_verified": false,
+      "license_review": "PENDING"
+    },
+    {
+      "manifest_path": "esp_flasher/lib/esp-serial-flasher/.gitsubtree",
+      "declared_upstream_repository": "espressif/esp-serial-flasher",
+      "declared_upstream_commit": "3c424d2d8f0f7c904638ae7b4aa33e708650e257",
+      "commit_check": "COMMIT_OBJECT_RETRIEVABLE",
+      "content_correspondence_verified": false,
+      "license_review": "PENDING"
+    },
+    {
+      "manifest_path": "esp_flasher/lib/esp-serial-flasher/submodules/stm32-cmake/.gitsubtree",
+      "declared_upstream_repository": "ObKo/stm32-cmake",
+      "declared_upstream_commit": "274dc90e1350459386d6ce24ed93bb954b90fafd",
+      "commit_check": "COMMIT_OBJECT_RETRIEVABLE",
+      "content_correspondence_verified": false,
+      "license_review": "PENDING"
+    },
+    {
+      "manifest_path": "gps_nmea/lib/minmea/.gitsubtree",
+      "declared_upstream_repository": "kosma/minmea",
+      "declared_upstream_commit": "85439b97dd4984c5efb84ce954b85088e781dae8",
+      "commit_check": "COMMIT_OBJECT_RETRIEVABLE",
+      "content_correspondence_verified": false,
+      "license_review": "PENDING"
+    },
+    {
+      "manifest_path": "lightmeter/lib/BH1750/.gitsubtree",
+      "declared_upstream_repository": "oleksiikutuzov/flipperzero-BH1750",
+      "declared_upstream_commit": "cf05c49076a54dc0559d193e5aec29ff7455aa65",
+      "commit_check": "COMMIT_OBJECT_RETRIEVABLE",
+      "content_correspondence_verified": false,
+      "license_review": "PENDING"
+    },
+    {
+      "manifest_path": "mp_flipper/lib/micropython/.gitsubtree",
+      "declared_upstream_repository": "ofabel/mp-flipper",
+      "declared_upstream_commit": "80f0dc2f91ea779215e6506eaa9abcacb484994f",
+      "commit_check": "COMMIT_OBJECT_RETRIEVABLE",
+      "content_correspondence_verified": false,
+      "license_review": "PENDING"
+    },
+    {
+      "manifest_path": "nearby_files/lib/minmea/.gitsubtree",
+      "declared_upstream_repository": "kosma/minmea",
+      "declared_upstream_commit": "b2c60df3c3261843e1787190402f11a686d4273e",
+      "commit_check": "COMMIT_OBJECT_RETRIEVABLE",
+      "content_correspondence_verified": false,
+      "license_review": "PENDING"
+    },
+    {
+      "manifest_path": "picopass/plugin/.gitsubtree",
+      "declared_upstream_repository": "bettse/flipper-wiegand-plugin",
+      "declared_upstream_commit": "dde619248681e51a1097c5a0eba7eae91aeddb9d",
+      "commit_check": "NOT_FOUND_OR_UNAVAILABLE_GITLAB_SOURCE",
+      "content_correspondence_verified": false,
+      "license_review": "PENDING"
+    },
+    {
+      "manifest_path": "pokemon_trading/lib/flipper-gblink/.gitsubtree",
+      "declared_upstream_repository": "kbembedded/flipper-gblink",
+      "declared_upstream_commit": "ecce5b6363adb067cef424eab09fead2f038baf5",
+      "commit_check": "COMMIT_OBJECT_RETRIEVABLE",
+      "content_correspondence_verified": false,
+      "license_review": "PENDING"
+    },
+    {
+      "manifest_path": "quadrastic/src/engine/.gitsubtree",
+      "declared_upstream_repository": "flipperdevices/flipperzero-game-engine",
+      "declared_upstream_commit": "8946381a4f50b0130c32dc4c26856a3bf87f6f95",
+      "commit_check": "COMMIT_OBJECT_RETRIEVABLE",
+      "content_correspondence_verified": false,
+      "license_review": "PENDING"
+    },
+    {
+      "manifest_path": "tasks/UFZ/.gitsubtree",
+      "declared_upstream_repository": "MadLadSquad/UntitledFlipperZero",
+      "declared_upstream_commit": "b475a96aade59ea56bad23341484a374322c9ad2",
+      "commit_check": "COMMIT_OBJECT_RETRIEVABLE",
+      "content_correspondence_verified": false,
+      "license_review": "PENDING"
+    }
+  ]
+}

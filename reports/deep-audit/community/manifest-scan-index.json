@@ -1,0 +1,1918 @@
+{
+  "schema_version": "1.0",
+  "source_repository": "Next-Flip/Momentum-Apps",
+  "source_ref": "dev",
+  "source_commit_sha": "f5c1f27a56bf308509d3ac70012526c653bf9a89",
+  "tree_sha": "f5c1f27a56bf308509d3ac70012526c653bf9a89",
+  "audit_date": "2026-12-11",
+  "summary": {
+    "root_application_manifests": 238,
+    "root_manifests_read": 238,
+    "nested_dependency_manifests": 16,
+    "nested_dependency_manifests_content_read": 16,
+    "nested_dependency_manifests_commit_tokens": 16,
+    "nested_dependency_commit_objects_retrievable": 14,
+    "nested_dependency_commit_checks_inconclusive_or_unavailable": 2
+  },
+  "root_manifests": [
+    {
+      "application": "2048",
+      "manifest_path": "2048/.gitsubtree",
+      "blob_sha": "c9a8d61256db7fdc3deb2faf9faabec3a5b3a1e3",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "4inrow",
+      "manifest_path": "4inrow/.gitsubtree",
+      "blob_sha": "55ca1a8ff2f012d84cae51c381e4b6d30ae3e494",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "air_arkanoid",
+      "manifest_path": "air_arkanoid/.gitsubtree",
+      "blob_sha": "4fb7b88189ccaba0309cadc09ee080171d689f57",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "air_labyrinth",
+      "manifest_path": "air_labyrinth/.gitsubtree",
+      "blob_sha": "5b30189b127b0d31675b9393065f8b96a3e85fd0",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "airmouse",
+      "manifest_path": "airmouse/.gitsubtree",
+      "blob_sha": "60098e010f560a323f7cec987bed8c8f089a45a2",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "ami_tool",
+      "manifest_path": "ami_tool/.gitsubtree",
+      "blob_sha": "804ea10e233cffc19638730d06eff33a881a838f",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "arkanoid",
+      "manifest_path": "arkanoid/.gitsubtree",
+      "blob_sha": "0f9c2ee48c2fc01cc4c4c66f830a1f3c417c3111",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "asteroids",
+      "manifest_path": "asteroids/.gitsubtree",
+      "blob_sha": "eef31c5528b20c7af8d31c3582d526f5caab3a10",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "atomicdiceroller",
+      "manifest_path": "atomicdiceroller/.gitsubtree",
+      "blob_sha": "949e624bbe56a46d267dcfb57dbcf94225f0cdb8",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "avr_isp",
+      "manifest_path": "avr_isp/.gitsubtree",
+      "blob_sha": "2e1f83afbbdebedf4ff31e93f30d7475fd39834f",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "barcode_gen",
+      "manifest_path": "barcode_gen/.gitsubtree",
+      "blob_sha": "7288fc40a9b3c9b39704b82921a0765966997664",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "blackjack",
+      "manifest_path": "blackjack/.gitsubtree",
+      "blob_sha": "4f6199e3101863803d288a1d81dcb57f916b9402",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "bomberduck",
+      "manifest_path": "bomberduck/.gitsubtree",
+      "blob_sha": "035d544bdd98bca1b04ca6d4ecdf6b590bdcaaf3",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "bpmtapper",
+      "manifest_path": "bpmtapper/.gitsubtree",
+      "blob_sha": "f30d0cad38739b0b4a578fb8043e920f4d92c552",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "bt_trigger",
+      "manifest_path": "bt_trigger/.gitsubtree",
+      "blob_sha": "5b3be65b39e24a873da5267e9439da622a3dfa17",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "caesarcipher",
+      "manifest_path": "caesarcipher/.gitsubtree",
+      "blob_sha": "d367ab50748c87ca200b0f270835ed055f230fbd",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "calculator",
+      "manifest_path": "calculator/.gitsubtree",
+      "blob_sha": "33d8af5aba1cb1fb5bcc82d10958ac20f42233ed",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "camera_suite",
+      "manifest_path": "camera_suite/.gitsubtree",
+      "blob_sha": "5e1086ae15335ac50d98f37aa86b7c3b10889ff7",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "can_commander",
+      "manifest_path": "can_commander/.gitsubtree",
+      "blob_sha": "aeeb68d38e385216c97e4dbff2a7b77a61f379b8",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "can_tools",
+      "manifest_path": "can_tools/.gitsubtree",
+      "blob_sha": "666ef7c5b85d3dad3b4dafe08602932870c9eb90",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "checkers",
+      "manifest_path": "checkers/.gitsubtree",
+      "blob_sha": "2130d11b1b55084464712bcd9ed04a725f90732f",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "chess",
+      "manifest_path": "chess/.gitsubtree",
+      "blob_sha": "009381bca178bf8d18273e4620e7d64b2febf2e5",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "chief_cooker",
+      "manifest_path": "chief_cooker/.gitsubtree",
+      "blob_sha": "1bc555a2e655513fafef319fdab9562a43e15588",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "cli_bridge",
+      "manifest_path": "cli_bridge/.gitsubtree",
+      "blob_sha": "1e62f1c5a85ac4f12c458c1aabe64951e56eba56",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "cntdown_timer",
+      "manifest_path": "cntdown_timer/.gitsubtree",
+      "blob_sha": "a46aacc6fba9ad335f53d47771c0a0e0f3f4d8ea",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "co2_logger",
+      "manifest_path": "co2_logger/.gitsubtree",
+      "blob_sha": "c97f74c7c362dac491f88a5ffe598ab75318b3c2",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "color_guess",
+      "manifest_path": "color_guess/.gitsubtree",
+      "blob_sha": "b94957e5a5004eec6c2256322141eac7f8373541",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "combo_cracker",
+      "manifest_path": "combo_cracker/.gitsubtree",
+      "blob_sha": "334c8163313a90bd8717f4a300b242e1eb7c505f",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "counter",
+      "manifest_path": "counter/.gitsubtree",
+      "blob_sha": "766e57b51b1c91c7e3a57474a6505ce1c5fd7348",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "cross_remote",
+      "manifest_path": "cross_remote/.gitsubtree",
+      "blob_sha": "b08afc0abcabb77e7d0df22dd032138bdea7d4ca",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "cyborg_detector",
+      "manifest_path": "cyborg_detector/.gitsubtree",
+      "blob_sha": "40ea22fbe624d01d941a045af3ca826673efdbac",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "dap_link",
+      "manifest_path": "dap_link/.gitsubtree",
+      "blob_sha": "d96a29b8567e1cd0157f4709ebb3a5f4dd49f2e8",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "doom",
+      "manifest_path": "doom/.gitsubtree",
+      "blob_sha": "13a9421e56e877cedb15628bd7e16cf4e6b1b9be",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "dtmf_dolphin",
+      "manifest_path": "dtmf_dolphin/.gitsubtree",
+      "blob_sha": "1d7b22fa351a380d663325b5149174644325a88a",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "em4100_generator",
+      "manifest_path": "em4100_generator/.gitsubtree",
+      "blob_sha": "8f60ba6bfd7c4c155b9690546e3575debda13f6f",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "esp8266_deauth",
+      "manifest_path": "esp8266_deauth/.gitsubtree",
+      "blob_sha": "45eca6b9272a5927d05857b177ca06dca48fa573",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "esp_flasher",
+      "manifest_path": "esp_flasher/.gitsubtree",
+      "blob_sha": "6bff0a291eff5d2acaea44da60c46d8f41edda5d",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "esubghz_chat",
+      "manifest_path": "esubghz_chat/.gitsubtree",
+      "blob_sha": "273b7bd66cdaa96bbaaee4981e74b9015c0d40e3",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "etch_a_sketch",
+      "manifest_path": "etch_a_sketch/.gitsubtree",
+      "blob_sha": "3b8c3e691e09d1ad0175d1cfd2ec8271bfa99c76",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "eth_troubleshooter",
+      "manifest_path": "eth_troubleshooter/.gitsubtree",
+      "blob_sha": "33a2f05bb8222bb70ceeb13126fc4559fc71966b",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "evil_portal",
+      "manifest_path": "evil_portal/.gitsubtree",
+      "blob_sha": "d96ddca9f2cf2f38c880a429379daad1e90e2c42",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "flame_rng",
+      "manifest_path": "flame_rng/.gitsubtree",
+      "blob_sha": "e8e601021d6cb23ce557afe98c268f35e4814000",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "flappy_bird",
+      "manifest_path": "flappy_bird/.gitsubtree",
+      "blob_sha": "260b337ecbdf88435f805976c8b9154892258ac7",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "flashlight",
+      "manifest_path": "flashlight/.gitsubtree",
+      "blob_sha": "c9a72f70263d06e97233acbcfac02dc2c812f3e3",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "flip_crypt",
+      "manifest_path": "flip_crypt/.gitsubtree",
+      "blob_sha": "53871d6f849f9ab56672a8a3afab58a54a5c76b0",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "flip_downloader",
+      "manifest_path": "flip_downloader/.gitsubtree",
+      "blob_sha": "64efa0ab200deecc7bc51d604281176b72302216",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "flip_library",
+      "manifest_path": "flip_library/.gitsubtree",
+      "blob_sha": "133178d9cb36fde8fad66da5d2c05a08893224cb",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "flip_map",
+      "manifest_path": "flip_map/.gitsubtree",
+      "blob_sha": "38e73a973510a5b61642caea0197deac692f01a4",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "flip_social",
+      "manifest_path": "flip_social/.gitsubtree",
+      "blob_sha": "d8244c28ec9883fa58c42fb5d041c934396b205c",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "flip_tdi",
+      "manifest_path": "flip_tdi/.gitsubtree",
+      "blob_sha": "3d77bed2d461d7b4897f1908f03339a38ca479e5",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "flip_telegram",
+      "manifest_path": "flip_telegram/.gitsubtree",
+      "blob_sha": "29e7dc8b7ec56d52d28fc795e705c9e93a015490",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "flip_trader",
+      "manifest_path": "flip_trader/.gitsubtree",
+      "blob_sha": "a58379a85ea35a0e05dc09c466ebdc44f75d19f1",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "flip_weather",
+      "manifest_path": "flip_weather/.gitsubtree",
+      "blob_sha": "0e2bebf76a8a7015a435487f946f654ebaf8eb5a",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "flip_wifi",
+      "manifest_path": "flip_wifi/.gitsubtree",
+      "blob_sha": "986eef3a6c1abc42c1c0b8c85c67c9adf9b0368e",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "flip_world",
+      "manifest_path": "flip_world/.gitsubtree",
+      "blob_sha": "c33a6c18ef8f173b20a22554df0653b154031ec1",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "flipbip",
+      "manifest_path": "flipbip/.gitsubtree",
+      "blob_sha": "986fb4e83a9cdc37c3b4b105f4eb63e9bce8ce09",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "flipboard_blinky",
+      "manifest_path": "flipboard_blinky/.gitsubtree",
+      "blob_sha": "12b373bcd2ae78fe53b07526458a32611db6b7b7",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "flipboard_keyboard",
+      "manifest_path": "flipboard_keyboard/.gitsubtree",
+      "blob_sha": "1ade8eac2407a0818697a4a29e6d766458d9d284",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "flipboard_signal",
+      "manifest_path": "flipboard_signal/.gitsubtree",
+      "blob_sha": "0ff3710ad288772270e5d95acc796895d397c85c",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "flipboard_simon",
+      "manifest_path": "flipboard_simon/.gitsubtree",
+      "blob_sha": "7ce459001dfdbb6b51c85a12f32bddc454f34b35",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "flipper_blackhat",
+      "manifest_path": "flipper_blackhat/.gitsubtree",
+      "blob_sha": "c1643a2adccc2f88d0ac16b614c1b9f3a97976c5",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "flipper_share",
+      "manifest_path": "flipper_share/.gitsubtree",
+      "blob_sha": "67dccbacb70fc4829e45ec0453fd71a37b7a5340",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "flipper_wedge",
+      "manifest_path": "flipper_wedge/.gitsubtree",
+      "blob_sha": "e5772e697f9fee6cf0bf8b1c1dbd46510508f95a",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "flizzer_tracker",
+      "manifest_path": "flizzer_tracker/.gitsubtree",
+      "blob_sha": "f9986a779461665664d3537c2dc707f1d11ff961",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "fm_transmitter",
+      "manifest_path": "fm_transmitter/.gitsubtree",
+      "blob_sha": "ab8722254ad6385298105955a7367418148254ef",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "fmatrix",
+      "manifest_path": "fmatrix/.gitsubtree",
+      "blob_sha": "6268ad1622eae9dc05563158ba3588c3fe682027",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "fmf_to_sub",
+      "manifest_path": "fmf_to_sub/.gitsubtree",
+      "blob_sha": "f44885e5745f7d05ef42324ff99e55d0bc84636a",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "free_roam",
+      "manifest_path": "free_roam/.gitsubtree",
+      "blob_sha": "e1d815648d6b517ab5f857e3649fddab0e68aca2",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "game15",
+      "manifest_path": "game15/.gitsubtree",
+      "blob_sha": "a2983b20c3d7ab4825afc1e816732f208eff0598",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "game_of_life",
+      "manifest_path": "game_of_life/.gitsubtree",
+      "blob_sha": "2da4d8c36604b9fe9f57889ec616b8521976b206",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "geiger",
+      "manifest_path": "geiger/.gitsubtree",
+      "blob_sha": "165aff01ce724361f86196cbf9728605ca6fc28f",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "geometry_flip",
+      "manifest_path": "geometry_flip/.gitsubtree",
+      "blob_sha": "8d936a2220e50f44bbf10c0e0e08b26101ff75c8",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "ghost_esp",
+      "manifest_path": "ghost_esp/.gitsubtree",
+      "blob_sha": "1ca69ff2e5b68dc69b74631e151c05f45323b37e",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "gpio_badge",
+      "manifest_path": "gpio_badge/.gitsubtree",
+      "blob_sha": "228229ec66e0568bfa7d58170e27c81ecbcce8b5",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "gpio_controller",
+      "manifest_path": "gpio_controller/.gitsubtree",
+      "blob_sha": "8bd5dbeca7e504b12d6bffd52fc441beadc274b3",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "gpio_explorer",
+      "manifest_path": "gpio_explorer/.gitsubtree",
+      "blob_sha": "88ef0e603a2c6976c2bbc6095554812d9bdf6adb",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "gpio_reader_a",
+      "manifest_path": "gpio_reader_a/.gitsubtree",
+      "blob_sha": "d67566692bf38f765397b080659d26ef4cddbc4c",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "gpio_reader_b",
+      "manifest_path": "gpio_reader_b/.gitsubtree",
+      "blob_sha": "12dc8512f3d9ee37b46536d5459a7162f90f9f3a",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "gps_nmea",
+      "manifest_path": "gps_nmea/.gitsubtree",
+      "blob_sha": "8205bd34e09284c904688bc2ff62ee9803fa8f10",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "hc11_modem",
+      "manifest_path": "hc11_modem/.gitsubtree",
+      "blob_sha": "838b633f29bc95f4a12195d5af261f17f264d31a",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "hc_sr04",
+      "manifest_path": "hc_sr04/.gitsubtree",
+      "blob_sha": "79de93ef51f3f657fc7b692efa53512da857e4dc",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "heap_defence",
+      "manifest_path": "heap_defence/.gitsubtree",
+      "blob_sha": "248fe31493d61820e4a59881de5233706936a0c6",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "hex_editor",
+      "manifest_path": "hex_editor/.gitsubtree",
+      "blob_sha": "da1b7ca8dbd57d8defe856d1fdc0888d4459797b",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "hex_viewer",
+      "manifest_path": "hex_viewer/.gitsubtree",
+      "blob_sha": "b936171322e44cc429e3a4071a8888facec1bf02",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "hitachi_ac_remote",
+      "manifest_path": "hitachi_ac_remote/.gitsubtree",
+      "blob_sha": "14ccf92cfa7eaafe216eab73d943b434c5e0d34d",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "i2ctools",
+      "manifest_path": "i2ctools/.gitsubtree",
+      "blob_sha": "2d8305092d68189479a6678248cd3bcbe39bb768",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "ibutton_converter",
+      "manifest_path": "ibutton_converter/.gitsubtree",
+      "blob_sha": "254ec915de6769c05dfc0f3b52c774d91185f8da",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "iconedit",
+      "manifest_path": "iconedit/.gitsubtree",
+      "blob_sha": "73804dd6ee8b43fbcb9ea994022c6c44e18df02e",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "ifttt",
+      "manifest_path": "ifttt/.gitsubtree",
+      "blob_sha": "28bd98ecba43e60373486392f2b34ce98bb567ba",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "image_viewer",
+      "manifest_path": "image_viewer/.gitsubtree",
+      "blob_sha": "5476920307467d41f0bb29a556db2ef301dc170f",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "ina_meter",
+      "manifest_path": "ina_meter/.gitsubtree",
+      "blob_sha": "b3f1e559af160b4da672fb16415c3c91c131246e",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "ir_intervalometer",
+      "manifest_path": "ir_intervalometer/.gitsubtree",
+      "blob_sha": "f1349551a98e7c1a159f27e33eccc28cc8198529",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "ir_remote",
+      "manifest_path": "ir_remote/.gitsubtree",
+      "blob_sha": "b836890d4f86a92a31a1d2b5e65d1d0d2cdaae88",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "ir_scope",
+      "manifest_path": "ir_scope/.gitsubtree",
+      "blob_sha": "fee023dd9ff0a88a97d999d9f3badff1c8cdb934",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "iso15693_nfc_writer",
+      "manifest_path": "iso15693_nfc_writer/.gitsubtree",
+      "blob_sha": "a16fcd846586588f9fd679035c65520e5a8dc1c9",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "jetpack_joyride",
+      "manifest_path": "jetpack_joyride/.gitsubtree",
+      "blob_sha": "7519a5a5e98aff98762473305f9f2d54f4719ed7",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "key_copier",
+      "manifest_path": "key_copier/.gitsubtree",
+      "blob_sha": "63eeb6c6ca25d7646eaf31ce30101def893d4d8b",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "laser_tag",
+      "manifest_path": "laser_tag/.gitsubtree",
+      "blob_sha": "7040c91db5e8d16b0c71ebba199b98da7a3389c3",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "ldtoypad",
+      "manifest_path": "ldtoypad/.gitsubtree",
+      "blob_sha": "62b67a04a3c4e60fad48f02e8b01611e66221bbe",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "lidar_emulator",
+      "manifest_path": "lidar_emulator/.gitsubtree",
+      "blob_sha": "223218a54854b8d1164ed1a29cb0f0ea3cbfb6ce",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "lightmeter",
+      "manifest_path": "lightmeter/.gitsubtree",
+      "blob_sha": "9f50f5e6dfd568abb05498630b71bafcecbc9387",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "longwave_clock",
+      "manifest_path": "longwave_clock/.gitsubtree",
+      "blob_sha": "ac0761d561c623689608574e1f35444f57c5e0a0",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "magspoof",
+      "manifest_path": "magspoof/.gitsubtree",
+      "blob_sha": "4fd122fa8676477de39419952dfea6c3b5e81311",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "malveke_gb_cartridge",
+      "manifest_path": "malveke_gb_cartridge/.gitsubtree",
+      "blob_sha": "440375d72df3f0be014ad5a7db5a0dea137c8f00",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "malveke_gb_emulator",
+      "manifest_path": "malveke_gb_emulator/.gitsubtree",
+      "blob_sha": "de7085bdafc05cd390df6dc7757a58db7f1fc7ca",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "malveke_gb_link_camera",
+      "manifest_path": "malveke_gb_link_camera/.gitsubtree",
+      "blob_sha": "501d744ea783c156264678292a97ef04ab67a9c7",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "malveke_gb_live_camera",
+      "manifest_path": "malveke_gb_live_camera/.gitsubtree",
+      "blob_sha": "0fd7c9e3581188ec34582b6b2cb0bf75b79232ae",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "malveke_gb_photo",
+      "manifest_path": "malveke_gb_photo/.gitsubtree",
+      "blob_sha": "cbfbf96bc30509ebea6b22528c179a2f14f86819",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "malveke_gba_cartridge",
+      "manifest_path": "malveke_gba_cartridge/.gitsubtree",
+      "blob_sha": "1996049cfceaf4112f44d0a921f51d7d6a7d50f7",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "malveke_pin_test",
+      "manifest_path": "malveke_pin_test/.gitsubtree",
+      "blob_sha": "e7128111e0ce916c3071a53c1f5a92d31c3c7c25",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "mass_storage",
+      "manifest_path": "mass_storage/.gitsubtree",
+      "blob_sha": "e058911113784de290bd82fbe43e4518960f956b",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "mayhem_camera",
+      "manifest_path": "mayhem_camera/.gitsubtree",
+      "blob_sha": "3e46d5282b05fc4f4e41ebb63a8fbbbce115a84c",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "mayhem_marauder",
+      "manifest_path": "mayhem_marauder/.gitsubtree",
+      "blob_sha": "169b879bea1198c2eecacb228fa74fc2a11bd948",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "mayhem_morseflash",
+      "manifest_path": "mayhem_morseflash/.gitsubtree",
+      "blob_sha": "981e9070cec9aea7b6efb524459e6a9727d63651",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "mayhem_motion",
+      "manifest_path": "mayhem_motion/.gitsubtree",
+      "blob_sha": "afd1e50e42f09fa69fe57fe1e29d13973d347fdf",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "mayhem_nannycam",
+      "manifest_path": "mayhem_nannycam/.gitsubtree",
+      "blob_sha": "6eb03fde7acdba2333e2cbf317dd2f4502c34353",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "mayhem_qrcode",
+      "manifest_path": "mayhem_qrcode/.gitsubtree",
+      "blob_sha": "81109cb3069cffddb4420db0aa7a25af20982a43",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "meal_pager",
+      "manifest_path": "meal_pager/.gitsubtree",
+      "blob_sha": "cc8f4f81a69048cc949c359096058d3ae2396120",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "metroflip",
+      "manifest_path": "metroflip/.gitsubtree",
+      "blob_sha": "209421578e8cdfaa97b37f3812d12c63385693bf",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "metronome",
+      "manifest_path": "metronome/.gitsubtree",
+      "blob_sha": "c31a9f1f470bb75ee453d955021376a4f5186139",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "mfc_editor",
+      "manifest_path": "mfc_editor/.gitsubtree",
+      "blob_sha": "f29dffab3cf3bec0b51b0539b0e4b840c516314e",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "mfkey",
+      "manifest_path": "mfkey/.gitsubtree",
+      "blob_sha": "a5a2e558619cc4d6c08184cf9587e1958d11f113",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "midea_ac_remote",
+      "manifest_path": "midea_ac_remote/.gitsubtree",
+      "blob_sha": "e4666d56e11240c86e92a9690c3f66b0e81c7f0c",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "mifare_fuzzer",
+      "manifest_path": "mifare_fuzzer/.gitsubtree",
+      "blob_sha": "722fa9101a15032ecfa8037111864142933b10ce",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "minesweeper",
+      "manifest_path": "minesweeper/.gitsubtree",
+      "blob_sha": "b0a6c5c578863101294883b940d1c49034186d09",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "mitsubishi_ac_remote",
+      "manifest_path": "mitsubishi_ac_remote/.gitsubtree",
+      "blob_sha": "9188f986a6d012a71e23b0f9a5f82ee32f2c8021",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "morse_code",
+      "manifest_path": "morse_code/.gitsubtree",
+      "blob_sha": "1add9d2eb921dbd2402856815fd00adb41df9696",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "mp_flipper",
+      "manifest_path": "mp_flipper/.gitsubtree",
+      "blob_sha": "5623413f38bbdba22e0d806f5ebc774365f713d0",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "mtp",
+      "manifest_path": "mtp/.gitsubtree",
+      "blob_sha": "0cd2ad05648a9f860e50530ccf5ea7a9cd9e94f5",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "multi_converter",
+      "manifest_path": "multi_converter/.gitsubtree",
+      "blob_sha": "7845f780eb38959183afd6c38c66f2957f086f65",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "multi_fuzzer",
+      "manifest_path": "multi_fuzzer/.gitsubtree",
+      "blob_sha": "0cae6ba22136841b2da53c4dbf0a68bbd049a52a",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "music_player",
+      "manifest_path": "music_player/.gitsubtree",
+      "blob_sha": "0b6d201d4ffad49e48afbfcb6819e32fed4a3af0",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "nearby_files",
+      "manifest_path": "nearby_files/.gitsubtree",
+      "blob_sha": "d239d4314a147e51905b0f6c9cf095dbc624559f",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "nfc_apdu_runner",
+      "manifest_path": "nfc_apdu_runner/.gitsubtree",
+      "blob_sha": "26e363f960c57b7a63126a8f19c397f34101578d",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "nfc_eink",
+      "manifest_path": "nfc_eink/.gitsubtree",
+      "blob_sha": "07f6a935ea0483ad87649714828bb6e103746439",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "nfc_login",
+      "manifest_path": "nfc_login/.gitsubtree",
+      "blob_sha": "7c59ad4d3662c3f578eab5b2e9dda75eb0ef5b85",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "nfc_magic",
+      "manifest_path": "nfc_magic/.gitsubtree",
+      "blob_sha": "e3da9317ccbae64d89f35ae80be420030adfd77d",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "nfc_playlist",
+      "manifest_path": "nfc_playlist/.gitsubtree",
+      "blob_sha": "695fd2f7f9f940f4e6822af787969ed9be9fe1e7",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "nfc_rfid_detector",
+      "manifest_path": "nfc_rfid_detector/.gitsubtree",
+      "blob_sha": "19d92e30f6e462b1f020aa632b3b0b53768da010",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "nightstand_clock",
+      "manifest_path": "nightstand_clock/.gitsubtree",
+      "blob_sha": "85c8e23b5b27320c23a41d30a144793e2d1c9952",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "nrf24batch",
+      "manifest_path": "nrf24batch/.gitsubtree",
+      "blob_sha": "d3dd80e93f7b85cf5e80cfc2b3239be94f06b0d3",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "nrf24channelscanner",
+      "manifest_path": "nrf24channelscanner/.gitsubtree",
+      "blob_sha": "fc146f544e745348493e0d1eb21d8225a4b79dc2",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "nrf24mousejacker",
+      "manifest_path": "nrf24mousejacker/.gitsubtree",
+      "blob_sha": "c2bc8ba52ec8fd531a4e4dad07096f92c23dc014",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "nrf24scan",
+      "manifest_path": "nrf24scan/.gitsubtree",
+      "blob_sha": "8ea74e5b78f7af580a7509c9d388abca1fd49cce",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "nrf24sniff",
+      "manifest_path": "nrf24sniff/.gitsubtree",
+      "blob_sha": "36a05d2928b19f3b47ebc76a3c1b8d63ef6ab230",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "oscilloscope",
+      "manifest_path": "oscilloscope/.gitsubtree",
+      "blob_sha": "c50cd20767116cb6af600eff8e1a5165edbc206e",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "paint",
+      "manifest_path": "paint/.gitsubtree",
+      "blob_sha": "94172145496e49e7886a84d849bd9a1cf912ff7e",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "passgen",
+      "manifest_path": "passgen/.gitsubtree",
+      "blob_sha": "7086b03e68db0114f056f738acef77fd5c32de9a",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "passy",
+      "manifest_path": "passy/.gitsubtree",
+      "blob_sha": "9a5562774535980f13e9e99d690609532378984c",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "pc_monitor",
+      "manifest_path": "pc_monitor/.gitsubtree",
+      "blob_sha": "2a6697d404a1b901bc22332c3c43c17bb1ddd837",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "picopass",
+      "manifest_path": "picopass/.gitsubtree",
+      "blob_sha": "382d9df2f9d631e445041a4049af3857e880b93c",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "pinball0",
+      "manifest_path": "pinball0/.gitsubtree",
+      "blob_sha": "e9192b93204c43eccc6f3e9bda051fbce33c141f",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "pocsag_pager",
+      "manifest_path": "pocsag_pager/.gitsubtree",
+      "blob_sha": "9902eacfd96155482f62f29e4255b5c1f45be7e8",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "pokemon_trading",
+      "manifest_path": "pokemon_trading/.gitsubtree",
+      "blob_sha": "9cbbad103b757e23fd8bc89012e8b5bbf2690699",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "pomodoro",
+      "manifest_path": "pomodoro/.gitsubtree",
+      "blob_sha": "d11bd3f04c84443f93e792d87c5168a0baaeac9a",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "pong",
+      "manifest_path": "pong/.gitsubtree",
+      "blob_sha": "89b4065e407ce04e5a317854eedb5aa9d9464f4e",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "portal_of_flipper",
+      "manifest_path": "portal_of_flipper/.gitsubtree",
+      "blob_sha": "da13416117dbc1fa70b028d024ab523b75755a0f",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "programmer_calculator",
+      "manifest_path": "programmer_calculator/.gitsubtree",
+      "blob_sha": "1e2d30e12416e0bd4c0a0fcfb3671f8ca2cdbae8",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "proto_pirate",
+      "manifest_path": "proto_pirate/.gitsubtree",
+      "blob_sha": "1018cfea57da9784b80b3d94c79b7abd44909074",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "protoview",
+      "manifest_path": "protoview/.gitsubtree",
+      "blob_sha": "6c663842bb48b5769c3ca7d4fa00b8bcb8bbb1e2",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "qrcode",
+      "manifest_path": "qrcode/.gitsubtree",
+      "blob_sha": "28882489b90589920e34b8e64c60b69ef84203a8",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "quac",
+      "manifest_path": "quac/.gitsubtree",
+      "blob_sha": "128a24d806865d70c9d2c34739f8ea90d57bc3d4",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "quadrastic",
+      "manifest_path": "quadrastic/.gitsubtree",
+      "blob_sha": "bd2a21e47bfe501235aa61f37503a848d809d1be",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "radar_scanner",
+      "manifest_path": "radar_scanner/.gitsubtree",
+      "blob_sha": "41362686695ff08247ab8119eeede6d3e1fadef5",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "radio_scanner",
+      "manifest_path": "radio_scanner/.gitsubtree",
+      "blob_sha": "1286cdb0203088e4c22452388e78e50b41efe89c",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "rc2014_coleco",
+      "manifest_path": "rc2014_coleco/.gitsubtree",
+      "blob_sha": "dae798a9000ee76a69e96f77c36230658ca08730",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "resistance_calculator",
+      "manifest_path": "resistance_calculator/.gitsubtree",
+      "blob_sha": "612263ee72ebe5464c04f079dea68bec9a3f440f",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "reversi",
+      "manifest_path": "reversi/.gitsubtree",
+      "blob_sha": "30700040075da0a3f362c17b45b5828d0f3e4a81",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "rolling_flaws",
+      "manifest_path": "rolling_flaws/.gitsubtree",
+      "blob_sha": "b69c9e58591760016718f6ebeed105ad632a5d43",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "rootoflife",
+      "manifest_path": "rootoflife/.gitsubtree",
+      "blob_sha": "b1b0bc8458f390024e641847c2e9305455ef2778",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "rubiks_cube_scrambler",
+      "manifest_path": "rubiks_cube_scrambler/.gitsubtree",
+      "blob_sha": "8e48770831c9eb2beb3e71eab1e9b989b0ecfd0e",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "saflip",
+      "manifest_path": "saflip/.gitsubtree",
+      "blob_sha": "75c180de8db6d338cc0dac38b20dc0b91c4ec2c1",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "scorched_tanks",
+      "manifest_path": "scorched_tanks/.gitsubtree",
+      "blob_sha": "8376de3c9b1398989af62026bc8cb057f20e983c",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "seader",
+      "manifest_path": "seader/.gitsubtree",
+      "blob_sha": "5ddc6cce5840308d997b50693eb4c2c0b14a5871",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "sentry_safe",
+      "manifest_path": "sentry_safe/.gitsubtree",
+      "blob_sha": "005238f2152a099a00f36e3969834e221599cf09",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "seos",
+      "manifest_path": "seos/.gitsubtree",
+      "blob_sha": "47de209900338f013bb68f28d9223afec9918db3",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "signal_generator",
+      "manifest_path": "signal_generator/.gitsubtree",
+      "blob_sha": "8fa31e6b4c29c3c5a146ce993044a38815455d57",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "simonsays",
+      "manifest_path": "simonsays/.gitsubtree",
+      "blob_sha": "299bc5ad0a4b4985bb3b2ccbc0fefced87c1e36c",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "simultaneous_rfid_reader",
+      "manifest_path": "simultaneous_rfid_reader/.gitsubtree",
+      "blob_sha": "c2c089ce0ea78f6108c8baefcf8e93fa0ccce0ed",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "slots",
+      "manifest_path": "slots/.gitsubtree",
+      "blob_sha": "d9994bb4641642d7435d04d5a3e226c8126179c7",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "snake_2",
+      "manifest_path": "snake_2/.gitsubtree",
+      "blob_sha": "0e100e56ceea18d3f964cb4ac864689721866965",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "solitaire",
+      "manifest_path": "solitaire/.gitsubtree",
+      "blob_sha": "30ed0b84c27cecdaadd3b82d65550e6ecaa4fcd7",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "space_playground",
+      "manifest_path": "space_playground/.gitsubtree",
+      "blob_sha": "a6854313e5d08f2b3d90f25babbee02f438d4f01",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "spectrum_analyzer",
+      "manifest_path": "spectrum_analyzer/.gitsubtree",
+      "blob_sha": "39ee83c506e686b119356e64be030fc56a0f946d",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "spi_mem_manager",
+      "manifest_path": "spi_mem_manager/.gitsubtree",
+      "blob_sha": "3c4cfffa0a26aafd6887e2d909a383cd4548ceff",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "spi_terminal",
+      "manifest_path": "spi_terminal/.gitsubtree",
+      "blob_sha": "372725063fafc9d3e0ea1146afe9b6c01d796a7a",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "sub_analyzer",
+      "manifest_path": "sub_analyzer/.gitsubtree",
+      "blob_sha": "0d8ee657c3df220bbcb4844d801311856936dcee",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "subghz_bruteforcer",
+      "manifest_path": "subghz_bruteforcer/.gitsubtree",
+      "blob_sha": "feb70624fc470439c8f1a3fe2c20163631e11557",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "subghz_playlist",
+      "manifest_path": "subghz_playlist/.gitsubtree",
+      "blob_sha": "380421279a6349bde275aae4686bf379d4e0acb3",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "subghz_playlist_creator",
+      "manifest_path": "subghz_playlist_creator/.gitsubtree",
+      "blob_sha": "620d4e6b0db3ff74f11de4ffccd898528689574a",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "subghz_remote",
+      "manifest_path": "subghz_remote/.gitsubtree",
+      "blob_sha": "ab461bb7e20c96a1b204faeaa9ac386c47150979",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "subghz_scheduler",
+      "manifest_path": "subghz_scheduler/.gitsubtree",
+      "blob_sha": "d1a5af2be243035850f4f1ff6155f0766adc9b5e",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "swd_probe",
+      "manifest_path": "swd_probe/.gitsubtree",
+      "blob_sha": "b1f27f802233b451275923c4abb674e855af0b16",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "t5577_multiwriter",
+      "manifest_path": "t5577_multiwriter/.gitsubtree",
+      "blob_sha": "fa68052595b24c80452782fce38347c958a704ef",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "t5577_raw_writer",
+      "manifest_path": "t5577_raw_writer/.gitsubtree",
+      "blob_sha": "67c13ef58e417abce14822b18960359ed078a6eb",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "t_rex_runner",
+      "manifest_path": "t_rex_runner/.gitsubtree",
+      "blob_sha": "5e8b93b586a2fd6b48db3b2bcd66104735b665e1",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "tama_p1",
+      "manifest_path": "tama_p1/.gitsubtree",
+      "blob_sha": "ff5961eb39773e7d70ed83a945d23447251b7b6e",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "tanks",
+      "manifest_path": "tanks/.gitsubtree",
+      "blob_sha": "4761c50a4b6d89024a9c1a0fc0b44209747fea21",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "tasks",
+      "manifest_path": "tasks/.gitsubtree",
+      "blob_sha": "ccdcde9e035e811f62ee0702cc75c131be897140",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "tetris",
+      "manifest_path": "tetris/.gitsubtree",
+      "blob_sha": "642076e49b435967513187b003cf0eaef80a859b",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "text2sam",
+      "manifest_path": "text2sam/.gitsubtree",
+      "blob_sha": "5d9b1ea3eeebef8c2e7767009378e317923ede64",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "text_viewer",
+      "manifest_path": "text_viewer/.gitsubtree",
+      "blob_sha": "168bed935e671aad0939596af8b8ec16af92f18f",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "tictactoe",
+      "manifest_path": "tictactoe/.gitsubtree",
+      "blob_sha": "f138f8f5bfe972f2ac42400278e5f96e75f6d06d",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "timelapse",
+      "manifest_path": "timelapse/.gitsubtree",
+      "blob_sha": "3fb111400553f9229d2b56f3d6d5d7ffd516cf0e",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "tone_gen",
+      "manifest_path": "tone_gen/.gitsubtree",
+      "blob_sha": "021772dfd7f418b6912ea1e16c82b28f3634e8c3",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "totp",
+      "manifest_path": "totp/.gitsubtree",
+      "blob_sha": "0f60e5ae7b1a3e0552ae81ca15c009b55243c62b",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "tpms_reader",
+      "manifest_path": "tpms_reader/.gitsubtree",
+      "blob_sha": "a83f95b272cf3c0321e650e99b37e1e56333c124",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "tuning_fork",
+      "manifest_path": "tuning_fork/.gitsubtree",
+      "blob_sha": "e805e5433365e785dd73709fd903ca631a4b8a60",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "uart_terminal",
+      "manifest_path": "uart_terminal/.gitsubtree",
+      "blob_sha": "b4db261f00cb34d19698c8edc641ab9f216db41c",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "uhf_rfid",
+      "manifest_path": "uhf_rfid/.gitsubtree",
+      "blob_sha": "21ce0aadc96643dad23501b71674c2c29a7e8914",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "ulc_brute",
+      "manifest_path": "ulc_brute/.gitsubtree",
+      "blob_sha": "b0bb16232461d3a7236696b92c82a4cf2c663c73",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "ulc_relay",
+      "manifest_path": "ulc_relay/.gitsubtree",
+      "blob_sha": "0f8a1542b75c10720a0ca78d354c3f849388fc61",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "ulcfkey",
+      "manifest_path": "ulcfkey/.gitsubtree",
+      "blob_sha": "5ef5d7653e66040c03b893dae51441093feeb69f",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "umpire_indicator",
+      "manifest_path": "umpire_indicator/.gitsubtree",
+      "blob_sha": "d6699cd6d475efcac71fcfe8732791276c8f6d43",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "unitemp",
+      "manifest_path": "unitemp/.gitsubtree",
+      "blob_sha": "dfd460a4f886c6b9203a87f21524bdaa0080c7fd",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "usb_consumer_control",
+      "manifest_path": "usb_consumer_control/.gitsubtree",
+      "blob_sha": "970beb364ce8555dac63b6b55cc0be9e37683dfc",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "usb_midi",
+      "manifest_path": "usb_midi/.gitsubtree",
+      "blob_sha": "e9f7b548be6b37465a6a3d332725244e95f50f04",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "uv_meter_as7331",
+      "manifest_path": "uv_meter_as7331/.gitsubtree",
+      "blob_sha": "b3ea5100fced96a7806fe299cf11f0675f6182b5",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "vgm_air_mouse",
+      "manifest_path": "vgm_air_mouse/.gitsubtree",
+      "blob_sha": "81bb30b59e430eecd91e5562781a3e7afed500aa",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "video_game_module_tool",
+      "manifest_path": "video_game_module_tool/.gitsubtree",
+      "blob_sha": "d134e360fad4696b6f53749b7489110bb3245158",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "video_player",
+      "manifest_path": "video_player/.gitsubtree",
+      "blob_sha": "a934e42a5e2baa04d15356908781217c3dd6917f",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "videopoker",
+      "manifest_path": "videopoker/.gitsubtree",
+      "blob_sha": "82e609b7e747152ede04ff99324f560ae9903381",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "voltage_calculator",
+      "manifest_path": "voltage_calculator/.gitsubtree",
+      "blob_sha": "162577321426ea2fea517713dc1a3e365c8deeb3",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "wav_player",
+      "manifest_path": "wav_player/.gitsubtree",
+      "blob_sha": "32afcddc9938f3f0f2f9bb6ee9d72e624bc6146e",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "weather_station",
+      "manifest_path": "weather_station/.gitsubtree",
+      "blob_sha": "738b650eeecdf91860711cff9f2b1caab0fd3116",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "web_crawler",
+      "manifest_path": "web_crawler/.gitsubtree",
+      "blob_sha": "9a378254b37b200190128acf94c4d1872ba4bca3",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "weebo",
+      "manifest_path": "weebo/.gitsubtree",
+      "blob_sha": "e2bfe3a9c0f1a42cf21fe694fa92755a235a02fd",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "wifi_deauther",
+      "manifest_path": "wifi_deauther/.gitsubtree",
+      "blob_sha": "35b5f1a43dbac7d969dd63568cecab1bc8a128f7",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "wifi_marauder_companion",
+      "manifest_path": "wifi_marauder_companion/.gitsubtree",
+      "blob_sha": "087f98e58c0636849b68ff1704fdad937d5a6f5d",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "wifi_scanner",
+      "manifest_path": "wifi_scanner/.gitsubtree",
+      "blob_sha": "c7304d69a6c0b84f9750061d6343b58049633d13",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "wiiec",
+      "manifest_path": "wiiec/.gitsubtree",
+      "blob_sha": "7a7abfdf405f47e649069e289bf71c67d766e157",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "wire_tester",
+      "manifest_path": "wire_tester/.gitsubtree",
+      "blob_sha": "ff1f707a285be38e36487853a06ceb50f6eafbb8",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "xbox_controller",
+      "manifest_path": "xbox_controller/.gitsubtree",
+      "blob_sha": "181a31d04f5ea9519d65a2f7886613fb0a8f606c",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "xinput",
+      "manifest_path": "xinput/.gitsubtree",
+      "blob_sha": "ba58143a1f6b206adb6f785d75da57708dfa2ab4",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "xremote",
+      "manifest_path": "xremote/.gitsubtree",
+      "blob_sha": "04c02dae369156980b19e8c88cd8b9d84c3c843a",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "yappy_invaders",
+      "manifest_path": "yappy_invaders/.gitsubtree",
+      "blob_sha": "25036f0cfccaafaef0f5c2804ee281204abef3b6",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "yatzee",
+      "manifest_path": "yatzee/.gitsubtree",
+      "blob_sha": "473258ec9b845f3b8baf2f2839c84b65379da7b0",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    },
+    {
+      "application": "zombiez",
+      "manifest_path": "zombiez/.gitsubtree",
+      "blob_sha": "9ef493f9dcfa771d154ee6d79a978e54e7e31d6b",
+      "content_read": true,
+      "source_commit": "f5c1f27a56bf308509d3ac70012526c653bf9a89"
+    }
+  ],
+  "nested_dependency_manifests": [
+    {
+      "manifest_path": "air_arkanoid/engine/.gitsubtree",
+      "blob_sha": "b906b6d5610cafa1d43205c5bb77f91bb9d8fded",
+      "content_read": true,
+      "classification": "NESTED_DEPENDENCY_MANIFEST_PENDING"
+    },
+    {
+      "manifest_path": "air_labyrinth/engine/.gitsubtree",
+      "blob_sha": "0da57655eebb54186a4c6c8224ac9e23e924cf28",
+      "content_read": true,
+      "classification": "NESTED_DEPENDENCY_MANIFEST_PENDING"
+    },
+    {
+      "manifest_path": "airmouse/lib/bmi160-api/.gitsubtree",
+      "blob_sha": "ef78f8c2763517da93fabec148866246a08bd243",
+      "content_read": true,
+      "classification": "NESTED_DEPENDENCY_MANIFEST_PENDING"
+    },
+    {
+      "manifest_path": "airmouse/lib/lsm6ds3tr-api/.gitsubtree",
+      "blob_sha": "04dc7ca684172105d00eadf222318bf499d69487",
+      "content_read": true,
+      "classification": "NESTED_DEPENDENCY_MANIFEST_PENDING"
+    },
+    {
+      "manifest_path": "airmouse/lib/lsm6dso-api/.gitsubtree",
+      "blob_sha": "acdfa8604a8a0425d675f6be3f4fdf29069cea2d",
+      "content_read": true,
+      "classification": "NESTED_DEPENDENCY_MANIFEST_PENDING"
+    },
+    {
+      "manifest_path": "blackjack/common/.gitsubtree",
+      "blob_sha": "56475a08664bc1e9fc22dc948b100b0c2f004413",
+      "content_read": true,
+      "classification": "NESTED_DEPENDENCY_MANIFEST_PENDING"
+    },
+    {
+      "manifest_path": "esp_flasher/lib/esp-serial-flasher/.gitsubtree",
+      "blob_sha": "d344119adc17d70bdcff2a0e4ec6f5d119e195db",
+      "content_read": true,
+      "classification": "NESTED_DEPENDENCY_MANIFEST_PENDING"
+    },
+    {
+      "manifest_path": "esp_flasher/lib/esp-serial-flasher/submodules/stm32-cmake/.gitsubtree",
+      "blob_sha": "962fd5b7d4f9c8eef8da1dc8f13199d3aa16335e",
+      "content_read": true,
+      "classification": "NESTED_DEPENDENCY_MANIFEST_PENDING"
+    },
+    {
+      "manifest_path": "gps_nmea/lib/minmea/.gitsubtree",
+      "blob_sha": "a3edd3ccda022e7c90c6aa27f080eff3ea9f85b4",
+      "content_read": true,
+      "classification": "NESTED_DEPENDENCY_MANIFEST_PENDING"
+    },
+    {
+      "manifest_path": "lightmeter/lib/BH1750/.gitsubtree",
+      "blob_sha": "9bfb9c52bee8d7f707bd522a49b14ef8dc37b456",
+      "content_read": true,
+      "classification": "NESTED_DEPENDENCY_MANIFEST_PENDING"
+    },
+    {
+      "manifest_path": "mp_flipper/lib/micropython/.gitsubtree",
+      "blob_sha": "ab3de22dd211f8d0329d42d16a6a0153766ea382",
+      "content_read": true,
+      "classification": "NESTED_DEPENDENCY_MANIFEST_PENDING"
+    },
+    {
+      "manifest_path": "nearby_files/lib/minmea/.gitsubtree",
+      "blob_sha": "183f15a476b90d90127f65db0d526f4cf5fd6d5d",
+      "content_read": true,
+      "classification": "NESTED_DEPENDENCY_MANIFEST_PENDING"
+    },
+    {
+      "manifest_path": "picopass/plugin/.gitsubtree",
+      "blob_sha": "a8efc6c52d0d5b34c67167aedc6a0b8d36d0d35a",
+      "content_read": true,
+      "classification": "NESTED_DEPENDENCY_MANIFEST_PENDING"
+    },
+    {
+      "manifest_path": "pokemon_trading/lib/flipper-gblink/.gitsubtree",
+      "blob_sha": "382565fda8617830ca747b4e3418650e0fb3af6d",
+      "content_read": true,
+      "classification": "NESTED_DEPENDENCY_MANIFEST_PENDING"
+    },
+    {
+      "manifest_path": "quadrastic/src/engine/.gitsubtree",
+      "blob_sha": "f0f7c50db72f83f931e519809df0f87abc1d0487",
+      "content_read": true,
+      "classification": "NESTED_DEPENDENCY_MANIFEST_PENDING"
+    },
+    {
+      "manifest_path": "tasks/UFZ/.gitsubtree",
+      "blob_sha": "19693f9eefbd3e5aab3f38cbe3127bee32001f9e",
+      "content_read": true,
+      "classification": "NESTED_DEPENDENCY_MANIFEST_PENDING"
+    }
+  ],
+  "notes": [
+    "This index records the immutable manifest paths and blob identities at the pinned tree.",
+    "Root application .gitsubtree files were fetched and read in the current audit pass; nested dependency manifests are separately listed and not yet content-audited.",
+    "A declaration is not proof of content correspondence, license permission, translation permission, or redistribution permission."
+  ],
+  "nested_dependency_commit_evidence": [
+    {
+      "manifest_path": "air_arkanoid/engine/.gitsubtree",
+      "declared_upstream_repository": "flipperdevices/flipperzero-game-engine",
+      "declared_upstream_commit": "e9ae35c61243982d06c9b06d8c65dea133129cf5",
+      "commit_check": "COMMIT_OBJECT_RETRIEVABLE",
+      "content_correspondence_verified": false,
+      "license_review": "PENDING"
+    },
+    {
+      "manifest_path": "air_labyrinth/engine/.gitsubtree",
+      "declared_upstream_repository": "flipperdevices/flipperzero-game-engine",
+      "declared_upstream_commit": "1444d665d83be0fff504c1ac3447071612b994fe",
+      "commit_check": "COMMIT_OBJECT_RETRIEVABLE",
+      "content_correspondence_verified": false,
+      "license_review": "PENDING"
+    },
+    {
+      "manifest_path": "airmouse/lib/bmi160-api/.gitsubtree",
+      "declared_upstream_repository": "boschsensortec/BMI160_SensorAPI",
+      "declared_upstream_commit": "a15536688c2ee246975673bd3067e3d00f68410b",
+      "commit_check": "COMMIT_OBJECT_RETRIEVABLE",
+      "content_correspondence_verified": false,
+      "license_review": "PENDING"
+    },
+    {
+      "manifest_path": "airmouse/lib/lsm6ds3tr-api/.gitsubtree",
+      "declared_upstream_repository": "STMicroelectronics/lsm6ds3tr-c-pid",
+      "declared_upstream_commit": "6344d2a64dfcbfbe6aec3037b6e232d641f211ad",
+      "commit_check": "COMMIT_OBJECT_RETRIEVABLE",
+      "content_correspondence_verified": false,
+      "license_review": "PENDING"
+    },
+    {
+      "manifest_path": "airmouse/lib/lsm6dso-api/.gitsubtree",
+      "declared_upstream_repository": "STMicroelectronics/stm32-lsm6dso",
+      "declared_upstream_commit": "24788033c89e3148989e8d99d7e417edde0ae477",
+      "commit_check": "COMMIT_OBJECT_RETRIEVABLE",
+      "content_correspondence_verified": false,
+      "license_review": "PENDING"
+    },
+    {
+      "manifest_path": "blackjack/common/.gitsubtree",
+      "declared_upstream_repository": "teeebor/flipper_helpers",
+      "declared_upstream_commit": "4ef796c450428521fc576c8e5c993d027061414d",
+      "commit_check": "CHECK_INCONCLUSIVE_TOOL_ERROR",
+      "content_correspondence_verified": false,
+      "license_review": "PENDING"
+    },
+    {
+      "manifest_path": "esp_flasher/lib/esp-serial-flasher/.gitsubtree",
+      "declared_upstream_repository": "espressif/esp-serial-flasher",
+      "declared_upstream_commit": "3c424d2d8f0f7c904638ae7b4aa33e708650e257",
+      "commit_check": "COMMIT_OBJECT_RETRIEVABLE",
+      "content_correspondence_verified": false,
+      "license_review": "PENDING"
+    },
+    {
+      "manifest_path": "esp_flasher/lib/esp-serial-flasher/submodules/stm32-cmake/.gitsubtree",
+      "declared_upstream_repository": "ObKo/stm32-cmake",
+      "declared_upstream_commit": "274dc90e1350459386d6ce24ed93bb954b90fafd",
+      "commit_check": "COMMIT_OBJECT_RETRIEVABLE",
+      "content_correspondence_verified": false,
+      "license_review": "PENDING"
+    },
+    {
+      "manifest_path": "gps_nmea/lib/minmea/.gitsubtree",
+      "declared_upstream_repository": "kosma/minmea",
+      "declared_upstream_commit": "85439b97dd4984c5efb84ce954b85088e781dae8",
+      "commit_check": "COMMIT_OBJECT_RETRIEVABLE",
+      "content_correspondence_verified": false,
+      "license_review": "PENDING"
+    },
+    {
+      "manifest_path": "lightmeter/lib/BH1750/.gitsubtree",
+      "declared_upstream_repository": "oleksiikutuzov/flipperzero-BH1750",
+      "declared_upstream_commit": "cf05c49076a54dc0559d193e5aec29ff7455aa65",
+      "commit_check": "COMMIT_OBJECT_RETRIEVABLE",
+      "content_correspondence_verified": false,
+      "license_review": "PENDING"
+    },
+    {
+      "manifest_path": "mp_flipper/lib/micropython/.gitsubtree",
+      "declared_upstream_repository": "ofabel/mp-flipper",
+      "declared_upstream_commit": "80f0dc2f91ea779215e6506eaa9abcacb484994f",
+      "commit_check": "COMMIT_OBJECT_RETRIEVABLE",
+      "content_correspondence_verified": false,
+      "license_review": "PENDING"
+    },
+    {
+      "manifest_path": "nearby_files/lib/minmea/.gitsubtree",
+      "declared_upstream_repository": "kosma/minmea",
+      "declared_upstream_commit": "b2c60df3c3261843e1787190402f11a686d4273e",
+      "commit_check": "COMMIT_OBJECT_RETRIEVABLE",
+      "content_correspondence_verified": false,
+      "license_review": "PENDING"
+    },
+    {
+      "manifest_path": "picopass/plugin/.gitsubtree",
+      "declared_upstream_repository": "bettse/flipper-wiegand-plugin",
+      "declared_upstream_commit": "dde619248681e51a1097c5a0eba7eae91aeddb9d",
+      "commit_check": "NOT_FOUND_OR_UNAVAILABLE_GITLAB_SOURCE",
+      "content_correspondence_verified": false,
+      "license_review": "PENDING"
+    },
+    {
+      "manifest_path": "pokemon_trading/lib/flipper-gblink/.gitsubtree",
+      "declared_upstream_repository": "kbembedded/flipper-gblink",
+      "declared_upstream_commit": "ecce5b6363adb067cef424eab09fead2f038baf5",
+      "commit_check": "COMMIT_OBJECT_RETRIEVABLE",
+      "content_correspondence_verified": false,
+      "license_review": "PENDING"
+    },
+    {
+      "manifest_path": "quadrastic/src/engine/.gitsubtree",
+      "declared_upstream_repository": "flipperdevices/flipperzero-game-engine",
+      "declared_upstream_commit": "8946381a4f50b0130c32dc4c26856a3bf87f6f95",
+      "commit_check": "COMMIT_OBJECT_RETRIEVABLE",
+      "content_correspondence_verified": false,
+      "license_review": "PENDING"
+    },
+    {
+      "manifest_path": "tasks/UFZ/.gitsubtree",
+      "declared_upstream_repository": "MadLadSquad/UntitledFlipperZero",
+      "declared_upstream_commit": "b475a96aade59ea56bad23341484a374322c9ad2",
+      "commit_check": "COMMIT_OBJECT_RETRIEVABLE",
+      "content_correspondence_verified": false,
+      "license_review": "PENDING"
+    }
+  ]
+}
