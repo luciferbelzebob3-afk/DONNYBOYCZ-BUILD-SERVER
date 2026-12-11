@@ -1,0 +1,4607 @@
+{
+  "schema_version": "1.0",
+  "audit_date": "2026-12-11",
+  "method": "Name matches are candidates only. Exact identity requires source_repository + source_commit + app_path. Manifest blob equality is a clue, not proof that complete app code/assets are identical.",
+  "summary": {
+    "name_duplicate_groups": 205,
+    "exact_source_identity_groups": 0,
+    "exact_code_duplicates_proven": 0,
+    "automatic_deletions": 0
+  },
+  "name_groups": [
+    {
+      "name": "2048",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/2048",
+          "manifest_blob_sha": "054b215a6bcb04c2e37fc2d2a99f7107f68e08c3",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "2048",
+          "manifest_blob_sha": "3fe90e834341570b40c1cc6ae5c8558a3188df5e",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "4inrow",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/4inrow",
+          "manifest_blob_sha": "a7710e0eec55f1cf271a6b0e0254b12e338153b7",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "4inrow",
+          "manifest_blob_sha": "fb2e60ea872ee29892925182337d6cf05b713759",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "air_arkanoid",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/air_arkanoid",
+          "manifest_blob_sha": "4de4df00b2c6825c3ed0f98f2e7f231b31f00372",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "air_arkanoid",
+          "manifest_blob_sha": "705fcce3781e5aeed97f976c0d6581670d1572b2",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        },
+        {
+          "repository": "flipperdevices/flipperzero-good-faps",
+          "commit_sha": "6b838dc6ac03a6675048957063a35a7ed4f41f20",
+          "path": "air_arkanoid",
+          "manifest_blob_sha": "705fcce3781e5aeed97f976c0d6581670d1572b2",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": true,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "air_labyrinth",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/air_labyrinth",
+          "manifest_blob_sha": "da0edabe4c916a7c9f7a01ad200813a42ffdde9c",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "air_labyrinth",
+          "manifest_blob_sha": "c342ae399e6d23112118b60d3a80df7bc9ffcd70",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "airmouse",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/airmouse",
+          "manifest_blob_sha": "9ca8a4608182d84119f32c49a8935083d7195265",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "airmouse",
+          "manifest_blob_sha": "df9aa170035d73556f3affbe5dee37cdd040c25b",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "arkanoid",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/arkanoid",
+          "manifest_blob_sha": "41851a8e49f2c11e79445e449ce81276205bd4e7",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "arkanoid",
+          "manifest_blob_sha": "cda6d19b3ab29a432a7336d5f9c11459ed3f1ac3",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "asteroids",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/asteroids",
+          "manifest_blob_sha": "e661e9b5e36afcf3c5da5b93eb9d1ddb0faa1432",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "asteroids",
+          "manifest_blob_sha": "1269229dfe33e5ab6007c5dea8ba71424c1cbc96",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "atomicdiceroller",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/atomicdiceroller",
+          "manifest_blob_sha": "f031ac10466e70e25013e53e92dedc3ac094a265",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "atomicdiceroller",
+          "manifest_blob_sha": "beba82275de10ccfd45589980b070b3efa48efdc",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "avr_isp_programmer",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/avr_isp_programmer",
+          "manifest_blob_sha": "d139a6776c70419d7408823dab42307ecf1397fc",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "flipperdevices/flipperzero-good-faps",
+          "commit_sha": "6b838dc6ac03a6675048957063a35a7ed4f41f20",
+          "path": "avr_isp_programmer",
+          "manifest_blob_sha": "2479b6ea9d01dbef04aa789efc24380a875cff99",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "barcode_gen",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/barcode_gen",
+          "manifest_blob_sha": "49782130f58709d90be90429318ba89eda9dd830",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "barcode_gen",
+          "manifest_blob_sha": "2bc3aedf81fbf18c4ec779f56bcfcecc72f97923",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "blackjack",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/blackjack",
+          "manifest_blob_sha": "7d5aa3e0a1ed538da3f371e95aa964f6857ccc61",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "blackjack",
+          "manifest_blob_sha": "4b90b8fcdcdd689550ba7eb9445d95953ed4f249",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "ble_spam",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/ble_spam",
+          "manifest_blob_sha": "a9dceb135293de261b59457494ee1405be3f8286",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "ble_spam",
+          "manifest_blob_sha": "b7929e35e0cd6d2da666dc61e65b9eb467086a2e",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "bomberduck",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/bomberduck",
+          "manifest_blob_sha": "78681ddf3b59f089cbf8455bed796599b509fd5c",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "bomberduck",
+          "manifest_blob_sha": "a6523603ed30eb0d0f0a27a91d22854c9bae5339",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "bpmtapper",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/bpmtapper",
+          "manifest_blob_sha": "510ed81002f814e811a8ce0165bcae28f8f2a9d9",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "bpmtapper",
+          "manifest_blob_sha": "6aa1264491d145c4ce5d64ebae3f54b87cc6a192",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "bt_trigger",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/bt_trigger",
+          "manifest_blob_sha": "d4336ecf4655136c8a4fd9a382e14216550d700c",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "bt_trigger",
+          "manifest_blob_sha": "1de1237f5d95801edd9e1ceb78a25dead147d7b7",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "caesarcipher",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/caesarcipher",
+          "manifest_blob_sha": "9502e51d5df6948762c95deef7dc025bd049ec27",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "caesarcipher",
+          "manifest_blob_sha": "66d608b0ba27426f48f254a6561c56cce10e9698",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "calculator",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/calculator",
+          "manifest_blob_sha": "92cf2219347f8a81a31fb2e8be1496ee6bc61684",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "calculator",
+          "manifest_blob_sha": "3d7d9f8cb1ab365a52e721ae91ea293c5669500a",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "camera_suite",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/camera_suite",
+          "manifest_blob_sha": "b41deb8a5dc5b571b5fd27e91907291f7ec143b0",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "camera_suite",
+          "manifest_blob_sha": "6904bf7b565beaf4b80b0a429695c14b1933052b",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "can_commander",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/can_commander",
+          "manifest_blob_sha": "b494321114af818a2f39a00329a03edb04a21e27",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "can_commander",
+          "manifest_blob_sha": "152e74e6f7bc33c4a012305c81c393a133202a9b",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "can_tools",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/can_tools",
+          "manifest_blob_sha": "144c5ad6fdda2efeac3c49e1b4822f8c3258b179",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "can_tools",
+          "manifest_blob_sha": "d9b5e21c516f77bb98e3f2cd8e7cc3fcd3518412",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "checkers",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/checkers",
+          "manifest_blob_sha": "24892f3ebfbaa119a8d7e3e37a1f488d6a22e63f",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "checkers",
+          "manifest_blob_sha": "24066c1851a96c20958cb4fbc5a4ddbbf851668a",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "chess",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/chess",
+          "manifest_blob_sha": "e77bd350dc638c8cdc3622638cab1e903e56f335",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "chess",
+          "manifest_blob_sha": "6a6e36902908cdd44b382a356d08eea8e1f314db",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "cli_bridge",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/cli_bridge",
+          "manifest_blob_sha": "23269a97d719205d85a556d046f518f319781f88",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "cli_bridge",
+          "manifest_blob_sha": "e4eaad095c4d48bd30de65a6bd1be2da9813a0c4",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "clock",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/clock",
+          "manifest_blob_sha": "bf643d7135f82001ea0e26c6e55ccc19748b0e8b",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "flipperdevices/flipperzero-good-faps",
+          "commit_sha": "6b838dc6ac03a6675048957063a35a7ed4f41f20",
+          "path": "clock",
+          "manifest_blob_sha": "e4bb9cf5ed2b9a2146f8c01ec844b4a31627a9b2",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "cntdown_timer",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/cntdown_timer",
+          "manifest_blob_sha": "d7bbde924b61e3d52ebca7fac2d98bcfceeef851",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "cntdown_timer",
+          "manifest_blob_sha": "0dc52aacf89b636379a3855005fd36ac45d8e067",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "co2_logger",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/co2_logger",
+          "manifest_blob_sha": "4064c72aaa56955d06e2dc6095059dba666b2803",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "co2_logger",
+          "manifest_blob_sha": "42f9d8d273b6d100eda8c0d90d523ff34d8d6b14",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "color_guess",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/color_guess",
+          "manifest_blob_sha": "18292359c84ab0ea135d5463c0f40d3390f404bf",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "color_guess",
+          "manifest_blob_sha": "268307072faf28b835fcd0fb30790f5d0673f7dd",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "counter",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/counter",
+          "manifest_blob_sha": "eaca637f19b81d33267219b7c9c4700dcc669984",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "counter",
+          "manifest_blob_sha": "9ae3ec7a6da0f9033289966495bbab6f09756d5e",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "cross_remote",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/cross_remote",
+          "manifest_blob_sha": "e762aff344f25273cbe0f6bd5d7c53699b52aafa",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "cross_remote",
+          "manifest_blob_sha": "d0259f4c1eec4358394048d9fc8042b39855b235",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "cyborg_detector",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/cyborg_detector",
+          "manifest_blob_sha": "d69d87b48ccafcbdd4fef463690fa8134c9ac51a",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "cyborg_detector",
+          "manifest_blob_sha": "94261ee56bf14e303b142ed3aa53c7c305b953b9",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "dap_link",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/dap_link",
+          "manifest_blob_sha": "4bfcbc2e2964fcefe6b74821ae58ee67ddc52935",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "dap_link",
+          "manifest_blob_sha": "1298ebd63bcd7b45b35a825202468f8db6cc0a42",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        },
+        {
+          "repository": "flipperdevices/flipperzero-good-faps",
+          "commit_sha": "6b838dc6ac03a6675048957063a35a7ed4f41f20",
+          "path": "dap_link",
+          "manifest_blob_sha": "8a38d88ec5b6f12c8bd40b425bc3a68512565875",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "doom",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/doom",
+          "manifest_blob_sha": "3d2c03ce2938972ae07a90cc51ec7c3b07ef1342",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "doom",
+          "manifest_blob_sha": "9d640d3acedf2cc80bf9637b709c1cb46d47f1cb",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "dtmf_dolphin",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/dtmf_dolphin",
+          "manifest_blob_sha": "1e6c4c648b5fe437a045e225e5cb223a5b51988c",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "dtmf_dolphin",
+          "manifest_blob_sha": "522b79cbc004b90cb3ee3abdbaa69882740cd5a8",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "em4100_generator",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/em4100_generator",
+          "manifest_blob_sha": "baae010976e37dd73c96fc5a6804bad819ecfa47",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "em4100_generator",
+          "manifest_blob_sha": "b10bcf7bdb8fc1b6c8cd9793b035dbd19209b3b0",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "esp8266_deauth",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/esp8266_deauth",
+          "manifest_blob_sha": "94e8ab1b03e5c25ebe4bf302440ca91427f4ccb7",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "esp8266_deauth",
+          "manifest_blob_sha": "7388df81c57f2f0de48b77b3392096602ccccdfd",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "esp_flasher",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/esp_flasher",
+          "manifest_blob_sha": "369b8a1eef2e0ddbabc4bac66eaf0bf75f67efbc",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "esp_flasher",
+          "manifest_blob_sha": "8f7b89266e52572d9cf8301fe7a2c5b99d9e9396",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "esubghz_chat",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/esubghz_chat",
+          "manifest_blob_sha": "2a2c71fa5665a5a722f2a25537e6abeb02e269b9",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "esubghz_chat",
+          "manifest_blob_sha": "40d177fe109316d91e667c04ba9aada06677e8da",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "etch_a_sketch",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/etch_a_sketch",
+          "manifest_blob_sha": "6e0f12258aa989d3b4f6fc748e7c455a51476d07",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "etch_a_sketch",
+          "manifest_blob_sha": "db1add1ab31d7274164bcaf4c49ba253c7e8feda",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "evil_portal",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/evil_portal",
+          "manifest_blob_sha": "68dd6076f14b380b38b6902a394a5028601579f7",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "evil_portal",
+          "manifest_blob_sha": "b3400ead59db09524c082b2461061a6b94fa78a0",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "flame_rng",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/flame_rng",
+          "manifest_blob_sha": "2dcf820689aa922e595513c0fd566b08e901e99b",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "flame_rng",
+          "manifest_blob_sha": "49c7e85cc1749eb7e98c3d74ee878d6cbf9c44d2",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "flappy_bird",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/flappy_bird",
+          "manifest_blob_sha": "0423baf4980dd6233162f1f14613d7ed2c8e0f56",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "flappy_bird",
+          "manifest_blob_sha": "dd17415c28d2cf147fa2fa08abefc11958cfe7fe",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "flashlight",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/flashlight",
+          "manifest_blob_sha": "408a2a3291f9de6c523a326a693882adc8934eaa",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "flashlight",
+          "manifest_blob_sha": "fda0ec438b8f835e93534d44a0539b44681c01b2",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "flip_map",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/flip_map",
+          "manifest_blob_sha": "1a3238410a86cafaaec3cd08a8b97c663896861c",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "flip_map",
+          "manifest_blob_sha": "bffed212b006a8acc2fb6e8e819d74a34910c119",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "flip_tdi",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/flip_tdi",
+          "manifest_blob_sha": "6636a7e8dff4bb774d57f4de9ab40247cb7cbd5b",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "flip_tdi",
+          "manifest_blob_sha": "ac1069550be34d09c51bb7fc5d24a8bf88e62387",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        },
+        {
+          "repository": "flipperdevices/flipperzero-good-faps",
+          "commit_sha": "6b838dc6ac03a6675048957063a35a7ed4f41f20",
+          "path": "flip_tdi",
+          "manifest_blob_sha": "8de90d84621db1b310c2b5d736d845d18e6673d1",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "flipbip",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/flipbip",
+          "manifest_blob_sha": "6e8e6381c4cb0d3540434a431690d2c45ff40e55",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "flipbip",
+          "manifest_blob_sha": "4041fa78b1a0dc1ce7d0635af5b98bc44c1928d2",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "flipper_blackhat",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/flipper_blackhat",
+          "manifest_blob_sha": "dece0fc291901f64f0d91bbe0110be4a671f1325",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "flipper_blackhat",
+          "manifest_blob_sha": "51708ebb7e9dcd915e897bd79c9093509fd850e8",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "flipper_share",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/flipper_share",
+          "manifest_blob_sha": "ef7da6c75e8bd194116a31180066f4781f264c2f",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "flipper_share",
+          "manifest_blob_sha": "f17e19549db5e9ae666c907b4ac93bfb0343027d",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "flipper_wedge",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/flipper_wedge",
+          "manifest_blob_sha": "e1bf58e3c7322fcd106e4b44988f04119153c016",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "flipper_wedge",
+          "manifest_blob_sha": "2ec90ae596f6659b81da367b7b2f28a1691b4838",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "flizzer_tracker",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/flizzer_tracker",
+          "manifest_blob_sha": "4b907e1f408a5636ee2460e381280b61f514b55e",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "flizzer_tracker",
+          "manifest_blob_sha": "e2704e446681f7c035a806ba1f27905d9ef2de6d",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "fm_radio",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/fm_radio",
+          "manifest_blob_sha": "70c6003dd0125a7d2ce21cc21b13dba3d7527fb4",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "fm_radio",
+          "manifest_blob_sha": "3569eea1f466b8215e0df5235dc8c646b4eb35e9",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "fmatrix",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/fmatrix",
+          "manifest_blob_sha": "50c78ad9753435bf2bc6b81d208c95943f7b2b7f",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "fmatrix",
+          "manifest_blob_sha": "ff237e685facfe00f6279d5beff2c128a4952835",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "fmf_to_sub",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/fmf_to_sub",
+          "manifest_blob_sha": "8d1784f9e592a6f37a28918eb8768444cf665fc5",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "fmf_to_sub",
+          "manifest_blob_sha": "989a2fc4e4454b28b4782b4a47159729407d0364",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "free_roam",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/free_roam",
+          "manifest_blob_sha": "a06e5d6e2b9b7d66a17388742b55d6af6c5106e2",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "free_roam",
+          "manifest_blob_sha": "6753a3b5a09400e2cf9d6a48f5a0174e9cf7388a",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "game15",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/game15",
+          "manifest_blob_sha": "f29cd413d85ba2414a6b315cf3e4355316a32f1d",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "game15",
+          "manifest_blob_sha": "2845aeb23815305ef92902525b8908947c95b2ff",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "game_of_life",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/game_of_life",
+          "manifest_blob_sha": "f550b7b2e737421e9334f058e74196f0d07d797e",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "game_of_life",
+          "manifest_blob_sha": "ca9207eaf520906db9c6277618da4f0655398897",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "geiger",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/geiger",
+          "manifest_blob_sha": "802eb0723234ca79ec7351acdf0e81eba5fa3bf9",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "geiger",
+          "manifest_blob_sha": "c4c7c493587edb639f5a1a2e0e1a6338d47b3c75",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "ghost_esp",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/ghost_esp",
+          "manifest_blob_sha": "139c002af10caddbe5866422e03f9e152ec07d91",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "ghost_esp",
+          "manifest_blob_sha": "2c9950409c86b642d92e7f6e02d75d4cf590a72f",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "gpio_badge",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/gpio_badge",
+          "manifest_blob_sha": "336a94f9f188c685d1d7f610cd2a475accdc7da9",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "gpio_badge",
+          "manifest_blob_sha": "acc08f5f0e9b627c06ce004bbda222a31dc1e265",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "gpio_controller",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/gpio_controller",
+          "manifest_blob_sha": "89999f795cdccb3c834adcbf4a79ca0891a0aaa6",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "gpio_controller",
+          "manifest_blob_sha": "17087977750b177bf9384458b0b5f73de243fa5d",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "gpio_explorer",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/gpio_explorer",
+          "manifest_blob_sha": "44452ff37a27e9be50d36b80d7b5fa5d2662fb38",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "gpio_explorer",
+          "manifest_blob_sha": "e018bc1ccce3c13bda6d00d86be60089e71397ed",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "gpio_reader_a",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/gpio_reader_a",
+          "manifest_blob_sha": "0e0a836e01aff6600fb4889284eb10f1f12c569e",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "gpio_reader_a",
+          "manifest_blob_sha": "5eeb05b57804ca9faae0f1d691dab5f5a027e8f0",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "gpio_reader_b",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/gpio_reader_b",
+          "manifest_blob_sha": "770f4c077601f840bbe692abdf0a588360a624d3",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "gpio_reader_b",
+          "manifest_blob_sha": "557bd4b992ace7d69bab5ba620dbf1a3c55741d6",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "gps_nmea",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/gps_nmea",
+          "manifest_blob_sha": "4a0f34bac7edc441beab99e81c2aaec851a398c6",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "gps_nmea",
+          "manifest_blob_sha": "4faaf8e797f67d7a1227e1e9b52c22c26324fb37",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "hc_sr04",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/hc_sr04",
+          "manifest_blob_sha": "b92e9f3f0f4487a43c1d6ec9249cec503009df1d",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "hc_sr04",
+          "manifest_blob_sha": "87e5ca953beecfc004e7bf8f40f315da965a2b72",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "heap_defence",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/heap_defence",
+          "manifest_blob_sha": "72877a947b21ea47cebd41a7d1696792ecf1d5eb",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "heap_defence",
+          "manifest_blob_sha": "794c2945dd223943e028b69c291139a3ebcb3d57",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "hex_editor",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/hex_editor",
+          "manifest_blob_sha": "b50fa99b87d440a489235c5cbbfdb44783dcf597",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "hex_editor",
+          "manifest_blob_sha": "7e48266dfecf7c018a2cb71a1d630a7ea495094b",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "hex_viewer",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/hex_viewer",
+          "manifest_blob_sha": "f1ebe016a5bb1db364e15a67f886229e032c6537",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "hex_viewer",
+          "manifest_blob_sha": "c67fe12c5cc2a8ea87f5fe41e3466ff8b0e32fdb",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "hitachi_ac_remote",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/hitachi_ac_remote",
+          "manifest_blob_sha": "d188fad141ea117e2c52fb751e19eb0162414870",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "hitachi_ac_remote",
+          "manifest_blob_sha": "77df322d7b5c8b324af540e1571223f3faff79a5",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "i2ctools",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/i2ctools",
+          "manifest_blob_sha": "8265b64c5149411e2991b8ebe9d581a9a797f90a",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "i2ctools",
+          "manifest_blob_sha": "1281b03205414bf578a083076eb6ba537d3aaf44",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "ibutton_converter",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/ibutton_converter",
+          "manifest_blob_sha": "ffbdcde65c4e71cac594bcfe0569f240dced0d18",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "ibutton_converter",
+          "manifest_blob_sha": "6d9d0092acf95de15396afed94dcb4f100d242f4",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "iconedit",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/iconedit",
+          "manifest_blob_sha": "04d88379241841eb100f2e545536cd15858199f2",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "iconedit",
+          "manifest_blob_sha": "f09e6f559fce06c1d6dc3049c173714ba64e5a43",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "ifttt",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/ifttt",
+          "manifest_blob_sha": "dc516734257d032207bdd573787256e584ab0c4b",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "ifttt",
+          "manifest_blob_sha": "0ab142e2ab05d57a41f035c781f0d84061394141",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "image_viewer",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/image_viewer",
+          "manifest_blob_sha": "d187c95e181bb89da91cbf5b9b2403fae348cb8e",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "image_viewer",
+          "manifest_blob_sha": "21009407bf6af190942e596318e3fb58f2ff270f",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "ir_intervalometer",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/ir_intervalometer",
+          "manifest_blob_sha": "a2016f9b5f8bd51dca7dd899672f3fb2a1f5072f",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "ir_intervalometer",
+          "manifest_blob_sha": "3155daaf1acea9137eb00aa74665740cf65ba21d",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "ir_remote",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/ir_remote",
+          "manifest_blob_sha": "f5832e41749a8fc27972d06175ba443db0247982",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "ir_remote",
+          "manifest_blob_sha": "c6c3de570bd5d69f5fc9099686fe03ec18fea221",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "ir_scope",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/ir_scope",
+          "manifest_blob_sha": "6f2f46d035f84d2c4880b31b929e1ae92a9555d4",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "ir_scope",
+          "manifest_blob_sha": "ff95f0e4d911c2bdd1b205c7e9bd68a81333c4b2",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "iso15693_nfc_writer",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/iso15693_nfc_writer",
+          "manifest_blob_sha": "215fbbcbc7cd38798b768158530dfc00a270dbe3",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "iso15693_nfc_writer",
+          "manifest_blob_sha": "d45874f9529fda84ae186190c83711d8f29215c7",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "jetpack_joyride",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/jetpack_joyride",
+          "manifest_blob_sha": "d777508009bdea56007b67c98a0988c260ee3d0c",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "jetpack_joyride",
+          "manifest_blob_sha": "1f7dc9ff2eea9cc7454e2f6a1d8fa9adaa6e76d8",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "ldtoypad",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/ldtoypad",
+          "manifest_blob_sha": "6e5019bc9c4c20e0d31e1aac6a152c3d8d42841b",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "ldtoypad",
+          "manifest_blob_sha": "da63c161bb63db1a6bdebaa07af8db2b642bd636",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "lidar_emulator",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/lidar_emulator",
+          "manifest_blob_sha": "eb57df870e0aa82ca315caf4c8e3a64fcde62d31",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "lidar_emulator",
+          "manifest_blob_sha": "e5491e24a9442d95cb02f21be308f2593fce81c0",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "lightmeter",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/lightmeter",
+          "manifest_blob_sha": "aaa6c7c8f340a758b3443a0a1f43e2ba7cbbd05e",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "lightmeter",
+          "manifest_blob_sha": "36b60bdb8a10ee2bfdda1e595dfa0eaa1a0a56f0",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "longwave_clock",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/longwave_clock",
+          "manifest_blob_sha": "a400beb290737f5120832eca3716576d98397cb2",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "longwave_clock",
+          "manifest_blob_sha": "48df57efdbcb01b8124331074bfbfccfcc100236",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "magspoof",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/magspoof",
+          "manifest_blob_sha": "c191bc733ae64a8bb516e685a3ce6cdbe1f19907",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "magspoof",
+          "manifest_blob_sha": "3bddc474a0749bf8a19a5735b397323c34ec59be",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "malveke_gb_cartridge",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/malveke_gb_cartridge",
+          "manifest_blob_sha": "0d9b67bde42480ec032456ba9544986e01470808",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "malveke_gb_cartridge",
+          "manifest_blob_sha": "ee35927369cffbf8bf55b5ee0c4daf7047a56c77",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "malveke_gb_emulator",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/malveke_gb_emulator",
+          "manifest_blob_sha": "86c6cb35649a4539b36f07887a4671d6a9835e2c",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "malveke_gb_emulator",
+          "manifest_blob_sha": "65e905fe8dd352f15f585ec7f52e75d4d57e9f36",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "malveke_gb_link_camera",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/malveke_gb_link_camera",
+          "manifest_blob_sha": "06b6b7776b5735ee5e6827e1b45d5b7f6866fcc5",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "malveke_gb_link_camera",
+          "manifest_blob_sha": "648037431a1559f6d47778a24a60c51864948512",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "malveke_gb_live_camera",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/malveke_gb_live_camera",
+          "manifest_blob_sha": "69aa145e15677c1c1eedc66979fad62644f2f347",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "malveke_gb_live_camera",
+          "manifest_blob_sha": "6250f1bbe2faf27ac94127a89254040592768a0a",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "malveke_gb_photo",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/malveke_gb_photo",
+          "manifest_blob_sha": "bd702313cec41da93293b87bac0cdd6626ccc781",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "malveke_gb_photo",
+          "manifest_blob_sha": "8dbd99f906a559b582aa24ce25ef62af739724af",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "malveke_gba_cartridge",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/malveke_gba_cartridge",
+          "manifest_blob_sha": "4af4a7009207b4fdd43adc20921023a9e8eb5d93",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "malveke_gba_cartridge",
+          "manifest_blob_sha": "8426cc07f8ad0c3b43ab6e4b872caaf1ced6fdf6",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "malveke_pin_test",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/malveke_pin_test",
+          "manifest_blob_sha": "7bb2db7bcc9f464333be2d368306f1a234283fdd",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "malveke_pin_test",
+          "manifest_blob_sha": "fb9d266d7909db5d26f3a843c0b5cce95c01e9a6",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "mass_storage",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/mass_storage",
+          "manifest_blob_sha": "0b91c72d3f5732b7f0da8665d39130d6aa6b7944",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "mass_storage",
+          "manifest_blob_sha": "b82db9a782b37c95ac1019843c2799661cac7a54",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        },
+        {
+          "repository": "flipperdevices/flipperzero-good-faps",
+          "commit_sha": "6b838dc6ac03a6675048957063a35a7ed4f41f20",
+          "path": "mass_storage",
+          "manifest_blob_sha": "445675d7989aeef3ee9b1b4ca155240b70327b60",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "mayhem_camera",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/mayhem_camera",
+          "manifest_blob_sha": "87bee7dc814cb28cb9858a97f272e091b7ce5050",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "mayhem_camera",
+          "manifest_blob_sha": "3e53f25cf0377cfc6ed4005b5e09e38b679028b4",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "mayhem_marauder",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/mayhem_marauder",
+          "manifest_blob_sha": "42cabb8e22c9e87e9ffda8ff9275fedbb871e133",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "mayhem_marauder",
+          "manifest_blob_sha": "d90bdfb7f08d806eebc538c457516034ae950fb5",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "mayhem_motion",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/mayhem_motion",
+          "manifest_blob_sha": "51fd480b18a8d4f7d5576ca4329a3d91e55d0931",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "mayhem_motion",
+          "manifest_blob_sha": "1e23a5111634b4961ade050703a0ddb4a9b4f2ca",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "mayhem_nannycam",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/mayhem_nannycam",
+          "manifest_blob_sha": "653123f89c0103fb49478d9f5856949b1641b82c",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "mayhem_nannycam",
+          "manifest_blob_sha": "177e4f0c856132e8132e9f046f79baa5eb8e889e",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "mayhem_qrcode",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/mayhem_qrcode",
+          "manifest_blob_sha": "1eb3ff9840960581b9a72b8d091be39e07e064fb",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "mayhem_qrcode",
+          "manifest_blob_sha": "e2faf73cae86fedb5ebdd2d4616b76093a4ea6fa",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "meal_pager",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/meal_pager",
+          "manifest_blob_sha": "184dacb1c273db8aaab9899de7d314c4dd14d635",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "meal_pager",
+          "manifest_blob_sha": "72223af8477216fabd353d768bc8833047e53e19",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "metroflip",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/metroflip",
+          "manifest_blob_sha": "19e8d9b05a6f16e570be66bdddb4ba1075f42881",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "metroflip",
+          "manifest_blob_sha": "34bc289131e251f5aa07013c98be2458edbe0166",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "metronome",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/metronome",
+          "manifest_blob_sha": "b78fc239f8013f97da00f3c8b77cba9fee96d6b5",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "metronome",
+          "manifest_blob_sha": "d81d90523641a9c39bb367bd5a3158aeddd8ebd7",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "mfc_editor",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/mfc_editor",
+          "manifest_blob_sha": "c053bfc70865652047698224c5d3198945cfa7e4",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "mfc_editor",
+          "manifest_blob_sha": "993251a1ccf8b599329816cc8ba51c9e850071b1",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "mfkey",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/mfkey",
+          "manifest_blob_sha": "c3b26fe3b08c55d5495c2f2b415e46883256eaad",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "mfkey",
+          "manifest_blob_sha": "fc2540ccca64bb2e8ae0b25c4d841800cdd5bde0",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        },
+        {
+          "repository": "flipperdevices/flipperzero-good-faps",
+          "commit_sha": "6b838dc6ac03a6675048957063a35a7ed4f41f20",
+          "path": "mfkey",
+          "manifest_blob_sha": "ec5b730b206585e858928e3a91f4bb7e7fd46bac",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "midea_ac_remote",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/midea_ac_remote",
+          "manifest_blob_sha": "4e10ac9a8878983b408cdc0427638a867e01d56e",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "midea_ac_remote",
+          "manifest_blob_sha": "1315bfaae6933d2580d7b6e0204f810cd217a518",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "mifare_fuzzer",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/mifare_fuzzer",
+          "manifest_blob_sha": "0c578773aa7e6a1b823341ecf4d3d6a6289e4084",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "mifare_fuzzer",
+          "manifest_blob_sha": "327e3b20ed8dae271e33418ea2a8bacda0906b1c",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "minesweeper",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/minesweeper",
+          "manifest_blob_sha": "079b001f6be06becb230618a1dc10350676c44ae",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "minesweeper",
+          "manifest_blob_sha": "8d2abb9cd87af0dad131eb850895669c41b4bc2e",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "mitsubishi_ac_remote",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/mitsubishi_ac_remote",
+          "manifest_blob_sha": "ae9436550c962ed040715d26bd3eebad885a693d",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "mitsubishi_ac_remote",
+          "manifest_blob_sha": "2481c600c20658c1383ba2aff1a25f6e5122b5e2",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "morse_code",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/morse_code",
+          "manifest_blob_sha": "23e2774d3ae8f9a74d209a689dbeef5f57a69f7b",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "morse_code",
+          "manifest_blob_sha": "c8fd767e87ec942840620505a3fde15c78cd77a3",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "mtp",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/mtp",
+          "manifest_blob_sha": "de61403cc77934397c33439afd6b9b6db8dfbd6c",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "mtp",
+          "manifest_blob_sha": "ee2c9f83e5a897569ea4f1b85f492c413215ee34",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "multi_converter",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/multi_converter",
+          "manifest_blob_sha": "6b7e9efd5401ac6028dbe3028c3164a41429fb7f",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "multi_converter",
+          "manifest_blob_sha": "24ecd40283bc36c5dc2537b37f7db4d5ff3be15a",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "multi_fuzzer",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/multi_fuzzer",
+          "manifest_blob_sha": "09cd1a8b59cd62a7d467597be2a1dd2f21a7285c",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "multi_fuzzer",
+          "manifest_blob_sha": "5f021e58bde8e67180c44721f55948d7a98a1283",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "music_player",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/music_player",
+          "manifest_blob_sha": "4bb1ab7c52c59b0e09ea14f805cf9dddf45f4907",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "music_player",
+          "manifest_blob_sha": "6b4ac5c71f109ecb02efe05f65203c4c72db7fa5",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        },
+        {
+          "repository": "flipperdevices/flipperzero-good-faps",
+          "commit_sha": "6b838dc6ac03a6675048957063a35a7ed4f41f20",
+          "path": "music_player",
+          "manifest_blob_sha": "6789bf1141a7b889a7aad05a1aa16cde412dd83d",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "nearby_files",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/nearby_files",
+          "manifest_blob_sha": "2682c384f7cda5d56bce9c616a7f6c67763e8746",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "nearby_files",
+          "manifest_blob_sha": "c75fe4e255ed210d03aa206a8bb296eecef19f82",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "nfc_apdu_runner",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/nfc_apdu_runner",
+          "manifest_blob_sha": "7bed92423eb87ac05a43ae9a4a955d2e35f7ef39",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "nfc_apdu_runner",
+          "manifest_blob_sha": "478996485b4f6a73a68d3842b810f8e23697b699",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "nfc_eink",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/nfc_eink",
+          "manifest_blob_sha": "63740900139e1ce89c9c7b872f7e244fb06c6aa3",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "nfc_eink",
+          "manifest_blob_sha": "89ebe5f0a92ef252a33407d4b895ecac7ef59af3",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "nfc_login",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/nfc_login",
+          "manifest_blob_sha": "70b7135e01292e495c73a1d6dd6f8b42ecd60587",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "nfc_login",
+          "manifest_blob_sha": "1c5f9ff4d2ae10df02fff69e13098ef3c8d308a3",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "nfc_magic",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/nfc_magic",
+          "manifest_blob_sha": "56198aa38b47f77fbae5ee7034c8150468f41e67",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "nfc_magic",
+          "manifest_blob_sha": "bcb16e70dc5e4553049ff05755cb75e165134fb3",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        },
+        {
+          "repository": "flipperdevices/flipperzero-good-faps",
+          "commit_sha": "6b838dc6ac03a6675048957063a35a7ed4f41f20",
+          "path": "nfc_magic",
+          "manifest_blob_sha": "c76d6ca1d9ca278b757dba4a00d83cd616b2d00e",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "nfc_maker",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/nfc_maker",
+          "manifest_blob_sha": "f40470abbfc3691cafc280657de98a1d11a66d54",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "nfc_maker",
+          "manifest_blob_sha": "1c952c521ae5ad292a8cd52247de9f9e92c39e19",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "nfc_playlist",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/nfc_playlist",
+          "manifest_blob_sha": "00cb044de612558e5a5be8573c360da5834e76fc",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "nfc_playlist",
+          "manifest_blob_sha": "5959736463f6a75da2c59596f4ea429d8b8617fb",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "nfc_rfid_detector",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/nfc_rfid_detector",
+          "manifest_blob_sha": "fe82131fe668dd51ebb49cbb4a5d8a8fd64fe9c9",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "nfc_rfid_detector",
+          "manifest_blob_sha": "360aa738628d8e1de9a7e005e40ce9f731124498",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        },
+        {
+          "repository": "flipperdevices/flipperzero-good-faps",
+          "commit_sha": "6b838dc6ac03a6675048957063a35a7ed4f41f20",
+          "path": "nfc_rfid_detector",
+          "manifest_blob_sha": "d1a28220b55e5fcbf7d4b7416d035b66f6c0079b",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "nightstand_clock",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/nightstand_clock",
+          "manifest_blob_sha": "491d831b4c3a980c2ad2361d4ca35b9d80ed52d5",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "nightstand_clock",
+          "manifest_blob_sha": "380c34b164d78ad656e97dad53590cd4bc01fbd0",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "nrf24batch",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/nrf24batch",
+          "manifest_blob_sha": "705914520d06d4970cc57aaf963b8f8d0c3f9278",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "nrf24batch",
+          "manifest_blob_sha": "88e036284d8565ecacc65ef92ecb19c9387f40b0",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "nrf24channelscanner",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/nrf24channelscanner",
+          "manifest_blob_sha": "5bc35c899db53281c672fc17cd08615bcc8a8ad0",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "nrf24channelscanner",
+          "manifest_blob_sha": "d998e36414350b9d7cf4e789965ced5ff9c42551",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "nrf24mousejacker",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/nrf24mousejacker",
+          "manifest_blob_sha": "dc4eace2f152c758f441d90886e0633500ba26b2",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "nrf24mousejacker",
+          "manifest_blob_sha": "da935a9be8a37b927fd99654e72cc95aea0a48ad",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "nrf24scan",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/nrf24scan",
+          "manifest_blob_sha": "293da3fb074e95ac0bcd821cf638805a9e848e91",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "nrf24scan",
+          "manifest_blob_sha": "6f0699eb37553e2ddbd620e229106f93d8e54bcd",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "nrf24sniff",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/nrf24sniff",
+          "manifest_blob_sha": "de3f1b507e399b85aa403648df5888794304f922",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "nrf24sniff",
+          "manifest_blob_sha": "fb8de6534daef8700a74cc42695042055f393520",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "oscilloscope",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/oscilloscope",
+          "manifest_blob_sha": "3b73da8d3d5db88bc7d6dad533169b62ea1ec6dd",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "oscilloscope",
+          "manifest_blob_sha": "cf4de899ae4f847de82e5f7cf6c513abfc4601fa",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "paint",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/paint",
+          "manifest_blob_sha": "f149c431273a59fab3f07b204836a8afec4ce8c1",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "paint",
+          "manifest_blob_sha": "4747ca5e78f766b2083feac20ab1ff1fdf26091c",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "passgen",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/passgen",
+          "manifest_blob_sha": "174ceb06d93f85b918fd985010bab0a8cd110f8b",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "passgen",
+          "manifest_blob_sha": "d0826658e14644772eca579d4bf2c140a61a0a12",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "passy",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/passy",
+          "manifest_blob_sha": "9ac36abf0faca7c7674bcf7d8b84b9eaa74b815d",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "passy",
+          "manifest_blob_sha": "b94efb007706b66ca1017d970832e11604f025a6",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "pc_monitor",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/pc_monitor",
+          "manifest_blob_sha": "43a9ec700111dd9025bf6def37d547094ebfbe44",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "pc_monitor",
+          "manifest_blob_sha": "ef4fb907b7f45c3100fc1e3d1adb3d6455982d5d",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "picopass",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/picopass",
+          "manifest_blob_sha": "30e6d6ed02fcc31159f0b6da48adb2ef89955cbf",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "picopass",
+          "manifest_blob_sha": "1a7f5730343e79db1b3a3fcde87431c0fe76ab99",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "pinball0",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/pinball0",
+          "manifest_blob_sha": "bfb3b0f2660145d3983a08f8eabd33d20cef055a",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "pinball0",
+          "manifest_blob_sha": "3d5e4032654b51e5ebcababb70293b205b4aff28",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "pocsag_pager",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/pocsag_pager",
+          "manifest_blob_sha": "61ea16dd6f905fd682bf59a26ad06c5e51b77777",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "pocsag_pager",
+          "manifest_blob_sha": "832fcd5f04a8c34848e7d055c118630119e7b4e3",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "pomodoro",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/pomodoro",
+          "manifest_blob_sha": "8647106cd7ead0eead0050204e8a04a947e86e43",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "pomodoro",
+          "manifest_blob_sha": "369eb52eab5c24b40f3e1d588d36e78899be56f2",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "pong",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/pong",
+          "manifest_blob_sha": "9f1e42e5d024839e1b427ad845424c2497c78cb9",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "pong",
+          "manifest_blob_sha": "765b8c39f06f36db9190adeb0cee381cf6977a86",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "portal_of_flipper",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/portal_of_flipper",
+          "manifest_blob_sha": "b92d46749ef6223877772ba538a9f83140985e74",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "portal_of_flipper",
+          "manifest_blob_sha": "4b54439ce24494c69b8c73b30254f1a2ce9ff745",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "protoview",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/protoview",
+          "manifest_blob_sha": "62632c6381215d877d5b0294f34e25b387a72c77",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "protoview",
+          "manifest_blob_sha": "6fc5aa530f536dcff2cf52c6ff27859b6bb9c95b",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "qrcode",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/qrcode",
+          "manifest_blob_sha": "df201e6f992e9a45ddad64bf8d6a8618c73a85c2",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "qrcode",
+          "manifest_blob_sha": "4cacbd3f664c2778fd9df88a043a9c59bb20e513",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "quac",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/quac",
+          "manifest_blob_sha": "70a35dfba604f683b3858c3edd6b74a123346d15",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "quac",
+          "manifest_blob_sha": "769226cf6110a84dccd9bbca2e666720bb855b16",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "quadrastic",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/quadrastic",
+          "manifest_blob_sha": "b257bbb11897c868a4b79b5dfe10fd892b93c2a3",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "quadrastic",
+          "manifest_blob_sha": "ec03491c728a6a9e075bbbbab6f8ef3d7e71d25a",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "radar_scanner",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/radar_scanner",
+          "manifest_blob_sha": "deeedb73b18605603fbd4b61473609de37d660f6",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "radar_scanner",
+          "manifest_blob_sha": "0c7890eb1ccdf4ebd2759f7c3556c2625658eb45",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "radio_scanner",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/radio_scanner",
+          "manifest_blob_sha": "055b9c1c30bd2986ca808946362c4090173ef823",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "radio_scanner",
+          "manifest_blob_sha": "255e2cf1e4769abe652d1a373742ea1b5a00f98e",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "rc2014_coleco",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/rc2014_coleco",
+          "manifest_blob_sha": "68fe8aa8963a95095babfe9b92d985e2247f7319",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "rc2014_coleco",
+          "manifest_blob_sha": "006e45eb41e434af1d0b8ae3061c5de491a9fa64",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "reversi",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/reversi",
+          "manifest_blob_sha": "2b31d2c6eaf521facaa5089854f8e7ce77d376c1",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "reversi",
+          "manifest_blob_sha": "e38431f85fb0d90e2ec9a0db7ade829cba29acdd",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "rolling_flaws",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/rolling_flaws",
+          "manifest_blob_sha": "0c884d659bafe1f658351bfa626a27feff37e128",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "rolling_flaws",
+          "manifest_blob_sha": "80e5488dc55811b6084e27d9a567958ad3f367c6",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "rootoflife",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/rootoflife",
+          "manifest_blob_sha": "cd4e490af1a9ce9bbea1a30e214d10ae9e14842f",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "rootoflife",
+          "manifest_blob_sha": "9271de242ea693c386794904fcbf6147250afccf",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "rubiks_cube_scrambler",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/rubiks_cube_scrambler",
+          "manifest_blob_sha": "23d8a67e6befd066f27c33fa8a10dcf78af019f9",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "rubiks_cube_scrambler",
+          "manifest_blob_sha": "2ee6a800dd8ea262025e9ec57a1bc70891bb9eb2",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "saflip",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/saflip",
+          "manifest_blob_sha": "9c9f8c1398c430484c68cf9982ae1a67bd6bb055",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "saflip",
+          "manifest_blob_sha": "31607a4d7fc8fc0be348152bb85b8cfaed34dfd1",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "scorched_tanks",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/scorched_tanks",
+          "manifest_blob_sha": "49f08320cee9336ab8cd550b628d6092df8e79b3",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "scorched_tanks",
+          "manifest_blob_sha": "2a74599de4f6aee1d2d4bf3a81dc36e9fc1d3a33",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "seader",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/seader",
+          "manifest_blob_sha": "5c7597adf6ead6b7d6528e116c93bb59335b9bf8",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "seader",
+          "manifest_blob_sha": "4095498962f8a88999a40bf21b92469c8c1fa512",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "sentry_safe",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/sentry_safe",
+          "manifest_blob_sha": "6277e7374e56f1bb4f7849d164110c40121894c2",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "sentry_safe",
+          "manifest_blob_sha": "476b6c491a077bd2c48f14042862c49c6a1a6c6e",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "signal_generator",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/signal_generator",
+          "manifest_blob_sha": "2b2458f9fd1ec783bb4f2061fdd6a8b2db706eb1",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "signal_generator",
+          "manifest_blob_sha": "27cd4bc9eb99eb41960b2f264c7ad45c2dfa33ef",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        },
+        {
+          "repository": "flipperdevices/flipperzero-good-faps",
+          "commit_sha": "6b838dc6ac03a6675048957063a35a7ed4f41f20",
+          "path": "signal_generator",
+          "manifest_blob_sha": "8b0ad06a0c6dadfb028fd220e19b35abb908e76f",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "simonsays",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/simonsays",
+          "manifest_blob_sha": "dd09bb983bb8ec14e6fabe47b6a2e031fd5f94d9",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "simonsays",
+          "manifest_blob_sha": "d8df4793f611671bcddfef072deabfb3b19f94e8",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "simultaneous_rfid_reader",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/simultaneous_rfid_reader",
+          "manifest_blob_sha": "872b0909fb94806206cd2eb2afc461deb8003c2c",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "simultaneous_rfid_reader",
+          "manifest_blob_sha": "4462f1394ffdb7de097de8c41b2cd9931a0c50ef",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "slots",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/slots",
+          "manifest_blob_sha": "b5d666185a529a3fa727316d198981b85c20fe30",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "slots",
+          "manifest_blob_sha": "5c5c284e698dab7af27751201a58daf25ec383af",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "snake_2",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/snake_2",
+          "manifest_blob_sha": "b71ad3b779ce55c38f8a7f945344d35074ce0f28",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "snake_2",
+          "manifest_blob_sha": "92066dd12939fb2d6d3f4a4286c7e5d47279f0c1",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "solitaire",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/solitaire",
+          "manifest_blob_sha": "d962224ea0dc938bbccbc51d0f77e42d1a21b5b5",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "solitaire",
+          "manifest_blob_sha": "3475f73739a45140eb81e71cd8aad534bbe81274",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "space_playground",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/space_playground",
+          "manifest_blob_sha": "e76b3c1dc01389ccd8ac2aabb617fe8fbd6b2020",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "space_playground",
+          "manifest_blob_sha": "44b958b641d1a97876025ae36867a0e22ec11c13",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "spectrum_analyzer",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/spectrum_analyzer",
+          "manifest_blob_sha": "2188220f38fc86fac6fe9136a2e92c4548a27aa5",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "spectrum_analyzer",
+          "manifest_blob_sha": "1227c5b6062638c4ab01fe58cae8f59e80ab2bf2",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "spi_mem_manager",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/spi_mem_manager",
+          "manifest_blob_sha": "a7b2eb69c269344b434ebce12eebf214f46fde66",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "spi_mem_manager",
+          "manifest_blob_sha": "ab973b588716798024de7b1897baa706a3de7c83",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        },
+        {
+          "repository": "flipperdevices/flipperzero-good-faps",
+          "commit_sha": "6b838dc6ac03a6675048957063a35a7ed4f41f20",
+          "path": "spi_mem_manager",
+          "manifest_blob_sha": "7ec3948a5259b0c8153a93198608552dd56d2f2f",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "spi_terminal",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/spi_terminal",
+          "manifest_blob_sha": "9a4ef918540543d6cbd74154e816518fa692245e",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "spi_terminal",
+          "manifest_blob_sha": "07935364e8f60372e17344d4260a5cbcc55da45d",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "sub_analyzer",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/sub_analyzer",
+          "manifest_blob_sha": "ceaf96d450cccc9c132206d9f843397cfddde85a",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "sub_analyzer",
+          "manifest_blob_sha": "a8e712333d6df81dd48225529b405c93e06042b4",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "subghz_bruteforcer",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/subghz_bruteforcer",
+          "manifest_blob_sha": "8baaae383d047711ca014983766acb24c5a4f6f8",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "subghz_bruteforcer",
+          "manifest_blob_sha": "24c0b4ffec3df4cef013c176fec05a3cb4d03a1d",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "subghz_playlist",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/subghz_playlist",
+          "manifest_blob_sha": "a087e1e0a460985e4ec149125bf101ec098260ea",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "subghz_playlist",
+          "manifest_blob_sha": "667cbe51f1c46b73151f0c1dd047237626eee124",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "subghz_remote",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/subghz_remote",
+          "manifest_blob_sha": "79c7cfe48f862ad374b014b91d35c119f86d044a",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "subghz_remote",
+          "manifest_blob_sha": "ecd2d272e507d9d75b137e909593108e389c4aaf",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "subghz_scheduler",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/subghz_scheduler",
+          "manifest_blob_sha": "7ac50c48eef6836ea4809c2cfdec25893ac1aa2b",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "subghz_scheduler",
+          "manifest_blob_sha": "a751488e07e919f7a2c2d906668a77edaea7a750",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "swd_probe",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/swd_probe",
+          "manifest_blob_sha": "c5169dac20600480eeb444146dd5dd4444398701",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "swd_probe",
+          "manifest_blob_sha": "d4347d58d79189cf7285b74ad0a39a9ef6e90164",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "t5577_multiwriter",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/t5577_multiwriter",
+          "manifest_blob_sha": "4f6d72f7e1554e66c8949097fa6aa507224d7ca2",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "t5577_multiwriter",
+          "manifest_blob_sha": "003e02b76bcd0d0a0349e8a923d7153775b1fb8f",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "t5577_raw_writer",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/t5577_raw_writer",
+          "manifest_blob_sha": "ac860e8b13cff0144b19d61bc3c3f1f26b62cb6c",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "t5577_raw_writer",
+          "manifest_blob_sha": "951f37869f185d6e17d51c7103994507682ac885",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "t_rex_runner",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/t_rex_runner",
+          "manifest_blob_sha": "06c93abf2fccb81abfce8ce29f828fa842201879",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "t_rex_runner",
+          "manifest_blob_sha": "8d43a8a0f62a2713447565f7fd2088ee619688e3",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "tama_p1",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/tama_p1",
+          "manifest_blob_sha": "f4a97c6b47cab1174d214b303ea01a6fc411f04a",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "tama_p1",
+          "manifest_blob_sha": "4c38109f3f434517787f9390fdeea71250df5d8a",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "tanks",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/tanks",
+          "manifest_blob_sha": "04427bcc01fbfc8475c87e16f9bed92156855ee9",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "tanks",
+          "manifest_blob_sha": "f4fe49723054744335028f75af9cf578af685004",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "tetris",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/tetris",
+          "manifest_blob_sha": "f76d5c08a66770d51ad84b7f6eb354834558c1d2",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "tetris",
+          "manifest_blob_sha": "593658a20ad902597da92c2eabf14bd72be5e94d",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "text2sam",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/text2sam",
+          "manifest_blob_sha": "dc968ffa9ea378d46e7d947b2d7e8c48c972ffd0",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "text2sam",
+          "manifest_blob_sha": "be38d7d80badb21521831f05bd1eb13829a98163",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "text_viewer",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/text_viewer",
+          "manifest_blob_sha": "adf7ab58555d9a59b3e0ee58978ddaa86d3aeb5c",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "text_viewer",
+          "manifest_blob_sha": "62a60e79a98d47d2afb46afe5f63cf9791cd610d",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "tictactoe",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/tictactoe",
+          "manifest_blob_sha": "d24047095570f68f20a8a172e75fe989b01c23b1",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "tictactoe",
+          "manifest_blob_sha": "d927a65662504415699cca6259428371453477ba",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "timelapse",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/timelapse",
+          "manifest_blob_sha": "720faf23c135c133eebc7a035413e58c49a1a597",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "timelapse",
+          "manifest_blob_sha": "88404b36678e786cb4dde140ae9cba12bdf67c0b",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "tone_gen",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/tone_gen",
+          "manifest_blob_sha": "d1181727ea61fec97bd1e592e86bb231360750bb",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "tone_gen",
+          "manifest_blob_sha": "8c5dcfa9829744859786e538c2cf0634ff30d390",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "totp",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/totp",
+          "manifest_blob_sha": "931940a3eff8cee420b2aec78bc2e3cc4c08b0a1",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "totp",
+          "manifest_blob_sha": "04f6f50690a79c059e8322a25e2c3bdb1307761f",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "tuning_fork",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/tuning_fork",
+          "manifest_blob_sha": "5a64c1ca98b19f0ff6213817de09c13e711ec581",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "tuning_fork",
+          "manifest_blob_sha": "4337484bcde99e2504cbc6fa054191f8ecc977d5",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "uart_terminal",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/uart_terminal",
+          "manifest_blob_sha": "5526ac2cdd1efa4ecc02429a0b792983af7f0f76",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "uart_terminal",
+          "manifest_blob_sha": "0680c5a5e5845744d4a329b3320e3f4864ea4d9d",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "uhf_rfid",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/uhf_rfid",
+          "manifest_blob_sha": "6026f980c32f9ed8c320f72cde3171a7ffba0fa7",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "uhf_rfid",
+          "manifest_blob_sha": "6030c025ee846680270c644dde7b8ff11ecf2b13",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "ulc_relay",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/ulc_relay",
+          "manifest_blob_sha": "2b75ba2577e39c03e91bf25a6c4a1341071b9988",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "ulc_relay",
+          "manifest_blob_sha": "29deec3a8effb2677deb1854df5f7ccb6dd825f5",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "ulcfkey",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/ulcfkey",
+          "manifest_blob_sha": "683d8d83dafaf158407b5f4af039aa79ef08576c",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "ulcfkey",
+          "manifest_blob_sha": "162fd8de94cd99adccf2da3fb23ff8ebd16321be",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "umpire_indicator",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/umpire_indicator",
+          "manifest_blob_sha": "b96075b4f7a2bb61e61e4cdf354201a870d191d4",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "umpire_indicator",
+          "manifest_blob_sha": "66fa3608d61beeae36c77f69ca0e92e7266ee20d",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "unitemp",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/unitemp",
+          "manifest_blob_sha": "1ea7df0e4e8ea22b0fb4ec4d129bb861a8c1064e",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "unitemp",
+          "manifest_blob_sha": "5822f8eb05b20ff2fdbeaa45c83feacb59a6362b",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "usb_consumer_control",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/usb_consumer_control",
+          "manifest_blob_sha": "05289b8716a78faa4c2f737bf02c62573fb1a80f",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "usb_consumer_control",
+          "manifest_blob_sha": "bab921b682c26003415b4e04b485a6787bdef5c9",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "usb_midi",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/usb_midi",
+          "manifest_blob_sha": "95e19647c83dfadadb949cbf49dd6573e4cd3571",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "usb_midi",
+          "manifest_blob_sha": "d0979666c240dbf85477d60a160eaf5ae926cf38",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "vgm_air_mouse",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/vgm_air_mouse",
+          "manifest_blob_sha": "6889bfd28ffc489c497a81528ab730602237d06f",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "vgm_air_mouse",
+          "manifest_blob_sha": "1e7a124b37fcc730b6ee819733315a73628e03e0",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "video_game_module_tool",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/video_game_module_tool",
+          "manifest_blob_sha": "e3e5fc57d8e9548ca11cce87c4b965499a212783",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "video_game_module_tool",
+          "manifest_blob_sha": "6d393e3aee5146f106e1ebf821e399db3258cb5b",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        },
+        {
+          "repository": "flipperdevices/flipperzero-good-faps",
+          "commit_sha": "6b838dc6ac03a6675048957063a35a7ed4f41f20",
+          "path": "video_game_module_tool",
+          "manifest_blob_sha": "262170cd3d1d9c5fd9944befb841360af1959d58",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "video_player",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/video_player",
+          "manifest_blob_sha": "d389a2fbc9612e1d30dc9ae94305d0f406f5cebf",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "video_player",
+          "manifest_blob_sha": "4140c3249a420bac204840ae64ceaf4a9999889d",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "videopoker",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/videopoker",
+          "manifest_blob_sha": "fdcc1fdc369b1763234f45e1e948883b29296b40",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "videopoker",
+          "manifest_blob_sha": "7e64f175542c907e2c88b28f3e29d75794d6841f",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "wardriver",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/wardriver",
+          "manifest_blob_sha": "81e43624e171af937cf27cbe78cce110db0b5c0f",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "wardriver",
+          "manifest_blob_sha": "b47cef356cd473eddb0ae40a65df72515a54389f",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "wav_player",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/wav_player",
+          "manifest_blob_sha": "bd7ecd8dbf62e8d6dbd2163d48a01a067d00e306",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "wav_player",
+          "manifest_blob_sha": "e7d3528ca432ea9d245aab0d8c14ebdc8a0c3b7d",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "weather_station",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/weather_station",
+          "manifest_blob_sha": "a8b9a7154642330b69296acb2ed8ab7138a9f786",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "weather_station",
+          "manifest_blob_sha": "9c8fef2146f211ec7bc50de803cf085a98d6b960",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        },
+        {
+          "repository": "flipperdevices/flipperzero-good-faps",
+          "commit_sha": "6b838dc6ac03a6675048957063a35a7ed4f41f20",
+          "path": "weather_station",
+          "manifest_blob_sha": "81a1ee404bf57ce0c2c094fdfd6f19fbbbee206a",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "weebo",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/weebo",
+          "manifest_blob_sha": "dec4217bf436bfea67f9f1f499ba195edab820e0",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "weebo",
+          "manifest_blob_sha": "c2a5038f96e866c2a7a8205136702e294d226723",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "wifi_deauther",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/wifi_deauther",
+          "manifest_blob_sha": "c9de9e70405b8d9e59d210d0e030d16faeb477ef",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "wifi_deauther",
+          "manifest_blob_sha": "6550873924e7e8b36053ee70f87d31e11950d5c6",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "wifi_marauder_companion",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/wifi_marauder_companion",
+          "manifest_blob_sha": "e2eee6d845595fa830d99ba8baa345d11890e657",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "wifi_marauder_companion",
+          "manifest_blob_sha": "63e6497c0904fef44ab7559383b460c4c12a9479",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "wifi_scanner",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/wifi_scanner",
+          "manifest_blob_sha": "56d0fbdf6c54e7e34b4f02e88b5565704cc28d99",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "wifi_scanner",
+          "manifest_blob_sha": "c9e722f033238a4dca0391060d040401261c9eb1",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "wiiec",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/wiiec",
+          "manifest_blob_sha": "a652138658a79290b23f7686a9ec30fa41e4a13b",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "wiiec",
+          "manifest_blob_sha": "e84bba6208c121ba4e444021646a313a6f6a07e3",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "wire_tester",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/wire_tester",
+          "manifest_blob_sha": "cddbf8f18c2024434dda66b165ff297c785a707d",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "wire_tester",
+          "manifest_blob_sha": "6a474dc9ce225e759bd4887430e58eeea57fee6a",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "xinput",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/xinput",
+          "manifest_blob_sha": "b914ce2790be9c05d4714c31404ffa7a39f2bea3",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "xinput",
+          "manifest_blob_sha": "0b1999b0f8e7a311f0c7d5a52255b57a67913cdc",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "xremote",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/xremote",
+          "manifest_blob_sha": "098b796d905fda3c9d0e2fd4ecf6cf2225c896cb",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "xremote",
+          "manifest_blob_sha": "75a2aebfd0d0a10b1e9c6d61508ad93e280097f9",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "yappy_invaders",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/yappy_invaders",
+          "manifest_blob_sha": "6a6c0d1d44fd3a057cafe581ec6952705ffc8803",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "yappy_invaders",
+          "manifest_blob_sha": "dee5b165ef9553a0e03acff4c27b41fa73874117",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "yatzee",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/yatzee",
+          "manifest_blob_sha": "4cf0fb1dd67768f5e29df28aeda42dc26a1f8b27",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "yatzee",
+          "manifest_blob_sha": "a3dd34f2e83973028e611029a110d839c3096209",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    },
+    {
+      "name": "zombiez",
+      "sources": [
+        {
+          "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+          "commit_sha": "ec2b231fadf95696bfa69bac0fc4651351421717",
+          "path": "applications/external/zombiez",
+          "manifest_blob_sha": "0efe7d955f736b1aa03186e775c2c1a0ef872112",
+          "upstream_origin_status": "NOT_IDENTIFIED"
+        },
+        {
+          "repository": "Next-Flip/Momentum-Apps",
+          "commit_sha": "55a446b1b01bf2a2f98161d704e62cc47075ad30",
+          "path": "zombiez",
+          "manifest_blob_sha": "b18fca95b8ce59b88eac456395a5cd4203669f90",
+          "upstream_origin_status": "DECLARED_IN_GITSUBTREE_NOT_YET_RESOLVED"
+        }
+      ],
+      "exact_source_identity": false,
+      "manifest_blob_sha_matches": false,
+      "classification": "NAME_MATCH_REQUIRES_CODE_COMPARISON"
+    }
+  ]
+}
