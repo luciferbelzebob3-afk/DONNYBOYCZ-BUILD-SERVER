@@ -8,16 +8,16 @@
   },
   "counts": {
     "applications": 390,
-    "manifest_contents_fetched": 142,
-    "license_texts_fetched": 64,
-    "applications_with_verified_license_text": 64,
+    "manifest_contents_fetched": 152,
+    "license_texts_fetched": 70,
+    "applications_with_verified_license_text": 70,
     "applications_with_resolved_upstream": 63,
     "translation_allowed": 0,
     "redistribution_allowed": 0,
-    "source_files_fetched": 10,
+    "source_files_fetched": 16,
     "applications_with_manifest_url_metadata": 81
   },
-  "limitations": "This register preserves all 390 inventory records. 142 application.fam manifest contents and 64 app-root license texts have been fetched and reviewed at the pinned collection commit. Main source content was fetched for 10 applications. This does not constitute a complete per-app audit: upstream provenance, full source scope, dependencies, assets and UI strings remain under review. Root GPL-3.0 is not inherited.",
+  "limitations": "This register preserves all 390 inventory records. 152 application.fam manifest contents and 70 app-root license texts have been fetched and reviewed at the pinned collection commit. Main source content was fetched for 16 applications. This is not a complete per-app audit: upstream provenance, full source scope, dependencies, assets and UI strings remain under review. Root GPL-3.0 is not inherited.",
   "applications": [
     {
       "id": "4inrow_game",
@@ -16409,15 +16409,19 @@
         "Vendored dependency license compatibility not fully resolved"
       ],
       "deep_audit": {
-        "manifest_content_review": "NOT_REVIEWED",
-        "manifest_blob_sha": null,
+        "manifest_content_review": "CONTENT_FETCHED_METADATA_EXTRACTED",
+        "manifest_blob_sha": "a3f5e796449b7dfd91603351b8986a31a4e9e809",
         "upstream_url": null,
         "license_text_review": "NO_APP_ROOT_LICENSE_FOUND",
         "translation_decision": "REVIEW",
         "redistribution_decision": "REVIEW",
         "asset_rights": "REVIEW",
         "dependency_review": "REVIEW",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "declared_requires": [
+          "gui"
+        ],
+        "fap_libs": []
       }
     },
     {
@@ -16581,7 +16585,7 @@
         "non_catalog_apps/FlipBIP/views/flipbip_scene_1.c",
         "non_catalog_apps/FlipBIP/views/flipbip_scene_1.h"
       ],
-      "license": "REVIEW_REQUIRED",
+      "license": "MIT",
       "license_evidence": {
         "app_license_path": "non_catalog_apps/FlipBIP/LICENSE",
         "app_license_url": "https://github.com/xMasterX/all-the-plugins/blob/c6bb57f874a2f871209beea0382b765702f44ffe/non_catalog_apps/FlipBIP/LICENSE",
@@ -16767,18 +16771,30 @@
         "Per-app license text not yet read and SPDX identifier not confirmed",
         "Text strings have not yet been extracted for translation",
         "Asset provenance/license not individually verified",
-        "Vendored dependency license compatibility not fully resolved"
+        "Vendored dependency license compatibility not fully resolved",
+        "Vendored lib/crypto tree is extensive and requires separate per-file/license review."
       ],
       "deep_audit": {
-        "manifest_content_review": "NOT_REVIEWED",
-        "manifest_blob_sha": null,
+        "manifest_content_review": "CONTENT_FETCHED_METADATA_EXTRACTED",
+        "manifest_blob_sha": "608918cfe59ba4d7c304bbc2fb601bb1d598ec92",
         "upstream_url": null,
-        "license_text_review": "NOT_CONTENT_REVIEWED",
+        "license_text_review": "CONTENT_FETCHED_SPDX_IDENTIFIED",
         "translation_decision": "REVIEW",
         "redistribution_decision": "REVIEW",
         "asset_rights": "REVIEW",
         "dependency_review": "REVIEW",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "declared_requires": [
+          "gui"
+        ],
+        "fap_libs": [],
+        "fap_private_libs": [
+          "crypto"
+        ],
+        "main_source_blob_sha": "e7b73452cab44a7862395acf99647f32a294d9d6",
+        "main_source_path": "non_catalog_apps/FlipBIP/flipbip.c",
+        "source_content_review": "CONTENT_FETCHED",
+        "license_blob_sha": "61361ecc7aa0d535aeff6bff32610970874c895b"
       }
     },
     {
@@ -16878,15 +16894,17 @@
         "Vendored dependency license compatibility not fully resolved"
       ],
       "deep_audit": {
-        "manifest_content_review": "NOT_REVIEWED",
-        "manifest_blob_sha": null,
+        "manifest_content_review": "CONTENT_FETCHED_METADATA_EXTRACTED",
+        "manifest_blob_sha": "3a01c3b526d834d43f97a8fe1a4554b612509d9b",
         "upstream_url": null,
         "license_text_review": "NO_APP_ROOT_LICENSE_FOUND",
         "translation_decision": "REVIEW",
         "redistribution_decision": "REVIEW",
         "asset_rights": "REVIEW",
         "dependency_review": "REVIEW",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "declared_requires": [],
+        "fap_libs": []
       }
     },
     {
@@ -16904,7 +16922,7 @@
         "non_catalog_apps/FlipperATM/lib/Vol.h",
         "non_catalog_apps/FlipperATM/main.cpp"
       ],
-      "license": "REVIEW_REQUIRED",
+      "license": "MIT",
       "license_evidence": {
         "app_license_path": "non_catalog_apps/FlipperATM/LICENSE",
         "app_license_url": "https://github.com/xMasterX/all-the-plugins/blob/c6bb57f874a2f871209beea0382b765702f44ffe/non_catalog_apps/FlipperATM/LICENSE",
@@ -16952,15 +16970,23 @@
         "Vendored dependency license compatibility not fully resolved"
       ],
       "deep_audit": {
-        "manifest_content_review": "NOT_REVIEWED",
-        "manifest_blob_sha": null,
+        "manifest_content_review": "CONTENT_FETCHED_METADATA_EXTRACTED",
+        "manifest_blob_sha": "f61b3f8cebbb3e1916cfd580d3cc9d6d03c45587",
         "upstream_url": null,
-        "license_text_review": "NOT_CONTENT_REVIEWED",
+        "license_text_review": "CONTENT_FETCHED_SPDX_IDENTIFIED",
         "translation_decision": "REVIEW",
         "redistribution_decision": "REVIEW",
         "asset_rights": "REVIEW",
         "dependency_review": "REVIEW",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "declared_requires": [
+          "gui"
+        ],
+        "fap_libs": [],
+        "main_source_blob_sha": "be7f1f8c6525aa60dbb916057afa8eb189a9ebde",
+        "main_source_path": "non_catalog_apps/FlipperATM/main.cpp",
+        "source_content_review": "CONTENT_FETCHED",
+        "license_blob_sha": "beb6c02529a2c9b1324fa96c6988f0ca0bda8b8e"
       }
     },
     {
@@ -17026,7 +17052,7 @@
         "non_catalog_apps/FlipperArduventure/music/titleSong.h",
         "non_catalog_apps/FlipperArduventure/music/youDied.h"
       ],
-      "license": "REVIEW_REQUIRED",
+      "license": "MIT",
       "license_evidence": {
         "app_license_path": "non_catalog_apps/FlipperArduventure/LICENSE",
         "app_license_url": "https://github.com/xMasterX/all-the-plugins/blob/c6bb57f874a2f871209beea0382b765702f44ffe/non_catalog_apps/FlipperArduventure/LICENSE",
@@ -17131,18 +17157,27 @@
         "Per-app license text not yet read and SPDX identifier not confirmed",
         "Text strings have not yet been extracted for translation",
         "Asset provenance/license not individually verified",
-        "Vendored dependency license compatibility not fully resolved"
+        "Vendored dependency license compatibility not fully resolved",
+        "LICENSE expressly excludes story, characters, sprites, tiles, design and art from MIT grant; asset redistribution/modification is not cleared."
       ],
       "deep_audit": {
-        "manifest_content_review": "NOT_REVIEWED",
-        "manifest_blob_sha": null,
+        "manifest_content_review": "CONTENT_FETCHED_METADATA_EXTRACTED",
+        "manifest_blob_sha": "13a63b538293ca6f060046dd03c0e1b960763f89",
         "upstream_url": null,
-        "license_text_review": "NOT_CONTENT_REVIEWED",
+        "license_text_review": "CONTENT_FETCHED_SPDX_IDENTIFIED",
         "translation_decision": "REVIEW",
         "redistribution_decision": "REVIEW",
         "asset_rights": "REVIEW",
         "dependency_review": "REVIEW",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "declared_requires": [
+          "gui"
+        ],
+        "fap_libs": [],
+        "main_source_blob_sha": "0506316fcf6fe3b232a310d6667883d3a7a1f3ae",
+        "main_source_path": "non_catalog_apps/FlipperArduventure/main.cpp",
+        "source_content_review": "CONTENT_FETCHED",
+        "license_blob_sha": "d27c0b141d85ab930ff19bb902d55f0128ba9ebc"
       }
     },
     {
@@ -17191,7 +17226,7 @@
         "non_catalog_apps/FlipperCatacombs/game/Textures.h",
         "non_catalog_apps/FlipperCatacombs/game/main.cpp"
       ],
-      "license": "REVIEW_REQUIRED",
+      "license": "MIT",
       "license_evidence": {
         "app_license_path": "non_catalog_apps/FlipperCatacombs/LICENSE",
         "app_license_url": "https://github.com/xMasterX/all-the-plugins/blob/c6bb57f874a2f871209beea0382b765702f44ffe/non_catalog_apps/FlipperCatacombs/LICENSE",
@@ -17266,15 +17301,24 @@
         "Vendored dependency license compatibility not fully resolved"
       ],
       "deep_audit": {
-        "manifest_content_review": "NOT_REVIEWED",
-        "manifest_blob_sha": null,
+        "manifest_content_review": "CONTENT_FETCHED_METADATA_EXTRACTED",
+        "manifest_blob_sha": "28280832d3a3d46fc840449a9af74715ce6d2115",
         "upstream_url": null,
-        "license_text_review": "NOT_CONTENT_REVIEWED",
+        "license_text_review": "CONTENT_FETCHED_SPDX_IDENTIFIED",
         "translation_decision": "REVIEW",
         "redistribution_decision": "REVIEW",
         "asset_rights": "REVIEW",
         "dependency_review": "REVIEW",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "declared_requires": [
+          "gui",
+          "notification"
+        ],
+        "fap_libs": [],
+        "main_source_blob_sha": "5bec63ec9f926720cc1d83ee302d64bf512905c1",
+        "main_source_path": "non_catalog_apps/FlipperCatacombs/game/main.cpp",
+        "source_content_review": "CONTENT_FETCHED",
+        "license_blob_sha": "b6483c6ea30572d503a8366fc845e658628c06a9"
       }
     },
     {
@@ -17405,15 +17449,19 @@
         "Vendored dependency license compatibility not fully resolved"
       ],
       "deep_audit": {
-        "manifest_content_review": "NOT_REVIEWED",
-        "manifest_blob_sha": null,
+        "manifest_content_review": "CONTENT_FETCHED_METADATA_EXTRACTED",
+        "manifest_blob_sha": "05bae2e16b2a0ac673e341d0e2f9ef52ddafa953",
         "upstream_url": null,
         "license_text_review": "NOT_CONTENT_REVIEWED",
         "translation_decision": "REVIEW",
         "redistribution_decision": "REVIEW",
         "asset_rights": "REVIEW",
         "dependency_review": "REVIEW",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "declared_requires": [
+          "gui"
+        ],
+        "fap_libs": []
       }
     },
     {
@@ -17530,15 +17578,19 @@
         "Vendored dependency license compatibility not fully resolved"
       ],
       "deep_audit": {
-        "manifest_content_review": "NOT_REVIEWED",
-        "manifest_blob_sha": null,
+        "manifest_content_review": "CONTENT_FETCHED_METADATA_EXTRACTED",
+        "manifest_blob_sha": "a8b449809ac15c9180efd6d4c1f16b7da8caf9e6",
         "upstream_url": null,
         "license_text_review": "NOT_CONTENT_REVIEWED",
         "translation_decision": "REVIEW",
         "redistribution_decision": "REVIEW",
         "asset_rights": "REVIEW",
         "dependency_review": "REVIEW",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "declared_requires": [
+          "gui"
+        ],
+        "fap_libs": []
       }
     },
     {
@@ -17567,7 +17619,7 @@
         "non_catalog_apps/FlipperMysticBalloon/game/render.h",
         "non_catalog_apps/FlipperMysticBalloon/game/vec2.h"
       ],
-      "license": "REVIEW_REQUIRED",
+      "license": "MIT",
       "license_evidence": {
         "app_license_path": "non_catalog_apps/FlipperMysticBalloon/LICENSE",
         "app_license_url": "https://github.com/xMasterX/all-the-plugins/blob/c6bb57f874a2f871209beea0382b765702f44ffe/non_catalog_apps/FlipperMysticBalloon/LICENSE",
@@ -17620,15 +17672,23 @@
         "Vendored dependency license compatibility not fully resolved"
       ],
       "deep_audit": {
-        "manifest_content_review": "NOT_REVIEWED",
-        "manifest_blob_sha": null,
+        "manifest_content_review": "CONTENT_FETCHED_METADATA_EXTRACTED",
+        "manifest_blob_sha": "b43f1b3341c8d57c7688a16c042d6f93173c3023",
         "upstream_url": null,
-        "license_text_review": "NOT_CONTENT_REVIEWED",
+        "license_text_review": "CONTENT_FETCHED_SPDX_IDENTIFIED",
         "translation_decision": "REVIEW",
         "redistribution_decision": "REVIEW",
         "asset_rights": "REVIEW",
         "dependency_review": "REVIEW",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "declared_requires": [
+          "gui"
+        ],
+        "fap_libs": [],
+        "main_source_blob_sha": "26f21281919c49e32f54d12f53fd71b7d8dff851",
+        "main_source_path": "non_catalog_apps/FlipperMysticBalloon/game/mystic_balloon.cpp",
+        "source_content_review": "CONTENT_FETCHED",
+        "license_blob_sha": "e6ad9e08496e133321c2da650b51c4a9de96eee4"
       }
     },
     {
@@ -17695,7 +17755,7 @@
         "non_catalog_apps/FlipperPrinceOfArabia/src/utils/movements_OFFSETSData.h",
         "non_catalog_apps/FlipperPrinceOfArabia/src/utils/movements_SEQData.h"
       ],
-      "license": "REVIEW_REQUIRED",
+      "license": "MIT",
       "license_evidence": {
         "app_license_path": "non_catalog_apps/FlipperPrinceOfArabia/LICENSE",
         "app_license_url": "https://github.com/xMasterX/all-the-plugins/blob/c6bb57f874a2f871209beea0382b765702f44ffe/non_catalog_apps/FlipperPrinceOfArabia/LICENSE",
@@ -17799,15 +17859,23 @@
         "Vendored dependency license compatibility not fully resolved"
       ],
       "deep_audit": {
-        "manifest_content_review": "NOT_REVIEWED",
-        "manifest_blob_sha": null,
+        "manifest_content_review": "CONTENT_FETCHED_METADATA_EXTRACTED",
+        "manifest_blob_sha": "4f4703f1132b3e65d47f968dddaff1a256d3fe66",
         "upstream_url": null,
-        "license_text_review": "NOT_CONTENT_REVIEWED",
+        "license_text_review": "CONTENT_FETCHED_SPDX_IDENTIFIED",
         "translation_decision": "REVIEW",
         "redistribution_decision": "REVIEW",
         "asset_rights": "REVIEW",
         "dependency_review": "REVIEW",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "declared_requires": [
+          "gui"
+        ],
+        "fap_libs": [],
+        "main_source_blob_sha": "cb5eb4bec263ce290c2aa8fe8fad4a272571f0a5",
+        "main_source_path": "non_catalog_apps/FlipperPrinceOfArabia/main.cpp",
+        "source_content_review": "CONTENT_FETCHED",
+        "license_blob_sha": "289a3b40e93857381a8b598434942c7b1bc5a376"
       }
     },
     {
