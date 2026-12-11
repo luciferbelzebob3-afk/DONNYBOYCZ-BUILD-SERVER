@@ -1,12 +1,12 @@
 # Integrační stav paralelních auditů
 
 Kontrola provedena: 2026-12-10  
-Integrační větev: `work/integration-preflight`  
+Integrační větev: `work/integration-normalizer` (PR #7)  
 Základní větev auditů: `work/license-audit-hardening`
 
 ## Rozhodnutí
 
-**Výstupy zatím nelze bezpečně sloučit do jednotného katalogu podle dodaného JSON Schema.** Všechny tři katalogové audity používají vlastní datový formát, který není kompatibilní se `schemas/parallel-audit.schema.json` ze Session 4. Neprovádět automatický převod ani právní schválení bez doplnění mapování a zachování původních důkazů.
+**Původní auditní JSON formáty nejsou navzájem kompatibilní.** Pro jejich převod byl připraven konzervativní normalizátor v `scripts/parallel_audit_normalizer.py` a rozšířeno schéma Session 4. Převod zatím nebyl spuštěn; nevznikl tedy sjednocený datový katalog ani validovaný výstup. Normalizátor zachovává původní záznamy a metadata a nedoplňuje chybějící důkazy.
 
 Všechny tři zdrojové audity správně ponechávají všechny aplikace ve stavech `TRANSLATION_REVIEW_REQUIRED` a `REDISTRIBUTION_REVIEW_REQUIRED` (u xMasterX jsou stavy vnořené pod `translation.status` a `distribution.status`). Žádná aplikace není v těchto inventurách schválena k překladu ani distribuci.
 
@@ -42,12 +42,12 @@ Poznámka k rozsahu: audit skutečně čerpá 243 aplikací z repozitáře `Next
 
 Validátor Session 4 vyžaduje obálku s `schema_version: 1`, `audit_source`, `audit_generated_at`, `source_repository`, `source_branch`, `source_commit` a `applications`. Vyžaduje také u každé aplikace pole jako `source_repository`, `source_branch`, `source_commit`, `upstream_url`, `author`, `app_path`, `license_spdx`, `license_evidence`, `dependencies`, `assets`, `translation_status` a `redistribution_status`.
 
-Aktuální vstupy se liší:
+Aktuální vstupy se liší a převodní adaptér je mapuje následovně:
 - Oficiální katalog: `schema_version: "1.0"`, `catalog_repository`, `catalog_ref`, `catalog_commit_observed`; aplikace používají `original_url`, `commit_sha`, `manifest_path`, `spdx_license`.
 - xMasterX: `schema_version: "1.0.0"`, `source`; aplikace používají `source_path`, `license`, `translation.status`, `distribution.status`.
 - Komunitní: `schema_version: "1.0"`, `sources`; aplikace používají vnořené `source.repository`, `source.commit_sha`, `source.path`, `license_assessment`.
 
-Z těchto důvodů nelze vstupy předat validátoru beze změny. Automatické doplnění chybějících autorů, upstream URL, licencí nebo assetových práv by vytvořilo nepodložená tvrzení.
+Normalizátor převádí tato pole do společné struktury. Neznámé údaje jsou povoleny jako `null`, originální záznam aplikace zůstává v `source_record` a metadata původního auditu v `source_metadata`. U oficiálního katalogu se `manifest_path` eviduje zvlášť jako `catalog_manifest_path`; není vydávána za cestu ke zdrojovému kódu upstream aplikace. Nalezené LICENSE cesty bez ověřeného hashe se ukládají jako `unhashed_license_paths`, nikoli jako hashovaný důkaz.
 
 ## Nálezy k validátoru Session 4
 
