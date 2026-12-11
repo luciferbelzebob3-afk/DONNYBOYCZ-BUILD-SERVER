@@ -9,7 +9,7 @@
     "total_apps": 390,
     "reviewed_in_detail": 0,
     "unresolved": 390,
-    "manifest_metadata_reviewed": 170
+    "manifest_metadata_reviewed": 180
   },
   "submodules": [
     {
@@ -1884,6 +1884,101 @@
         "mbedtls"
       ],
       "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "battery_reader",
+      "manifest_blob_sha": "382f30d0306393144e59d71d2aefdc2b8f79fea9",
+      "requires": [
+        "gui",
+        "notification"
+      ],
+      "fap_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "bt_hid_kodi",
+      "manifest_blob_sha": "ae8bb4dd4767e68e4f285902701300341b68b10f",
+      "requires": [],
+      "fap_libs": [
+        "ble_profile"
+      ],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "calendar",
+      "manifest_blob_sha": "c33190abfce62cf6691a94fcfaecd24ad23ca77b",
+      "requires": [
+        "gui",
+        "dolphin"
+      ],
+      "fap_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "can_tools",
+      "manifest_blob_sha": "d9b5e21c516f77bb98e3f2cd8e7cc3fcd3518412",
+      "requires": [
+        "gui",
+        "storage",
+        "dialogs"
+      ],
+      "fap_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "chess",
+      "manifest_blob_sha": "cb696433aef6fa2c7620263a2472b7a0d31d61cb",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "chess_clock",
+      "manifest_blob_sha": "154b6921b8e7830d3f741e099066f63a73b174a4",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "chief_cooker",
+      "manifest_blob_sha": "5df136b58c61a316d8f8057db52e7d884260a855",
+      "requires": [],
+      "fap_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "citybloxx",
+      "manifest_blob_sha": "231050c069530e8eb59e401ccb451f881ca6c8ca",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "claude_remote_ble",
+      "manifest_blob_sha": "bcd580eca3a3df1bc04cf2b2dd6c2ce96c90f943",
+      "requires": [
+        "gui",
+        "bt"
+      ],
+      "fap_libs": [
+        "ble_profile"
+      ],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "coffee_eeprom",
+      "manifest_blob_sha": "d27aa6182d3a47d79665be49411eca7a4e1986d5",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
       "code_review": "NOT_EXHAUSTIVE"
     }
   ],
