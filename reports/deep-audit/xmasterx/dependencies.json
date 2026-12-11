@@ -1476,6 +1476,18 @@
       "fap_libs": [],
       "fap_private_libs": [],
       "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "pocsag_pager_send",
+      "manifest_path": "base_pack/pocsag_pager/application.fam",
+      "manifest_blob_sha": "b98043e67dbca37e2e874af91f7d9eb38e3c4650",
+      "requires": [
+        "pocsag_pager"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE",
+      "note": "Second App() declaration/plugin within the same application.fam file."
     }
   ],
   "notes": [
