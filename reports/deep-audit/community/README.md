@@ -15,10 +15,11 @@ Byl přečten příklad `2048/.gitsubtree`: upstream URL eugene-kirzhanov/flippe
 
 ## Stav tohoto předání
 
-Toto předání je částečný, konzervativní auditní balík – nikoli dokončené prověření všech 1 249 aplikací. Nejsou tvrzeny žádné individuálně schválené licence, překlady, redistribuce ani přesné duplicity. Všechna oprávnění zůstávají REVIEW_REQUIRED.
+Toto předání je částečný, konzervativní auditní balík – nikoli dokončené prověření všech 1 249 aplikací. V navazujícím průchodu bylo přímo načteno 40 z 238 souborů `.gitsubtree` na připnutém commitu Momentum-Apps. Z těchto 40 manifestů obsahuje 13 explicitní commit token a celkem deklarují 41 upstream URL (jeden manifest deklaruje dva zdroje). Žádný commit token zatím nebyl nezávisle ověřen jako existující commit ani porovnán s obsahem celé aplikace; zbývá 198 manifestů. Nejsou tvrzeny žádné individuálně schválené licence, překlady, redistribuce ani přesné duplicity. Všechna oprávnění zůstávají REVIEW_REQUIRED.
 
 - Upstreamy vyřešené přes přesnou historii/commit: 0.
-- Deklarované subtree položky: 238, přesný upstream commit neověřen.
+- Deklarované subtree položky: 238; přímo přečteno 40 manifestů, 198 zbývá.
+- Ve 40 přečtených manifestech: 41 URL, 13 explicitních commit tokenů; žádný commit nebyl nezávisle ověřen.
 - Bez identifikovaného upstreamu: 1 011.
 - Individuálně přečtené a ověřené licence aplikací: 0.
 - Překlad povolen: 0.
