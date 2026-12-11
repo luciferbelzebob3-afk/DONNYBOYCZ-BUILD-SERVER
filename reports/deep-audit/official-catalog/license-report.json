@@ -4,8 +4,21 @@
   "catalog": {
     "repository": "flipperdevices/flipper-application-catalog",
     "revision": "40bb074ceff19981ebf0936eb751c43b101224a7",
-    "license": "NOT_AUDITED_IN_THIS_PASS",
-    "inheritance_to_apps": false
+    "license": "UNKNOWN_NO_ROOT_LICENSE_FILE_FOUND",
+    "root_license_file_checks": {
+      "LICENSE": "NOT_FOUND",
+      "LICENCE": "NOT_FOUND",
+      "COPYING": "NOT_FOUND",
+      "NOTICE": "NOT_FOUND"
+    },
+    "contribution_policy": {
+      "path": "documentation/Contributing.md",
+      "revision": "40bb074ceff19981ebf0936eb751c43b101224a7",
+      "git_blob_sha": "82938cb8803cf9e0c16ff76c68538918497c4f7a",
+      "requirement": "Apps must use an Open Source License permitting the catalog infrastructure to build and distribute the app in binary form."
+    },
+    "inheritance_to_apps": false,
+    "interpretation": "Catalog contribution policy is an admission requirement, not a blanket license grant from catalog to app source, dependencies, screenshots or other assets. Missing root license files do not imply public domain."
   },
   "counts": {
     "applications": 95,
