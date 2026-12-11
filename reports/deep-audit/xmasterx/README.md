@@ -7,14 +7,14 @@
 
 ## Stav skutečného obsahového ověření
 
-Bylo načteno **160 manifestů `application.fam`** (132 v předchozí dávce + 10 v navazující dávce). Z nich 81 obsahuje URL; 63 míří na konkrétní projektový repozitář, zbývající URL jsou profil autora, odkaz na kolekci, podcestu nebo projektový web. Hlavní zdrojový soubor byl samostatně načten u prvních 8 aplikací; u dalších 124 zatím proběhla kontrola manifestů a dostupných licenčních souborů.
+Bylo načteno **170 manifestů `application.fam`** (součet ověřený podle apps.json po čtvrté dávce). Z nich 85 obsahuje URL; 67 míří na konkrétní projektový repozitář, zbývající URL jsou profil autora, odkaz na kolekci, podcestu nebo projektový web. Hlavní zdrojový soubor byl samostatně načten u prvních 8 aplikací; u dalších 124 zatím proběhla kontrola manifestů a dostupných licenčních souborů.
 
-Bylo načteno **80 app-root licenčních textů** (61 v předchozí dávce + 3 v navazující dávce):
+Bylo načteno **90 app-root licenčních textů** (61 v předchozí dávce + 3 v navazující dávce):
 
 | Licence | Počet |
 |---|---:|
-| GPL-3.0 | 37 |
-| MIT | 37 |
+| GPL-3.0 | 42 |
+| MIT | 42 |
 | BSD-3-Clause | 3 |
 | BSD-2-Clause | 1 |
 | CC0-1.0 | 1 |
@@ -32,12 +32,12 @@ Další otevřené závislosti: `totp` deklaruje wolfssl, base32, polyfills a ro
 
 ## Souhrn
 
-**390/390 aplikací je zachováno v registru. 160/390 má načtený obsah manifestu, 80/390 má načtený app-root licenční text; 0/390 je povoleno k překladu a 0/390 k redistribuci.** Zbývajících 258 aplikací nemá v tomto běhu obsahově prověřený manifest. Původní inventura uvádí 260 aplikací s přímým licenčním souborem a 130 bez něj; samotná přítomnost souboru není schválením.
+**390/390 aplikací je zachováno v registru. 170/390 má načtený obsah manifestu, 90/390 má načtený app-root licenční text; 0/390 je povoleno k překladu a 0/390 k redistribuci.** Zbývajících 220 aplikací nemá v tomto běhu obsahově prověřený manifest. Původní inventura uvádí 260 aplikací s přímým licenčním souborem a 130 bez něj; samotná přítomnost souboru není schválením.
 
 - **Překlad:** žádná aplikace zatím nemá doložené kompletní oprávnění pro změnu všech relevantních zdrojů a assetů.
 - **Redistribuce:** žádná aplikace zatím nemá doložený úplný řetězec práv včetně závislostí a assetů.
 - **Assety:** 3 125 souborů; práva a původ nejsou individuálně doloženy.
-- **Závislosti:** 161 záznamů závislostí z manifestů je zaznamenáno; detailní zdrojový dependency review zůstává otevřen pro všech 390 aplikací.
+- **Závislosti:** 171 záznamů závislostí z manifestů je zaznamenáno; detailní zdrojový dependency review zůstává otevřen pro všech 390 aplikací.
 - **Překladové řetězce:** systematické extrahování UI textů zatím nebylo dokončeno pro žádnou aplikaci.
 - Root GPL-3.0 není automaticky přenesena na jednotlivé aplikace.
 
@@ -73,3 +73,16 @@ Na pinned collection commitu byly načteny manifesty `DVD-Bounce`, `FlipBIP`, `F
 Na pinned collection commitu byly načteny manifesty `FlipperWolfenstein`, `LORA_term`, `Matagotchi`, `ServoTesterApp`, `SimonSays`, `TagTinker`, `ac_detector`, `ai_composer`, `air_labyrinth` a `airmouse`. Všech deset odpovídajících app-root licenčních textů bylo načteno celé: 4× GPL-3.0, 5× MIT a 1× Apache-2.0. Přesné cesty a blob SHA jsou v `manifest-followup-batch-3.json`.
 
 U `airmouse` manifest deklaruje tři privátní knihovny senzorových ovladačů (`bmi160-api`, `lsm6ds3tr-api`, `lsm6dso-api`), jejichž původ a licence nebyly samostatně ověřeny. `TagTinker` deklaruje více subsystémových závislostí; jejich zdrojová kontrola zůstává otevřená. Všech deset aplikací zůstává REVIEW.
+
+
+## Navazující dávka 4 – 10 dalších manifestů, licencí a zdrojových souborů
+
+Na pinned collection commitu byly obsahově načteny manifesty a app-root LICENSE soubory: Allstar Firefly, AmiTool, BadUSB MSC, Ballu, BarCode ScannerE, Better Mouse, Bounce, CAN Commander, Carrier a CFS Tag Writer+. U každé položky byl načten také jeden hlavní zdrojový soubor; cesty a blob SHA jsou v manifest-followup-batch-4.json.
+
+- Licence: 5× GPL-3.0 (AmiTool, BadUSB MSC, BarCode ScannerE, Better Mouse, CAN Commander) a 5× MIT (Allstar Firefly, Ballu, Bounce, Carrier, CFS Tag Writer+).
+- Přímé GitHub URL v manifestech: AmiTool, BadUSB MSC, Bounce a CFS Tag Writer+. URL metadata nejsou důkazem přesného upstream commitu ani shody obsahu.
+- Deklarované závislosti: mbedtls u AmiTool a CFS Tag Writer+; assets/ble_profile u BadUSB MSC; infrared u Ballu a Carrier; assets u BarCode ScannerE; gui/storage/notification u Bounce; gui u CAN Commander.
+- Ballu a Carrier používají stejný blob app-root MIT licence. Text licence zároveň uvádí třetí strany a samostatné licence (mimo jiné LGPL-2.1 a ESPHome MIT/GPLv3); pokrytí konkrétních komponent nebylo ověřeno.
+- U CAN Commander manifest uvádí lokální soubory knihovny, jejichž původ a licenční pokrytí zůstává otevřené.
+
+Po dávce 4 je obsah manifestu načten u 170/390 aplikací a app-root licence je obsahově identifikována u 90/390. Bylo načteno 26 hlavních zdrojových souborů. Dependency registr obsahuje 171 záznamů: 170 aplikací a samostatný vnořený plugin pocsag_pager_send. Detailní dependency review je stále 0/390; asset rights jsou uzavřeny u 0/390. Překlad ALLOWED: 0. Redistribuce ALLOWED: 0.
