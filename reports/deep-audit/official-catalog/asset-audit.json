@@ -1,0 +1,710 @@
+{
+  "schema_version": "1.0",
+  "status": "INCOMPLETE",
+  "counts": {
+    "applications": 95,
+    "applications_with_asset_inventory": 1,
+    "assets_with_provenance_cleared": 0,
+    "unresolved_applications": 95
+  },
+  "policy": "Catalog screenshots and upstream assets are distinct asset classes. File presence or app-level MIT text is not treated as proof of third-party asset authorship or permission.",
+  "applications": [
+    {
+      "app_id": "ham",
+      "revision": "041be3d1dd4edd310d5165b5515ef8ef368884ba",
+      "assets": [
+        {
+          "path": "ham/icons/ham.png",
+          "kind": "application_icon",
+          "git_blob_sha": "c00bf553c911d5d586a60eb4fac804293a477636",
+          "provenance": "FILE_CONFIRMED_AUTHORITY_UNKNOWN",
+          "license": "NOT_SEPARATELY_VERIFIED",
+          "url": "https://github.com/lumen-rot/flipper-ham/blob/041be3d1dd4edd310d5165b5515ef8ef368884ba/ham/icons/ham.png"
+        },
+        {
+          "path": "docs/ham-running.gif",
+          "kind": "documentation_image_or_animation",
+          "git_blob_sha": null,
+          "provenance": "REFERENCED_BY_README_NOT_FETCHED",
+          "license": "UNKNOWN"
+        },
+        {
+          "path": "catalog/screenshots/paused.png",
+          "kind": "catalog_screenshot",
+          "git_blob_sha": null,
+          "provenance": "REFERENCED_BY_CATALOG_MANIFEST_NOT_FETCHED",
+          "license": "UNKNOWN"
+        },
+        {
+          "path": "catalog/screenshots/infinite.png",
+          "kind": "catalog_screenshot",
+          "git_blob_sha": null,
+          "provenance": "REFERENCED_BY_CATALOG_MANIFEST_NOT_FETCHED",
+          "license": "UNKNOWN"
+        }
+      ],
+      "audio_assets": {
+        "status": "NOT_FOUND_IN_INSPECTED_FILES_BUT_NOT_EXHAUSTIVELY_SCANNED"
+      },
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "dfc",
+      "revision": "c0fc24e66d843f6f7706ec544c61774cf764efb0",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "seos",
+      "revision": "790612c25288e754802adb749db1b93807d37a77",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "fcom",
+      "revision": "36fd7080ba98871b50ae6925feb50826dd8d3c7f",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "atm",
+      "revision": "ef2250c528edeecd3b92643017a3d81ca0fb3403",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "mfkey",
+      "revision": "223db798266e8fcd1eedf772ecee675bf4db2f2c",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "weebo",
+      "revision": "c22ef9edd1452ddf96dbd607849d72706094c472",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "emrtd",
+      "revision": "6790427cc4ee5e86fadab9914a3d19362c20306b",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "pod",
+      "revision": "bc7fadc8abd9431216324ed5af806bcc479ea8f1",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "passy",
+      "revision": "84820206d440499d4c4cdd40a95aa2f51f2993f2",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "ublox",
+      "revision": "1f47a5a8badd74a1d079eb7f0d1b10fb701e5fac",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "quac",
+      "revision": "a46cffc15fcd437587e9b013ccc21c9439c7ab5e",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "totp",
+      "revision": "56227a6378b709a1d9f6778d66a40bb9a35a1f73",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "seader",
+      "revision": "287c7ce6bfacbe6179e3cf80bd5924f8a89cc3d8",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "mtools",
+      "revision": "f89b3d3607770f3fc7503468525337a3b0455d44",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "nfcurl",
+      "revision": "1e243e49e6c8f60f7094d52e5ed5914b4323d29a",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "doom",
+      "revision": "1066d17ad1e8fbf75cea5c6612d79ba539ec8a33",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "wave",
+      "revision": "50bc424cb8c93ae45054b6ff7360578882a46f2a",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "hazke",
+      "revision": "03d3a4c25b34e93d8642c87b6fa84386f53dc086",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "usping",
+      "revision": "a2004a3539c50ced20f6f24e61ba17c1dd86460b",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "dcf77",
+      "revision": "d66ae61045bc42add0f381fa42b11688494ab709",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "udecard",
+      "revision": "53bf53fd4b66d003da2e56a95de09893683ebbe3",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "clock",
+      "revision": "ace22647f5f466804340821debdc19b723535487",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "lishi",
+      "revision": "7a7e33091549271777f0842bf01f726eff805096",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "tasks",
+      "revision": "78d77f953757c23edbdf5c68ee8487e479610fcc",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "usb_ccb",
+      "revision": "a8f46f7af6d1563243f3f847d2aa933524a17636",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "paint",
+      "revision": "1066d17ad1e8fbf75cea5c6612d79ba539ec8a33",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "tarot",
+      "revision": "0de4417aaa709ff6225c9548d6c52501726bc04c",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "k2_rfid",
+      "revision": "22bb329845f16d0da55b3b3f74e55f9c078fc1a5",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "mh_z19",
+      "revision": "6120a542290469ab81b1691fad5cbcb709ff0172",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "hid_usb",
+      "revision": null,
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "airmon",
+      "revision": "1066d17ad1e8fbf75cea5c6612d79ba539ec8a33",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "jiggler",
+      "revision": "f3bfffe259317b2155385957b8966efe1a2da61c",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "ghouls",
+      "revision": "35651d0c714c8648cec93abdb79c7522253992e5",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "chess",
+      "revision": "f850ffbc6d8ca9c9e12c3a2bab16d5cbb009365e",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "z5flip",
+      "revision": "76dcc837ad6ef8edf404f0d0608ef174e432d105",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "avr_isp",
+      "revision": "a9c6700663c0eb8b9bed884eff5545c4ab818358",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "tetris",
+      "revision": "17a788eb2f14006cdfb44ccfda186bf97a8fe9b1",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "yatzee",
+      "revision": "1066d17ad1e8fbf75cea5c6612d79ba539ec8a33",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "bzzbzz",
+      "revision": "1ecda09b52e6171710a262f67d69c50be8e7548f",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "radsens",
+      "revision": "23f7b6ea46d6e670195db1bc40a63da4e5be54ef",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "picopass",
+      "revision": "6a3a09c60b67c69d801d3e9691d8ca283977217e",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "bounce",
+      "revision": "5dcca3167f69efb6fb0abe8c699e3fd88186b5df",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "tpms",
+      "revision": "a2004a3539c50ced20f6f24e61ba17c1dd86460b",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "enigma",
+      "revision": "d29abc555a889c643edd0ee3ad2fda3ad9f57cf6",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "kcline",
+      "revision": "135be9893fa4e606d8bfb2a703dab19242941794",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "fred_fm",
+      "revision": "08a71d93b1957c7db105ae77d7c4924bd3526c61",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "qrcode",
+      "revision": "64135f4d511be1b4acf633da08f2447758aa00a4",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "ldtoypad",
+      "revision": "96b59320271db9f92c86d3e0954b53369dd72b0a",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "phone_kb",
+      "revision": "7d7f5e825678fd448e58df86bfa2d9d5b7de6ccb",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "game15",
+      "revision": "1066d17ad1e8fbf75cea5c6612d79ba539ec8a33",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "pokemon",
+      "revision": "8769074c727ef3fa2da83e30daaf1aa964349c7e",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "flipncgm",
+      "revision": "4524fb0e6d679e20a185191851921352f2104f83",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "sudoku",
+      "revision": "a9c4717826f28df5524811c73bcdf56ae54d256a",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "brainy",
+      "revision": "e0475541a50f02d2b2e5013b78434bb04b69565d",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "fmtx",
+      "revision": "12fd39a84e5d2f97f76653fa223befb182207498",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "unitemp",
+      "revision": "ae6271000f9f4a06ea8f36bb86229159331d9e6e",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "flip_tdi",
+      "revision": null,
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "4inrow",
+      "revision": "1066d17ad1e8fbf75cea5c6612d79ba539ec8a33",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "canfdhs",
+      "revision": null,
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "myblab",
+      "revision": "7cc0c932622ae1286d92bc27f445216a4df94ddb",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "holdem",
+      "revision": "f2e41e71f7633ed76622ea57088b0c928b095020",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "nfc_eink",
+      "revision": "edd3900c30608e9301be85bbe997833e54a1f220",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "flibuddy",
+      "revision": "895eb237913e41a821216fa481e0c91b3f4f1e6b",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "flipbase",
+      "revision": "7ed9399ba5cfe7766c9b39a501788f18f07704a8",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "banana",
+      "revision": "d8c17e5000a31c3088c6c0b85680f1748168d379",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "biovault",
+      "revision": "98be332a51f6fd4e321db84199767193ec0d2c42",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "counter",
+      "revision": "1066d17ad1e8fbf75cea5c6612d79ba539ec8a33",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "sio2flip",
+      "revision": "a3df8a032e132f0a07a396cb39d37b3ed49343d0",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "metroflip",
+      "revision": "97bdbb9af28caf78856ac9333bb2576f1194dd52",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "max31855",
+      "revision": "ff01fa5da25b06cb5394be710e3ffb0bad4c7ef7",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "spectre",
+      "revision": "b658c3cf0f84ad17ec94d6ce3f2e2f4029e62e54",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "nfc_login",
+      "revision": "52c9ad80b759493003477757472bd4971f717e3f",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "gps_nmea",
+      "revision": "1066d17ad1e8fbf75cea5c6612d79ba539ec8a33",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "dap_link",
+      "revision": "55328b486971e49078a955a7c086e4463fa6843b",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "loratalk",
+      "revision": "22d2288e0c1adf9bc79e8d6326232f746fe5e1f2",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "ocarina",
+      "revision": "1066d17ad1e8fbf75cea5c6612d79ba539ec8a33",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "nfc_tools",
+      "revision": "f0325d6761ebf8b20f03230463fac30d4d7a71bf",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "snake20",
+      "revision": "1066d17ad1e8fbf75cea5c6612d79ba539ec8a33",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "fm_radio",
+      "revision": "f54692a8847ae7de5a4655262a14be71b05c625f",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "uhf_rfid",
+      "revision": "a2004a3539c50ced20f6f24e61ba17c1dd86460b",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "twentyq",
+      "revision": "a5e0b59d1e7a35f31d0e37911f2faa96444ce1ee",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "i2ctools",
+      "revision": "51e0d451e25fab4b229ff020747c939e8f27d786",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "usb_cdrom",
+      "revision": "9efbba8c04c2b7bb6e212e78cc6e0d97282cf560",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "nfc_magic",
+      "revision": "e1311a6da20491b20c32bfc7c00c6b6da5c7a9a7",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "vk_thermo",
+      "revision": null,
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "gitphin",
+      "revision": "6df76f965f269307a8771b2f2f3008d1fc56d217",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "blinker",
+      "revision": "c88d25be55ee83ffe5309312d0d73dcd90f3ffe6",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "flipbip",
+      "revision": "27d4ed44c2ff76868debfcc5d50dc247cd94c2a2",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "zeromesh",
+      "revision": "094dd0665540646e71298985a2c573c68a8b77d6",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "avr_updi",
+      "revision": "176685a31f2e8193828fd3868656af4eb088ff4d",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "magspoof",
+      "revision": "be6fdbf8af4a4a6ea08b812732474d6c71d6bbd5",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "flip_map",
+      "revision": "a931e36bdfff56ea8b2c908e116036ec288f9b4a",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "hamcram",
+      "revision": "e3bac65584c8d46a7591c2b3024b11cb9ee61e2c",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "drifter",
+      "revision": "95e395c4eaa8b3284ca132c4ebf67b1d3c8639b1",
+      "status": "NOT_AUDITED",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    }
+  ]
+}
