@@ -7,9 +7,21 @@
 
 ## Stav skutečného obsahového ověření
 
-Tento běh dokončil pouze dílčí obsahové ověření. Bylo načteno 5 souborů `application.fam` a 2 texty app-root LICENSE (airmon a bpmtapper); oba texty jsou GNU GPL-3.0. Jejich pokrytí všech zdrojových souborů, upstreamových změn a assetů však nebylo právně doloženo, proto zůstávají REVIEW.
+Bylo načteno **8 manifestů `application.fam`** a hlavní zdrojový soubor každé z těchto aplikací. Bylo načteno **5 app-root licenčních textů**: airmon, bpmtapper, caesarcipher, color_guess a dice. Všech pět obsahuje GNU GPL v3. U airmon a bpmtapper byl navíc načten GPL-3.0 LICENSE také z upstream repozitáře.
 
-**390/390 aplikací je zachováno v registru. 5/390 má ověřený manifest; 2/390 mají načtený text licence; 0/390 je povoleno k překladu a 0/390 k redistribuci.** Zbývajících 385 upstreamů není individuálně ověřeno. Původní inventura uvádí 260 aplikací s přímým licenčním souborem a 130 bez něj; samotná přítomnost souboru není schválením.
+U 4inrow_game a Snake_2 nebyl nalezen přesný root soubor `LICENSE` v upstream repozitáři; kontrola se týkala pouze této konkrétní cesty. U bluetooth-trigger zůstává načtení upstream licence nevyřešené. Samotné vyčtení upstream URL z manifestu není ověřením původu commitu ani autorských práv.
+
+**390/390 aplikací je zachováno v registru. 8/390 má ověřený obsah manifestu a metadata, 5/390 má načtený text app-root licence; 0/390 je povoleno k překladu a 0/390 k redistribuci.** Zbývajících 382 aplikací nemá v tomto běhu obsahově prověřený manifest. Původní inventura uvádí 260 aplikací s přímým licenčním souborem a 130 bez něj; samotná přítomnost souboru není schválením.
+
+## Dílčí upstream kontrola
+
+| Aplikace | Upstream licence | Výsledek |
+|---|---|---|
+| airmon | GPL-3.0 | LICENSE text načten, blob `f288702d2fa16d3cdf0035b15a9fcbc552cd88e7` |
+| bpmtapper | GPL-3.0 | LICENSE text načten, blob `f288702d2fa16d3cdf0035b15a9fcbc552cd88e7` |
+| 4inrow_game | root LICENSE nenalezen | kontrolována pouze přesná root cesta |
+| Snake_2 | root LICENSE nenalezen | kontrolována pouze přesná root cesta |
+| bluetooth-trigger | nevyřešeno | načtení skončilo chybou |
 
 ## Submoduly — samostatná licence
 
@@ -29,17 +41,17 @@ Všech šest submodulů bylo ověřeno na připnutých commitech. Čtyři mají 
 - **Překlad:** žádná aplikace zatím nemá doložené kompletní oprávnění pro změnu všech relevantních zdrojů a assetů.
 - **Redistribuce:** žádná aplikace zatím nemá doložený úplný řetězec práv včetně závislostí a assetů.
 - **Assety:** 3 125 souborů v inventuře; práva a původ nejsou individuálně doloženy.
-- **Závislosti:** 390 aplikačních dependency review zůstává otevřeno; šest submodulů má ověřený text licence.
+- **Závislosti:** osm manifestů má zaznamenané deklarované `requires`/`fap_libs`; úplný zdrojový dependency review zůstává otevřen pro všech 390 aplikací.
 - Root GPL-3.0 není automaticky přenesena na jednotlivé aplikace.
 
 ## Výstupy
 
-- `apps.json` — všech 390 aplikací, zachované cesty a individuální stav důkazů.
-- `license-report.json` — licence, obsahové kontroly a oddělené stavy překladu/redistribuce.
-- `dependencies.json` — šest ověřených submodulů a otevřené kontroly závislostí.
+- `apps.json` — všech 390 aplikací, zachované cesty, metadata a individuální stav důkazů.
+- `license-report.json` — licence, obsahové kontroly, upstream licence a oddělené stavy překladu/redistribuce.
+- `dependencies.json` — šest ověřených submodulů, osm deklarací z manifestů a otevřené kontroly závislostí.
 - `asset-audit.json` — inventář assetů a otevřená práva.
 - `translation-candidates.json` — žádné automatické ALLOWED; překlad i redistribuce odděleně.
 
 ## Omezení a další práce
 
-Nejde o kompletní individuální audit 390 aplikací. Nevyřešené upstreamy, licence, vendored knihovny a assety zůstávají REVIEW. Nebyly spuštěny buildy, testy ani GitHub Actions. Nebyl změněn centrální validátor, normalizátor ani původní inventura. Žádné PR nebylo mergnuto.
+Nejde o kompletní individuální audit 390 aplikací. Nevyřešené upstreamy, licence, vendored knihovny, assety a UI texty zůstávají REVIEW. Nebyly spuštěny buildy, testy ani GitHub Actions. Nebyl změněn centrální validátor, normalizátor ani původní inventura. Žádné PR nebylo mergnuto.
