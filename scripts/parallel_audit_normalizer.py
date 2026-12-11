@@ -42,6 +42,15 @@ def common(record, repo, branch, commit, path, upstream, author, license_value,
       "review_notes":notes,"source_record":record
     }
 
+def audit_timestamp(raw):
+    value = raw.get("generated_at") or raw.get("audit_date") or "2026-12-10"
+    if isinstance(value, str) and re.fullmatch(r"\d{4}-\d{2}-\d{2}", value):
+        return value + "T00:00:00Z"
+    if isinstance(value, str) and re.fullmatch(r"\d{4}-\d{2}-\d{2}T.*(?:Z|[+-]\d{2}:\d{2})", value):
+        return value
+    return "2026-12-10T00:00:00Z"
+
+
 def normalize(kind, raw):
     result=[]
     if kind=="official":
@@ -68,8 +77,11 @@ def normalize(kind, raw):
       src=raw.get("source") or {}; repo=repo_from_url(src.get("repository")) or "xMasterX/all-the-plugins"
       for a in raw.get("applications",[]):
         dep=a.get("dependencies") or {}
+        declared = dep.get("declared_requires") or []
+        if isinstance(declared, str):
+          declared = [declared]
         deps=[{"name":str(x),"license_spdx":None} for x in
-          (dep.get("vendored_libraries") or [])+(dep.get("submodules") or [])]
+          declared+(dep.get("vendored_libraries") or [])+(dep.get("submodules") or [])]
         assets=[{"path":p,"origin":None,"license_spdx":None}
           for p in (a.get("assets") or {}).get("files",[])]
         ev=a.get("license_evidence") or {}
@@ -104,9 +116,9 @@ def main():
     for kind,(branch,commit,label) in AUDITS.items():
       raw=json.loads(getattr(args,kind).read_text(encoding="utf-8"))
       apps=normalize(kind,raw)
-      doc={"schema_version":1,"audit_source":label,"audit_generated_at":
-        raw.get("generated_at") or raw.get("audit_date") or "2026-12-10",
+      doc={"schema_version":1,"audit_source":label,"audit_generated_at":audit_timestamp(raw),
         "source_repository":AUDIT_REPO,"source_branch":branch,"source_commit":commit,
+        "source_metadata":{k:v for k,v in raw.items() if k != "applications"},
         "applications":apps}
       out=args.output_dir/(kind+".normalized.json")
       out.write_text(json.dumps(doc,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
