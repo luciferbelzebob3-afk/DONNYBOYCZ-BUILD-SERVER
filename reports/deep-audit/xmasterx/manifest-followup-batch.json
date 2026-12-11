@@ -1,0 +1,185 @@
+{
+  "schema_version": "1.0.0",
+  "audit_type": "xmasterx_manifest_and_license_followup_batch",
+  "source": {
+    "repository": "https://github.com/xMasterX/all-the-plugins",
+    "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe"
+  },
+  "manifest_fetches": [
+    {
+      "app_id": "fpz_cntdown_timer-main",
+      "path": "apps_source_code/fpz_cntdown_timer-main/application.fam",
+      "blob_sha": "dc2b1ed7cef456089cdc7f37b6400752b7c1b61c",
+      "content_review": "CONTENT_FETCHED_METADATA_EXTRACTED",
+      "declared_requires": [
+        "gui"
+      ],
+      "upstream_url": "https://github.com/0w0mewo/fpz_cntdown_timer"
+    },
+    {
+      "app_id": "uni_temp",
+      "path": "base_pack/uni_temp/application.fam",
+      "blob_sha": "bf4bd6a4df53450265806c3343ed4c6e53c8ae7e",
+      "content_review": "CONTENT_FETCHED_METADATA_EXTRACTED",
+      "declared_requires": [
+        "gui"
+      ],
+      "upstream_url": "https://github.com/quen0n/unitemp-flipperzero"
+    },
+    {
+      "app_id": "usb_i2s",
+      "path": "base_pack/usb_i2s/application.fam",
+      "blob_sha": "0819d8336e40d8c8a92e847b6f251082675fd3f3",
+      "content_review": "CONTENT_FETCHED_METADATA_EXTRACTED",
+      "declared_requires": [
+        "gui"
+      ],
+      "upstream_url": null
+    },
+    {
+      "app_id": "video_game_module_tool",
+      "path": "base_pack/video_game_module_tool/application.fam",
+      "blob_sha": "0665015604db51bd54eb6b50784bc0b2859d4a74",
+      "content_review": "CONTENT_FETCHED_METADATA_EXTRACTED",
+      "declared_requires": [
+        "gui",
+        "dialogs"
+      ],
+      "upstream_url": null
+    },
+    {
+      "app_id": "wav_player",
+      "path": "base_pack/wav_player/application.fam",
+      "blob_sha": "eb117db830ec80272ccb95c349549ffd9c37c58c",
+      "content_review": "CONTENT_FETCHED_METADATA_EXTRACTED",
+      "declared_requires": [],
+      "upstream_url": null
+    },
+    {
+      "app_id": "weather_station",
+      "path": "base_pack/weather_station/application.fam",
+      "blob_sha": "81a1ee404bf57ce0c2c094fdfd6f19fbbbee206a",
+      "content_review": "CONTENT_FETCHED_METADATA_EXTRACTED",
+      "declared_requires": [
+        "gui"
+      ],
+      "upstream_url": null
+    },
+    {
+      "app_id": "wifi_marauder_companion",
+      "path": "base_pack/wifi_marauder_companion/application.fam",
+      "blob_sha": "962b2f9bb583da584dc2127f43fe235326c7b2c5",
+      "content_review": "CONTENT_FETCHED_METADATA_EXTRACTED",
+      "declared_requires": [
+        "gui"
+      ],
+      "upstream_url": null
+    },
+    {
+      "app_id": "wifi_scanner",
+      "path": "base_pack/wifi_scanner/application.fam",
+      "blob_sha": "6a5d697ebda15ffe1a76b3363b42ea66ede1838b",
+      "content_review": "CONTENT_FETCHED_METADATA_EXTRACTED",
+      "declared_requires": [
+        "gui"
+      ],
+      "upstream_url": null
+    },
+    {
+      "app_id": "zombiez",
+      "path": "base_pack/zombiez/application.fam",
+      "blob_sha": "cb6a50ee1c683e835dc01d6d717e151a2ee1928e",
+      "content_review": "CONTENT_FETCHED_METADATA_EXTRACTED",
+      "declared_requires": [
+        "gui"
+      ],
+      "upstream_url": null
+    },
+    {
+      "app_id": "24cxxprog",
+      "path": "non_catalog_apps/24cxxprog/application.fam",
+      "blob_sha": "7aefcf4fe72c611af44987c1454192b9ba1e636c",
+      "content_review": "CONTENT_FETCHED_METADATA_EXTRACTED",
+      "declared_requires": [
+        "gui",
+        "i2c"
+      ],
+      "upstream_url": null
+    }
+  ],
+  "app_root_license_texts": [
+    {
+      "app_id": "usb_i2s",
+      "path": "base_pack/usb_i2s/LICENSE",
+      "spdx": "MIT",
+      "blob_sha": "5feecafff49a682395944952f4361edbc77851dc"
+    },
+    {
+      "app_id": "wifi_marauder_companion",
+      "path": "base_pack/wifi_marauder_companion/LICENSE",
+      "spdx": "GPL-3.0",
+      "blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
+    },
+    {
+      "app_id": "24cxxprog",
+      "path": "non_catalog_apps/24cxxprog/LICENSE",
+      "spdx": "MIT",
+      "blob_sha": "40a37d95568b6e39f03563946300be5caaa796bb"
+    }
+  ],
+  "source_files": [
+    {
+      "app_id": "usb_i2s",
+      "path": "base_pack/usb_i2s/usb_i2s.c",
+      "blob_sha": "7e829c46967d412fc8c8774c96c80ff07acde07f"
+    },
+    {
+      "app_id": "24cxxprog",
+      "path": "non_catalog_apps/24cxxprog/i2c_24c02_app.cpp",
+      "blob_sha": "839172d4eecc447e95615e3a01a247dbb18dfabe"
+    }
+  ],
+  "negative_checks": [
+    {
+      "app_id": "fpz_cntdown_timer-main",
+      "path": "apps_source_code/fpz_cntdown_timer-main/LICENSE",
+      "result": "NOT_FOUND"
+    },
+    {
+      "app_id": "uni_temp",
+      "path": "base_pack/uni_temp/LICENSE",
+      "result": "NOT_FOUND"
+    },
+    {
+      "app_id": "video_game_module_tool",
+      "path": "base_pack/video_game_module_tool/LICENSE",
+      "result": "NOT_FOUND"
+    },
+    {
+      "app_id": "wav_player",
+      "path": "base_pack/wav_player/LICENSE",
+      "result": "NOT_FOUND"
+    },
+    {
+      "app_id": "weather_station",
+      "path": "base_pack/weather_station/LICENSE",
+      "result": "NOT_FOUND"
+    },
+    {
+      "app_id": "wifi_scanner",
+      "path": "base_pack/wifi_scanner/LICENSE",
+      "result": "NOT_FOUND"
+    },
+    {
+      "app_id": "zombiez",
+      "path": "base_pack/zombiez/LICENSE",
+      "result": "NOT_FOUND"
+    }
+  ],
+  "decisions": {
+    "translation_allowed": 0,
+    "redistribution_allowed": 0,
+    "license_scope_confirmed": 0,
+    "all_ten_manifest_records_remain_review": true
+  }
+}
