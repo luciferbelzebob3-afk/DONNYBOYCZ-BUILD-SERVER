@@ -9,7 +9,7 @@
     "translation_allowed": 0,
     "translation_review_required": 390,
     "translation_blocked": 0,
-    "manifest_metadata_fetched": 170,
+    "manifest_metadata_fetched": 180,
     "source_strings_extracted": 0
   },
   "allowed_applications": [],
@@ -5002,7 +5002,7 @@
         "non_catalog_apps/battery_reader/src/sha1_digest.h"
       ],
       "license_text_review": "NO_APP_ROOT_LICENSE_FOUND",
-      "reason": "Translation permission has not been established for the complete app source and embedded assets."
+      "reason": "Manifest metadata fetched; complete source, dependency and asset rights remain unverified. Translation stays REVIEW."
     },
     {
       "app_id": "bc_scanner_emulator",
@@ -5066,7 +5066,7 @@
         "non_catalog_apps/bt_hid_kodi/views/hid_keynote.h"
       ],
       "license_text_review": "NO_APP_ROOT_LICENSE_FOUND",
-      "reason": "Translation permission has not been established for the complete app source and embedded assets."
+      "reason": "Manifest metadata fetched; complete source, dependency and asset rights remain unverified. Translation stays REVIEW."
     },
     {
       "app_id": "calendar",
@@ -5090,7 +5090,7 @@
         "non_catalog_apps/calendar/views/calendar_year_picker.h"
       ],
       "license_text_review": "NO_APP_ROOT_LICENSE_FOUND",
-      "reason": "Translation permission has not been established for the complete app source and embedded assets."
+      "reason": "Manifest metadata fetched; complete source, dependency and asset rights remain unverified. Translation stays REVIEW."
     },
     {
       "app_id": "can_commander",
@@ -5148,7 +5148,7 @@
         "non_catalog_apps/can_tools/cantools_app.c"
       ],
       "license_text_review": "NO_APP_ROOT_LICENSE_FOUND",
-      "reason": "Translation permission has not been established for the complete app source and embedded assets."
+      "reason": "Manifest metadata fetched; complete source, dependency and asset rights remain unverified. Translation stays REVIEW."
     },
     {
       "app_id": "carrier_ac_remote",
@@ -5262,8 +5262,8 @@
         "non_catalog_apps/chess/views/flipchess_startscreen.c",
         "non_catalog_apps/chess/views/flipchess_startscreen.h"
       ],
-      "license_text_review": "NOT_CONTENT_REVIEWED",
-      "reason": "Translation permission has not been established for the complete app source and embedded assets."
+      "license_text_review": "TEXT_FETCHED_MIT_SCOPE_UNCONFIRMED",
+      "reason": "Manifest metadata fetched; complete source, dependency and asset rights remain unverified. Translation stays REVIEW."
     },
     {
       "app_id": "chess_clock",
@@ -5272,7 +5272,7 @@
         "non_catalog_apps/chess_clock/chess_clock.c"
       ],
       "license_text_review": "NO_APP_ROOT_LICENSE_FOUND",
-      "reason": "Translation permission has not been established for the complete app source and embedded assets."
+      "reason": "Manifest metadata fetched; complete source, dependency and asset rights remain unverified. Translation stays REVIEW."
     },
     {
       "app_id": "chief_cooker",
@@ -5332,8 +5332,8 @@
         "non_catalog_apps/chief_cooker/lib/ui/view/VariableItemListUiView.hpp",
         "non_catalog_apps/chief_cooker/lib/ui/view/item/UiVariableItem.hpp"
       ],
-      "license_text_review": "NOT_CONTENT_REVIEWED",
-      "reason": "Translation permission has not been established for the complete app source and embedded assets."
+      "license_text_review": "TEXT_FETCHED_MIT_SCOPE_UNCONFIRMED",
+      "reason": "Manifest metadata fetched; complete source, dependency and asset rights remain unverified. Translation stays REVIEW."
     },
     {
       "app_id": "citybloxx",
@@ -5346,8 +5346,8 @@
         "non_catalog_apps/citybloxx/manipulations.h",
         "non_catalog_apps/citybloxx/types.h"
       ],
-      "license_text_review": "NOT_CONTENT_REVIEWED",
-      "reason": "Translation permission has not been established for the complete app source and embedded assets."
+      "license_text_review": "TEXT_FETCHED_MIT_SCOPE_UNCONFIRMED",
+      "reason": "Manifest metadata fetched; complete source, dependency and asset rights remain unverified. Translation stays REVIEW."
     },
     {
       "app_id": "claude_remote_ble",
@@ -5356,7 +5356,7 @@
         "non_catalog_apps/claude_remote_ble/claude_remote.c"
       ],
       "license_text_review": "NO_APP_ROOT_LICENSE_FOUND",
-      "reason": "Translation permission has not been established for the complete app source and embedded assets."
+      "reason": "Manifest metadata fetched; complete source, dependency and asset rights remain unverified. Translation stays REVIEW."
     },
     {
       "app_id": "coffee_eeprom",
@@ -5367,7 +5367,7 @@
         "non_catalog_apps/coffee_eeprom/coffee_eeprom.c"
       ],
       "license_text_review": "NO_APP_ROOT_LICENSE_FOUND",
-      "reason": "Translation permission has not been established for the complete app source and embedded assets."
+      "reason": "Manifest metadata fetched; complete source, dependency and asset rights remain unverified. Translation stays REVIEW."
     },
     {
       "app_id": "combocracker",
