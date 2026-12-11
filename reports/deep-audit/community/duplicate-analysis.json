@@ -4,9 +4,10 @@
   "method": "Name matches are candidates only. Exact identity requires source_repository + source_commit + app_path. Manifest blob equality is a clue, not proof that complete app code/assets are identical.",
   "summary": {
     "name_duplicate_groups": 205,
-    "exact_source_identity_groups": 0,
+    "exact_source_identity_groups": "NOT_EVALUATED",
     "exact_code_duplicates_proven": 0,
-    "automatic_deletions": 0
+    "automatic_deletions": 0,
+    "note": "0 means none were proven by this pass; the full tuple-based source identity comparison and source-code hashing have not been performed."
   },
   "name_groups": [
     {
