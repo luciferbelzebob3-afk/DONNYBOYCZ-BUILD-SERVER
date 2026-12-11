@@ -8,14 +8,14 @@
   },
   "counts": {
     "applications": 390,
-    "manifest_contents_fetched": 160,
-    "license_texts_fetched": 80,
-    "applications_with_verified_license_text": 80,
-    "applications_with_resolved_upstream": 63,
+    "manifest_contents_fetched": 170,
+    "license_texts_fetched": 90,
+    "applications_with_verified_license_text": 90,
+    "applications_with_resolved_upstream": 67,
     "translation_allowed": 0,
     "redistribution_allowed": 0,
-    "source_files_fetched": 16,
-    "applications_with_manifest_url_metadata": 81
+    "source_files_fetched": 26,
+    "applications_with_manifest_url_metadata": 85
   },
   "limitations": "This register preserves all 390 inventory records. 160 distinct application.fam files belonging to inventoried applications and 80 app-root license texts have been fetched and reviewed at the pinned collection commit. Main source content was fetched for 16 applications. The dependency register separately records one additional App() plugin declaration nested in the POCSAG manifest. This is not a complete per-app audit: upstream provenance, full source scope, dependencies, assets and UI strings remain under review. Root GPL-3.0 is not inherited.",
   "applications": [
@@ -19134,8 +19134,8 @@
     },
     {
       "id": "allstar_firefly",
-      "name": null,
-      "author": null,
+      "name": "Allstar Firefly",
+      "author": "jlaughter",
       "upstream_url": null,
       "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe",
       "source_path": "non_catalog_apps/allstar_firefly",
@@ -19145,13 +19145,14 @@
         "non_catalog_apps/allstar_firefly/allstar_firefly.h",
         "non_catalog_apps/allstar_firefly/application.fam"
       ],
-      "license": "REVIEW_REQUIRED",
+      "license": "MIT",
       "license_evidence": {
         "app_license_path": "non_catalog_apps/allstar_firefly/LICENSE",
         "app_license_url": "https://github.com/xMasterX/all-the-plugins/blob/c6bb57f874a2f871209beea0382b765702f44ffe/non_catalog_apps/allstar_firefly/LICENSE",
         "collection_license": "GPL-3.0",
         "collection_license_scope": "repository-level only; not inherited by individual apps without evidence",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "app_license_blob_sha": "264773edce2de2913b605075d2010f13973889f0"
       },
       "dependencies": {
         "declared_requires": null,
@@ -19171,36 +19172,41 @@
           "non_catalog_apps/allstar_firefly/allstar_firefly.c",
           "non_catalog_apps/allstar_firefly/allstar_firefly.h"
         ],
-        "reason": "application.fam and source text were not individually parsed in this structural pass; license and asset scope require per-app verification"
+        "reason": "Manifest metadata, app-root license text and one main source file were fetched; exhaustive UI-string extraction and dependency/asset rights review remain incomplete."
       },
       "distribution": {
         "status": "REDISTRIBUTION_REVIEW_REQUIRED",
         "reason": "Per-app license text, upstream rights, asset rights and dependency obligations require individual review"
       },
       "unresolved_problems": [
-        "Author and upstream URL not yet extracted from application.fam/README metadata",
-        "Per-app license text not yet read and SPDX identifier not confirmed",
         "Text strings have not yet been extracted for translation",
         "Asset provenance/license not individually verified",
         "Vendored dependency license compatibility not fully resolved"
       ],
       "deep_audit": {
-        "manifest_content_review": "NOT_REVIEWED",
-        "manifest_blob_sha": null,
+        "manifest_content_review": "CONTENT_FETCHED_METADATA_EXTRACTED",
+        "manifest_blob_sha": "47c63605be8ee117b5c57dfe9eb65d132142193b",
         "upstream_url": null,
-        "license_text_review": "NOT_CONTENT_REVIEWED",
+        "license_text_review": "CONTENT_FETCHED_SPDX_IDENTIFIED",
         "translation_decision": "REVIEW",
         "redistribution_decision": "REVIEW",
         "asset_rights": "REVIEW",
         "dependency_review": "REVIEW",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "declared_requires": [],
+        "fap_libs": [],
+        "fap_private_libs": [],
+        "license_blob_sha": "264773edce2de2913b605075d2010f13973889f0",
+        "main_source_blob_sha": "bb9d9109989e05b715d47696809ddf43901d8d05",
+        "main_source_path": "non_catalog_apps/allstar_firefly/allstar_firefly.c",
+        "source_content_review": "CONTENT_FETCHED"
       }
     },
     {
       "id": "ami_tool",
-      "name": null,
-      "author": null,
-      "upstream_url": null,
+      "name": "AmiTool",
+      "author": "Firefox2100",
+      "upstream_url": "https://github.com/Firefox2100/ami-tool",
       "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe",
       "source_path": "non_catalog_apps/ami_tool",
       "application_manifest": "non_catalog_apps/ami_tool/application.fam",
@@ -19221,16 +19227,19 @@
         "non_catalog_apps/ami_tool/scenes/ami_tool_scene_read.c",
         "non_catalog_apps/ami_tool/scenes/ami_tool_scene_saved.c"
       ],
-      "license": "REVIEW_REQUIRED",
+      "license": "GPL-3.0",
       "license_evidence": {
         "app_license_path": "non_catalog_apps/ami_tool/LICENSE",
         "app_license_url": "https://github.com/xMasterX/all-the-plugins/blob/c6bb57f874a2f871209beea0382b765702f44ffe/non_catalog_apps/ami_tool/LICENSE",
         "collection_license": "GPL-3.0",
         "collection_license_scope": "repository-level only; not inherited by individual apps without evidence",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "app_license_blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
       },
       "dependencies": {
-        "declared_requires": null,
+        "declared_requires": [
+          "gui"
+        ],
         "vendored_libraries": [],
         "submodules": []
       },
@@ -19259,36 +19268,45 @@
           "non_catalog_apps/ami_tool/scenes/ami_tool_scene_read.c",
           "non_catalog_apps/ami_tool/scenes/ami_tool_scene_saved.c"
         ],
-        "reason": "application.fam and source text were not individually parsed in this structural pass; license and asset scope require per-app verification"
+        "reason": "Manifest metadata, app-root license text and one main source file were fetched; exhaustive UI-string extraction and dependency/asset rights review remain incomplete."
       },
       "distribution": {
         "status": "REDISTRIBUTION_REVIEW_REQUIRED",
         "reason": "Per-app license text, upstream rights, asset rights and dependency obligations require individual review"
       },
       "unresolved_problems": [
-        "Author and upstream URL not yet extracted from application.fam/README metadata",
-        "Per-app license text not yet read and SPDX identifier not confirmed",
         "Text strings have not yet been extracted for translation",
         "Asset provenance/license not individually verified",
         "Vendored dependency license compatibility not fully resolved"
       ],
       "deep_audit": {
-        "manifest_content_review": "NOT_REVIEWED",
-        "manifest_blob_sha": null,
-        "upstream_url": null,
-        "license_text_review": "NOT_CONTENT_REVIEWED",
+        "manifest_content_review": "CONTENT_FETCHED_METADATA_EXTRACTED",
+        "manifest_blob_sha": "2e4bd999af819ee1d9124ed0e67dcab8be992fbe",
+        "upstream_url": "https://github.com/Firefox2100/ami-tool",
+        "license_text_review": "CONTENT_FETCHED_SPDX_IDENTIFIED",
         "translation_decision": "REVIEW",
         "redistribution_decision": "REVIEW",
         "asset_rights": "REVIEW",
         "dependency_review": "REVIEW",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "declared_requires": [
+          "gui"
+        ],
+        "fap_libs": [
+          "mbedtls"
+        ],
+        "fap_private_libs": [],
+        "license_blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+        "main_source_blob_sha": "0e9405bd5b84c7e8cf1fcfaedb7bb1aee961fb62",
+        "main_source_path": "non_catalog_apps/ami_tool/ami_tool.c",
+        "source_content_review": "CONTENT_FETCHED"
       }
     },
     {
       "id": "badusb_msc",
-      "name": null,
-      "author": null,
-      "upstream_url": null,
+      "name": "BadUSB MSC",
+      "author": "ZombieDolphin",
+      "upstream_url": "https://github.com/ZombieDolphin/BadUSB_MSC",
       "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe",
       "source_path": "non_catalog_apps/badusb_msc",
       "application_manifest": "non_catalog_apps/badusb_msc/application.fam",
@@ -19338,16 +19356,21 @@
         "non_catalog_apps/badusb_msc/views/bad_usb_view.c",
         "non_catalog_apps/badusb_msc/views/bad_usb_view.h"
       ],
-      "license": "REVIEW_REQUIRED",
+      "license": "GPL-3.0",
       "license_evidence": {
         "app_license_path": "non_catalog_apps/badusb_msc/LICENSE",
         "app_license_url": "https://github.com/xMasterX/all-the-plugins/blob/c6bb57f874a2f871209beea0382b765702f44ffe/non_catalog_apps/badusb_msc/LICENSE",
         "collection_license": "GPL-3.0",
         "collection_license_scope": "repository-level only; not inherited by individual apps without evidence",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "app_license_blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
       },
       "dependencies": {
-        "declared_requires": null,
+        "declared_requires": [
+          "gui",
+          "dialogs",
+          "storage"
+        ],
         "vendored_libraries": [],
         "submodules": []
       },
@@ -19420,35 +19443,47 @@
           "non_catalog_apps/badusb_msc/views/bad_usb_view.c",
           "non_catalog_apps/badusb_msc/views/bad_usb_view.h"
         ],
-        "reason": "application.fam and source text were not individually parsed in this structural pass; license and asset scope require per-app verification"
+        "reason": "Manifest metadata, app-root license text and one main source file were fetched; exhaustive UI-string extraction and dependency/asset rights review remain incomplete."
       },
       "distribution": {
         "status": "REDISTRIBUTION_REVIEW_REQUIRED",
         "reason": "Per-app license text, upstream rights, asset rights and dependency obligations require individual review"
       },
       "unresolved_problems": [
-        "Author and upstream URL not yet extracted from application.fam/README metadata",
-        "Per-app license text not yet read and SPDX identifier not confirmed",
         "Text strings have not yet been extracted for translation",
         "Asset provenance/license not individually verified",
         "Vendored dependency license compatibility not fully resolved"
       ],
       "deep_audit": {
-        "manifest_content_review": "NOT_REVIEWED",
-        "manifest_blob_sha": null,
-        "upstream_url": null,
-        "license_text_review": "NOT_CONTENT_REVIEWED",
+        "manifest_content_review": "CONTENT_FETCHED_METADATA_EXTRACTED",
+        "manifest_blob_sha": "65c63e9a62eb29e8d34d1bc48ac7eab9648d5bb9",
+        "upstream_url": "https://github.com/ZombieDolphin/BadUSB_MSC",
+        "license_text_review": "CONTENT_FETCHED_SPDX_IDENTIFIED",
         "translation_decision": "REVIEW",
         "redistribution_decision": "REVIEW",
         "asset_rights": "REVIEW",
         "dependency_review": "REVIEW",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "declared_requires": [
+          "gui",
+          "dialogs",
+          "storage"
+        ],
+        "fap_libs": [
+          "assets",
+          "ble_profile"
+        ],
+        "fap_private_libs": [],
+        "license_blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+        "main_source_blob_sha": "b35a1086a96e2a97b2eaf2c9e3c7a3fd512bbc8c",
+        "main_source_path": "non_catalog_apps/badusb_msc/bad_usb_app.c",
+        "source_content_review": "CONTENT_FETCHED"
       }
     },
     {
       "id": "ballu_ac_remote",
-      "name": null,
-      "author": null,
+      "name": "Ballu",
+      "author": "xMasterX",
       "upstream_url": null,
       "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe",
       "source_path": "non_catalog_apps/ballu_ac_remote",
@@ -19469,13 +19504,14 @@
         "non_catalog_apps/ballu_ac_remote/views/ballu_setup_view.c",
         "non_catalog_apps/ballu_ac_remote/views/ballu_setup_view.h"
       ],
-      "license": "REVIEW_REQUIRED",
+      "license": "MIT",
       "license_evidence": {
         "app_license_path": "non_catalog_apps/ballu_ac_remote/LICENSE",
         "app_license_url": "https://github.com/xMasterX/all-the-plugins/blob/c6bb57f874a2f871209beea0382b765702f44ffe/non_catalog_apps/ballu_ac_remote/LICENSE",
         "collection_license": "GPL-3.0",
         "collection_license_scope": "repository-level only; not inherited by individual apps without evidence",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "app_license_blob_sha": "037f53bb1b4238eb07c345691fa50fd0416b91a2"
       },
       "dependencies": {
         "declared_requires": null,
@@ -19506,29 +19542,37 @@
           "non_catalog_apps/ballu_ac_remote/views/ballu_setup_view.c",
           "non_catalog_apps/ballu_ac_remote/views/ballu_setup_view.h"
         ],
-        "reason": "application.fam and source text were not individually parsed in this structural pass; license and asset scope require per-app verification"
+        "reason": "Manifest metadata, app-root license text and one main source file were fetched; exhaustive UI-string extraction and dependency/asset rights review remain incomplete."
       },
       "distribution": {
         "status": "REDISTRIBUTION_REVIEW_REQUIRED",
         "reason": "Per-app license text, upstream rights, asset rights and dependency obligations require individual review"
       },
       "unresolved_problems": [
-        "Author and upstream URL not yet extracted from application.fam/README metadata",
-        "Per-app license text not yet read and SPDX identifier not confirmed",
         "Text strings have not yet been extracted for translation",
         "Asset provenance/license not individually verified",
-        "Vendored dependency license compatibility not fully resolved"
+        "Vendored dependency license compatibility not fully resolved",
+        "MIT app-root license contains third-party license references (including LGPL-2.1 and ESPHome MIT/GPLv3); component-level coverage and source provenance remain unverified."
       ],
       "deep_audit": {
-        "manifest_content_review": "NOT_REVIEWED",
-        "manifest_blob_sha": null,
+        "manifest_content_review": "CONTENT_FETCHED_METADATA_EXTRACTED",
+        "manifest_blob_sha": "ddbd6998b2eec0385f4ed97071a11fe899a72471",
         "upstream_url": null,
-        "license_text_review": "NOT_CONTENT_REVIEWED",
+        "license_text_review": "CONTENT_FETCHED_SPDX_IDENTIFIED",
         "translation_decision": "REVIEW",
         "redistribution_decision": "REVIEW",
         "asset_rights": "REVIEW",
         "dependency_review": "REVIEW",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "declared_requires": [],
+        "fap_libs": [
+          "infrared"
+        ],
+        "fap_private_libs": [],
+        "license_blob_sha": "037f53bb1b4238eb07c345691fa50fd0416b91a2",
+        "main_source_blob_sha": "9f7e383d05ddac3b59732ae57653be8768c0a34a",
+        "main_source_path": "non_catalog_apps/ballu_ac_remote/ballu_ac_remote.c",
+        "source_content_review": "CONTENT_FETCHED"
       }
     },
     {
@@ -19617,8 +19661,8 @@
     },
     {
       "id": "bc_scanner_emulator",
-      "name": null,
-      "author": null,
+      "name": "BarCode ScannerE",
+      "author": "Igor Danilov",
       "upstream_url": null,
       "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe",
       "source_path": "non_catalog_apps/bc_scanner_emulator",
@@ -19640,16 +19684,22 @@
         "non_catalog_apps/bc_scanner_emulator/views/bc_scanner_view.c",
         "non_catalog_apps/bc_scanner_emulator/views/bc_scanner_view.h"
       ],
-      "license": "REVIEW_REQUIRED",
+      "license": "GPL-3.0",
       "license_evidence": {
         "app_license_path": "non_catalog_apps/bc_scanner_emulator/LICENSE",
         "app_license_url": "https://github.com/xMasterX/all-the-plugins/blob/c6bb57f874a2f871209beea0382b765702f44ffe/non_catalog_apps/bc_scanner_emulator/LICENSE",
         "collection_license": "GPL-3.0",
         "collection_license_scope": "repository-level only; not inherited by individual apps without evidence",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "app_license_blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
       },
       "dependencies": {
-        "declared_requires": null,
+        "declared_requires": [
+          "gui",
+          "dialogs",
+          "notification",
+          "rpc_start"
+        ],
         "vendored_libraries": [],
         "submodules": []
       },
@@ -19686,35 +19736,47 @@
           "non_catalog_apps/bc_scanner_emulator/views/bc_scanner_view.c",
           "non_catalog_apps/bc_scanner_emulator/views/bc_scanner_view.h"
         ],
-        "reason": "application.fam and source text were not individually parsed in this structural pass; license and asset scope require per-app verification"
+        "reason": "Manifest metadata, app-root license text and one main source file were fetched; exhaustive UI-string extraction and dependency/asset rights review remain incomplete."
       },
       "distribution": {
         "status": "REDISTRIBUTION_REVIEW_REQUIRED",
         "reason": "Per-app license text, upstream rights, asset rights and dependency obligations require individual review"
       },
       "unresolved_problems": [
-        "Author and upstream URL not yet extracted from application.fam/README metadata",
-        "Per-app license text not yet read and SPDX identifier not confirmed",
         "Text strings have not yet been extracted for translation",
         "Asset provenance/license not individually verified",
         "Vendored dependency license compatibility not fully resolved"
       ],
       "deep_audit": {
-        "manifest_content_review": "NOT_REVIEWED",
-        "manifest_blob_sha": null,
+        "manifest_content_review": "CONTENT_FETCHED_METADATA_EXTRACTED",
+        "manifest_blob_sha": "aed9f7656eb768a25ba897c361cc1afeff7dc8e8",
         "upstream_url": null,
-        "license_text_review": "NOT_CONTENT_REVIEWED",
+        "license_text_review": "CONTENT_FETCHED_SPDX_IDENTIFIED",
         "translation_decision": "REVIEW",
         "redistribution_decision": "REVIEW",
         "asset_rights": "REVIEW",
         "dependency_review": "REVIEW",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "declared_requires": [
+          "gui",
+          "dialogs",
+          "notification",
+          "rpc_start"
+        ],
+        "fap_libs": [
+          "assets"
+        ],
+        "fap_private_libs": [],
+        "license_blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+        "main_source_blob_sha": "0f95036ab7c67bdb0723ac086128f04cd5ef0b83",
+        "main_source_path": "non_catalog_apps/bc_scanner_emulator/bc_scanner_app.c",
+        "source_content_review": "CONTENT_FETCHED"
       }
     },
     {
       "id": "bettermouse",
-      "name": null,
-      "author": null,
+      "name": "Better Mouse",
+      "author": "timon",
       "upstream_url": null,
       "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe",
       "source_path": "non_catalog_apps/bettermouse",
@@ -19727,13 +19789,14 @@
         "non_catalog_apps/bettermouse/bm_settings.c",
         "non_catalog_apps/bettermouse/bm_settings.h"
       ],
-      "license": "REVIEW_REQUIRED",
+      "license": "GPL-3.0",
       "license_evidence": {
         "app_license_path": "non_catalog_apps/bettermouse/LICENSE",
         "app_license_url": "https://github.com/xMasterX/all-the-plugins/blob/c6bb57f874a2f871209beea0382b765702f44ffe/non_catalog_apps/bettermouse/LICENSE",
         "collection_license": "GPL-3.0",
         "collection_license_scope": "repository-level only; not inherited by individual apps without evidence",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "app_license_blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
       },
       "dependencies": {
         "declared_requires": null,
@@ -19769,36 +19832,41 @@
           "non_catalog_apps/bettermouse/bm_settings.c",
           "non_catalog_apps/bettermouse/bm_settings.h"
         ],
-        "reason": "application.fam and source text were not individually parsed in this structural pass; license and asset scope require per-app verification"
+        "reason": "Manifest metadata, app-root license text and one main source file were fetched; exhaustive UI-string extraction and dependency/asset rights review remain incomplete."
       },
       "distribution": {
         "status": "REDISTRIBUTION_REVIEW_REQUIRED",
         "reason": "Per-app license text, upstream rights, asset rights and dependency obligations require individual review"
       },
       "unresolved_problems": [
-        "Author and upstream URL not yet extracted from application.fam/README metadata",
-        "Per-app license text not yet read and SPDX identifier not confirmed",
         "Text strings have not yet been extracted for translation",
         "Asset provenance/license not individually verified",
         "Vendored dependency license compatibility not fully resolved"
       ],
       "deep_audit": {
-        "manifest_content_review": "NOT_REVIEWED",
-        "manifest_blob_sha": null,
+        "manifest_content_review": "CONTENT_FETCHED_METADATA_EXTRACTED",
+        "manifest_blob_sha": "e8ae678612da98eed092f9488976e204132e1843",
         "upstream_url": null,
-        "license_text_review": "NOT_CONTENT_REVIEWED",
+        "license_text_review": "CONTENT_FETCHED_SPDX_IDENTIFIED",
         "translation_decision": "REVIEW",
         "redistribution_decision": "REVIEW",
         "asset_rights": "REVIEW",
         "dependency_review": "REVIEW",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "declared_requires": [],
+        "fap_libs": [],
+        "fap_private_libs": [],
+        "license_blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+        "main_source_blob_sha": "887815e69edb001c4c19ee00a46b9754eb53fbb2",
+        "main_source_path": "non_catalog_apps/bettermouse/bettermouse.c",
+        "source_content_review": "CONTENT_FETCHED"
       }
     },
     {
       "id": "bounce",
-      "name": null,
-      "author": null,
-      "upstream_url": null,
+      "name": "Bounce",
+      "author": "Tom Varghese",
+      "upstream_url": "https://github.com/tomxposed/flipper-bounce",
       "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe",
       "source_path": "non_catalog_apps/bounce",
       "application_manifest": "non_catalog_apps/bounce/application.fam",
@@ -19807,16 +19875,21 @@
         "non_catalog_apps/bounce/bounce.c",
         "non_catalog_apps/bounce/levels.h"
       ],
-      "license": "REVIEW_REQUIRED",
+      "license": "MIT",
       "license_evidence": {
         "app_license_path": "non_catalog_apps/bounce/LICENSE",
         "app_license_url": "https://github.com/xMasterX/all-the-plugins/blob/c6bb57f874a2f871209beea0382b765702f44ffe/non_catalog_apps/bounce/LICENSE",
         "collection_license": "GPL-3.0",
         "collection_license_scope": "repository-level only; not inherited by individual apps without evidence",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "app_license_blob_sha": "13aeb71c6ecf1cacbcc9bc34b88164c0896a31d5"
       },
       "dependencies": {
-        "declared_requires": null,
+        "declared_requires": [
+          "gui",
+          "storage",
+          "notification"
+        ],
         "vendored_libraries": [],
         "submodules": []
       },
@@ -19833,29 +19906,38 @@
           "non_catalog_apps/bounce/bounce.c",
           "non_catalog_apps/bounce/levels.h"
         ],
-        "reason": "application.fam and source text were not individually parsed in this structural pass; license and asset scope require per-app verification"
+        "reason": "Manifest metadata, app-root license text and one main source file were fetched; exhaustive UI-string extraction and dependency/asset rights review remain incomplete."
       },
       "distribution": {
         "status": "REDISTRIBUTION_REVIEW_REQUIRED",
         "reason": "Per-app license text, upstream rights, asset rights and dependency obligations require individual review"
       },
       "unresolved_problems": [
-        "Author and upstream URL not yet extracted from application.fam/README metadata",
-        "Per-app license text not yet read and SPDX identifier not confirmed",
         "Text strings have not yet been extracted for translation",
         "Asset provenance/license not individually verified",
         "Vendored dependency license compatibility not fully resolved"
       ],
       "deep_audit": {
-        "manifest_content_review": "NOT_REVIEWED",
-        "manifest_blob_sha": null,
-        "upstream_url": null,
-        "license_text_review": "NOT_CONTENT_REVIEWED",
+        "manifest_content_review": "CONTENT_FETCHED_METADATA_EXTRACTED",
+        "manifest_blob_sha": "8539773645f123f9408106e696f799168c7d7c5b",
+        "upstream_url": "https://github.com/tomxposed/flipper-bounce",
+        "license_text_review": "CONTENT_FETCHED_SPDX_IDENTIFIED",
         "translation_decision": "REVIEW",
         "redistribution_decision": "REVIEW",
         "asset_rights": "REVIEW",
         "dependency_review": "REVIEW",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "declared_requires": [
+          "gui",
+          "storage",
+          "notification"
+        ],
+        "fap_libs": [],
+        "fap_private_libs": [],
+        "license_blob_sha": "13aeb71c6ecf1cacbcc9bc34b88164c0896a31d5",
+        "main_source_blob_sha": "dd53c5eee2b14a4ffc2e49d311cdae5221aa8cd2",
+        "main_source_path": "non_catalog_apps/bounce/bounce.c",
+        "source_content_review": "CONTENT_FETCHED"
       }
     },
     {
@@ -20041,7 +20123,7 @@
     },
     {
       "id": "can_commander",
-      "name": null,
+      "name": "CAN Commander",
       "author": null,
       "upstream_url": null,
       "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe",
@@ -20091,16 +20173,19 @@
         "non_catalog_apps/can_commander/views/dashboard/dashboard_metric.c",
         "non_catalog_apps/can_commander/views/dashboard/dashboard_read.c"
       ],
-      "license": "REVIEW_REQUIRED",
+      "license": "GPL-3.0",
       "license_evidence": {
         "app_license_path": "non_catalog_apps/can_commander/LICENSE",
         "app_license_url": "https://github.com/xMasterX/all-the-plugins/blob/c6bb57f874a2f871209beea0382b765702f44ffe/non_catalog_apps/can_commander/LICENSE",
         "collection_license": "GPL-3.0",
         "collection_license_scope": "repository-level only; not inherited by individual apps without evidence",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "app_license_blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
       },
       "dependencies": {
-        "declared_requires": null,
+        "declared_requires": [
+          "gui"
+        ],
         "vendored_libraries": [],
         "submodules": []
       },
@@ -20156,29 +20241,36 @@
           "non_catalog_apps/can_commander/views/dashboard/dashboard_metric.c",
           "non_catalog_apps/can_commander/views/dashboard/dashboard_read.c"
         ],
-        "reason": "application.fam and source text were not individually parsed in this structural pass; license and asset scope require per-app verification"
+        "reason": "Manifest metadata, app-root license text and one main source file were fetched; exhaustive UI-string extraction and dependency/asset rights review remain incomplete."
       },
       "distribution": {
         "status": "REDISTRIBUTION_REVIEW_REQUIRED",
         "reason": "Per-app license text, upstream rights, asset rights and dependency obligations require individual review"
       },
       "unresolved_problems": [
-        "Author and upstream URL not yet extracted from application.fam/README metadata",
-        "Per-app license text not yet read and SPDX identifier not confirmed",
         "Text strings have not yet been extracted for translation",
         "Asset provenance/license not individually verified",
         "Vendored dependency license compatibility not fully resolved"
       ],
       "deep_audit": {
-        "manifest_content_review": "NOT_REVIEWED",
-        "manifest_blob_sha": null,
+        "manifest_content_review": "CONTENT_FETCHED_METADATA_EXTRACTED",
+        "manifest_blob_sha": "a6813a5ce78eecc82e700be64dd5297b0f838b91",
         "upstream_url": null,
-        "license_text_review": "NOT_CONTENT_REVIEWED",
+        "license_text_review": "CONTENT_FETCHED_SPDX_IDENTIFIED",
         "translation_decision": "REVIEW",
         "redistribution_decision": "REVIEW",
         "asset_rights": "REVIEW",
         "dependency_review": "REVIEW",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "declared_requires": [
+          "gui"
+        ],
+        "fap_libs": [],
+        "fap_private_libs": [],
+        "license_blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+        "main_source_blob_sha": "a659d98ea16918e6f4cd1c44a6b6a9f25de5829e",
+        "main_source_path": "non_catalog_apps/can_commander/can_commander.c",
+        "source_content_review": "CONTENT_FETCHED"
       }
     },
     {
@@ -20245,8 +20337,8 @@
     },
     {
       "id": "carrier_ac_remote",
-      "name": null,
-      "author": null,
+      "name": "Carrier",
+      "author": "xMasterX",
       "upstream_url": null,
       "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe",
       "source_path": "non_catalog_apps/carrier_ac_remote",
@@ -20267,13 +20359,14 @@
         "non_catalog_apps/carrier_ac_remote/views/carrier_setup_view.c",
         "non_catalog_apps/carrier_ac_remote/views/carrier_setup_view.h"
       ],
-      "license": "REVIEW_REQUIRED",
+      "license": "MIT",
       "license_evidence": {
         "app_license_path": "non_catalog_apps/carrier_ac_remote/LICENSE",
         "app_license_url": "https://github.com/xMasterX/all-the-plugins/blob/c6bb57f874a2f871209beea0382b765702f44ffe/non_catalog_apps/carrier_ac_remote/LICENSE",
         "collection_license": "GPL-3.0",
         "collection_license_scope": "repository-level only; not inherited by individual apps without evidence",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "app_license_blob_sha": "037f53bb1b4238eb07c345691fa50fd0416b91a2"
       },
       "dependencies": {
         "declared_requires": null,
@@ -20304,36 +20397,44 @@
           "non_catalog_apps/carrier_ac_remote/views/carrier_setup_view.c",
           "non_catalog_apps/carrier_ac_remote/views/carrier_setup_view.h"
         ],
-        "reason": "application.fam and source text were not individually parsed in this structural pass; license and asset scope require per-app verification"
+        "reason": "Manifest metadata, app-root license text and one main source file were fetched; exhaustive UI-string extraction and dependency/asset rights review remain incomplete."
       },
       "distribution": {
         "status": "REDISTRIBUTION_REVIEW_REQUIRED",
         "reason": "Per-app license text, upstream rights, asset rights and dependency obligations require individual review"
       },
       "unresolved_problems": [
-        "Author and upstream URL not yet extracted from application.fam/README metadata",
-        "Per-app license text not yet read and SPDX identifier not confirmed",
         "Text strings have not yet been extracted for translation",
         "Asset provenance/license not individually verified",
-        "Vendored dependency license compatibility not fully resolved"
+        "Vendored dependency license compatibility not fully resolved",
+        "MIT app-root license contains third-party license references (including LGPL-2.1 and ESPHome MIT/GPLv3); component-level coverage and source provenance remain unverified."
       ],
       "deep_audit": {
-        "manifest_content_review": "NOT_REVIEWED",
-        "manifest_blob_sha": null,
+        "manifest_content_review": "CONTENT_FETCHED_METADATA_EXTRACTED",
+        "manifest_blob_sha": "037269f311f9ae5bc96c5b288f2a6009e31ef08c",
         "upstream_url": null,
-        "license_text_review": "NOT_CONTENT_REVIEWED",
+        "license_text_review": "CONTENT_FETCHED_SPDX_IDENTIFIED",
         "translation_decision": "REVIEW",
         "redistribution_decision": "REVIEW",
         "asset_rights": "REVIEW",
         "dependency_review": "REVIEW",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "declared_requires": [],
+        "fap_libs": [
+          "infrared"
+        ],
+        "fap_private_libs": [],
+        "license_blob_sha": "037f53bb1b4238eb07c345691fa50fd0416b91a2",
+        "main_source_blob_sha": "bd6a38ed4f9181cc2382a1f0aed7f21f4ae4f62f",
+        "main_source_path": "non_catalog_apps/carrier_ac_remote/carrier_ac_remote.c",
+        "source_content_review": "CONTENT_FETCHED"
       }
     },
     {
       "id": "cfs_tag_writer_plus",
-      "name": null,
-      "author": null,
-      "upstream_url": null,
+      "name": "CFS Tag Writer+",
+      "author": "BaniMun",
+      "upstream_url": "https://github.com/BaniMun/cfs-tag-writer",
       "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe",
       "source_path": "non_catalog_apps/cfs_tag_writer_plus",
       "application_manifest": "non_catalog_apps/cfs_tag_writer_plus/application.fam",
@@ -20393,13 +20494,14 @@
         "non_catalog_apps/cfs_tag_writer_plus/src/worker/cfs_nfc_worker.c",
         "non_catalog_apps/cfs_tag_writer_plus/src/worker/cfs_nfc_worker.h"
       ],
-      "license": "REVIEW_REQUIRED",
+      "license": "MIT",
       "license_evidence": {
         "app_license_path": "non_catalog_apps/cfs_tag_writer_plus/LICENSE",
         "app_license_url": "https://github.com/xMasterX/all-the-plugins/blob/c6bb57f874a2f871209beea0382b765702f44ffe/non_catalog_apps/cfs_tag_writer_plus/LICENSE",
         "collection_license": "GPL-3.0",
         "collection_license_scope": "repository-level only; not inherited by individual apps without evidence",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "app_license_blob_sha": "b61fa73aeaa3dcddba6b2f34997a160b7ef7195a"
       },
       "dependencies": {
         "declared_requires": null,
@@ -20482,29 +20584,36 @@
           "non_catalog_apps/cfs_tag_writer_plus/src/worker/cfs_nfc_worker.c",
           "non_catalog_apps/cfs_tag_writer_plus/src/worker/cfs_nfc_worker.h"
         ],
-        "reason": "application.fam and source text were not individually parsed in this structural pass; license and asset scope require per-app verification"
+        "reason": "Manifest metadata, app-root license text and one main source file were fetched; exhaustive UI-string extraction and dependency/asset rights review remain incomplete."
       },
       "distribution": {
         "status": "REDISTRIBUTION_REVIEW_REQUIRED",
         "reason": "Per-app license text, upstream rights, asset rights and dependency obligations require individual review"
       },
       "unresolved_problems": [
-        "Author and upstream URL not yet extracted from application.fam/README metadata",
-        "Per-app license text not yet read and SPDX identifier not confirmed",
         "Text strings have not yet been extracted for translation",
         "Asset provenance/license not individually verified",
         "Vendored dependency license compatibility not fully resolved"
       ],
       "deep_audit": {
-        "manifest_content_review": "NOT_REVIEWED",
-        "manifest_blob_sha": null,
-        "upstream_url": null,
-        "license_text_review": "NOT_CONTENT_REVIEWED",
+        "manifest_content_review": "CONTENT_FETCHED_METADATA_EXTRACTED",
+        "manifest_blob_sha": "e8acadd1f3c2f439352fcf1b32dcd99ac28d6ab2",
+        "upstream_url": "https://github.com/BaniMun/cfs-tag-writer",
+        "license_text_review": "CONTENT_FETCHED_SPDX_IDENTIFIED",
         "translation_decision": "REVIEW",
         "redistribution_decision": "REVIEW",
         "asset_rights": "REVIEW",
         "dependency_review": "REVIEW",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "declared_requires": [],
+        "fap_libs": [
+          "mbedtls"
+        ],
+        "fap_private_libs": [],
+        "license_blob_sha": "b61fa73aeaa3dcddba6b2f34997a160b7ef7195a",
+        "main_source_blob_sha": "5ca9a3d0d871481eae4396b4aa0f798dbce295ca",
+        "main_source_path": "non_catalog_apps/cfs_tag_writer_plus/src/core/cfs_scene.c",
+        "source_content_review": "CONTENT_FETCHED"
       }
     },
     {
