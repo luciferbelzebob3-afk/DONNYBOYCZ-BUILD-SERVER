@@ -51,76 +51,6 @@
       "asset_rights_conclusion": "REVIEW_REQUIRED"
     },
     {
-      "app_id": "dfc",
-      "revision": "c0fc24e66d843f6f7706ec544c61774cf764efb0",
-      "status": "NOT_AUDITED",
-      "assets": [],
-      "asset_rights_conclusion": "REVIEW_REQUIRED"
-    },
-    {
-      "app_id": "seos",
-      "revision": "790612c25288e754802adb749db1b93807d37a77",
-      "status": "NOT_AUDITED",
-      "assets": [],
-      "asset_rights_conclusion": "REVIEW_REQUIRED"
-    },
-    {
-      "app_id": "fcom",
-      "revision": "36fd7080ba98871b50ae6925feb50826dd8d3c7f",
-      "status": "NOT_AUDITED",
-      "assets": [],
-      "asset_rights_conclusion": "REVIEW_REQUIRED"
-    },
-    {
-      "app_id": "atm",
-      "revision": "ef2250c528edeecd3b92643017a3d81ca0fb3403",
-      "status": "NOT_AUDITED",
-      "assets": [],
-      "asset_rights_conclusion": "REVIEW_REQUIRED"
-    },
-    {
-      "app_id": "mfkey",
-      "revision": "223db798266e8fcd1eedf772ecee675bf4db2f2c",
-      "status": "NOT_AUDITED",
-      "assets": [],
-      "asset_rights_conclusion": "REVIEW_REQUIRED"
-    },
-    {
-      "app_id": "weebo",
-      "revision": "c22ef9edd1452ddf96dbd607849d72706094c472",
-      "status": "NOT_AUDITED",
-      "assets": [],
-      "asset_rights_conclusion": "REVIEW_REQUIRED"
-    },
-    {
-      "app_id": "emrtd",
-      "revision": "6790427cc4ee5e86fadab9914a3d19362c20306b",
-      "status": "NOT_AUDITED",
-      "assets": [],
-      "asset_rights_conclusion": "REVIEW_REQUIRED"
-    },
-    {
-      "app_id": "pod",
-      "revision": "bc7fadc8abd9431216324ed5af806bcc479ea8f1",
-      "status": "NOT_AUDITED",
-      "assets": [],
-      "asset_rights_conclusion": "REVIEW_REQUIRED"
-    },
-    {
-      "app_id": "passy",
-      "revision": "84820206d440499d4c4cdd40a95aa2f51f2993f2",
-      "status": "NOT_AUDITED",
-      "assets": [],
-      "asset_rights_conclusion": "REVIEW_REQUIRED"
-    },
-    {
-      "app_id": "ublox",
-      "revision": "1f47a5a8badd74a1d079eb7f0d1b10fb701e5fac",
-      "status": "NOT_AUDITED",
-      "assets": [],
-      "asset_rights_conclusion": "REVIEW_REQUIRED"
-    },
-    {
       "app_id": "quac",
       "revision": "a46cffc15fcd437587e9b013ccc21c9439c7ab5e",
       "status": "NOT_AUDITED",
@@ -707,60 +637,6 @@
       "status": "NOT_AUDITED",
       "assets": [],
       "asset_rights_conclusion": "REVIEW_REQUIRED"
-    },
-    {
-      "app_id": "dfc",
-      "revision": "c0fc24e66d843f6f7706ec544c61774cf764efb0",
-      "third_party_notice_path": "THIRD_PARTY_NOTICES.md",
-      "third_party_notice_blob_sha": "516c3294e6db4f8074d2809d987f92284cb125c9",
-      "assets": [
-        {
-          "path": "images/DolphinMafia_115x62.png",
-          "origin": "flipperdevices/flipperzero-firmware assets/icons/iButton",
-          "license": "GPL-3.0",
-          "provenance": "DECLARED_IN_PINNED_THIRD_PARTY_NOTICES",
-          "blob_sha": "NOT_FETCHED"
-        },
-        {
-          "path": "images/DolphinNice_96x59.png",
-          "origin": "flipperdevices/flipperzero-firmware assets/icons/iButton",
-          "license": "GPL-3.0",
-          "provenance": "DECLARED_IN_PINNED_THIRD_PARTY_NOTICES",
-          "blob_sha": "NOT_FETCHED"
-        },
-        {
-          "path": "images/Nfc_10px.png",
-          "origin": "flipperdevices/flipperzero-firmware assets/icons/Archive",
-          "license": "GPL-3.0",
-          "provenance": "DECLARED_IN_PINNED_THIRD_PARTY_NOTICES",
-          "blob_sha": "NOT_FETCHED"
-        },
-        {
-          "path": "images/RFIDDolphinReceive_97x61.png",
-          "origin": "flipperdevices/flipperzero-firmware assets/icons/RFID",
-          "license": "GPL-3.0",
-          "provenance": "DECLARED_IN_PINNED_THIRD_PARTY_NOTICES",
-          "blob_sha": "NOT_FETCHED"
-        },
-        {
-          "path": "images/RFIDDolphinSend_97x61.png",
-          "origin": "flipperdevices/flipperzero-firmware assets/icons/RFID",
-          "license": "GPL-3.0",
-          "provenance": "DECLARED_IN_PINNED_THIRD_PARTY_NOTICES",
-          "blob_sha": "NOT_FETCHED"
-        }
-      ],
-      "catalog_screenshots": {
-        "paths": [
-          ".catalog/screenshots/info.png",
-          ".catalog/screenshots/main_menu.png",
-          ".catalog/screenshots/read.png",
-          ".catalog/screenshots/card_info.png"
-        ],
-        "provenance": "MANIFEST_REFERENCED_NOT_FETCHED",
-        "rights": "UNKNOWN"
-      },
-      "asset_rights_conclusion": "The five inherited firmware images are explicitly attributed and identified as GPL-3.0 by pinned third-party notice; individual file blob hashes and exact firmware source commit remain unverified."
     }
   ]
 }
