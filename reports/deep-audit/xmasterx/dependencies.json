@@ -9,7 +9,7 @@
     "total_apps": 390,
     "reviewed_in_detail": 0,
     "unresolved": 390,
-    "manifest_metadata_reviewed": 8
+    "manifest_metadata_reviewed": 20
   },
   "submodules": [
     {
@@ -175,9 +175,189 @@
       ],
       "fap_libs": [],
       "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "brainfuck",
+      "manifest_blob_sha": "7205794e10a0b5f8729e980e0171420bc9828b5d",
+      "requires": [
+        "storage",
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "calculator",
+      "manifest_blob_sha": "1053842db6df109089d006af14e607f67ff57a72",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "counter",
+      "manifest_blob_sha": "df145823ebe889cdbbe1af6074637f2c94efc297",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "esubghz_chat",
+      "manifest_blob_sha": "3b543fb87ebe55c0104420ae9626be474b50dadf",
+      "requires": [
+        "gui",
+        "subghz"
+      ],
+      "fap_libs": [
+        "mbedtls"
+      ],
+      "fap_private_libs": [
+        "parity"
+      ],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "eth_troubleshooter",
+      "manifest_blob_sha": "13a81bb9706da82dfd0f10b1e44943f1dcaec112",
+      "requires": [
+        "gui",
+        "power"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [
+        "ioLibrary_Driver"
+      ],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "flipp_pomodoro",
+      "manifest_blob_sha": "970cc15d6f6e4bb7343a2ba7ebeec5bd0abd2634",
+      "requires": [
+        "gui",
+        "notification",
+        "dolphin"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "flipper-asteroids",
+      "manifest_blob_sha": "7bd93413b53c6a67890a442e659bc1c4dd743f78",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "flipper-dcf77",
+      "manifest_blob_sha": "0fee307b47fa453fac5781d97a02e08bce3deef8",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "flipper-flashlight",
+      "manifest_blob_sha": "e0d11cf5038da283ec20f73ddf0dd0464308fe3d",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "flipper-xbox-controller",
+      "manifest_blob_sha": "ad54f29f3cb8805980fdf691787b2c47fcbf9eed",
+      "requires": [
+        "gui",
+        "dialogs",
+        "infrared"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "flipper_analog_clock",
+      "manifest_blob_sha": "ec96c1bc9ba1b8797060dccf7ed1949887301fb6",
+      "requires": [],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "flipper_geiger",
+      "manifest_blob_sha": "bc214a82ba4bdaed2db5e4616424966b8e179bd7",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
     }
   ],
   "notes": [
-    "Eight application.fam files were fetched and their declared requires/fap_libs metadata recorded. This is not a full source-level dependency or vendored-license review; detailed dependency review remains open for all 390 apps."
+    "Eight application.fam files were fetched and their declared requires/fap_libs metadata recorded. This is not a full source-level dependency or vendored-license review; detailed dependency review remains open for all 390 apps.",
+    "eth_troubleshooter embeds an 81-file ioLibrary_Driver tree. Representative WIZnet source headers contain BSD-style terms; MQTTClient.c separately references EPL-1.0 and EDL-1.0. No LICENSE/LICENSE.txt/COPYING file was found at the checked vendor root paths. This dependency remains REVIEW_REQUIRED."
+  ],
+  "vendored_dependency_evidence": [
+    {
+      "app_id": "eth_troubleshooter",
+      "path": "apps_source_code/eth_troubleshooter/lib/ioLibrary_Driver",
+      "manifest_private_lib": "ioLibrary_Driver",
+      "inventory_source_files": 81,
+      "license_status": "MIXED_FILE_HEADER_NOTICES_REVIEW_REQUIRED",
+      "evidence": [
+        {
+          "file": "README.md",
+          "blob_sha": "3847c3aedbf7992cc5e4908829d0fb1086de6c65",
+          "finding": "Project describes WIZnet ioLibrary; no license terms found in inspected README text."
+        },
+        {
+          "file": "Ethernet/wizchip_conf.c",
+          "blob_sha": "4b0e0ff756f5aac6829bfc2bb57ae8bac31f5a9d",
+          "finding": "WIZnet copyright and BSD-style redistribution conditions in source header."
+        },
+        {
+          "file": "Ethernet/socket.c",
+          "blob_sha": "412a65d6d1dbeed126c279011430fdd529a59d48",
+          "finding": "WIZnet copyright and BSD-style redistribution conditions in source header."
+        },
+        {
+          "file": "Internet/DHCP/dhcp.c",
+          "blob_sha": "dee271032dad5d370d46b970843906d77fbb27f3",
+          "finding": "WIZnet copyright and BSD-style redistribution conditions in source header."
+        },
+        {
+          "file": "Internet/MQTT/MQTTClient.c",
+          "blob_sha": "6580aa1620ca94b4587fcc2cccb437597861359f",
+          "finding": "IBM copyright; source header references Eclipse Public License 1.0 and Eclipse Distribution License 1.0."
+        }
+      ],
+      "checked_paths": [
+        "lib/ioLibrary_Driver/LICENSE",
+        "lib/ioLibrary_Driver/LICENSE.txt",
+        "lib/ioLibrary_Driver/COPYING"
+      ],
+      "checked_paths_result": "NOT_FOUND",
+      "status": "REVIEW_REQUIRED",
+      "notes": [
+        "Mixed licensing notices indicate this vendor directory cannot be treated as one simple MIT/BSD license.",
+        "EPL-1.0 and EDL-1.0 texts were referenced by source header but not fetched into this audit.",
+        "Only representative source headers were checked; all 81 files and subcomponents remain to be inventoried."
+      ]
+    }
   ]
 }
