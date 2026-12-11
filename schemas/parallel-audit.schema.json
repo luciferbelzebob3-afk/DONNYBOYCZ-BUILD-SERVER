@@ -23,7 +23,7 @@
     },
     "audit_generated_at": {
       "type": "string",
-      "format": "date"
+      "format": "date-time"
     },
     "source_repository": {
       "type": "string",
@@ -42,6 +42,11 @@
       "items": {
         "$ref": "#/$defs/application"
       }
+    },
+    "source_metadata": {
+      "type": "object",
+      "description": "Original source audit metadata excluding application records",
+      "additionalProperties": true
     }
   },
   "$defs": {
