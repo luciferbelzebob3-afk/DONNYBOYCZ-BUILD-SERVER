@@ -17,7 +17,10 @@
     "unresolved": 95,
     "source_commits_with_license_file_checked": 11,
     "translation_license_candidates": 11,
-    "manifest_verified": 11
+    "manifest_verified": 11,
+    "catalog_manifest_paths_verified": 577,
+    "catalog_manifest_contents_fetched": 11,
+    "catalog_manifest_contents_pending": 566
   },
   "methodology": [
     "Manifest discovery is not exhaustive: 95 inherited Code Search candidates are not treated as the complete catalog inventory.",
@@ -100,7 +103,8 @@
           "path": "ham/icons/ham.png",
           "git_blob_sha": "c00bf553c911d5d586a60eb4fac804293a477636"
         }
-      ]
+      ],
+      "catalog_tree_blob_sha": "25222b66e6d3f6d737d8778408217a7418b2a3d1"
     },
     {
       "name": "dfc",
@@ -154,7 +158,8 @@
           "git_blob_sha": "5806edf5c3256d384e26cf1f0eb7c0edf4924f78",
           "url": "https://github.com/cindersocket/dfc-flipper/blob/c0fc24e66d843f6f7706ec544c61774cf764efb0/LICENSE"
         }
-      ]
+      ],
+      "catalog_tree_blob_sha": "976e961f0dbf48a5e6eb175b6c7e630c477590ba"
     },
     {
       "name": "seos",
@@ -208,7 +213,8 @@
           "git_blob_sha": "fb17bc5b233f663d876d3ce1aae537966e3d3c15",
           "url": "https://github.com/bettse/seos_compatible/blob/790612c25288e754802adb749db1b93807d37a77/LICENSE"
         }
-      ]
+      ],
+      "catalog_tree_blob_sha": "69e07bdcb6d5a54ef426efef9baa3f89d82e1e98"
     },
     {
       "name": "fcom",
@@ -262,7 +268,8 @@
           "git_blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
           "url": "https://github.com/TylerWilley/flipper-f-com/blob/36fd7080ba98871b50ae6925feb50826dd8d3c7f/LICENSE"
         }
-      ]
+      ],
+      "catalog_tree_blob_sha": "7200fc53b28f182b633d07c9ccc1c904f471d7ff"
     },
     {
       "name": "atm",
@@ -316,7 +323,8 @@
           "git_blob_sha": "beb6c02529a2c9b1324fa96c6988f0ca0bda8b8e",
           "url": "https://github.com/apfxtech/FlipperATM/blob/ef2250c528edeecd3b92643017a3d81ca0fb3403/LICENSE"
         }
-      ]
+      ],
+      "catalog_tree_blob_sha": "43c695747b427fca85318f73967f77315ef9acfd"
     },
     {
       "name": "mfkey",
@@ -370,7 +378,8 @@
           "git_blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
           "url": "https://github.com/flipperdevices/flipperzero-good-faps/blob/223db798266e8fcd1eedf772ecee675bf4db2f2c/LICENSE"
         }
-      ]
+      ],
+      "catalog_tree_blob_sha": "92ca288b1c10afd808eecab960a45be0d6b084dd"
     },
     {
       "name": "weebo",
@@ -424,7 +433,8 @@
           "git_blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
           "url": "https://github.com/bettse/weebo/blob/c22ef9edd1452ddf96dbd607849d72706094c472/LICENSE"
         }
-      ]
+      ],
+      "catalog_tree_blob_sha": "87c786f1064420f601dd1691a9ff5580cf530a44"
     },
     {
       "name": "emrtd",
@@ -478,7 +488,8 @@
           "git_blob_sha": "34ec11917dc56f7da9e209d0838e35824a69159c",
           "url": "https://github.com/filipsedivy/emrtd-flipperzero/blob/6790427cc4ee5e86fadab9914a3d19362c20306b/LICENSE"
         }
-      ]
+      ],
+      "catalog_tree_blob_sha": "da5632c60cfcf827d7baf44c063a5a30946db010"
     },
     {
       "name": "pod",
@@ -532,7 +543,8 @@
           "git_blob_sha": "d75e27c80d2fac662fd3c1e4b54b3b6232f50d97",
           "url": "https://github.com/thecoolguy2001/flipper-pod/blob/bc7fadc8abd9431216324ed5af806bcc479ea8f1/LICENSE"
         }
-      ]
+      ],
+      "catalog_tree_blob_sha": "de8e094a82863c97a86ace7bbdd2885df74d5199"
     },
     {
       "name": "passy",
@@ -586,7 +598,8 @@
           "git_blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
           "url": "https://github.com/bettse/passy/blob/84820206d440499d4c4cdd40a95aa2f51f2993f2/LICENSE"
         }
-      ]
+      ],
+      "catalog_tree_blob_sha": "c58dd8b4e2312c153e5bb3429134c4954807e530"
     },
     {
       "name": "ublox",
@@ -640,7 +653,8 @@
           "git_blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
           "url": "https://github.com/liamhays/ublox/blob/1f47a5a8badd74a1d079eb7f0d1b10fb701e5fac/LICENSE"
         }
-      ]
+      ],
+      "catalog_tree_blob_sha": "6ea42e95dc04a257d8979d9f75364d29ba4dd255"
     },
     {
       "name": "quac",
@@ -679,7 +693,8 @@
       "manifest_blob_sha": null,
       "source_subdir": null,
       "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "evidence": [],
+      "catalog_tree_blob_sha": "33f0942e0da9638c4cd086a6aaf82a70b13753c6"
     },
     {
       "name": "totp",
@@ -718,7 +733,8 @@
       "manifest_blob_sha": null,
       "source_subdir": null,
       "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "evidence": [],
+      "catalog_tree_blob_sha": "e72c095a5dafb43327bdece63b3f15efe7bbbf77"
     },
     {
       "name": "seader",
@@ -757,7 +773,8 @@
       "manifest_blob_sha": null,
       "source_subdir": null,
       "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "evidence": [],
+      "catalog_tree_blob_sha": "15c2a4b4b31de7816aae2b76393b806d47ce82b4"
     },
     {
       "name": "mtools",
@@ -796,7 +813,8 @@
       "manifest_blob_sha": null,
       "source_subdir": null,
       "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "evidence": [],
+      "catalog_tree_blob_sha": "1c19914617d90a735fc19665796dcb4c14f6e6ec"
     },
     {
       "name": "nfcurl",
@@ -835,7 +853,8 @@
       "manifest_blob_sha": null,
       "source_subdir": null,
       "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "evidence": [],
+      "catalog_tree_blob_sha": "e81683da00cc2bd535acd2d7de32dbb24ecfdb6c"
     },
     {
       "name": "doom",
@@ -874,7 +893,8 @@
       "manifest_blob_sha": null,
       "source_subdir": null,
       "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "evidence": [],
+      "catalog_tree_blob_sha": "41ef3a41a30f482bbbe90cffe832c90d5d7c8fbd"
     },
     {
       "name": "wave",
@@ -913,7 +933,8 @@
       "manifest_blob_sha": null,
       "source_subdir": null,
       "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "evidence": [],
+      "catalog_tree_blob_sha": "d411c18186db61678b9f5367b76154e956ead170"
     },
     {
       "name": "hazke",
@@ -952,7 +973,8 @@
       "manifest_blob_sha": null,
       "source_subdir": null,
       "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "evidence": [],
+      "catalog_tree_blob_sha": "4487866f82f24167b29bc9cdb74e1239e397e468"
     },
     {
       "name": "usping",
@@ -991,7 +1013,8 @@
       "manifest_blob_sha": null,
       "source_subdir": null,
       "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "evidence": [],
+      "catalog_tree_blob_sha": "5ffadd25f7c223b97dc204cb18893c481a381708"
     },
     {
       "name": "dcf77",
@@ -1030,7 +1053,8 @@
       "manifest_blob_sha": null,
       "source_subdir": null,
       "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "evidence": [],
+      "catalog_tree_blob_sha": "efdd6875e0fd88445340a032171d01bc12cf1bcf"
     },
     {
       "name": "udecard",
@@ -1069,7 +1093,8 @@
       "manifest_blob_sha": null,
       "source_subdir": null,
       "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "evidence": [],
+      "catalog_tree_blob_sha": "9a7965234405fd4fc0bf6ad1709f19d73386ab5e"
     },
     {
       "name": "clock",
@@ -1108,7 +1133,8 @@
       "manifest_blob_sha": null,
       "source_subdir": null,
       "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "evidence": [],
+      "catalog_tree_blob_sha": "b3049ceb8bd653ede0d9ab9c1b84c963c92aea9e"
     },
     {
       "name": "lishi",
@@ -1147,7 +1173,8 @@
       "manifest_blob_sha": null,
       "source_subdir": null,
       "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "evidence": [],
+      "catalog_tree_blob_sha": "3d9c5d08d6778d54662b8b6134b91c99f8f2e2c2"
     },
     {
       "name": "tasks",
@@ -1186,7 +1213,8 @@
       "manifest_blob_sha": null,
       "source_subdir": null,
       "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "evidence": [],
+      "catalog_tree_blob_sha": "de205df1735d133711df44ad5721f92895f9d76b"
     },
     {
       "name": "usb_ccb",
@@ -1225,7 +1253,8 @@
       "manifest_blob_sha": null,
       "source_subdir": null,
       "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "evidence": [],
+      "catalog_tree_blob_sha": "ea4cab28f0e8a9b46b8940d7aeccbfbba5733d74"
     },
     {
       "name": "paint",
@@ -1264,7 +1293,8 @@
       "manifest_blob_sha": null,
       "source_subdir": null,
       "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "evidence": [],
+      "catalog_tree_blob_sha": "7d3f2b9f065e503d375291ac2fa27abf1e34429d"
     },
     {
       "name": "tarot",
@@ -1303,7 +1333,8 @@
       "manifest_blob_sha": null,
       "source_subdir": null,
       "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "evidence": [],
+      "catalog_tree_blob_sha": "0e265b08ebe5b0a5ff6ffa02b3ab41e9a98dbc18"
     },
     {
       "name": "k2_rfid",
@@ -1342,7 +1373,8 @@
       "manifest_blob_sha": null,
       "source_subdir": null,
       "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "evidence": [],
+      "catalog_tree_blob_sha": "053e44f1392f37bfe43a332bdf7a7321b4b1216d"
     },
     {
       "name": "mh_z19",
@@ -1381,7 +1413,8 @@
       "manifest_blob_sha": null,
       "source_subdir": null,
       "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "evidence": [],
+      "catalog_tree_blob_sha": "2a2f7618f34cd7c8f67159452b34fa180651abbb"
     },
     {
       "name": "hid_usb",
@@ -1420,7 +1453,8 @@
       "manifest_blob_sha": null,
       "source_subdir": null,
       "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "evidence": [],
+      "catalog_tree_blob_sha": "18d140bcb7ffed6574ba5ad37c7d40469f61278c"
     },
     {
       "name": "airmon",
@@ -1459,7 +1493,8 @@
       "manifest_blob_sha": null,
       "source_subdir": null,
       "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "evidence": [],
+      "catalog_tree_blob_sha": "350353b64c82c08352fcb71f96820056cd635344"
     },
     {
       "name": "jiggler",
@@ -1498,7 +1533,8 @@
       "manifest_blob_sha": null,
       "source_subdir": null,
       "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "evidence": [],
+      "catalog_tree_blob_sha": "9601a37d42d140da288cc86a282aee308bf90f28"
     },
     {
       "name": "ghouls",
@@ -1537,7 +1573,8 @@
       "manifest_blob_sha": null,
       "source_subdir": null,
       "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "evidence": [],
+      "catalog_tree_blob_sha": "fb5b98d9cd139278c1efd2c9c2b5843698a70618"
     },
     {
       "name": "chess",
@@ -1576,7 +1613,8 @@
       "manifest_blob_sha": null,
       "source_subdir": null,
       "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "evidence": [],
+      "catalog_tree_blob_sha": "6741e6607a1223ee8d6c2fc2af35b7487c22e17a"
     },
     {
       "name": "z5flip",
@@ -1615,7 +1653,8 @@
       "manifest_blob_sha": null,
       "source_subdir": null,
       "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "evidence": [],
+      "catalog_tree_blob_sha": "fc4f02012c0a7919f73bfd821e5ef719c13aee93"
     },
     {
       "name": "avr_isp",
@@ -1654,7 +1693,8 @@
       "manifest_blob_sha": null,
       "source_subdir": null,
       "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "evidence": [],
+      "catalog_tree_blob_sha": "490c9863462aeff57485df827e4606b82f447a57"
     },
     {
       "name": "tetris",
@@ -1693,7 +1733,8 @@
       "manifest_blob_sha": null,
       "source_subdir": null,
       "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "evidence": [],
+      "catalog_tree_blob_sha": "50c5316c88b1cef1017c7265ddee21d716c53c60"
     },
     {
       "name": "yatzee",
@@ -1732,7 +1773,8 @@
       "manifest_blob_sha": null,
       "source_subdir": null,
       "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "evidence": [],
+      "catalog_tree_blob_sha": "41c46f6b02eb876c1d1ca76301d5da2b1707418b"
     },
     {
       "name": "bzzbzz",
@@ -1771,7 +1813,8 @@
       "manifest_blob_sha": null,
       "source_subdir": null,
       "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "evidence": [],
+      "catalog_tree_blob_sha": "adf82e4b3aec5884771aa0983dfdd65f8b713a98"
     },
     {
       "name": "radsens",
@@ -1810,7 +1853,8 @@
       "manifest_blob_sha": null,
       "source_subdir": null,
       "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "evidence": [],
+      "catalog_tree_blob_sha": "5c34a30b5abefe4dc8492c9d4737466fd3f8d983"
     },
     {
       "name": "picopass",
@@ -1849,7 +1893,8 @@
       "manifest_blob_sha": null,
       "source_subdir": null,
       "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "evidence": [],
+      "catalog_tree_blob_sha": "d23b49bb619d2c434f3a8c402bf4577cfbe5d644"
     },
     {
       "name": "bounce",
@@ -1888,7 +1933,8 @@
       "manifest_blob_sha": null,
       "source_subdir": null,
       "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "evidence": [],
+      "catalog_tree_blob_sha": "c4572781b6f16e8ef61ca9957c5fdd606841d8ef"
     },
     {
       "name": "tpms",
@@ -1927,7 +1973,8 @@
       "manifest_blob_sha": null,
       "source_subdir": null,
       "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "evidence": [],
+      "catalog_tree_blob_sha": "f02fdb782e164d47c336926d1acf6ae9304ccaa8"
     },
     {
       "name": "enigma",
@@ -1966,7 +2013,8 @@
       "manifest_blob_sha": null,
       "source_subdir": null,
       "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "evidence": [],
+      "catalog_tree_blob_sha": "ebe25efa4e730dded6c4b61f9afbe7ad05aafcce"
     },
     {
       "name": "kcline",
@@ -2005,7 +2053,8 @@
       "manifest_blob_sha": null,
       "source_subdir": null,
       "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "evidence": [],
+      "catalog_tree_blob_sha": "d9ae0df71aedb04ec8bce068588f4ba9c2f0f524"
     },
     {
       "name": "fred_fm",
@@ -2044,7 +2093,8 @@
       "manifest_blob_sha": null,
       "source_subdir": null,
       "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "evidence": [],
+      "catalog_tree_blob_sha": "a51170ab78900e0a1f551a52a07288dd84e06dc6"
     },
     {
       "name": "qrcode",
@@ -2083,7 +2133,8 @@
       "manifest_blob_sha": null,
       "source_subdir": null,
       "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "evidence": [],
+      "catalog_tree_blob_sha": "fe6392f1b13351c33885dc540589599caf4e4e58"
     },
     {
       "name": "ldtoypad",
@@ -2122,7 +2173,8 @@
       "manifest_blob_sha": null,
       "source_subdir": null,
       "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "evidence": [],
+      "catalog_tree_blob_sha": "d0ff61f476e8f9a33a78426ee0160f7b270d9e7c"
     },
     {
       "name": "phone_kb",
@@ -2161,7 +2213,8 @@
       "manifest_blob_sha": null,
       "source_subdir": null,
       "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "evidence": [],
+      "catalog_tree_blob_sha": "3a60ae5a1a6c7405259560e64527e8e50d413ca0"
     },
     {
       "name": "game15",
@@ -2200,7 +2253,8 @@
       "manifest_blob_sha": null,
       "source_subdir": null,
       "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "evidence": [],
+      "catalog_tree_blob_sha": "a5644126c4183574eea22f83cd7bb5c4d5e93744"
     },
     {
       "name": "pokemon",
@@ -2239,7 +2293,8 @@
       "manifest_blob_sha": null,
       "source_subdir": null,
       "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "evidence": [],
+      "catalog_tree_blob_sha": "d36e1813087446b7659715d3a9ca129b56126fe9"
     },
     {
       "name": "flipncgm",
@@ -2278,7 +2333,8 @@
       "manifest_blob_sha": null,
       "source_subdir": null,
       "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "evidence": [],
+      "catalog_tree_blob_sha": "1c9f5673473005b5295637e96c83e76ece808314"
     },
     {
       "name": "sudoku",
@@ -2317,7 +2373,8 @@
       "manifest_blob_sha": null,
       "source_subdir": null,
       "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "evidence": [],
+      "catalog_tree_blob_sha": "ccf6c7a46fb2f12ad7692cf0a26f48cd39bf7f25"
     },
     {
       "name": "brainy",
@@ -2356,7 +2413,8 @@
       "manifest_blob_sha": null,
       "source_subdir": null,
       "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "evidence": [],
+      "catalog_tree_blob_sha": "eab3a6f327196147398c55712240e91020c291d7"
     },
     {
       "name": "fmtx",
@@ -2395,7 +2453,8 @@
       "manifest_blob_sha": null,
       "source_subdir": null,
       "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "evidence": [],
+      "catalog_tree_blob_sha": "44c6516df53fe727ebc60ec8e382310a6c3779e9"
     },
     {
       "name": "unitemp",
@@ -2434,7 +2493,8 @@
       "manifest_blob_sha": null,
       "source_subdir": null,
       "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "evidence": [],
+      "catalog_tree_blob_sha": "164872a75ee72c17f959c1d6d59966273e9aa44a"
     },
     {
       "name": "flip_tdi",
@@ -2473,7 +2533,8 @@
       "manifest_blob_sha": null,
       "source_subdir": null,
       "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "evidence": [],
+      "catalog_tree_blob_sha": "4a6fe9e69ac4035de552ab9b70570249a7ac3173"
     },
     {
       "name": "4inrow",
@@ -2512,7 +2573,8 @@
       "manifest_blob_sha": null,
       "source_subdir": null,
       "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "evidence": [],
+      "catalog_tree_blob_sha": "3197329ceb6a54a6713de1c245575961fa4fcd60"
     },
     {
       "name": "canfdhs",
@@ -2551,7 +2613,8 @@
       "manifest_blob_sha": null,
       "source_subdir": null,
       "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "evidence": [],
+      "catalog_tree_blob_sha": "c6a700bbd2cedc2d3de9714b2dbe3bef73858f6a"
     },
     {
       "name": "myblab",
@@ -2590,7 +2653,8 @@
       "manifest_blob_sha": null,
       "source_subdir": null,
       "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "evidence": [],
+      "catalog_tree_blob_sha": "b95077a45f3abcca0301e050084dea3f766ccbce"
     },
     {
       "name": "holdem",
@@ -2629,7 +2693,8 @@
       "manifest_blob_sha": null,
       "source_subdir": null,
       "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "evidence": [],
+      "catalog_tree_blob_sha": "993ee1c1356a3d963a7b97caea2f28e98bb64741"
     },
     {
       "name": "nfc_eink",
@@ -2668,7 +2733,8 @@
       "manifest_blob_sha": null,
       "source_subdir": null,
       "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "evidence": [],
+      "catalog_tree_blob_sha": "5e728d26cd9c7e20db85540a13a37f9513d6b8a7"
     },
     {
       "name": "flibuddy",
@@ -2707,7 +2773,8 @@
       "manifest_blob_sha": null,
       "source_subdir": null,
       "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "evidence": [],
+      "catalog_tree_blob_sha": "622f71d12d74875b46dfe6b9980ea5c6ee50d691"
     },
     {
       "name": "flipbase",
@@ -2746,7 +2813,8 @@
       "manifest_blob_sha": null,
       "source_subdir": null,
       "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "evidence": [],
+      "catalog_tree_blob_sha": "d8529d9f0e127d53247355384242727d69741e4b"
     },
     {
       "name": "banana",
@@ -2785,7 +2853,8 @@
       "manifest_blob_sha": null,
       "source_subdir": null,
       "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "evidence": [],
+      "catalog_tree_blob_sha": "eba0a3b6dd6311f5028e4a8187bef30a58f55809"
     },
     {
       "name": "biovault",
@@ -2824,7 +2893,8 @@
       "manifest_blob_sha": null,
       "source_subdir": null,
       "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "evidence": [],
+      "catalog_tree_blob_sha": "0528583234b7963dad9c6aa036afaee6080334d3"
     },
     {
       "name": "counter",
@@ -2863,7 +2933,8 @@
       "manifest_blob_sha": null,
       "source_subdir": null,
       "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "evidence": [],
+      "catalog_tree_blob_sha": "64c49ec4e84875d607748e475869998c9322475d"
     },
     {
       "name": "sio2flip",
@@ -2902,7 +2973,8 @@
       "manifest_blob_sha": null,
       "source_subdir": null,
       "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "evidence": [],
+      "catalog_tree_blob_sha": "e7f3e0303b171d8066a00b09a4aa3d2f46f4fa5e"
     },
     {
       "name": "metroflip",
@@ -2941,7 +3013,8 @@
       "manifest_blob_sha": null,
       "source_subdir": null,
       "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "evidence": [],
+      "catalog_tree_blob_sha": "a7980737ebc18b9cc9ff777f6f4b1c18e828b5a1"
     },
     {
       "name": "max31855",
@@ -2980,7 +3053,8 @@
       "manifest_blob_sha": null,
       "source_subdir": null,
       "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "evidence": [],
+      "catalog_tree_blob_sha": "63e5a71e28345b4a9d4b31816403006328388ba2"
     },
     {
       "name": "spectre",
@@ -3019,7 +3093,8 @@
       "manifest_blob_sha": null,
       "source_subdir": null,
       "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "evidence": [],
+      "catalog_tree_blob_sha": "9eb14cee193a77731f0aa533d5c424505a9eec7d"
     },
     {
       "name": "nfc_login",
@@ -3058,7 +3133,8 @@
       "manifest_blob_sha": null,
       "source_subdir": null,
       "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "evidence": [],
+      "catalog_tree_blob_sha": "1ce8e1f37ba5769f45d7a047d1bbe1812403dd74"
     },
     {
       "name": "gps_nmea",
@@ -3097,7 +3173,8 @@
       "manifest_blob_sha": null,
       "source_subdir": null,
       "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "evidence": [],
+      "catalog_tree_blob_sha": "e3898b713176bea23f273d81cc313137f1092fa0"
     },
     {
       "name": "dap_link",
@@ -3136,7 +3213,8 @@
       "manifest_blob_sha": null,
       "source_subdir": null,
       "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "evidence": [],
+      "catalog_tree_blob_sha": "12b62bad989846758b4367b21ca17ba72df230c4"
     },
     {
       "name": "loratalk",
@@ -3175,7 +3253,8 @@
       "manifest_blob_sha": null,
       "source_subdir": null,
       "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "evidence": [],
+      "catalog_tree_blob_sha": "e1fb34f6ff1420aa23e90f1f401f912fbcf79df2"
     },
     {
       "name": "ocarina",
@@ -3214,7 +3293,8 @@
       "manifest_blob_sha": null,
       "source_subdir": null,
       "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "evidence": [],
+      "catalog_tree_blob_sha": "c34425752e18eb609a1fc3ce84e6c7bfd2db5768"
     },
     {
       "name": "nfc_tools",
@@ -3253,7 +3333,8 @@
       "manifest_blob_sha": null,
       "source_subdir": null,
       "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "evidence": [],
+      "catalog_tree_blob_sha": "8c8f567809d8eac715d939edceea4a9b1c447257"
     },
     {
       "name": "snake20",
@@ -3292,7 +3373,8 @@
       "manifest_blob_sha": null,
       "source_subdir": null,
       "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "evidence": [],
+      "catalog_tree_blob_sha": "9f66abbf730305e3c2eeef1027b0a64ac4270965"
     },
     {
       "name": "FM Radio",
@@ -3331,7 +3413,8 @@
       "manifest_blob_sha": null,
       "source_subdir": null,
       "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "evidence": [],
+      "catalog_tree_blob_sha": "507efdc089d9e87c3e1031c9640ab7ba5d6b0908"
     },
     {
       "name": "uhf_rfid",
@@ -3370,7 +3453,8 @@
       "manifest_blob_sha": null,
       "source_subdir": null,
       "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "evidence": [],
+      "catalog_tree_blob_sha": "02f79d50822d28c237d87e17925d268cda045e81"
     },
     {
       "name": "twentyq",
@@ -3409,7 +3493,8 @@
       "manifest_blob_sha": null,
       "source_subdir": null,
       "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "evidence": [],
+      "catalog_tree_blob_sha": "fda283f1cd980238d0bc098c00e20b1e823de2d4"
     },
     {
       "name": "i2ctools",
@@ -3448,7 +3533,8 @@
       "manifest_blob_sha": null,
       "source_subdir": null,
       "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "evidence": [],
+      "catalog_tree_blob_sha": "a9f701e224a09cf806c09dec9d203cadc5b64bfe"
     },
     {
       "name": "usb_cdrom",
@@ -3487,7 +3573,8 @@
       "manifest_blob_sha": null,
       "source_subdir": null,
       "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "evidence": [],
+      "catalog_tree_blob_sha": "24067c5258ebebd424f5f4fae7be473e6dcba814"
     },
     {
       "name": "nfc_magic",
@@ -3526,7 +3613,8 @@
       "manifest_blob_sha": null,
       "source_subdir": null,
       "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "evidence": [],
+      "catalog_tree_blob_sha": "5dda91fe5bfc61a0fb08a51a08c446f3e1738a98"
     },
     {
       "name": "vk_thermo",
@@ -3565,7 +3653,8 @@
       "manifest_blob_sha": null,
       "source_subdir": null,
       "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "evidence": [],
+      "catalog_tree_blob_sha": "2e504f89dded28804af9a77ac57ee63af2d83621"
     },
     {
       "name": "gitphin",
@@ -3604,7 +3693,8 @@
       "manifest_blob_sha": null,
       "source_subdir": null,
       "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "evidence": [],
+      "catalog_tree_blob_sha": "6e15ccf966c65479e5eea038c85a1b490d8b5025"
     },
     {
       "name": "blinker",
@@ -3643,7 +3733,8 @@
       "manifest_blob_sha": null,
       "source_subdir": null,
       "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "evidence": [],
+      "catalog_tree_blob_sha": "49e154c1f587ef8d953af3dff353b19aba94c16f"
     },
     {
       "name": "flipbip",
@@ -3682,7 +3773,8 @@
       "manifest_blob_sha": null,
       "source_subdir": null,
       "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "evidence": [],
+      "catalog_tree_blob_sha": "d5d7c96f9d9363a8b148e3f6d8b79a4cb6fa53d5"
     },
     {
       "name": "zeromesh",
@@ -3721,7 +3813,8 @@
       "manifest_blob_sha": null,
       "source_subdir": null,
       "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "evidence": [],
+      "catalog_tree_blob_sha": "e932a1311cb54f43277cd1bc7d694954182360c6"
     },
     {
       "name": "avr_updi",
@@ -3760,7 +3853,8 @@
       "manifest_blob_sha": null,
       "source_subdir": null,
       "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "evidence": [],
+      "catalog_tree_blob_sha": "c3cb2268a92ee134569aacdb304b1685ea897ec3"
     },
     {
       "name": "magspoof",
@@ -3799,7 +3893,8 @@
       "manifest_blob_sha": null,
       "source_subdir": null,
       "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "evidence": [],
+      "catalog_tree_blob_sha": "a662b41d140eca21d2679900f1dda905196a7272"
     },
     {
       "name": "flip_map",
@@ -3838,7 +3933,8 @@
       "manifest_blob_sha": null,
       "source_subdir": null,
       "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "evidence": [],
+      "catalog_tree_blob_sha": "01e0476bd165341bdd4d648123731c3e92f31491"
     },
     {
       "name": "hamcram",
@@ -3877,7 +3973,8 @@
       "manifest_blob_sha": null,
       "source_subdir": null,
       "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "evidence": [],
+      "catalog_tree_blob_sha": "aa471b40cf845cbee7464df176c8f80ffacc2ee7"
     },
     {
       "name": "drifter",
@@ -3916,7 +4013,2920 @@
       "manifest_blob_sha": null,
       "source_subdir": null,
       "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "evidence": [],
+      "catalog_tree_blob_sha": "bf7883dc409b63a48d23750d027f114a8ff35aa6"
     }
-  ]
+  ],
+  "catalog_inventory": {
+    "repository": "flipperdevices/flipper-application-catalog",
+    "revision": "40bb074ceff19981ebf0936eb751c43b101224a7",
+    "recursive_tree_truncated": false,
+    "tree_entries": 1513,
+    "manifest_count": 577,
+    "manifest_extension_counts": {
+      "yml": 577,
+      "yaml": 0
+    },
+    "category_counts": {
+      "Bluetooth": 19,
+      "GPIO": 131,
+      "Games": 133,
+      "Infrared": 32,
+      "Media": 26,
+      "NFC": 44,
+      "RFID": 7,
+      "Sub-GHz": 29,
+      "Tools": 130,
+      "USB": 24,
+      "iButton": 2
+    },
+    "inventory_status": "COMPLETE_PATH_AND_GIT_BLOB_SHA_INVENTORY; MANIFEST_CONTENT_NOT_YET_FETCHED_FOR_ALL_ENTRIES",
+    "manifests": [
+      {
+        "path": "applications/Bluetooth/android_keyboard_bridge/manifest.yml",
+        "git_blob_sha": "43f5fc2d99a75f0e8d72102b5afad318346df106",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Bluetooth/anki_remote/manifest.yml",
+        "git_blob_sha": "ff22ad06b1dddc79780e59e427a349e9708fca3c",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Bluetooth/ble_beacon/manifest.yml",
+        "git_blob_sha": "675ba040c950f1bc9c6484adbbb7f7aded80ace2",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Bluetooth/ble_clipboard/manifest.yml",
+        "git_blob_sha": "07fb1372424b9141d6d9f5650aa3b70d9b82bd01",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Bluetooth/bt_trigger/manifest.yml",
+        "git_blob_sha": "dd5e056753816f4b18b4462bb74a62a99eadda02",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Bluetooth/bthome/manifest.yml",
+        "git_blob_sha": "b70c054c87939bf6b2714277f14ac1f5f0f04495",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Bluetooth/claude_buddy/manifest.yml",
+        "git_blob_sha": "f0dabaf1a91f2d7c39424dcc53552afcb66f9e37",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Bluetooth/codex_meter/manifest.yml",
+        "git_blob_sha": "8a7e9325d4046260c1ce423a504396693d24876a",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Bluetooth/f0_claude_remote/manifest.yml",
+        "git_blob_sha": "c1408ca0c1199b492e5cabf63397b9f882d03941",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Bluetooth/findmy/manifest.yml",
+        "git_blob_sha": "31e684584963daf604534bef0628124e72197913",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Bluetooth/flight_monitor/manifest.yml",
+        "git_blob_sha": "61adc27c6fd31aeec4517817f5679e64fbeaf859",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Bluetooth/fliptok_live_chat/manifest.yml",
+        "git_blob_sha": "197eeb9e8bad271b1f81eb413f27378b12526aca",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Bluetooth/hid_ble/manifest.yml",
+        "git_blob_sha": "f22dfd877359c9bc757782f337efaaa77e2cac89",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Bluetooth/kindle_click/manifest.yml",
+        "git_blob_sha": "07b77fa5fe23cc2614c0f739e2a8fbb3c34edafe",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Bluetooth/kota/manifest.yml",
+        "git_blob_sha": "e774b525efd2d255fe8d533394d110e558c3d984",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Bluetooth/magicband_plus_lights/manifest.yml",
+        "git_blob_sha": "715ed60b74df817aca206d476cf285428ef06132",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Bluetooth/now_playing/manifest.yml",
+        "git_blob_sha": "8287b38353b3c23b95bef686062f281a69026283",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Bluetooth/pc_health_remote/manifest.yml",
+        "git_blob_sha": "91b4daf6447eac35b14d9c0758eebe518922210e",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Bluetooth/pc_monitor/manifest.yml",
+        "git_blob_sha": "327e81b23edafd45452930cb406511886610b465",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/24cxxprog/manifest.yml",
+        "git_blob_sha": "f91a7b17a535c43f03127e68af36122c323b05eb",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/401_digilab/manifest.yml",
+        "git_blob_sha": "b0cab29d38df1d83c59f284f04ff849770e3a23a",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/401_light_msg/manifest.yml",
+        "git_blob_sha": "444ecaec57ecbde987313a832712350f16ab7140",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/air_mouse/manifest.yml",
+        "git_blob_sha": "7ff9058c1cad06c448129a992e343ee577586616",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/airmon/manifest.yml",
+        "git_blob_sha": "350353b64c82c08352fcb71f96820056cd635344",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/alcohol_sensor/manifest.yml",
+        "git_blob_sha": "93a58ff914e0d5289809acdd574b16b12f84f106",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/avr_isp/manifest.yml",
+        "git_blob_sha": "490c9863462aeff57485df827e4606b82f447a57",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/avr_updi/manifest.yml",
+        "git_blob_sha": "c3cb2268a92ee134569aacdb304b1685ea897ec3",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/bme680_flipper_zero/manifest.yml",
+        "git_blob_sha": "cb8e8e9637cf09f1c3cdd7ce4777efec41f04847",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/camera_suite/manifest.yml",
+        "git_blob_sha": "bfdc4599c0d80f450fa6a92da3365ea319a23557",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/canfdhs/manifest.yml",
+        "git_blob_sha": "c6a700bbd2cedc2d3de9714b2dbe3bef73858f6a",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/catdriver/manifest.yml",
+        "git_blob_sha": "245929f4992f346af54a849ec646db101500343e",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/co2_detector_mh_z19/manifest.yml",
+        "git_blob_sha": "34507c922aa1a75a59b6fbd9a39f1aa6038b4217",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/co2_logger/manifest.yml",
+        "git_blob_sha": "ae54652c3bab5b28976f084c6aae638d5193deb7",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/dap_link/manifest.yml",
+        "git_blob_sha": "12b62bad989846758b4367b21ca17ba72df230c4",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/drmosfet_can/manifest.yml",
+        "git_blob_sha": "1a46c71b8aa36c65656d49d64644d5e4a1500f2f",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/esp32_wifi_marauder/manifest.yml",
+        "git_blob_sha": "4c48cc305f2ebf7e72f4199c6625a5769b17fccb",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/esp_flasher/manifest.yml",
+        "git_blob_sha": "09d1a3fcf857041031066cebd34be0c4b3de9411",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/eth_troubleshooter/manifest.yml",
+        "git_blob_sha": "bbe0d41f797d02c304c86c7f3a42d72711ff0da5",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/fake_chip_detector/manifest.yml",
+        "git_blob_sha": "f5e65f7155cfca6e10ab0fae8e1aa7b59dec028f",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/fcom/manifest.yml",
+        "git_blob_sha": "7200fc53b28f182b633d07c9ccc1c904f471d7ff",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/fencing_testbox/manifest.yml",
+        "git_blob_sha": "cb29fc831fd318785b27684d0269774abda4a2d9",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/flashlight/manifest.yml",
+        "git_blob_sha": "a037faa8ca3990d4e995df9d195dbf756144003b",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/flip_downloader/manifest.yml",
+        "git_blob_sha": "c72d17a115ba74f4b4e473b2f75242600f11e85c",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/flip_gemini/manifest.yml",
+        "git_blob_sha": "e17aa124493dd4751239ff43c0c62f09f97d8b73",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/flip_library/manifest.yml",
+        "git_blob_sha": "8c844392ac420301df0fb2a3fdb4001b71c3d0b7",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/flip_map/manifest.yml",
+        "git_blob_sha": "01e0476bd165341bdd4d648123731c3e92f31491",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/flip_rpi/manifest.yml",
+        "git_blob_sha": "bb20af0c6ca7992564d994ed095e8e4a625c102b",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/flip_social/manifest.yml",
+        "git_blob_sha": "7126410b6de667604b2cb1e4345b1e14e1674a59",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/flip_telegram/manifest.yml",
+        "git_blob_sha": "b531b72e80438433068204c5efdd9c2e67873161",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/flip_trader/manifest.yml",
+        "git_blob_sha": "ff99703ca1284cb593d3e8460975ff2d27cc5f9f",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/flip_weather/manifest.yml",
+        "git_blob_sha": "a44687f8a000a448d08af5150c7aff303326a6f4",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/flip_wifi/manifest.yml",
+        "git_blob_sha": "0e54f3203d5d1f64782af251741877d1273dab3e",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/flip_world/manifest.yml",
+        "git_blob_sha": "c6115350a29d77208f2ea8558f0e34b1ae5ac133",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/flipagotchi/manifest.yml",
+        "git_blob_sha": "a566b947d0f9be5e52d2e098b888a05b936f4dd9",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/flipboard_blinky/manifest.yml",
+        "git_blob_sha": "5186ad324740e3d20dd68c42743ccd448c99a05d",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/flipboard_keyboard/manifest.yml",
+        "git_blob_sha": "8af9ce044beacf3927c0fd2abe86c68387b77b66",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/flipboard_signal/manifest.yml",
+        "git_blob_sha": "c8765496bd06e07181174592e954d10a1fc95c82",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/flipboard_simon/manifest.yml",
+        "git_blob_sha": "cf24d2ab31090180860a8fbd638c8939b51a0ff7",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/flipper_blinker/manifest.yml",
+        "git_blob_sha": "71ce2581bb72d700480bdda8ec280330872fccb1",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/flipper_gb_printer/manifest.yml",
+        "git_blob_sha": "a68dd619a10b025f828d3eeba2cb352127ce39fa",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/flipper_geiger/manifest.yml",
+        "git_blob_sha": "727bae7c2df18e8339b92a4b9a4ef9f38e1059bb",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/flipper_http/manifest.yml",
+        "git_blob_sha": "52162f441dbd304e2c140220bf4a1e7343a84dda",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/flipper_spi_terminal/manifest.yml",
+        "git_blob_sha": "06d67e159bfa11bfadc9ae63c0f5d8c27e2e5c05",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/flipper_wifi_census/manifest.yml",
+        "git_blob_sha": "221bc5c737419da07559e5a95b9ab72e0238b288",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/flipperlog/manifest.yml",
+        "git_blob_sha": "ba095a4595570b9b46fa62e6c557d6395bf9e47b",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/flipperscope/manifest.yml",
+        "git_blob_sha": "98e13c3d5a00697578121cf0dafd9d8518ad658c",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/fm_radio/manifest.yml",
+        "git_blob_sha": "507efdc089d9e87c3e1031c9640ab7ba5d6b0908",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/fn_test/manifest.yml",
+        "git_blob_sha": "2fd0f87e15159f14dee807a7e7aaee483963b8f3",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/fred_fm/manifest.yml",
+        "git_blob_sha": "a51170ab78900e0a1f551a52a07288dd84e06dc6",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/free_roam/manifest.yml",
+        "git_blob_sha": "e92a43a45807980343423af42cbd4a43acbd0839",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/gbhobbytech_pot_tester/manifest.yml",
+        "git_blob_sha": "82b0db7abd5d9597ec736f31f8d0d7500a92e37a",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/gbhobbytech_servo_tester/manifest.yml",
+        "git_blob_sha": "f929aa44847720ec970a1121f382e0272794b0e7",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/gbhobbytech_sh1106_test/manifest.yml",
+        "git_blob_sha": "f2593d1b8c27aa3e3216db6baecfad8699c594c6",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/gemini_ia/manifest.yml",
+        "git_blob_sha": "3866055168945993a2ee2842f068258bf16a46c7",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/ghost_esp/manifest.yml",
+        "git_blob_sha": "e111a536322c9c015454c5004e3dde1c7581ef57",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/ghostwatch/manifest.yml",
+        "git_blob_sha": "f9d8a34eccd5fba57d09e1c5d7cc7ebe31f4e3fd",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/ghouls/manifest.yml",
+        "git_blob_sha": "fb5b98d9cd139278c1efd2c9c2b5843698a70618",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/gpio_7segment_output/manifest.yml",
+        "git_blob_sha": "5c07d6a08a17b20435690efb618c97a25b4aaaa2",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/gpio_controller/manifest.yml",
+        "git_blob_sha": "069052849c855e1d1c6075a88919a955bf493e6c",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/gpio_explorer_app/manifest.yml",
+        "git_blob_sha": "7e31e0f6c5c5a6bccaf9f231fcc5b192fd3035df",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/gpio_reader/manifest.yml",
+        "git_blob_sha": "065ac45b6e1e875c967c5a5c5427e1450235c8e7",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/gpio_sentry_safe/manifest.yml",
+        "git_blob_sha": "a4e6d011360a1c8d235a2c9d99feb5c9aa5be7ed",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/gps_nmea/manifest.yml",
+        "git_blob_sha": "e3898b713176bea23f273d81cc313137f1092fa0",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/hotspot_arcade/manifest.yml",
+        "git_blob_sha": "a2e1885289c1c08f3e21fb58592c752186702469",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/i2c_tools_cli/manifest.yml",
+        "git_blob_sha": "1b528b682bf54ded01b063fcb4b88786840a90c3",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/i2ctools/manifest.yml",
+        "git_blob_sha": "a9f701e224a09cf806c09dec9d203cadc5b64bfe",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/ina_meter/manifest.yml",
+        "git_blob_sha": "990449d57f4ed579eaca1df65be1db04621f19b0",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/lan_tester/manifest.yml",
+        "git_blob_sha": "a541b83f491cd0a13f3e41cf8b4ed3e1cecd37c9",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/ld2410_human_detector/manifest.yml",
+        "git_blob_sha": "897606ca796b8ba8254f99fdb293addef7f7775e",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/lightmeter/manifest.yml",
+        "git_blob_sha": "58a5435ab09783b5e239bc18bfb3ecec359f0714",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/logic_analyzer/manifest.yml",
+        "git_blob_sha": "b331f9a4ddf5add16d4024a93e193caaf444724c",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/longwave_clock/manifest.yml",
+        "git_blob_sha": "0660eb907ea5c5524b75790df48be236440e62ef",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/loratalk/manifest.yml",
+        "git_blob_sha": "e1fb34f6ff1420aa23e90f1f401f912fbcf79df2",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/magspoof/manifest.yml",
+        "git_blob_sha": "a662b41d140eca21d2679900f1dda905196a7272",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/malveke_gb_cartridge/manifest.yml",
+        "git_blob_sha": "6f040c69f25732c6889a6988800f8f3932927073",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/malveke_gb_link_camera/manifest.yml",
+        "git_blob_sha": "26578b47649388e3834ded3b9c8ae069725460fc",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/malveke_gb_live_camera/manifest.yml",
+        "git_blob_sha": "586286e4b4610950fe7392fd916db9211a4b5f60",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/malveke_gb_photo/manifest.yml",
+        "git_blob_sha": "208e92d32febdc749ca154358dc409fc34443d0a",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/malveke_gba_cartridge/manifest.yml",
+        "git_blob_sha": "357f853acad80d7fb447416b3e52771cebb4c565",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/marauder_gui/manifest.yml",
+        "git_blob_sha": "e9d626cb03191b2fdb2b86a2848314d367400043",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/max31855/manifest.yml",
+        "git_blob_sha": "63e5a71e28345b4a9d4b31816403006328388ba2",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/mh_z19/manifest.yml",
+        "git_blob_sha": "2a2f7618f34cd7c8f67159452b34fa180651abbb",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/mhz19_uart/manifest.yml",
+        "git_blob_sha": "b7d122494d9b2c5416f10b5985dfebdee17cc7fa",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/moisture_sensor/manifest.yml",
+        "git_blob_sha": "5de82367f89bd7234cfdde2484712e5dc319ad0d",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/nearby_files/manifest.yml",
+        "git_blob_sha": "4f9cc4f8d0965e5ff8b1d97f0d38fd4f3b2864ba",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/noptel_lrf_sampler/manifest.yml",
+        "git_blob_sha": "80fa367efcf51558dc57ea7873f239ed88b48532",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/nrf24channelscanner/manifest.yml",
+        "git_blob_sha": "a8b7b5c0e88c5378754fd7ed33638df7bf142270",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/pir_hc_sr501_alarm/manifest.yml",
+        "git_blob_sha": "8ca14783e73bc7e8492a3cb78b69c25f9e0d49a8",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/pokemon/manifest.yml",
+        "git_blob_sha": "d36e1813087446b7659715d3a9ca129b56126fe9",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/radar_scanner/manifest.yml",
+        "git_blob_sha": "55d8a7ec652be16792c77cc256fcecfcc5d5b854",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/radsens/manifest.yml",
+        "git_blob_sha": "5c34a30b5abefe4dc8492c9d4737466fd3f8d983",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/sd_spi_app/manifest.yml",
+        "git_blob_sha": "77dc30f5c8d27abeb853d82172040e5cef56c345",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/servo_motor/manifest.yml",
+        "git_blob_sha": "51b02e6782f54d0a21bb0b092094629b9e001fc9",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/servotester/manifest.yml",
+        "git_blob_sha": "462553b5fef2be7ce8548b77ff02836401e21a72",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/servotesterapp/manifest.yml",
+        "git_blob_sha": "073ba2bc655d8578d75a1f5149f07707d74c473c",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/signal_generator/manifest.yml",
+        "git_blob_sha": "1077afeb5ee6f6979fa2f46d82ae0c7533af7b68",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/simultaneous_rfid_reader/manifest.yml",
+        "git_blob_sha": "6a0cf76d8b16a7bd49a162f016a5ece1157c8651",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/sio2flip/manifest.yml",
+        "git_blob_sha": "e7f3e0303b171d8066a00b09a4aa3d2f46f4fa5e",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/smart_home/manifest.yml",
+        "git_blob_sha": "f9bc120a7c8954844519cadfeb9c0e578e65554c",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/spi_mem_manager/manifest.yml",
+        "git_blob_sha": "dcd382b868fd008bbc3fceaf407cd4c4876b52fc",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/ssd1306_test/manifest.yml",
+        "git_blob_sha": "f6ac9c9e5a1b5fdc38791602974a7ade75e37343",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/ssh_runner/manifest.yml",
+        "git_blob_sha": "82e018ff984e238bd21533ffdee152ab999f5fb0",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/stepcounter/manifest.yml",
+        "git_blob_sha": "2bde345a93e27057efe178fe4c413dc5d05ac173",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/swd_probe/manifest.yml",
+        "git_blob_sha": "c7d7b2e032dba6824cef422f18d1e11c49057e0b",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/telink_sws/manifest.yml",
+        "git_blob_sha": "4dda964743a7b8a125a23b586b0784d52789d1fb",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/tesla_mod/manifest.yml",
+        "git_blob_sha": "f8522a52f3060eda5827ef55ead12ae0cd9c0eec",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/uart_logger/manifest.yml",
+        "git_blob_sha": "5a71939d3cbcbcfe0512449c32e5b5551f916a43",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/uart_terminal/manifest.yml",
+        "git_blob_sha": "4e66a5a3fda19de0be070b117610f61d01df5532",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/ublox/manifest.yml",
+        "git_blob_sha": "6ea42e95dc04a257d8979d9f75364d29ba4dd255",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/uhf_expansion/manifest.yml",
+        "git_blob_sha": "4be967c0ac402a72cd05eb13957e5d47a6f2c210",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/uhf_rfid/manifest.yml",
+        "git_blob_sha": "02f79d50822d28c237d87e17925d268cda045e81",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/unitemp/manifest.yml",
+        "git_blob_sha": "164872a75ee72c17f959c1d6d59966273e9aa44a",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/usping/manifest.yml",
+        "git_blob_sha": "5ffadd25f7c223b97dc204cb18893c481a381708",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/uv_meter_as7331/manifest.yml",
+        "git_blob_sha": "c96df6bd1eac7afa94eecdc4711b7f9fbf6654f5",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/veml7700luxmeter/manifest.yml",
+        "git_blob_sha": "977bb8bc61828138ece1ac7d7ba0a2eb7f8abb53",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/vgm_air_mouse/manifest.yml",
+        "git_blob_sha": "33faea1d8c5dd1cfe60c52867ed015dc061a153c",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/vgm_game_remote/manifest.yml",
+        "git_blob_sha": "ba329bb8c451dd025d7605057e8752c48e52ac4f",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/video_game_module_console/manifest.yml",
+        "git_blob_sha": "7ca5f95c1e150056252d7a65f411fa5fef9845fd",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/water_sensor_reader/manifest.yml",
+        "git_blob_sha": "8181a78a4797187e9a28b89b3d2ad5d318d8e176",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/web_crawler/manifest.yml",
+        "git_blob_sha": "4c7a7c46e94ae2752b1baf1539a26553a02d4602",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/wiegand_reader/manifest.yml",
+        "git_blob_sha": "126368c50752ac3e51b56fe27107930ae03bc084",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/wifi_internet_watch/manifest.yml",
+        "git_blob_sha": "7818a45631f19cb951fe52351e44c6b735d3db5b",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/wire_tester/manifest.yml",
+        "git_blob_sha": "73c6fc1cea897acd86755216fc5d9512bfa757c6",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/wol_flipper/manifest.yml",
+        "git_blob_sha": "9e9737d6cd233621ce6f557004f9d93af8a08ab1",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/ws2812b_tester_app/manifest.yml",
+        "git_blob_sha": "3d0f7e87bfe8b22d4268b338be21f28e433df40d",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/xbox_postcode_reader/manifest.yml",
+        "git_blob_sha": "dfe3677d00bfaf13f151fb1e860e2390c8d455c1",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/yrm100x_pro/manifest.yml",
+        "git_blob_sha": "b252f32dfd5fe13beb5bbd5c270347adfe6a7df7",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/z5flip/manifest.yml",
+        "git_blob_sha": "fc4f02012c0a7919f73bfd821e5ef719c13aee93",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/zeitraffer/manifest.yml",
+        "git_blob_sha": "07c1c1e48d2a4977758ff5b542434df2acf95d19",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/GPIO/zeromesh/manifest.yml",
+        "git_blob_sha": "e932a1311cb54f43277cd1bc7d694954182360c6",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/4inrow/manifest.yml",
+        "git_blob_sha": "3197329ceb6a54a6713de1c245575961fa4fcd60",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/air_arkanoid/manifest.yml",
+        "git_blob_sha": "0368896613d8c165dc62ab3e198f9aa1aa6210a8",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/air_labyrinth/manifest.yml",
+        "git_blob_sha": "95466d606d211d93844ffe002e31b9cc6dae0fc9",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/apple_grabber/manifest.yml",
+        "git_blob_sha": "3c79cfdf3a2019e633f492faf77d1448d62df4ae",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/arddrivin/manifest.yml",
+        "git_blob_sha": "6db583ad9f5452ee6be3f4b5a41785e837718995",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/ardugolf/manifest.yml",
+        "git_blob_sha": "d888f83017f998f21afe000a45d282aa7226b4df",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/arduventure/manifest.yml",
+        "git_blob_sha": "7bab4821446f431c553dc741b424da6621f1502c",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/arkanoid/manifest.yml",
+        "git_blob_sha": "0285fc11d81ad1ea9217a1ee96088e225b3666e7",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/asteroids/manifest.yml",
+        "git_blob_sha": "351d952a1e991a25ef701888e53083eff70ebb3a",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/banana/manifest.yml",
+        "git_blob_sha": "eba0a3b6dd6311f5028e4a8187bef30a58f55809",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/beepback/manifest.yml",
+        "git_blob_sha": "0b3f078f3feb74f40128c88a66436f400c06f9b0",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/bomberduck/manifest.yml",
+        "git_blob_sha": "0a988cbb84ebddffde2bb49180a3958169964ad3",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/bounce/manifest.yml",
+        "git_blob_sha": "c4572781b6f16e8ef61ca9957c5fdd606841d8ef",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/brainy/manifest.yml",
+        "git_blob_sha": "eab3a6f327196147398c55712240e91020c291d7",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/bzzbzz/manifest.yml",
+        "git_blob_sha": "adf82e4b3aec5884771aa0983dfdd65f8b713a98",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/catacombs/manifest.yml",
+        "git_blob_sha": "e3085f2f8cd6bb18daa39dc299487a1b9cf97878",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/celebrity/manifest.yml",
+        "git_blob_sha": "55afbfaede72842fa92ad4db6e72d481e9b74701",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/cell_lab/manifest.yml",
+        "git_blob_sha": "97f6e7105d2c66c141577792fe7a7117d3a90437",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/checkers/manifest.yml",
+        "git_blob_sha": "e5d5c3b1fe8cc8933d676ce1c4618ffcff6b4ec6",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/chess/manifest.yml",
+        "git_blob_sha": "6741e6607a1223ee8d6c2fc2af35b7487c22e17a",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/cidr_challenge/manifest.yml",
+        "git_blob_sha": "24137e8f0a1f180dd30b015f858f91d5dfe0b32a",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/citybloxx/manifest.yml",
+        "git_blob_sha": "3f5e39679961b601272dacd95583f427b9adbd64",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/cobalt_dungeon_zero/manifest.yml",
+        "git_blob_sha": "0ac33c1223190c544394b16b0ff577d278bc7e93",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/color_guess/manifest.yml",
+        "git_blob_sha": "684b3d7c05a0b020b49fb8435781f539c28749b8",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/countdown/manifest.yml",
+        "git_blob_sha": "c55bc36b4857868f13853cd0480a3074286b205a",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/cribbage_calc/manifest.yml",
+        "git_blob_sha": "89b564678903167d2fb9d83ef8599baabe219a13",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/deadzone/manifest.yml",
+        "git_blob_sha": "65ed48dd850e98fae4c811c41fe6449bd1445256",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/dice_app/manifest.yml",
+        "git_blob_sha": "7a46ae7c8582589a3e15e6c1027d107f33c220b2",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/digital_kaleidoscope/manifest.yml",
+        "git_blob_sha": "b3ba6d4f13a230836cabf05f25a46a3ab89fea6e",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/dolphin_dash/manifest.yml",
+        "git_blob_sha": "b80ac929f7a8cbb91102233ec96a3266a249c04f",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/doom/manifest.yml",
+        "git_blob_sha": "41ef3a41a30f482bbbe90cffe832c90d5d7c8fbd",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/dragotchi/manifest.yml",
+        "git_blob_sha": "660cf069c6ca41a0d24c6a6461176cc2e42c35cd",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/drifter/manifest.yml",
+        "git_blob_sha": "bf7883dc409b63a48d23750d027f114a8ff35aa6",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/eightball/manifest.yml",
+        "git_blob_sha": "fef22c8814525447e2c7d467840e01c36d0933ed",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/elementis_zeta/manifest.yml",
+        "git_blob_sha": "7dfba743578557dab5f1bfea89a31332ca110438",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/fighterjet/manifest.yml",
+        "git_blob_sha": "c5ba60cd7016aa29498bb9acd19bda7732224838",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/flappy_bird/manifest.yml",
+        "git_blob_sha": "be579c0faa33b7d623f4ad546ffae01f3ae2adb7",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/flight_assault/manifest.yml",
+        "git_blob_sha": "0bf59f6dc89fa40714c4dee691162f29f5bf98ec",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/flipcraft/manifest.yml",
+        "git_blob_sha": "1c854686a70bfb9c1b205c9da0bf1d051005614b",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/flipjump/manifest.yml",
+        "git_blob_sha": "b88ed42d398addfca49714608d465963afa2c566",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/flipper_avocado_zero/manifest.yml",
+        "git_blob_sha": "de51eed878d5f9062588e6e910f0961c6cac0adf",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/flipper_gurpil/manifest.yml",
+        "git_blob_sha": "50a1201a721a27c889499956de0845b6f7e6b24f",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/flipper_hero/manifest.yml",
+        "git_blob_sha": "2044ea8427dc2853cfd71bc417446830254dc4e4",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/flipper_impostor_game/manifest.yml",
+        "git_blob_sha": "155d7ef4fcde4f0f4d8224e343f45e3fac553ad8",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/flipper_pong/manifest.yml",
+        "git_blob_sha": "a02a97d69196fdaae258cedd8ce28c4b62ae53ba",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/flipper_trivia_zero/manifest.yml",
+        "git_blob_sha": "7297613e8f9e37181f41345d5de80e777faf2a0f",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/flipper_tutu/manifest.yml",
+        "git_blob_sha": "4c52e3a87190bc0c7d0e7a62aee531c689ceb236",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/flipperpose/manifest.yml",
+        "git_blob_sha": "847d14be822bec987742c78b21f7f2bcccff0473",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/flipperzero_fnaf/manifest.yml",
+        "git_blob_sha": "1b3e5e1d34858cc9dadf2f265049a859af8eee3f",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/flippy_road/manifest.yml",
+        "git_blob_sha": "f7105ea54f2b209db1ea5450740418527197cf2b",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/fliprogue/manifest.yml",
+        "git_blob_sha": "826ce8ffe9ee991a729f2ae3e39625603b803810",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/fortune_cookie/manifest.yml",
+        "git_blob_sha": "a78ecbbe504c424db786835fffc510e70be88707",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/fortune_spinner/manifest.yml",
+        "git_blob_sha": "d592eb0a65bfb6cdd4ccd5255d67ea3ffdf96a5b",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/furious_birds/manifest.yml",
+        "git_blob_sha": "e23a636cb1f59a454d1a77f50359d8abb5405b6f",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/game15/manifest.yml",
+        "git_blob_sha": "a5644126c4183574eea22f83cd7bb5c4d5e93744",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/game_2048/manifest.yml",
+        "git_blob_sha": "54e5e22da1a04d9afc2bb62509e7a7d2641ebf0e",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/game_connect_wires/manifest.yml",
+        "git_blob_sha": "1ab9f7c8d77c89b6f10f20d3fbb1e670da9201e8",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/game_hanoi_towers/manifest.yml",
+        "git_blob_sha": "e8f44e39d0d2b787d873c72f67ba9986cf38640a",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/game_vexed/manifest.yml",
+        "git_blob_sha": "0295e8b2b201ee3128b47dee28493dc02f2ed085",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/gameoflife/manifest.yml",
+        "git_blob_sha": "bc9600c84d3aea150f33050c2f79f11b2e4046ee",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/grimoire/manifest.yml",
+        "git_blob_sha": "eee8afcb9d0ec9bd7ebcc4a33fd27050ae0080e3",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/guess_the_number/manifest.yml",
+        "git_blob_sha": "a5214d6d11aa974536c1b9d6b45ddc77ca081b3c",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/hangman/manifest.yml",
+        "git_blob_sha": "c0326e9184343acecb06bd852145642c1373e6ce",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/hazke/manifest.yml",
+        "git_blob_sha": "4487866f82f24167b29bc9cdb74e1239e397e468",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/heap_defence/manifest.yml",
+        "git_blob_sha": "b7bb6cbd0c8cf6466123364cc798eaa9d5226db1",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/hit_the_number/manifest.yml",
+        "git_blob_sha": "e93350ee25d702cb8d9ad54fb593e57793253f63",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/holdem/manifest.yml",
+        "git_blob_sha": "993ee1c1356a3d963a7b97caea2f28e98bb64741",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/ironwyrm/manifest.yml",
+        "git_blob_sha": "b78b636008b1af8f679ca668baa3ad82e562fa9f",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/jetpack_game/manifest.yml",
+        "git_blob_sha": "16eada0ff64368705ac1c405def8d6861ac75474",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/kcline/manifest.yml",
+        "git_blob_sha": "d9ae0df71aedb04ec8bce068588f4ba9c2f0f524",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/lanternfall/manifest.yml",
+        "git_blob_sha": "02766708913cebbc7870b4f4d64bc3417beac37a",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/laser_tag/manifest.yml",
+        "git_blob_sha": "7cb803e215c893918c5e10988cab59d894ba072c",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/lettercade/manifest.yml",
+        "git_blob_sha": "ee04e228434072b57a2cd32c332c95c1f0905de9",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/lifecounter/manifest.yml",
+        "git_blob_sha": "0891fec8c46ce0f40bc578647e66f433d060ac75",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/mandelbrotset/manifest.yml",
+        "git_blob_sha": "c1f154fd74a80a46e51bb9271e14f93f00fe0932",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/matagotchi/manifest.yml",
+        "git_blob_sha": "9516710ad91e1c03abee47815ab8b7ec93a80eab",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/microcity/manifest.yml",
+        "git_blob_sha": "89d293ec892d4604970273516d9c0756d563e60a",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/minesweeper_redux/manifest.yml",
+        "git_blob_sha": "d588883ab12e74071bffc032598dedf097bdf4d2",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/montyhall/manifest.yml",
+        "git_blob_sha": "5b9a92d2fd37d24bf32aaca342deabaeb08def5d",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/moon_lander/manifest.yml",
+        "git_blob_sha": "86b12e060cef8dd38dde37f76920b58529cc94f6",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/morse_trainer/manifest.yml",
+        "git_blob_sha": "0715130e01ea4e1eeb352448a1b1e8d30f3d94b8",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/myblab/manifest.yml",
+        "git_blob_sha": "b95077a45f3abcca0301e050084dea3f766ccbce",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/nupogodi/manifest.yml",
+        "git_blob_sha": "797379062f88499c058bbbd4ed4579d9539e650f",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/nw_crawl/manifest.yml",
+        "git_blob_sha": "90eaaa53af925d0a230912fd59a003d2c7aeb87b",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/optimal_blackjack/manifest.yml",
+        "git_blob_sha": "f3aad8be7b7a8df2d5b6d52fa58d269cfde0b38e",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/p1x_network_defender/manifest.yml",
+        "git_blob_sha": "a92827b01ac4f764d07c46d0337d30517dffed61",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/paint/manifest.yml",
+        "git_blob_sha": "7d3f2b9f065e503d375291ac2fa27abf1e34429d",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/pinball0/manifest.yml",
+        "git_blob_sha": "4fdea4c6b611af6f9c7674c849a9078ef1f565a8",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/pixel_rps/manifest.yml",
+        "git_blob_sha": "93dd0acb689eb1ec9408ce2ed9f6fbd7bb6c1e8e",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/pod/manifest.yml",
+        "git_blob_sha": "de8e094a82863c97a86ace7bbdd2885df74d5199",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/portal_putt/manifest.yml",
+        "git_blob_sha": "ed64f06a2a7d71c4d35ba44848db68c9fb4f0447",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/princeofarabia/manifest.yml",
+        "git_blob_sha": "094617c9bfe0ea4dd72a51aca739b4ad0abe1337",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/quadrastic/manifest.yml",
+        "git_blob_sha": "a6044fdda8d29d3009ff758df807d802d00e1dcd",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/questions/manifest.yml",
+        "git_blob_sha": "e2a006d84cca1ec5c38361bef4bcffd7179079dc",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/race_game/manifest.yml",
+        "git_blob_sha": "e87d67f8d7b6651c78b05c120677107f10362c6c",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/racegame/manifest.yml",
+        "git_blob_sha": "5c7bc1c9498bd17d811c3239e8210f65eeec9360",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/racso_sokoban/manifest.yml",
+        "git_blob_sha": "f78d4254d3639c493e3feebf66b5939656afbb99",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/racso_ultimate_tic_tac_toe/manifest.yml",
+        "git_blob_sha": "e16b952824c5a3d46ef17bd17ac31ab88207365f",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/racso_zero/manifest.yml",
+        "git_blob_sha": "fb2cd7b19256bbd0bdc6b5a93b2c5aeaa69a77dd",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/random_decision_maker/manifest.yml",
+        "git_blob_sha": "d6573bdc42f2046afd868f8b19d7378ca27008d3",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/reaction/manifest.yml",
+        "git_blob_sha": "f3f4274e8b073efb7ff56a2fac360b112c2d34b2",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/reaction_time/manifest.yml",
+        "git_blob_sha": "30519243bd5b3af701be9ece9a7c1164a43171a2",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/reversi/manifest.yml",
+        "git_blob_sha": "5ea038b52c2cd8ae9f00272a232cc0f183d7d816",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/rock_paper_scissors/manifest.yml",
+        "git_blob_sha": "066b075c50f15399c452426a64158b6b9580bbf9",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/roots_of_life/manifest.yml",
+        "git_blob_sha": "5e0fccb545ad472fb6482dbb0483e0f70bdb88ef",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/roulette/manifest.yml",
+        "git_blob_sha": "01d796def658bbb6cc7ca9d5cdc7d3b06e534fb2",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/rubiks_cube_scrambler/manifest.yml",
+        "git_blob_sha": "0a736b06f3d1501105d8bd5983e353596e57a9ac",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/scorched_tanks/manifest.yml",
+        "git_blob_sha": "51b3677f225a3b94e740eb937752c10d1b65eb93",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/secret_toggle/manifest.yml",
+        "git_blob_sha": "c4df0a8fceece68d42c1cd14a63a5bfea772b37c",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/slotmachine/manifest.yml",
+        "git_blob_sha": "057b53c4c2d7df41ba0f630a15b7443c58eabe10",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/snake20/manifest.yml",
+        "git_blob_sha": "9f66abbf730305e3c2eeef1027b0a64ac4270965",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/solitaire/manifest.yml",
+        "git_blob_sha": "d19b9702be9a5df80d74a75b711e88858a6e456a",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/spaceimpactii985e/manifest.yml",
+        "git_blob_sha": "7ecc0ccd897c62759d6972667fd2bca99e56e59c",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/spectre/manifest.yml",
+        "git_blob_sha": "9eb14cee193a77731f0aa533d5c424505a9eec7d",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/stack_attack/manifest.yml",
+        "git_blob_sha": "f2d84d726a5c603cdc5071389f5e5138572a83fe",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/stack_game/manifest.yml",
+        "git_blob_sha": "4c340233a3ab26e295edc9a9ce1a764f426dc7da",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/stratahero/manifest.yml",
+        "git_blob_sha": "52200c2d14065090f926eb7587a597938e5d161e",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/sudoku/manifest.yml",
+        "git_blob_sha": "ccf6c7a46fb2f12ad7692cf0a26f48cd39bf7f25",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/swimmy_fish/manifest.yml",
+        "git_blob_sha": "1789728cafc78c0a20408dc7ad42f2b4da8f7288",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/t_rex_runner/manifest.yml",
+        "git_blob_sha": "24f2fc78a35c88e5c5b9f7131e0bfcc79990948c",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/tarot/manifest.yml",
+        "git_blob_sha": "0e265b08ebe5b0a5ff6ffa02b3ab41e9a98dbc18",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/tetris/manifest.yml",
+        "git_blob_sha": "50c5316c88b1cef1017c7265ddee21d716c53c60",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/tictactoe/manifest.yml",
+        "git_blob_sha": "cb571be0de30ae111b805207601f0bad08c78d78",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/twentyq/manifest.yml",
+        "git_blob_sha": "fda283f1cd980238d0bc098c00e20b1e823de2d4",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/umpire_indicator/manifest.yml",
+        "git_blob_sha": "c4044a802ecdbd4b1022ca98ba17a4bf521ec77e",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/videopoker/manifest.yml",
+        "git_blob_sha": "d2f58f37ed64b2e7606176897bc514392f271b7f",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/volorsavanna/manifest.yml",
+        "git_blob_sha": "64d22e4e31fe7e2119f0c9be04f362d52c49dc76",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/wave/manifest.yml",
+        "git_blob_sha": "d411c18186db61678b9f5367b76154e956ead170",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/wolfenduino/manifest.yml",
+        "git_blob_sha": "9ed0f5063325f1a42c927039db6f3ed38a8662d8",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/xyz_vh8t_slots/manifest.yml",
+        "git_blob_sha": "7bb62bbc261b57da6f8e2946cc773a84f3d89516",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/yatzee/manifest.yml",
+        "git_blob_sha": "41c46f6b02eb876c1d1ca76301d5da2b1707418b",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/yulia_cats/manifest.yml",
+        "git_blob_sha": "e57c19dd61a9eaa0a8248d6c38060f6bae866fd3",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Games/zombiez/manifest.yml",
+        "git_blob_sha": "aa4d9a803d0fac9a82f212298fb78bb6eb6f5110",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Infrared/ac_fujitsu_general_indoor_ir_remote/manifest.yml",
+        "git_blob_sha": "f0bcd65e411a8a85b6354e43dafffb59469a3251",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Infrared/daikin64_ac_remote/manifest.yml",
+        "git_blob_sha": "6185fd43fe0870853d485c28db28137fec386fab",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Infrared/flame_rng/manifest.yml",
+        "git_blob_sha": "d35bd436413ed00f3006f2d96479ae0dc4b82b02",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Infrared/flipirfreq/manifest.yml",
+        "git_blob_sha": "456fd2401304e03a43ed77a306ba6b3a743aa78e",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Infrared/flipper_share_ir/manifest.yml",
+        "git_blob_sha": "053f43c33fa21ac5d606520596a63c9a2b1f2446",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Infrared/flipper_tv_remote/manifest.yml",
+        "git_blob_sha": "dab999f99213633fe92d44bc9e89c3bae5bbaf21",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Infrared/flipper_xremote/manifest.yml",
+        "git_blob_sha": "44e81c5528c8e14d37dad93447db5612d1ad7180",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Infrared/gbhobbytech_ac_multi_remote/manifest.yml",
+        "git_blob_sha": "5720f5485d47a92c4bc61440ba203d79813b419b",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Infrared/hitachi_ac_remote/manifest.yml",
+        "git_blob_sha": "941e114b8985a1040715fd4efb09d19a52f0907e",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Infrared/htw_ac_remote/manifest.yml",
+        "git_blob_sha": "19b6a6b0bafdf299c5de505f2a5dc590b1997492",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Infrared/infrafi/manifest.yml",
+        "git_blob_sha": "d87273e0ebf4219a4f2d3c700b639102e3b8bb5f",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Infrared/ir_builder/manifest.yml",
+        "git_blob_sha": "303c0784a9313453addd6cc60f82d0b7463f1568",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Infrared/ir_intervalometer/manifest.yml",
+        "git_blob_sha": "e0f2c61d4ca9f4c3ad53c756560e29e8547c096c",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Infrared/ir_raw_edit/manifest.yml",
+        "git_blob_sha": "aafc6c8229bdca1e1d3ab9c1bd9e8303ec280308",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Infrared/ir_scope/manifest.yml",
+        "git_blob_sha": "3a2d08c0dd4849aad2c25c0d8bfe3f27a4679926",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Infrared/irpad/manifest.yml",
+        "git_blob_sha": "4e931f913f2c1bfb2e4d992d41e0bf4af40f423c",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Infrared/lasko_automator/manifest.yml",
+        "git_blob_sha": "0aef0a39f72a7e633c0050d83b77cf8d31420222",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Infrared/lidar_emulator/manifest.yml",
+        "git_blob_sha": "018fa7200b119974c1cf0c035fbd390e1412b137",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Infrared/midea_ac_remote/manifest.yml",
+        "git_blob_sha": "1f3ae492dc2cfa45d45d3d21651cb5d2666858f8",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Infrared/miele_scout/manifest.yml",
+        "git_blob_sha": "21795f6d07efae6cfc072e85d05be97e194f6cd0",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Infrared/mitsubishi_ac_remote/manifest.yml",
+        "git_blob_sha": "373c3298b4f5b8dd22adfc6d489e56f23c7e7dbf",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Infrared/mitsubishi_ac_remote_new_protocol/manifest.yml",
+        "git_blob_sha": "f2def0f52fbeb4b1401e790ab1e0dd77d26dbe77",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Infrared/onkyo_remote/manifest.yml",
+        "git_blob_sha": "a1d02338dbe944bdd5bbf1115549c89951a2731e",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Infrared/pause_timer/manifest.yml",
+        "git_blob_sha": "46751c0e36dd587da7d093db3cd856f2840f026b",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Infrared/polk_magnifimini_remote/manifest.yml",
+        "git_blob_sha": "d7140c7c9f940865461154b87dabf796a9a4c933",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Infrared/roku_app/manifest.yml",
+        "git_blob_sha": "3ca4f4ca3192a0455281f36d3d78409a2e46da1a",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Infrared/samsung_ac_remote/manifest.yml",
+        "git_blob_sha": "4bfb40c79fbe0ac50543f4f6d82701f2f2867742",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Infrared/tama_connect/manifest.yml",
+        "git_blob_sha": "accdc04564c2d0e6c6a662332ee8fce2f911aee7",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Infrared/tamagometer_companion/manifest.yml",
+        "git_blob_sha": "5e6f0621981585195db3713b3e3befd07814e719",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Infrared/timed_remote/manifest.yml",
+        "git_blob_sha": "9430e0a379c5fe079394aba68e1f082657166ef0",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Infrared/xbox_controller/manifest.yml",
+        "git_blob_sha": "57d4d1971e9faec7ffa3bb987098e565cba593ef",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Infrared/xremote/manifest.yml",
+        "git_blob_sha": "e65a26eee0a2513a9be4439bd44438727cfe8f40",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Media/ai_composer/manifest.yml",
+        "git_blob_sha": "7a719db4a9a05d1e3bd0c539ebaa4aff28f4dc8b",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Media/atm/manifest.yml",
+        "git_blob_sha": "43c695747b427fca85318f73967f77315ef9acfd",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Media/bible_bsb/manifest.yml",
+        "git_blob_sha": "5f6a6f27c3b28bf702e2a511055842585be646e1",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Media/bpm_tapper/manifest.yml",
+        "git_blob_sha": "952cc37fb787e6f7fa06c179e8db6ce6aec7c8e7",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Media/dvd_screensaver/manifest.yml",
+        "git_blob_sha": "64ee53c36fb3ea015e1b327d34f0d75397c638e8",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Media/ear_trainer/manifest.yml",
+        "git_blob_sha": "d298d294e41ba6ff28b98ff6013d98af95f5cefa",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Media/executor_keychain/manifest.yml",
+        "git_blob_sha": "66faacf47b607a55aa6ebd6f6cfaf8bfb6cceb7e",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Media/flippiano/manifest.yml",
+        "git_blob_sha": "09bac8770a1bd98fbaf2066ab2f2243765cfefb4",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Media/flizzer_tracker/manifest.yml",
+        "git_blob_sha": "175199504c83b3b8f9a662b4f6a5d48be2462c2d",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Media/fzspground/manifest.yml",
+        "git_blob_sha": "6199813ff995a15f0be99cad3058c620257eacef",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Media/handpan_chords/manifest.yml",
+        "git_blob_sha": "be23fba4f00b735ad306c831c488bcedf41a3790",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Media/image_viewer/manifest.yml",
+        "git_blob_sha": "f2ed6563cec93efca6adea5dc8fe50e9e2c15839",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Media/metronome/manifest.yml",
+        "git_blob_sha": "501b79dc6e0afb281f79fcb2fbcd51ac418a10a1",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Media/morse_code/manifest.yml",
+        "git_blob_sha": "81168f9dff3814b391e35a9d8a223b4b2d564dca",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Media/morse_master/manifest.yml",
+        "git_blob_sha": "b709faebb9bfaeb2eac587a2a431b82e4e0370ca",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Media/mp3_player/manifest.yml",
+        "git_blob_sha": "ab39e4d2ce422ce7eadc6faa5158e4e10e5f9145",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Media/music_player/manifest.yml",
+        "git_blob_sha": "83d133fc277b3f72ff57299a9937c843882d1628",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Media/ocarina/manifest.yml",
+        "git_blob_sha": "c34425752e18eb609a1fc3ce84e6c7bfd2db5768",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Media/step_seq/manifest.yml",
+        "git_blob_sha": "b7f1c999a44be70f4332092f77fcd95a63db6a43",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Media/taiko_player/manifest.yml",
+        "git_blob_sha": "7e0864f4bd4986d6916dcf80f7c14c49b7ffd542",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Media/text2sam/manifest.yml",
+        "git_blob_sha": "67e22fcb896140e0436d5f9c190c9dbae5d977ad",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Media/tuning_fork/manifest.yml",
+        "git_blob_sha": "2cc9fd05b0a6a9bce46b08083b283e94643a0c40",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Media/usb_midi/manifest.yml",
+        "git_blob_sha": "efa331094c6c253b15cafa49a26b1e40dbba85e0",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Media/video_player/manifest.yml",
+        "git_blob_sha": "df96faec36d8d0e41a882dd2995a4ff2dd602cc6",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Media/wav_player/manifest.yml",
+        "git_blob_sha": "c22f54e0df70b307550e9986bf977c5c740d93b6",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Media/zero_tracker/manifest.yml",
+        "git_blob_sha": "ae0989d1d215262bce75170df5f38951ab6d350f",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/NFC/biovault/manifest.yml",
+        "git_blob_sha": "0528583234b7963dad9c6aa036afaee6080334d3",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/NFC/cepas_reader/manifest.yml",
+        "git_blob_sha": "de3ccd4f457ba37be83c0e75744fa8beda482b9d",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/NFC/cfs_tag_writer/manifest.yml",
+        "git_blob_sha": "41b33144e1b2036238e2d9944a85c8a3350e94dd",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/NFC/cfs_tag_writer_plus/manifest.yml",
+        "git_blob_sha": "dd39f541b7ea045b6fe9c2dd85f916c2ac6395af",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/NFC/chaos_id/manifest.yml",
+        "git_blob_sha": "e6612b1064e9b847fbf60658f6c00f083d6058a5",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/NFC/cyborg_detector/manifest.yml",
+        "git_blob_sha": "77a6ab15392b37dcabd6551b3085eda37a3ce450",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/NFC/dfc/manifest.yml",
+        "git_blob_sha": "976e961f0dbf48a5e6eb175b6c7e630c477590ba",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/NFC/dnie_reader/manifest.yml",
+        "git_blob_sha": "55c325f80410274e86d2f4c9c32cd6a32d22cde4",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/NFC/emrtd/manifest.yml",
+        "git_blob_sha": "da5632c60cfcf827d7baf44c063a5a30946db010",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/NFC/flibuddy/manifest.yml",
+        "git_blob_sha": "622f71d12d74875b46dfe6b9980ea5c6ee50d691",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/NFC/flipncgm/manifest.yml",
+        "git_blob_sha": "1c9f5673473005b5295637e96c83e76ece808314",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/NFC/flipper_share_nfc/manifest.yml",
+        "git_blob_sha": "982041707000ab8e9a845e34706a58cfbe258e7b",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/NFC/k2_rfid/manifest.yml",
+        "git_blob_sha": "053e44f1392f37bfe43a332bdf7a7321b4b1216d",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/NFC/metroflip/manifest.yml",
+        "git_blob_sha": "a7980737ebc18b9cc9ff777f6f4b1c18e828b5a1",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/NFC/mfc_editor/manifest.yml",
+        "git_blob_sha": "3a201c8794e650d707571f797b6417e6d07cda50",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/NFC/mfkey/manifest.yml",
+        "git_blob_sha": "92ca288b1c10afd808eecab960a45be0d6b084dd",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/NFC/mfp_reader/manifest.yml",
+        "git_blob_sha": "06d3d240ea52a1cfc96cfb6926a6814f9ace084e",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/NFC/miband_nfc/manifest.yml",
+        "git_blob_sha": "96d622faa61e98868a0a9074252968cc5f04f12a",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/NFC/mifare_fuzzer/manifest.yml",
+        "git_blob_sha": "c932fee20d2370024dbe23a6f359c6aa76bba3de",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/NFC/mtools/manifest.yml",
+        "git_blob_sha": "1c19914617d90a735fc19665796dcb4c14f6e6ec",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/NFC/networking_nfc_qr_app/manifest.yml",
+        "git_blob_sha": "ffd8b98b53ab50221bed466b3372cb4faeb3e050",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/NFC/nfc_apdu_runner/manifest.yml",
+        "git_blob_sha": "8aec557fc32e467d0a1ee707e61083ead9b5a7b0",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/NFC/nfc_eink/manifest.yml",
+        "git_blob_sha": "5e728d26cd9c7e20db85540a13a37f9513d6b8a7",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/NFC/nfc_login/manifest.yml",
+        "git_blob_sha": "1ce8e1f37ba5769f45d7a047d1bbe1812403dd74",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/NFC/nfc_magic/manifest.yml",
+        "git_blob_sha": "5dda91fe5bfc61a0fb08a51a08c446f3e1738a98",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/NFC/nfc_maker/manifest.yml",
+        "git_blob_sha": "50ab841df01977ace79254fb22fbfd4a5914e611",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/NFC/nfc_stock_manager/manifest.yml",
+        "git_blob_sha": "517b34f4968a75bc8893fa3408bfa9b9f0579d62",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/NFC/nfc_tools/manifest.yml",
+        "git_blob_sha": "8c8f567809d8eac715d939edceea4a9b1c447257",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/NFC/nfcurl/manifest.yml",
+        "git_blob_sha": "e81683da00cc2bd535acd2d7de32dbb24ecfdb6c",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/NFC/openprinttag/manifest.yml",
+        "git_blob_sha": "02ad79a1d726dd1fcc7512b05b458481e5f9adae",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/NFC/passy/manifest.yml",
+        "git_blob_sha": "c58dd8b4e2312c153e5bb3429134c4954807e530",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/NFC/picopass/manifest.yml",
+        "git_blob_sha": "d23b49bb619d2c434f3a8c402bf4577cfbe5d644",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/NFC/seader/manifest.yml",
+        "git_blob_sha": "15c2a4b4b31de7816aae2b76393b806d47ce82b4",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/NFC/seos/manifest.yml",
+        "git_blob_sha": "69e07bdcb6d5a54ef426efef9baa3f89d82e1e98",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/NFC/specter/manifest.yml",
+        "git_blob_sha": "9a1f32485b5699610d42330251fa5bb586431b99",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/NFC/tommybox_capture/manifest.yml",
+        "git_blob_sha": "0c908fa1755eb9431c930ae7bc5e383ebb29094e",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/NFC/tonuino_writer/manifest.yml",
+        "git_blob_sha": "ead4b25c9e90f58f9a8225ea7d6ff944ef2b7792",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/NFC/udecard/manifest.yml",
+        "git_blob_sha": "9a7965234405fd4fc0bf6ad1709f19d73386ab5e",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/NFC/uk_mbirth_sonicare/manifest.yml",
+        "git_blob_sha": "78d12923bc04c0e3454a8eda42197d07e416d7ca",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/NFC/uulm_card_zero/manifest.yml",
+        "git_blob_sha": "0bbb1de462e466d8ff891c26af64bd4e17438f8e",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/NFC/vb_migrate/manifest.yml",
+        "git_blob_sha": "d4ea743dac25be648b4635df02efcab82ff11b22",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/NFC/vk_thermo/manifest.yml",
+        "git_blob_sha": "2e504f89dded28804af9a77ac57ee63af2d83621",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/NFC/weebo/manifest.yml",
+        "git_blob_sha": "87c786f1064420f601dd1691a9ff5580cf530a44",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/NFC/xiaomi_filter_reset/manifest.yml",
+        "git_blob_sha": "e7a7b4c528e622dbe6efd548c5cbe438e750a42c",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/RFID/fdxb_maker/manifest.yml",
+        "git_blob_sha": "b87779a1d68aa6e9af9d88f3a5defc978d6ebae9",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/RFID/fuzzer_rfid/manifest.yml",
+        "git_blob_sha": "e3bd8af4f066be76f0283ece7b5859ac1a031ae7",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/RFID/h10301_writer/manifest.yml",
+        "git_blob_sha": "0060e4d286923b26d0c825fed015f13c0f94fa3b",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/RFID/key_generator/manifest.yml",
+        "git_blob_sha": "5b9e9f9bc388eb4e1830b0b109de523dfac15c5f",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/RFID/rfid_maker/manifest.yml",
+        "git_blob_sha": "a054218cf5a79b60da71874f550b600c282bdc36",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/RFID/t5577_multiwriter/manifest.yml",
+        "git_blob_sha": "eb5908cecbcf8f4f283775b343b606f038c4e736",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/RFID/t5577_writer/manifest.yml",
+        "git_blob_sha": "1cc6ae1f59f2e83a026c0b85737e867e727f1c9b",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Sub-GHz/aprstx/manifest.yml",
+        "git_blob_sha": "f3591679d1bd6b8bebaf764f03ff3b2d85817b02",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Sub-GHz/dstar_hotspot/manifest.yml",
+        "git_blob_sha": "21cc634e52c0b71ebf9eab7fe0be4a47a7b03c7a",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Sub-GHz/esubghz_chat/manifest.yml",
+        "git_blob_sha": "7880969260fde8a54abebb908095f9e2f76938d8",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Sub-GHz/flipper_share/manifest.yml",
+        "git_blob_sha": "a2f91a0aa71d4b4b040b611ef9eab7ace8bd47a4",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Sub-GHz/fmf_to_sub/manifest.yml",
+        "git_blob_sha": "adab4073b099f3683bc8d80dcf61e8de5390f644",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Sub-GHz/fmtx/manifest.yml",
+        "git_blob_sha": "44c6516df53fe727ebc60ec8e382310a6c3779e9",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Sub-GHz/genie_record/manifest.yml",
+        "git_blob_sha": "a24354736a3d45b7ed77b0c8b12a797e8929044f",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Sub-GHz/hc11_modem/manifest.yml",
+        "git_blob_sha": "f00acaa1a0af2c74a32a1b4d0dfaba8f3ef65ff6",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Sub-GHz/morse_beacon/manifest.yml",
+        "git_blob_sha": "ef41c021548883e819c2d9ab858e6aa1ec5342bd",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Sub-GHz/pocsag_pager/manifest.yml",
+        "git_blob_sha": "a7f690af2cd9050d02003ff470de93de124f006a",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Sub-GHz/protoview/manifest.yml",
+        "git_blob_sha": "b70a74e277b5417327e80f1f874e34b3362ad0b8",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Sub-GHz/radio_scanner/manifest.yml",
+        "git_blob_sha": "9911cf510d4b83a76a8cc171a93992d715bf9117",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Sub-GHz/rf_studio/manifest.yml",
+        "git_blob_sha": "4841c9adfd1441f0ea9a975278b83b47ad070e9a",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Sub-GHz/rfsurvey/manifest.yml",
+        "git_blob_sha": "9fed5eec84892332c926b1598f1d938d212ccfc5",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Sub-GHz/rs41_tracker/manifest.yml",
+        "git_blob_sha": "02ca986a0734525cd054296c43b444195f03095e",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Sub-GHz/signal_school/manifest.yml",
+        "git_blob_sha": "6a173ee31704d87465f9679b3125a7d15bda4bd9",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Sub-GHz/simu_hz_monitor/manifest.yml",
+        "git_blob_sha": "5f2b42606ac870c3c4ed53fd8483680d46267133",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Sub-GHz/spectrum_analyzer/manifest.yml",
+        "git_blob_sha": "c539e405204a79fabb231111b2b4fd01b0d70fb8",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Sub-GHz/sub_analyzer/manifest.yml",
+        "git_blob_sha": "2aa1f279c90eff6a7a1746733cabca35787b6593",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Sub-GHz/sub_dup_finder/manifest.yml",
+        "git_blob_sha": "e30bf4771b9821e2a06bd0d00d30059042f0325b",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Sub-GHz/subghz_editor/manifest.yml",
+        "git_blob_sha": "aca88f62d658afde3498540eba93a3691f572854",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Sub-GHz/subghz_raw_edit/manifest.yml",
+        "git_blob_sha": "975a84127385b3e864bab8e16e4740598f38c0c3",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Sub-GHz/subghz_remote_ofw/manifest.yml",
+        "git_blob_sha": "36bc02ef02d1cbfd37f8a01523e08baf2a6d1554",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Sub-GHz/subghz_scheduler/manifest.yml",
+        "git_blob_sha": "0125b4ae6dc2bc8606bf39624a794905abe9d6d5",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Sub-GHz/subhound/manifest.yml",
+        "git_blob_sha": "2d7ae6fa68dc98f38ee1dcbb83b91945a74263ed",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Sub-GHz/tpms/manifest.yml",
+        "git_blob_sha": "f02fdb782e164d47c336926d1acf6ae9304ccaa8",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Sub-GHz/tpms_bridge/manifest.yml",
+        "git_blob_sha": "e2f6fffd76f1515792004984eeea879c86057cc8",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Sub-GHz/walkie_talkie/manifest.yml",
+        "git_blob_sha": "7af64bdf832a811c79f8877bc3247ce99851b30d",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Sub-GHz/weather_station/manifest.yml",
+        "git_blob_sha": "48a79a2ac5a3a8db998a2cecba83642ba5fd5e7a",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/access_audit/manifest.yml",
+        "git_blob_sha": "f1d22dca7cbb5028084480dc70df762bc03b0e09",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/ai_dashboard/manifest.yml",
+        "git_blob_sha": "6e838e5cbe765f518a7c95db4fffca8ab49da687",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/analog_clock/manifest.yml",
+        "git_blob_sha": "a80fb948d257da56bf579f60beafe4d8009bbec7",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/anim_previewer/manifest.yml",
+        "git_blob_sha": "84344f7c3a14a0a07f416d0e2bb2f4eab16a069a",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/animation_switcher/manifest.yml",
+        "git_blob_sha": "080b211de9af758a266ea29bdbf45bcfca74d006",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/appsearch/manifest.yml",
+        "git_blob_sha": "9226d6d392604c0038867fad5d59db979df07430",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/barcode_app/manifest.yml",
+        "git_blob_sha": "0c24ab100ef3c6261dff4bf2afdb3fd6b1e848e0",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/blinker/manifest.yml",
+        "git_blob_sha": "49e154c1f587ef8d953af3dff353b19aba94c16f",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/brainfuck/manifest.yml",
+        "git_blob_sha": "3f91d7c1414332db1956d1ac912e21494f6ac69e",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/caesar_cipher/manifest.yml",
+        "git_blob_sha": "e92c9f98fb797f353f13a567ab21e27c8dabbd47",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/calculator/manifest.yml",
+        "git_blob_sha": "ea45c305d4adf8cc76967939187d2a58df01d268",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/can_tools/manifest.yml",
+        "git_blob_sha": "b91ff94b514870947266dd019a7a824c98ef27db",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/ck42x_passvault/manifest.yml",
+        "git_blob_sha": "8cbc8cd3d06d98650db2ab8f96a6d229fe1e37c9",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/clock/manifest.yml",
+        "git_blob_sha": "b3049ceb8bd653ede0d9ab9c1b84c963c92aea9e",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/clock_o_dial/manifest.yml",
+        "git_blob_sha": "b8caa1acab15c6fcd670bdc99517d803351876ef",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/cntdown_tim/manifest.yml",
+        "git_blob_sha": "4786f170d784f6cdfe5c9e6792e8f62b89a562ec",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/coach_watch/manifest.yml",
+        "git_blob_sha": "1ff34a1b084799e7234c8350f410ca500b131a05",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/codex_quotas/manifest.yml",
+        "git_blob_sha": "f62f735e4fa4ffaa8d183ed5112298978c79ef50",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/combo_cracker/manifest.yml",
+        "git_blob_sha": "275b0e2656d56552296615a103e1d58e128f82be",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/counter/manifest.yml",
+        "git_blob_sha": "64c49ec4e84875d607748e475869998c9322475d",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/cube_timer/manifest.yml",
+        "git_blob_sha": "ec379d2065d39e2421bed9f57478206017b7b53f",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/dcf77/manifest.yml",
+        "git_blob_sha": "efdd6875e0fd88445340a032171d01bc12cf1bcf",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/dcf77_clock_spoof/manifest.yml",
+        "git_blob_sha": "4ff40feabcc5b989ec8371076a98c5975b433414",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/dcf77_clock_sync/manifest.yml",
+        "git_blob_sha": "06c2ae8fd2db92f32e141656b84a4a322df002a0",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/dtmf_dolphin/manifest.yml",
+        "git_blob_sha": "480fe37d76ad9170489cb010166e6aded20d4088",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/enigma/manifest.yml",
+        "git_blob_sha": "ebe25efa4e730dded6c4b61f9afbe7ad05aafcce",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/eye_saver/manifest.yml",
+        "git_blob_sha": "1b5c4dd7337579281646072ffa225a226ff2672c",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/faraday/manifest.yml",
+        "git_blob_sha": "3e93ea68c7debc5c546b5d7a2c0857f4d351a889",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/fast_js_app/manifest.yml",
+        "git_blob_sha": "1d48887a4d507729c2b1a0e1402107f70cfc3ad4",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/financial_calc/manifest.yml",
+        "git_blob_sha": "c4852729075c221ff9234dd1967e39d444398dbf",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/fire_string/manifest.yml",
+        "git_blob_sha": "04a7a3be964417e4a37795a424766553ce7b8b1e",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/flauncher/manifest.yml",
+        "git_blob_sha": "bf7b87c79cb92380054a5ace120862a264062dcb",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/flip_crypt/manifest.yml",
+        "git_blob_sha": "25a76742e9b10aa264a03fb86c75670049b79e30",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/flip_eread/manifest.yml",
+        "git_blob_sha": "417d31c92bf00f6f53e56928dcc5e3649d7dfe7f",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/flipbip/manifest.yml",
+        "git_blob_sha": "d5d7c96f9d9363a8b148e3f6d8b79a4cb6fa53d5",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/flipflash/manifest.yml",
+        "git_blob_sha": "9826e72a3fa5a9facabb416ff84fd09081ca5f32",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/flipnote/manifest.yml",
+        "git_blob_sha": "749dc073b8e082fcd88ad4f369fe4ec3cf21aabf",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/flipp_pomodoro/manifest.yml",
+        "git_blob_sha": "346b8325259620d99f1bf3a9a862e6621334b0ff",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/flippar/manifest.yml",
+        "git_blob_sha": "8e2e77bc4c7bd04914ab29cc56d95800493f3944",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/flippass/manifest.yml",
+        "git_blob_sha": "737a83a71c72dbb34cc30326a6bab3d97d5c264d",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/flipper95/manifest.yml",
+        "git_blob_sha": "688b6695c585a76eb3c2f5a8cf8445a314419809",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/flipper_dhikr/manifest.yml",
+        "git_blob_sha": "42c369d1b1dd7ec0b6301e5140bf5132ac46470c",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/flipper_elements/manifest.yml",
+        "git_blob_sha": "fe5c257c6f4629060df4abdb81edde3325c5e343",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/flipper_habit_flow/manifest.yml",
+        "git_blob_sha": "7afc8ed455b2e79205eff7fb1baa6257982204c7",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/flipper_hyper_focus_calc/manifest.yml",
+        "git_blob_sha": "0b67021ae303d3aaaa4b31f259ca77899d254b42",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/flipper_lotto/manifest.yml",
+        "git_blob_sha": "5f8eda7ad78d9a63dce4d0bf75b50d4d38100c2d",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/flipper_prime_factors/manifest.yml",
+        "git_blob_sha": "dba0ea0225e93b339c34ed732f8c42aa1d3875c8",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/flipper_track/manifest.yml",
+        "git_blob_sha": "94e8b7b2b8c6193365f06dbc4e1436b21d89d2bd",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/flipper_wedge/manifest.yml",
+        "git_blob_sha": "67cb0ea824f051eac004d380def360d3d571ee4e",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/flipper_wifi_radio/manifest.yml",
+        "git_blob_sha": "5fbf5d141d456fd7627662f84915bcbfbff650ae",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/flipperzero_clock/manifest.yml",
+        "git_blob_sha": "78465fd3aa155ab5c045cf1bc02901414b333c5a",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/fmatrix/manifest.yml",
+        "git_blob_sha": "c0fde2b902f813276d3432ae2d403d6beecd7e4e",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/fordradiocode/manifest.yml",
+        "git_blob_sha": "56e84211eee130c18b7e81423e1fb705f0155efe",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/fzreader/manifest.yml",
+        "git_blob_sha": "34a4b14350a16c9fe7187081ae95c801b344dd29",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/ghost_tracker/manifest.yml",
+        "git_blob_sha": "f42589c5dc6512c7e891ba3696fa9f31c42aced6",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/gitphin/manifest.yml",
+        "git_blob_sha": "6e15ccf966c65479e5eea038c85a1b490d8b5025",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/guitar_chords/manifest.yml",
+        "git_blob_sha": "137719d3db20c53749811d63d680daf55a15fd8b",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/haito_aura/manifest.yml",
+        "git_blob_sha": "36df4eb91d15e684c93faad65fcc2b15678f04fe",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/hamcram/manifest.yml",
+        "git_blob_sha": "aa471b40cf845cbee7464df176c8f80ffacc2ee7",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/hanzi_cards/manifest.yml",
+        "git_blob_sha": "3248f5b52ab610198e166df2333776e76e15030f",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/hex_editor/manifest.yml",
+        "git_blob_sha": "4240d9afb9060ea7916f25738287f4e162c7bf82",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/hex_viewer/manifest.yml",
+        "git_blob_sha": "22dc8d0587e0014376f2c382435691ef98739a96",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/iconedit/manifest.yml",
+        "git_blob_sha": "0d5ed6346f3caf409c3cd6924fe5c8d1fd35bb5c",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/internet_time_screen/manifest.yml",
+        "git_blob_sha": "6d361708ef017db84ce8fd657bc51a2b0e1b2857",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/key_copier/manifest.yml",
+        "git_blob_sha": "42ff1cb9b27bea1f9499b5c1ae98ab213dbf9331",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/key_copier_italia/manifest.yml",
+        "git_blob_sha": "f035d958e86ef5937396098156ba225c840abd36",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/key_wizard/manifest.yml",
+        "git_blob_sha": "1ca43ceaba0d389c93756f91fdd75a8a859327ea",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/kneeflip_rehab/manifest.yml",
+        "git_blob_sha": "a31363006a6d36a1c50df7ec73a73be8c24f13fd",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/knit_counter/manifest.yml",
+        "git_blob_sha": "366351b5980c49412bb846559770ce0fc47d48a6",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/lishi/manifest.yml",
+        "git_blob_sha": "3d9c5d08d6778d54662b8b6134b91c99f8f2e2c2",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/mayan_decoder/manifest.yml",
+        "git_blob_sha": "5a534108b57f271aa3c1ff2945c1d572fa64ca2a",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/moon_phases/manifest.yml",
+        "git_blob_sha": "e2958c206b5d3fcfb97095e5222568a31b150920",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/morse_flipper/manifest.yml",
+        "git_blob_sha": "4cabcb6713322ff2be7064d945962028e1b5a542",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/motion_lab/manifest.yml",
+        "git_blob_sha": "d32a25d4bedfa7823a7bfa9c0fdaaaea863f1061",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/multi_converter/manifest.yml",
+        "git_blob_sha": "bdda442922f9aee824de5ff6024c2b1c53de54ae",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/multi_counter/manifest.yml",
+        "git_blob_sha": "0a5c55d7c7e76b0a5b8222f184522997e8405534",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/multi_tally/manifest.yml",
+        "git_blob_sha": "7e897b34c1fc9841894a8cf6ebd4f7fbaac4ff3e",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/net_calculator/manifest.yml",
+        "git_blob_sha": "346d8e79078b3e028e78c372984c70db0482261a",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/network_subnet/manifest.yml",
+        "git_blob_sha": "f0bab52746a4994929544da26af36bdd3fbcbedb",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/nfc_qr_presenter/manifest.yml",
+        "git_blob_sha": "2c5711ff4813d2d9d0e354a2b8ca4b9e637cc5b5",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/nfc_rfid_detector/manifest.yml",
+        "git_blob_sha": "22b0e234011f0c8d9f066fc947bd24f883cd987a",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/ntag5_thermometer/manifest.yml",
+        "git_blob_sha": "dfc11f758d35e245362b1482d7658f83f09e7833",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/orgasmotron/manifest.yml",
+        "git_blob_sha": "8167e96310fe35992e54262b3d22cfecc3817cdf",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/package_tracker/manifest.yml",
+        "git_blob_sha": "5a0c986405c20bc1d4345679e5e66482dfb04541",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/passgen/manifest.yml",
+        "git_blob_sha": "99cdf92813afcaa08a59c4591930288b74c15a6b",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/password_manager/manifest.yml",
+        "git_blob_sha": "02319140a3889a0a40c69bf89ef2f74fdfc8573e",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/period_tracker/manifest.yml",
+        "git_blob_sha": "2fc3faab3fcd5ebcec52354cdd7dbc6cf8fec9d3",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/persian_calendar/manifest.yml",
+        "git_blob_sha": "d7fa5a65934712839239d19a0c34e8e0107f315f",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/pet_your_dolphin/manifest.yml",
+        "git_blob_sha": "4a1f882bd5c9acfb4116c5d2383fb1eda9819807",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/pocket_cvss/manifest.yml",
+        "git_blob_sha": "c10d1226b5f2851363ca8b1c9944980ff0cb0858",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/pocketlab/manifest.yml",
+        "git_blob_sha": "05bf7714d86e1ce7ca5e381fb5420a71a7d6cb97",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/pomodoro_timer/manifest.yml",
+        "git_blob_sha": "eefad18e8eded16b3662fc77d7b8b3f8490b4312",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/programmercalc/manifest.yml",
+        "git_blob_sha": "6ce4f9fbe088a2fa7d11fdbc5a3718afd1231103",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/pulse_bpm/manifest.yml",
+        "git_blob_sha": "984fc40f07faba7c87058576948594c3802e1634",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/qrcode/manifest.yml",
+        "git_blob_sha": "fe6392f1b13351c33885dc540589599caf4e4e58",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/qrcode_generator/manifest.yml",
+        "git_blob_sha": "5405258409924b92277f34edd996194a9b77a471",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/quac/manifest.yml",
+        "git_blob_sha": "33f0942e0da9638c4cd086a6aaf82a70b13753c6",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/quadratic_solver/manifest.yml",
+        "git_blob_sha": "ea1aa89e4dd5b837db619d2d69c7eaf9376fd16c",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/resistors/manifest.yml",
+        "git_blob_sha": "0d70af25c03f88c68740547f9774e2bcb0422b4f",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/roman_decoder/manifest.yml",
+        "git_blob_sha": "965801250f9c920860ca7f5012a22d5b852ab277",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/rot13_app/manifest.yml",
+        "git_blob_sha": "0f7938b675f07341930972795cab36bfcfcaf6ef",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/san_morse/manifest.yml",
+        "git_blob_sha": "c3df7219612cec4506ea9b5b594c48e0fc0696db",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/segment_clock/manifest.yml",
+        "git_blob_sha": "373f66f2b30d7b3e0058bd77960b5d0f5a576efd",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/skid_city/manifest.yml",
+        "git_blob_sha": "42ce0b027483cee8d7803d41ed1558ec73447ba5",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/smack_my_dolphin_up/manifest.yml",
+        "git_blob_sha": "12578446e4834d847a9f4d617faeec7c43d5257e",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/smoke_free/manifest.yml",
+        "git_blob_sha": "a7dc26b2850dc9ac2d1cd688fc5889291cd0cf30",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/sub_counter/manifest.yml",
+        "git_blob_sha": "05c9432e42080e623165f096a3e0855459ae7a77",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/talk_timer/manifest.yml",
+        "git_blob_sha": "7c3dc02ec098daa2e9b8a8c44f1a81a9422d8617",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/tasks/manifest.yml",
+        "git_blob_sha": "de205df1735d133711df44ad5721f92895f9d76b",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/techart_calendar/manifest.yml",
+        "git_blob_sha": "c2d03d348890d37930acff9f1622b88cbe47416b",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/telemetro/manifest.yml",
+        "git_blob_sha": "045b954e8e91c42c0354cbfc069716161958a5d3",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/text_viewer/manifest.yml",
+        "git_blob_sha": "336699f243aec02a33c19d89a55942262d669470",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/theme_manager/manifest.yml",
+        "git_blob_sha": "f5ff4f58fdb304a49aedd042d521f8fd0032489c",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/timeclock/manifest.yml",
+        "git_blob_sha": "ff84a855b3d1672987729fddd3cbf3b22c73b5ed",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/tone_gen/manifest.yml",
+        "git_blob_sha": "d3bfcf83b16f21d80bb26fae8a2a65e6cc7f2f0a",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/totp/manifest.yml",
+        "git_blob_sha": "e72c095a5dafb43327bdece63b3f15efe7bbbf77",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/trackerflipx/manifest.yml",
+        "git_blob_sha": "81718dc939b14b4f55e59b4960d8914f12b0b424",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/tree_ident/manifest.yml",
+        "git_blob_sha": "51b4733fdb6dbcbc4e6e4263005f031e7a64aa8a",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/tricorder/manifest.yml",
+        "git_blob_sha": "f15befbbe89d800cf7d3baf186b50325dd27560a",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/upython/manifest.yml",
+        "git_blob_sha": "569a43eb03bedf923d6c561089548147d44f330a",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/usb_internet_bridge/manifest.yml",
+        "git_blob_sha": "e4099ecb75866eaaf18f2f2de8fbc66be637d7a9",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/vaultflipper/manifest.yml",
+        "git_blob_sha": "d5f11a2c766bfbd839bb7c0e8fc45f67694c120e",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/video_game_module_tool/manifest.yml",
+        "git_blob_sha": "73558c16e829a99f9e34866362157f22926d1fa7",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/vin_decoder/manifest.yml",
+        "git_blob_sha": "5785e9d457356fd166b866403f42cc2b1929120a",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/voltcalc_app/manifest.yml",
+        "git_blob_sha": "34e8799d2f3a4f460d089fad42cb840648e10cb3",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/wch_swio_flasher/manifest.yml",
+        "git_blob_sha": "9e839e8819b9104ceeb8b97dc08c5c02196dc5fb",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/wikiflip/manifest.yml",
+        "git_blob_sha": "b0ea118e91f829efed75b0c02c4284104aaaade3",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/wildboar_lab/manifest.yml",
+        "git_blob_sha": "fc10e89a28857b0a69ed1c7baed32cb69e6fa8d2",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/zerofido/manifest.yml",
+        "git_blob_sha": "b02ac32eccdc97bad015392197cfcc3654b08568",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/Tools/zoom_remote/manifest.yml",
+        "git_blob_sha": "3ccd5eedac755f42df7a0df746d35927dd6b74d4",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/USB/bc_scanner/manifest.yml",
+        "git_blob_sha": "a6e939db0b1856c3ddf9e7ca954cc8e8cf6d5c43",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/USB/bettermouse/manifest.yml",
+        "git_blob_sha": "4a7622877d5556b984d322407f56b6be70af3e87",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/USB/ccid_test/manifest.yml",
+        "git_blob_sha": "411b25736bd372f4853f52a7c82353b6c834c7c1",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/USB/claude_remote_usb/manifest.yml",
+        "git_blob_sha": "6b41d7fcee66c117f33aab97ccbe180a7698c766",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/USB/controller_ducky/manifest.yml",
+        "git_blob_sha": "c8ee390ede08a30b746891051ade5e01ecfe540a",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/USB/flip_tdi/manifest.yml",
+        "git_blob_sha": "4a6fe9e69ac4035de552ab9b70570249a7ac3173",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/USB/flipbase/manifest.yml",
+        "git_blob_sha": "d8529d9f0e127d53247355384242727d69741e4b",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/USB/ham/manifest.yml",
+        "git_blob_sha": "25222b66e6d3f6d737d8778408217a7418b2a3d1",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/USB/hid_usb/manifest.yml",
+        "git_blob_sha": "18d140bcb7ffed6574ba5ad37c7d40469f61278c",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/USB/jiggler/manifest.yml",
+        "git_blob_sha": "9601a37d42d140da288cc86a282aee308bf90f28",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/USB/ldtoypad/manifest.yml",
+        "git_blob_sha": "d0ff61f476e8f9a33a78426ee0160f7b270d9e7c",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/USB/mass_storage/manifest.yml",
+        "git_blob_sha": "867f745852a4f41df3221392a6beb227f8786ef2",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/USB/mouse_click_recorder/manifest.yml",
+        "git_blob_sha": "1903dd5edf3cadb1e794538ccdf658eb7d2c0993",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/USB/mouse_jiggler/manifest.yml",
+        "git_blob_sha": "f9806bd20751cef009b1958033dc21810084ec49",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/USB/pc_monitor_usb/manifest.yml",
+        "git_blob_sha": "2267eb1177645080caf3df6cc0ea80fe7fdcb75d",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/USB/phone_kb/manifest.yml",
+        "git_blob_sha": "3a60ae5a1a6c7405259560e64527e8e50d413ca0",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/USB/portal_of_flipper/manifest.yml",
+        "git_blob_sha": "77212560673b886cdb5fbdcd8dc9393817bb3f74",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/USB/usb_ccb/manifest.yml",
+        "git_blob_sha": "ea4cab28f0e8a9b46b8940d7aeccbfbba5733d74",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/USB/usb_cdrom/manifest.yml",
+        "git_blob_sha": "24067c5258ebebd424f5f4fae7be473e6dcba814",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/USB/usb_floppy/manifest.yml",
+        "git_blob_sha": "7c5afcb7620e4381ec9814c15a9f935792df4028",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/USB/usb_hid_autofire/manifest.yml",
+        "git_blob_sha": "0f76def44a231ff903ac9a130f29ca7095d8a15e",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/USB/usb_purplecheck/manifest.yml",
+        "git_blob_sha": "a2aaf9185f497146a41527abbc0c28470b62743c",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/USB/xinput_controller/manifest.yml",
+        "git_blob_sha": "d2cc7796803208f2c5cb9dc515d4124cd82619aa",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/USB/zero_buster/manifest.yml",
+        "git_blob_sha": "63babdb1946e4bbaf1754135c422696880f7f946",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/iButton/fuzzer_ibtn/manifest.yml",
+        "git_blob_sha": "302207222055ccce29a740953479866fc1cc61f7",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      },
+      {
+        "path": "applications/iButton/ibutton_converter/manifest.yml",
+        "git_blob_sha": "cc0b73cf8a21c90e390efc7cb087b94112a5db03",
+        "manifest_content_status": "FETCHED_FOR_PRIOR_AUDIT_SUBSET"
+      }
+    ]
+  }
 }
