@@ -7,9 +7,9 @@
 
 ## Stav skutečného obsahového ověření
 
-Bylo načteno **132 manifestů `application.fam`**. Z nich 81 obsahuje URL; 63 míří na konkrétní projektový repozitář, zbývající URL jsou profil autora, odkaz na kolekci, podcestu nebo projektový web. Hlavní zdrojový soubor byl samostatně načten u prvních 8 aplikací; u dalších 124 zatím proběhla kontrola manifestů a dostupných licenčních souborů.
+Bylo načteno **142 manifestů `application.fam`** (132 v předchozí dávce + 10 v navazující dávce). Z nich 81 obsahuje URL; 63 míří na konkrétní projektový repozitář, zbývající URL jsou profil autora, odkaz na kolekci, podcestu nebo projektový web. Hlavní zdrojový soubor byl samostatně načten u prvních 8 aplikací; u dalších 124 zatím proběhla kontrola manifestů a dostupných licenčních souborů.
 
-Bylo načteno **61 app-root licenčních textů**:
+Bylo načteno **64 app-root licenčních textů** (61 v předchozí dávce + 3 v navazující dávce):
 
 | Licence | Počet |
 |---|---:|
@@ -31,7 +31,7 @@ Další otevřené závislosti: `totp` deklaruje wolfssl, base32, polyfills a ro
 
 ## Souhrn
 
-**390/390 aplikací je zachováno v registru. 132/390 má načtený obsah manifestu, 61/390 má načtený app-root licenční text; 0/390 je povoleno k překladu a 0/390 k redistribuci.** Zbývajících 258 aplikací nemá v tomto běhu obsahově prověřený manifest. Původní inventura uvádí 260 aplikací s přímým licenčním souborem a 130 bez něj; samotná přítomnost souboru není schválením.
+**390/390 aplikací je zachováno v registru. 142/390 má načtený obsah manifestu, 64/390 má načtený app-root licenční text; 0/390 je povoleno k překladu a 0/390 k redistribuci.** Zbývajících 258 aplikací nemá v tomto běhu obsahově prověřený manifest. Původní inventura uvádí 260 aplikací s přímým licenčním souborem a 130 bez něj; samotná přítomnost souboru není schválením.
 
 - **Překlad:** žádná aplikace zatím nemá doložené kompletní oprávnění pro změnu všech relevantních zdrojů a assetů.
 - **Redistribuce:** žádná aplikace zatím nemá doložený úplný řetězec práv včetně závislostí a assetů.
@@ -51,3 +51,10 @@ Další otevřené závislosti: `totp` deklaruje wolfssl, base32, polyfills a ro
 ## Omezení a další práce
 
 Nejde o kompletní individuální audit 390 aplikací. Nevyřešené upstreamy, licence, vendored knihovny, assety a UI texty zůstávají REVIEW. Nebyly spuštěny buildy, testy ani GitHub Actions. Nebyl změněn centrální validátor, normalizátor ani původní inventura. Žádné PR nebylo mergnuto.
+
+
+## Navazující dávka – 10 dalších manifestů
+
+Na pinned collection commitu byly načteny manifesty: `fpz_cntdown_timer-main`, `uni_temp`, `usb_i2s`, `video_game_module_tool`, `wav_player`, `weather_station`, `wifi_marauder_companion`, `wifi_scanner`, `zombiez` a `24cxxprog`. Blob SHA a deklarace `requires` jsou v `manifest-followup-batch.json`. Obsahově byly načteny také dva hlavní zdrojové soubory (`usb_i2s.c`, `i2c_24c02_app.cpp`).
+
+Nově přečtené app-root licence: `usb_i2s` MIT, `wifi_marauder_companion` GPL-3.0 a `24cxxprog` MIT. Všechny tři zůstávají REVIEW: nebyl uzavřen rozsah licence vůči všem souborům, závislostem a assetům. U sedmi uvedených aplikací nebyla na přesné app-root cestě `LICENSE` nalezena; nejde o důkaz, že licence neexistuje jinde nebo v upstreamu.
