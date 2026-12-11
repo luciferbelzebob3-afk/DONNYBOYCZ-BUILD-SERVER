@@ -9,7 +9,7 @@
     "total_apps": 390,
     "reviewed_in_detail": 0,
     "unresolved": 390,
-    "manifest_metadata_reviewed": 68
+    "manifest_metadata_reviewed": 80
   },
   "submodules": [
     {
@@ -793,6 +793,138 @@
       "fap_private_libs": [
         "driver"
       ],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "barcode_gen",
+      "manifest_blob_sha": "b0a5cf830ad8634073440d48d06ec9fbfe15b864",
+      "requires": [
+        "gui",
+        "storage"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "blackjack",
+      "manifest_blob_sha": "04668f102116bc3e5926689ebc71b82086191b6f",
+      "requires": [
+        "gui",
+        "storage",
+        "canvas"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "ble_spam",
+      "manifest_blob_sha": "3e97efe379e7dee529ebfd6745ce9f260eae2f75",
+      "requires": null,
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "bomberduck",
+      "manifest_blob_sha": "bba8761d0cc0d3db4b59cbc041881fa0199989ec",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "camera_suite",
+      "manifest_blob_sha": "59f17ec40f7d86fe3356c780710e4fd197b8886b",
+      "requires": [
+        "gui",
+        "storage"
+      ],
+      "fap_libs": [
+        "assets"
+      ],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "dap_link",
+      "manifest_blob_sha": "8a38d88ec5b6f12c8bd40b425bc3a68512565875",
+      "requires": [
+        "gui",
+        "dialogs"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [
+        "free-dap"
+      ],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "doom",
+      "manifest_blob_sha": "aed1e21391a9814f23614dde111a45fdcfeec2fe",
+      "requires": [
+        "gui",
+        "music_player"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "dtmf_dolphin",
+      "manifest_blob_sha": "4ed9eb9bb4dec872121dd358a3cb806ef07ef8f1",
+      "requires": [
+        "storage",
+        "gui",
+        "dialogs"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "esp8266_deauth",
+      "manifest_blob_sha": "5a2c7eed686f8adbea9cd740d3fe373e42f53bd8",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "flappy_bird",
+      "manifest_blob_sha": "c303684c7b81f659b6df0af45e3fcc02695e2e7d",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "flip_tdi",
+      "manifest_blob_sha": "06e7f76ebf8b417e6a05f010165d822b4ab0147d",
+      "requires": [
+        "gui",
+        "dialogs"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "flipnote",
+      "manifest_blob_sha": "6207500b8053bb0b60ab3885a2c49ff350356c3a",
+      "requires": [
+        "gui",
+        "storage"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
       "code_review": "NOT_EXHAUSTIVE"
     }
   ],
