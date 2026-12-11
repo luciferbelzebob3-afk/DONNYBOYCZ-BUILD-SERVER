@@ -7,9 +7,9 @@
 
 ## Stav skutečného obsahového ověření
 
-Bylo načteno **190 manifestů `application.fam`** (součet ověřený podle apps.json po páté dávce). Z nich 97 obsahuje URL metadata; 77 míří na konkrétní projektový repozitář, zbývající URL jsou profil autora, odkaz na kolekci, podcestu nebo projektový web. Hlavní zdrojový soubor byl načten u 46 aplikací; u všech zůstává otevřeno úplné extrahování UI řetězců a kontrola licencí závislostí a assetů.
+Bylo načteno **200 manifestů `application.fam`** (součet ověřený podle apps.json po páté dávce). Z nich 97 obsahuje URL metadata; 77 míří na konkrétní projektový repozitář, zbývající URL jsou profil autora, odkaz na kolekci, podcestu nebo projektový web. Hlavní zdrojový soubor byl načten u 46 aplikací; u všech zůstává otevřeno úplné extrahování UI řetězců a kontrola licencí závislostí a assetů.
 
-Bylo načteno **102 app-root licenčních textů** napříč šesti navazujícími dávkami.
+Bylo načteno **110 app-root licenčních textů** napříč šesti navazujícími dávkami.
 
 | Licence | Počet |
 |---|---:|
@@ -32,7 +32,7 @@ Další otevřené závislosti: `totp` deklaruje wolfssl, base32, polyfills a ro
 
 ## Souhrn
 
-**390/390 aplikací je zachováno v registru. 180/390 má načtený obsah manifestu, 93/390 má načtený app-root licenční text; 0/390 je povoleno k překladu a 0/390 k redistribuci.** Zbývajících 210 aplikací nemá v tomto běhu obsahově prověřený manifest. Původní inventura uvádí 260 aplikací s přímým licenčním souborem a 130 bez něj; samotná přítomnost souboru není schválením.
+**390/390 aplikací je zachováno v registru. 200/390 má načtený obsah manifestu, 110/390 má načtený app-root licenční text; 0/390 je povoleno k překladu a 0/390 k redistribuci.** Zbývajících 210 aplikací nemá v tomto běhu obsahově prověřený manifest. Původní inventura uvádí 260 aplikací s přímým licenčním souborem a 130 bez něj; samotná přítomnost souboru není schválením.
 
 - **Překlad:** žádná aplikace zatím nemá doložené kompletní oprávnění pro změnu všech relevantních zdrojů a assetů.
 - **Redistribuce:** žádná aplikace zatím nemá doložený úplný řetězec práv včetně závislostí a assetů.
@@ -99,3 +99,12 @@ Dávka 5: navíc bylo načteno deset hlavních zdrojových souborů (`battery_re
 ## Navazující dávka 6 – dalších 10 manifestů, licencí a zdrojů
 
 Na pinned collection commitu byly načteny manifesty `combocracker`, `controller_ducky`, `coolix_ac_remote`, `crane_remote`, `cross_remote`, `crypto_dictionary_book`, `daikin_ac_remote`, `dcf77_clock_spoof`, `delonghi_ac_remote` a `drifter`. Bylo přečteno všech devět dostupných app-root licenčních textů: 3× GPL-3.0, 5× MIT a 1× Apache-2.0; přesná root cesta `LICENSE` u `cross_remote` vrátila NOT_FOUND. Bylo načteno také deset hlavních zdrojových souborů. `drifter.c` obsahuje explicitní GPL-3.0-or-later hlavičku, která souhlasí s root GPL-3.0. U ostatních zdrojů byla kontrolována první osmice řádků; nejde o úplný source audit. Přesné SHA a cesty jsou v `manifest-followup-batch-6.json`.
+
+
+## Navazující dávka 7 – dalších 10 manifestů, licencí a zdrojů
+
+Byly načteny manifesty `flipcrypt`, `flipjump`, `flipper-fighter-jet`, `flipper-keyller`, `flipper-race-game`, `flipper-rfid-metal-detector`, `flipper-theme-manager`, `flipper-tina`, `flipper_atomicdiceroller` a `flipper_ccid_app`. Osm aplikací má načtený app-root LICENSE (3× GPL-3.0, 5× MIT); u `flipper-fighter-jet` nebyla nalezena přesná root LICENSE, zatímco `flipper_atomicdiceroller` má v hlavním zdroji pouze CC0-1.0 hlavičku, která je evidována jako zdrojový notice, nikoli potvrzení rozsahu licence pro všechny komponenty. Bylo načteno deset reprezentativních zdrojových souborů.
+
+Zvláštní nálezy: `flipcrypt` obsahuje 78 zdrojových souborů a tři Dolphin-themed obrazové assety; `flipper_ccid_app` obsahuje vendored `ccid_protocol.h` s explicitní Apache-2.0 notice uvnitř app-root GPL-3.0 projektu; `flipper-tina` má GPLv3 notice i v `app.c`; `flipper_atomicdiceroller` deklaruje `mbedtls`. Všechny tyto případy vyžadují další kontrolu zdrojů, závislostí a assetů.
+
+Po dávce 7: 200/390 manifestů a 110/390 app-root licenčních textů obsahově načteno; reprezentativní zdrojový soubor načten u 56 aplikací. Překlad ALLOWED: 0. Redistribuce ALLOWED: 0. Detailní dependency review a asset rights zůstávají otevřené.
