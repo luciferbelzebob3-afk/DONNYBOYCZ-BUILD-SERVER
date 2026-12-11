@@ -10,7 +10,7 @@
     "manifest_contents_fetched": 10,
     "app_root_license_texts_fetched": 3,
     "app_root_license_not_found": 7,
-    "main_source_files_fetched": 0,
+    "main_source_files_fetched": 10,
     "translation_allowed": 0,
     "redistribution_allowed": 0
   },
@@ -38,7 +38,11 @@
         "Upstream origin commit and source-content correspondence",
         "Vendored dependencies and asset provenance/rights",
         "UI string extraction"
-      ]
+      ],
+      "main_source_path": "non_catalog_apps/battery_reader/src/main.c",
+      "main_source_blob_sha": "f61700ed67796d2d4c672126691993cdc642b7d4",
+      "source_fetch_status": "FULL_FILE_FETCHED",
+      "source_header_review": "First 8 lines inspected; no explicit copyright/license notice seen in that prefix. This is not a full-file copyright/header or provenance audit."
     },
     {
       "app_id": "bt_hid_kodi",
@@ -62,7 +66,11 @@
         "Upstream origin commit and source-content correspondence",
         "Vendored dependencies and asset provenance/rights",
         "UI string extraction"
-      ]
+      ],
+      "main_source_path": "non_catalog_apps/bt_hid_kodi/hid.c",
+      "main_source_blob_sha": "987af69b9bd0d9ec176dfded54c08452ac80ec1d",
+      "source_fetch_status": "FULL_FILE_FETCHED",
+      "source_header_review": "First 8 lines inspected; no explicit copyright/license notice seen in that prefix. This is not a full-file copyright/header or provenance audit."
     },
     {
       "app_id": "calendar",
@@ -87,7 +95,11 @@
         "Upstream origin commit and source-content correspondence",
         "Vendored dependencies and asset provenance/rights",
         "UI string extraction"
-      ]
+      ],
+      "main_source_path": "non_catalog_apps/calendar/calendar.c",
+      "main_source_blob_sha": "d231c774256a109326e60c567e3f9bd53ac05ae9",
+      "source_fetch_status": "FULL_FILE_FETCHED",
+      "source_header_review": "First 8 lines inspected; no explicit copyright/license notice seen in that prefix. This is not a full-file copyright/header or provenance audit."
     },
     {
       "app_id": "can_tools",
@@ -113,7 +125,11 @@
         "Upstream origin commit and source-content correspondence",
         "Vendored dependencies and asset provenance/rights",
         "UI string extraction"
-      ]
+      ],
+      "main_source_path": "non_catalog_apps/can_tools/cantools_app.c",
+      "main_source_blob_sha": "15122b785416d3e388ef45789c2288e2421a28c1",
+      "source_fetch_status": "FULL_FILE_FETCHED",
+      "source_header_review": "First 8 lines inspected; no explicit copyright/license notice seen in that prefix. This is not a full-file copyright/header or provenance audit."
     },
     {
       "app_id": "chess",
@@ -137,7 +153,11 @@
         "Upstream origin commit and source-content correspondence",
         "Vendored dependencies and asset provenance/rights",
         "UI string extraction"
-      ]
+      ],
+      "main_source_path": "non_catalog_apps/chess/flipchess.c",
+      "main_source_blob_sha": "ef8138baa9a6b84d442ed693ec92c3760c15e4ff",
+      "source_fetch_status": "FULL_FILE_FETCHED",
+      "source_header_review": "First 8 lines inspected; no explicit copyright/license notice seen in that prefix. This is not a full-file copyright/header or provenance audit."
     },
     {
       "app_id": "chess_clock",
@@ -161,7 +181,11 @@
         "Upstream origin commit and source-content correspondence",
         "Vendored dependencies and asset provenance/rights",
         "UI string extraction"
-      ]
+      ],
+      "main_source_path": "non_catalog_apps/chess_clock/chess_clock.c",
+      "main_source_blob_sha": "f105f06993f7e300e0e36b50f6ec53f007a59c40",
+      "source_fetch_status": "FULL_FILE_FETCHED",
+      "source_header_review": "First 8 lines inspected; no explicit copyright/license notice seen in that prefix. This is not a full-file copyright/header or provenance audit."
     },
     {
       "app_id": "chief_cooker",
@@ -183,7 +207,11 @@
         "Upstream origin commit and source-content correspondence",
         "Vendored dependencies and asset provenance/rights",
         "UI string extraction"
-      ]
+      ],
+      "main_source_path": "non_catalog_apps/chief_cooker/chief_cooker.cpp",
+      "main_source_blob_sha": "8f0a0b1f9d5a888d3f061aeb3a0e4eeb72758883",
+      "source_fetch_status": "FULL_FILE_FETCHED",
+      "source_header_review": "First 8 lines inspected; no explicit copyright/license notice seen in that prefix. This is not a full-file copyright/header or provenance audit."
     },
     {
       "app_id": "citybloxx",
@@ -207,7 +235,11 @@
         "Upstream origin commit and source-content correspondence",
         "Vendored dependencies and asset provenance/rights",
         "UI string extraction"
-      ]
+      ],
+      "main_source_path": "non_catalog_apps/citybloxx/citybloxx.c",
+      "main_source_blob_sha": "5dd017463002215951cc7b5972be530e65242792",
+      "source_fetch_status": "FULL_FILE_FETCHED",
+      "source_header_review": "First 8 lines inspected; no explicit copyright/license notice seen in that prefix. This is not a full-file copyright/header or provenance audit."
     },
     {
       "app_id": "claude_remote_ble",
@@ -234,7 +266,11 @@
         "Upstream origin commit and source-content correspondence",
         "Vendored dependencies and asset provenance/rights",
         "UI string extraction"
-      ]
+      ],
+      "main_source_path": "non_catalog_apps/claude_remote_ble/claude_remote.c",
+      "main_source_blob_sha": "c354a934406374450d80ed98bfe7d46d75710a83",
+      "source_fetch_status": "FULL_FILE_FETCHED",
+      "source_header_review": "First 8 lines inspected; no explicit copyright/license notice seen in that prefix. This is not a full-file copyright/header or provenance audit."
     },
     {
       "app_id": "coffee_eeprom",
@@ -258,7 +294,11 @@
         "Upstream origin commit and source-content correspondence",
         "Vendored dependencies and asset provenance/rights",
         "UI string extraction"
-      ]
+      ],
+      "main_source_path": "non_catalog_apps/coffee_eeprom/coffee_eeprom.c",
+      "main_source_blob_sha": "8b64d87aea3ec2f0feae71ed861dce94bd968eca",
+      "source_fetch_status": "FULL_FILE_FETCHED",
+      "source_header_review": "First 8 lines inspected; no explicit copyright/license notice seen in that prefix. This is not a full-file copyright/header or provenance audit."
     }
   ],
   "special_findings": [
@@ -273,6 +313,10 @@
     {
       "app_id": "claude_remote_ble",
       "finding": "Manifest declares gui, bt and ble_profile; no fap_weburl is declared in the manifest."
+    },
+    {
+      "app_id": "chief_cooker",
+      "finding": "The fetched chief_cooker.cpp is a short generated FBT icon wrapper (221 bytes); it is not the substantive app implementation. Actual implementation is spread across app/ and lib/ trees and requires separate source/dependency review."
     }
   ],
   "decisions": {
