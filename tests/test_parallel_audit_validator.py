@@ -62,6 +62,18 @@ class ParallelAuditValidatorTests(unittest.TestCase):
         codes = [e["code"] for e in validator.validate_document(doc)["errors"]]
         self.assertIn("TRANSLATION_LICENSE_POLICY_BLOCKED", codes)
 
+    def test_source_license_group_cannot_be_translation_allowed(self):
+        doc = self.clone()
+        doc["applications"][0]["license_spdx"] = "GPL-3.0"
+        codes = [e["code"] for e in validator.validate_document(doc)["errors"]]
+        self.assertIn("TRANSLATION_LICENSE_POLICY_BLOCKED", codes)
+
+    def test_additional_notice_group_cannot_be_translation_allowed(self):
+        doc = self.clone()
+        doc["applications"][0]["license_spdx"] = "Apache-2.0"
+        codes = [e["code"] for e in validator.validate_document(doc)["errors"]]
+        self.assertIn("TRANSLATION_LICENSE_POLICY_BLOCKED", codes)
+
     def test_translation_requires_resolved_source_path(self):
         doc = self.clone()
         doc["applications"][0]["app_path"] = "UPSTREAM_PATH_UNRESOLVED/example-app"
