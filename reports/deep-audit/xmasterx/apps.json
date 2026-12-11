@@ -8,16 +8,16 @@
   },
   "counts": {
     "applications": 390,
-    "manifest_contents_fetched": 180,
-    "license_texts_fetched": 93,
-    "applications_with_verified_license_text": 93,
-    "applications_with_resolved_upstream": 67,
+    "manifest_contents_fetched": 190,
+    "license_texts_fetched": 102,
+    "applications_with_verified_license_text": 102,
+    "applications_with_resolved_upstream": 73,
     "translation_allowed": 0,
     "redistribution_allowed": 0,
-    "source_files_fetched": 36,
-    "applications_with_manifest_url_metadata": 85
+    "source_files_fetched": 46,
+    "applications_with_manifest_url_metadata": 91
   },
-  "limitations": "This register preserves all 390 inventory records. 180 distinct application.fam files, 93 app-root license texts and main source files for 36 applications have been fetched at the pinned collection commit. For the ten latest sources, full files were fetched and the first eight lines checked for license notices; this does not establish full source provenance or license coverage. The dependency register separately records one additional App() plugin declaration nested in the POCSAG manifest. Upstream provenance, full source scope, dependencies, assets and UI strings remain under review. Root GPL-3.0 is not inherited.",
+  "limitations": "This register preserves all 390 inventory records. 190 distinct application.fam files, 102 app-root license texts and main source files for 46 applications have been fetched at the pinned collection commit. For the ten latest sources, full files were fetched and the first eight lines checked for license notices; this does not establish full source provenance or license coverage. The dependency register separately records one additional App() plugin declaration nested in the POCSAG manifest. Upstream provenance, full source scope, dependencies, assets and UI strings remain under review. Root GPL-3.0 is not inherited.",
   "applications": [
     {
       "id": "4inrow_game",
@@ -21252,7 +21252,7 @@
     },
     {
       "id": "combocracker",
-      "name": null,
+      "name": "Combo Cracker",
       "author": null,
       "upstream_url": null,
       "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe",
@@ -21262,7 +21262,7 @@
         "non_catalog_apps/combocracker/application.fam",
         "non_catalog_apps/combocracker/combo_cracker.c"
       ],
-      "license": "REVIEW_REQUIRED",
+      "license": "GPL-3.0",
       "license_evidence": {
         "app_license_path": "non_catalog_apps/combocracker/LICENSE",
         "app_license_url": "https://github.com/xMasterX/all-the-plugins/blob/c6bb57f874a2f871209beea0382b765702f44ffe/non_catalog_apps/combocracker/LICENSE",
@@ -21302,22 +21302,30 @@
         "Vendored dependency license compatibility not fully resolved"
       ],
       "deep_audit": {
-        "manifest_content_review": "NOT_REVIEWED",
-        "manifest_blob_sha": null,
+        "manifest_content_review": "CONTENT_FETCHED_METADATA_EXTRACTED",
+        "manifest_blob_sha": "f69dcec42b0acbc45775bec11901540afc766251",
         "upstream_url": null,
-        "license_text_review": "NOT_CONTENT_REVIEWED",
+        "license_text_review": "CONTENT_FETCHED_SPDX_IDENTIFIED",
         "translation_decision": "REVIEW",
         "redistribution_decision": "REVIEW",
         "asset_rights": "REVIEW",
         "dependency_review": "REVIEW",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "declared_requires": [
+          "gui"
+        ],
+        "fap_libs": [],
+        "main_source_path": "non_catalog_apps/combocracker/combo_cracker.c",
+        "main_source_blob_sha": "00c707672ef20a6d7443ecabc46f3cd7a50a8f5f",
+        "source_content_review": "FULL_FILE_FETCHED; FIRST_8_LINES_CHECKED_FOR_NOTICE_HEADER; NOT_FULL_SOURCE_AUDIT",
+        "license_blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
       }
     },
     {
       "id": "controller_ducky",
-      "name": null,
-      "author": null,
-      "upstream_url": null,
+      "name": "Controller Ducky",
+      "author": "eric-m-holub",
+      "upstream_url": "https://github.com/eric-m-holub/controller-ducky",
       "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe",
       "source_path": "non_catalog_apps/controller_ducky",
       "application_manifest": "non_catalog_apps/controller_ducky/application.fam",
@@ -21325,7 +21333,7 @@
         "non_catalog_apps/controller_ducky/application.fam",
         "non_catalog_apps/controller_ducky/code.c"
       ],
-      "license": "REVIEW_REQUIRED",
+      "license": "Apache-2.0",
       "license_evidence": {
         "app_license_path": "non_catalog_apps/controller_ducky/LICENSE",
         "app_license_url": "https://github.com/xMasterX/all-the-plugins/blob/c6bb57f874a2f871209beea0382b765702f44ffe/non_catalog_apps/controller_ducky/LICENSE",
@@ -21364,21 +21372,30 @@
         "Vendored dependency license compatibility not fully resolved"
       ],
       "deep_audit": {
-        "manifest_content_review": "NOT_REVIEWED",
-        "manifest_blob_sha": null,
-        "upstream_url": null,
-        "license_text_review": "NOT_CONTENT_REVIEWED",
+        "manifest_content_review": "CONTENT_FETCHED_METADATA_EXTRACTED",
+        "manifest_blob_sha": "84589e0f000b6b6ccc892ab13bc25db16a7ae803",
+        "upstream_url": "https://github.com/eric-m-holub/controller-ducky",
+        "license_text_review": "CONTENT_FETCHED_SPDX_IDENTIFIED",
         "translation_decision": "REVIEW",
         "redistribution_decision": "REVIEW",
         "asset_rights": "REVIEW",
         "dependency_review": "REVIEW",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "declared_requires": [
+          "gui",
+          "input"
+        ],
+        "fap_libs": [],
+        "main_source_path": "non_catalog_apps/controller_ducky/code.c",
+        "main_source_blob_sha": "08add64c690fa3f2306a19b1b12b52c177c6ddfa",
+        "source_content_review": "FULL_FILE_FETCHED; FIRST_8_LINES_CHECKED_FOR_NOTICE_HEADER; NOT_FULL_SOURCE_AUDIT",
+        "license_blob_sha": "52fa80b6f2ce64fb392b8fedc63de5e22aa484fb"
       }
     },
     {
       "id": "coolix_ac_remote",
-      "name": null,
-      "author": null,
+      "name": "Coolix",
+      "author": "xMasterX",
       "upstream_url": null,
       "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe",
       "source_path": "non_catalog_apps/coolix_ac_remote",
@@ -21398,7 +21415,7 @@
         "non_catalog_apps/coolix_ac_remote/views/coolix_setup_view.c",
         "non_catalog_apps/coolix_ac_remote/views/coolix_setup_view.h"
       ],
-      "license": "REVIEW_REQUIRED",
+      "license": "MIT",
       "license_evidence": {
         "app_license_path": "non_catalog_apps/coolix_ac_remote/LICENSE",
         "app_license_url": "https://github.com/xMasterX/all-the-plugins/blob/c6bb57f874a2f871209beea0382b765702f44ffe/non_catalog_apps/coolix_ac_remote/LICENSE",
@@ -21448,22 +21465,30 @@
         "Vendored dependency license compatibility not fully resolved"
       ],
       "deep_audit": {
-        "manifest_content_review": "NOT_REVIEWED",
-        "manifest_blob_sha": null,
+        "manifest_content_review": "CONTENT_FETCHED_METADATA_EXTRACTED",
+        "manifest_blob_sha": "78cc480cd77a1ffc758ff78fb3b46bad884e9486",
         "upstream_url": null,
-        "license_text_review": "NOT_CONTENT_REVIEWED",
+        "license_text_review": "CONTENT_FETCHED_SPDX_IDENTIFIED",
         "translation_decision": "REVIEW",
         "redistribution_decision": "REVIEW",
         "asset_rights": "REVIEW",
         "dependency_review": "REVIEW",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "declared_requires": [],
+        "fap_libs": [
+          "infrared"
+        ],
+        "main_source_path": "non_catalog_apps/coolix_ac_remote/coolix_ac_remote.c",
+        "main_source_blob_sha": "b74b701c94b0f953332c4193fd2ad23422cc2220",
+        "source_content_review": "FULL_FILE_FETCHED; FIRST_8_LINES_CHECKED_FOR_NOTICE_HEADER; NOT_FULL_SOURCE_AUDIT",
+        "license_blob_sha": "037f53bb1b4238eb07c345691fa50fd0416b91a2"
       }
     },
     {
       "id": "crane_remote",
-      "name": null,
-      "author": null,
-      "upstream_url": null,
+      "name": "Telecrane Control",
+      "author": "nmatt0",
+      "upstream_url": "https://github.com/nmatt0/telecrane-contol",
       "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe",
       "source_path": "non_catalog_apps/crane_remote",
       "application_manifest": "non_catalog_apps/crane_remote/application.fam",
@@ -21473,7 +21498,7 @@
         "non_catalog_apps/crane_remote/radio_device_loader.c",
         "non_catalog_apps/crane_remote/radio_device_loader.h"
       ],
-      "license": "REVIEW_REQUIRED",
+      "license": "MIT",
       "license_evidence": {
         "app_license_path": "non_catalog_apps/crane_remote/LICENSE",
         "app_license_url": "https://github.com/xMasterX/all-the-plugins/blob/c6bb57f874a2f871209beea0382b765702f44ffe/non_catalog_apps/crane_remote/LICENSE",
@@ -21514,22 +21539,30 @@
         "Vendored dependency license compatibility not fully resolved"
       ],
       "deep_audit": {
-        "manifest_content_review": "NOT_REVIEWED",
-        "manifest_blob_sha": null,
-        "upstream_url": null,
-        "license_text_review": "NOT_CONTENT_REVIEWED",
+        "manifest_content_review": "CONTENT_FETCHED_METADATA_EXTRACTED",
+        "manifest_blob_sha": "baaa66c71c8857805ff438a2f916f1884014cd4c",
+        "upstream_url": "https://github.com/nmatt0/telecrane-contol",
+        "license_text_review": "CONTENT_FETCHED_SPDX_IDENTIFIED",
         "translation_decision": "REVIEW",
         "redistribution_decision": "REVIEW",
         "asset_rights": "REVIEW",
         "dependency_review": "REVIEW",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "declared_requires": [
+          "gui"
+        ],
+        "fap_libs": [],
+        "main_source_path": "non_catalog_apps/crane_remote/crane_remote.c",
+        "main_source_blob_sha": "90bd484af2dc42f5b179649efbb6725d2d9fb271",
+        "source_content_review": "FULL_FILE_FETCHED; FIRST_8_LINES_CHECKED_FOR_NOTICE_HEADER; NOT_FULL_SOURCE_AUDIT",
+        "license_blob_sha": "48799fba20a3aa5a749ba182ca671c88bfdf8017"
       }
     },
     {
       "id": "cross_remote",
-      "name": null,
-      "author": null,
-      "upstream_url": null,
+      "name": "Cross Remote",
+      "author": "Leedave",
+      "upstream_url": "https://github.com/leedave/flipper-zero-cross-remote",
       "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe",
       "source_path": "non_catalog_apps/cross_remote",
       "application_manifest": "non_catalog_apps/cross_remote/application.fam",
@@ -21714,22 +21747,28 @@
         "Vendored dependency license compatibility not fully resolved"
       ],
       "deep_audit": {
-        "manifest_content_review": "NOT_REVIEWED",
-        "manifest_blob_sha": null,
-        "upstream_url": null,
+        "manifest_content_review": "CONTENT_FETCHED_METADATA_EXTRACTED",
+        "manifest_blob_sha": "0d5122f09028fffa2d324b7900cb38bb581a74a3",
+        "upstream_url": "https://github.com/leedave/flipper-zero-cross-remote",
         "license_text_review": "NO_APP_ROOT_LICENSE_FOUND",
         "translation_decision": "REVIEW",
         "redistribution_decision": "REVIEW",
         "asset_rights": "REVIEW",
         "dependency_review": "REVIEW",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "declared_requires": [],
+        "fap_libs": [],
+        "main_source_path": "non_catalog_apps/cross_remote/xremote.c",
+        "main_source_blob_sha": "e7ac6a7cf290fb6ef32fb67d03e1a72a03f25aed",
+        "source_content_review": "FULL_FILE_FETCHED; FIRST_8_LINES_CHECKED_FOR_NOTICE_HEADER; NOT_FULL_SOURCE_AUDIT",
+        "license_blob_sha": null
       }
     },
     {
       "id": "crypto_dictionary_book",
-      "name": null,
-      "author": null,
-      "upstream_url": null,
+      "name": "Crypto Dictionary",
+      "author": "@armixz",
+      "upstream_url": "https://github.com/armixz/Flipper-Zero-Crypto-Dictionary",
       "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe",
       "source_path": "non_catalog_apps/crypto_dictionary_book",
       "application_manifest": "non_catalog_apps/crypto_dictionary_book/application.fam",
@@ -21750,7 +21789,7 @@
         "non_catalog_apps/crypto_dictionary_book/scenes/scenes.c",
         "non_catalog_apps/crypto_dictionary_book/scenes/scenes.h"
       ],
-      "license": "REVIEW_REQUIRED",
+      "license": "GPL-3.0",
       "license_evidence": {
         "app_license_path": "non_catalog_apps/crypto_dictionary_book/LICENSE",
         "app_license_url": "https://github.com/xMasterX/all-the-plugins/blob/c6bb57f874a2f871209beea0382b765702f44ffe/non_catalog_apps/crypto_dictionary_book/LICENSE",
@@ -21802,21 +21841,30 @@
         "Vendored dependency license compatibility not fully resolved"
       ],
       "deep_audit": {
-        "manifest_content_review": "NOT_REVIEWED",
-        "manifest_blob_sha": null,
-        "upstream_url": null,
-        "license_text_review": "NOT_CONTENT_REVIEWED",
+        "manifest_content_review": "CONTENT_FETCHED_METADATA_EXTRACTED",
+        "manifest_blob_sha": "170f6c4b930004c89e8e0b292d2c8b68b92c3ce5",
+        "upstream_url": "https://github.com/armixz/Flipper-Zero-Crypto-Dictionary",
+        "license_text_review": "CONTENT_FETCHED_SPDX_IDENTIFIED",
         "translation_decision": "REVIEW",
         "redistribution_decision": "REVIEW",
         "asset_rights": "REVIEW",
         "dependency_review": "REVIEW",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "declared_requires": [
+          "gui",
+          "storage"
+        ],
+        "fap_libs": [],
+        "main_source_path": "non_catalog_apps/crypto_dictionary_book/main.c",
+        "main_source_blob_sha": "f58091afe1a5f3ae1a28f117d41891e84bd6a87a",
+        "source_content_review": "FULL_FILE_FETCHED; FIRST_8_LINES_CHECKED_FOR_NOTICE_HEADER; NOT_FULL_SOURCE_AUDIT",
+        "license_blob_sha": "e62ec04cdeece724caeeeeaeb6ae1f6af1bb6b9a"
       }
     },
     {
       "id": "daikin_ac_remote",
-      "name": null,
-      "author": null,
+      "name": "Daikin",
+      "author": "xMasterX",
       "upstream_url": null,
       "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe",
       "source_path": "non_catalog_apps/daikin_ac_remote",
@@ -21837,7 +21885,7 @@
         "non_catalog_apps/daikin_ac_remote/views/daikin_setup_view.c",
         "non_catalog_apps/daikin_ac_remote/views/daikin_setup_view.h"
       ],
-      "license": "REVIEW_REQUIRED",
+      "license": "MIT",
       "license_evidence": {
         "app_license_path": "non_catalog_apps/daikin_ac_remote/LICENSE",
         "app_license_url": "https://github.com/xMasterX/all-the-plugins/blob/c6bb57f874a2f871209beea0382b765702f44ffe/non_catalog_apps/daikin_ac_remote/LICENSE",
@@ -21888,22 +21936,30 @@
         "Vendored dependency license compatibility not fully resolved"
       ],
       "deep_audit": {
-        "manifest_content_review": "NOT_REVIEWED",
-        "manifest_blob_sha": null,
+        "manifest_content_review": "CONTENT_FETCHED_METADATA_EXTRACTED",
+        "manifest_blob_sha": "c93ae5ff465d87342a6e85b9f657c60d62e512c5",
         "upstream_url": null,
-        "license_text_review": "NOT_CONTENT_REVIEWED",
+        "license_text_review": "CONTENT_FETCHED_SPDX_IDENTIFIED",
         "translation_decision": "REVIEW",
         "redistribution_decision": "REVIEW",
         "asset_rights": "REVIEW",
         "dependency_review": "REVIEW",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "declared_requires": [],
+        "fap_libs": [
+          "infrared"
+        ],
+        "main_source_path": "non_catalog_apps/daikin_ac_remote/daikin_ac_remote.c",
+        "main_source_blob_sha": "e09c3aefe520f23e6fcb23b276a4287d9c9f9f48",
+        "source_content_review": "FULL_FILE_FETCHED; FIRST_8_LINES_CHECKED_FOR_NOTICE_HEADER; NOT_FULL_SOURCE_AUDIT",
+        "license_blob_sha": "037f53bb1b4238eb07c345691fa50fd0416b91a2"
       }
     },
     {
       "id": "dcf77_clock_spoof",
-      "name": null,
-      "author": null,
-      "upstream_url": null,
+      "name": "DCF77 Clock Spoof",
+      "author": "mdaskalov & Molodos",
+      "upstream_url": "https://github.com/molodos/dcf77-clock-spoof",
       "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe",
       "source_path": "non_catalog_apps/dcf77_clock_spoof",
       "application_manifest": "non_catalog_apps/dcf77_clock_spoof/application.fam",
@@ -21913,7 +21969,7 @@
         "non_catalog_apps/dcf77_clock_spoof/dcf77.h",
         "non_catalog_apps/dcf77_clock_spoof/dcf77_clock_spoof.c"
       ],
-      "license": "REVIEW_REQUIRED",
+      "license": "MIT",
       "license_evidence": {
         "app_license_path": "non_catalog_apps/dcf77_clock_spoof/LICENSE",
         "app_license_url": "https://github.com/xMasterX/all-the-plugins/blob/c6bb57f874a2f871209beea0382b765702f44ffe/non_catalog_apps/dcf77_clock_spoof/LICENSE",
@@ -21954,21 +22010,29 @@
         "Vendored dependency license compatibility not fully resolved"
       ],
       "deep_audit": {
-        "manifest_content_review": "NOT_REVIEWED",
-        "manifest_blob_sha": null,
-        "upstream_url": null,
-        "license_text_review": "NOT_CONTENT_REVIEWED",
+        "manifest_content_review": "CONTENT_FETCHED_METADATA_EXTRACTED",
+        "manifest_blob_sha": "02a0029afce0320199835ea1544f48e01bfbf758",
+        "upstream_url": "https://github.com/molodos/dcf77-clock-spoof",
+        "license_text_review": "CONTENT_FETCHED_SPDX_IDENTIFIED",
         "translation_decision": "REVIEW",
         "redistribution_decision": "REVIEW",
         "asset_rights": "REVIEW",
         "dependency_review": "REVIEW",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "declared_requires": [
+          "gui"
+        ],
+        "fap_libs": [],
+        "main_source_path": "non_catalog_apps/dcf77_clock_spoof/dcf77_clock_spoof.c",
+        "main_source_blob_sha": "d9703be665a24f99c974ad772b29dc98135f27a3",
+        "source_content_review": "FULL_FILE_FETCHED; FIRST_8_LINES_CHECKED_FOR_NOTICE_HEADER; NOT_FULL_SOURCE_AUDIT",
+        "license_blob_sha": "bef517ea7fe1ad8ed8256b78cc66c26a5a46909a"
       }
     },
     {
       "id": "delonghi_ac_remote",
-      "name": null,
-      "author": null,
+      "name": "Delonghi",
+      "author": "xMasterX",
       "upstream_url": null,
       "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe",
       "source_path": "non_catalog_apps/delonghi_ac_remote",
@@ -21989,7 +22053,7 @@
         "non_catalog_apps/delonghi_ac_remote/views/delonghi_setup_view.c",
         "non_catalog_apps/delonghi_ac_remote/views/delonghi_setup_view.h"
       ],
-      "license": "REVIEW_REQUIRED",
+      "license": "MIT",
       "license_evidence": {
         "app_license_path": "non_catalog_apps/delonghi_ac_remote/LICENSE",
         "app_license_url": "https://github.com/xMasterX/all-the-plugins/blob/c6bb57f874a2f871209beea0382b765702f44ffe/non_catalog_apps/delonghi_ac_remote/LICENSE",
@@ -22040,22 +22104,30 @@
         "Vendored dependency license compatibility not fully resolved"
       ],
       "deep_audit": {
-        "manifest_content_review": "NOT_REVIEWED",
-        "manifest_blob_sha": null,
+        "manifest_content_review": "CONTENT_FETCHED_METADATA_EXTRACTED",
+        "manifest_blob_sha": "4e46a20295bfee1b1ae0494698440dfbc758da7e",
         "upstream_url": null,
-        "license_text_review": "NOT_CONTENT_REVIEWED",
+        "license_text_review": "CONTENT_FETCHED_SPDX_IDENTIFIED",
         "translation_decision": "REVIEW",
         "redistribution_decision": "REVIEW",
         "asset_rights": "REVIEW",
         "dependency_review": "REVIEW",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "declared_requires": [],
+        "fap_libs": [
+          "infrared"
+        ],
+        "main_source_path": "non_catalog_apps/delonghi_ac_remote/delonghi_ac_remote.c",
+        "main_source_blob_sha": "1220936ee1cb209a7ee613c7fd6c4af223e4f57c",
+        "source_content_review": "FULL_FILE_FETCHED; FIRST_8_LINES_CHECKED_FOR_NOTICE_HEADER; NOT_FULL_SOURCE_AUDIT",
+        "license_blob_sha": "037f53bb1b4238eb07c345691fa50fd0416b91a2"
       }
     },
     {
       "id": "drifter",
-      "name": null,
-      "author": null,
-      "upstream_url": null,
+      "name": "Drifter",
+      "author": "Jed Lejosne",
+      "upstream_url": "https://github.com/jean-edouard/drifter",
       "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe",
       "source_path": "non_catalog_apps/drifter",
       "application_manifest": "non_catalog_apps/drifter/application.fam",
@@ -22063,7 +22135,7 @@
         "non_catalog_apps/drifter/application.fam",
         "non_catalog_apps/drifter/drifter.c"
       ],
-      "license": "REVIEW_REQUIRED",
+      "license": "GPL-3.0",
       "license_evidence": {
         "app_license_path": "non_catalog_apps/drifter/LICENSE",
         "app_license_url": "https://github.com/xMasterX/all-the-plugins/blob/c6bb57f874a2f871209beea0382b765702f44ffe/non_catalog_apps/drifter/LICENSE",
@@ -22102,15 +22174,21 @@
         "Vendored dependency license compatibility not fully resolved"
       ],
       "deep_audit": {
-        "manifest_content_review": "NOT_REVIEWED",
-        "manifest_blob_sha": null,
-        "upstream_url": null,
-        "license_text_review": "NOT_CONTENT_REVIEWED",
+        "manifest_content_review": "CONTENT_FETCHED_METADATA_EXTRACTED",
+        "manifest_blob_sha": "b636b96be63bc64b8c32e2b2b01ea75c0ed6c840",
+        "upstream_url": "https://github.com/jean-edouard/drifter",
+        "license_text_review": "CONTENT_FETCHED_SPDX_IDENTIFIED",
         "translation_decision": "REVIEW",
         "redistribution_decision": "REVIEW",
         "asset_rights": "REVIEW",
         "dependency_review": "REVIEW",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "declared_requires": [],
+        "fap_libs": [],
+        "main_source_path": "non_catalog_apps/drifter/drifter.c",
+        "main_source_blob_sha": "6e63a94a778d40e66911889d150f7e9e3a4d0714",
+        "source_content_review": "FULL_FILE_FETCHED; FIRST_8_LINES_CHECKED_FOR_NOTICE_HEADER; NOT_FULL_SOURCE_AUDIT",
+        "license_blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
       }
     },
     {
