@@ -15,6 +15,8 @@ class NormalizerTests(unittest.TestCase):
             "original_url": "https://github.com/example/sample.git",
             "commit_sha": "a" * 40, "manifest_path": "applications/Tools/sample/manifest.yml",
             "spdx_license": None, "license_evidence": [],
+            "dependencies": {"status": "NOT_AUDITED", "items": []},
+            "submodules": {"status": "NOT_AUDITED", "items": []},
             "translation_status": "TRANSLATION_REVIEW_REQUIRED",
             "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED"
         }]}
@@ -34,7 +36,7 @@ class NormalizerTests(unittest.TestCase):
                 "id": "sample", "name": None, "author": None, "upstream_url": None,
                 "source_path": "apps_source_code/sample", "commit_sha": "b" * 40,
                 "license": "UNDECLARED_REVIEW_REQUIRED",
-                "license_evidence": {"collection_license": "GPL-3.0"},
+                "license_evidence": {"collection_license": "GPL-3.0", "app_license_path": "apps/sample/LICENSE"},
                 "dependencies": {"declared_requires": ["libfoo"], "vendored_libraries": [], "submodules": []},
                 "translation": {"status": "TRANSLATION_REVIEW_REQUIRED"},
                 "distribution": {"status": "REDISTRIBUTION_REVIEW_REQUIRED"},
@@ -43,6 +45,7 @@ class NormalizerTests(unittest.TestCase):
         }
         app = NORMALIZER.normalize("xmasterx", raw)[0]
         self.assertIsNone(app["license_spdx"])
+        self.assertEqual(app["license_evidence"]["unhashed_license_paths"], ["apps/sample/LICENSE"])
         self.assertEqual(app["source_repository"], "xMasterX/all-the-plugins")
         self.assertEqual(app["dependencies"][0]["name"], "libfoo")
         self.assertEqual(app["assets"][0]["license_spdx"], None)
@@ -68,6 +71,7 @@ class NormalizerTests(unittest.TestCase):
                        "path": "applications/external/sample"},
             "source_commit_sha": "c" * 40,
             "license_assessment": "UNVERIFIED_CONTENT",
+            "license_files": ["applications/external/sample/LICENSE"],
             "translation_status": "TRANSLATION_REVIEW_REQUIRED",
             "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
             "asset_paths": ["applications/external/sample/icon.png"]
@@ -76,6 +80,8 @@ class NormalizerTests(unittest.TestCase):
         self.assertEqual(app["source_commit"], "c" * 40)
         self.assertEqual(app["app_path"], "applications/external/sample")
         self.assertIsNone(app["license_spdx"])
+        self.assertEqual(app["license_evidence"]["unhashed_license_paths"],
+                         ["applications/external/sample/LICENSE"])
         self.assertEqual(app["assets"][0]["license_spdx"], None)
 
 
