@@ -8,7 +8,7 @@
   "completeness": "INCOMPLETE",
   "counts": {
     "legacy_search_candidates": 95,
-    "exact_catalog_manifests_fetched": 31,
+    "exact_catalog_manifests_fetched": 41,
     "source_commits_partially_reviewed": 11,
     "source_commits_not_audited": 566,
     "fully_cleared_for_translation": 0,
@@ -17,10 +17,10 @@
     "unresolved": 95,
     "source_commits_with_license_file_checked": 11,
     "translation_license_candidates": 11,
-    "manifest_verified": 31,
+    "manifest_verified": 41,
     "catalog_manifest_paths_verified": 577,
-    "catalog_manifest_contents_fetched": 31,
-    "catalog_manifest_contents_pending": 546,
+    "catalog_manifest_contents_fetched": 41,
+    "catalog_manifest_contents_pending": 536,
     "unresolved_catalog_applications": 577
   },
   "methodology": [
@@ -4206,52 +4206,82 @@
       {
         "path": "applications/GPIO/401_digilab/manifest.yml",
         "git_blob_sha": "b0cab29d38df1d83c59f284f04ff849770e3a23a",
-        "manifest_content_status": "NOT_FETCHED"
+        "manifest_content_status": "FETCHED",
+        "upstream_origin": "https://github.com/lab-401/fzDigiLab",
+        "upstream_commit_sha": "0b48d832849d74b4e75cfcfca0ddf13a877b5b95",
+        "source_subdir": "./401DigiLabApp"
       },
       {
         "path": "applications/GPIO/401_light_msg/manifest.yml",
         "git_blob_sha": "444ecaec57ecbde987313a832712350f16ab7140",
-        "manifest_content_status": "NOT_FETCHED"
+        "manifest_content_status": "FETCHED",
+        "upstream_origin": "https://github.com/lab-401/fzLightMessenger.git",
+        "upstream_commit_sha": "469117c22037c15c57234ed771760edd2ae1b96b",
+        "source_subdir": "./401lightMessengerApp"
       },
       {
         "path": "applications/GPIO/air_mouse/manifest.yml",
         "git_blob_sha": "7ff9058c1cad06c448129a992e343ee577586616",
-        "manifest_content_status": "NOT_FETCHED"
+        "manifest_content_status": "FETCHED",
+        "upstream_origin": "https://github.com/ginkage/FlippAirMouse.git",
+        "upstream_commit_sha": "49269430dfad1743e6965409f3b360852c16ccaf",
+        "source_subdir": null
       },
       {
         "path": "applications/GPIO/airmon/manifest.yml",
         "git_blob_sha": "350353b64c82c08352fcb71f96820056cd635344",
-        "manifest_content_status": "NOT_FETCHED"
+        "manifest_content_status": "FETCHED",
+        "upstream_origin": "https://github.com/xMasterX/all-the-plugins.git",
+        "upstream_commit_sha": "1066d17ad1e8fbf75cea5c6612d79ba539ec8a33",
+        "source_subdir": "apps_source_code/airmon"
       },
       {
         "path": "applications/GPIO/alcohol_sensor/manifest.yml",
         "git_blob_sha": "93a58ff914e0d5289809acdd574b16b12f84f106",
-        "manifest_content_status": "NOT_FETCHED"
+        "manifest_content_status": "FETCHED",
+        "upstream_origin": "https://github.com/serjantlk/MQ-3-Alcometer",
+        "upstream_commit_sha": "3bfc1cb93d619201d6ce24df5f836cc859ccfe50",
+        "source_subdir": null
       },
       {
         "path": "applications/GPIO/avr_isp/manifest.yml",
         "git_blob_sha": "490c9863462aeff57485df827e4606b82f447a57",
-        "manifest_content_status": "NOT_FETCHED"
+        "manifest_content_status": "FETCHED",
+        "upstream_origin": "https://github.com/flipperdevices/flipperzero-good-faps.git",
+        "upstream_commit_sha": "a9c6700663c0eb8b9bed884eff5545c4ab818358",
+        "source_subdir": "avr_isp_programmer"
       },
       {
         "path": "applications/GPIO/avr_updi/manifest.yml",
         "git_blob_sha": "c3cb2268a92ee134569aacdb304b1685ea897ec3",
-        "manifest_content_status": "NOT_FETCHED"
+        "manifest_content_status": "FETCHED",
+        "upstream_origin": "https://github.com/gztproject/avr-updi.git",
+        "upstream_commit_sha": "176685a31f2e8193828fd3868656af4eb088ff4d",
+        "source_subdir": null
       },
       {
         "path": "applications/GPIO/bme680_flipper_zero/manifest.yml",
         "git_blob_sha": "cb8e8e9637cf09f1c3cdd7ce4777efec41f04847",
-        "manifest_content_status": "NOT_FETCHED"
+        "manifest_content_status": "FETCHED",
+        "upstream_origin": "https://github.com/kamylwnb/bme680_flipper_zero",
+        "upstream_commit_sha": "0c62a0cf7d6f5f0649f02f63f6618dfd8cbf8565",
+        "source_subdir": null
       },
       {
         "path": "applications/GPIO/camera_suite/manifest.yml",
         "git_blob_sha": "bfdc4599c0d80f450fa6a92da3365ea319a23557",
-        "manifest_content_status": "NOT_FETCHED"
+        "manifest_content_status": "FETCHED",
+        "upstream_origin": "https://github.com/CodyTolene/Flipper-Zero-Camera-Suite.git",
+        "upstream_commit_sha": "c17777396da92cad1e0ece372b6c3934e2937e91",
+        "source_subdir": "fap"
       },
       {
         "path": "applications/GPIO/canfdhs/manifest.yml",
         "git_blob_sha": "c6a700bbd2cedc2d3de9714b2dbe3bef73858f6a",
-        "manifest_content_status": "NOT_FETCHED"
+        "manifest_content_status": "FETCHED",
+        "upstream_origin": "https://github.com/serma-safety-security/Flipper-Zero-CAN-FD-HS-SW.git",
+        "upstream_commit_sha": "5c050f4f825957c44e3cd54bd784b8dfec9cdcdf",
+        "source_subdir": null
       },
       {
         "path": "applications/GPIO/catdriver/manifest.yml",
@@ -6990,8 +7020,8 @@
       }
     ],
     "manifest_content_status_counts": {
-      "fetched": 31,
-      "not_fetched": 546
+      "fetched": 41,
+      "not_fetched": 536
     }
   }
 }
