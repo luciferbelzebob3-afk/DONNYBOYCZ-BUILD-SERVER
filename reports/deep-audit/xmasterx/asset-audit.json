@@ -2749,8 +2749,14 @@
       ],
       "asset_rights_status": "REVIEW_REQUIRED",
       "asset_provenance_verified": false,
-      "license_evidence": [],
-      "reason": "Asset files are inventoried, but copyright holder, origin, asset-specific license and reuse permission have not been verified."
+      "license_evidence": [
+        {
+          "path": "non_catalog_apps/FlipperArduventure/LICENSE",
+          "blob_sha": "d27c0b141d85ab930ff19bb902d55f0128ba9ebc",
+          "finding": "MIT license explicitly excludes story, characters, sprites, tiles, design and art."
+        }
+      ],
+      "reason": "Asset inventory exists, but the app-root LICENSE explicitly states that story, characters, sprites, tiles, design and art are NOT under MIT. These media assets have no confirmed reuse grant and remain blocked pending separate permission; other assets also need individual review."
     },
     {
       "app_id": "FlipperCatacombs",
