@@ -2,17 +2,20 @@
   "schema_version": "1.0",
   "audit_date": "2026-12-11",
   "summary": {
-    "total_declared_subtree_apps": 238,
-    "manifests_read": 40,
-    "manifests_not_yet_read": 198,
-    "upstream_urls_declared_in_read_manifests": 41,
-    "manifests_with_explicit_commit_token": 13,
-    "upstream_commit_objects_independently_verified": 4,
-    "full_app_content_correspondence_verified": 0,
-    "commit_objects_checked": 4,
-    "commit_tokens_not_yet_checked": 9
+    "total_declared_root_subtree_apps": 238,
+    "root_manifests_read": 238,
+    "root_manifests_not_yet_read": 0,
+    "nested_dependency_manifests_discovered": 16,
+    "nested_dependency_manifests_content_audited": 0,
+    "manifest_blob_identities_indexed": 238,
+    "individually_recorded_manifest_declarations_in_detail": 40,
+    "previously_recorded_upstream_urls_in_detail": 41,
+    "previously_recorded_explicit_commit_tokens_in_detail": 13,
+    "upstream_commit_objects_verified_in_detailed_sample": 4,
+    "additional_commit_objects_verified_in_continuation_sample": 9,
+    "exact_full_app_content_correspondence_verified": 0
   },
-  "method": "Declarations are leads only. No declared upstream is treated as resolved until repository, ref, subdirectory and source commit ancestry/content are independently checked.",
+  "method": "All 238 root application .gitsubtree manifests at the pinned Momentum-Apps tree were fetched and read. The separate manifest-scan-index.json records all root paths and blob SHAs. The detailed parsed declaration records below remain a 40-manifest evidence sample; do not treat them as a complete per-app upstream mapping. Nested dependency manifests are separately indexed but not yet read.",
   "resolved": [],
   "declared_but_unresolved": [
     {
@@ -473,5 +476,13 @@
       "provenance_status": "UPSTREAM_AND_REF_DECLARED_COMMIT_UNPINNED"
     }
   ],
-  "remaining_declared_subtree_apps": 198
+  "remaining_declared_subtree_apps": 198,
+  "manifest_scan_index": "reports/deep-audit/community/manifest-scan-index.json",
+  "notes": [
+    "Manifest read coverage is complete for 238 root application manifests at the pinned source tree.",
+    "16 nested .gitsubtree files were discovered in dependency/library subdirectories; their contents remain unaudited.",
+    "The detailed declaration list below contains only the initial 40-manifest sample, not all 238 declarations.",
+    "Commit existence checks prove only that a Git commit object is retrievable in the declared repository. They do not prove exact application-content correspondence or ancestry.",
+    "Translation and redistribution remain unapproved pending individual license, dependency, and asset review."
+  ]
 }
