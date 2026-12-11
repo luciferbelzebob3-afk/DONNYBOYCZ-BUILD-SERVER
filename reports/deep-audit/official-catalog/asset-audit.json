@@ -637,6 +637,76 @@
       "status": "NOT_AUDITED",
       "assets": [],
       "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "dfc",
+      "status": "NOT_AUDITED_BEYOND_MANIFEST",
+      "revision": "c0fc24e66d843f6f7706ec544c61774cf764efb0",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "seos",
+      "status": "NOT_AUDITED_BEYOND_MANIFEST",
+      "revision": "790612c25288e754802adb749db1b93807d37a77",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "fcom",
+      "status": "NOT_AUDITED_BEYOND_MANIFEST",
+      "revision": "36fd7080ba98871b50ae6925feb50826dd8d3c7f",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "atm",
+      "status": "NOT_AUDITED_BEYOND_MANIFEST",
+      "revision": "ef2250c528edeecd3b92643017a3d81ca0fb3403",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "mfkey",
+      "status": "NOT_AUDITED_BEYOND_MANIFEST",
+      "revision": "223db798266e8fcd1eedf772ecee675bf4db2f2c",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "weebo",
+      "status": "NOT_AUDITED_BEYOND_MANIFEST",
+      "revision": "c22ef9edd1452ddf96dbd607849d72706094c472",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "emrtd",
+      "status": "NOT_AUDITED_BEYOND_MANIFEST",
+      "revision": "6790427cc4ee5e86fadab9914a3d19362c20306b",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "pod",
+      "status": "NOT_AUDITED_BEYOND_MANIFEST",
+      "revision": "bc7fadc8abd9431216324ed5af806bcc479ea8f1",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "passy",
+      "status": "NOT_AUDITED_BEYOND_MANIFEST",
+      "revision": "84820206d440499d4c4cdd40a95aa2f51f2993f2",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "ublox",
+      "status": "NOT_AUDITED_BEYOND_MANIFEST",
+      "revision": "1f47a5a8badd74a1d079eb7f0d1b10fb701e5fac",
+      "assets": [],
+      "asset_rights_conclusion": "REVIEW_REQUIRED"
     }
   ]
 }
