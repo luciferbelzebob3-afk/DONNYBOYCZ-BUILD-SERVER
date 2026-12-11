@@ -5,7 +5,9 @@
     "applications": 95,
     "applications_with_asset_inventory": 1,
     "assets_with_provenance_cleared": 0,
-    "unresolved_applications": 95
+    "unresolved_applications": 95,
+    "applications_with_license_file_check": 10,
+    "applications_with_provenance_review": 2
   },
   "policy": "Catalog screenshots and upstream assets are distinct asset classes. File presence or app-level MIT text is not treated as proof of third-party asset authorship or permission.",
   "applications": [
@@ -705,6 +707,60 @@
       "status": "NOT_AUDITED",
       "assets": [],
       "asset_rights_conclusion": "REVIEW_REQUIRED"
+    },
+    {
+      "app_id": "dfc",
+      "revision": "c0fc24e66d843f6f7706ec544c61774cf764efb0",
+      "third_party_notice_path": "THIRD_PARTY_NOTICES.md",
+      "third_party_notice_blob_sha": "516c3294e6db4f8074d2809d987f92284cb125c9",
+      "assets": [
+        {
+          "path": "images/DolphinMafia_115x62.png",
+          "origin": "flipperdevices/flipperzero-firmware assets/icons/iButton",
+          "license": "GPL-3.0",
+          "provenance": "DECLARED_IN_PINNED_THIRD_PARTY_NOTICES",
+          "blob_sha": "NOT_FETCHED"
+        },
+        {
+          "path": "images/DolphinNice_96x59.png",
+          "origin": "flipperdevices/flipperzero-firmware assets/icons/iButton",
+          "license": "GPL-3.0",
+          "provenance": "DECLARED_IN_PINNED_THIRD_PARTY_NOTICES",
+          "blob_sha": "NOT_FETCHED"
+        },
+        {
+          "path": "images/Nfc_10px.png",
+          "origin": "flipperdevices/flipperzero-firmware assets/icons/Archive",
+          "license": "GPL-3.0",
+          "provenance": "DECLARED_IN_PINNED_THIRD_PARTY_NOTICES",
+          "blob_sha": "NOT_FETCHED"
+        },
+        {
+          "path": "images/RFIDDolphinReceive_97x61.png",
+          "origin": "flipperdevices/flipperzero-firmware assets/icons/RFID",
+          "license": "GPL-3.0",
+          "provenance": "DECLARED_IN_PINNED_THIRD_PARTY_NOTICES",
+          "blob_sha": "NOT_FETCHED"
+        },
+        {
+          "path": "images/RFIDDolphinSend_97x61.png",
+          "origin": "flipperdevices/flipperzero-firmware assets/icons/RFID",
+          "license": "GPL-3.0",
+          "provenance": "DECLARED_IN_PINNED_THIRD_PARTY_NOTICES",
+          "blob_sha": "NOT_FETCHED"
+        }
+      ],
+      "catalog_screenshots": {
+        "paths": [
+          ".catalog/screenshots/info.png",
+          ".catalog/screenshots/main_menu.png",
+          ".catalog/screenshots/read.png",
+          ".catalog/screenshots/card_info.png"
+        ],
+        "provenance": "MANIFEST_REFERENCED_NOT_FETCHED",
+        "rights": "UNKNOWN"
+      },
+      "asset_rights_conclusion": "The five inherited firmware images are explicitly attributed and identified as GPL-3.0 by pinned third-party notice; individual file blob hashes and exact firmware source commit remain unverified."
     }
   ]
 }
