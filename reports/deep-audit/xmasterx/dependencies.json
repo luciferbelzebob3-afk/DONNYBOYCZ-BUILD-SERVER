@@ -9,7 +9,7 @@
     "total_apps": 390,
     "reviewed_in_detail": 0,
     "unresolved": 390,
-    "manifest_metadata_reviewed": 160
+    "manifest_metadata_reviewed": 170
   },
   "submodules": [
     {
@@ -1774,6 +1774,116 @@
         "lsm6ds3tr-api",
         "lsm6dso-api"
       ],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "allstar_firefly",
+      "manifest_blob_sha": "47c63605be8ee117b5c57dfe9eb65d132142193b",
+      "requires": [],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "ami_tool",
+      "manifest_blob_sha": "2e4bd999af819ee1d9124ed0e67dcab8be992fbe",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [
+        "mbedtls"
+      ],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "badusb_msc",
+      "manifest_blob_sha": "65c63e9a62eb29e8d34d1bc48ac7eab9648d5bb9",
+      "requires": [
+        "gui",
+        "dialogs",
+        "storage"
+      ],
+      "fap_libs": [
+        "assets",
+        "ble_profile"
+      ],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "ballu_ac_remote",
+      "manifest_blob_sha": "ddbd6998b2eec0385f4ed97071a11fe899a72471",
+      "requires": [],
+      "fap_libs": [
+        "infrared"
+      ],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "bc_scanner_emulator",
+      "manifest_blob_sha": "aed9f7656eb768a25ba897c361cc1afeff7dc8e8",
+      "requires": [
+        "gui",
+        "dialogs",
+        "notification",
+        "rpc_start"
+      ],
+      "fap_libs": [
+        "assets"
+      ],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "bettermouse",
+      "manifest_blob_sha": "e8ae678612da98eed092f9488976e204132e1843",
+      "requires": [],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "bounce",
+      "manifest_blob_sha": "8539773645f123f9408106e696f799168c7d7c5b",
+      "requires": [
+        "gui",
+        "storage",
+        "notification"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "can_commander",
+      "manifest_blob_sha": "a6813a5ce78eecc82e700be64dd5297b0f838b91",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "carrier_ac_remote",
+      "manifest_blob_sha": "037269f311f9ae5bc96c5b288f2a6009e31ef08c",
+      "requires": [],
+      "fap_libs": [
+        "infrared"
+      ],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "cfs_tag_writer_plus",
+      "manifest_blob_sha": "e8acadd1f3c2f439352fcf1b32dcd99ac28d6ab2",
+      "requires": [],
+      "fap_libs": [
+        "mbedtls"
+      ],
+      "fap_private_libs": [],
       "code_review": "NOT_EXHAUSTIVE"
     }
   ],
