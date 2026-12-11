@@ -7,9 +7,9 @@
 
 ## Stav skutečného obsahového ověření
 
-Bylo načteno **180 manifestů `application.fam`** (součet ověřený podle apps.json po čtvrté dávce). Z nich 85 obsahuje URL; 67 míří na konkrétní projektový repozitář, zbývající URL jsou profil autora, odkaz na kolekci, podcestu nebo projektový web. Hlavní zdrojový soubor byl načten u 26 aplikací; u všech zůstává otevřeno úplné extrahování UI řetězců a kontrola licencí závislostí a assetů.
+Bylo načteno **180 manifestů `application.fam`** (součet ověřený podle apps.json po páté dávce). Z nich 85 obsahuje URL; 67 míří na konkrétní projektový repozitář, zbývající URL jsou profil autora, odkaz na kolekci, podcestu nebo projektový web. Hlavní zdrojový soubor byl načten u 36 aplikací; u všech zůstává otevřeno úplné extrahování UI řetězců a kontrola licencí závislostí a assetů.
 
-Bylo načteno **93 app-root licenčních textů** napříč čtyřmi navazujícími dávkami.
+Bylo načteno **93 app-root licenčních textů** napříč pěti navazujícími dávkami.
 
 | Licence | Počet |
 |---|---:|
@@ -91,3 +91,6 @@ Po dávce 4 je obsah manifestu načten u 170/390 aplikací a app-root licence je
 ## Navazující dávka 5 – dalších 10 manifestů
 
 Na pinned collection commitu byly načteny manifesty `battery_reader`, `bt_hid_kodi`, `calendar`, `can_tools`, `chess`, `chess_clock`, `chief_cooker`, `citybloxx`, `claude_remote_ble` a `coffee_eeprom`. Obsah tří app-root licencí byl načten celý: Chess, Chief Cooker a City Bloxx (vše MIT). Přesná root cesta `LICENSE` v dalších sedmi aplikacích v tomto commitu vrátila NOT_FOUND; alternativní názvy licenčních souborů a upstream podmínky tím nejsou vyloučeny. Deklarace závislostí a manifest SHA jsou v `manifest-followup-batch-5.json`. Všechny aplikace zůstávají REVIEW.
+
+
+Dávka 5: navíc bylo načteno deset hlavních zdrojových souborů (`battery_reader`, `bt_hid_kodi`, `calendar`, `can_tools`, `chess`, `chess_clock`, `chief_cooker`, `citybloxx`, `claude_remote_ble`, `coffee_eeprom`). U každého byla zkontrolována první osmice řádků kvůli licenčním/copyright hlavičkám; v tomto prefixu nebyla nalezena explicitní notice. Nejde o kompletní audit hlaviček ani zdrojového obsahu. `chief_cooker.cpp` je pouze krátký generovaný wrapper; vlastní implementace je rozprostřená v dalších souborech.
