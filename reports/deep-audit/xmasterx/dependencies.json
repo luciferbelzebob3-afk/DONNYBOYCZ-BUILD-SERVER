@@ -9,7 +9,7 @@
     "total_apps": 390,
     "reviewed_in_detail": 0,
     "unresolved": 390,
-    "manifest_metadata_reviewed": 152
+    "manifest_metadata_reviewed": 162
   },
   "submodules": [
     {
@@ -1681,6 +1681,110 @@
       "fap_libs": [],
       "fap_private_libs": [],
       "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "FlipperWolfenstein",
+      "manifest_blob_sha": "96e9be285032bbff068911c68a0d7b1273a30f51",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "LORA_term",
+      "manifest_blob_sha": "3edc0bd8f843a698f03ad87032065f23c78f3678",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "Matagotchi",
+      "manifest_blob_sha": "af7b5f324e293dd96b5c89f28841bc8dbb95d1f8",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "ServoTesterApp",
+      "manifest_blob_sha": "698d91e04cc84bf5c93cd28b8e6dc9fa6aba7bb0",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "SimonSays",
+      "manifest_blob_sha": "d8df4793f611671bcddfef072deabfb3b19f94e8",
+      "requires": [],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "TagTinker",
+      "manifest_blob_sha": "3e8ade1ee2d183cd28d7486f82a9775b0ff927f8",
+      "requires": [
+        "gui",
+        "notification",
+        "dialogs",
+        "storage",
+        "bt",
+        "nfc",
+        "expansion"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "ac_detector",
+      "manifest_blob_sha": "14987125d09313cea4181e360932b52c9490fecb",
+      "requires": [],
+      "fap_libs": [
+        "infrared"
+      ],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "ai_composer",
+      "manifest_blob_sha": "225ccf4d2e5cc68aa9164d270d0c98d6b97d9992",
+      "requires": [],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "air_labyrinth",
+      "manifest_blob_sha": "13cd80994605feac344e8c2a6f16fdb0db37d4bb",
+      "requires": [],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "airmouse",
+      "manifest_blob_sha": "df9aa170035d73556f3affbe5dee37cdd040c25b",
+      "requires": [],
+      "fap_libs": [
+        "ble_profile"
+      ],
+      "fap_private_libs": [
+        "bmi160-api",
+        "lsm6ds3tr-api",
+        "lsm6dso-api"
+      ],
+      "code_review": "NOT_EXHAUSTIVE"
     }
   ],
   "notes": [
@@ -1758,6 +1862,34 @@
         "application.fam declares fap_private_libs crypto.",
         "Large vendored crypto tree includes many independently-authored algorithms and files; inspect per-file notices and origin before translation/redistribution.",
         "No app-level clearance is inferred from the root MIT license."
+      ]
+    },
+    {
+      "app_id": "airmouse",
+      "path": "non_catalog_apps/airmouse",
+      "manifest_private_libs": [
+        "bmi160-api",
+        "lsm6ds3tr-api",
+        "lsm6dso-api"
+      ],
+      "license_status": "NOT_INDIVIDUALLY_REVIEWED",
+      "evidence": [
+        {
+          "file": "application.fam",
+          "blob_sha": "df9aa170035d73556f3affbe5dee37cdd040c25b",
+          "finding": "Manifest declares three private sensor-driver libraries; individual source provenance and license notices not reviewed."
+        }
+      ],
+      "checked_paths": [
+        "bmi160-api",
+        "lsm6ds3tr-api",
+        "lsm6dso-api"
+      ],
+      "checked_paths_result": "MANIFEST_DECLARED; SOURCE_AND_LICENSE_REVIEW_PENDING",
+      "status": "REVIEW_REQUIRED",
+      "notes": [
+        "Apache-2.0 app-root license does not establish license coverage for separately vendored private libraries.",
+        "No source file or upstream commit was fetched for these private libraries."
       ]
     }
   ]
