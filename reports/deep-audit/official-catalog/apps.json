@@ -8,7 +8,7 @@
   "completeness": "INCOMPLETE",
   "counts": {
     "legacy_search_candidates": 95,
-    "exact_catalog_manifests_fetched": 21,
+    "exact_catalog_manifests_fetched": 31,
     "source_commits_partially_reviewed": 11,
     "source_commits_not_audited": 566,
     "fully_cleared_for_translation": 0,
@@ -17,10 +17,10 @@
     "unresolved": 95,
     "source_commits_with_license_file_checked": 11,
     "translation_license_candidates": 11,
-    "manifest_verified": 21,
+    "manifest_verified": 31,
     "catalog_manifest_paths_verified": 577,
-    "catalog_manifest_contents_fetched": 21,
-    "catalog_manifest_contents_pending": 556,
+    "catalog_manifest_contents_fetched": 31,
+    "catalog_manifest_contents_pending": 546,
     "unresolved_catalog_applications": 577
   },
   "methodology": [
@@ -4126,52 +4126,82 @@
       {
         "path": "applications/Bluetooth/flight_monitor/manifest.yml",
         "git_blob_sha": "61adc27c6fd31aeec4517817f5679e64fbeaf859",
-        "manifest_content_status": "NOT_FETCHED"
+        "manifest_content_status": "FETCHED",
+        "upstream_origin": "https://github.com/kamylwnb/flight_monitor",
+        "upstream_commit_sha": "6dadcca2ab1313cc1874a36c1fec4903f7a4ee72",
+        "source_subdir": null
       },
       {
         "path": "applications/Bluetooth/fliptok_live_chat/manifest.yml",
         "git_blob_sha": "197eeb9e8bad271b1f81eb413f27378b12526aca",
-        "manifest_content_status": "NOT_FETCHED"
+        "manifest_content_status": "FETCHED",
+        "upstream_origin": "https://github.com/kamylwnb/FlipTok_Live_Chat",
+        "upstream_commit_sha": "ec66a72c550a8ac12ce296a32794499d395ebfc2",
+        "source_subdir": null
       },
       {
         "path": "applications/Bluetooth/hid_ble/manifest.yml",
         "git_blob_sha": "f22dfd877359c9bc757782f337efaaa77e2cac89",
-        "manifest_content_status": "NOT_FETCHED"
+        "manifest_content_status": "FETCHED",
+        "upstream_origin": "https://github.com/fidian/flipper-hid-app.git",
+        "upstream_commit_sha": "f4a4c3e663838a2f1363f638b3366d4e03b78d79",
+        "source_subdir": null
       },
       {
         "path": "applications/Bluetooth/kindle_click/manifest.yml",
         "git_blob_sha": "07b77fa5fe23cc2614c0f739e2a8fbb3c34edafe",
-        "manifest_content_status": "NOT_FETCHED"
+        "manifest_content_status": "FETCHED",
+        "upstream_origin": "https://github.com/zuyan9/Flipper-Zero-Kindle-Click.git",
+        "upstream_commit_sha": "a8cfd74c5b8ea52f8bb59e653ab05dd03472a7f0",
+        "source_subdir": null
       },
       {
         "path": "applications/Bluetooth/kota/manifest.yml",
         "git_blob_sha": "e774b525efd2d255fe8d533394d110e558c3d984",
-        "manifest_content_status": "NOT_FETCHED"
+        "manifest_content_status": "FETCHED",
+        "upstream_origin": "https://github.com/cobanov/kota.git",
+        "upstream_commit_sha": "c8b0fd6bd0188d3d9eb5b5798e5daf7006be37b2",
+        "source_subdir": "flipper"
       },
       {
         "path": "applications/Bluetooth/magicband_plus_lights/manifest.yml",
         "git_blob_sha": "715ed60b74df817aca206d476cf285428ef06132",
-        "manifest_content_status": "NOT_FETCHED"
+        "manifest_content_status": "FETCHED",
+        "upstream_origin": "https://github.com/Haw8411/magic-band-plus-lights",
+        "upstream_commit_sha": "3483b19d8088b0ce3dd3310391a08975bf69d176",
+        "source_subdir": null
       },
       {
         "path": "applications/Bluetooth/now_playing/manifest.yml",
         "git_blob_sha": "8287b38353b3c23b95bef686062f281a69026283",
-        "manifest_content_status": "NOT_FETCHED"
+        "manifest_content_status": "FETCHED",
+        "upstream_origin": "https://github.com/Vchekryzhov/mac-media-remote.git",
+        "upstream_commit_sha": "af3f44e319c27b46b1fe058a6f5a96ec27239f22",
+        "source_subdir": "flipper/now_playing"
       },
       {
         "path": "applications/Bluetooth/pc_health_remote/manifest.yml",
         "git_blob_sha": "91b4daf6447eac35b14d9c0758eebe518922210e",
-        "manifest_content_status": "NOT_FETCHED"
+        "manifest_content_status": "FETCHED",
+        "upstream_origin": "https://github.com/vladatman/pc-health-remote.git",
+        "upstream_commit_sha": "6d0ed38b3e85bfd374fcbcbb04380dcb7317cd32",
+        "source_subdir": "flipper"
       },
       {
         "path": "applications/Bluetooth/pc_monitor/manifest.yml",
         "git_blob_sha": "327e81b23edafd45452930cb406511886610b465",
-        "manifest_content_status": "NOT_FETCHED"
+        "manifest_content_status": "FETCHED",
+        "upstream_origin": "https://github.com/TheSainEyereg/flipper-pc-monitor.git",
+        "upstream_commit_sha": "ff4cf57e627f7924b8ad5da6cef6e681f2ea7669",
+        "source_subdir": null
       },
       {
         "path": "applications/GPIO/24cxxprog/manifest.yml",
         "git_blob_sha": "f91a7b17a535c43f03127e68af36122c323b05eb",
-        "manifest_content_status": "NOT_FETCHED"
+        "manifest_content_status": "FETCHED",
+        "upstream_origin": "https://github.com/kamylwnb/24cxxprog",
+        "upstream_commit_sha": "a06410404a66cb99b4839abfc9b9f31246e3f98d",
+        "source_subdir": null
       },
       {
         "path": "applications/GPIO/401_digilab/manifest.yml",
@@ -6960,8 +6990,8 @@
       }
     ],
     "manifest_content_status_counts": {
-      "fetched": 21,
-      "not_fetched": 556
+      "fetched": 31,
+      "not_fetched": 546
     }
   }
 }
