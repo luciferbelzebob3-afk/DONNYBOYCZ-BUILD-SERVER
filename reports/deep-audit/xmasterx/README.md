@@ -7,14 +7,14 @@
 
 ## Stav skutečného obsahového ověření
 
-Bylo načteno **170 manifestů `application.fam`** (součet ověřený podle apps.json po čtvrté dávce). Z nich 85 obsahuje URL; 67 míří na konkrétní projektový repozitář, zbývající URL jsou profil autora, odkaz na kolekci, podcestu nebo projektový web. Hlavní zdrojový soubor byl načten u 26 aplikací; u všech zůstává otevřeno úplné extrahování UI řetězců a kontrola licencí závislostí a assetů.
+Bylo načteno **180 manifestů `application.fam`** (součet ověřený podle apps.json po čtvrté dávce). Z nich 85 obsahuje URL; 67 míří na konkrétní projektový repozitář, zbývající URL jsou profil autora, odkaz na kolekci, podcestu nebo projektový web. Hlavní zdrojový soubor byl načten u 26 aplikací; u všech zůstává otevřeno úplné extrahování UI řetězců a kontrola licencí závislostí a assetů.
 
-Bylo načteno **90 app-root licenčních textů** napříč čtyřmi navazujícími dávkami.
+Bylo načteno **93 app-root licenčních textů** napříč čtyřmi navazujícími dávkami.
 
 | Licence | Počet |
 |---|---:|
 | GPL-3.0 | 42 |
-| MIT | 42 |
+| MIT | 45 |
 | BSD-3-Clause | 3 |
 | BSD-2-Clause | 1 |
 | CC0-1.0 | 1 |
@@ -86,3 +86,8 @@ Na pinned collection commitu byly obsahově načteny manifesty a app-root LICENS
 - U CAN Commander manifest uvádí lokální soubory knihovny, jejichž původ a licenční pokrytí zůstává otevřené.
 
 Po dávce 4 je obsah manifestu načten u 170/390 aplikací a app-root licence je obsahově identifikována u 90/390. Bylo načteno 26 hlavních zdrojových souborů. Dependency registr obsahuje 171 záznamů: 170 aplikací a samostatný vnořený plugin pocsag_pager_send. Detailní dependency review je stále 0/390; asset rights jsou uzavřeny u 0/390. Překlad ALLOWED: 0. Redistribuce ALLOWED: 0.
+
+
+## Navazující dávka 5 – dalších 10 manifestů
+
+Na pinned collection commitu byly načteny manifesty `battery_reader`, `bt_hid_kodi`, `calendar`, `can_tools`, `chess`, `chess_clock`, `chief_cooker`, `citybloxx`, `claude_remote_ble` a `coffee_eeprom`. Obsah tří app-root licencí byl načten celý: Chess, Chief Cooker a City Bloxx (vše MIT). Přesná root cesta `LICENSE` v dalších sedmi aplikacích v tomto commitu vrátila NOT_FOUND; alternativní názvy licenčních souborů a upstream podmínky tím nejsou vyloučeny. Deklarace závislostí a manifest SHA jsou v `manifest-followup-batch-5.json`. Všechny aplikace zůstávají REVIEW.
