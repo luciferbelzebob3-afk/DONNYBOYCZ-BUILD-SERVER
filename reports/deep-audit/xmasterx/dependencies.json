@@ -9,7 +9,7 @@
     "total_apps": 390,
     "reviewed_in_detail": 0,
     "unresolved": 390,
-    "manifest_metadata_reviewed": 119
+    "manifest_metadata_reviewed": 132
   },
   "submodules": [
     {
@@ -1324,11 +1324,165 @@
       "fap_libs": [],
       "fap_private_libs": [],
       "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "sentry_safe",
+      "manifest_blob_sha": "b1668a090ee9c72503c262c5cf32072a19f478bb",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "signal_generator",
+      "manifest_blob_sha": "8b0ad06a0c6dadfb028fd220e19b35abb908e76f",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "solitaire",
+      "manifest_blob_sha": "61f7f3235729cb2374c3d65c5ad3c728bd403c58",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "spectrum_analyzer",
+      "manifest_blob_sha": "90795d625c4823ccc0ebd6bf8e440cdefc9de9f3",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "spi_mem_manager",
+      "manifest_blob_sha": "7ec3948a5259b0c8153a93198608552dd56d2f2f",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [
+        "spi"
+      ],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "subghz-scheduler",
+      "manifest_blob_sha": "1790d6d6931284b938b68a72d513d3be91487268",
+      "requires": null,
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "subghz_wardriving",
+      "manifest_blob_sha": "69caac533ba4b51f55cea1dfebeddfe0bbe0db33",
+      "requires": null,
+      "fap_libs": [
+        "assets",
+        "hwdrivers"
+      ],
+      "fap_private_libs": [
+        "minmea",
+        "ubox"
+      ],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "swd_probe",
+      "manifest_blob_sha": "f7a5437fae0a3730287613dccc79711d2fd45da9",
+      "requires": [
+        "notification",
+        "gui",
+        "storage",
+        "dialogs",
+        "cli"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "tetris_game",
+      "manifest_blob_sha": "f30e61439aef613dde0fd804e19032dda582e88b",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "text_viewer",
+      "manifest_blob_sha": "2d2ee98e01eda1c1253525c3ae7e852bd62b5a4a",
+      "requires": [
+        "gui",
+        "dialogs"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "tictactoe_game",
+      "manifest_blob_sha": "98a8b068bc83ab1f4d6809f44b1bc70e786a95ea",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "totp",
+      "manifest_blob_sha": "df13ea4cac4a3d91ea87e74766fec7c1d6d05bda",
+      "requires": [
+        "gui",
+        "cli",
+        "dialogs",
+        "storage",
+        "input",
+        "notification",
+        "bt"
+      ],
+      "fap_libs": [
+        "ble_profile"
+      ],
+      "fap_private_libs": [
+        "base32",
+        "polyfills",
+        "roll_value",
+        "wolfssl"
+      ],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "uart_terminal",
+      "manifest_blob_sha": "216bfde6796330653f301c3205eb70a8bd4944c8",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
     }
   ],
   "notes": [
     "Eight application.fam files were fetched and their declared requires/fap_libs metadata recorded. This is not a full source-level dependency or vendored-license review; detailed dependency review remains open for all 390 apps.",
-    "eth_troubleshooter embeds an 81-file ioLibrary_Driver tree. Representative WIZnet source headers contain BSD-style terms; MQTTClient.c separately references EPL-1.0 and EDL-1.0. No LICENSE/LICENSE.txt/COPYING file was found at the checked vendor root paths. This dependency remains REVIEW_REQUIRED."
+    "eth_troubleshooter embeds an 81-file ioLibrary_Driver tree. Representative WIZnet source headers contain BSD-style terms; MQTTClient.c separately references EPL-1.0 and EDL-1.0. No LICENSE/LICENSE.txt/COPYING file was found at the checked vendor root paths. This dependency remains REVIEW_REQUIRED.",
+    "totp manifest declares wolfssl, base32, polyfills and roll_value private libraries; separate license and source provenance remain unverified.",
+    "subghz_wardriving manifest includes assets/hwdrivers FAP libraries and embeds minmea/ubox source files for its plugin; individual notices remain to be checked."
   ],
   "vendored_dependency_evidence": [
     {
