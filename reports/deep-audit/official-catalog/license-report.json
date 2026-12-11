@@ -1,0 +1,997 @@
+{
+  "schema_version": "1.0",
+  "status": "INCOMPLETE",
+  "catalog": {
+    "repository": "flipperdevices/flipper-application-catalog",
+    "revision": "40bb074ceff19981ebf0936eb751c43b101224a7",
+    "license": "NOT_AUDITED_IN_THIS_PASS",
+    "inheritance_to_apps": false
+  },
+  "counts": {
+    "applications": 95,
+    "application_licenses_identified": 1,
+    "translation_allowed_source_only": 1,
+    "redistribution_allowed": 0,
+    "review_required": 95
+  },
+  "policy": "No application, dependency or asset inherits the catalog repository's license. Absence of a license file or presence of a repository-level license is not treated as sufficient evidence for third-party components.",
+  "applications": [
+    {
+      "app_id": "ham",
+      "upstream": "https://github.com/lumen-rot/flipper-ham",
+      "revision": "041be3d1dd4edd310d5165b5515ef8ef368884ba",
+      "subdir": "ham",
+      "license_expression": "MIT",
+      "license_file": {
+        "path": "LICENSE",
+        "git_blob_sha": "c203949c0defb5b6094895628da0ec88e0c3514b",
+        "url": "https://github.com/lumen-rot/flipper-ham/blob/041be3d1dd4edd310d5165b5515ef8ef368884ba/LICENSE"
+      },
+      "license_text_verified": true,
+      "per_file_headers": "ham/ham.c inspected; no copyright/license header observed in fetched excerpt; not a full source scan",
+      "dependencies_license_status": "NOT_AUDITED",
+      "assets_license_status": "PARTIALLY_UNRESOLVED",
+      "translation": {
+        "status": "ALLOWED_FOR_MIT_COVERED_SOURCE_TEXT_ONLY",
+        "conditions": [
+          "Preserve copyright and MIT license notice in redistributed copies or substantial portions.",
+          "Do not assume the same permission covers third-party assets or dependencies."
+        ]
+      },
+      "redistribution": {
+        "status": "REVIEW_REQUIRED",
+        "reason": "The app's icon and catalog screenshots/other binary assets were not fully attributed and reviewed; complete package clearance is therefore withheld."
+      },
+      "notices": {
+        "LICENCE": "NOT_FOUND at repository root and app subdir",
+        "COPYING": "NOT_FOUND at repository root and app subdir",
+        "NOTICE": "NOT_FOUND at repository root and app subdir"
+      },
+      "evidence": [
+        "Pinned LICENSE blob c203949c0defb5b6094895628da0ec88e0c3514b",
+        "Pinned ham/application.fam blob 54ca16936862de5b28e12dc6978299bfb0fd8708",
+        "Pinned ham/ham.c blob 72fc8934deb1f7f3b7b75ef893f884513903907c"
+      ]
+    },
+    {
+      "app_id": "dfc",
+      "upstream": "https://github.com/cindersocket/dfc-flipper.git",
+      "revision": "c0fc24e66d843f6f7706ec544c61774cf764efb0",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "seos",
+      "upstream": "https://github.com/bettse/seos_compatible.git",
+      "revision": "790612c25288e754802adb749db1b93807d37a77",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "fcom",
+      "upstream": "https://github.com/TylerWilley/flipper-f-com",
+      "revision": "36fd7080ba98871b50ae6925feb50826dd8d3c7f",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "atm",
+      "upstream": "https://github.com/apfxtech/FlipperATM.git",
+      "revision": "ef2250c528edeecd3b92643017a3d81ca0fb3403",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "mfkey",
+      "upstream": "https://github.com/flipperdevices/flipperzero-good-faps.git",
+      "revision": "223db798266e8fcd1eedf772ecee675bf4db2f2c",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "weebo",
+      "upstream": "https://github.com/bettse/weebo.git",
+      "revision": "c22ef9edd1452ddf96dbd607849d72706094c472",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "emrtd",
+      "upstream": "https://github.com/filipsedivy/emrtd-flipperzero.git",
+      "revision": "6790427cc4ee5e86fadab9914a3d19362c20306b",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "pod",
+      "upstream": "https://github.com/thecoolguy2001/flipper-pod.git",
+      "revision": "bc7fadc8abd9431216324ed5af806bcc479ea8f1",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "passy",
+      "upstream": "https://github.com/bettse/passy.git",
+      "revision": "84820206d440499d4c4cdd40a95aa2f51f2993f2",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "ublox",
+      "upstream": "https://github.com/liamhays/ublox.git",
+      "revision": "1f47a5a8badd74a1d079eb7f0d1b10fb701e5fac",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "quac",
+      "upstream": "https://github.com/rdefeo/quac.git",
+      "revision": "a46cffc15fcd437587e9b013ccc21c9439c7ab5e",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "totp",
+      "upstream": "https://github.com/akopachov/flipper-zero_authenticator.git",
+      "revision": "56227a6378b709a1d9f6778d66a40bb9a35a1f73",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "seader",
+      "upstream": "https://github.com/bettse/seader.git",
+      "revision": "287c7ce6bfacbe6179e3cf80bd5924f8a89cc3d8",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "mtools",
+      "upstream": "https://github.com/mtoolstec/flipper-mtools.git",
+      "revision": "f89b3d3607770f3fc7503468525337a3b0455d44",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "nfcurl",
+      "upstream": "https://github.com/y-dejong/nfcurl.git",
+      "revision": "1e243e49e6c8f60f7094d52e5ed5914b4323d29a",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "doom",
+      "upstream": "https://github.com/xMasterX/all-the-plugins.git",
+      "revision": "1066d17ad1e8fbf75cea5c6612d79ba539ec8a33",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "wave",
+      "upstream": "https://github.com/Sladkisnovraper/Wave-game-for-Flipper-Zero.git",
+      "revision": "50bc424cb8c93ae45054b6ff7360578882a46f2a",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "hazke",
+      "upstream": "https://github.com/therezor/hazke-flipper.git",
+      "revision": "03d3a4c25b34e93d8642c87b6fa84386f53dc086",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "usping",
+      "upstream": "https://github.com/xMasterX/all-the-plugins.git",
+      "revision": "a2004a3539c50ced20f6f24e61ba17c1dd86460b",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "dcf77",
+      "upstream": "https://github.com/arha/flipper-dcf77.git",
+      "revision": "d66ae61045bc42add0f381fa42b11688494ab709",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "udecard",
+      "upstream": "https://github.com/hahnworks/UDECard.git",
+      "revision": "53bf53fd4b66d003da2e56a95de09893683ebbe3",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "clock",
+      "upstream": "https://github.com/flipperdevices/flipperzero-good-faps.git",
+      "revision": "ace22647f5f466804340821debdc19b723535487",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "lishi",
+      "upstream": "https://github.com/evillero/lishi",
+      "revision": "7a7e33091549271777f0842bf01f726eff805096",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "tasks",
+      "upstream": "https://github.com/MadLadSquad/FlipperTasks.git",
+      "revision": "78d77f953757c23edbdf5c68ee8487e479610fcc",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "usb_ccb",
+      "upstream": "https://github.com/WithSecureLabs/usb-consumer-control",
+      "revision": "a8f46f7af6d1563243f3f847d2aa933524a17636",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "paint",
+      "upstream": "https://github.com/xMasterX/all-the-plugins.git",
+      "revision": "1066d17ad1e8fbf75cea5c6612d79ba539ec8a33",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "tarot",
+      "upstream": "https://github.com/pionaiki/fz-tarot.git",
+      "revision": "0de4417aaa709ff6225c9548d6c52501726bc04c",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "k2_rfid",
+      "upstream": "https://github.com/mitchsurp/K2-RFID-Flipper.git",
+      "revision": "22bb329845f16d0da55b3b3f74e55f9c078fc1a5",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "mh_z19",
+      "upstream": "https://github.com/meshchaninov/flipper-zero-mh-z19",
+      "revision": "6120a542290469ab81b1691fad5cbcb709ff0172",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "hid_usb",
+      "upstream": "https://github.com/fidian/flipper-hid-app.git",
+      "revision": null,
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "airmon",
+      "upstream": "https://github.com/xMasterX/all-the-plugins.git",
+      "revision": "1066d17ad1e8fbf75cea5c6612d79ba539ec8a33",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "jiggler",
+      "upstream": "https://github.com/rseufert/jiggler.git",
+      "revision": "f3bfffe259317b2155385957b8966efe1a2da61c",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "ghouls",
+      "upstream": "https://github.com/jblanked/Ghouls-Flipper.git",
+      "revision": "35651d0c714c8648cec93abdb79c7522253992e5",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "chess",
+      "upstream": "https://github.com/xtruan/flipper-chess.git",
+      "revision": "f850ffbc6d8ca9c9e12c3a2bab16d5cbb009365e",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "z5flip",
+      "upstream": "https://github.com/Tobirg/z5flip.git",
+      "revision": "76dcc837ad6ef8edf404f0d0608ef174e432d105",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "avr_isp",
+      "upstream": "https://github.com/flipperdevices/flipperzero-good-faps.git",
+      "revision": "a9c6700663c0eb8b9bed884eff5545c4ab818358",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "tetris",
+      "upstream": "https://github.com/xMasterX/all-the-plugins.git",
+      "revision": "17a788eb2f14006cdfb44ccfda186bf97a8fe9b1",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "yatzee",
+      "upstream": "https://github.com/xMasterX/all-the-plugins.git",
+      "revision": "1066d17ad1e8fbf75cea5c6612d79ba539ec8a33",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "bzzbzz",
+      "upstream": "https://github.com/ikiruneo/bzzbzz",
+      "revision": "1ecda09b52e6171710a262f67d69c50be8e7548f",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "radsens",
+      "upstream": "https://github.com/sionyx/flipper_radsens.git",
+      "revision": "23f7b6ea46d6e670195db1bc40a63da4e5be54ef",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "picopass",
+      "upstream": "https://github.com/bettse/picopass.git",
+      "revision": "6a3a09c60b67c69d801d3e9691d8ca283977217e",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "bounce",
+      "upstream": "https://github.com/tomxposed/flipper-bounce.git",
+      "revision": "5dcca3167f69efb6fb0abe8c699e3fd88186b5df",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "tpms",
+      "upstream": "https://github.com/xMasterX/all-the-plugins.git",
+      "revision": "a2004a3539c50ced20f6f24e61ba17c1dd86460b",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "enigma",
+      "upstream": "https://github.com/xtruan/flipper-enigma.git",
+      "revision": "d29abc555a889c643edd0ee3ad2fda3ad9f57cf6",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "kcline",
+      "upstream": "https://github.com/HappyAmos/Flipper_FAPS.git",
+      "revision": "135be9893fa4e606d8bfb2a703dab19242941794",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "fred_fm",
+      "upstream": "https://github.com/pchmielewski1/tea5767-pt22xx-fm-radio-with-volume-control",
+      "revision": "08a71d93b1957c7db105ae77d7c4924bd3526c61",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "qrcode",
+      "upstream": "https://github.com/bmatcuk/flipperzero-qrcode.git",
+      "revision": "64135f4d511be1b4acf633da08f2447758aa00a4",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "ldtoypad",
+      "upstream": "https://github.com/SegerEnd/Flipper-Zero-LD-Toypad-Emulator.git",
+      "revision": "96b59320271db9f92c86d3e0954b53369dd72b0a",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "phone_kb",
+      "upstream": "https://github.com/CarlAntaya/phonekb.git",
+      "revision": "7d7f5e825678fd448e58df86bfa2d9d5b7de6ccb",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "game15",
+      "upstream": "https://github.com/xMasterX/all-the-plugins.git",
+      "revision": "1066d17ad1e8fbf75cea5c6612d79ba539ec8a33",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "pokemon",
+      "upstream": "https://github.com/kbembedded/Flipper-Zero-Game-Boy-Pokemon-Trading",
+      "revision": "8769074c727ef3fa2da83e30daaf1aa964349c7e",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "flipncgm",
+      "upstream": "https://github.com/darendarrow/flipnCGM.git",
+      "revision": "4524fb0e6d679e20a185191851921352f2104f83",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "sudoku",
+      "upstream": "https://github.com/profelis/fz-sudoku.git",
+      "revision": "a9c4717826f28df5524811c73bcdf56ae54d256a",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "brainy",
+      "upstream": "https://github.com/deya-eldeen/flipperzero-brainy.git",
+      "revision": "e0475541a50f02d2b2e5013b78434bb04b69565d",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "fmtx",
+      "upstream": "https://github.com/yo3gnd/fmtx",
+      "revision": "12fd39a84e5d2f97f76653fa223befb182207498",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "unitemp",
+      "upstream": "https://github.com/quen0n/unitemp-flipperzero.git",
+      "revision": "ae6271000f9f4a06ea8f36bb86229159331d9e6e",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "flip_tdi",
+      "upstream": "https://github.com/flipperdevices/flipperzero-good-faps.git",
+      "revision": null,
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "4inrow",
+      "upstream": "https://github.com/xMasterX/all-the-plugins.git",
+      "revision": "1066d17ad1e8fbf75cea5c6612d79ba539ec8a33",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "canfdhs",
+      "upstream": null,
+      "revision": null,
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "myblab",
+      "upstream": "https://github.com/apfxtech/FlipperMysticBalloon.git",
+      "revision": "7cc0c932622ae1286d92bc27f445216a4df94ddb",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "holdem",
+      "upstream": "https://github.com/code-phreak/flipper-holdem.git",
+      "revision": "f2e41e71f7633ed76622ea57088b0c928b095020",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "nfc_eink",
+      "upstream": "https://github.com/RebornedBrain/nfc_eink.git",
+      "revision": "edd3900c30608e9301be85bbe997833e54a1f220",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "flibuddy",
+      "upstream": "https://github.com/sokogen/flipperzero-flibuddy.git",
+      "revision": "895eb237913e41a821216fa481e0c91b3f4f1e6b",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "flipbase",
+      "upstream": "https://github.com/Space-Raler/FlipBase.git",
+      "revision": "7ed9399ba5cfe7766c9b39a501788f18f07704a8",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "banana",
+      "upstream": "https://github.com/DrEverr/FlipperApps.git",
+      "revision": "d8c17e5000a31c3088c6c0b85680f1748168d379",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "biovault",
+      "upstream": "https://github.com/flamebarke/biovault-flipper.git",
+      "revision": "98be332a51f6fd4e321db84199767193ec0d2c42",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "counter",
+      "upstream": "https://github.com/xMasterX/all-the-plugins.git",
+      "revision": "1066d17ad1e8fbf75cea5c6612d79ba539ec8a33",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "sio2flip",
+      "upstream": "https://github.com/cepetr/sio2flip.git",
+      "revision": "a3df8a032e132f0a07a396cb39d37b3ed49343d0",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "metroflip",
+      "upstream": "https://github.com/luu176/Metroflip",
+      "revision": "97bdbb9af28caf78856ac9333bb2576f1194dd52",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "max31855",
+      "upstream": "https://github.com/skotopes/flipperzero_max31855.git",
+      "revision": "ff01fa5da25b06cb5394be710e3ffb0bad4c7ef7",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "spectre",
+      "upstream": "https://github.com/rseufert/spectre.git",
+      "revision": "b658c3cf0f84ad17ec94d6ce3f2e2f4029e62e54",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "nfc_login",
+      "upstream": "https://github.com/Play2BReal/NFC-Login",
+      "revision": "52c9ad80b759493003477757472bd4971f717e3f",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "gps_nmea",
+      "upstream": "https://github.com/xMasterX/all-the-plugins.git",
+      "revision": "1066d17ad1e8fbf75cea5c6612d79ba539ec8a33",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "dap_link",
+      "upstream": "https://github.com/flipperdevices/flipperzero-good-faps.git",
+      "revision": "55328b486971e49078a955a7c086e4463fa6843b",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "loratalk",
+      "upstream": "https://github.com/patr1k/loratalk.git",
+      "revision": "22d2288e0c1adf9bc79e8d6326232f746fe5e1f2",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "ocarina",
+      "upstream": "https://github.com/xMasterX/all-the-plugins.git",
+      "revision": "1066d17ad1e8fbf75cea5c6612d79ba539ec8a33",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "nfc_tools",
+      "upstream": "https://github.com/wakdev/nfctools-fz",
+      "revision": "f0325d6761ebf8b20f03230463fac30d4d7a71bf",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "snake20",
+      "upstream": "https://github.com/xMasterX/all-the-plugins.git",
+      "revision": "1066d17ad1e8fbf75cea5c6612d79ba539ec8a33",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "fm_radio",
+      "upstream": "https://github.com/coolshrimp/flipperzero-fm-radio.git",
+      "revision": "f54692a8847ae7de5a4655262a14be71b05c625f",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "uhf_rfid",
+      "upstream": "https://github.com/xMasterX/all-the-plugins.git",
+      "revision": "a2004a3539c50ced20f6f24e61ba17c1dd86460b",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "twentyq",
+      "upstream": "https://github.com/Cheesedog223/20Q_Flipper0.git",
+      "revision": "a5e0b59d1e7a35f31d0e37911f2faa96444ce1ee",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "i2ctools",
+      "upstream": "https://github.com/NaejEL/flipperzero-i2ctools.git",
+      "revision": "51e0d451e25fab4b229ff020747c939e8f27d786",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "usb_cdrom",
+      "upstream": "https://github.com/piersroberts/flippercd.git",
+      "revision": "9efbba8c04c2b7bb6e212e78cc6e0d97282cf560",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "nfc_magic",
+      "upstream": "https://github.com/flipperdevices/flipperzero-good-faps.git",
+      "revision": "e1311a6da20491b20c32bfc7c00c6b6da5c7a9a7",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "vk_thermo",
+      "upstream": "https://github.com/VivoKey/vkthermo-flipper.git",
+      "revision": null,
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "gitphin",
+      "upstream": "https://github.com/Adhamura/gitphin.git",
+      "revision": "6df76f965f269307a8771b2f2f3008d1fc56d217",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "blinker",
+      "upstream": "https://github.com/Cupprum/Blinker.git",
+      "revision": "c88d25be55ee83ffe5309312d0d73dcd90f3ffe6",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "flipbip",
+      "upstream": "https://github.com/xtruan/FlipBIP.git",
+      "revision": "27d4ed44c2ff76868debfcc5d50dc247cd94c2a2",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "zeromesh",
+      "upstream": "https://github.com/SAMS0N1TE/ZeroMesh.git",
+      "revision": "094dd0665540646e71298985a2c573c68a8b77d6",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "avr_updi",
+      "upstream": "https://github.com/gztproject/avr-updi.git",
+      "revision": "176685a31f2e8193828fd3868656af4eb088ff4d",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "magspoof",
+      "upstream": "https://github.com/zacharyweiss/magspoof_flipper.git",
+      "revision": "be6fdbf8af4a4a6ea08b812732474d6c71d6bbd5",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "flip_map",
+      "upstream": "https://github.com/jblanked/FlipMap.git",
+      "revision": "a931e36bdfff56ea8b2c908e116036ec288f9b4a",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "hamcram",
+      "upstream": "https://github.com/NicPWNs/HamCram.git",
+      "revision": "e3bac65584c8d46a7591c2b3024b11cb9ee61e2c",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "drifter",
+      "upstream": "https://github.com/jean-edouard/flipperzero-drifter.git",
+      "revision": "95e395c4eaa8b3284ca132c4ebf67b1d3c8639b1",
+      "license_expression": null,
+      "license_status": "UNKNOWN_NOT_AUDITED",
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    }
+  ]
+}
