@@ -9,7 +9,7 @@
     "translation_allowed": 0,
     "translation_review_required": 390,
     "translation_blocked": 0,
-    "manifest_metadata_fetched": 132,
+    "manifest_metadata_fetched": 170,
     "source_strings_extracted": 0
   },
   "allowed_applications": [],
@@ -4887,8 +4887,8 @@
         "non_catalog_apps/allstar_firefly/allstar_firefly.c",
         "non_catalog_apps/allstar_firefly/allstar_firefly.h"
       ],
-      "license_text_review": "NOT_CONTENT_REVIEWED",
-      "reason": "Translation permission has not been established for the complete app source and embedded assets."
+      "license_text_review": "TEXT_FETCHED_MIT_SCOPE_UNCONFIRMED",
+      "reason": "App-root license text was fetched, but complete source, dependency and asset rights have not been established; translation remains REVIEW."
     },
     {
       "app_id": "ami_tool",
@@ -4909,8 +4909,8 @@
         "non_catalog_apps/ami_tool/scenes/ami_tool_scene_read.c",
         "non_catalog_apps/ami_tool/scenes/ami_tool_scene_saved.c"
       ],
-      "license_text_review": "NOT_CONTENT_REVIEWED",
-      "reason": "Translation permission has not been established for the complete app source and embedded assets."
+      "license_text_review": "TEXT_FETCHED_GPL_3_0_SCOPE_UNCONFIRMED",
+      "reason": "App-root license text was fetched, but complete source, dependency and asset rights have not been established; translation remains REVIEW."
     },
     {
       "app_id": "badusb_msc",
@@ -4960,8 +4960,8 @@
         "non_catalog_apps/badusb_msc/views/bad_usb_view.c",
         "non_catalog_apps/badusb_msc/views/bad_usb_view.h"
       ],
-      "license_text_review": "NOT_CONTENT_REVIEWED",
-      "reason": "Translation permission has not been established for the complete app source and embedded assets."
+      "license_text_review": "TEXT_FETCHED_GPL_3_0_SCOPE_UNCONFIRMED",
+      "reason": "App-root license text was fetched, but complete source, dependency and asset rights have not been established; translation remains REVIEW."
     },
     {
       "app_id": "ballu_ac_remote",
@@ -4981,8 +4981,8 @@
         "non_catalog_apps/ballu_ac_remote/views/ballu_setup_view.c",
         "non_catalog_apps/ballu_ac_remote/views/ballu_setup_view.h"
       ],
-      "license_text_review": "NOT_CONTENT_REVIEWED",
-      "reason": "Translation permission has not been established for the complete app source and embedded assets."
+      "license_text_review": "TEXT_FETCHED_MIT_SCOPE_UNCONFIRMED",
+      "reason": "App-root license text was fetched, but complete source, dependency and asset rights have not been established; translation remains REVIEW."
     },
     {
       "app_id": "battery_reader",
@@ -5023,8 +5023,8 @@
         "non_catalog_apps/bc_scanner_emulator/views/bc_scanner_view.c",
         "non_catalog_apps/bc_scanner_emulator/views/bc_scanner_view.h"
       ],
-      "license_text_review": "NOT_CONTENT_REVIEWED",
-      "reason": "Translation permission has not been established for the complete app source and embedded assets."
+      "license_text_review": "TEXT_FETCHED_GPL_3_0_SCOPE_UNCONFIRMED",
+      "reason": "App-root license text was fetched, but complete source, dependency and asset rights have not been established; translation remains REVIEW."
     },
     {
       "app_id": "bettermouse",
@@ -5036,8 +5036,8 @@
         "non_catalog_apps/bettermouse/bm_settings.c",
         "non_catalog_apps/bettermouse/bm_settings.h"
       ],
-      "license_text_review": "NOT_CONTENT_REVIEWED",
-      "reason": "Translation permission has not been established for the complete app source and embedded assets."
+      "license_text_review": "TEXT_FETCHED_GPL_3_0_SCOPE_UNCONFIRMED",
+      "reason": "App-root license text was fetched, but complete source, dependency and asset rights have not been established; translation remains REVIEW."
     },
     {
       "app_id": "bounce",
@@ -5046,8 +5046,8 @@
         "non_catalog_apps/bounce/bounce.c",
         "non_catalog_apps/bounce/levels.h"
       ],
-      "license_text_review": "NOT_CONTENT_REVIEWED",
-      "reason": "Translation permission has not been established for the complete app source and embedded assets."
+      "license_text_review": "TEXT_FETCHED_MIT_SCOPE_UNCONFIRMED",
+      "reason": "App-root license text was fetched, but complete source, dependency and asset rights have not been established; translation remains REVIEW."
     },
     {
       "app_id": "bt_hid_kodi",
@@ -5138,8 +5138,8 @@
         "non_catalog_apps/can_commander/views/dashboard/dashboard_metric.c",
         "non_catalog_apps/can_commander/views/dashboard/dashboard_read.c"
       ],
-      "license_text_review": "NOT_CONTENT_REVIEWED",
-      "reason": "Translation permission has not been established for the complete app source and embedded assets."
+      "license_text_review": "TEXT_FETCHED_GPL_3_0_SCOPE_UNCONFIRMED",
+      "reason": "App-root license text was fetched, but complete source, dependency and asset rights have not been established; translation remains REVIEW."
     },
     {
       "app_id": "can_tools",
@@ -5168,8 +5168,8 @@
         "non_catalog_apps/carrier_ac_remote/views/carrier_setup_view.c",
         "non_catalog_apps/carrier_ac_remote/views/carrier_setup_view.h"
       ],
-      "license_text_review": "NOT_CONTENT_REVIEWED",
-      "reason": "Translation permission has not been established for the complete app source and embedded assets."
+      "license_text_review": "TEXT_FETCHED_MIT_SCOPE_UNCONFIRMED",
+      "reason": "App-root license text was fetched, but complete source, dependency and asset rights have not been established; translation remains REVIEW."
     },
     {
       "app_id": "cfs_tag_writer_plus",
@@ -5229,8 +5229,8 @@
         "non_catalog_apps/cfs_tag_writer_plus/src/worker/cfs_nfc_worker.c",
         "non_catalog_apps/cfs_tag_writer_plus/src/worker/cfs_nfc_worker.h"
       ],
-      "license_text_review": "NOT_CONTENT_REVIEWED",
-      "reason": "Translation permission has not been established for the complete app source and embedded assets."
+      "license_text_review": "TEXT_FETCHED_MIT_SCOPE_UNCONFIRMED",
+      "reason": "App-root license text was fetched, but complete source, dependency and asset rights have not been established; translation remains REVIEW."
     },
     {
       "app_id": "chess",
