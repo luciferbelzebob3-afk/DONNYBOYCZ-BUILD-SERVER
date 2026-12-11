@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0",
+  "audit_date": "2026-12-11",
+  "summary": {
+    "total": 1249,
+    "not_identified": 1011,
+    "declared_subtree": 238,
+    "upstream_commit_resolved": 0,
+    "upstream_commit_unresolved": 238
+  },
+  "method": "Declarations are leads only. No declared upstream is treated as resolved until repository, ref, subdirectory and source commit ancestry/content are independently checked.",
+  "resolved": [],
+  "declared_but_unresolved": [
+    {
+      "example": {
+        "path": "2048/.gitsubtree",
+        "content": "https://github.com/eugene-kirzhanov/flipper-zero-2048-game main /",
+        "upstreamRepository": "eugene-kirzhanov/flipper-zero-2048-game",
+        "upstreamRef": "main",
+        "subdirectory": "/",
+        "declared": true,
+        "upstreamCommitResolved": false,
+        "verifiedAgainstHistory": false
+      },
+      "remaining_count": 237
+    }
+  ],
+  "not_identified_count": 1011,
+  "policy": "Do not infer upstream or commit from app name, manifest similarity, firmware commit, or Momentum submodule gitlink."
+}
