@@ -7,8 +7,10 @@
     "manifests_not_yet_read": 198,
     "upstream_urls_declared_in_read_manifests": 41,
     "manifests_with_explicit_commit_token": 13,
-    "upstream_commit_objects_independently_verified": 0,
-    "full_app_content_correspondence_verified": 0
+    "upstream_commit_objects_independently_verified": 4,
+    "full_app_content_correspondence_verified": 0,
+    "commit_objects_checked": 4,
+    "commit_tokens_not_yet_checked": 9
   },
   "method": "Declarations are leads only. No declared upstream is treated as resolved until repository, ref, subdirectory and source commit ancestry/content are independently checked.",
   "resolved": [],
@@ -59,9 +61,9 @@
       "declared_ref": "dev",
       "declared_subdirectory": "air_arkanoid",
       "declared_upstream_commit_token": "b791dea234f855155027bb46215dc60f3ddeb243",
-      "commit_object_verified": false,
+      "commit_object_verified": true,
       "content_correspondence_verified": false,
-      "provenance_status": "DECLARED_COMMIT_TOKEN_NOT_VERIFIED"
+      "provenance_status": "DECLARED_COMMIT_OBJECT_EXISTS"
     },
     {
       "application": "air_labyrinth",
@@ -103,9 +105,9 @@
       "declared_ref": "dev",
       "declared_subdirectory": "base_pack/arkanoid",
       "declared_upstream_commit_token": "34f0a42a3fe539d73cda4a3879c4bbfa8e023e8c",
-      "commit_object_verified": false,
+      "commit_object_verified": true,
       "content_correspondence_verified": false,
-      "provenance_status": "DECLARED_COMMIT_TOKEN_NOT_VERIFIED"
+      "provenance_status": "DECLARED_COMMIT_OBJECT_EXISTS"
     },
     {
       "application": "asteroids",
@@ -224,9 +226,9 @@
       "declared_ref": "main",
       "declared_subdirectory": "fap",
       "declared_upstream_commit_token": "c17777396da92cad1e0ece372b6c3934e2937e91",
-      "commit_object_verified": false,
+      "commit_object_verified": true,
       "content_correspondence_verified": false,
-      "provenance_status": "DECLARED_COMMIT_TOKEN_NOT_VERIFIED"
+      "provenance_status": "DECLARED_COMMIT_OBJECT_EXISTS"
     },
     {
       "application": "can_commander",
@@ -235,9 +237,9 @@
       "declared_ref": "main",
       "declared_subdirectory": "CAN_Commander_FlipperZero/can_commander",
       "declared_upstream_commit_token": "6079fe05d5a340b445317e89998d78b390e90a62",
-      "commit_object_verified": false,
+      "commit_object_verified": true,
       "content_correspondence_verified": false,
-      "provenance_status": "DECLARED_COMMIT_TOKEN_NOT_VERIFIED"
+      "provenance_status": "DECLARED_COMMIT_OBJECT_EXISTS"
     },
     {
       "application": "can_tools",
