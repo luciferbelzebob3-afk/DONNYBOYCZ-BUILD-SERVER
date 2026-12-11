@@ -11,11 +11,11 @@
     "manifest_contents_fetched": 190,
     "license_texts_fetched": 102,
     "applications_with_verified_license_text": 102,
-    "applications_with_resolved_upstream": 73,
+    "applications_with_resolved_upstream": 77,
     "translation_allowed": 0,
     "redistribution_allowed": 0,
     "source_files_fetched": 46,
-    "applications_with_manifest_url_metadata": 91
+    "applications_with_manifest_url_metadata": 97
   },
   "limitations": "This register preserves all 390 inventory records. 190 distinct application.fam files, 102 app-root license texts and main source files for 46 applications have been fetched at the pinned collection commit. For the ten latest sources, full files were fetched and the first eight lines checked for license notices; this does not establish full source provenance or license coverage. The dependency register separately records one additional App() plugin declaration nested in the POCSAG manifest. Upstream provenance, full source scope, dependencies, assets and UI strings remain under review. Root GPL-3.0 is not inherited.",
   "applications": [
