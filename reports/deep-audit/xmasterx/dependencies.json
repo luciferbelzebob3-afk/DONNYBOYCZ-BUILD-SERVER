@@ -9,7 +9,7 @@
     "total_apps": 390,
     "reviewed_in_detail": 0,
     "unresolved": 390,
-    "manifest_metadata_reviewed": 44
+    "manifest_metadata_reviewed": 54
   },
   "submodules": [
     {
@@ -547,6 +547,106 @@
       "manifest_blob_sha": "63fc26169ac8332a585ed7fcebd3936801e3c2ca",
       "requires": [
         "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "pomodoro",
+      "manifest_blob_sha": "7e0b74c1c956ff907354984e8cf313d308a89f63",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "racegame",
+      "manifest_blob_sha": "b8978ab1bd5c343927c2482e67efe2f9ccdc9bf2",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "resistors",
+      "manifest_blob_sha": "0aae20f3c63477d984b1345388984dbcb7a35402",
+      "requires": null,
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "reversi",
+      "manifest_blob_sha": "a692aed30b0b9c28d056456b459d7dc8a786eaab",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "rootoflife",
+      "manifest_blob_sha": "5d54d634130ff31ff85e45e9bd2774e594c1b097",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "rubiks_cube_scrambler",
+      "manifest_blob_sha": "e5f4853a361492ee25863317284279f7b6d29c26",
+      "requires": null,
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "scorched_tanks",
+      "manifest_blob_sha": "aa5d4341f278692860e153ffc53c1cf048843324",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "segment_clock",
+      "manifest_blob_sha": "20a633bdef0abf9d136044c40583bf0186770fa8",
+      "requires": [
+        "gui",
+        "notification"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "servotester",
+      "manifest_blob_sha": "436a215ccbec1cb1af24ebc63db23168434a599f",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "sub_analyzer",
+      "manifest_blob_sha": "a34d688ebeb07bede49eb0296bf1f207f093ed0e",
+      "requires": [
+        "gui",
+        "storage",
+        "notification",
+        "subghz"
       ],
       "fap_libs": [],
       "fap_private_libs": [],
