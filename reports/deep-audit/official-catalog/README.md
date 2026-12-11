@@ -40,7 +40,7 @@ The hashes in these reports are Git blob SHAs returned by GitHub, not SHA-256 ch
 
 ## Required unresolved work
 
-1. Fetch the remaining 566 manifest blobs and record full origin, commit SHA and subdirectory.
+1. Fetch the remaining 517 manifest blobs and record full origin, commit SHA and subdirectory.
 2. Audit each of the 577 source repositories/revisions, including LICENSE, LICENCE, COPYING, NOTICE, file headers and nested directories.
 3. Inspect dependency manifests, submodules, vendored code and SDK/build dependencies.
 4. Inventory all icons, images, screenshots, animations, fonts, audio and binary assets with provenance and rights.
