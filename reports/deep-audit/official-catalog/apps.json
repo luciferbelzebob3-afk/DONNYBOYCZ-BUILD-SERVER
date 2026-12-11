@@ -1,0 +1,3768 @@
+{
+  "schema_version": "2.0",
+  "audit_scope": "INCOMPLETE — 95 legacy Code Search candidates retained; complete recursive catalog manifest inventory not obtained. One manifest and its pinned source commit partially audited.",
+  "catalog_repository": "flipperdevices/flipper-application-catalog",
+  "catalog_revision": "40bb074ceff19981ebf0936eb751c43b101224a7",
+  "catalog_readme_blob_sha": "934527c7dde9568393d4c39847cebd8e83948b72",
+  "manifest_schema_blob_sha": "721881dee3d653d6f4385fa5fc7dc7d63d38d5c2",
+  "completeness": "INCOMPLETE",
+  "counts": {
+    "legacy_search_candidates": 95,
+    "exact_catalog_manifests_fetched": 1,
+    "source_commits_partially_reviewed": 1,
+    "source_commits_not_audited": 94,
+    "fully_cleared_for_translation": 0,
+    "translation_source_text_candidates": 1,
+    "redistribution_fully_cleared": 0,
+    "unresolved": 95
+  },
+  "methodology": [
+    "Manifest discovery is not exhaustive: 95 inherited Code Search candidates are not treated as the complete catalog inventory.",
+    "A manifest's origin, commit_sha and optional subdir define the source revision and source root; catalog licensing is not inherited by app code.",
+    "A missing file response is recorded as not found at the queried path, not proof that no equivalent notice exists elsewhere.",
+    "Git blob SHA values are recorded as returned by GitHub; they are not SHA-256 digests."
+  ],
+  "applications": [
+    {
+      "name": "ham",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "ham",
+      "category": "USB",
+      "original_url": "https://github.com/lumen-rot/flipper-ham.git",
+      "commit_sha": "041be3d1dd4edd310d5165b5515ef8ef368884ba",
+      "manifest_path": "applications/USB/ham/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/USB/ham/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_ALLOWED_SOURCE_TEXT_ONLY",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "SOURCE_COMMIT_PARTIALLY_AUDITED",
+      "manifest_verified": true,
+      "source_commit_verified": true,
+      "manifest_blob_sha": "25222b66e6d3f6d737d8778408217a7418b2a3d1",
+      "source_subdir": "ham",
+      "license_conclusion": "MIT_LICENSE_FOUND_AT_PINNED_COMMIT",
+      "evidence": [
+        {
+          "kind": "catalog_manifest",
+          "url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/USB/ham/manifest.yml",
+          "revision": "40bb074ceff19981ebf0936eb751c43b101224a7",
+          "path": "applications/USB/ham/manifest.yml",
+          "git_blob_sha": "25222b66e6d3f6d737d8778408217a7418b2a3d1"
+        },
+        {
+          "kind": "license",
+          "url": "https://github.com/lumen-rot/flipper-ham/blob/041be3d1dd4edd310d5165b5515ef8ef368884ba/LICENSE",
+          "revision": "041be3d1dd4edd310d5165b5515ef8ef368884ba",
+          "path": "LICENSE",
+          "git_blob_sha": "c203949c0defb5b6094895628da0ec88e0c3514b"
+        },
+        {
+          "kind": "application_manifest",
+          "url": "https://github.com/lumen-rot/flipper-ham/blob/041be3d1dd4edd310d5165b5515ef8ef368884ba/ham/application.fam",
+          "revision": "041be3d1dd4edd310d5165b5515ef8ef368884ba",
+          "path": "ham/application.fam",
+          "git_blob_sha": "54ca16936862de5b28e12dc6978299bfb0fd8708"
+        },
+        {
+          "kind": "source_file",
+          "url": "https://github.com/lumen-rot/flipper-ham/blob/041be3d1dd4edd310d5165b5515ef8ef368884ba/ham/ham.c",
+          "revision": "041be3d1dd4edd310d5165b5515ef8ef368884ba",
+          "path": "ham/ham.c",
+          "git_blob_sha": "72fc8934deb1f7f3b7b75ef893f884513903907c"
+        },
+        {
+          "kind": "asset_icon",
+          "url": "https://github.com/lumen-rot/flipper-ham/blob/041be3d1dd4edd310d5165b5515ef8ef368884ba/ham/icons/ham.png",
+          "revision": "041be3d1dd4edd310d5165b5515ef8ef368884ba",
+          "path": "ham/icons/ham.png",
+          "git_blob_sha": "c00bf553c911d5d586a60eb4fac804293a477636"
+        }
+      ]
+    },
+    {
+      "name": "dfc",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "dfc",
+      "category": "NFC",
+      "original_url": "https://github.com/cindersocket/dfc-flipper.git",
+      "commit_sha": "c0fc24e66d843f6f7706ec544c61774cf764efb0",
+      "manifest_path": "applications/NFC/dfc/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/NFC/dfc/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "seos",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "seos",
+      "category": "NFC",
+      "original_url": "https://github.com/bettse/seos_compatible.git",
+      "commit_sha": "790612c25288e754802adb749db1b93807d37a77",
+      "manifest_path": "applications/NFC/seos/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/NFC/seos/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "fcom",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "fcom",
+      "category": "GPIO",
+      "original_url": "https://github.com/TylerWilley/flipper-f-com",
+      "commit_sha": "36fd7080ba98871b50ae6925feb50826dd8d3c7f",
+      "manifest_path": "applications/GPIO/fcom/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/GPIO/fcom/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "atm",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "atm",
+      "category": "Media",
+      "original_url": "https://github.com/apfxtech/FlipperATM.git",
+      "commit_sha": "ef2250c528edeecd3b92643017a3d81ca0fb3403",
+      "manifest_path": "applications/Media/atm/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/Media/atm/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "mfkey",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "mfkey",
+      "category": "NFC",
+      "original_url": "https://github.com/flipperdevices/flipperzero-good-faps.git",
+      "commit_sha": "223db798266e8fcd1eedf772ecee675bf4db2f2c",
+      "manifest_path": "applications/NFC/mfkey/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/NFC/mfkey/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "weebo",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "weebo",
+      "category": "NFC",
+      "original_url": "https://github.com/bettse/weebo.git",
+      "commit_sha": "c22ef9edd1452ddf96dbd607849d72706094c472",
+      "manifest_path": "applications/NFC/weebo/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/NFC/weebo/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "emrtd",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "emrtd",
+      "category": "NFC",
+      "original_url": "https://github.com/filipsedivy/emrtd-flipperzero.git",
+      "commit_sha": "6790427cc4ee5e86fadab9914a3d19362c20306b",
+      "manifest_path": "applications/NFC/emrtd/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/NFC/emrtd/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "pod",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "pod",
+      "category": "Games",
+      "original_url": "https://github.com/thecoolguy2001/flipper-pod.git",
+      "commit_sha": "bc7fadc8abd9431216324ed5af806bcc479ea8f1",
+      "manifest_path": "applications/Games/pod/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/Games/pod/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "passy",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "passy",
+      "category": "NFC",
+      "original_url": "https://github.com/bettse/passy.git",
+      "commit_sha": "84820206d440499d4c4cdd40a95aa2f51f2993f2",
+      "manifest_path": "applications/NFC/passy/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/NFC/passy/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "ublox",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "ublox",
+      "category": "GPIO",
+      "original_url": "https://github.com/liamhays/ublox.git",
+      "commit_sha": "1f47a5a8badd74a1d079eb7f0d1b10fb701e5fac",
+      "manifest_path": "applications/GPIO/ublox/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/GPIO/ublox/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "quac",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "quac",
+      "category": "Tools",
+      "original_url": "https://github.com/rdefeo/quac.git",
+      "commit_sha": "a46cffc15fcd437587e9b013ccc21c9439c7ab5e",
+      "manifest_path": "applications/Tools/quac/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/Tools/quac/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "totp",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "totp",
+      "category": "Tools",
+      "original_url": "https://github.com/akopachov/flipper-zero_authenticator.git",
+      "commit_sha": "56227a6378b709a1d9f6778d66a40bb9a35a1f73",
+      "manifest_path": "applications/Tools/totp/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/Tools/totp/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "seader",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "seader",
+      "category": "NFC",
+      "original_url": "https://github.com/bettse/seader.git",
+      "commit_sha": "287c7ce6bfacbe6179e3cf80bd5924f8a89cc3d8",
+      "manifest_path": "applications/NFC/seader/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/NFC/seader/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "mtools",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "mtools",
+      "category": "NFC",
+      "original_url": "https://github.com/mtoolstec/flipper-mtools.git",
+      "commit_sha": "f89b3d3607770f3fc7503468525337a3b0455d44",
+      "manifest_path": "applications/NFC/mtools/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/NFC/mtools/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "nfcurl",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "nfcurl",
+      "category": "NFC",
+      "original_url": "https://github.com/y-dejong/nfcurl.git",
+      "commit_sha": "1e243e49e6c8f60f7094d52e5ed5914b4323d29a",
+      "manifest_path": "applications/NFC/nfcurl/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/NFC/nfcurl/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "doom",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "doom",
+      "category": "Games",
+      "original_url": "https://github.com/xMasterX/all-the-plugins.git",
+      "commit_sha": "1066d17ad1e8fbf75cea5c6612d79ba539ec8a33",
+      "manifest_path": "applications/Games/doom/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/Games/doom/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "wave",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "wave",
+      "category": "Games",
+      "original_url": "https://github.com/Sladkisnovraper/Wave-game-for-Flipper-Zero.git",
+      "commit_sha": "50bc424cb8c93ae45054b6ff7360578882a46f2a",
+      "manifest_path": "applications/Games/wave/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/Games/wave/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "hazke",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "hazke",
+      "category": "Games",
+      "original_url": "https://github.com/therezor/hazke-flipper.git",
+      "commit_sha": "03d3a4c25b34e93d8642c87b6fa84386f53dc086",
+      "manifest_path": "applications/Games/hazke/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/Games/hazke/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "usping",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "usping",
+      "category": "GPIO",
+      "original_url": "https://github.com/xMasterX/all-the-plugins.git",
+      "commit_sha": "a2004a3539c50ced20f6f24e61ba17c1dd86460b",
+      "manifest_path": "applications/GPIO/usping/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/GPIO/usping/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "dcf77",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "dcf77",
+      "category": "Tools",
+      "original_url": "https://github.com/arha/flipper-dcf77.git",
+      "commit_sha": "d66ae61045bc42add0f381fa42b11688494ab709",
+      "manifest_path": "applications/Tools/dcf77/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/Tools/dcf77/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "udecard",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "udecard",
+      "category": "NFC",
+      "original_url": "https://github.com/hahnworks/UDECard.git",
+      "commit_sha": "53bf53fd4b66d003da2e56a95de09893683ebbe3",
+      "manifest_path": "applications/NFC/udecard/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/NFC/udecard/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "clock",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "clock",
+      "category": "Tools",
+      "original_url": "https://github.com/flipperdevices/flipperzero-good-faps.git",
+      "commit_sha": "ace22647f5f466804340821debdc19b723535487",
+      "manifest_path": "applications/Tools/clock/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/Tools/clock/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "lishi",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "lishi",
+      "category": "Tools",
+      "original_url": "https://github.com/evillero/lishi",
+      "commit_sha": "7a7e33091549271777f0842bf01f726eff805096",
+      "manifest_path": "applications/Tools/lishi/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/Tools/lishi/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "tasks",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "tasks",
+      "category": "Tools",
+      "original_url": "https://github.com/MadLadSquad/FlipperTasks.git",
+      "commit_sha": "78d77f953757c23edbdf5c68ee8487e479610fcc",
+      "manifest_path": "applications/Tools/tasks/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/Tools/tasks/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "usb_ccb",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "usb_ccb",
+      "category": "USB",
+      "original_url": "https://github.com/WithSecureLabs/usb-consumer-control",
+      "commit_sha": "a8f46f7af6d1563243f3f847d2aa933524a17636",
+      "manifest_path": "applications/USB/usb_ccb/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/USB/usb_ccb/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "paint",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "paint",
+      "category": "Games",
+      "original_url": "https://github.com/xMasterX/all-the-plugins.git",
+      "commit_sha": "1066d17ad1e8fbf75cea5c6612d79ba539ec8a33",
+      "manifest_path": "applications/Games/paint/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/Games/paint/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "tarot",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "tarot",
+      "category": "Games",
+      "original_url": "https://github.com/pionaiki/fz-tarot.git",
+      "commit_sha": "0de4417aaa709ff6225c9548d6c52501726bc04c",
+      "manifest_path": "applications/Games/tarot/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/Games/tarot/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "k2_rfid",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "k2_rfid",
+      "category": "NFC",
+      "original_url": "https://github.com/mitchsurp/K2-RFID-Flipper.git",
+      "commit_sha": "22bb329845f16d0da55b3b3f74e55f9c078fc1a5",
+      "manifest_path": "applications/NFC/k2_rfid/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/NFC/k2_rfid/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "mh_z19",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "mh_z19",
+      "category": "GPIO",
+      "original_url": "https://github.com/meshchaninov/flipper-zero-mh-z19",
+      "commit_sha": "6120a542290469ab81b1691fad5cbcb709ff0172",
+      "manifest_path": "applications/GPIO/mh_z19/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/GPIO/mh_z19/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "hid_usb",
+      "name_source": "appid_fallback",
+      "author": "Momentum Team",
+      "app_id": "hid_usb",
+      "category": "USB",
+      "original_url": "https://github.com/fidian/flipper-hid-app.git",
+      "commit_sha": null,
+      "manifest_path": "applications/USB/hid_usb/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/USB/hid_usb/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "airmon",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "airmon",
+      "category": "GPIO",
+      "original_url": "https://github.com/xMasterX/all-the-plugins.git",
+      "commit_sha": "1066d17ad1e8fbf75cea5c6612d79ba539ec8a33",
+      "manifest_path": "applications/GPIO/airmon/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/GPIO/airmon/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "jiggler",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "jiggler",
+      "category": "USB",
+      "original_url": "https://github.com/rseufert/jiggler.git",
+      "commit_sha": "f3bfffe259317b2155385957b8966efe1a2da61c",
+      "manifest_path": "applications/USB/jiggler/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/USB/jiggler/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "ghouls",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "ghouls",
+      "category": "GPIO",
+      "original_url": "https://github.com/jblanked/Ghouls-Flipper.git",
+      "commit_sha": "35651d0c714c8648cec93abdb79c7522253992e5",
+      "manifest_path": "applications/GPIO/ghouls/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/GPIO/ghouls/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "chess",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "chess",
+      "category": "Games",
+      "original_url": "https://github.com/xtruan/flipper-chess.git",
+      "commit_sha": "f850ffbc6d8ca9c9e12c3a2bab16d5cbb009365e",
+      "manifest_path": "applications/Games/chess/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/Games/chess/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "z5flip",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "z5flip",
+      "category": "GPIO",
+      "original_url": "https://github.com/Tobirg/z5flip.git",
+      "commit_sha": "76dcc837ad6ef8edf404f0d0608ef174e432d105",
+      "manifest_path": "applications/GPIO/z5flip/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/GPIO/z5flip/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "avr_isp",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "avr_isp",
+      "category": "GPIO",
+      "original_url": "https://github.com/flipperdevices/flipperzero-good-faps.git",
+      "commit_sha": "a9c6700663c0eb8b9bed884eff5545c4ab818358",
+      "manifest_path": "applications/GPIO/avr_isp/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/GPIO/avr_isp/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "tetris",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "tetris",
+      "category": "Games",
+      "original_url": "https://github.com/xMasterX/all-the-plugins.git",
+      "commit_sha": "17a788eb2f14006cdfb44ccfda186bf97a8fe9b1",
+      "manifest_path": "applications/Games/tetris/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/Games/tetris/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "yatzee",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "yatzee",
+      "category": "Games",
+      "original_url": "https://github.com/xMasterX/all-the-plugins.git",
+      "commit_sha": "1066d17ad1e8fbf75cea5c6612d79ba539ec8a33",
+      "manifest_path": "applications/Games/yatzee/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/Games/yatzee/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "bzzbzz",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "bzzbzz",
+      "category": "Games",
+      "original_url": "https://github.com/ikiruneo/bzzbzz",
+      "commit_sha": "1ecda09b52e6171710a262f67d69c50be8e7548f",
+      "manifest_path": "applications/Games/bzzbzz/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/Games/bzzbzz/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "radsens",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "radsens",
+      "category": "GPIO",
+      "original_url": "https://github.com/sionyx/flipper_radsens.git",
+      "commit_sha": "23f7b6ea46d6e670195db1bc40a63da4e5be54ef",
+      "manifest_path": "applications/GPIO/radsens/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/GPIO/radsens/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "picopass",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "picopass",
+      "category": "NFC",
+      "original_url": "https://github.com/bettse/picopass.git",
+      "commit_sha": "6a3a09c60b67c69d801d3e9691d8ca283977217e",
+      "manifest_path": "applications/NFC/picopass/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/NFC/picopass/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "bounce",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "bounce",
+      "category": "Games",
+      "original_url": "https://github.com/tomxposed/flipper-bounce.git",
+      "commit_sha": "5dcca3167f69efb6fb0abe8c699e3fd88186b5df",
+      "manifest_path": "applications/Games/bounce/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/Games/bounce/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "tpms",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "tpms",
+      "category": "Sub-GHz",
+      "original_url": "https://github.com/xMasterX/all-the-plugins.git",
+      "commit_sha": "a2004a3539c50ced20f6f24e61ba17c1dd86460b",
+      "manifest_path": "applications/Sub-GHz/tpms/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/Sub-GHz/tpms/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "enigma",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "enigma",
+      "category": "Tools",
+      "original_url": "https://github.com/xtruan/flipper-enigma.git",
+      "commit_sha": "d29abc555a889c643edd0ee3ad2fda3ad9f57cf6",
+      "manifest_path": "applications/Tools/enigma/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/Tools/enigma/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "kcline",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "kcline",
+      "category": "Games",
+      "original_url": "https://github.com/HappyAmos/Flipper_FAPS.git",
+      "commit_sha": "135be9893fa4e606d8bfb2a703dab19242941794",
+      "manifest_path": "applications/Games/kcline/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/Games/kcline/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "fred_fm",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "fred_fm",
+      "category": "GPIO",
+      "original_url": "https://github.com/pchmielewski1/tea5767-pt22xx-fm-radio-with-volume-control",
+      "commit_sha": "08a71d93b1957c7db105ae77d7c4924bd3526c61",
+      "manifest_path": "applications/GPIO/fred_fm/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/GPIO/fred_fm/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "qrcode",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "qrcode",
+      "category": "Tools",
+      "original_url": "https://github.com/bmatcuk/flipperzero-qrcode.git",
+      "commit_sha": "64135f4d511be1b4acf633da08f2447758aa00a4",
+      "manifest_path": "applications/Tools/qrcode/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/Tools/qrcode/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "ldtoypad",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "ldtoypad",
+      "category": "USB",
+      "original_url": "https://github.com/SegerEnd/Flipper-Zero-LD-Toypad-Emulator.git",
+      "commit_sha": "96b59320271db9f92c86d3e0954b53369dd72b0a",
+      "manifest_path": "applications/USB/ldtoypad/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/USB/ldtoypad/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "phone_kb",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "phone_kb",
+      "category": "USB",
+      "original_url": "https://github.com/CarlAntaya/phonekb.git",
+      "commit_sha": "7d7f5e825678fd448e58df86bfa2d9d5b7de6ccb",
+      "manifest_path": "applications/USB/phone_kb/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/USB/phone_kb/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "game15",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "game15",
+      "category": "Games",
+      "original_url": "https://github.com/xMasterX/all-the-plugins.git",
+      "commit_sha": "1066d17ad1e8fbf75cea5c6612d79ba539ec8a33",
+      "manifest_path": "applications/Games/game15/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/Games/game15/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "pokemon",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "pokemon",
+      "category": "GPIO",
+      "original_url": "https://github.com/kbembedded/Flipper-Zero-Game-Boy-Pokemon-Trading",
+      "commit_sha": "8769074c727ef3fa2da83e30daaf1aa964349c7e",
+      "manifest_path": "applications/GPIO/pokemon/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/GPIO/pokemon/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "flipncgm",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "flipncgm",
+      "category": "NFC",
+      "original_url": "https://github.com/darendarrow/flipnCGM.git",
+      "commit_sha": "4524fb0e6d679e20a185191851921352f2104f83",
+      "manifest_path": "applications/NFC/flipncgm/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/NFC/flipncgm/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "sudoku",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "sudoku",
+      "category": "Games",
+      "original_url": "https://github.com/profelis/fz-sudoku.git",
+      "commit_sha": "a9c4717826f28df5524811c73bcdf56ae54d256a",
+      "manifest_path": "applications/Games/sudoku/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/Games/sudoku/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "brainy",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "brainy",
+      "category": "Games",
+      "original_url": "https://github.com/deya-eldeen/flipperzero-brainy.git",
+      "commit_sha": "e0475541a50f02d2b2e5013b78434bb04b69565d",
+      "manifest_path": "applications/Games/brainy/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/Games/brainy/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "fmtx",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "fmtx",
+      "category": "Sub-GHz",
+      "original_url": "https://github.com/yo3gnd/fmtx",
+      "commit_sha": "12fd39a84e5d2f97f76653fa223befb182207498",
+      "manifest_path": "applications/Sub-GHz/fmtx/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/Sub-GHz/fmtx/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "unitemp",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "unitemp",
+      "category": "GPIO",
+      "original_url": "https://github.com/quen0n/unitemp-flipperzero.git",
+      "commit_sha": "ae6271000f9f4a06ea8f36bb86229159331d9e6e",
+      "manifest_path": "applications/GPIO/unitemp/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/GPIO/unitemp/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "flip_tdi",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "flip_tdi",
+      "category": "USB",
+      "original_url": "https://github.com/flipperdevices/flipperzero-good-faps.git",
+      "commit_sha": null,
+      "manifest_path": "applications/USB/flip_tdi/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/USB/flip_tdi/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "4inrow",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "4inrow",
+      "category": "Games",
+      "original_url": "https://github.com/xMasterX/all-the-plugins.git",
+      "commit_sha": "1066d17ad1e8fbf75cea5c6612d79ba539ec8a33",
+      "manifest_path": "applications/Games/4inrow/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/Games/4inrow/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "canfdhs",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "canfdhs",
+      "category": "GPIO",
+      "original_url": null,
+      "commit_sha": null,
+      "manifest_path": "applications/GPIO/canfdhs/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/GPIO/canfdhs/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "myblab",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "myblab",
+      "category": "Games",
+      "original_url": "https://github.com/apfxtech/FlipperMysticBalloon.git",
+      "commit_sha": "7cc0c932622ae1286d92bc27f445216a4df94ddb",
+      "manifest_path": "applications/Games/myblab/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/Games/myblab/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "holdem",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "holdem",
+      "category": "Games",
+      "original_url": "https://github.com/code-phreak/flipper-holdem.git",
+      "commit_sha": "f2e41e71f7633ed76622ea57088b0c928b095020",
+      "manifest_path": "applications/Games/holdem/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/Games/holdem/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "nfc_eink",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "nfc_eink",
+      "category": "NFC",
+      "original_url": "https://github.com/RebornedBrain/nfc_eink.git",
+      "commit_sha": "edd3900c30608e9301be85bbe997833e54a1f220",
+      "manifest_path": "applications/NFC/nfc_eink/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/NFC/nfc_eink/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "flibuddy",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "flibuddy",
+      "category": "NFC",
+      "original_url": "https://github.com/sokogen/flipperzero-flibuddy.git",
+      "commit_sha": "895eb237913e41a821216fa481e0c91b3f4f1e6b",
+      "manifest_path": "applications/NFC/flibuddy/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/NFC/flibuddy/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "flipbase",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "flipbase",
+      "category": "USB",
+      "original_url": "https://github.com/Space-Raler/FlipBase.git",
+      "commit_sha": "7ed9399ba5cfe7766c9b39a501788f18f07704a8",
+      "manifest_path": "applications/USB/flipbase/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/USB/flipbase/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "banana",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "banana",
+      "category": "Games",
+      "original_url": "https://github.com/DrEverr/FlipperApps.git",
+      "commit_sha": "d8c17e5000a31c3088c6c0b85680f1748168d379",
+      "manifest_path": "applications/Games/banana/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/Games/banana/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "biovault",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "biovault",
+      "category": "NFC",
+      "original_url": "https://github.com/flamebarke/biovault-flipper.git",
+      "commit_sha": "98be332a51f6fd4e321db84199767193ec0d2c42",
+      "manifest_path": "applications/NFC/biovault/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/NFC/biovault/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "counter",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "counter",
+      "category": "Tools",
+      "original_url": "https://github.com/xMasterX/all-the-plugins.git",
+      "commit_sha": "1066d17ad1e8fbf75cea5c6612d79ba539ec8a33",
+      "manifest_path": "applications/Tools/counter/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/Tools/counter/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "sio2flip",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "sio2flip",
+      "category": "GPIO",
+      "original_url": "https://github.com/cepetr/sio2flip.git",
+      "commit_sha": "a3df8a032e132f0a07a396cb39d37b3ed49343d0",
+      "manifest_path": "applications/GPIO/sio2flip/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/GPIO/sio2flip/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "metroflip",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "metroflip",
+      "category": "NFC",
+      "original_url": "https://github.com/luu176/Metroflip",
+      "commit_sha": "97bdbb9af28caf78856ac9333bb2576f1194dd52",
+      "manifest_path": "applications/NFC/metroflip/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/NFC/metroflip/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "max31855",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "max31855",
+      "category": "GPIO",
+      "original_url": "https://github.com/skotopes/flipperzero_max31855.git",
+      "commit_sha": "ff01fa5da25b06cb5394be710e3ffb0bad4c7ef7",
+      "manifest_path": "applications/GPIO/max31855/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/GPIO/max31855/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "spectre",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "spectre",
+      "category": "Games",
+      "original_url": "https://github.com/rseufert/spectre.git",
+      "commit_sha": "b658c3cf0f84ad17ec94d6ce3f2e2f4029e62e54",
+      "manifest_path": "applications/Games/spectre/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/Games/spectre/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "nfc_login",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "nfc_login",
+      "category": "NFC",
+      "original_url": "https://github.com/Play2BReal/NFC-Login",
+      "commit_sha": "52c9ad80b759493003477757472bd4971f717e3f",
+      "manifest_path": "applications/NFC/nfc_login/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/NFC/nfc_login/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "gps_nmea",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "gps_nmea",
+      "category": "GPIO",
+      "original_url": "https://github.com/xMasterX/all-the-plugins.git",
+      "commit_sha": "1066d17ad1e8fbf75cea5c6612d79ba539ec8a33",
+      "manifest_path": "applications/GPIO/gps_nmea/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/GPIO/gps_nmea/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "dap_link",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "dap_link",
+      "category": "GPIO",
+      "original_url": "https://github.com/flipperdevices/flipperzero-good-faps.git",
+      "commit_sha": "55328b486971e49078a955a7c086e4463fa6843b",
+      "manifest_path": "applications/GPIO/dap_link/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/GPIO/dap_link/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "loratalk",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "loratalk",
+      "category": "GPIO",
+      "original_url": "https://github.com/patr1k/loratalk.git",
+      "commit_sha": "22d2288e0c1adf9bc79e8d6326232f746fe5e1f2",
+      "manifest_path": "applications/GPIO/loratalk/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/GPIO/loratalk/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "ocarina",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "ocarina",
+      "category": "Media",
+      "original_url": "https://github.com/xMasterX/all-the-plugins.git",
+      "commit_sha": "1066d17ad1e8fbf75cea5c6612d79ba539ec8a33",
+      "manifest_path": "applications/Media/ocarina/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/Media/ocarina/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "nfc_tools",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "nfc_tools",
+      "category": "NFC",
+      "original_url": "https://github.com/wakdev/nfctools-fz",
+      "commit_sha": "f0325d6761ebf8b20f03230463fac30d4d7a71bf",
+      "manifest_path": "applications/NFC/nfc_tools/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/NFC/nfc_tools/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "snake20",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "snake20",
+      "category": "Games",
+      "original_url": "https://github.com/xMasterX/all-the-plugins.git",
+      "commit_sha": "1066d17ad1e8fbf75cea5c6612d79ba539ec8a33",
+      "manifest_path": "applications/Games/snake20/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/Games/snake20/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "FM Radio",
+      "name_source": "manifest_excerpt",
+      "author": null,
+      "app_id": "fm_radio",
+      "category": "GPIO",
+      "original_url": "https://github.com/coolshrimp/flipperzero-fm-radio.git",
+      "commit_sha": "f54692a8847ae7de5a4655262a14be71b05c625f",
+      "manifest_path": "applications/GPIO/fm_radio/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/GPIO/fm_radio/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "uhf_rfid",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "uhf_rfid",
+      "category": "GPIO",
+      "original_url": "https://github.com/xMasterX/all-the-plugins.git",
+      "commit_sha": "a2004a3539c50ced20f6f24e61ba17c1dd86460b",
+      "manifest_path": "applications/GPIO/uhf_rfid/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/GPIO/uhf_rfid/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "twentyq",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "twentyq",
+      "category": "Games",
+      "original_url": "https://github.com/Cheesedog223/20Q_Flipper0.git",
+      "commit_sha": "a5e0b59d1e7a35f31d0e37911f2faa96444ce1ee",
+      "manifest_path": "applications/Games/twentyq/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/Games/twentyq/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "i2ctools",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "i2ctools",
+      "category": "GPIO",
+      "original_url": "https://github.com/NaejEL/flipperzero-i2ctools.git",
+      "commit_sha": "51e0d451e25fab4b229ff020747c939e8f27d786",
+      "manifest_path": "applications/GPIO/i2ctools/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/GPIO/i2ctools/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "usb_cdrom",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "usb_cdrom",
+      "category": "USB",
+      "original_url": "https://github.com/piersroberts/flippercd.git",
+      "commit_sha": "9efbba8c04c2b7bb6e212e78cc6e0d97282cf560",
+      "manifest_path": "applications/USB/usb_cdrom/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/USB/usb_cdrom/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "nfc_magic",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "nfc_magic",
+      "category": "NFC",
+      "original_url": "https://github.com/flipperdevices/flipperzero-good-faps.git",
+      "commit_sha": "e1311a6da20491b20c32bfc7c00c6b6da5c7a9a7",
+      "manifest_path": "applications/NFC/nfc_magic/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/NFC/nfc_magic/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "vk_thermo",
+      "name_source": "appid_fallback",
+      "author": "VivoKey Technologies",
+      "app_id": "vk_thermo",
+      "category": "NFC",
+      "original_url": "https://github.com/VivoKey/vkthermo-flipper.git",
+      "commit_sha": null,
+      "manifest_path": "applications/NFC/vk_thermo/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/NFC/vk_thermo/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "gitphin",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "gitphin",
+      "category": "Tools",
+      "original_url": "https://github.com/Adhamura/gitphin.git",
+      "commit_sha": "6df76f965f269307a8771b2f2f3008d1fc56d217",
+      "manifest_path": "applications/Tools/gitphin/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/Tools/gitphin/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "blinker",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "blinker",
+      "category": "Tools",
+      "original_url": "https://github.com/Cupprum/Blinker.git",
+      "commit_sha": "c88d25be55ee83ffe5309312d0d73dcd90f3ffe6",
+      "manifest_path": "applications/Tools/blinker/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/Tools/blinker/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "flipbip",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "flipbip",
+      "category": "Tools",
+      "original_url": "https://github.com/xtruan/FlipBIP.git",
+      "commit_sha": "27d4ed44c2ff76868debfcc5d50dc247cd94c2a2",
+      "manifest_path": "applications/Tools/flipbip/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/Tools/flipbip/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "zeromesh",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "zeromesh",
+      "category": "GPIO",
+      "original_url": "https://github.com/SAMS0N1TE/ZeroMesh.git",
+      "commit_sha": "094dd0665540646e71298985a2c573c68a8b77d6",
+      "manifest_path": "applications/GPIO/zeromesh/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/GPIO/zeromesh/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "avr_updi",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "avr_updi",
+      "category": "GPIO",
+      "original_url": "https://github.com/gztproject/avr-updi.git",
+      "commit_sha": "176685a31f2e8193828fd3868656af4eb088ff4d",
+      "manifest_path": "applications/GPIO/avr_updi/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/GPIO/avr_updi/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "magspoof",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "magspoof",
+      "category": "GPIO",
+      "original_url": "https://github.com/zacharyweiss/magspoof_flipper.git",
+      "commit_sha": "be6fdbf8af4a4a6ea08b812732474d6c71d6bbd5",
+      "manifest_path": "applications/GPIO/magspoof/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/GPIO/magspoof/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "flip_map",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "flip_map",
+      "category": "GPIO",
+      "original_url": "https://github.com/jblanked/FlipMap.git",
+      "commit_sha": "a931e36bdfff56ea8b2c908e116036ec288f9b4a",
+      "manifest_path": "applications/GPIO/flip_map/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/GPIO/flip_map/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "hamcram",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "hamcram",
+      "category": "Tools",
+      "original_url": "https://github.com/NicPWNs/HamCram.git",
+      "commit_sha": "e3bac65584c8d46a7591c2b3024b11cb9ee61e2c",
+      "manifest_path": "applications/Tools/hamcram/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/Tools/hamcram/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "name": "drifter",
+      "name_source": "appid_fallback",
+      "author": null,
+      "app_id": "drifter",
+      "category": "Games",
+      "original_url": "https://github.com/jean-edouard/flipperzero-drifter.git",
+      "commit_sha": "95e395c4eaa8b3284ca132c4ebf67b1d3c8639b1",
+      "manifest_path": "applications/Games/drifter/manifest.yml",
+      "manifest_url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/Games/drifter/manifest.yml",
+      "spdx_license": null,
+      "license_evidence": [],
+      "dependencies": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "submodules": {
+        "status": "NOT_AUDITED",
+        "items": []
+      },
+      "graphical_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "audio_assets": {
+        "status": "NOT_AUDITED",
+        "evidence": []
+      },
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
+      "audit_status": "NOT_AUDITED",
+      "manifest_verified": false,
+      "source_commit_verified": false,
+      "manifest_blob_sha": null,
+      "source_subdir": null,
+      "license_conclusion": "UNKNOWN",
+      "evidence": []
+    }
+  ]
+}
