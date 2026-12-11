@@ -7,20 +7,15 @@
 
 ## Stav skutečného obsahového ověření
 
-Bylo načteno **20 manifestů `application.fam`** a metadata jejich autorů, URL a deklarovaných závislostí. Z toho 18 URL míří na konkrétní projektové repozitáře; jedna je pouze profil autora (calculator) a jedna odkazuje zpět na samotný katalog (eth_troubleshooter). Hlavní zdrojový soubor byl samostatně načten u prvních 8 aplikací; u dalších 12 zatím proběhla kontrola manifestů a dostupných licenčních souborů. Z těchto dalších 12 bylo obsahově přečteno 5 licencí. Bylo načteno **10 app-root licenčních textů**:
+Bylo načteno **32 manifestů `application.fam`**. Z nich 31 obsahuje nějakou URL; 27 odkazuje na konkrétní projektový repozitář, zbývající URL jsou profil autora nebo přímý odkaz na zdrojový soubor/podadresář. Hlavní zdrojový soubor byl samostatně načten u prvních 8 aplikací; u dalších 24 zatím proběhla kontrola manifestů a dostupných licenčních souborů.
 
-| Aplikace | Licence | Důkaz |
-|---|---|---|
-| airmon | GPL-3.0 | `f288702d2fa16d3cdf0035b15a9fcbc552cd88e7` |
-| bpmtapper | GPL-3.0 | `f288702d2fa16d3cdf0035b15a9fcbc552cd88e7` |
-| caesarcipher | GPL-3.0 | `f288702d2fa16d3cdf0035b15a9fcbc552cd88e7` |
-| color_guess | GPL-3.0 | `f288702d2fa16d3cdf0035b15a9fcbc552cd88e7` |
-| dice | GPL-3.0 | `f288702d2fa16d3cdf0035b15a9fcbc552cd88e7` |
-| esubghz_chat | GPL-3.0 | `f288702d2fa16d3cdf0035b15a9fcbc552cd88e7` |
-| flipper-asteroids | BSD-3-Clause | `2d8a8a74db77adf5d01608ca41b0783a0c954ac5` |
-| flipper-dcf77 | GPL-3.0 | `f288702d2fa16d3cdf0035b15a9fcbc552cd88e7` |
-| flipper-flashlight | MIT | `28d693a7cc55601c8bc0ec89dd47c464dac5a533` |
-| flipper-xbox-controller | MIT | `eac2ddb0c1ed7ca4a249140c7ec9d3d6edce6ef8` |
+Bylo načteno **15 app-root licenčních textů**:
+
+| Licence | Počet | Aplikace |
+|---|---:|---|
+| GPL-3.0 | 9 | airmon, bpmtapper, caesarcipher, color_guess, dice, esubghz_chat, flipper-dcf77, flipperzero-tuning-fork, flipperzero-yatzee-main |
+| MIT | 5 | flipper-flashlight, flipper-xbox-controller, flipper_passgen, fz-em4100-generator, fz-reaction-game |
+| BSD-3-Clause | 1 | flipper-asteroids |
 
 Tyto licence dovolují změny/redistribuci pouze za svých podmínek; samotný text souboru ještě nedokazuje, že pokrývá všechny přibalené soubory a assety. Všechny aplikace proto zůstávají REVIEW.
 
@@ -32,12 +27,12 @@ U airmon a bpmtapper byl navíc načten GPL-3.0 LICENSE také z upstream repozit
 
 ## Souhrn
 
-**390/390 aplikací je zachováno v registru. 20/390 má načtený obsah manifestu, 10/390 má načtený app-root licenční text; 0/390 je povoleno k překladu a 0/390 k redistribuci.** Zbývajících 370 aplikací nemá v tomto běhu obsahově prověřený manifest. Původní inventura uvádí 260 aplikací s přímým licenčním souborem a 130 bez něj; samotná přítomnost souboru není schválením.
+**390/390 aplikací je zachováno v registru. 32/390 má načtený obsah manifestu, 15/390 má načtený app-root licenční text; 0/390 je povoleno k překladu a 0/390 k redistribuci.** Zbývajících 358 aplikací nemá v tomto běhu obsahově prověřený manifest. Původní inventura uvádí 260 aplikací s přímým licenčním souborem a 130 bez něj; samotná přítomnost souboru není schválením.
 
 - **Překlad:** žádná aplikace zatím nemá doložené kompletní oprávnění pro změnu všech relevantních zdrojů a assetů.
 - **Redistribuce:** žádná aplikace zatím nemá doložený úplný řetězec práv včetně závislostí a assetů.
 - **Assety:** 3 125 souborů; práva a původ nejsou individuálně doloženy.
-- **Závislosti:** 20 manifestů má zaznamenané deklarované závislosti; detailní zdrojový dependency review zůstává otevřen pro všech 390 aplikací.
+- **Závislosti:** 32 manifestů má zaznamenané deklarované závislosti; detailní zdrojový dependency review zůstává otevřen pro všech 390 aplikací.
 - **Překladové řetězce:** systematické extrahování UI textů zatím nebylo dokončeno pro žádnou aplikaci.
 - Root GPL-3.0 není automaticky přenesena na jednotlivé aplikace.
 
@@ -45,7 +40,7 @@ U airmon a bpmtapper byl navíc načten GPL-3.0 LICENSE také z upstream repozit
 
 - `apps.json` — všech 390 aplikací, zachované cesty, metadata a individuální stav důkazů.
 - `license-report.json` — licence, obsahové kontroly, upstream licence a oddělené stavy překladu/redistribuce.
-- `dependencies.json` — šest ověřených submodulů, 20 deklarací z manifestů a vendored dependency evidence.
+- `dependencies.json` — šest ověřených submodulů, 32 deklarací z manifestů a vendored dependency evidence.
 - `asset-audit.json` — inventář assetů a otevřená práva.
 - `translation-candidates.json` — žádné automatické ALLOWED; překlad i redistribuce odděleně.
 
