@@ -9,7 +9,7 @@
     "total_apps": 390,
     "reviewed_in_detail": 0,
     "unresolved": 390,
-    "manifest_metadata_reviewed": 162
+    "manifest_metadata_reviewed": 160
   },
   "submodules": [
     {
@@ -361,16 +361,6 @@
     {
       "app_id": "flipperzero-yatzee-main",
       "manifest_blob_sha": "67921ddd71d958a8f74733b647211aac55a10c94",
-      "requires": [
-        "gui"
-      ],
-      "fap_libs": [],
-      "fap_private_libs": [],
-      "code_review": "NOT_EXHAUSTIVE"
-    },
-    {
-      "app_id": "fpz_cntdown_timer_main",
-      "manifest_blob_sha": "dc2b1ed7cef456089cdc7f37b6400752b7c1b61c",
       "requires": [
         "gui"
       ],
@@ -1791,7 +1781,8 @@
     "Eight application.fam files were fetched and their declared requires/fap_libs metadata recorded. This is not a full source-level dependency or vendored-license review; detailed dependency review remains open for all 390 apps.",
     "eth_troubleshooter embeds an 81-file ioLibrary_Driver tree. Representative WIZnet source headers contain BSD-style terms; MQTTClient.c separately references EPL-1.0 and EDL-1.0. No LICENSE/LICENSE.txt/COPYING file was found at the checked vendor root paths. This dependency remains REVIEW_REQUIRED.",
     "totp manifest declares wolfssl, base32, polyfills and roll_value private libraries; separate license and source provenance remain unverified.",
-    "subghz_wardriving manifest includes assets/hwdrivers FAP libraries and embeds minmea/ubox source files for its plugin; individual notices remain to be checked."
+    "subghz_wardriving manifest includes assets/hwdrivers FAP libraries and embeds minmea/ubox source files for its plugin; individual notices remain to be checked.",
+    "The dependency register contains 160 distinct application manifest records plus one additional App() plugin declaration (`pocsag_pager_send`) nested in the POCSAG application.fam. The nested plugin is not a separate item in the 390-app inventory."
   ],
   "vendored_dependency_evidence": [
     {
