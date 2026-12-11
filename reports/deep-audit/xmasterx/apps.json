@@ -23429,7 +23429,7 @@
       "id": "flipcrypt",
       "name": null,
       "author": null,
-      "upstream_url": null,
+      "upstream_url": "https://github.com/Tyl3rA/FlipCrypt",
       "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe",
       "source_path": "non_catalog_apps/flipcrypt",
       "application_manifest": "non_catalog_apps/flipcrypt/application.fam",
@@ -23513,18 +23513,22 @@
         "non_catalog_apps/flipcrypt/storage.c",
         "non_catalog_apps/flipcrypt/storage.h"
       ],
-      "license": "REVIEW_REQUIRED",
+      "license": "GPL-3.0",
       "license_evidence": {
         "app_license_path": "non_catalog_apps/flipcrypt/LICENSE",
         "app_license_url": "https://github.com/xMasterX/all-the-plugins/blob/c6bb57f874a2f871209beea0382b765702f44ffe/non_catalog_apps/flipcrypt/LICENSE",
         "collection_license": "GPL-3.0",
         "collection_license_scope": "repository-level only; not inherited by individual apps without evidence",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "app_license_blob_sha": "e72bfddabc15be5718a7cc061ac10e47741d8219",
+        "app_license_spdx": "GPL-3.0",
+        "source_header_notice": null
       },
       "dependencies": {
-        "declared_requires": null,
+        "declared_requires": [],
         "vendored_libraries": [],
-        "submodules": []
+        "submodules": [],
+        "fap_libs": []
       },
       "assets": {
         "files": [
@@ -23574,7 +23578,7 @@
       "id": "flipjump",
       "name": null,
       "author": null,
-      "upstream_url": null,
+      "upstream_url": "https://github.com/koloideal/FlipJump",
       "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe",
       "source_path": "non_catalog_apps/flipjump",
       "application_manifest": "non_catalog_apps/flipjump/application.fam",
@@ -23591,18 +23595,22 @@
         "non_catalog_apps/flipjump/fap/sfx.h",
         "non_catalog_apps/flipjump/fap/snapshot.h"
       ],
-      "license": "REVIEW_REQUIRED",
+      "license": "MIT",
       "license_evidence": {
         "app_license_path": "non_catalog_apps/flipjump/LICENSE",
         "app_license_url": "https://github.com/xMasterX/all-the-plugins/blob/c6bb57f874a2f871209beea0382b765702f44ffe/non_catalog_apps/flipjump/LICENSE",
         "collection_license": "GPL-3.0",
         "collection_license_scope": "repository-level only; not inherited by individual apps without evidence",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "app_license_blob_sha": "b9617f248b39db9b1db1429c8613f19e0963bfc0",
+        "app_license_spdx": "MIT",
+        "source_header_notice": null
       },
       "dependencies": {
-        "declared_requires": null,
+        "declared_requires": [],
         "vendored_libraries": [],
-        "submodules": []
+        "submodules": [],
+        "fap_libs": []
       },
       "assets": {
         "files": [
@@ -23670,12 +23678,16 @@
         "app_license_url": null,
         "collection_license": "GPL-3.0",
         "collection_license_scope": "repository-level only; not inherited by individual apps without evidence",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "app_license_blob_sha": null,
+        "app_license_spdx": null,
+        "source_header_notice": null
       },
       "dependencies": {
-        "declared_requires": null,
+        "declared_requires": [],
         "vendored_libraries": [],
-        "submodules": []
+        "submodules": [],
+        "fap_libs": []
       },
       "assets": {
         "files": [
@@ -23723,7 +23735,7 @@
       "id": "flipper-keyller",
       "name": null,
       "author": null,
-      "upstream_url": null,
+      "upstream_url": "https://github.com/EstebanFuentealba/Flipper-Keyller.git",
       "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe",
       "source_path": "non_catalog_apps/flipper-keyller",
       "application_manifest": "non_catalog_apps/flipper-keyller/application.fam",
@@ -23731,18 +23743,22 @@
         "non_catalog_apps/flipper-keyller/application.fam",
         "non_catalog_apps/flipper-keyller/executor_keychain.c"
       ],
-      "license": "REVIEW_REQUIRED",
+      "license": "MIT",
       "license_evidence": {
         "app_license_path": "non_catalog_apps/flipper-keyller/LICENSE",
         "app_license_url": "https://github.com/xMasterX/all-the-plugins/blob/c6bb57f874a2f871209beea0382b765702f44ffe/non_catalog_apps/flipper-keyller/LICENSE",
         "collection_license": "GPL-3.0",
         "collection_license_scope": "repository-level only; not inherited by individual apps without evidence",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "app_license_blob_sha": "e17a22fca17a6c09b92cd17abefdf67eb61d982d",
+        "app_license_spdx": "MIT",
+        "source_header_notice": null
       },
       "dependencies": {
-        "declared_requires": null,
+        "declared_requires": [],
         "vendored_libraries": [],
-        "submodules": []
+        "submodules": [],
+        "fap_libs": []
       },
       "assets": {
         "files": [
@@ -23798,18 +23814,25 @@
         "non_catalog_apps/flipper-race-game/application.fam",
         "non_catalog_apps/flipper-race-game/race_game.c"
       ],
-      "license": "REVIEW_REQUIRED",
+      "license": "MIT",
       "license_evidence": {
         "app_license_path": "non_catalog_apps/flipper-race-game/LICENSE",
         "app_license_url": "https://github.com/xMasterX/all-the-plugins/blob/c6bb57f874a2f871209beea0382b765702f44ffe/non_catalog_apps/flipper-race-game/LICENSE",
         "collection_license": "GPL-3.0",
         "collection_license_scope": "repository-level only; not inherited by individual apps without evidence",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "app_license_blob_sha": "9f7788438cb4190dea28b450a0d532b67266760e",
+        "app_license_spdx": "MIT",
+        "source_header_notice": null
       },
       "dependencies": {
-        "declared_requires": null,
+        "declared_requires": [
+          "gui",
+          "storage"
+        ],
         "vendored_libraries": [],
-        "submodules": []
+        "submodules": [],
+        "fap_libs": []
       },
       "assets": {
         "files": [
@@ -23865,18 +23888,22 @@
         "non_catalog_apps/flipper-rfid-metal-detector/application.fam",
         "non_catalog_apps/flipper-rfid-metal-detector/src/metal_detector.c"
       ],
-      "license": "REVIEW_REQUIRED",
+      "license": "MIT",
       "license_evidence": {
         "app_license_path": "non_catalog_apps/flipper-rfid-metal-detector/LICENSE",
         "app_license_url": "https://github.com/xMasterX/all-the-plugins/blob/c6bb57f874a2f871209beea0382b765702f44ffe/non_catalog_apps/flipper-rfid-metal-detector/LICENSE",
         "collection_license": "GPL-3.0",
         "collection_license_scope": "repository-level only; not inherited by individual apps without evidence",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "app_license_blob_sha": "0634e87829fbf7edec0e57e46e9a59fcb3a6f673",
+        "app_license_spdx": "MIT",
+        "source_header_notice": null
       },
       "dependencies": {
-        "declared_requires": null,
+        "declared_requires": [],
         "vendored_libraries": [],
-        "submodules": []
+        "submodules": [],
+        "fap_libs": []
       },
       "assets": {
         "files": [
@@ -23924,7 +23951,7 @@
       "id": "flipper-theme-manager",
       "name": null,
       "author": null,
-      "upstream_url": null,
+      "upstream_url": "https://github.com/Hoasker/flipper-theme-manager",
       "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe",
       "source_path": "non_catalog_apps/flipper-theme-manager",
       "application_manifest": "non_catalog_apps/flipper-theme-manager/application.fam",
@@ -23932,18 +23959,25 @@
         "non_catalog_apps/flipper-theme-manager/application.fam",
         "non_catalog_apps/flipper-theme-manager/theme_manager.c"
       ],
-      "license": "REVIEW_REQUIRED",
+      "license": "MIT",
       "license_evidence": {
         "app_license_path": "non_catalog_apps/flipper-theme-manager/LICENSE",
         "app_license_url": "https://github.com/xMasterX/all-the-plugins/blob/c6bb57f874a2f871209beea0382b765702f44ffe/non_catalog_apps/flipper-theme-manager/LICENSE",
         "collection_license": "GPL-3.0",
         "collection_license_scope": "repository-level only; not inherited by individual apps without evidence",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "app_license_blob_sha": "d41653a7dd1e98158bb6ff9d5ad4559e6af1d4f1",
+        "app_license_spdx": "MIT",
+        "source_header_notice": null
       },
       "dependencies": {
-        "declared_requires": null,
+        "declared_requires": [
+          "gui",
+          "storage"
+        ],
         "vendored_libraries": [],
-        "submodules": []
+        "submodules": [],
+        "fap_libs": []
       },
       "assets": {
         "files": [
@@ -23991,7 +24025,7 @@
       "id": "flipper-tina",
       "name": null,
       "author": null,
-      "upstream_url": null,
+      "upstream_url": "https://github.com/cepetr/flipper-tina",
       "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe",
       "source_path": "non_catalog_apps/flipper-tina",
       "application_manifest": "non_catalog_apps/flipper-tina/application.fam",
@@ -24034,18 +24068,22 @@
         "non_catalog_apps/flipper-tina/views/datalog_screen.c",
         "non_catalog_apps/flipper-tina/views/datalog_screen.h"
       ],
-      "license": "REVIEW_REQUIRED",
+      "license": "GPL-3.0",
       "license_evidence": {
         "app_license_path": "non_catalog_apps/flipper-tina/LICENSE",
         "app_license_url": "https://github.com/xMasterX/all-the-plugins/blob/c6bb57f874a2f871209beea0382b765702f44ffe/non_catalog_apps/flipper-tina/LICENSE",
         "collection_license": "GPL-3.0",
         "collection_license_scope": "repository-level only; not inherited by individual apps without evidence",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "app_license_blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+        "app_license_spdx": "GPL-3.0",
+        "source_header_notice": null
       },
       "dependencies": {
-        "declared_requires": null,
+        "declared_requires": [],
         "vendored_libraries": [],
-        "submodules": []
+        "submodules": [],
+        "fap_libs": []
       },
       "assets": {
         "files": [
@@ -24101,18 +24139,26 @@
         "non_catalog_apps/flipper_atomicdiceroller/application.fam",
         "non_catalog_apps/flipper_atomicdiceroller/flipper_atomicdiceroller.c"
       ],
-      "license": "UNDECLARED_REVIEW_REQUIRED",
+      "license": "SOURCE_HEADER_CC0_NOTICE_ONLY",
       "license_evidence": {
         "app_license_path": null,
         "app_license_url": null,
         "collection_license": "GPL-3.0",
         "collection_license_scope": "repository-level only; not inherited by individual apps without evidence",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "app_license_blob_sha": null,
+        "app_license_spdx": null,
+        "source_header_notice": "CC0-1.0 notice observed in representative source; scope not confirmed."
       },
       "dependencies": {
-        "declared_requires": null,
+        "declared_requires": [
+          "gui"
+        ],
         "vendored_libraries": [],
-        "submodules": []
+        "submodules": [],
+        "fap_libs": [
+          "mbedtls"
+        ]
       },
       "assets": {
         "files": [
@@ -24180,18 +24226,24 @@
         "non_catalog_apps/flipper_ccid_app/iso7816/iso7816_t0_apdu.c",
         "non_catalog_apps/flipper_ccid_app/iso7816/iso7816_t0_apdu.h"
       ],
-      "license": "REVIEW_REQUIRED",
+      "license": "GPL-3.0",
       "license_evidence": {
         "app_license_path": "non_catalog_apps/flipper_ccid_app/LICENSE",
         "app_license_url": "https://github.com/xMasterX/all-the-plugins/blob/c6bb57f874a2f871209beea0382b765702f44ffe/non_catalog_apps/flipper_ccid_app/LICENSE",
         "collection_license": "GPL-3.0",
         "collection_license_scope": "repository-level only; not inherited by individual apps without evidence",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "app_license_blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+        "app_license_spdx": "GPL-3.0",
+        "source_header_notice": null
       },
       "dependencies": {
-        "declared_requires": null,
+        "declared_requires": [
+          "gui"
+        ],
         "vendored_libraries": [],
-        "submodules": []
+        "submodules": [],
+        "fap_libs": []
       },
       "assets": {
         "files": [
@@ -24247,18 +24299,24 @@
         "non_catalog_apps/flipper_chronometer/application.fam",
         "non_catalog_apps/flipper_chronometer/flipper_chronometer.c"
       ],
-      "license": "UNDECLARED_REVIEW_REQUIRED",
+      "license": "SOURCE_HEADER_CC0_NOTICE_ONLY",
       "license_evidence": {
         "app_license_path": null,
         "app_license_url": null,
         "collection_license": "GPL-3.0",
         "collection_license_scope": "repository-level only; not inherited by individual apps without evidence",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "app_license_blob_sha": null,
+        "app_license_spdx": null,
+        "source_header_notice": "CC0-1.0 notice observed in representative source; scope not confirmed."
       },
       "dependencies": {
-        "declared_requires": null,
+        "declared_requires": [
+          "gui"
+        ],
         "vendored_libraries": [],
-        "submodules": []
+        "submodules": [],
+        "fap_libs": []
       },
       "assets": {
         "files": [
@@ -24328,18 +24386,24 @@
         "non_catalog_apps/flipper_evil_portal/scenes/evil_portal_scene_select_html.c",
         "non_catalog_apps/flipper_evil_portal/scenes/evil_portal_scene_start.c"
       ],
-      "license": "REVIEW_REQUIRED",
+      "license": "UNDECLARED_REVIEW_REQUIRED",
       "license_evidence": {
-        "app_license_path": "non_catalog_apps/flipper_evil_portal/LICENSE.txt",
-        "app_license_url": "https://github.com/xMasterX/all-the-plugins/blob/c6bb57f874a2f871209beea0382b765702f44ffe/non_catalog_apps/flipper_evil_portal/LICENSE.txt",
+        "app_license_path": null,
+        "app_license_url": null,
         "collection_license": "GPL-3.0",
         "collection_license_scope": "repository-level only; not inherited by individual apps without evidence",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "app_license_blob_sha": null,
+        "app_license_spdx": null,
+        "source_header_notice": null
       },
       "dependencies": {
-        "declared_requires": null,
+        "declared_requires": [
+          "gui"
+        ],
         "vendored_libraries": [],
-        "submodules": []
+        "submodules": [],
+        "fap_libs": []
       },
       "assets": {
         "files": [
@@ -24388,7 +24452,7 @@
       "id": "flipper_hero",
       "name": null,
       "author": null,
-      "upstream_url": null,
+      "upstream_url": "https://github.com/mentoster/Flipper-hero",
       "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe",
       "source_path": "non_catalog_apps/flipper_hero",
       "application_manifest": "non_catalog_apps/flipper_hero/application.fam",
@@ -24408,18 +24472,24 @@
         "non_catalog_apps/flipper_hero/view/draw.c",
         "non_catalog_apps/flipper_hero/view/draw.h"
       ],
-      "license": "REVIEW_REQUIRED",
+      "license": "MIT",
       "license_evidence": {
         "app_license_path": "non_catalog_apps/flipper_hero/LICENSE",
         "app_license_url": "https://github.com/xMasterX/all-the-plugins/blob/c6bb57f874a2f871209beea0382b765702f44ffe/non_catalog_apps/flipper_hero/LICENSE",
         "collection_license": "GPL-3.0",
         "collection_license_scope": "repository-level only; not inherited by individual apps without evidence",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "app_license_blob_sha": "32c27c836747ccb119843d07cc8f0b21823f906e",
+        "app_license_spdx": "MIT",
+        "source_header_notice": null
       },
       "dependencies": {
-        "declared_requires": null,
+        "declared_requires": [
+          "gui"
+        ],
         "vendored_libraries": [],
-        "submodules": []
+        "submodules": [],
+        "fap_libs": []
       },
       "assets": {
         "files": [
@@ -24661,18 +24731,24 @@
         "non_catalog_apps/flipper_letterbeacon/application.fam",
         "non_catalog_apps/flipper_letterbeacon/flipper_letterbeacon.c"
       ],
-      "license": "UNDECLARED_REVIEW_REQUIRED",
+      "license": "SOURCE_HEADER_CC0_NOTICE_ONLY",
       "license_evidence": {
         "app_license_path": null,
         "app_license_url": null,
         "collection_license": "GPL-3.0",
         "collection_license_scope": "repository-level only; not inherited by individual apps without evidence",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "app_license_blob_sha": null,
+        "app_license_spdx": null,
+        "source_header_notice": "CC0-1.0 notice observed in representative source; scope not confirmed."
       },
       "dependencies": {
-        "declared_requires": null,
+        "declared_requires": [
+          "gui"
+        ],
         "vendored_libraries": [],
-        "submodules": []
+        "submodules": [],
+        "fap_libs": []
       },
       "assets": {
         "files": [
@@ -24720,7 +24796,7 @@
       "id": "flipper_longwave_clock",
       "name": null,
       "author": null,
-      "upstream_url": null,
+      "upstream_url": "https://github.com/flipper_longwave_clock",
       "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe",
       "source_path": "non_catalog_apps/flipper_longwave_clock",
       "application_manifest": "non_catalog_apps/flipper_longwave_clock/application.fam",
@@ -24764,18 +24840,24 @@
         "non_catalog_apps/flipper_longwave_clock/src/scenes.c",
         "non_catalog_apps/flipper_longwave_clock/src/scenes.h"
       ],
-      "license": "REVIEW_REQUIRED",
+      "license": "AGPL-3.0",
       "license_evidence": {
         "app_license_path": "non_catalog_apps/flipper_longwave_clock/LICENSE",
         "app_license_url": "https://github.com/xMasterX/all-the-plugins/blob/c6bb57f874a2f871209beea0382b765702f44ffe/non_catalog_apps/flipper_longwave_clock/LICENSE",
         "collection_license": "GPL-3.0",
         "collection_license_scope": "repository-level only; not inherited by individual apps without evidence",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "app_license_blob_sha": "0ad25db4bd1d86c452db3f9602ccdbe172438f52",
+        "app_license_spdx": "AGPL-3.0",
+        "source_header_notice": null
       },
       "dependencies": {
-        "declared_requires": null,
+        "declared_requires": [
+          "gui"
+        ],
         "vendored_libraries": [],
-        "submodules": []
+        "submodules": [],
+        "fap_libs": []
       },
       "assets": {
         "files": [
@@ -24826,7 +24908,7 @@
       "id": "flipper_plane",
       "name": null,
       "author": null,
-      "upstream_url": null,
+      "upstream_url": "https://github.com/Larry-the-Pig/flipper-plane",
       "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe",
       "source_path": "non_catalog_apps/flipper_plane",
       "application_manifest": "non_catalog_apps/flipper_plane/application.fam",
@@ -24840,18 +24922,24 @@
         "non_catalog_apps/flipper_plane/paper.h",
         "non_catalog_apps/flipper_plane/paperplane.c"
       ],
-      "license": "REVIEW_REQUIRED",
+      "license": "GPL-3.0",
       "license_evidence": {
         "app_license_path": "non_catalog_apps/flipper_plane/LICENSE",
         "app_license_url": "https://github.com/xMasterX/all-the-plugins/blob/c6bb57f874a2f871209beea0382b765702f44ffe/non_catalog_apps/flipper_plane/LICENSE",
         "collection_license": "GPL-3.0",
         "collection_license_scope": "repository-level only; not inherited by individual apps without evidence",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "app_license_blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+        "app_license_spdx": "GPL-3.0",
+        "source_header_notice": null
       },
       "dependencies": {
-        "declared_requires": null,
+        "declared_requires": [
+          "gui"
+        ],
         "vendored_libraries": [],
-        "submodules": []
+        "submodules": [],
+        "fap_libs": []
       },
       "assets": {
         "files": [
@@ -24910,7 +24998,7 @@
       "id": "flipper_radsens",
       "name": null,
       "author": null,
-      "upstream_url": null,
+      "upstream_url": "https://github.com/sionyx/flipper_radsens",
       "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe",
       "source_path": "non_catalog_apps/flipper_radsens",
       "application_manifest": "non_catalog_apps/flipper_radsens/application.fam",
@@ -24922,18 +25010,26 @@
         "non_catalog_apps/flipper_radsens/rad_sens_i2c.c",
         "non_catalog_apps/flipper_radsens/rad_sens_i2c.h"
       ],
-      "license": "REVIEW_REQUIRED",
+      "license": "MIT",
       "license_evidence": {
         "app_license_path": "non_catalog_apps/flipper_radsens/LICENSE",
         "app_license_url": "https://github.com/xMasterX/all-the-plugins/blob/c6bb57f874a2f871209beea0382b765702f44ffe/non_catalog_apps/flipper_radsens/LICENSE",
         "collection_license": "GPL-3.0",
         "collection_license_scope": "repository-level only; not inherited by individual apps without evidence",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "app_license_blob_sha": "d4b4261864aa957ee5872ee1a206cf027d644033",
+        "app_license_spdx": "MIT",
+        "source_header_notice": null
       },
       "dependencies": {
-        "declared_requires": null,
+        "declared_requires": [
+          "gui",
+          "power",
+          "dolphin"
+        ],
         "vendored_libraries": [],
-        "submodules": []
+        "submodules": [],
+        "fap_libs": []
       },
       "assets": {
         "files": [
@@ -25001,18 +25097,22 @@
         "non_catalog_apps/flipper_sub_dup/ui.h",
         "non_catalog_apps/flipper_sub_dup/version.h"
       ],
-      "license": "REVIEW_REQUIRED",
+      "license": "GPL-3.0",
       "license_evidence": {
         "app_license_path": "non_catalog_apps/flipper_sub_dup/LICENSE",
         "app_license_url": "https://github.com/xMasterX/all-the-plugins/blob/c6bb57f874a2f871209beea0382b765702f44ffe/non_catalog_apps/flipper_sub_dup/LICENSE",
         "collection_license": "GPL-3.0",
         "collection_license_scope": "repository-level only; not inherited by individual apps without evidence",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "app_license_blob_sha": "c9e2c409ca354168baf9e2da7830e6c841e32a92",
+        "app_license_spdx": "GPL-3.0",
+        "source_header_notice": null
       },
       "dependencies": {
-        "declared_requires": null,
+        "declared_requires": [],
         "vendored_libraries": [],
-        "submodules": []
+        "submodules": [],
+        "fap_libs": []
       },
       "assets": {
         "files": [],
@@ -25058,7 +25158,7 @@
       "id": "flipper_task_tracker",
       "name": null,
       "author": null,
-      "upstream_url": null,
+      "upstream_url": "https://github.com/MassivDash/flipper-tracker",
       "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe",
       "source_path": "non_catalog_apps/flipper_task_tracker",
       "application_manifest": "non_catalog_apps/flipper_task_tracker/application.fam",
@@ -25100,18 +25200,22 @@
         "non_catalog_apps/flipper_task_tracker/application.fam",
         "non_catalog_apps/flipper_task_tracker/main.c"
       ],
-      "license": "REVIEW_REQUIRED",
+      "license": "UNDECLARED_REVIEW_REQUIRED",
       "license_evidence": {
-        "app_license_path": "non_catalog_apps/flipper_task_tracker/LICENSE.txt",
-        "app_license_url": "https://github.com/xMasterX/all-the-plugins/blob/c6bb57f874a2f871209beea0382b765702f44ffe/non_catalog_apps/flipper_task_tracker/LICENSE.txt",
+        "app_license_path": null,
+        "app_license_url": null,
         "collection_license": "GPL-3.0",
         "collection_license_scope": "repository-level only; not inherited by individual apps without evidence",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "app_license_blob_sha": null,
+        "app_license_spdx": null,
+        "source_header_notice": null
       },
       "dependencies": {
-        "declared_requires": null,
+        "declared_requires": [],
         "vendored_libraries": [],
-        "submodules": []
+        "submodules": [],
+        "fap_libs": []
       },
       "assets": {
         "files": [
@@ -25181,7 +25285,7 @@
       "id": "flipper_tesla_mod",
       "name": null,
       "author": null,
-      "upstream_url": null,
+      "upstream_url": "https://github.com/hypery11/flipper-tesla-fsd",
       "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe",
       "source_path": "non_catalog_apps/flipper_tesla_mod",
       "application_manifest": "non_catalog_apps/flipper_tesla_mod/application.fam",
@@ -25295,18 +25399,24 @@
         "non_catalog_apps/flipper_tesla_mod/test/test_web_origin.cpp",
         "non_catalog_apps/flipper_tesla_mod/test/test_web_page.py"
       ],
-      "license": "REVIEW_REQUIRED",
+      "license": "GPL-3.0",
       "license_evidence": {
         "app_license_path": "non_catalog_apps/flipper_tesla_mod/LICENSE",
         "app_license_url": "https://github.com/xMasterX/all-the-plugins/blob/c6bb57f874a2f871209beea0382b765702f44ffe/non_catalog_apps/flipper_tesla_mod/LICENSE",
         "collection_license": "GPL-3.0",
         "collection_license_scope": "repository-level only; not inherited by individual apps without evidence",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "app_license_blob_sha": "d0fddb82243aff0dfa153e5248141893acc1e441",
+        "app_license_spdx": "GPL-3.0",
+        "source_header_notice": null
       },
       "dependencies": {
-        "declared_requires": null,
+        "declared_requires": [
+          "gui"
+        ],
         "vendored_libraries": [],
-        "submodules": []
+        "submodules": [],
+        "fap_libs": []
       },
       "assets": {
         "files": [
