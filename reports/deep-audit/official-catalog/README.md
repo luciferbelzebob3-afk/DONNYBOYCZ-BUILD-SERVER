@@ -103,6 +103,7 @@ At the same catalog revision, root `LICENSE`, `LICENCE`, `COPYING` and `NOTICE` 
 - 95 legacy Code Search candidate records retained.
 - 11 exact catalog manifests fetched from that candidate set.
 - 11 upstream root LICENSE files checked at pinned commits.
+- 1 app (HAM) has source-text translation permission identified under MIT; 10 additional apps are translation candidates subject to license conditions. This does not clear their complete packages or assets.
 - 1 dependency-notice/submodule/asset-provenance review performed in depth (DFC).
 - 0 applications fully cleared for complete-package redistribution.
 - 95 candidates remain unresolved for full translation + package/asset/dependency clearance.
