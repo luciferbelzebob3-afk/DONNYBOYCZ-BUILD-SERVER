@@ -893,6 +893,356 @@
       "translation_status": "TRANSLATION_REVIEW_REQUIRED",
       "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
       "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "dfc",
+      "upstream": "https://github.com/cindersocket/dfc-flipper",
+      "revision": "c0fc24e66d843f6f7706ec544c61774cf764efb0",
+      "source_subdir": null,
+      "license_expression": "AGPL-3.0-only",
+      "license_file": {
+        "path": "LICENSE",
+        "git_blob_sha": "5806edf5c3256d384e26cf1f0eb7c0edf4924f78",
+        "url": "https://github.com/cindersocket/dfc-flipper/blob/c0fc24e66d843f6f7706ec544c61774cf764efb0/LICENSE"
+      },
+      "license_text_verified": true,
+      "license_status": "ROOT_LICENSE_VERIFIED",
+      "translation": {
+        "status": "CANDIDATE_UNDER_IDENTIFIED_LICENSE",
+        "conditions": [
+          "Permission applies only to covered source files.",
+          "Preserve copyright and license notices and comply with copyleft/source-disclosure requirements where applicable.",
+          "No permission inferred for third-party dependencies, assets, trademarks or separately licensed files."
+        ]
+      },
+      "redistribution": {
+        "status": "REVIEW_REQUIRED_FULL_PACKAGE",
+        "reason": "Root license verified; dependency graph, file-level headers, asset provenance and complete package contents not audited."
+      },
+      "notices": {
+        "LICENCE": "NOT_CHECKED",
+        "COPYING": "NOT_CHECKED",
+        "NOTICE": "NOT_CHECKED"
+      },
+      "evidence": {
+        "catalog_manifest_path": "applications/NFC/dfc/manifest.yml",
+        "catalog_manifest_blob_sha": "976e961f0dbf48a5e6eb175b6c7e630c477590ba"
+      }
+    },
+    {
+      "app_id": "seos",
+      "upstream": "https://github.com/bettse/seos_compatible",
+      "revision": "790612c25288e754802adb749db1b93807d37a77",
+      "source_subdir": null,
+      "license_expression": "AGPL-3.0",
+      "license_file": {
+        "path": "LICENSE",
+        "git_blob_sha": "fb17bc5b233f663d876d3ce1aae537966e3d3c15",
+        "url": "https://github.com/bettse/seos_compatible/blob/790612c25288e754802adb749db1b93807d37a77/LICENSE"
+      },
+      "license_text_verified": true,
+      "license_status": "ROOT_LICENSE_VERIFIED",
+      "translation": {
+        "status": "CANDIDATE_UNDER_IDENTIFIED_LICENSE",
+        "conditions": [
+          "Permission applies only to covered source files.",
+          "Preserve copyright and license notices and comply with copyleft/source-disclosure requirements where applicable.",
+          "No permission inferred for third-party dependencies, assets, trademarks or separately licensed files."
+        ]
+      },
+      "redistribution": {
+        "status": "REVIEW_REQUIRED_FULL_PACKAGE",
+        "reason": "Root license verified; dependency graph, file-level headers, asset provenance and complete package contents not audited."
+      },
+      "notices": {
+        "LICENCE": "NOT_CHECKED",
+        "COPYING": "NOT_CHECKED",
+        "NOTICE": "NOT_CHECKED"
+      },
+      "evidence": {
+        "catalog_manifest_path": "applications/NFC/seos/manifest.yml",
+        "catalog_manifest_blob_sha": "69e07bdcb6d5a54ef426efef9baa3f89d82e1e98"
+      }
+    },
+    {
+      "app_id": "fcom",
+      "upstream": "https://github.com/TylerWilley/flipper-f-com",
+      "revision": "36fd7080ba98871b50ae6925feb50826dd8d3c7f",
+      "source_subdir": null,
+      "license_expression": "GPL-3.0",
+      "license_file": {
+        "path": "LICENSE",
+        "git_blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+        "url": "https://github.com/TylerWilley/flipper-f-com/blob/36fd7080ba98871b50ae6925feb50826dd8d3c7f/LICENSE"
+      },
+      "license_text_verified": true,
+      "license_status": "ROOT_LICENSE_VERIFIED",
+      "translation": {
+        "status": "CANDIDATE_UNDER_IDENTIFIED_LICENSE",
+        "conditions": [
+          "Permission applies only to covered source files.",
+          "Preserve copyright and license notices and comply with copyleft/source-disclosure requirements where applicable.",
+          "No permission inferred for third-party dependencies, assets, trademarks or separately licensed files."
+        ]
+      },
+      "redistribution": {
+        "status": "REVIEW_REQUIRED_FULL_PACKAGE",
+        "reason": "Root license verified; dependency graph, file-level headers, asset provenance and complete package contents not audited."
+      },
+      "notices": {
+        "LICENCE": "NOT_CHECKED",
+        "COPYING": "NOT_CHECKED",
+        "NOTICE": "NOT_CHECKED"
+      },
+      "evidence": {
+        "catalog_manifest_path": "applications/GPIO/fcom/manifest.yml",
+        "catalog_manifest_blob_sha": "7200fc53b28f182b633d07c9ccc1c904f471d7ff"
+      }
+    },
+    {
+      "app_id": "atm",
+      "upstream": "https://github.com/apfxtech/FlipperATM",
+      "revision": "ef2250c528edeecd3b92643017a3d81ca0fb3403",
+      "source_subdir": null,
+      "license_expression": "MIT",
+      "license_file": {
+        "path": "LICENSE",
+        "git_blob_sha": "beb6c02529a2c9b1324fa96c6988f0ca0bda8b8e",
+        "url": "https://github.com/apfxtech/FlipperATM/blob/ef2250c528edeecd3b92643017a3d81ca0fb3403/LICENSE"
+      },
+      "license_text_verified": true,
+      "license_status": "ROOT_LICENSE_VERIFIED",
+      "translation": {
+        "status": "CANDIDATE_UNDER_IDENTIFIED_LICENSE",
+        "conditions": [
+          "Permission applies only to covered source files.",
+          "Preserve copyright and license notices and comply with copyleft/source-disclosure requirements where applicable.",
+          "No permission inferred for third-party dependencies, assets, trademarks or separately licensed files."
+        ]
+      },
+      "redistribution": {
+        "status": "REVIEW_REQUIRED_FULL_PACKAGE",
+        "reason": "Root license verified; dependency graph, file-level headers, asset provenance and complete package contents not audited."
+      },
+      "notices": {
+        "LICENCE": "NOT_CHECKED",
+        "COPYING": "NOT_CHECKED",
+        "NOTICE": "NOT_CHECKED"
+      },
+      "evidence": {
+        "catalog_manifest_path": "applications/Media/atm/manifest.yml",
+        "catalog_manifest_blob_sha": "43c695747b427fca85318f73967f77315ef9acfd"
+      }
+    },
+    {
+      "app_id": "mfkey",
+      "upstream": "https://github.com/flipperdevices/flipperzero-good-faps",
+      "revision": "223db798266e8fcd1eedf772ecee675bf4db2f2c",
+      "source_subdir": "mfkey",
+      "license_expression": "GPL-3.0",
+      "license_file": {
+        "path": "LICENSE",
+        "git_blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+        "url": "https://github.com/flipperdevices/flipperzero-good-faps/blob/223db798266e8fcd1eedf772ecee675bf4db2f2c/LICENSE"
+      },
+      "license_text_verified": true,
+      "license_status": "ROOT_LICENSE_VERIFIED",
+      "translation": {
+        "status": "CANDIDATE_UNDER_IDENTIFIED_LICENSE",
+        "conditions": [
+          "Permission applies only to covered source files.",
+          "Preserve copyright and license notices and comply with copyleft/source-disclosure requirements where applicable.",
+          "No permission inferred for third-party dependencies, assets, trademarks or separately licensed files."
+        ]
+      },
+      "redistribution": {
+        "status": "REVIEW_REQUIRED_FULL_PACKAGE",
+        "reason": "Root license verified; dependency graph, file-level headers, asset provenance and complete package contents not audited."
+      },
+      "notices": {
+        "LICENCE": "NOT_CHECKED",
+        "COPYING": "NOT_CHECKED",
+        "NOTICE": "NOT_CHECKED"
+      },
+      "evidence": {
+        "catalog_manifest_path": "applications/NFC/mfkey/manifest.yml",
+        "catalog_manifest_blob_sha": "92ca288b1c10afd808eecab960a45be0d6b084dd"
+      }
+    },
+    {
+      "app_id": "weebo",
+      "upstream": "https://github.com/bettse/weebo",
+      "revision": "c22ef9edd1452ddf96dbd607849d72706094c472",
+      "source_subdir": null,
+      "license_expression": "GPL-3.0",
+      "license_file": {
+        "path": "LICENSE",
+        "git_blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+        "url": "https://github.com/bettse/weebo/blob/c22ef9edd1452ddf96dbd607849d72706094c472/LICENSE"
+      },
+      "license_text_verified": true,
+      "license_status": "ROOT_LICENSE_VERIFIED",
+      "translation": {
+        "status": "CANDIDATE_UNDER_IDENTIFIED_LICENSE",
+        "conditions": [
+          "Permission applies only to covered source files.",
+          "Preserve copyright and license notices and comply with copyleft/source-disclosure requirements where applicable.",
+          "No permission inferred for third-party dependencies, assets, trademarks or separately licensed files."
+        ]
+      },
+      "redistribution": {
+        "status": "REVIEW_REQUIRED_FULL_PACKAGE",
+        "reason": "Root license verified; dependency graph, file-level headers, asset provenance and complete package contents not audited."
+      },
+      "notices": {
+        "LICENCE": "NOT_CHECKED",
+        "COPYING": "NOT_CHECKED",
+        "NOTICE": "NOT_CHECKED"
+      },
+      "evidence": {
+        "catalog_manifest_path": "applications/NFC/weebo/manifest.yml",
+        "catalog_manifest_blob_sha": "87c786f1064420f601dd1691a9ff5580cf530a44"
+      }
+    },
+    {
+      "app_id": "emrtd",
+      "upstream": "https://github.com/filipsedivy/emrtd-flipperzero",
+      "revision": "6790427cc4ee5e86fadab9914a3d19362c20306b",
+      "source_subdir": null,
+      "license_expression": "MIT",
+      "license_file": {
+        "path": "LICENSE",
+        "git_blob_sha": "34ec11917dc56f7da9e209d0838e35824a69159c",
+        "url": "https://github.com/filipsedivy/emrtd-flipperzero/blob/6790427cc4ee5e86fadab9914a3d19362c20306b/LICENSE"
+      },
+      "license_text_verified": true,
+      "license_status": "ROOT_LICENSE_VERIFIED",
+      "translation": {
+        "status": "CANDIDATE_UNDER_IDENTIFIED_LICENSE",
+        "conditions": [
+          "Permission applies only to covered source files.",
+          "Preserve copyright and license notices and comply with copyleft/source-disclosure requirements where applicable.",
+          "No permission inferred for third-party dependencies, assets, trademarks or separately licensed files."
+        ]
+      },
+      "redistribution": {
+        "status": "REVIEW_REQUIRED_FULL_PACKAGE",
+        "reason": "Root license verified; dependency graph, file-level headers, asset provenance and complete package contents not audited."
+      },
+      "notices": {
+        "LICENCE": "NOT_CHECKED",
+        "COPYING": "NOT_CHECKED",
+        "NOTICE": "NOT_CHECKED"
+      },
+      "evidence": {
+        "catalog_manifest_path": "applications/NFC/emrtd/manifest.yml",
+        "catalog_manifest_blob_sha": "da5632c60cfcf827d7baf44c063a5a30946db010"
+      }
+    },
+    {
+      "app_id": "pod",
+      "upstream": "https://github.com/thecoolguy2001/flipper-pod",
+      "revision": "bc7fadc8abd9431216324ed5af806bcc479ea8f1",
+      "source_subdir": null,
+      "license_expression": "MIT",
+      "license_file": {
+        "path": "LICENSE",
+        "git_blob_sha": "d75e27c80d2fac662fd3c1e4b54b3b6232f50d97",
+        "url": "https://github.com/thecoolguy2001/flipper-pod/blob/bc7fadc8abd9431216324ed5af806bcc479ea8f1/LICENSE"
+      },
+      "license_text_verified": true,
+      "license_status": "ROOT_LICENSE_VERIFIED",
+      "translation": {
+        "status": "CANDIDATE_UNDER_IDENTIFIED_LICENSE",
+        "conditions": [
+          "Permission applies only to covered source files.",
+          "Preserve copyright and license notices and comply with copyleft/source-disclosure requirements where applicable.",
+          "No permission inferred for third-party dependencies, assets, trademarks or separately licensed files."
+        ]
+      },
+      "redistribution": {
+        "status": "REVIEW_REQUIRED_FULL_PACKAGE",
+        "reason": "Root license verified; dependency graph, file-level headers, asset provenance and complete package contents not audited."
+      },
+      "notices": {
+        "LICENCE": "NOT_CHECKED",
+        "COPYING": "NOT_CHECKED",
+        "NOTICE": "NOT_CHECKED"
+      },
+      "evidence": {
+        "catalog_manifest_path": "applications/Games/pod/manifest.yml",
+        "catalog_manifest_blob_sha": "de8e094a82863c97a86ace7bbdd2885df74d5199"
+      }
+    },
+    {
+      "app_id": "passy",
+      "upstream": "https://github.com/bettse/passy",
+      "revision": "84820206d440499d4c4cdd40a95aa2f51f2993f2",
+      "source_subdir": null,
+      "license_expression": "GPL-3.0",
+      "license_file": {
+        "path": "LICENSE",
+        "git_blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+        "url": "https://github.com/bettse/passy/blob/84820206d440499d4c4cdd40a95aa2f51f2993f2/LICENSE"
+      },
+      "license_text_verified": true,
+      "license_status": "ROOT_LICENSE_VERIFIED",
+      "translation": {
+        "status": "CANDIDATE_UNDER_IDENTIFIED_LICENSE",
+        "conditions": [
+          "Permission applies only to covered source files.",
+          "Preserve copyright and license notices and comply with copyleft/source-disclosure requirements where applicable.",
+          "No permission inferred for third-party dependencies, assets, trademarks or separately licensed files."
+        ]
+      },
+      "redistribution": {
+        "status": "REVIEW_REQUIRED_FULL_PACKAGE",
+        "reason": "Root license verified; dependency graph, file-level headers, asset provenance and complete package contents not audited."
+      },
+      "notices": {
+        "LICENCE": "NOT_CHECKED",
+        "COPYING": "NOT_CHECKED",
+        "NOTICE": "NOT_CHECKED"
+      },
+      "evidence": {
+        "catalog_manifest_path": "applications/NFC/passy/manifest.yml",
+        "catalog_manifest_blob_sha": "c58dd8b4e2312c153e5bb3429134c4954807e530"
+      }
+    },
+    {
+      "app_id": "ublox",
+      "upstream": "https://github.com/liamhays/ublox",
+      "revision": "1f47a5a8badd74a1d079eb7f0d1b10fb701e5fac",
+      "source_subdir": null,
+      "license_expression": "GPL-3.0",
+      "license_file": {
+        "path": "LICENSE",
+        "git_blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+        "url": "https://github.com/liamhays/ublox/blob/1f47a5a8badd74a1d079eb7f0d1b10fb701e5fac/LICENSE"
+      },
+      "license_text_verified": true,
+      "license_status": "ROOT_LICENSE_VERIFIED",
+      "translation": {
+        "status": "CANDIDATE_UNDER_IDENTIFIED_LICENSE",
+        "conditions": [
+          "Permission applies only to covered source files.",
+          "Preserve copyright and license notices and comply with copyleft/source-disclosure requirements where applicable.",
+          "No permission inferred for third-party dependencies, assets, trademarks or separately licensed files."
+        ]
+      },
+      "redistribution": {
+        "status": "REVIEW_REQUIRED_FULL_PACKAGE",
+        "reason": "Root license verified; dependency graph, file-level headers, asset provenance and complete package contents not audited."
+      },
+      "notices": {
+        "LICENCE": "NOT_CHECKED",
+        "COPYING": "NOT_CHECKED",
+        "NOTICE": "NOT_CHECKED"
+      },
+      "evidence": {
+        "catalog_manifest_path": "applications/GPIO/ublox/manifest.yml",
+        "catalog_manifest_blob_sha": "6ea42e95dc04a257d8979d9f75364d29ba4dd255"
+      }
     }
   ]
 }
