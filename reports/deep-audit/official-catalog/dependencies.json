@@ -5,7 +5,9 @@
     "applications": 95,
     "dependency_graphs_reviewed": 0,
     "partially_reviewed": 1,
-    "unknown": 95
+    "unknown": 95,
+    "applications_with_root_license_check": 10,
+    "applications_with_dependency_notice_review": 1
   },
   "policy": "Dependency licenses are separate from the application license. Vendored code, submodules, SDK/runtime requirements and build tools must be distinguished.",
   "applications": [
@@ -808,6 +810,48 @@
       "dependencies": [],
       "submodules": "UNKNOWN",
       "vendored": "UNKNOWN"
+    },
+    {
+      "app_id": "dfc",
+      "revision": "c0fc24e66d843f6f7706ec544c61774cf764efb0",
+      "source_subdir": null,
+      "third_party_notices": {
+        "path": "THIRD_PARTY_NOTICES.md",
+        "git_blob_sha": "516c3294e6db4f8074d2809d987f92284cb125c9",
+        "status": "READ"
+      },
+      "submodules": {
+        "path": ".gitmodules",
+        "git_blob_sha": "2495b5da4fc9e76f9ad99d27167eb5feaf4cabdb",
+        "entries": [
+          {
+            "path": "lib/core",
+            "url": "https://github.com/cindersocket/dfc-core.git",
+            "revision": "NOT_EXTRACTED_FROM_GITLINK",
+            "license": "GPL-2.0-or-later"
+          },
+          {
+            "path": "lib/tiny-crypto-c",
+            "url": "https://github.com/mistial-dev/tiny-crypto-c.git",
+            "revision": "NOT_EXTRACTED_FROM_GITLINK",
+            "license": "GPL-2.0-or-later"
+          }
+        ]
+      },
+      "other_components": [
+        {
+          "name": "µnit",
+          "path": "lib/core/tests/munit/munit.h",
+          "license": "MIT",
+          "role": "test-only, not linked into FAP"
+        },
+        {
+          "name": "Flipper firmware SDK",
+          "license": "GPL-3.0",
+          "role": "SDK/API dependency; exact SDK revision not audited"
+        }
+      ],
+      "dependency_license_conclusion": "Distinct component licenses must be retained. THIRD_PARTY_NOTICES explicitly says the combined derivative app is AGPL-3.0 and requires selecting GPL-3.0 under the GPL-2.0-or-later grant for combined core; preserve separate notices and source obligations."
     }
   ]
 }
