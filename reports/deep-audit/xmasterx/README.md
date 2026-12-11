@@ -13,8 +13,8 @@ Bylo načteno **64 app-root licenčních textů** (61 v předchozí dávce + 3 v
 
 | Licence | Počet |
 |---|---:|
-| GPL-3.0 | 32 |
-| MIT | 24 |
+| GPL-3.0 | 33 |
+| MIT | 26 |
 | BSD-3-Clause | 3 |
 | BSD-2-Clause | 1 |
 | CC0-1.0 | 1 |
@@ -36,7 +36,7 @@ Další otevřené závislosti: `totp` deklaruje wolfssl, base32, polyfills a ro
 - **Překlad:** žádná aplikace zatím nemá doložené kompletní oprávnění pro změnu všech relevantních zdrojů a assetů.
 - **Redistribuce:** žádná aplikace zatím nemá doložený úplný řetězec práv včetně závislostí a assetů.
 - **Assety:** 3 125 souborů; práva a původ nejsou individuálně doloženy.
-- **Závislosti:** 132 deklarací z manifestů je zaznamenáno; detailní zdrojový dependency review zůstává otevřen pro všech 390 aplikací.
+- **Závislosti:** 142 deklarací z manifestů jsou zaznamenány; detailní zdrojový dependency review zůstává otevřen pro všech 390 aplikací.
 - **Překladové řetězce:** systematické extrahování UI textů zatím nebylo dokončeno pro žádnou aplikaci.
 - Root GPL-3.0 není automaticky přenesena na jednotlivé aplikace.
 
