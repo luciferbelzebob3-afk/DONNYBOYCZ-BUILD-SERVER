@@ -7,18 +7,18 @@
 
 ## Stav skutečného obsahového ověření
 
-Bylo načteno **180 manifestů `application.fam`** (součet ověřený podle apps.json po páté dávce). Z nich 85 obsahuje URL; 67 míří na konkrétní projektový repozitář, zbývající URL jsou profil autora, odkaz na kolekci, podcestu nebo projektový web. Hlavní zdrojový soubor byl načten u 36 aplikací; u všech zůstává otevřeno úplné extrahování UI řetězců a kontrola licencí závislostí a assetů.
+Bylo načteno **190 manifestů `application.fam`** (součet ověřený podle apps.json po páté dávce). Z nich 97 obsahuje URL metadata; 77 míří na konkrétní projektový repozitář, zbývající URL jsou profil autora, odkaz na kolekci, podcestu nebo projektový web. Hlavní zdrojový soubor byl načten u 46 aplikací; u všech zůstává otevřeno úplné extrahování UI řetězců a kontrola licencí závislostí a assetů.
 
-Bylo načteno **93 app-root licenčních textů** napříč pěti navazujícími dávkami.
+Bylo načteno **102 app-root licenčních textů** napříč šesti navazujícími dávkami.
 
 | Licence | Počet |
 |---|---:|
-| GPL-3.0 | 42 |
-| MIT | 45 |
+| GPL-3.0 | 45 |
+| MIT | 50 |
 | BSD-3-Clause | 3 |
 | BSD-2-Clause | 1 |
 | CC0-1.0 | 1 |
-| Apache-2.0 | 1 |
+| Apache-2.0 | 2 |
 
 Tyto licence dovolují změny/redistribuci pouze za svých podmínek; samotný text souboru ještě nedokazuje, že pokrývá všechny přibalené soubory a assety. Všechny aplikace proto zůstávají REVIEW.
 
@@ -94,3 +94,8 @@ Na pinned collection commitu byly načteny manifesty `battery_reader`, `bt_hid_k
 
 
 Dávka 5: navíc bylo načteno deset hlavních zdrojových souborů (`battery_reader`, `bt_hid_kodi`, `calendar`, `can_tools`, `chess`, `chess_clock`, `chief_cooker`, `citybloxx`, `claude_remote_ble`, `coffee_eeprom`). U každého byla zkontrolována první osmice řádků kvůli licenčním/copyright hlavičkám; v tomto prefixu nebyla nalezena explicitní notice. Nejde o kompletní audit hlaviček ani zdrojového obsahu. `chief_cooker.cpp` je pouze krátký generovaný wrapper; vlastní implementace je rozprostřená v dalších souborech.
+
+
+## Navazující dávka 6 – dalších 10 manifestů, licencí a zdrojů
+
+Na pinned collection commitu byly načteny manifesty `combocracker`, `controller_ducky`, `coolix_ac_remote`, `crane_remote`, `cross_remote`, `crypto_dictionary_book`, `daikin_ac_remote`, `dcf77_clock_spoof`, `delonghi_ac_remote` a `drifter`. Bylo přečteno všech devět dostupných app-root licenčních textů: 3× GPL-3.0, 5× MIT a 1× Apache-2.0; přesná root cesta `LICENSE` u `cross_remote` vrátila NOT_FOUND. Bylo načteno také deset hlavních zdrojových souborů. `drifter.c` obsahuje explicitní GPL-3.0-or-later hlavičku, která souhlasí s root GPL-3.0. U ostatních zdrojů byla kontrolována první osmice řádků; nejde o úplný source audit. Přesné SHA a cesty jsou v `manifest-followup-batch-6.json`.
