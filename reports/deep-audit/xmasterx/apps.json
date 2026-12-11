@@ -233,7 +233,7 @@
         "manifest_content_review": "CONTENT_FETCHED_METADATA_EXTRACTED",
         "manifest_blob_sha": "0d8dd543d69616afea682da6f4b0807453514dc9",
         "upstream_url": "https://github.com/3cky/flipperzero-airmon",
-        "license_text_review": "TEXT_FETCHED_GPL_3_0_SCOPE_UNCONFIRMED",
+        "license_text_review": "CONTENT_FETCHED_SPDX_IDENTIFIED",
         "translation_decision": "REVIEW",
         "redistribution_decision": "REVIEW",
         "asset_rights": "REVIEW",
@@ -244,7 +244,8 @@
           "gui",
           "power"
         ],
-        "fap_libs": []
+        "fap_libs": [],
+        "license_blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
       }
     },
     {
@@ -388,7 +389,7 @@
         "manifest_content_review": "CONTENT_FETCHED_METADATA_EXTRACTED",
         "manifest_blob_sha": "4bb9ad03401cb4fe6a0acf3971fb11d5eeb5fc11",
         "upstream_url": "https://github.com/panki27/bpm-tapper",
-        "license_text_review": "TEXT_FETCHED_GPL_3_0_SCOPE_UNCONFIRMED",
+        "license_text_review": "CONTENT_FETCHED_SPDX_IDENTIFIED",
         "translation_decision": "REVIEW",
         "redistribution_decision": "REVIEW",
         "asset_rights": "REVIEW",
@@ -398,7 +399,8 @@
         "declared_requires": [
           "gui"
         ],
-        "fap_libs": []
+        "fap_libs": [],
+        "license_blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
       }
     },
     {
