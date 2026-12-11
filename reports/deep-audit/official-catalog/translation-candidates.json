@@ -4,7 +4,7 @@
   "policy": "A translation candidate is not an authorization to redistribute the app. Preserve original notices and review embedded strings, fonts, images, sounds and third-party material separately.",
   "counts": {
     "candidates": 95,
-    "source_text_translation_candidates": 10,
+    "source_text_translation_candidates": 11,
     "fully_cleared_translation_and_redistribution": 0,
     "review_required": 95
   },
