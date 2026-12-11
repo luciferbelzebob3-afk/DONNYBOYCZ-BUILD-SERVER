@@ -7,17 +7,18 @@
 
 ## Stav skutečného obsahového ověření
 
-Bylo načteno **152 manifestů `application.fam`** (132 v předchozí dávce + 10 v navazující dávce). Z nich 81 obsahuje URL; 63 míří na konkrétní projektový repozitář, zbývající URL jsou profil autora, odkaz na kolekci, podcestu nebo projektový web. Hlavní zdrojový soubor byl samostatně načten u prvních 8 aplikací; u dalších 124 zatím proběhla kontrola manifestů a dostupných licenčních souborů.
+Bylo načteno **162 manifestů `application.fam`** (132 v předchozí dávce + 10 v navazující dávce). Z nich 81 obsahuje URL; 63 míří na konkrétní projektový repozitář, zbývající URL jsou profil autora, odkaz na kolekci, podcestu nebo projektový web. Hlavní zdrojový soubor byl samostatně načten u prvních 8 aplikací; u dalších 124 zatím proběhla kontrola manifestů a dostupných licenčních souborů.
 
-Bylo načteno **70 app-root licenčních textů** (61 v předchozí dávce + 3 v navazující dávce):
+Bylo načteno **80 app-root licenčních textů** (61 v předchozí dávce + 3 v navazující dávce):
 
 | Licence | Počet |
 |---|---:|
-| GPL-3.0 | 33 |
-| MIT | 32 |
+| GPL-3.0 | 37 |
+| MIT | 37 |
 | BSD-3-Clause | 3 |
 | BSD-2-Clause | 1 |
 | CC0-1.0 | 1 |
+| Apache-2.0 | 1 |
 
 Tyto licence dovolují změny/redistribuci pouze za svých podmínek; samotný text souboru ještě nedokazuje, že pokrývá všechny přibalené soubory a assety. Všechny aplikace proto zůstávají REVIEW.
 
@@ -31,7 +32,7 @@ Další otevřené závislosti: `totp` deklaruje wolfssl, base32, polyfills a ro
 
 ## Souhrn
 
-**390/390 aplikací je zachováno v registru. 152/390 má načtený obsah manifestu, 70/390 má načtený app-root licenční text; 0/390 je povoleno k překladu a 0/390 k redistribuci.** Zbývajících 258 aplikací nemá v tomto běhu obsahově prověřený manifest. Původní inventura uvádí 260 aplikací s přímým licenčním souborem a 130 bez něj; samotná přítomnost souboru není schválením.
+**390/390 aplikací je zachováno v registru. 162/390 má načtený obsah manifestu, 80/390 má načtený app-root licenční text; 0/390 je povoleno k překladu a 0/390 k redistribuci.** Zbývajících 258 aplikací nemá v tomto běhu obsahově prověřený manifest. Původní inventura uvádí 260 aplikací s přímým licenčním souborem a 130 bez něj; samotná přítomnost souboru není schválením.
 
 - **Překlad:** žádná aplikace zatím nemá doložené kompletní oprávnění pro změnu všech relevantních zdrojů a assetů.
 - **Redistribuce:** žádná aplikace zatím nemá doložený úplný řetězec práv včetně závislostí a assetů.
@@ -65,3 +66,10 @@ Nově přečtené app-root licence: `usb_i2s` MIT, `wifi_marauder_companion` GPL
 Na pinned collection commitu byly načteny manifesty `DVD-Bounce`, `FlipBIP`, `Flipper-Zero-Space-Impact-II`, `FlipperATM`, `FlipperArduventure`, `FlipperCatacombs`, `FlipperDrivin`, `FlipperGolf`, `FlipperMysticBalloon` a `FlipperPrinceOfArabia`. U šesti aplikací byly přečteny celé app-root MIT texty: FlipBIP, FlipperATM, FlipperArduventure, FlipperCatacombs, FlipperMysticBalloon a FlipperPrinceOfArabia. Hlavní zdrojové soubory byly načteny u všech šesti; blob SHA jsou v `manifest-followup-batch-2.json`.
 
 **Významná výjimka:** licence FlipperArduventure výslovně vylučuje story, postavy, sprity, tiles, design a art z MIT licence. Práva k těmto assetům proto nejsou MIT licencí pokryta a jejich použití je blokované do doložení samostatného svolení. U FlipBIP manifest deklaruje privátní knihovnu `crypto`; rozsáhlý vendored strom vyžaduje samostatný licenční audit jednotlivých komponent. Ani jedna z těchto aplikací není schválena k redistribuci.
+
+
+## Navazující dávka 3 – dalších 10 manifestů a 10 licencí
+
+Na pinned collection commitu byly načteny manifesty `FlipperWolfenstein`, `LORA_term`, `Matagotchi`, `ServoTesterApp`, `SimonSays`, `TagTinker`, `ac_detector`, `ai_composer`, `air_labyrinth` a `airmouse`. Všech deset odpovídajících app-root licenčních textů bylo načteno celé: 4× GPL-3.0, 5× MIT a 1× Apache-2.0. Přesné cesty a blob SHA jsou v `manifest-followup-batch-3.json`.
+
+U `airmouse` manifest deklaruje tři privátní knihovny senzorových ovladačů (`bmi160-api`, `lsm6ds3tr-api`, `lsm6dso-api`), jejichž původ a licence nebyly samostatně ověřeny. `TagTinker` deklaruje více subsystémových závislostí; jejich zdrojová kontrola zůstává otevřená. Všech deset aplikací zůstává REVIEW.
