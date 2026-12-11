@@ -72,6 +72,13 @@ def normalize(kind, raw):
         row["app_path"]="UPSTREAM_PATH_UNRESOLVED/"+str(a.get("app_id") or "UNKNOWN")
         row["review_notes"].append("Cesta zdrojového kódu v upstream repozitáři nebyla zjištěna; manifest katalogu je evidován odděleně.")
         row["license_evidence"]["evidence_urls"]=urls
+        dep_data = a.get("dependencies") or {}
+        sub_data = a.get("submodules") or {}
+        for group in (dep_data, sub_data):
+          for item in group.get("items", []) if isinstance(group, dict) else []:
+            name = (item.get("name") or item.get("path")) if isinstance(item, dict) else str(item)
+            if name:
+              row["dependencies"].append({"name": str(name), "license_spdx": None})
         result.append(row)
     elif kind=="xmasterx":
       src=raw.get("source") or {}; repo=repo_from_url(src.get("repository")) or "xMasterX/all-the-plugins"
@@ -93,6 +100,8 @@ def normalize(kind, raw):
            "Licence assetů a závislostí vyžadují individuální kontrolu."])
         if ev.get("app_license_url"):
           row["license_evidence"]["evidence_urls"]=[ev["app_license_url"]]
+        if ev.get("app_license_path"):
+          row["license_evidence"]["unhashed_license_paths"]=[ev["app_license_path"]]
         result.append(row)
     else:
       for a in raw.get("applications",[]):
@@ -104,6 +113,9 @@ def normalize(kind, raw):
           [],assets,["Licenční obsah aplikace nebyl ověřen; existence LICENSE souboru nestačí.",
           "Upstream původ a subtree vazby vyžadují ověření.",
           "Assety jsou inventarizovány, jejich licence a původ nejsou ověřeny."])
+        paths = a.get("license_files") or []
+        if paths:
+          row["license_evidence"]["unhashed_license_paths"] = paths
         result.append(row)
     return result
 
