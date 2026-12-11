@@ -737,8 +737,44 @@
       "revision": "c0fc24e66d843f6f7706ec544c61774cf764efb0",
       "source_subdir": null,
       "dependencies": "UNKNOWN",
-      "submodules": "UNKNOWN",
-      "vendored": "UNKNOWN"
+      "submodules": {
+        "path": ".gitmodules",
+        "git_blob_sha": "2495b5da4fc9e76f9ad99d27167eb5feaf4cabdb",
+        "entries": [
+          {
+            "path": "lib/core",
+            "url": "https://github.com/cindersocket/dfc-core.git",
+            "revision": "NOT_EXTRACTED_FROM_GITLINK",
+            "license": "GPL-2.0-or-later"
+          },
+          {
+            "path": "lib/tiny-crypto-c",
+            "url": "https://github.com/mistial-dev/tiny-crypto-c.git",
+            "revision": "NOT_EXTRACTED_FROM_GITLINK",
+            "license": "GPL-2.0-or-later"
+          }
+        ]
+      },
+      "vendored": "UNKNOWN",
+      "third_party_notices": {
+        "path": "THIRD_PARTY_NOTICES.md",
+        "git_blob_sha": "516c3294e6db4f8074d2809d987f92284cb125c9",
+        "status": "READ"
+      },
+      "other_components": [
+        {
+          "name": "µnit",
+          "path": "lib/core/tests/munit/munit.h",
+          "license": "MIT",
+          "role": "test-only, not linked into FAP"
+        },
+        {
+          "name": "Flipper firmware SDK",
+          "license": "GPL-3.0",
+          "role": "SDK/API dependency; exact SDK revision not audited"
+        }
+      ],
+      "dependency_license_conclusion": "THIRD_PARTY_NOTICES identifies the app as AGPL-3.0-only and dependency components as GPL-2.0-or-later. It instructs selecting GPL-3.0 under the or-later grant for the combined derivative app and preserving separate notices, source and build instructions."
     },
     {
       "app_id": "seos",
