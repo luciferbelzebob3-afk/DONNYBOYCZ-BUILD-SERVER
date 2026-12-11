@@ -8,7 +8,7 @@
   },
   "counts": {
     "applications": 390,
-    "license_texts_fetched": 5,
+    "license_texts_fetched": 10,
     "license_scope_confirmed": 0,
     "translation_allowed": 0,
     "redistribution_allowed": 0,
@@ -280,16 +280,17 @@
       "app_id": "esubghz_chat",
       "source_path": "apps_source_code/esubghz_chat",
       "license_file": "apps_source_code/esubghz_chat/LICENSE",
-      "license_text_status": "NOT_CONTENT_REVIEWED",
-      "license_id": null,
-      "license_blob_sha": null,
+      "license_text_status": "TEXT_FETCHED_GPL_3.0_SCOPE_UNCONFIRMED",
+      "license_id": "GPL-3.0",
+      "license_blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
       "license_scope": "UNCONFIRMED",
       "translation_status": "REVIEW",
       "redistribution_status": "REVIEW",
       "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
       "notes": [
-        "No individual license text review completed for this application.",
-        "Collection root GPL-3.0 is not treated as an app-level grant."
+        "App-root license text fetched and identified as GPL-3.0.",
+        "The text provides modification/distribution permissions subject to its conditions; the exact scope over every bundled source file and asset has not been established.",
+        "Vendored dependencies and asset-specific rights require separate review."
       ]
     },
     {
@@ -328,64 +329,68 @@
       "app_id": "flipper-asteroids",
       "source_path": "apps_source_code/flipper-asteroids",
       "license_file": "apps_source_code/flipper-asteroids/LICENSE",
-      "license_text_status": "NOT_CONTENT_REVIEWED",
-      "license_id": null,
-      "license_blob_sha": null,
+      "license_text_status": "TEXT_FETCHED_BSD_3_Clause_SCOPE_UNCONFIRMED",
+      "license_id": "BSD-3-Clause",
+      "license_blob_sha": "2d8a8a74db77adf5d01608ca41b0783a0c954ac5",
       "license_scope": "UNCONFIRMED",
       "translation_status": "REVIEW",
       "redistribution_status": "REVIEW",
       "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
       "notes": [
-        "No individual license text review completed for this application.",
-        "Collection root GPL-3.0 is not treated as an app-level grant."
+        "App-root license text fetched and identified as BSD-3-Clause.",
+        "The text provides modification/distribution permissions subject to its conditions; the exact scope over every bundled source file and asset has not been established.",
+        "Vendored dependencies and asset-specific rights require separate review."
       ]
     },
     {
       "app_id": "flipper-dcf77",
       "source_path": "apps_source_code/flipper-dcf77",
       "license_file": "apps_source_code/flipper-dcf77/LICENSE.txt",
-      "license_text_status": "NOT_CONTENT_REVIEWED",
-      "license_id": null,
-      "license_blob_sha": null,
+      "license_text_status": "TEXT_FETCHED_GPL_3.0_SCOPE_UNCONFIRMED",
+      "license_id": "GPL-3.0",
+      "license_blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
       "license_scope": "UNCONFIRMED",
       "translation_status": "REVIEW",
       "redistribution_status": "REVIEW",
       "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
       "notes": [
-        "No individual license text review completed for this application.",
-        "Collection root GPL-3.0 is not treated as an app-level grant."
+        "App-root license text fetched and identified as GPL-3.0.",
+        "The text provides modification/distribution permissions subject to its conditions; the exact scope over every bundled source file and asset has not been established.",
+        "Vendored dependencies and asset-specific rights require separate review."
       ]
     },
     {
       "app_id": "flipper-flashlight",
       "source_path": "apps_source_code/flipper-flashlight",
       "license_file": "apps_source_code/flipper-flashlight/LICENSE",
-      "license_text_status": "NOT_CONTENT_REVIEWED",
-      "license_id": null,
-      "license_blob_sha": null,
+      "license_text_status": "TEXT_FETCHED_MIT_SCOPE_UNCONFIRMED",
+      "license_id": "MIT",
+      "license_blob_sha": "28d693a7cc55601c8bc0ec89dd47c464dac5a533",
       "license_scope": "UNCONFIRMED",
       "translation_status": "REVIEW",
       "redistribution_status": "REVIEW",
       "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
       "notes": [
-        "No individual license text review completed for this application.",
-        "Collection root GPL-3.0 is not treated as an app-level grant."
+        "App-root license text fetched and identified as MIT.",
+        "The text provides modification/distribution permissions subject to its conditions; the exact scope over every bundled source file and asset has not been established.",
+        "Vendored dependencies and asset-specific rights require separate review."
       ]
     },
     {
       "app_id": "flipper-xbox-controller",
       "source_path": "apps_source_code/flipper-xbox-controller",
       "license_file": "apps_source_code/flipper-xbox-controller/LICENSE",
-      "license_text_status": "NOT_CONTENT_REVIEWED",
-      "license_id": null,
-      "license_blob_sha": null,
+      "license_text_status": "TEXT_FETCHED_MIT_SCOPE_UNCONFIRMED",
+      "license_id": "MIT",
+      "license_blob_sha": "eac2ddb0c1ed7ca4a249140c7ec9d3d6edce6ef8",
       "license_scope": "UNCONFIRMED",
       "translation_status": "REVIEW",
       "redistribution_status": "REVIEW",
       "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
       "notes": [
-        "No individual license text review completed for this application.",
-        "Collection root GPL-3.0 is not treated as an app-level grant."
+        "App-root license text fetched and identified as MIT.",
+        "The text provides modification/distribution permissions subject to its conditions; the exact scope over every bundled source file and asset has not been established.",
+        "Vendored dependencies and asset-specific rights require separate review."
       ]
     },
     {
