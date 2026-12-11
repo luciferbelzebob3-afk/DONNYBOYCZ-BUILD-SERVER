@@ -8,9 +8,11 @@
 - Catalog revision used for verified evidence: `40bb074ceff19981ebf0936eb751c43b101224a7`
 - Existing baseline: PR #2, branch `work/audit-official-catalog`
 - New work branch: `work/deep-audit-official-catalog`
-- 95 inherited Code Search entries retained as candidate index only.
-- Initial pass: 1 catalog manifest (HAM) and its upstream app commit partially reviewed. Supplemental pass: 10 additional catalog manifests and their manifest-pinned upstream root LICENSE files fetched; cumulative verified total is 11 manifests and 11 root LICENSE checks.
-- A complete recursive tree listing was not obtained. Therefore the actual catalog manifest count is **unknown**; 95 is not asserted as complete.
+- 95 inherited Code Search entries retained as a legacy candidate subset, not the complete catalog inventory.
+- Complete recursive Git tree obtained at the pinned revision: 1,513 entries, `truncated: false`.
+- Exactly **577** `applications/**/manifest.yml` paths enumerated with their Git blob SHAs.
+- Category totals: Bluetooth 19, GPIO 131, Games 133, Infrared 32, Media 26, NFC 44, RFID 7, Sub-GHz 29, Tools 130, USB 24, iButton 2.
+- Manifest contents fetched and source origin/commit/subdirectory resolved for **21** apps; remaining **556** manifest contents have not yet been fetched. Root LICENSE checks remain at 11 apps.
 
 ## Verified manifest semantics
 
