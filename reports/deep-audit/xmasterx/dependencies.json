@@ -9,7 +9,7 @@
     "total_apps": 390,
     "reviewed_in_detail": 0,
     "unresolved": 390,
-    "manifest_metadata_reviewed": 142
+    "manifest_metadata_reviewed": 152
   },
   "submodules": [
     {
@@ -1579,6 +1579,107 @@
         "i2c"
       ],
       "fap_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "DVD-Bounce",
+      "manifest_blob_sha": "a3f5e796449b7dfd91603351b8986a31a4e9e809",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "FlipBIP",
+      "manifest_blob_sha": "608918cfe59ba4d7c304bbc2fb601bb1d598ec92",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [
+        "crypto"
+      ],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "Flipper-Zero-Space-Impact-II",
+      "manifest_blob_sha": "3a01c3b526d834d43f97a8fe1a4554b612509d9b",
+      "requires": [],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "FlipperATM",
+      "manifest_blob_sha": "f61b3f8cebbb3e1916cfd580d3cc9d6d03c45587",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "FlipperArduventure",
+      "manifest_blob_sha": "13a63b538293ca6f060046dd03c0e1b960763f89",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "FlipperCatacombs",
+      "manifest_blob_sha": "28280832d3a3d46fc840449a9af74715ce6d2115",
+      "requires": [
+        "gui",
+        "notification"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "FlipperDrivin",
+      "manifest_blob_sha": "05bae2e16b2a0ac673e341d0e2f9ef52ddafa953",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "FlipperGolf",
+      "manifest_blob_sha": "a8b449809ac15c9180efd6d4c1f16b7da8caf9e6",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "FlipperMysticBalloon",
+      "manifest_blob_sha": "b43f1b3341c8d57c7688a16c042d6f93173c3023",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "FlipperPrinceOfArabia",
+      "manifest_blob_sha": "4f4703f1132b3e65d47f968dddaff1a256d3fe66",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
       "code_review": "NOT_EXHAUSTIVE"
     }
   ],
