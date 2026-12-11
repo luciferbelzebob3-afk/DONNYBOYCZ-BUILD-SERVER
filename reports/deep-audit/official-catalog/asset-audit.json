@@ -6,7 +6,7 @@
     "applications_with_asset_inventory": 1,
     "assets_with_provenance_cleared": 0,
     "unresolved_applications": 95,
-    "applications_with_license_file_check": 10,
+    "applications_with_license_file_check": 11,
     "applications_with_provenance_review": 2
   },
   "policy": "Catalog screenshots and upstream assets are distinct asset classes. File presence or app-level MIT text is not treated as proof of third-party asset authorship or permission.",
