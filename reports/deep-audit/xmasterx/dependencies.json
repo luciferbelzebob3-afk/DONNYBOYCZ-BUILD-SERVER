@@ -9,7 +9,7 @@
     "total_apps": 390,
     "reviewed_in_detail": 0,
     "unresolved": 390,
-    "manifest_metadata_reviewed": 32
+    "manifest_metadata_reviewed": 44
   },
   "submodules": [
     {
@@ -422,6 +422,129 @@
     {
       "app_id": "gpio_controller",
       "manifest_blob_sha": "44c7147cdafc096109d0f0b8d33c5ebf189541b5",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "gpio_pins_reader",
+      "manifest_blob_sha": "717391d770d010154257515c8d955401f66be9de",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "hex_editor",
+      "manifest_blob_sha": "339b02d43151e7efa684de7c58ff480fd08c450b",
+      "requires": [
+        "gui",
+        "dialogs"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "ir_intervalometer",
+      "manifest_blob_sha": "88375aaf3f9408f5decb2a9826321c21aebc9b40",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "logic_analyzer",
+      "manifest_blob_sha": "568f0d8d78957dd811ef212438da0e55a9923eac",
+      "requires": [
+        "gui",
+        "storage",
+        "dialogs"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "mandelbrot",
+      "manifest_blob_sha": "301c12293d7c484fce03d9378812743d901f90a6",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "mifare_fuzzer",
+      "manifest_blob_sha": "5059813516c6c7a0f5d37ff8648fe6c17cc6a4da",
+      "requires": [
+        "nfc",
+        "storage",
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "montyhall",
+      "manifest_blob_sha": "c46da792e20875752779f996f78f20faa45d3ebc",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "musictracker",
+      "manifest_blob_sha": "6cfe729ea3f3a844580c2c8f63a40671c94fed36",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "nfc_apdu_runner",
+      "manifest_blob_sha": "478996485b4f6a73a68d3842b810f8e23697b699",
+      "requires": [],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "nupogodi_game",
+      "manifest_blob_sha": "55ffb406a115268b1b0946010dd357d8156f27fa",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "ocarina",
+      "manifest_blob_sha": "665f619a72dcd048228f017fd9b2ebba23f409d1",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "paint",
+      "manifest_blob_sha": "63fc26169ac8332a585ed7fcebd3936801e3c2ca",
       "requires": [
         "gui"
       ],
