@@ -9,7 +9,10 @@
     "root_application_manifests": 238,
     "root_manifests_read": 238,
     "nested_dependency_manifests": 16,
-    "nested_dependency_manifests_content_read": 0
+    "nested_dependency_manifests_content_read": 16,
+    "nested_dependency_manifests_commit_tokens": 16,
+    "nested_dependency_commit_objects_retrievable": 14,
+    "nested_dependency_commit_checks_inconclusive_or_unavailable": 2
   },
   "root_manifests": [
     {
@@ -1683,97 +1686,97 @@
     {
       "manifest_path": "air_arkanoid/engine/.gitsubtree",
       "blob_sha": "b906b6d5610cafa1d43205c5bb77f91bb9d8fded",
-      "content_read": false,
+      "content_read": true,
       "classification": "NESTED_DEPENDENCY_MANIFEST_PENDING"
     },
     {
       "manifest_path": "air_labyrinth/engine/.gitsubtree",
       "blob_sha": "0da57655eebb54186a4c6c8224ac9e23e924cf28",
-      "content_read": false,
+      "content_read": true,
       "classification": "NESTED_DEPENDENCY_MANIFEST_PENDING"
     },
     {
       "manifest_path": "airmouse/lib/bmi160-api/.gitsubtree",
       "blob_sha": "ef78f8c2763517da93fabec148866246a08bd243",
-      "content_read": false,
+      "content_read": true,
       "classification": "NESTED_DEPENDENCY_MANIFEST_PENDING"
     },
     {
       "manifest_path": "airmouse/lib/lsm6ds3tr-api/.gitsubtree",
       "blob_sha": "04dc7ca684172105d00eadf222318bf499d69487",
-      "content_read": false,
+      "content_read": true,
       "classification": "NESTED_DEPENDENCY_MANIFEST_PENDING"
     },
     {
       "manifest_path": "airmouse/lib/lsm6dso-api/.gitsubtree",
       "blob_sha": "acdfa8604a8a0425d675f6be3f4fdf29069cea2d",
-      "content_read": false,
+      "content_read": true,
       "classification": "NESTED_DEPENDENCY_MANIFEST_PENDING"
     },
     {
       "manifest_path": "blackjack/common/.gitsubtree",
       "blob_sha": "56475a08664bc1e9fc22dc948b100b0c2f004413",
-      "content_read": false,
+      "content_read": true,
       "classification": "NESTED_DEPENDENCY_MANIFEST_PENDING"
     },
     {
       "manifest_path": "esp_flasher/lib/esp-serial-flasher/.gitsubtree",
       "blob_sha": "d344119adc17d70bdcff2a0e4ec6f5d119e195db",
-      "content_read": false,
+      "content_read": true,
       "classification": "NESTED_DEPENDENCY_MANIFEST_PENDING"
     },
     {
       "manifest_path": "esp_flasher/lib/esp-serial-flasher/submodules/stm32-cmake/.gitsubtree",
       "blob_sha": "962fd5b7d4f9c8eef8da1dc8f13199d3aa16335e",
-      "content_read": false,
+      "content_read": true,
       "classification": "NESTED_DEPENDENCY_MANIFEST_PENDING"
     },
     {
       "manifest_path": "gps_nmea/lib/minmea/.gitsubtree",
       "blob_sha": "a3edd3ccda022e7c90c6aa27f080eff3ea9f85b4",
-      "content_read": false,
+      "content_read": true,
       "classification": "NESTED_DEPENDENCY_MANIFEST_PENDING"
     },
     {
       "manifest_path": "lightmeter/lib/BH1750/.gitsubtree",
       "blob_sha": "9bfb9c52bee8d7f707bd522a49b14ef8dc37b456",
-      "content_read": false,
+      "content_read": true,
       "classification": "NESTED_DEPENDENCY_MANIFEST_PENDING"
     },
     {
       "manifest_path": "mp_flipper/lib/micropython/.gitsubtree",
       "blob_sha": "ab3de22dd211f8d0329d42d16a6a0153766ea382",
-      "content_read": false,
+      "content_read": true,
       "classification": "NESTED_DEPENDENCY_MANIFEST_PENDING"
     },
     {
       "manifest_path": "nearby_files/lib/minmea/.gitsubtree",
       "blob_sha": "183f15a476b90d90127f65db0d526f4cf5fd6d5d",
-      "content_read": false,
+      "content_read": true,
       "classification": "NESTED_DEPENDENCY_MANIFEST_PENDING"
     },
     {
       "manifest_path": "picopass/plugin/.gitsubtree",
       "blob_sha": "a8efc6c52d0d5b34c67167aedc6a0b8d36d0d35a",
-      "content_read": false,
+      "content_read": true,
       "classification": "NESTED_DEPENDENCY_MANIFEST_PENDING"
     },
     {
       "manifest_path": "pokemon_trading/lib/flipper-gblink/.gitsubtree",
       "blob_sha": "382565fda8617830ca747b4e3418650e0fb3af6d",
-      "content_read": false,
+      "content_read": true,
       "classification": "NESTED_DEPENDENCY_MANIFEST_PENDING"
     },
     {
       "manifest_path": "quadrastic/src/engine/.gitsubtree",
       "blob_sha": "f0f7c50db72f83f931e519809df0f87abc1d0487",
-      "content_read": false,
+      "content_read": true,
       "classification": "NESTED_DEPENDENCY_MANIFEST_PENDING"
     },
     {
       "manifest_path": "tasks/UFZ/.gitsubtree",
       "blob_sha": "19693f9eefbd3e5aab3f38cbe3127bee32001f9e",
-      "content_read": false,
+      "content_read": true,
       "classification": "NESTED_DEPENDENCY_MANIFEST_PENDING"
     }
   ],
@@ -1781,5 +1784,135 @@
     "This index records the immutable manifest paths and blob identities at the pinned tree.",
     "Root application .gitsubtree files were fetched and read in the current audit pass; nested dependency manifests are separately listed and not yet content-audited.",
     "A declaration is not proof of content correspondence, license permission, translation permission, or redistribution permission."
+  ],
+  "nested_dependency_commit_evidence": [
+    {
+      "manifest_path": "air_arkanoid/engine/.gitsubtree",
+      "declared_upstream_repository": "flipperdevices/flipperzero-game-engine",
+      "declared_upstream_commit": "e9ae35c61243982d06c9b06d8c65dea133129cf5",
+      "commit_check": "COMMIT_OBJECT_RETRIEVABLE",
+      "content_correspondence_verified": false,
+      "license_review": "PENDING"
+    },
+    {
+      "manifest_path": "air_labyrinth/engine/.gitsubtree",
+      "declared_upstream_repository": "flipperdevices/flipperzero-game-engine",
+      "declared_upstream_commit": "1444d665d83be0fff504c1ac3447071612b994fe",
+      "commit_check": "COMMIT_OBJECT_RETRIEVABLE",
+      "content_correspondence_verified": false,
+      "license_review": "PENDING"
+    },
+    {
+      "manifest_path": "airmouse/lib/bmi160-api/.gitsubtree",
+      "declared_upstream_repository": "boschsensortec/BMI160_SensorAPI",
+      "declared_upstream_commit": "a15536688c2ee246975673bd3067e3d00f68410b",
+      "commit_check": "COMMIT_OBJECT_RETRIEVABLE",
+      "content_correspondence_verified": false,
+      "license_review": "PENDING"
+    },
+    {
+      "manifest_path": "airmouse/lib/lsm6ds3tr-api/.gitsubtree",
+      "declared_upstream_repository": "STMicroelectronics/lsm6ds3tr-c-pid",
+      "declared_upstream_commit": "6344d2a64dfcbfbe6aec3037b6e232d641f211ad",
+      "commit_check": "COMMIT_OBJECT_RETRIEVABLE",
+      "content_correspondence_verified": false,
+      "license_review": "PENDING"
+    },
+    {
+      "manifest_path": "airmouse/lib/lsm6dso-api/.gitsubtree",
+      "declared_upstream_repository": "STMicroelectronics/stm32-lsm6dso",
+      "declared_upstream_commit": "24788033c89e3148989e8d99d7e417edde0ae477",
+      "commit_check": "COMMIT_OBJECT_RETRIEVABLE",
+      "content_correspondence_verified": false,
+      "license_review": "PENDING"
+    },
+    {
+      "manifest_path": "blackjack/common/.gitsubtree",
+      "declared_upstream_repository": "teeebor/flipper_helpers",
+      "declared_upstream_commit": "4ef796c450428521fc576c8e5c993d027061414d",
+      "commit_check": "CHECK_INCONCLUSIVE_TOOL_ERROR",
+      "content_correspondence_verified": false,
+      "license_review": "PENDING"
+    },
+    {
+      "manifest_path": "esp_flasher/lib/esp-serial-flasher/.gitsubtree",
+      "declared_upstream_repository": "espressif/esp-serial-flasher",
+      "declared_upstream_commit": "3c424d2d8f0f7c904638ae7b4aa33e708650e257",
+      "commit_check": "COMMIT_OBJECT_RETRIEVABLE",
+      "content_correspondence_verified": false,
+      "license_review": "PENDING"
+    },
+    {
+      "manifest_path": "esp_flasher/lib/esp-serial-flasher/submodules/stm32-cmake/.gitsubtree",
+      "declared_upstream_repository": "ObKo/stm32-cmake",
+      "declared_upstream_commit": "274dc90e1350459386d6ce24ed93bb954b90fafd",
+      "commit_check": "COMMIT_OBJECT_RETRIEVABLE",
+      "content_correspondence_verified": false,
+      "license_review": "PENDING"
+    },
+    {
+      "manifest_path": "gps_nmea/lib/minmea/.gitsubtree",
+      "declared_upstream_repository": "kosma/minmea",
+      "declared_upstream_commit": "85439b97dd4984c5efb84ce954b85088e781dae8",
+      "commit_check": "COMMIT_OBJECT_RETRIEVABLE",
+      "content_correspondence_verified": false,
+      "license_review": "PENDING"
+    },
+    {
+      "manifest_path": "lightmeter/lib/BH1750/.gitsubtree",
+      "declared_upstream_repository": "oleksiikutuzov/flipperzero-BH1750",
+      "declared_upstream_commit": "cf05c49076a54dc0559d193e5aec29ff7455aa65",
+      "commit_check": "COMMIT_OBJECT_RETRIEVABLE",
+      "content_correspondence_verified": false,
+      "license_review": "PENDING"
+    },
+    {
+      "manifest_path": "mp_flipper/lib/micropython/.gitsubtree",
+      "declared_upstream_repository": "ofabel/mp-flipper",
+      "declared_upstream_commit": "80f0dc2f91ea779215e6506eaa9abcacb484994f",
+      "commit_check": "COMMIT_OBJECT_RETRIEVABLE",
+      "content_correspondence_verified": false,
+      "license_review": "PENDING"
+    },
+    {
+      "manifest_path": "nearby_files/lib/minmea/.gitsubtree",
+      "declared_upstream_repository": "kosma/minmea",
+      "declared_upstream_commit": "b2c60df3c3261843e1787190402f11a686d4273e",
+      "commit_check": "COMMIT_OBJECT_RETRIEVABLE",
+      "content_correspondence_verified": false,
+      "license_review": "PENDING"
+    },
+    {
+      "manifest_path": "picopass/plugin/.gitsubtree",
+      "declared_upstream_repository": "bettse/flipper-wiegand-plugin",
+      "declared_upstream_commit": "dde619248681e51a1097c5a0eba7eae91aeddb9d",
+      "commit_check": "NOT_FOUND_OR_UNAVAILABLE_GITLAB_SOURCE",
+      "content_correspondence_verified": false,
+      "license_review": "PENDING"
+    },
+    {
+      "manifest_path": "pokemon_trading/lib/flipper-gblink/.gitsubtree",
+      "declared_upstream_repository": "kbembedded/flipper-gblink",
+      "declared_upstream_commit": "ecce5b6363adb067cef424eab09fead2f038baf5",
+      "commit_check": "COMMIT_OBJECT_RETRIEVABLE",
+      "content_correspondence_verified": false,
+      "license_review": "PENDING"
+    },
+    {
+      "manifest_path": "quadrastic/src/engine/.gitsubtree",
+      "declared_upstream_repository": "flipperdevices/flipperzero-game-engine",
+      "declared_upstream_commit": "8946381a4f50b0130c32dc4c26856a3bf87f6f95",
+      "commit_check": "COMMIT_OBJECT_RETRIEVABLE",
+      "content_correspondence_verified": false,
+      "license_review": "PENDING"
+    },
+    {
+      "manifest_path": "tasks/UFZ/.gitsubtree",
+      "declared_upstream_repository": "MadLadSquad/UntitledFlipperZero",
+      "declared_upstream_commit": "b475a96aade59ea56bad23341484a374322c9ad2",
+      "commit_check": "COMMIT_OBJECT_RETRIEVABLE",
+      "content_correspondence_verified": false,
+      "license_review": "PENDING"
+    }
   ]
 }
