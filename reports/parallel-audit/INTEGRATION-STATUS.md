@@ -85,3 +85,22 @@ Na větvi `work/integration-normalizer` byla provedena další statická kontrol
 - `reports/parallel-audit/STATIC-REVIEW.md`: zaznamenány nálezy a rozsah statické kontroly.
 
 Tato úprava nepředstavuje licenční schválení žádné aplikace. Původní tři inventury zůstaly beze změny. Normalizátor ani centrální validátor zatím nebyly spuštěny; všechny změny čekají na statické opětovné načtení a následné výslovné povolení testů.
+
+
+## Aktualizace příjmu hloubkových auditů – 2026-12-11
+
+Aktuální obsah tří hloubkových auditů byl znovu načten přímo z jejich větví. Navazující Draft PR: #8 (komunitní), #9 (oficiální katalog) a #10 (xMasterX). Všechny tři auditní větve navazují na odpovídající inventurní větve. Žádný z těchto PR nebyl mergován.
+
+| Audit | Aktuální doložený rozsah | Otevřené body |
+|---|---|---|
+| Oficiální katalog, PR #9 | 577 manifestových cest identifikováno ve stromu; 60 manifestů obsahově načteno; 11 upstream root LICENSE textů ověřeno; 1 omezený případ překladu pouze MIT-covered source text | 517 manifestů dosud obsahově nenačteno; 95 původních Code Search kandidátů není úplný inventář; žádná kompletní redistribuce schválena |
+| xMasterX, PR #10 | 390 aplikací; 162 manifestů načteno; 80 app-root licenčních textů přečteno; 63 manifest URL míří na konkrétní projektový repozitář; 16 zdrojových souborů načteno; 6 submodulů má ověřený licenční text | 0/390 má potvrzený úplný rozsah licence; 0/390 schváleno k překladu nebo redistribuci; detailní dependency review a asset rights zůstávají otevřené |
+| Komunitní zdroje, PR #8 | 1 249 aplikací; všech 238 kořenových .gitsubtree manifestů načteno; 16 vnořených manifestů obsahově načteno; 40 deklarací upstreamu podrobně parsováno | 1 011 upstreamů neidentifikováno; 238 deklarací bez přesné upstream shody; 0 přesných obsahových korespondencí a 0 individuálně ověřených licencí |
+
+### Důležitá interpretace
+
+- Oficiální katalog: TRANSLATION_ALLOWED_SOURCE_TEXT_ONLY u HAM je omezené oprávnění pro MIT-covered zdrojový text, nikoli schválení assetů ani redistribuce celého balíčku. Počet kompletně schválených aplikací zůstává 0.
+- xMasterX: počty 162 manifestů a 80 licenčních textů vycházejí z aktuálních apps.json a license-report.json; všech 390 aplikací zůstává REVIEW.
+- Komunitní audit: načtení .gitsubtree dokládá deklarovaný původ, nikoli přesný commit ani shodu obsahu. Názvové shody nejsou důkaz duplicit.
+
+Vstupy nejsou připravené k bezpečnému sloučení do normalizovaného katalogu: každý zdrojový audit má neúplné důkazy a odlišnou datovou strukturu. Normalizátor ani testy nebyly spuštěny. Bez buildů, Actions a merge.
