@@ -7,7 +7,7 @@
 
 ## Stav skutečného obsahového ověření
 
-Bylo načteno **20 manifestů `application.fam`** a metadata jejich autorů, upstream URL a deklarovaných závislostí. Hlavní zdrojový soubor byl samostatně načten u prvních 8 aplikací; u dalších 12 zatím proběhla kontrola manifestů a licencí. Bylo načteno **10 app-root licenčních textů**:
+Bylo načteno **20 manifestů `application.fam`** a metadata jejich autorů, URL a deklarovaných závislostí. Z toho 18 URL míří na konkrétní projektové repozitáře; jedna je pouze profil autora (calculator) a jedna odkazuje zpět na samotný katalog (eth_troubleshooter). Hlavní zdrojový soubor byl samostatně načten u prvních 8 aplikací; u dalších 12 zatím proběhla kontrola manifestů a dostupných licenčních souborů. Z těchto dalších 12 bylo obsahově přečteno 5 licencí. Bylo načteno **10 app-root licenčních textů**:
 
 | Aplikace | Licence | Důkaz |
 |---|---|---|
