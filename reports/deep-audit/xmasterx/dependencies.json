@@ -9,7 +9,7 @@
     "total_apps": 390,
     "reviewed_in_detail": 0,
     "unresolved": 390,
-    "manifest_metadata_reviewed": 80
+    "manifest_metadata_reviewed": 91
   },
   "submodules": [
     {
@@ -922,6 +922,114 @@
       "requires": [
         "gui",
         "storage"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "flipper_i2ctools",
+      "manifest_blob_sha": "246632984b7f4ef40c0627be09b6e10477bf5859",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "flipper_share",
+      "manifest_blob_sha": "2a5524fe088ea71f8dd6b2b69216042dc356b876",
+      "requires": null,
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "flipper_share_ir",
+      "manifest_blob_sha": "9c15ab926af56aab6128d34dc836eaaf330ac3d5",
+      "requires": null,
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "flipper_share_nfc",
+      "manifest_blob_sha": "e24c2285f9653de9095c8184a022d7c601fcf2d1",
+      "requires": null,
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "game15",
+      "manifest_blob_sha": "49a40d5e671870b8724b0c262b3df11fd96ef204",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "game_2048",
+      "manifest_blob_sha": "3d34d5582b0776e153ec6309977b4d387b901814",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "gps_nmea_uart",
+      "manifest_blob_sha": "75d739f8b7fcf563a94288f1cd349c6d8a4bd317",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [
+        "minmea"
+      ],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "hc_sr04",
+      "manifest_blob_sha": "0e518071106bcd461e97e72f126d6c9e9bc0886d",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "heap_defence_game",
+      "manifest_blob_sha": "794c2945dd223943e028b69c291139a3ebcb3d57",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "hex_viewer",
+      "manifest_blob_sha": "c67fe12c5cc2a8ea87f5fe41e3466ff8b0e32fdb",
+      "requires": [
+        "gui",
+        "dialogs"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "ibutton_converter",
+      "manifest_blob_sha": "9dc1c1ae593d21a949ab39f7e7f95c26d773832e",
+      "requires": [
+        "storage",
+        "gui"
       ],
       "fap_libs": [],
       "fap_private_libs": [],
