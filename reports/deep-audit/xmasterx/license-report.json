@@ -8,7 +8,7 @@
   },
   "counts": {
     "applications": 390,
-    "license_texts_fetched": 110,
+    "license_texts_fetched": 116,
     "license_scope_confirmed": 0,
     "translation_allowed": 0,
     "redistribution_allowed": 0,
@@ -3558,160 +3558,173 @@
       "app_id": "flipper_chronometer",
       "source_path": "non_catalog_apps/flipper_chronometer",
       "license_file": null,
-      "license_text_status": "NO_APP_ROOT_LICENSE_FOUND",
+      "license_text_status": "SOURCE_HEADER_NOTICE_ONLY",
       "license_id": null,
       "license_blob_sha": null,
-      "license_scope": "UNCONFIRMED",
+      "license_scope": "SOURCE_HEADER_CC0_NOTICE_SCOPE_UNCONFIRMED",
       "translation_status": "REVIEW",
       "redistribution_status": "REVIEW",
       "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
       "notes": [
         "No individual license text review completed for this application.",
-        "Collection root GPL-3.0 is not treated as an app-level grant."
+        "Collection root GPL-3.0 is not treated as an app-level grant.",
+        "No app-root LICENSE found; source file begins with CC0 1.0 notice. This is recorded as source-header evidence only, not proof for every component."
       ]
     },
     {
       "app_id": "flipper_evil_portal",
       "source_path": "non_catalog_apps/flipper_evil_portal",
-      "license_file": "non_catalog_apps/flipper_evil_portal/LICENSE.txt",
-      "license_text_status": "NOT_CONTENT_REVIEWED",
+      "license_file": null,
+      "license_text_status": "NOT_FOUND_AT_EXACT_ROOT_PATH",
       "license_id": null,
       "license_blob_sha": null,
-      "license_scope": "UNCONFIRMED",
-      "translation_status": "REVIEW",
+      "license_scope": "NO_APP_ROOT_LICENSE_FOUND",
+      "translation_status": "BLOCKED_PENDING_SAFETY_REVIEW",
       "redistribution_status": "REVIEW",
       "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
       "notes": [
         "No individual license text review completed for this application.",
-        "Collection root GPL-3.0 is not treated as an app-level grant."
+        "Collection root GPL-3.0 is not treated as an app-level grant.",
+        "No app-root LICENSE found.",
+        "App is described as creating a captive-portal Wi-Fi access point; translation/localization is withheld pending safety review because it could facilitate credential-harvesting workflows."
       ]
     },
     {
       "app_id": "flipper_hero",
       "source_path": "non_catalog_apps/flipper_hero",
       "license_file": "non_catalog_apps/flipper_hero/LICENSE",
-      "license_text_status": "NOT_CONTENT_REVIEWED",
-      "license_id": null,
-      "license_blob_sha": null,
-      "license_scope": "UNCONFIRMED",
+      "license_text_status": "FULL_TEXT_FETCHED",
+      "license_id": "MIT",
+      "license_blob_sha": "32c27c836747ccb119843d07cc8f0b21823f906e",
+      "license_scope": "APP_ROOT_LICENSE_FOUND_SCOPE_NOT_FULLY_CONFIRMED",
       "translation_status": "REVIEW",
       "redistribution_status": "REVIEW",
       "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
       "notes": [
         "No individual license text review completed for this application.",
-        "Collection root GPL-3.0 is not treated as an app-level grant."
+        "Collection root GPL-3.0 is not treated as an app-level grant.",
+        "MIT app-root license fetched.",
+        "data.h acknowledges borrowed Doom sound code and permission from MMX; verify the exact third-party sound source and notices before translation/distribution approval."
       ]
     },
     {
       "app_id": "flipper_letterbeacon",
       "source_path": "non_catalog_apps/flipper_letterbeacon",
       "license_file": null,
-      "license_text_status": "NO_APP_ROOT_LICENSE_FOUND",
+      "license_text_status": "SOURCE_HEADER_NOTICE_ONLY",
       "license_id": null,
       "license_blob_sha": null,
-      "license_scope": "UNCONFIRMED",
+      "license_scope": "SOURCE_HEADER_CC0_NOTICE_SCOPE_UNCONFIRMED",
       "translation_status": "REVIEW",
       "redistribution_status": "REVIEW",
       "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
       "notes": [
         "No individual license text review completed for this application.",
-        "Collection root GPL-3.0 is not treated as an app-level grant."
+        "Collection root GPL-3.0 is not treated as an app-level grant.",
+        "No app-root LICENSE found; source file begins with CC0 1.0 notice. This is source-header evidence only; full component/asset scope is not confirmed."
       ]
     },
     {
       "app_id": "flipper_longwave_clock",
       "source_path": "non_catalog_apps/flipper_longwave_clock",
       "license_file": "non_catalog_apps/flipper_longwave_clock/LICENSE",
-      "license_text_status": "NOT_CONTENT_REVIEWED",
-      "license_id": null,
-      "license_blob_sha": null,
-      "license_scope": "UNCONFIRMED",
+      "license_text_status": "FULL_TEXT_FETCHED",
+      "license_id": "AGPL-3.0",
+      "license_blob_sha": "0ad25db4bd1d86c452db3f9602ccdbe172438f52",
+      "license_scope": "APP_ROOT_LICENSE_FOUND_SCOPE_NOT_FULLY_CONFIRMED",
       "translation_status": "REVIEW",
       "redistribution_status": "REVIEW",
       "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
       "notes": [
         "No individual license text review completed for this application.",
-        "Collection root GPL-3.0 is not treated as an app-level grant."
+        "Collection root GPL-3.0 is not treated as an app-level grant.",
+        "App-root AGPL-3.0 license fetched; source-level modification and distribution obligations need review."
       ]
     },
     {
       "app_id": "flipper_plane",
       "source_path": "non_catalog_apps/flipper_plane",
       "license_file": "non_catalog_apps/flipper_plane/LICENSE",
-      "license_text_status": "NOT_CONTENT_REVIEWED",
-      "license_id": null,
-      "license_blob_sha": null,
-      "license_scope": "UNCONFIRMED",
+      "license_text_status": "FULL_TEXT_FETCHED",
+      "license_id": "GPL-3.0",
+      "license_blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+      "license_scope": "APP_ROOT_LICENSE_FOUND_SCOPE_NOT_FULLY_CONFIRMED",
       "translation_status": "REVIEW",
       "redistribution_status": "REVIEW",
       "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
       "notes": [
         "No individual license text review completed for this application.",
-        "Collection root GPL-3.0 is not treated as an app-level grant."
+        "Collection root GPL-3.0 is not treated as an app-level grant.",
+        "App-root GPL-3.0 license fetched; all remaining source and asset notices remain to be checked."
       ]
     },
     {
       "app_id": "flipper_radsens",
       "source_path": "non_catalog_apps/flipper_radsens",
       "license_file": "non_catalog_apps/flipper_radsens/LICENSE",
-      "license_text_status": "NOT_CONTENT_REVIEWED",
-      "license_id": null,
-      "license_blob_sha": null,
-      "license_scope": "UNCONFIRMED",
+      "license_text_status": "FULL_TEXT_FETCHED",
+      "license_id": "MIT",
+      "license_blob_sha": "d4b4261864aa957ee5872ee1a206cf027d644033",
+      "license_scope": "APP_ROOT_LICENSE_FOUND_SCOPE_NOT_FULLY_CONFIRMED",
       "translation_status": "REVIEW",
       "redistribution_status": "REVIEW",
       "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
       "notes": [
         "No individual license text review completed for this application.",
-        "Collection root GPL-3.0 is not treated as an app-level grant."
+        "Collection root GPL-3.0 is not treated as an app-level grant.",
+        "MIT app-root license fetched; third-party sensor module compatibility and assets require separate review."
       ]
     },
     {
       "app_id": "flipper_sub_dup",
       "source_path": "non_catalog_apps/flipper_sub_dup",
       "license_file": "non_catalog_apps/flipper_sub_dup/LICENSE",
-      "license_text_status": "NOT_CONTENT_REVIEWED",
-      "license_id": null,
-      "license_blob_sha": null,
-      "license_scope": "UNCONFIRMED",
+      "license_text_status": "FULL_TEXT_FETCHED",
+      "license_id": "GPL-3.0",
+      "license_blob_sha": "c9e2c409ca354168baf9e2da7830e6c841e32a92",
+      "license_scope": "APP_ROOT_LICENSE_FOUND_SCOPE_NOT_FULLY_CONFIRMED",
       "translation_status": "REVIEW",
       "redistribution_status": "REVIEW",
       "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
       "notes": [
         "No individual license text review completed for this application.",
-        "Collection root GPL-3.0 is not treated as an app-level grant."
+        "Collection root GPL-3.0 is not treated as an app-level grant.",
+        "App-root GPL-3.0 license fetched; actual UI is likely in ui.c and must be extracted separately."
       ]
     },
     {
       "app_id": "flipper_task_tracker",
       "source_path": "non_catalog_apps/flipper_task_tracker",
-      "license_file": "non_catalog_apps/flipper_task_tracker/LICENSE.txt",
-      "license_text_status": "NOT_CONTENT_REVIEWED",
+      "license_file": null,
+      "license_text_status": "NOT_FOUND_AT_EXACT_ROOT_PATH",
       "license_id": null,
       "license_blob_sha": null,
-      "license_scope": "UNCONFIRMED",
+      "license_scope": "NO_APP_ROOT_LICENSE_FOUND",
       "translation_status": "REVIEW",
       "redistribution_status": "REVIEW",
       "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
       "notes": [
         "No individual license text review completed for this application.",
-        "Collection root GPL-3.0 is not treated as an app-level grant."
+        "Collection root GPL-3.0 is not treated as an app-level grant.",
+        "No exact app-root LICENSE found; source-header license and upstream licensing remain unverified."
       ]
     },
     {
       "app_id": "flipper_tesla_mod",
       "source_path": "non_catalog_apps/flipper_tesla_mod",
       "license_file": "non_catalog_apps/flipper_tesla_mod/LICENSE",
-      "license_text_status": "NOT_CONTENT_REVIEWED",
-      "license_id": null,
-      "license_blob_sha": null,
-      "license_scope": "UNCONFIRMED",
-      "translation_status": "REVIEW",
+      "license_text_status": "FULL_TEXT_FETCHED",
+      "license_id": "GPL-3.0",
+      "license_blob_sha": "d0fddb82243aff0dfa153e5248141893acc1e441",
+      "license_scope": "APP_ROOT_LICENSE_FOUND_SCOPE_NOT_FULLY_CONFIRMED",
+      "translation_status": "BLOCKED_PENDING_SAFETY_REVIEW",
       "redistribution_status": "REVIEW",
       "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
       "notes": [
         "No individual license text review completed for this application.",
-        "Collection root GPL-3.0 is not treated as an app-level grant."
+        "Collection root GPL-3.0 is not treated as an app-level grant.",
+        "App-root GPL-3.0 license fetched.",
+        "Manifest description advertises vehicle FSD region-gate bypass and driver-alert suppression; localization of bypass/control functionality is withheld pending safety review."
       ]
     },
     {
