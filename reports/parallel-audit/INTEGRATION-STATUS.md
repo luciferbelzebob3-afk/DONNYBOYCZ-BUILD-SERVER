@@ -73,3 +73,15 @@ Normalizátor převádí tato pole do společné struktury. Neznámé údaje jso
 - Žádný PR nebyl tímto integračním krokem mergován.
 - Nebyly spuštěny buildy, testy ani GitHub Actions.
 - Žádné zdrojové aplikace ani firmware nebyly změněny.
+
+## Aktualizace statické kontroly – 2026-12-11
+
+Na větvi `work/integration-normalizer` byla provedena další statická kontrola normalizátoru a návazného centrálního validátoru. Bez spuštění skriptů a testů byly upraveny tyto části:
+
+- `scripts/parallel_audit_validator.py`: stav `TRANSLATION_ALLOWED` nyní vyžaduje oprávnění k úpravám, licenci přijatou centrální politikou, přesný zdrojový commit, vyřešenou cestu aplikace a licenční důkaz. Nepodporovaná licence a neúplný původ vyvolají chybu.
+- `tests/test_parallel_audit_validator.py`: doplněny regresní případy pro nepodporovanou licenci a nerozřešenou cestu aplikace. Testy nebyly spuštěny.
+- `reports/parallel-audit/VALIDATION-RULES.json`: zpřesněny podmínky překladové brány a výchozí stav distribuce sjednocen na `REDISTRIBUTION_REVIEW_REQUIRED`, dokud není audit dokončen.
+- `reports/parallel-audit/VALIDATION-README.md`: zdokumentována zpřísněná překladová brána a nové validační chyby.
+- `reports/parallel-audit/STATIC-REVIEW.md`: zaznamenány nálezy a rozsah statické kontroly.
+
+Tato úprava nepředstavuje licenční schválení žádné aplikace. Původní tři inventury zůstaly beze změny. Normalizátor ani centrální validátor zatím nebyly spuštěny; všechny změny čekají na statické opětovné načtení a následné výslovné povolení testů.
