@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "audit_date": "2026-12-11",
+  "repository_submodules": [
+    {
+      "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+      "commit": "ec2b231fadf95696bfa69bac0fc4651351421717",
+      "submodule_count": 12,
+      "details": "See unchanged source dependencies.json; pinned commits available there."
+    },
+    {
+      "repository": "Next-Flip/Momentum-Firmware",
+      "commit": "d3f89dfe2ef6b01839201598e9be1590cba80322",
+      "submodule_count": 14,
+      "details": "applications/external gitlink points to Momentum-Apps commit 55a446b1b01bf2a2f98161d704e62cc47075ad30; other gitlink commits not resolved in this pass."
+    },
+    {
+      "repository": "flipperdevices/flipperzero-good-faps",
+      "commit": "6b838dc6ac03a6675048957063a35a7ed4f41f20",
+      "submodule_count": 1,
+      "details": "air_arkanoid/engine points to flipperzero-game-engine commit e9ae35c61243982d06c9b06d8c65dea133129cf5."
+    }
+  ],
+  "app_level": "Vendored libraries, include dependencies and nested submodules were not exhaustively inspected per application.",
+  "license_policy": "Each dependency requires independent license and provenance evidence."
+}
