@@ -35,6 +35,7 @@ class NormalizerTests(unittest.TestCase):
                 "source_path": "apps_source_code/sample", "commit_sha": "b" * 40,
                 "license": "UNDECLARED_REVIEW_REQUIRED",
                 "license_evidence": {"collection_license": "GPL-3.0"},
+                "dependencies": {"declared_requires": ["libfoo"], "vendored_libraries": [], "submodules": []},
                 "translation": {"status": "TRANSLATION_REVIEW_REQUIRED"},
                 "distribution": {"status": "REDISTRIBUTION_REVIEW_REQUIRED"},
                 "assets": {"files": ["apps_source_code/sample/icon.png"]}
