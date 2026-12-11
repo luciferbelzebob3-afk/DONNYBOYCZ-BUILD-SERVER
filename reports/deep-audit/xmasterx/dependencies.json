@@ -9,7 +9,7 @@
     "total_apps": 390,
     "reviewed_in_detail": 0,
     "unresolved": 390,
-    "manifest_metadata_reviewed": 54
+    "manifest_metadata_reviewed": 68
   },
   "submodules": [
     {
@@ -650,6 +650,149 @@
       ],
       "fap_libs": [],
       "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "t-rex-runner",
+      "manifest_blob_sha": "f0da236c78092669b4fcfe25f98213ab8e19e5f3",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "t5577_multiwriter",
+      "manifest_blob_sha": "cbfc7798aa4528785985b8b381843c3b11107cbf",
+      "requires": null,
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "timelapse",
+      "manifest_blob_sha": "745a3f5e8b0e1a8eee1ba9d04be0e13f5ccf7226",
+      "requires": [
+        "gui",
+        "input",
+        "notification",
+        "gpio"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "tpms_receiver",
+      "manifest_blob_sha": "407d541d038381b56be25c411cd7b8e2b1ec84f9",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "uhf_rfid",
+      "manifest_blob_sha": "601b72fa061896946e4e270609cc81f1c61d8ccf",
+      "requires": [
+        "storage",
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "usb_hid_autofire",
+      "manifest_blob_sha": "122905143ad1b702af6894118c2c506d5532e914",
+      "requires": [
+        "gui",
+        "storage"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "usping",
+      "manifest_blob_sha": "1bec0ab5f1a983b577c143eae126236e6e7a5087",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "videopoker",
+      "manifest_blob_sha": "c4ad8cc2e89bf9bc9ff7d9b13c0b850552a09fba",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "wire_tester",
+      "manifest_blob_sha": "6a474dc9ce225e759bd4887430e58eeea57fee6a",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "ws2812b_tester",
+      "manifest_blob_sha": "de3a52e3930c416eb80338eb23caf0c1136e6de2",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "air_arkanoid",
+      "manifest_blob_sha": "705fcce3781e5aeed97f976c0d6581670d1572b2",
+      "requires": null,
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "air_mouse_ofw",
+      "manifest_blob_sha": "b2ad64e8c9bc497501c491e28f830767d713b858",
+      "requires": null,
+      "fap_libs": [
+        "ble_profile"
+      ],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "arkanoid",
+      "manifest_blob_sha": "4510f4fde7eb6bc299c9a69a7d88a591f95abcf7",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "avr_isp_programmer",
+      "manifest_blob_sha": "2479b6ea9d01dbef04aa789efc24380a875cff99",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [
+        "driver"
+      ],
       "code_review": "NOT_EXHAUSTIVE"
     }
   ],
