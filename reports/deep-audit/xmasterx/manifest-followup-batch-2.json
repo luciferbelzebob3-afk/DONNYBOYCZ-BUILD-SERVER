@@ -1,0 +1,245 @@
+{
+  "schema_version": "1.0.0",
+  "audit_type": "xmasterx_manifest_and_license_followup_batch",
+  "source": {
+    "repository": "https://github.com/xMasterX/all-the-plugins",
+    "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe"
+  },
+  "manifests": [
+    {
+      "app_id": "DVD-Bounce",
+      "path": "non_catalog_apps/DVD-Bounce/application.fam",
+      "blob_sha": "a3f5e796449b7dfd91603351b8986a31a4e9e809",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "content_review": "CONTENT_FETCHED_METADATA_EXTRACTED"
+    },
+    {
+      "app_id": "FlipBIP",
+      "path": "non_catalog_apps/FlipBIP/application.fam",
+      "blob_sha": "608918cfe59ba4d7c304bbc2fb601bb1d598ec92",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [
+        "crypto"
+      ],
+      "content_review": "CONTENT_FETCHED_METADATA_EXTRACTED"
+    },
+    {
+      "app_id": "Flipper-Zero-Space-Impact-II",
+      "path": "non_catalog_apps/Flipper-Zero-Space-Impact-II/application.fam",
+      "blob_sha": "3a01c3b526d834d43f97a8fe1a4554b612509d9b",
+      "requires": [],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "content_review": "CONTENT_FETCHED_METADATA_EXTRACTED"
+    },
+    {
+      "app_id": "FlipperATM",
+      "path": "non_catalog_apps/FlipperATM/application.fam",
+      "blob_sha": "f61b3f8cebbb3e1916cfd580d3cc9d6d03c45587",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "content_review": "CONTENT_FETCHED_METADATA_EXTRACTED"
+    },
+    {
+      "app_id": "FlipperArduventure",
+      "path": "non_catalog_apps/FlipperArduventure/application.fam",
+      "blob_sha": "13a63b538293ca6f060046dd03c0e1b960763f89",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "content_review": "CONTENT_FETCHED_METADATA_EXTRACTED"
+    },
+    {
+      "app_id": "FlipperCatacombs",
+      "path": "non_catalog_apps/FlipperCatacombs/application.fam",
+      "blob_sha": "28280832d3a3d46fc840449a9af74715ce6d2115",
+      "requires": [
+        "gui",
+        "notification"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "content_review": "CONTENT_FETCHED_METADATA_EXTRACTED"
+    },
+    {
+      "app_id": "FlipperDrivin",
+      "path": "non_catalog_apps/FlipperDrivin/application.fam",
+      "blob_sha": "05bae2e16b2a0ac673e341d0e2f9ef52ddafa953",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "content_review": "CONTENT_FETCHED_METADATA_EXTRACTED"
+    },
+    {
+      "app_id": "FlipperGolf",
+      "path": "non_catalog_apps/FlipperGolf/application.fam",
+      "blob_sha": "a8b449809ac15c9180efd6d4c1f16b7da8caf9e6",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "content_review": "CONTENT_FETCHED_METADATA_EXTRACTED"
+    },
+    {
+      "app_id": "FlipperMysticBalloon",
+      "path": "non_catalog_apps/FlipperMysticBalloon/application.fam",
+      "blob_sha": "b43f1b3341c8d57c7688a16c042d6f93173c3023",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "content_review": "CONTENT_FETCHED_METADATA_EXTRACTED"
+    },
+    {
+      "app_id": "FlipperPrinceOfArabia",
+      "path": "non_catalog_apps/FlipperPrinceOfArabia/application.fam",
+      "blob_sha": "4f4703f1132b3e65d47f968dddaff1a256d3fe66",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "content_review": "CONTENT_FETCHED_METADATA_EXTRACTED"
+    }
+  ],
+  "app_root_licenses": [
+    {
+      "app_id": "FlipBIP",
+      "path": "non_catalog_apps/FlipBIP/LICENSE",
+      "spdx": "MIT",
+      "blob_sha": "61361ecc7aa0d535aeff6bff32610970874c895b",
+      "notes": [
+        "Vendored lib/crypto tree is extensive and requires separate per-file/license review."
+      ]
+    },
+    {
+      "app_id": "FlipperATM",
+      "path": "non_catalog_apps/FlipperATM/LICENSE",
+      "spdx": "MIT",
+      "blob_sha": "beb6c02529a2c9b1324fa96c6988f0ca0bda8b8e",
+      "notes": []
+    },
+    {
+      "app_id": "FlipperArduventure",
+      "path": "non_catalog_apps/FlipperArduventure/LICENSE",
+      "spdx": "MIT",
+      "blob_sha": "d27c0b141d85ab930ff19bb902d55f0128ba9ebc",
+      "notes": [
+        "LICENSE expressly excludes story, characters, sprites, tiles, design and art from MIT grant; asset redistribution/modification is not cleared."
+      ]
+    },
+    {
+      "app_id": "FlipperCatacombs",
+      "path": "non_catalog_apps/FlipperCatacombs/LICENSE",
+      "spdx": "MIT",
+      "blob_sha": "b6483c6ea30572d503a8366fc845e658628c06a9",
+      "notes": []
+    },
+    {
+      "app_id": "FlipperMysticBalloon",
+      "path": "non_catalog_apps/FlipperMysticBalloon/LICENSE",
+      "spdx": "MIT",
+      "blob_sha": "e6ad9e08496e133321c2da650b51c4a9de96eee4",
+      "notes": []
+    },
+    {
+      "app_id": "FlipperPrinceOfArabia",
+      "path": "non_catalog_apps/FlipperPrinceOfArabia/LICENSE",
+      "spdx": "MIT",
+      "blob_sha": "289a3b40e93857381a8b598434942c7b1bc5a376",
+      "notes": []
+    }
+  ],
+  "source_files": [
+    {
+      "app_id": "FlipBIP",
+      "path": "non_catalog_apps/FlipBIP/flipbip.c",
+      "blob_sha": "e7b73452cab44a7862395acf99647f32a294d9d6",
+      "review": "CONTENT_FETCHED"
+    },
+    {
+      "app_id": "FlipperATM",
+      "path": "non_catalog_apps/FlipperATM/main.cpp",
+      "blob_sha": "be7f1f8c6525aa60dbb916057afa8eb189a9ebde",
+      "review": "CONTENT_FETCHED"
+    },
+    {
+      "app_id": "FlipperArduventure",
+      "path": "non_catalog_apps/FlipperArduventure/main.cpp",
+      "blob_sha": "0506316fcf6fe3b232a310d6667883d3a7a1f3ae",
+      "review": "CONTENT_FETCHED"
+    },
+    {
+      "app_id": "FlipperCatacombs",
+      "path": "non_catalog_apps/FlipperCatacombs/game/main.cpp",
+      "blob_sha": "5bec63ec9f926720cc1d83ee302d64bf512905c1",
+      "review": "CONTENT_FETCHED"
+    },
+    {
+      "app_id": "FlipperMysticBalloon",
+      "path": "non_catalog_apps/FlipperMysticBalloon/game/mystic_balloon.cpp",
+      "blob_sha": "26f21281919c49e32f54d12f53fd71b7d8dff851",
+      "review": "CONTENT_FETCHED"
+    },
+    {
+      "app_id": "FlipperPrinceOfArabia",
+      "path": "non_catalog_apps/FlipperPrinceOfArabia/main.cpp",
+      "blob_sha": "cb5eb4bec263ce290c2aa8fe8fad4a272571f0a5",
+      "review": "CONTENT_FETCHED"
+    }
+  ],
+  "negative_license_checks": [
+    {
+      "app_id": "DVD-Bounce",
+      "path": "non_catalog_apps/DVD-Bounce/LICENSE",
+      "result": "NOT_FOUND"
+    },
+    {
+      "app_id": "Flipper-Zero-Space-Impact-II",
+      "path": "non_catalog_apps/Flipper-Zero-Space-Impact-II/LICENSE",
+      "result": "NOT_FOUND"
+    },
+    {
+      "app_id": "FlipperDrivin",
+      "path": "non_catalog_apps/FlipperDrivin/LICENSE",
+      "result": "NOT_FOUND"
+    },
+    {
+      "app_id": "FlipperGolf",
+      "path": "non_catalog_apps/FlipperGolf/LICENSE",
+      "result": "NOT_FOUND"
+    }
+  ],
+  "special_findings": [
+    {
+      "app_id": "FlipperArduventure",
+      "finding": "The MIT license explicitly excludes story, characters, sprites, tiles, design and art. The root MIT text does not clear these assets."
+    },
+    {
+      "app_id": "FlipBIP",
+      "finding": "application.fam declares private library crypto; the app tree contains a large vendored crypto subtree. Each included library and notice requires separate license/provenance review."
+    }
+  ],
+  "decisions": {
+    "translation_allowed": 0,
+    "redistribution_allowed": 0,
+    "license_scope_confirmed": 0,
+    "all_ten_manifest_records_remain_review": true
+  }
+}
