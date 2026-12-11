@@ -19,8 +19,8 @@
     "translation_license_candidates": 11,
     "manifest_verified": 11,
     "catalog_manifest_paths_verified": 577,
-    "catalog_manifest_contents_fetched": 11,
-    "catalog_manifest_contents_pending": 566
+    "catalog_manifest_contents_fetched": 21,
+    "catalog_manifest_contents_pending": 556
   },
   "methodology": [
     "Manifest discovery is not exhaustive: 95 inherited Code Search candidates are not treated as the complete catalog inventory.",
@@ -4045,52 +4045,82 @@
       {
         "path": "applications/Bluetooth/android_keyboard_bridge/manifest.yml",
         "git_blob_sha": "43f5fc2d99a75f0e8d72102b5afad318346df106",
-        "manifest_content_status": "NOT_FETCHED"
+        "manifest_content_status": "FETCHED",
+        "upstream_origin": "https://github.com/andybeg/AndroidFlipperZeroKBD.git",
+        "upstream_commit_sha": "bda6bb236b50b5877a9d54b0a2ed613cb42427e1",
+        "source_subdir": "flipper/android_keyboard_bridge"
       },
       {
         "path": "applications/Bluetooth/anki_remote/manifest.yml",
         "git_blob_sha": "ff22ad06b1dddc79780e59e427a349e9708fca3c",
-        "manifest_content_status": "NOT_FETCHED"
+        "manifest_content_status": "FETCHED",
+        "upstream_origin": "https://github.com/Blue5GD/Anki-Remote",
+        "upstream_commit_sha": "0c74d5fbd824204fb0266aa030e683a452b32ee6",
+        "source_subdir": null
       },
       {
         "path": "applications/Bluetooth/ble_beacon/manifest.yml",
         "git_blob_sha": "675ba040c950f1bc9c6484adbbb7f7aded80ace2",
-        "manifest_content_status": "NOT_FETCHED"
+        "manifest_content_status": "FETCHED",
+        "upstream_origin": "https://github.com/steanlab/BLE-Beacon.git",
+        "upstream_commit_sha": "0db4410582726de8df6367fac7d7fd5a58384b6b",
+        "source_subdir": null
       },
       {
         "path": "applications/Bluetooth/ble_clipboard/manifest.yml",
         "git_blob_sha": "07fb1372424b9141d6d9f5650aa3b70d9b82bd01",
-        "manifest_content_status": "NOT_FETCHED"
+        "manifest_content_status": "FETCHED",
+        "upstream_origin": "https://github.com/otcan/ble-clipboard.git",
+        "upstream_commit_sha": "8e5b65ecd2a42191f07b9af435566be7163f937f",
+        "source_subdir": "BluetoothClipboard"
       },
       {
         "path": "applications/Bluetooth/bt_trigger/manifest.yml",
         "git_blob_sha": "dd5e056753816f4b18b4462bb74a62a99eadda02",
-        "manifest_content_status": "NOT_FETCHED"
+        "manifest_content_status": "FETCHED",
+        "upstream_origin": "https://github.com/xMasterX/all-the-plugins.git",
+        "upstream_commit_sha": "1066d17ad1e8fbf75cea5c6612d79ba539ec8a33",
+        "source_subdir": "apps_source_code/bluetooth-trigger"
       },
       {
         "path": "applications/Bluetooth/bthome/manifest.yml",
         "git_blob_sha": "b70c054c87939bf6b2714277f14ac1f5f0f04495",
-        "manifest_content_status": "NOT_FETCHED"
+        "manifest_content_status": "FETCHED",
+        "upstream_origin": "https://github.com/ghedo/flipper-playground",
+        "upstream_commit_sha": "1c415ac282e3fbd2c19c1b6e2aa0dd7f574e8a0d",
+        "source_subdir": "bthome"
       },
       {
         "path": "applications/Bluetooth/claude_buddy/manifest.yml",
         "git_blob_sha": "f0dabaf1a91f2d7c39424dcc53552afcb66f9e37",
-        "manifest_content_status": "NOT_FETCHED"
+        "manifest_content_status": "FETCHED",
+        "upstream_origin": "https://github.com/jxw1102/flipper-claude-buddy.git",
+        "upstream_commit_sha": "bbf355a23c6f6b1d80817ba0077fb2febe57e54d",
+        "source_subdir": "flipper-app"
       },
       {
         "path": "applications/Bluetooth/codex_meter/manifest.yml",
         "git_blob_sha": "8a7e9325d4046260c1ce423a504396693d24876a",
-        "manifest_content_status": "NOT_FETCHED"
+        "manifest_content_status": "FETCHED",
+        "upstream_origin": "https://github.com/kamylwnb/codex-monitor.git",
+        "upstream_commit_sha": "75eb8c8694b4e170919d8378827c5504a7ae2870",
+        "source_subdir": "flipper"
       },
       {
         "path": "applications/Bluetooth/f0_claude_remote/manifest.yml",
         "git_blob_sha": "c1408ca0c1199b492e5cabf63397b9f882d03941",
-        "manifest_content_status": "NOT_FETCHED"
+        "manifest_content_status": "FETCHED",
+        "upstream_origin": "https://github.com/petr-korobeinikov/f0-claude-remote.git",
+        "upstream_commit_sha": "afaf7a20634116c46c43a2fb5284fc6ef8a94d5e",
+        "source_subdir": null
       },
       {
         "path": "applications/Bluetooth/findmy/manifest.yml",
         "git_blob_sha": "31e684584963daf604534bef0628124e72197913",
-        "manifest_content_status": "NOT_FETCHED"
+        "manifest_content_status": "FETCHED",
+        "upstream_origin": "https://github.com/MatthewKuKanich/FindMyFlipper.git",
+        "upstream_commit_sha": "8bb3c3ee71cb2cb82a9625bb2cfd36701004e803",
+        "source_subdir": "FindMyFlipper"
       },
       {
         "path": "applications/Bluetooth/flight_monitor/manifest.yml",
@@ -6929,8 +6959,8 @@
       }
     ],
     "manifest_content_status_counts": {
-      "fetched": 11,
-      "not_fetched": 566
+      "fetched": 21,
+      "not_fetched": 556
     }
   }
 }
