@@ -9,7 +9,7 @@
     "total_apps": 390,
     "reviewed_in_detail": 0,
     "unresolved": 390,
-    "manifest_metadata_reviewed": 20
+    "manifest_metadata_reviewed": 32
   },
   "submodules": [
     {
@@ -300,6 +300,128 @@
     {
       "app_id": "flipper_geiger",
       "manifest_blob_sha": "bc214a82ba4bdaed2db5e4616424966b8e179bd7",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "flipper_passgen",
+      "manifest_blob_sha": "c44bd5a60898cb7284b70ed1b3dd729cdbd26164",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "flipper_pong",
+      "manifest_blob_sha": "d33d9efae381fd9855ae5e9cd8ac7619cac87b7a",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "flipperzero-slots",
+      "manifest_blob_sha": "ed22c5e7726dbdea408892820222b0a97fec3aa8",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "flipperzero-text2sam",
+      "manifest_blob_sha": "1c5ab751f520c94998c2a689f97835be16338dba",
+      "requires": [
+        "gui",
+        "dialogs"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "flipperzero-tuning-fork",
+      "manifest_blob_sha": "3dd51479000f0c6e8d94ecb013a773a5c7489831",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "flipperzero-yatzee-main",
+      "manifest_blob_sha": "67921ddd71d958a8f74733b647211aac55a10c94",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "fpz_cntdown_timer_main",
+      "manifest_blob_sha": "dc2b1ed7cef456089cdc7f37b6400752b7c1b61c",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "fz-em4100-generator",
+      "manifest_blob_sha": "725d06dbaa8ebb2caf5a60b7e562256eb09bb171",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "fz-reaction-game",
+      "manifest_blob_sha": "c4de082712a9f95a97f56c936fca406f40a64d7e",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "game_of_life",
+      "manifest_blob_sha": "40a82e637851625bb3fb6b054e5f88926513f222",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "gpio_7segment",
+      "manifest_blob_sha": "f268c14722485cc08ac5834e495ab920cbcf419e",
+      "requires": [
+        "gui",
+        "gpio"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "gpio_controller",
+      "manifest_blob_sha": "44c7147cdafc096109d0f0b8d33c5ebf189541b5",
       "requires": [
         "gui"
       ],
