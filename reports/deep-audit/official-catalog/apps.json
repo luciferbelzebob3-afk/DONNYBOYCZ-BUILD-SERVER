@@ -9,14 +9,15 @@
   "counts": {
     "legacy_search_candidates": 95,
     "exact_catalog_manifests_fetched": 11,
-    "source_commits_partially_reviewed": 1,
-    "source_commits_not_audited": 85,
+    "source_commits_partially_reviewed": 11,
+    "source_commits_not_audited": 84,
     "fully_cleared_for_translation": 0,
     "translation_source_text_candidates": 1,
     "redistribution_fully_cleared": 0,
     "unresolved": 95,
     "source_commits_with_license_file_checked": 11,
-    "translation_license_candidates": 11
+    "translation_license_candidates": 11,
+    "manifest_verified": 11
   },
   "methodology": [
     "Manifest discovery is not exhaustive: 95 inherited Code Search candidates are not treated as the complete catalog inventory.",
