@@ -1,0 +1,102 @@
+{
+  "schema_version": "1.1.0",
+  "source": {
+    "repository": "https://github.com/xMasterX/all-the-plugins",
+    "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe"
+  },
+  "policy": "Do not infer that dependencies are absent from an empty structural list. Every app requires manifest/source-level dependency review.",
+  "application_dependency_review": {
+    "total_apps": 390,
+    "reviewed_in_detail": 0,
+    "unresolved": 390
+  },
+  "submodules": [
+    {
+      "id": "filter-scout",
+      "path": "base_pack/filter-scout",
+      "repository": "https://github.com/DarkFlippers/filter-scout",
+      "commit": "e536e27449d64dd53018c0ff705cb38a9b83d16f",
+      "license": "GPL-3.0",
+      "license_path": "LICENSE",
+      "license_blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+      "license_text_verified": true,
+      "license_scope": "SUBMODULE_REPOSITORY_LICENSE_CONFIRMED; per-file asset/dependency scope not exhaustively reviewed",
+      "translation": "LICENSE PERMITS MODIFICATION SUBJECT TO TERMS; app-level status remains REVIEW",
+      "redistribution": "LICENSE PERMITS DISTRIBUTION SUBJECT TO TERMS; app-level status remains REVIEW"
+    },
+    {
+      "id": "flipper-dallas-tester",
+      "path": "base_pack/flipper-dallas-tester",
+      "repository": "https://github.com/DarkFlippers/flipper-dallas-tester",
+      "commit": "4e5efb3aba12f2ac499dfb9ad03a4dc6c27e3ec6",
+      "license": "GPL-3.0",
+      "license_path": "LICENSE",
+      "license_blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+      "license_text_verified": true,
+      "license_scope": "SUBMODULE_REPOSITORY_LICENSE_CONFIRMED; per-file asset/dependency scope not exhaustively reviewed",
+      "translation": "LICENSE PERMITS MODIFICATION SUBJECT TO TERMS; app-level status remains REVIEW",
+      "redistribution": "LICENSE PERMITS DISTRIBUTION SUBJECT TO TERMS; app-level status remains REVIEW"
+    },
+    {
+      "id": "multi_fuzzer",
+      "path": "base_pack/multi_fuzzer",
+      "repository": "https://github.com/DarkFlippers/Multi_Fuzzer",
+      "commit": "4a91b5be7bf72f52e76404750bb9c992887e1849",
+      "license": "MIT",
+      "license_path": "LICENSE",
+      "license_blob_sha": "c24a18ce038377d8bd0e0cce0d2374d07d8e2feb",
+      "license_text_verified": true,
+      "license_scope": "SUBMODULE_REPOSITORY_LICENSE_CONFIRMED; per-file asset/dependency scope not exhaustively reviewed",
+      "translation": "LICENSE PERMITS MODIFICATION SUBJECT TO TERMS; app-level status remains REVIEW",
+      "redistribution": "LICENSE PERMITS DISTRIBUTION SUBJECT TO TERMS; app-level status remains REVIEW"
+    },
+    {
+      "id": "subbrute",
+      "path": "base_pack/subbrute",
+      "repository": "https://github.com/DarkFlippers/flipperzero-subbrute",
+      "commit": "f05b7d0368d34ba2c154a34d930f99345a9c7e18",
+      "license": "MIT",
+      "license_path": "LICENSE",
+      "license_blob_sha": "0a456052c07239bb4b760b3e781f16c4830c7ebe",
+      "license_text_verified": true,
+      "license_scope": "SUBMODULE_REPOSITORY_LICENSE_CONFIRMED; per-file asset/dependency scope not exhaustively reviewed",
+      "translation": "LICENSE PERMITS MODIFICATION SUBJECT TO TERMS; app-level status remains REVIEW",
+      "redistribution": "LICENSE PERMITS DISTRIBUTION SUBJECT TO TERMS; app-level status remains REVIEW"
+    },
+    {
+      "id": "super-sniffer-card",
+      "path": "base_pack/super-sniffer-card",
+      "repository": "https://github.com/DarkFlippers/super-sniffer-card",
+      "commit": "14bb1ca1a99fdbc87b6f4593f738fca530be4ee4",
+      "license": "GPL-3.0",
+      "license_path": "LICENSE",
+      "license_blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+      "license_text_verified": true,
+      "license_scope": "SUBMODULE_REPOSITORY_LICENSE_CONFIRMED; per-file asset/dependency scope not exhaustively reviewed",
+      "translation": "LICENSE PERMITS MODIFICATION SUBJECT TO TERMS; app-level status remains REVIEW",
+      "redistribution": "LICENSE PERMITS DISTRIBUTION SUBJECT TO TERMS; app-level status remains REVIEW"
+    },
+    {
+      "id": "varta",
+      "path": "base_pack/varta",
+      "repository": "https://github.com/DarkFlippers/varta",
+      "commit": "1c4f32d046a71f2a9b714a3eb8fcffc136faa3c4",
+      "license": "GPL-3.0",
+      "license_path": "LICENSE",
+      "license_blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+      "license_text_verified": true,
+      "license_scope": "SUBMODULE_REPOSITORY_LICENSE_CONFIRMED; per-file asset/dependency scope not exhaustively reviewed",
+      "translation": "LICENSE PERMITS MODIFICATION SUBJECT TO TERMS; app-level status remains REVIEW",
+      "redistribution": "LICENSE PERMITS DISTRIBUTION SUBJECT TO TERMS; app-level status remains REVIEW"
+    }
+  ],
+  "vendored_dependencies": {
+    "status": "REVIEW_REQUIRED",
+    "verified_count": 0,
+    "unresolved_app_count": 390,
+    "notes": [
+      "Existing inventory identifies some nested dependency directories but their individual license notices and provenance were not comprehensively read.",
+      "No dependency is cleared solely because it is shipped inside an app directory."
+    ]
+  }
+}
