@@ -8,9 +8,9 @@
   },
   "counts": {
     "applications": 390,
-    "manifest_contents_fetched": 5,
-    "license_texts_fetched": 2,
-    "applications_with_verified_license_text": 2,
+    "manifest_contents_fetched": 8,
+    "license_texts_fetched": 5,
+    "applications_with_verified_license_text": 5,
     "applications_with_resolved_upstream": 5,
     "translation_allowed": 0,
     "redistribution_allowed": 0
@@ -19,9 +19,9 @@
   "applications": [
     {
       "id": "4inrow_game",
-      "name": null,
-      "author": null,
-      "upstream_url": null,
+      "name": "4 in row",
+      "author": "leo-need-more-coffee",
+      "upstream_url": "https://github.com/leo-need-more-coffee/flipperzero-4inrow",
       "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe",
       "source_path": "apps_source_code/4inrow_game",
       "application_manifest": "apps_source_code/4inrow_game/application.fam",
@@ -38,7 +38,9 @@
         "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
       },
       "dependencies": {
-        "declared_requires": null,
+        "declared_requires": [
+          "gui"
+        ],
         "vendored_libraries": [],
         "submodules": []
       },
@@ -57,14 +59,13 @@
         "candidate_source_files": [
           "apps_source_code/4inrow_game/4inrow.c"
         ],
-        "reason": "application.fam and source text were not individually parsed in this structural pass; license and asset scope require per-app verification"
+        "reason": "Manifest metadata and main source file were fetched; exhaustive UI-string extraction and rights review remain incomplete."
       },
       "distribution": {
         "status": "REDISTRIBUTION_REVIEW_REQUIRED",
         "reason": "Per-app license text, upstream rights, asset rights and dependency obligations require individual review"
       },
       "unresolved_problems": [
-        "Author and upstream URL not yet extracted from application.fam/README metadata",
         "Per-app license text not yet read and SPDX identifier not confirmed",
         "Text strings have not yet been extracted for translation",
         "Asset provenance/license not individually verified",
@@ -79,14 +80,19 @@
         "redistribution_decision": "REVIEW",
         "asset_rights": "REVIEW",
         "dependency_review": "REVIEW",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "main_source_blob_sha": "d29a3b142088d024c59c490d268d1c27c5d8f0eb",
+        "declared_requires": [
+          "gui"
+        ],
+        "fap_libs": []
       }
     },
     {
       "id": "Snake_2",
-      "name": null,
-      "author": null,
-      "upstream_url": null,
+      "name": "Snake 2.0",
+      "author": "@Willzvul",
+      "upstream_url": "https://github.com/Willzvul/Snake_2.0",
       "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe",
       "source_path": "apps_source_code/Snake_2",
       "application_manifest": "apps_source_code/Snake_2/application.fam",
@@ -103,7 +109,9 @@
         "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
       },
       "dependencies": {
-        "declared_requires": null,
+        "declared_requires": [
+          "gui"
+        ],
         "vendored_libraries": [],
         "submodules": []
       },
@@ -123,14 +131,13 @@
         "candidate_source_files": [
           "apps_source_code/Snake_2/snake_20.c"
         ],
-        "reason": "application.fam and source text were not individually parsed in this structural pass; license and asset scope require per-app verification"
+        "reason": "Manifest metadata and main source file were fetched; exhaustive UI-string extraction and rights review remain incomplete."
       },
       "distribution": {
         "status": "REDISTRIBUTION_REVIEW_REQUIRED",
         "reason": "Per-app license text, upstream rights, asset rights and dependency obligations require individual review"
       },
       "unresolved_problems": [
-        "Author and upstream URL not yet extracted from application.fam/README metadata",
         "Per-app license text not yet read and SPDX identifier not confirmed",
         "Text strings have not yet been extracted for translation",
         "Asset provenance/license not individually verified",
@@ -145,14 +152,19 @@
         "redistribution_decision": "REVIEW",
         "asset_rights": "REVIEW",
         "dependency_review": "REVIEW",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "main_source_blob_sha": "eb743b8707d8a6d6cee7d54c5ac5f9beb3996b85",
+        "declared_requires": [
+          "gui"
+        ],
+        "fap_libs": []
       }
     },
     {
       "id": "airmon",
-      "name": null,
-      "author": null,
-      "upstream_url": null,
+      "name": "[PMSx003] Airmon",
+      "author": "3cky",
+      "upstream_url": "https://github.com/3cky/flipperzero-airmon",
       "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe",
       "source_path": "apps_source_code/airmon",
       "application_manifest": "apps_source_code/airmon/application.fam",
@@ -173,7 +185,10 @@
         "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
       },
       "dependencies": {
-        "declared_requires": null,
+        "declared_requires": [
+          "gui",
+          "power"
+        ],
         "vendored_libraries": [],
         "submodules": []
       },
@@ -200,14 +215,13 @@
           "apps_source_code/airmon/airmon_pms.c",
           "apps_source_code/airmon/airmon_pms.h"
         ],
-        "reason": "application.fam and source text were not individually parsed in this structural pass; license and asset scope require per-app verification"
+        "reason": "Manifest metadata and main source file were fetched; exhaustive UI-string extraction and rights review remain incomplete."
       },
       "distribution": {
         "status": "REDISTRIBUTION_REVIEW_REQUIRED",
         "reason": "Per-app license text, upstream rights, asset rights and dependency obligations require individual review"
       },
       "unresolved_problems": [
-        "Author and upstream URL not yet extracted from application.fam/README metadata",
         "Per-app license text not yet read and SPDX identifier not confirmed",
         "Text strings have not yet been extracted for translation",
         "Asset provenance/license not individually verified",
@@ -222,14 +236,20 @@
         "redistribution_decision": "REVIEW",
         "asset_rights": "REVIEW",
         "dependency_review": "REVIEW",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "main_source_blob_sha": "827d0a31d36307e05a3e2df5634f57a4fe0644c2",
+        "declared_requires": [
+          "gui",
+          "power"
+        ],
+        "fap_libs": []
       }
     },
     {
       "id": "bluetooth-trigger",
-      "name": null,
-      "author": null,
-      "upstream_url": null,
+      "name": "BT Trigger",
+      "author": "@Nem0oo",
+      "upstream_url": "https://github.com/Nem0oo/flipper-zero-bluetooth-trigger",
       "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe",
       "source_path": "apps_source_code/bluetooth-trigger",
       "application_manifest": "apps_source_code/bluetooth-trigger/application.fam",
@@ -247,7 +267,9 @@
         "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
       },
       "dependencies": {
-        "declared_requires": null,
+        "declared_requires": [
+          "gui"
+        ],
         "vendored_libraries": [],
         "submodules": []
       },
@@ -275,14 +297,13 @@
           "apps_source_code/bluetooth-trigger/bt_trigger.c",
           "apps_source_code/bluetooth-trigger/bt_trigger.h"
         ],
-        "reason": "application.fam and source text were not individually parsed in this structural pass; license and asset scope require per-app verification"
+        "reason": "Manifest metadata and main source file were fetched; exhaustive UI-string extraction and rights review remain incomplete."
       },
       "distribution": {
         "status": "REDISTRIBUTION_REVIEW_REQUIRED",
         "reason": "Per-app license text, upstream rights, asset rights and dependency obligations require individual review"
       },
       "unresolved_problems": [
-        "Author and upstream URL not yet extracted from application.fam/README metadata",
         "Per-app license text not yet read and SPDX identifier not confirmed",
         "Text strings have not yet been extracted for translation",
         "Asset provenance/license not individually verified",
@@ -297,14 +318,21 @@
         "redistribution_decision": "REVIEW",
         "asset_rights": "REVIEW",
         "dependency_review": "REVIEW",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "main_source_blob_sha": "9f213710e6ac4a1c241ebf029ef99143000e344a",
+        "declared_requires": [
+          "gui"
+        ],
+        "fap_libs": [
+          "ble_profile"
+        ]
       }
     },
     {
       "id": "bpmtapper",
-      "name": null,
-      "author": null,
-      "upstream_url": null,
+      "name": "BPM Tapper",
+      "author": "@panki27",
+      "upstream_url": "https://github.com/panki27/bpm-tapper",
       "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe",
       "source_path": "apps_source_code/bpmtapper",
       "application_manifest": "apps_source_code/bpmtapper/application.fam",
@@ -321,7 +349,9 @@
         "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
       },
       "dependencies": {
-        "declared_requires": null,
+        "declared_requires": [
+          "gui"
+        ],
         "vendored_libraries": [],
         "submodules": []
       },
@@ -340,14 +370,13 @@
         "candidate_source_files": [
           "apps_source_code/bpmtapper/bpm.c"
         ],
-        "reason": "application.fam and source text were not individually parsed in this structural pass; license and asset scope require per-app verification"
+        "reason": "Manifest metadata and main source file were fetched; exhaustive UI-string extraction and rights review remain incomplete."
       },
       "distribution": {
         "status": "REDISTRIBUTION_REVIEW_REQUIRED",
         "reason": "Per-app license text, upstream rights, asset rights and dependency obligations require individual review"
       },
       "unresolved_problems": [
-        "Author and upstream URL not yet extracted from application.fam/README metadata",
         "Per-app license text not yet read and SPDX identifier not confirmed",
         "Text strings have not yet been extracted for translation",
         "Asset provenance/license not individually verified",
@@ -362,7 +391,12 @@
         "redistribution_decision": "REVIEW",
         "asset_rights": "REVIEW",
         "dependency_review": "REVIEW",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "main_source_blob_sha": "e91ccc170018af4fc317a6a1c325dea52254051d",
+        "declared_requires": [
+          "gui"
+        ],
+        "fap_libs": []
       }
     },
     {
@@ -472,9 +506,9 @@
     },
     {
       "id": "caesarcipher",
-      "name": null,
-      "author": null,
-      "upstream_url": null,
+      "name": "Caesar Cipher",
+      "author": "@panki27",
+      "upstream_url": "https://github.com/panki27/caesar-cipher",
       "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe",
       "source_path": "apps_source_code/caesarcipher",
       "application_manifest": "apps_source_code/caesarcipher/application.fam",
@@ -491,7 +525,9 @@
         "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
       },
       "dependencies": {
-        "declared_requires": null,
+        "declared_requires": [
+          "gui"
+        ],
         "vendored_libraries": [],
         "submodules": []
       },
@@ -509,29 +545,34 @@
         "candidate_source_files": [
           "apps_source_code/caesarcipher/caesar_cipher.c"
         ],
-        "reason": "application.fam and source text were not individually parsed in this structural pass; license and asset scope require per-app verification"
+        "reason": "Manifest metadata and main source file were fetched; exhaustive UI-string extraction and rights review remain incomplete."
       },
       "distribution": {
         "status": "REDISTRIBUTION_REVIEW_REQUIRED",
         "reason": "Per-app license text, upstream rights, asset rights and dependency obligations require individual review"
       },
       "unresolved_problems": [
-        "Author and upstream URL not yet extracted from application.fam/README metadata",
-        "Per-app license text not yet read and SPDX identifier not confirmed",
         "Text strings have not yet been extracted for translation",
         "Asset provenance/license not individually verified",
-        "Vendored dependency license compatibility not fully resolved"
+        "Vendored dependency license compatibility not fully resolved",
+        "GPL-3.0 text fetched; coverage of all source files and bundled assets remains unconfirmed."
       ],
       "deep_audit": {
-        "manifest_content_review": "NOT_REVIEWED",
-        "manifest_blob_sha": null,
-        "upstream_url": null,
-        "license_text_review": "NOT_CONTENT_REVIEWED",
+        "manifest_content_review": "CONTENT_FETCHED_METADATA_EXTRACTED",
+        "manifest_blob_sha": "efa2f51cbe1cf7f9f5b5120cdf153e545f21010f",
+        "upstream_url": "https://github.com/panki27/caesar-cipher",
+        "license_text_review": "TEXT_FETCHED_GPL_3_0_SCOPE_UNCONFIRMED",
         "translation_decision": "REVIEW",
         "redistribution_decision": "REVIEW",
         "asset_rights": "REVIEW",
         "dependency_review": "REVIEW",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "main_source_blob_sha": "d1ec46c8ec3ece29bd4dd210033691a72b1a72be",
+        "declared_requires": [
+          "gui"
+        ],
+        "fap_libs": [],
+        "license_blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
       }
     },
     {
@@ -603,9 +644,9 @@
     },
     {
       "id": "color_guess",
-      "name": null,
-      "author": null,
-      "upstream_url": null,
+      "name": "Color Guess",
+      "author": "Leedave",
+      "upstream_url": "https://github.com/leedave/Flipper-Zero-Color-Guess",
       "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe",
       "source_path": "apps_source_code/color_guess",
       "application_manifest": "apps_source_code/color_guess/application.fam",
@@ -646,7 +687,9 @@
         "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
       },
       "dependencies": {
-        "declared_requires": null,
+        "declared_requires": [
+          "gui"
+        ],
         "vendored_libraries": [],
         "submodules": []
       },
@@ -711,29 +754,34 @@
           "apps_source_code/color_guess/views/color_guess_startscreen.c",
           "apps_source_code/color_guess/views/color_guess_startscreen.h"
         ],
-        "reason": "application.fam and source text were not individually parsed in this structural pass; license and asset scope require per-app verification"
+        "reason": "Manifest metadata and main source file were fetched; exhaustive UI-string extraction and rights review remain incomplete."
       },
       "distribution": {
         "status": "REDISTRIBUTION_REVIEW_REQUIRED",
         "reason": "Per-app license text, upstream rights, asset rights and dependency obligations require individual review"
       },
       "unresolved_problems": [
-        "Author and upstream URL not yet extracted from application.fam/README metadata",
-        "Per-app license text not yet read and SPDX identifier not confirmed",
         "Text strings have not yet been extracted for translation",
         "Asset provenance/license not individually verified",
-        "Vendored dependency license compatibility not fully resolved"
+        "Vendored dependency license compatibility not fully resolved",
+        "GPL-3.0 text fetched; coverage of all source files and bundled assets remains unconfirmed."
       ],
       "deep_audit": {
-        "manifest_content_review": "NOT_REVIEWED",
-        "manifest_blob_sha": null,
-        "upstream_url": null,
-        "license_text_review": "NOT_CONTENT_REVIEWED",
+        "manifest_content_review": "CONTENT_FETCHED_METADATA_EXTRACTED",
+        "manifest_blob_sha": "709e2168cfc8ed85efb620f761c496a3a51f9265",
+        "upstream_url": "https://github.com/leedave/Flipper-Zero-Color-Guess",
+        "license_text_review": "TEXT_FETCHED_GPL_3_0_SCOPE_UNCONFIRMED",
         "translation_decision": "REVIEW",
         "redistribution_decision": "REVIEW",
         "asset_rights": "REVIEW",
         "dependency_review": "REVIEW",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "main_source_blob_sha": "9d447bf67868822f13f94af6d2f33f14311b7a74",
+        "declared_requires": [
+          "gui"
+        ],
+        "fap_libs": [],
+        "license_blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
       }
     },
     {
@@ -802,9 +850,9 @@
     },
     {
       "id": "dice",
-      "name": null,
-      "author": null,
-      "upstream_url": null,
+      "name": "Dice D&D",
+      "author": "@Ka3u6y6a",
+      "upstream_url": "https://github.com/Ka3u6y6a/flipper-zero-dice",
       "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe",
       "source_path": "apps_source_code/dice",
       "application_manifest": "apps_source_code/dice/application.fam",
@@ -822,7 +870,9 @@
         "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
       },
       "dependencies": {
-        "declared_requires": null,
+        "declared_requires": [
+          "gui"
+        ],
         "vendored_libraries": [],
         "submodules": []
       },
@@ -886,29 +936,34 @@
           "apps_source_code/dice/constants.h",
           "apps_source_code/dice/dice_app.c"
         ],
-        "reason": "application.fam and source text were not individually parsed in this structural pass; license and asset scope require per-app verification"
+        "reason": "Manifest metadata and main source file were fetched; exhaustive UI-string extraction and rights review remain incomplete."
       },
       "distribution": {
         "status": "REDISTRIBUTION_REVIEW_REQUIRED",
         "reason": "Per-app license text, upstream rights, asset rights and dependency obligations require individual review"
       },
       "unresolved_problems": [
-        "Author and upstream URL not yet extracted from application.fam/README metadata",
-        "Per-app license text not yet read and SPDX identifier not confirmed",
         "Text strings have not yet been extracted for translation",
         "Asset provenance/license not individually verified",
-        "Vendored dependency license compatibility not fully resolved"
+        "Vendored dependency license compatibility not fully resolved",
+        "GPL-3.0 text fetched; coverage of all source files and bundled assets remains unconfirmed."
       ],
       "deep_audit": {
-        "manifest_content_review": "NOT_REVIEWED",
-        "manifest_blob_sha": null,
-        "upstream_url": null,
-        "license_text_review": "NOT_CONTENT_REVIEWED",
+        "manifest_content_review": "CONTENT_FETCHED_METADATA_EXTRACTED",
+        "manifest_blob_sha": "e6d619d32b09b07ae7009fd57ac4f44237cb0174",
+        "upstream_url": "https://github.com/Ka3u6y6a/flipper-zero-dice",
+        "license_text_review": "TEXT_FETCHED_GPL_3_0_SCOPE_UNCONFIRMED",
         "translation_decision": "REVIEW",
         "redistribution_decision": "REVIEW",
         "asset_rights": "REVIEW",
         "dependency_review": "REVIEW",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "main_source_blob_sha": "ed7a5c8df412652b6a0cc9030cce4927ccf6497b",
+        "declared_requires": [
+          "gui"
+        ],
+        "fap_libs": [],
+        "license_blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
       }
     },
     {
