@@ -1,0 +1,287 @@
+{
+  "schema_version": "1.0.0",
+  "audit_type": "xmasterx_manifest_license_source_followup",
+  "source": {
+    "repository": "https://github.com/xMasterX/all-the-plugins",
+    "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe"
+  },
+  "summary": {
+    "applications": 10,
+    "manifest_contents_fetched": 10,
+    "app_root_license_texts_fetched": 6,
+    "app_root_license_not_found": 4,
+    "representative_source_files_fetched": 10,
+    "license_classification": {
+      "MIT": 2,
+      "GPL-3.0": 3,
+      "AGPL-3.0": 1,
+      "SOURCE_HEADER_CC0-1.0": 2,
+      "UNLICENSED_OR_UNKNOWN": 2
+    },
+    "safety_review_required": 2,
+    "translation_allowed": 0,
+    "redistribution_allowed": 0
+  },
+  "records": [
+    {
+      "app_id": "flipper_chronometer",
+      "manifest_path": "non_catalog_apps/flipper_chronometer/application.fam",
+      "manifest_blob_sha": "846fd9ae9c42b243cbce682093c2c5dbd8e1fe97",
+      "upstream_url": null,
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "license_path": null,
+      "license_spdx": null,
+      "license_blob_sha": null,
+      "license_text_status": "SOURCE_HEADER_NOTICE_ONLY",
+      "representative_source_path": "non_catalog_apps/flipper_chronometer/flipper_chronometer.c",
+      "representative_source_blob_sha": "f554a9268619c5881ff7143d6caa176d39b6ba4f",
+      "source_fetch_status": "FULL_FILE_FETCHED",
+      "translation_status": "REVIEW",
+      "redistribution_status": "REVIEW",
+      "safety_review": "NOT_FLAGGED_IN_THIS_PASS",
+      "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+      "open_items": [
+        "No app-root LICENSE found; source file begins with CC0 1.0 notice. This is recorded as source-header evidence only, not proof for every component.",
+        "Complete source, dependency and asset review",
+        "Full UI string extraction and pixel-width validation"
+      ]
+    },
+    {
+      "app_id": "flipper_evil_portal",
+      "manifest_path": "non_catalog_apps/flipper_evil_portal/application.fam",
+      "manifest_blob_sha": "b2d01de374eb8f2f0d86bb6c831afc7c680750e1",
+      "upstream_url": null,
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "license_path": null,
+      "license_spdx": null,
+      "license_blob_sha": null,
+      "license_text_status": "NOT_FOUND_AT_EXACT_ROOT_PATH",
+      "representative_source_path": "non_catalog_apps/flipper_evil_portal/evil_portal_app.c",
+      "representative_source_blob_sha": "a357f8730be76ce8b0b59b3ee1359e121d59b735",
+      "source_fetch_status": "FULL_FILE_FETCHED",
+      "translation_status": "BLOCKED_PENDING_SAFETY_REVIEW",
+      "redistribution_status": "REVIEW",
+      "safety_review": "BLOCKED_PENDING_SAFETY_REVIEW",
+      "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+      "open_items": [
+        "No app-root LICENSE found.",
+        "App is described as creating a captive-portal Wi-Fi access point; translation/localization is withheld pending safety review because it could facilitate credential-harvesting workflows.",
+        "Complete source, dependency and asset review",
+        "Full UI string extraction and pixel-width validation"
+      ]
+    },
+    {
+      "app_id": "flipper_hero",
+      "manifest_path": "non_catalog_apps/flipper_hero/application.fam",
+      "manifest_blob_sha": "bd945cd276358c64272cdd75d2aea088938c9fcf",
+      "upstream_url": "https://github.com/mentoster/Flipper-hero",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "license_path": "non_catalog_apps/flipper_hero/LICENSE",
+      "license_spdx": "MIT",
+      "license_blob_sha": "32c27c836747ccb119843d07cc8f0b21823f906e",
+      "license_text_status": "FULL_TEXT_FETCHED",
+      "representative_source_path": "non_catalog_apps/flipper_hero/data/data.h",
+      "representative_source_blob_sha": "cfc0df665928b6ebbbbc596afd72d83123649d24",
+      "source_fetch_status": "FULL_FILE_FETCHED",
+      "translation_status": "REVIEW",
+      "redistribution_status": "REVIEW",
+      "safety_review": "NOT_FLAGGED_IN_THIS_PASS",
+      "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+      "open_items": [
+        "MIT app-root license fetched.",
+        "data.h acknowledges borrowed Doom sound code and permission from MMX; verify the exact third-party sound source and notices before translation/distribution approval.",
+        "Complete source, dependency and asset review",
+        "Full UI string extraction and pixel-width validation"
+      ]
+    },
+    {
+      "app_id": "flipper_letterbeacon",
+      "manifest_path": "non_catalog_apps/flipper_letterbeacon/application.fam",
+      "manifest_blob_sha": "4f35109f8ca6115412f5cb79562c0f8e04af0781",
+      "upstream_url": null,
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "license_path": null,
+      "license_spdx": null,
+      "license_blob_sha": null,
+      "license_text_status": "SOURCE_HEADER_NOTICE_ONLY",
+      "representative_source_path": "non_catalog_apps/flipper_letterbeacon/flipper_letterbeacon.c",
+      "representative_source_blob_sha": "2c47d3c978e43918ce864696f58048971c7f5f7e",
+      "source_fetch_status": "FULL_FILE_FETCHED",
+      "translation_status": "REVIEW",
+      "redistribution_status": "REVIEW",
+      "safety_review": "NOT_FLAGGED_IN_THIS_PASS",
+      "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+      "open_items": [
+        "No app-root LICENSE found; source file begins with CC0 1.0 notice. This is source-header evidence only; full component/asset scope is not confirmed.",
+        "Complete source, dependency and asset review",
+        "Full UI string extraction and pixel-width validation"
+      ]
+    },
+    {
+      "app_id": "flipper_longwave_clock",
+      "manifest_path": "non_catalog_apps/flipper_longwave_clock/application.fam",
+      "manifest_blob_sha": "1de856c946f77a3e4cabfbd9e5bb16e3545004a7",
+      "upstream_url": "https://github.com/flipper_longwave_clock",
+      "requires": [],
+      "fap_libs": [],
+      "license_path": "non_catalog_apps/flipper_longwave_clock/LICENSE",
+      "license_spdx": "AGPL-3.0",
+      "license_blob_sha": "0ad25db4bd1d86c452db3f9602ccdbe172438f52",
+      "license_text_status": "FULL_TEXT_FETCHED",
+      "representative_source_path": "non_catalog_apps/flipper_longwave_clock/src/app_state.c",
+      "representative_source_blob_sha": "93f3144ae86b6da42a1cd23a62d9525ed42c99e9",
+      "source_fetch_status": "FULL_FILE_FETCHED",
+      "translation_status": "REVIEW",
+      "redistribution_status": "REVIEW",
+      "safety_review": "NOT_FLAGGED_IN_THIS_PASS",
+      "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+      "open_items": [
+        "App-root AGPL-3.0 license fetched; source-level modification and distribution obligations need review.",
+        "Complete source, dependency and asset review",
+        "Full UI string extraction and pixel-width validation"
+      ]
+    },
+    {
+      "app_id": "flipper_plane",
+      "manifest_path": "non_catalog_apps/flipper_plane/application.fam",
+      "manifest_blob_sha": "5288d7c74f8633b78be483cf26fd7522ecec4807",
+      "upstream_url": "https://github.com/Larry-the-Pig/flipper-plane",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "license_path": "non_catalog_apps/flipper_plane/LICENSE",
+      "license_spdx": "GPL-3.0",
+      "license_blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+      "license_text_status": "FULL_TEXT_FETCHED",
+      "representative_source_path": "non_catalog_apps/flipper_plane/game_state.c",
+      "representative_source_blob_sha": "c0d3a658cfd9f956d04b1c23feaa6aba7a7ba701",
+      "source_fetch_status": "FULL_FILE_FETCHED",
+      "translation_status": "REVIEW",
+      "redistribution_status": "REVIEW",
+      "safety_review": "NOT_FLAGGED_IN_THIS_PASS",
+      "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+      "open_items": [
+        "App-root GPL-3.0 license fetched; all remaining source and asset notices remain to be checked.",
+        "Complete source, dependency and asset review",
+        "Full UI string extraction and pixel-width validation"
+      ]
+    },
+    {
+      "app_id": "flipper_radsens",
+      "manifest_path": "non_catalog_apps/flipper_radsens/application.fam",
+      "manifest_blob_sha": "693869f867b8bc6dd080df3f8bcf3dd1f77fe45b",
+      "upstream_url": "https://github.com/sionyx/flipper_radsens",
+      "requires": [
+        "gui",
+        "power",
+        "dolphin"
+      ],
+      "fap_libs": [],
+      "license_path": "non_catalog_apps/flipper_radsens/LICENSE",
+      "license_spdx": "MIT",
+      "license_blob_sha": "d4b4261864aa957ee5872ee1a206cf027d644033",
+      "license_text_status": "FULL_TEXT_FETCHED",
+      "representative_source_path": "non_catalog_apps/flipper_radsens/notifications.h",
+      "representative_source_blob_sha": "eebe53c61a270d9ee8043462b4e9665ad1b770e9",
+      "source_fetch_status": "FULL_FILE_FETCHED",
+      "translation_status": "REVIEW",
+      "redistribution_status": "REVIEW",
+      "safety_review": "NOT_FLAGGED_IN_THIS_PASS",
+      "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+      "open_items": [
+        "MIT app-root license fetched; third-party sensor module compatibility and assets require separate review.",
+        "Complete source, dependency and asset review",
+        "Full UI string extraction and pixel-width validation"
+      ]
+    },
+    {
+      "app_id": "flipper_sub_dup",
+      "manifest_path": "non_catalog_apps/flipper_sub_dup/application.fam",
+      "manifest_blob_sha": "4e8bfcad5149e977962cdf18b978ac1ce0af7b3f",
+      "upstream_url": null,
+      "requires": [],
+      "fap_libs": [],
+      "license_path": "non_catalog_apps/flipper_sub_dup/LICENSE",
+      "license_spdx": "GPL-3.0",
+      "license_blob_sha": "c9e2c409ca354168baf9e2da7830e6c841e32a92",
+      "license_text_status": "FULL_TEXT_FETCHED",
+      "representative_source_path": "non_catalog_apps/flipper_sub_dup/app_state.h",
+      "representative_source_blob_sha": "e86151e4a4c9255a60f44d7820b8230f996081d1",
+      "source_fetch_status": "FULL_FILE_FETCHED",
+      "translation_status": "REVIEW",
+      "redistribution_status": "REVIEW",
+      "safety_review": "NOT_FLAGGED_IN_THIS_PASS",
+      "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+      "open_items": [
+        "App-root GPL-3.0 license fetched; actual UI is likely in ui.c and must be extracted separately.",
+        "Complete source, dependency and asset review",
+        "Full UI string extraction and pixel-width validation"
+      ]
+    },
+    {
+      "app_id": "flipper_task_tracker",
+      "manifest_path": "non_catalog_apps/flipper_task_tracker/application.fam",
+      "manifest_blob_sha": "d374d6e9486fef05553bbc18a1b12f565b216ed9",
+      "upstream_url": "https://github.com/MassivDash/flipper-tracker",
+      "requires": [],
+      "fap_libs": [],
+      "license_path": null,
+      "license_spdx": null,
+      "license_blob_sha": null,
+      "license_text_status": "NOT_FOUND_AT_EXACT_ROOT_PATH",
+      "representative_source_path": "non_catalog_apps/flipper_task_tracker/app/app.h",
+      "representative_source_blob_sha": "6859fba122c878a2306b757144109ed19861eb81",
+      "source_fetch_status": "FULL_FILE_FETCHED",
+      "translation_status": "REVIEW",
+      "redistribution_status": "REVIEW",
+      "safety_review": "NOT_FLAGGED_IN_THIS_PASS",
+      "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+      "open_items": [
+        "No exact app-root LICENSE found; source-header license and upstream licensing remain unverified.",
+        "Complete source, dependency and asset review",
+        "Full UI string extraction and pixel-width validation"
+      ]
+    },
+    {
+      "app_id": "flipper_tesla_mod",
+      "manifest_path": "non_catalog_apps/flipper_tesla_mod/application.fam",
+      "manifest_blob_sha": "6549afde6433bfbf46a8d4d0fb68b8e9d6e9d1f9",
+      "upstream_url": "https://github.com/hypery11/flipper-tesla-fsd",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "license_path": "non_catalog_apps/flipper_tesla_mod/LICENSE",
+      "license_spdx": "GPL-3.0",
+      "license_blob_sha": "d0fddb82243aff0dfa153e5248141893acc1e441",
+      "license_text_status": "FULL_TEXT_FETCHED",
+      "representative_source_path": "non_catalog_apps/flipper_tesla_mod/esp32/.firmware/blackbox.cpp",
+      "representative_source_blob_sha": "35c0efcaaadc7ea9c6e4eaa18307c54aca0f6f77",
+      "source_fetch_status": "FULL_FILE_FETCHED",
+      "translation_status": "BLOCKED_PENDING_SAFETY_REVIEW",
+      "redistribution_status": "REVIEW",
+      "safety_review": "BLOCKED_PENDING_SAFETY_REVIEW",
+      "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+      "open_items": [
+        "App-root GPL-3.0 license fetched.",
+        "Manifest description advertises vehicle FSD region-gate bypass and driver-alert suppression; localization of bypass/control functionality is withheld pending safety review.",
+        "Complete source, dependency and asset review",
+        "Full UI string extraction and pixel-width validation"
+      ]
+    }
+  ],
+  "note": "Evidence-only follow-up. No translation or redistribution permission is granted by this batch."
+}
