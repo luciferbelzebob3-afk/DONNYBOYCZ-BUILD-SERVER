@@ -642,8 +642,56 @@
       "app_id": "dfc",
       "status": "NOT_AUDITED_BEYOND_MANIFEST",
       "revision": "c0fc24e66d843f6f7706ec544c61774cf764efb0",
-      "assets": [],
-      "asset_rights_conclusion": "REVIEW_REQUIRED"
+      "assets": [
+        {
+          "path": "images/DolphinMafia_115x62.png",
+          "origin": "flipperdevices/flipperzero-firmware assets/icons/iButton",
+          "license": "GPL-3.0",
+          "provenance": "DECLARED_IN_PINNED_THIRD_PARTY_NOTICES",
+          "blob_sha": "NOT_FETCHED"
+        },
+        {
+          "path": "images/DolphinNice_96x59.png",
+          "origin": "flipperdevices/flipperzero-firmware assets/icons/iButton",
+          "license": "GPL-3.0",
+          "provenance": "DECLARED_IN_PINNED_THIRD_PARTY_NOTICES",
+          "blob_sha": "NOT_FETCHED"
+        },
+        {
+          "path": "images/Nfc_10px.png",
+          "origin": "flipperdevices/flipperzero-firmware assets/icons/Archive",
+          "license": "GPL-3.0",
+          "provenance": "DECLARED_IN_PINNED_THIRD_PARTY_NOTICES",
+          "blob_sha": "NOT_FETCHED"
+        },
+        {
+          "path": "images/RFIDDolphinReceive_97x61.png",
+          "origin": "flipperdevices/flipperzero-firmware assets/icons/RFID",
+          "license": "GPL-3.0",
+          "provenance": "DECLARED_IN_PINNED_THIRD_PARTY_NOTICES",
+          "blob_sha": "NOT_FETCHED"
+        },
+        {
+          "path": "images/RFIDDolphinSend_97x61.png",
+          "origin": "flipperdevices/flipperzero-firmware assets/icons/RFID",
+          "license": "GPL-3.0",
+          "provenance": "DECLARED_IN_PINNED_THIRD_PARTY_NOTICES",
+          "blob_sha": "NOT_FETCHED"
+        }
+      ],
+      "asset_rights_conclusion": "Five inherited Flipper firmware images are explicitly attributed and declared GPL-3.0 by the pinned third-party notice. Individual image blob hashes and exact upstream firmware commit are not verified; screenshots remain unresolved.",
+      "third_party_notice_path": "THIRD_PARTY_NOTICES.md",
+      "third_party_notice_blob_sha": "516c3294e6db4f8074d2809d987f92284cb125c9",
+      "catalog_screenshots": {
+        "paths": [
+          ".catalog/screenshots/info.png",
+          ".catalog/screenshots/main_menu.png",
+          ".catalog/screenshots/read.png",
+          ".catalog/screenshots/card_info.png"
+        ],
+        "provenance": "MANIFEST_REFERENCED_NOT_FETCHED",
+        "rights": "UNKNOWN"
+      }
     },
     {
       "app_id": "seos",
