@@ -8,14 +8,14 @@
   },
   "counts": {
     "applications": 390,
-    "manifest_contents_fetched": 91,
-    "license_texts_fetched": 45,
-    "applications_with_verified_license_text": 45,
-    "applications_with_resolved_upstream": 55,
+    "manifest_contents_fetched": 105,
+    "license_texts_fetched": 49,
+    "applications_with_verified_license_text": 49,
+    "applications_with_resolved_upstream": 57,
     "translation_allowed": 0,
     "redistribution_allowed": 0,
     "source_files_fetched": 8,
-    "applications_with_manifest_url_metadata": 71
+    "applications_with_manifest_url_metadata": 74
   },
   "limitations": "This register preserves all 390 inventory records. It does not claim that 390 applications were individually audited. Only the five listed manifests and two app-root license texts were fetched in this execution; remaining records are explicitly marked NOT_REVIEWED. Root GPL-3.0 is not inherited.",
   "applications": [
@@ -9483,8 +9483,8 @@
     },
     {
       "id": "il_check",
-      "name": null,
-      "author": null,
+      "name": "IL Check",
+      "author": "mishamyte",
       "upstream_url": null,
       "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe",
       "source_path": "base_pack/il_check",
@@ -9506,7 +9506,9 @@
         "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
       },
       "dependencies": {
-        "declared_requires": null,
+        "declared_requires": [
+          "gui"
+        ],
         "vendored_libraries": [],
         "submodules": []
       },
@@ -9526,35 +9528,39 @@
           "base_pack/il_check/il_check_seq.c",
           "base_pack/il_check/il_check_seq.h"
         ],
-        "reason": "application.fam and source text were not individually parsed in this structural pass; license and asset scope require per-app verification"
+        "reason": "Manifest metadata fetched; main source text extraction and full rights review remain incomplete."
       },
       "distribution": {
         "status": "REDISTRIBUTION_REVIEW_REQUIRED",
         "reason": "Per-app license text, upstream rights, asset rights and dependency obligations require individual review"
       },
       "unresolved_problems": [
-        "Author and upstream URL not yet extracted from application.fam/README metadata",
         "Per-app license text not yet read and SPDX identifier not confirmed",
         "Text strings have not yet been extracted for translation",
         "Asset provenance/license not individually verified",
         "Vendored dependency license compatibility not fully resolved"
       ],
       "deep_audit": {
-        "manifest_content_review": "NOT_REVIEWED",
-        "manifest_blob_sha": null,
+        "manifest_content_review": "CONTENT_FETCHED_METADATA_EXTRACTED",
+        "manifest_blob_sha": "095791895f413f8d0a24de89d68ec530f771864d",
         "upstream_url": null,
         "license_text_review": "NO_APP_ROOT_LICENSE_FOUND",
         "translation_decision": "REVIEW",
         "redistribution_decision": "REVIEW",
         "asset_rights": "REVIEW",
         "dependency_review": "REVIEW",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "declared_requires": [
+          "gui"
+        ],
+        "fap_libs": [],
+        "fap_private_libs": []
       }
     },
     {
       "id": "ir_scope",
-      "name": null,
-      "author": null,
+      "name": "IR Scope",
+      "author": "@kallanreed",
       "upstream_url": null,
       "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe",
       "source_path": "base_pack/ir_scope",
@@ -9572,7 +9578,9 @@
         "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
       },
       "dependencies": {
-        "declared_requires": null,
+        "declared_requires": [
+          "gui"
+        ],
         "vendored_libraries": [],
         "submodules": []
       },
@@ -9589,34 +9597,38 @@
         "candidate_source_files": [
           "base_pack/ir_scope/ir_scope.c"
         ],
-        "reason": "application.fam and source text were not individually parsed in this structural pass; license and asset scope require per-app verification"
+        "reason": "Manifest metadata fetched; main source text extraction and full rights review remain incomplete."
       },
       "distribution": {
         "status": "REDISTRIBUTION_REVIEW_REQUIRED",
         "reason": "Per-app license text, upstream rights, asset rights and dependency obligations require individual review"
       },
       "unresolved_problems": [
-        "Author and upstream URL not yet extracted from application.fam/README metadata",
         "Per-app license text not yet read and SPDX identifier not confirmed",
         "Text strings have not yet been extracted for translation",
         "Asset provenance/license not individually verified",
         "Vendored dependency license compatibility not fully resolved"
       ],
       "deep_audit": {
-        "manifest_content_review": "NOT_REVIEWED",
-        "manifest_blob_sha": null,
+        "manifest_content_review": "CONTENT_FETCHED_METADATA_EXTRACTED",
+        "manifest_blob_sha": "ff95f0e4d911c2bdd1b205c7e9bd68a81333c4b2",
         "upstream_url": null,
         "license_text_review": "NO_APP_ROOT_LICENSE_FOUND",
         "translation_decision": "REVIEW",
         "redistribution_decision": "REVIEW",
         "asset_rights": "REVIEW",
         "dependency_review": "REVIEW",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "declared_requires": [
+          "gui"
+        ],
+        "fap_libs": [],
+        "fap_private_libs": []
       }
     },
     {
       "id": "jetpack_joyride",
-      "name": null,
+      "name": "Jetpack Joyride",
       "author": null,
       "upstream_url": null,
       "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe",
@@ -9652,7 +9664,9 @@
         "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
       },
       "dependencies": {
-        "declared_requires": null,
+        "declared_requires": [
+          "gui"
+        ],
         "vendored_libraries": [],
         "submodules": []
       },
@@ -9707,36 +9721,40 @@
           "base_pack/jetpack_joyride/includes/states.h",
           "base_pack/jetpack_joyride/jetpack.c"
         ],
-        "reason": "application.fam and source text were not individually parsed in this structural pass; license and asset scope require per-app verification"
+        "reason": "Manifest metadata fetched; main source text extraction and full rights review remain incomplete."
       },
       "distribution": {
         "status": "REDISTRIBUTION_REVIEW_REQUIRED",
         "reason": "Per-app license text, upstream rights, asset rights and dependency obligations require individual review"
       },
       "unresolved_problems": [
-        "Author and upstream URL not yet extracted from application.fam/README metadata",
         "Per-app license text not yet read and SPDX identifier not confirmed",
         "Text strings have not yet been extracted for translation",
         "Asset provenance/license not individually verified",
         "Vendored dependency license compatibility not fully resolved"
       ],
       "deep_audit": {
-        "manifest_content_review": "NOT_REVIEWED",
-        "manifest_blob_sha": null,
+        "manifest_content_review": "CONTENT_FETCHED_METADATA_EXTRACTED",
+        "manifest_blob_sha": "bb4eaa8fb3ca316de08dd9e36724dd31c34ac418",
         "upstream_url": null,
         "license_text_review": "NO_APP_ROOT_LICENSE_FOUND",
         "translation_decision": "REVIEW",
         "redistribution_decision": "REVIEW",
         "asset_rights": "REVIEW",
         "dependency_review": "REVIEW",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "declared_requires": [
+          "gui"
+        ],
+        "fap_libs": [],
+        "fap_private_libs": []
       }
     },
     {
       "id": "lightmeter",
-      "name": null,
-      "author": null,
-      "upstream_url": null,
+      "name": "Lightmeter",
+      "author": "Oleksii Kutuzov",
+      "upstream_url": "https://github.com/oleksiikutuzov/flipperzero-lightmeter",
       "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe",
       "source_path": "base_pack/lightmeter",
       "application_manifest": "base_pack/lightmeter/application.fam",
@@ -9770,7 +9788,9 @@
         "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
       },
       "dependencies": {
-        "declared_requires": null,
+        "declared_requires": [
+          "gui"
+        ],
         "vendored_libraries": [
           "lib/BH1750",
           "lib/MAX44009"
@@ -9808,34 +9828,42 @@
           "base_pack/lightmeter/lightmeter_helper.c",
           "base_pack/lightmeter/lightmeter_helper.h"
         ],
-        "reason": "application.fam and source text were not individually parsed in this structural pass; license and asset scope require per-app verification"
+        "reason": "Manifest metadata fetched; main source text extraction and full rights review remain incomplete."
       },
       "distribution": {
         "status": "REDISTRIBUTION_REVIEW_REQUIRED",
         "reason": "Per-app license text, upstream rights, asset rights and dependency obligations require individual review"
       },
       "unresolved_problems": [
-        "Author and upstream URL not yet extracted from application.fam/README metadata",
-        "Per-app license text not yet read and SPDX identifier not confirmed",
         "Text strings have not yet been extracted for translation",
         "Asset provenance/license not individually verified",
-        "Vendored dependency license compatibility not fully resolved"
+        "Vendored dependency license compatibility not fully resolved",
+        "MIT text fetched; scope across all source files/assets and third-party components remains unconfirmed."
       ],
       "deep_audit": {
-        "manifest_content_review": "NOT_REVIEWED",
-        "manifest_blob_sha": null,
-        "upstream_url": null,
-        "license_text_review": "NOT_CONTENT_REVIEWED",
+        "manifest_content_review": "CONTENT_FETCHED_METADATA_EXTRACTED",
+        "manifest_blob_sha": "13242e10f795eedd718480baffe77a166cae97d1",
+        "upstream_url": "https://github.com/oleksiikutuzov/flipperzero-lightmeter",
+        "license_text_review": "TEXT_FETCHED_MIT_SCOPE_UNCONFIRMED",
         "translation_decision": "REVIEW",
         "redistribution_decision": "REVIEW",
         "asset_rights": "REVIEW",
         "dependency_review": "REVIEW",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "declared_requires": [
+          "gui"
+        ],
+        "fap_libs": [],
+        "fap_private_libs": [
+          "BH1750",
+          "MAX44009"
+        ],
+        "license_blob_sha": "cb2f65db597d985a520cdde1df18aadf4b9eb44c"
       }
     },
     {
       "id": "mass_storage",
-      "name": null,
+      "name": "Mass Storage",
       "author": null,
       "upstream_url": null,
       "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe",
@@ -9870,7 +9898,10 @@
         "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
       },
       "dependencies": {
-        "declared_requires": null,
+        "declared_requires": [
+          "gui",
+          "dialogs"
+        ],
         "vendored_libraries": [],
         "submodules": []
       },
@@ -9906,35 +9937,40 @@
           "base_pack/mass_storage/views/mass_storage_view.c",
           "base_pack/mass_storage/views/mass_storage_view.h"
         ],
-        "reason": "application.fam and source text were not individually parsed in this structural pass; license and asset scope require per-app verification"
+        "reason": "Manifest metadata fetched; main source text extraction and full rights review remain incomplete."
       },
       "distribution": {
         "status": "REDISTRIBUTION_REVIEW_REQUIRED",
         "reason": "Per-app license text, upstream rights, asset rights and dependency obligations require individual review"
       },
       "unresolved_problems": [
-        "Author and upstream URL not yet extracted from application.fam/README metadata",
         "Per-app license text not yet read and SPDX identifier not confirmed",
         "Text strings have not yet been extracted for translation",
         "Asset provenance/license not individually verified",
         "Vendored dependency license compatibility not fully resolved"
       ],
       "deep_audit": {
-        "manifest_content_review": "NOT_REVIEWED",
-        "manifest_blob_sha": null,
+        "manifest_content_review": "CONTENT_FETCHED_METADATA_EXTRACTED",
+        "manifest_blob_sha": "445675d7989aeef3ee9b1b4ca155240b70327b60",
         "upstream_url": null,
         "license_text_review": "NO_APP_ROOT_LICENSE_FOUND",
         "translation_decision": "REVIEW",
         "redistribution_decision": "REVIEW",
         "asset_rights": "REVIEW",
         "dependency_review": "REVIEW",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "declared_requires": [
+          "gui",
+          "dialogs"
+        ],
+        "fap_libs": [],
+        "fap_private_libs": []
       }
     },
     {
       "id": "metronome",
-      "name": null,
-      "author": null,
+      "name": "Metronome",
+      "author": "@panki27 & @xMasterX",
       "upstream_url": null,
       "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe",
       "source_path": "base_pack/metronome",
@@ -9954,7 +9990,9 @@
         "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
       },
       "dependencies": {
-        "declared_requires": null,
+        "declared_requires": [
+          "gui"
+        ],
         "vendored_libraries": [],
         "submodules": []
       },
@@ -9978,36 +10016,40 @@
           "base_pack/metronome/gui_extensions.h",
           "base_pack/metronome/metronome.c"
         ],
-        "reason": "application.fam and source text were not individually parsed in this structural pass; license and asset scope require per-app verification"
+        "reason": "Manifest metadata fetched; main source text extraction and full rights review remain incomplete."
       },
       "distribution": {
         "status": "REDISTRIBUTION_REVIEW_REQUIRED",
         "reason": "Per-app license text, upstream rights, asset rights and dependency obligations require individual review"
       },
       "unresolved_problems": [
-        "Author and upstream URL not yet extracted from application.fam/README metadata",
         "Per-app license text not yet read and SPDX identifier not confirmed",
         "Text strings have not yet been extracted for translation",
         "Asset provenance/license not individually verified",
         "Vendored dependency license compatibility not fully resolved"
       ],
       "deep_audit": {
-        "manifest_content_review": "NOT_REVIEWED",
-        "manifest_blob_sha": null,
+        "manifest_content_review": "CONTENT_FETCHED_METADATA_EXTRACTED",
+        "manifest_blob_sha": "e831350ec7c77180a1db3d36a7c0194210d9c05b",
         "upstream_url": null,
         "license_text_review": "NO_APP_ROOT_LICENSE_FOUND",
         "translation_decision": "REVIEW",
         "redistribution_decision": "REVIEW",
         "asset_rights": "REVIEW",
         "dependency_review": "REVIEW",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "declared_requires": [
+          "gui"
+        ],
+        "fap_libs": [],
+        "fap_private_libs": []
       }
     },
     {
       "id": "mfc_editor",
-      "name": null,
-      "author": null,
-      "upstream_url": null,
+      "name": "MIFARE Classic Editor",
+      "author": "TollyH",
+      "upstream_url": "https://github.com/TollyH/flipper-apps/tree/main/mfc-editor",
       "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe",
       "source_path": "base_pack/mfc_editor",
       "application_manifest": "base_pack/mfc_editor/application.fam",
@@ -10038,7 +10080,10 @@
         "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
       },
       "dependencies": {
-        "declared_requires": null,
+        "declared_requires": [
+          "storage",
+          "gui"
+        ],
         "vendored_libraries": [],
         "submodules": []
       },
@@ -10070,36 +10115,44 @@
           "base_pack/mfc_editor/scenes/mfc_editor_scene_save_success.c",
           "base_pack/mfc_editor/scenes/mfc_editor_scene_sector_select.c"
         ],
-        "reason": "application.fam and source text were not individually parsed in this structural pass; license and asset scope require per-app verification"
+        "reason": "Manifest metadata fetched; main source text extraction and full rights review remain incomplete."
       },
       "distribution": {
         "status": "REDISTRIBUTION_REVIEW_REQUIRED",
         "reason": "Per-app license text, upstream rights, asset rights and dependency obligations require individual review"
       },
       "unresolved_problems": [
-        "Author and upstream URL not yet extracted from application.fam/README metadata",
-        "Per-app license text not yet read and SPDX identifier not confirmed",
         "Text strings have not yet been extracted for translation",
         "Asset provenance/license not individually verified",
-        "Vendored dependency license compatibility not fully resolved"
+        "Vendored dependency license compatibility not fully resolved",
+        "fap_weburl is repository subdirectory URL; it does not identify a canonical project repository root.",
+        "GPL-3.0 text fetched; scope across all source files/assets and third-party components remains unconfirmed."
       ],
       "deep_audit": {
-        "manifest_content_review": "NOT_REVIEWED",
-        "manifest_blob_sha": null,
-        "upstream_url": null,
-        "license_text_review": "NOT_CONTENT_REVIEWED",
+        "manifest_content_review": "CONTENT_FETCHED_METADATA_EXTRACTED",
+        "manifest_blob_sha": "993251a1ccf8b599329816cc8ba51c9e850071b1",
+        "upstream_url": "https://github.com/TollyH/flipper-apps/tree/main/mfc-editor",
+        "license_text_review": "TEXT_FETCHED_GPL_3.0_SCOPE_UNCONFIRMED",
         "translation_decision": "REVIEW",
         "redistribution_decision": "REVIEW",
         "asset_rights": "REVIEW",
         "dependency_review": "REVIEW",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "declared_requires": [
+          "storage",
+          "gui"
+        ],
+        "fap_libs": [],
+        "fap_private_libs": [],
+        "upstream_url_type": "repository subdirectory URL",
+        "license_blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
       }
     },
     {
       "id": "minesweeper",
-      "name": null,
-      "author": null,
-      "upstream_url": null,
+      "name": "Mine Sweeper",
+      "author": "Alexander Rodriguez",
+      "upstream_url": "https://github.com/squee72564/F0_Minesweeper_Fap",
       "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe",
       "source_path": "base_pack/minesweeper",
       "application_manifest": "base_pack/minesweeper/application.fam",
@@ -10139,7 +10192,10 @@
         "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
       },
       "dependencies": {
-        "declared_requires": null,
+        "declared_requires": [
+          "gui",
+          "storage"
+        ],
         "vendored_libraries": [],
         "submodules": []
       },
@@ -10210,35 +10266,43 @@
           "base_pack/minesweeper/views/start_screen.c",
           "base_pack/minesweeper/views/start_screen.h"
         ],
-        "reason": "application.fam and source text were not individually parsed in this structural pass; license and asset scope require per-app verification"
+        "reason": "Manifest metadata fetched; main source text extraction and full rights review remain incomplete."
       },
       "distribution": {
         "status": "REDISTRIBUTION_REVIEW_REQUIRED",
         "reason": "Per-app license text, upstream rights, asset rights and dependency obligations require individual review"
       },
       "unresolved_problems": [
-        "Author and upstream URL not yet extracted from application.fam/README metadata",
-        "Per-app license text not yet read and SPDX identifier not confirmed",
         "Text strings have not yet been extracted for translation",
         "Asset provenance/license not individually verified",
-        "Vendored dependency license compatibility not fully resolved"
+        "Vendored dependency license compatibility not fully resolved",
+        "MIT text fetched; scope across all source files/assets and third-party components remains unconfirmed."
       ],
       "deep_audit": {
-        "manifest_content_review": "NOT_REVIEWED",
-        "manifest_blob_sha": null,
-        "upstream_url": null,
-        "license_text_review": "NOT_CONTENT_REVIEWED",
+        "manifest_content_review": "CONTENT_FETCHED_METADATA_EXTRACTED",
+        "manifest_blob_sha": "f781e3ee00e929ba16af09a7c9721c0b2f3144cf",
+        "upstream_url": "https://github.com/squee72564/F0_Minesweeper_Fap",
+        "license_text_review": "TEXT_FETCHED_MIT_SCOPE_UNCONFIRMED",
         "translation_decision": "REVIEW",
         "redistribution_decision": "REVIEW",
         "asset_rights": "REVIEW",
         "dependency_review": "REVIEW",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "declared_requires": [
+          "gui",
+          "storage"
+        ],
+        "fap_libs": [
+          "assets"
+        ],
+        "fap_private_libs": [],
+        "license_blob_sha": "91681beb6d3eb4960b809754b699fc4510ab330b"
       }
     },
     {
       "id": "morse_code",
-      "name": null,
-      "author": null,
+      "name": "Morse Code",
+      "author": "@wh00hw & @xMasterX",
       "upstream_url": null,
       "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe",
       "source_path": "base_pack/morse_code",
@@ -10258,7 +10322,9 @@
         "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
       },
       "dependencies": {
-        "declared_requires": null,
+        "declared_requires": [
+          "gui"
+        ],
         "vendored_libraries": [],
         "submodules": []
       },
@@ -10277,35 +10343,39 @@
           "base_pack/morse_code/morse_code_worker.c",
           "base_pack/morse_code/morse_code_worker.h"
         ],
-        "reason": "application.fam and source text were not individually parsed in this structural pass; license and asset scope require per-app verification"
+        "reason": "Manifest metadata fetched; main source text extraction and full rights review remain incomplete."
       },
       "distribution": {
         "status": "REDISTRIBUTION_REVIEW_REQUIRED",
         "reason": "Per-app license text, upstream rights, asset rights and dependency obligations require individual review"
       },
       "unresolved_problems": [
-        "Author and upstream URL not yet extracted from application.fam/README metadata",
         "Per-app license text not yet read and SPDX identifier not confirmed",
         "Text strings have not yet been extracted for translation",
         "Asset provenance/license not individually verified",
         "Vendored dependency license compatibility not fully resolved"
       ],
       "deep_audit": {
-        "manifest_content_review": "NOT_REVIEWED",
-        "manifest_blob_sha": null,
+        "manifest_content_review": "CONTENT_FETCHED_METADATA_EXTRACTED",
+        "manifest_blob_sha": "4ded3187f01e508284b8e02bf2564d42559a9476",
         "upstream_url": null,
         "license_text_review": "NO_APP_ROOT_LICENSE_FOUND",
         "translation_decision": "REVIEW",
         "redistribution_decision": "REVIEW",
         "asset_rights": "REVIEW",
         "dependency_review": "REVIEW",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "declared_requires": [
+          "gui"
+        ],
+        "fap_libs": [],
+        "fap_private_libs": []
       }
     },
     {
       "id": "mousejacker",
-      "name": null,
-      "author": null,
+      "name": "[NRF24] Mouse Jacker",
+      "author": "@mothball187 & @xMasterX",
       "upstream_url": null,
       "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe",
       "source_path": "base_pack/mousejacker",
@@ -10329,7 +10399,10 @@
         "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
       },
       "dependencies": {
-        "declared_requires": null,
+        "declared_requires": [
+          "gui",
+          "dialogs"
+        ],
         "vendored_libraries": [
           "lib/nrf24"
         ],
@@ -10355,35 +10428,42 @@
           "base_pack/mousejacker/stdstring.c",
           "base_pack/mousejacker/stdstring.h"
         ],
-        "reason": "application.fam and source text were not individually parsed in this structural pass; license and asset scope require per-app verification"
+        "reason": "Manifest metadata fetched; main source text extraction and full rights review remain incomplete."
       },
       "distribution": {
         "status": "REDISTRIBUTION_REVIEW_REQUIRED",
         "reason": "Per-app license text, upstream rights, asset rights and dependency obligations require individual review"
       },
       "unresolved_problems": [
-        "Author and upstream URL not yet extracted from application.fam/README metadata",
         "Per-app license text not yet read and SPDX identifier not confirmed",
         "Text strings have not yet been extracted for translation",
         "Asset provenance/license not individually verified",
         "Vendored dependency license compatibility not fully resolved"
       ],
       "deep_audit": {
-        "manifest_content_review": "NOT_REVIEWED",
-        "manifest_blob_sha": null,
+        "manifest_content_review": "CONTENT_FETCHED_METADATA_EXTRACTED",
+        "manifest_blob_sha": "34d87aa7601549126f02cfaa3c2dbacbe0d7a30e",
         "upstream_url": null,
         "license_text_review": "NO_APP_ROOT_LICENSE_FOUND",
         "translation_decision": "REVIEW",
         "redistribution_decision": "REVIEW",
         "asset_rights": "REVIEW",
         "dependency_review": "REVIEW",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "declared_requires": [
+          "gui",
+          "dialogs"
+        ],
+        "fap_libs": [],
+        "fap_private_libs": [
+          "nrf24"
+        ]
       }
     },
     {
       "id": "multi_converter",
-      "name": null,
-      "author": null,
+      "name": "Multi Converter",
+      "author": "@theisolinearchip",
       "upstream_url": null,
       "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe",
       "source_path": "base_pack/multi_converter",
@@ -10408,7 +10488,9 @@
         "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
       },
       "dependencies": {
-        "declared_requires": null,
+        "declared_requires": [
+          "gui"
+        ],
         "vendored_libraries": [],
         "submodules": []
       },
@@ -10435,34 +10517,38 @@
           "base_pack/multi_converter/multi_converter_units.c",
           "base_pack/multi_converter/multi_converter_units.h"
         ],
-        "reason": "application.fam and source text were not individually parsed in this structural pass; license and asset scope require per-app verification"
+        "reason": "Manifest metadata fetched; main source text extraction and full rights review remain incomplete."
       },
       "distribution": {
         "status": "REDISTRIBUTION_REVIEW_REQUIRED",
         "reason": "Per-app license text, upstream rights, asset rights and dependency obligations require individual review"
       },
       "unresolved_problems": [
-        "Author and upstream URL not yet extracted from application.fam/README metadata",
         "Per-app license text not yet read and SPDX identifier not confirmed",
         "Text strings have not yet been extracted for translation",
         "Asset provenance/license not individually verified",
         "Vendored dependency license compatibility not fully resolved"
       ],
       "deep_audit": {
-        "manifest_content_review": "NOT_REVIEWED",
-        "manifest_blob_sha": null,
+        "manifest_content_review": "CONTENT_FETCHED_METADATA_EXTRACTED",
+        "manifest_blob_sha": "89ce6018b5bd83c3017d0008abf37948b895afaf",
         "upstream_url": null,
         "license_text_review": "NO_APP_ROOT_LICENSE_FOUND",
         "translation_decision": "REVIEW",
         "redistribution_decision": "REVIEW",
         "asset_rights": "REVIEW",
         "dependency_review": "REVIEW",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "declared_requires": [
+          "gui"
+        ],
+        "fap_libs": [],
+        "fap_private_libs": []
       }
     },
     {
       "id": "music_player",
-      "name": null,
+      "name": "Music Player",
       "author": null,
       "upstream_url": null,
       "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe",
@@ -10483,7 +10569,10 @@
         "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
       },
       "dependencies": {
-        "declared_requires": null,
+        "declared_requires": [
+          "gui",
+          "dialogs"
+        ],
         "vendored_libraries": [],
         "submodules": []
       },
@@ -10501,35 +10590,40 @@
           "base_pack/music_player/music_worker.c",
           "base_pack/music_player/music_worker.h"
         ],
-        "reason": "application.fam and source text were not individually parsed in this structural pass; license and asset scope require per-app verification"
+        "reason": "Manifest metadata fetched; main source text extraction and full rights review remain incomplete."
       },
       "distribution": {
         "status": "REDISTRIBUTION_REVIEW_REQUIRED",
         "reason": "Per-app license text, upstream rights, asset rights and dependency obligations require individual review"
       },
       "unresolved_problems": [
-        "Author and upstream URL not yet extracted from application.fam/README metadata",
         "Per-app license text not yet read and SPDX identifier not confirmed",
         "Text strings have not yet been extracted for translation",
         "Asset provenance/license not individually verified",
         "Vendored dependency license compatibility not fully resolved"
       ],
       "deep_audit": {
-        "manifest_content_review": "NOT_REVIEWED",
-        "manifest_blob_sha": null,
+        "manifest_content_review": "CONTENT_FETCHED_METADATA_EXTRACTED",
+        "manifest_blob_sha": "d896fe84b3adc6cf7e837555aa58dc4fab927691",
         "upstream_url": null,
         "license_text_review": "NO_APP_ROOT_LICENSE_FOUND",
         "translation_decision": "REVIEW",
         "redistribution_decision": "REVIEW",
         "asset_rights": "REVIEW",
         "dependency_review": "REVIEW",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "declared_requires": [
+          "gui",
+          "dialogs"
+        ],
+        "fap_libs": [],
+        "fap_private_libs": []
       }
     },
     {
       "id": "nearby_files",
-      "name": null,
-      "author": null,
+      "name": "Nearby Files",
+      "author": "Stichoza",
       "upstream_url": null,
       "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe",
       "source_path": "base_pack/nearby_files",
@@ -10616,34 +10710,39 @@
           "base_pack/nearby_files/scenes/nearby_files_scene_menu.c",
           "base_pack/nearby_files/scenes/nearby_files_scene_start.c"
         ],
-        "reason": "application.fam and source text were not individually parsed in this structural pass; license and asset scope require per-app verification"
+        "reason": "Manifest metadata fetched; main source text extraction and full rights review remain incomplete."
       },
       "distribution": {
         "status": "REDISTRIBUTION_REVIEW_REQUIRED",
         "reason": "Per-app license text, upstream rights, asset rights and dependency obligations require individual review"
       },
       "unresolved_problems": [
-        "Author and upstream URL not yet extracted from application.fam/README metadata",
-        "Per-app license text not yet read and SPDX identifier not confirmed",
         "Text strings have not yet been extracted for translation",
         "Asset provenance/license not individually verified",
-        "Vendored dependency license compatibility not fully resolved"
+        "Vendored dependency license compatibility not fully resolved",
+        "MIT text fetched; scope across all source files/assets and third-party components remains unconfirmed."
       ],
       "deep_audit": {
-        "manifest_content_review": "NOT_REVIEWED",
-        "manifest_blob_sha": null,
+        "manifest_content_review": "CONTENT_FETCHED_METADATA_EXTRACTED",
+        "manifest_blob_sha": "d5ded47dc2a9bf7cff42848fda8761db63f9c6e2",
         "upstream_url": null,
-        "license_text_review": "NOT_CONTENT_REVIEWED",
+        "license_text_review": "TEXT_FETCHED_MIT_SCOPE_UNCONFIRMED",
         "translation_decision": "REVIEW",
         "redistribution_decision": "REVIEW",
         "asset_rights": "REVIEW",
         "dependency_review": "REVIEW",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "declared_requires": null,
+        "fap_libs": [],
+        "fap_private_libs": [
+          "minmea"
+        ],
+        "license_blob_sha": "261474a43868b1c0dd25472479f22adfd8e91f61"
       }
     },
     {
       "id": "nfc_eink",
-      "name": null,
+      "name": "NFC Eink Tags",
       "author": null,
       "upstream_url": null,
       "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe",
@@ -10779,29 +10878,31 @@
           "base_pack/nfc_eink/views/image_scroll.c",
           "base_pack/nfc_eink/views/image_scroll.h"
         ],
-        "reason": "application.fam and source text were not individually parsed in this structural pass; license and asset scope require per-app verification"
+        "reason": "Manifest metadata fetched; main source text extraction and full rights review remain incomplete."
       },
       "distribution": {
         "status": "REDISTRIBUTION_REVIEW_REQUIRED",
         "reason": "Per-app license text, upstream rights, asset rights and dependency obligations require individual review"
       },
       "unresolved_problems": [
-        "Author and upstream URL not yet extracted from application.fam/README metadata",
         "Per-app license text not yet read and SPDX identifier not confirmed",
         "Text strings have not yet been extracted for translation",
         "Asset provenance/license not individually verified",
         "Vendored dependency license compatibility not fully resolved"
       ],
       "deep_audit": {
-        "manifest_content_review": "NOT_REVIEWED",
-        "manifest_blob_sha": null,
+        "manifest_content_review": "CONTENT_FETCHED_METADATA_EXTRACTED",
+        "manifest_blob_sha": "af08b80a6e00858d2b5072fb0dfdcffa51bcb6b4",
         "upstream_url": null,
         "license_text_review": "NO_APP_ROOT_LICENSE_FOUND",
         "translation_decision": "REVIEW",
         "redistribution_decision": "REVIEW",
         "asset_rights": "REVIEW",
         "dependency_review": "REVIEW",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "declared_requires": null,
+        "fap_libs": [],
+        "fap_private_libs": []
       }
     },
     {
