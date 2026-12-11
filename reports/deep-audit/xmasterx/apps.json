@@ -23913,11 +23913,68 @@
       },
       "translation": {
         "status": "TRANSLATION_REVIEW_REQUIRED",
-        "text_candidates": [],
+        "text_candidates": [
+          {
+            "line": 103,
+            "source": "Metal Detector Help",
+            "candidate": "POMOC: DETEKTOR KOVU",
+            "approved": false,
+            "pixel_check": "pending"
+          },
+          {
+            "line": 106,
+            "source": "L/R: Adjust Sensitivity",
+            "candidate": "L/P: CITLIVOST",
+            "approved": false,
+            "pixel_check": "pending"
+          },
+          {
+            "line": 107,
+            "source": "OK: Cycle Alert Mode",
+            "candidate": "OK: ZMENA REZIMU",
+            "approved": false,
+            "pixel_check": "pending"
+          },
+          {
+            "line": 108,
+            "source": "Up/Down: Close Help",
+            "candidate": "NAHORU/DOLU: ZPET",
+            "approved": false,
+            "pixel_check": "pending"
+          },
+          {
+            "line": 109,
+            "source": "Detects metal via RFID freq",
+            "candidate": "HLEDA KOV PRES RFID",
+            "approved": false,
+            "pixel_check": "pending"
+          },
+          {
+            "line": 116,
+            "source": "Metal Detector",
+            "candidate": "DETEKTOR KOVU",
+            "approved": false,
+            "pixel_check": "pending"
+          },
+          {
+            "line": 138,
+            "source": "Sens: %u  Mode: %s",
+            "candidate": "CITL: %u  REZIM: %s",
+            "approved": false,
+            "pixel_check": "pending"
+          },
+          {
+            "line": 155,
+            "source": "Metal: %u",
+            "candidate": "KOV: %u",
+            "approved": false,
+            "pixel_check": "pending"
+          }
+        ],
         "candidate_source_files": [
           "non_catalog_apps/flipper-rfid-metal-detector/src/metal_detector.c"
         ],
-        "reason": "Manifest, representative source and license evidence were fetched; complete source/UI/dependency/asset review is still required."
+        "reason": "All UI string literals in the only application source file were reviewed and a Czech proposal was recorded. Source provenance and icon rights remain unresolved; no source changes or translation approval."
       },
       "distribution": {
         "status": "REDISTRIBUTION_REVIEW_REQUIRED",
