@@ -12,7 +12,7 @@
 - Complete recursive Git tree obtained at the pinned revision: 1,513 entries, `truncated: false`.
 - Exactly **577** `applications/**/manifest.yml` paths enumerated with their Git blob SHAs.
 - Category totals: Bluetooth 19, GPIO 131, Games 133, Infrared 32, Media 26, NFC 44, RFID 7, Sub-GHz 29, Tools 130, USB 24, iButton 2.
-- Manifest contents fetched and source origin/commit/subdirectory resolved for **21** apps; remaining **556** manifest contents have not yet been fetched. Root LICENSE checks remain at 11 apps.
+- Manifest contents fetched and source origin/commit/subdirectory resolved for **60** apps; remaining **517** manifest contents have not yet been fetched. Root LICENSE checks remain at 11 apps.
 
 ## Verified manifest semantics
 
