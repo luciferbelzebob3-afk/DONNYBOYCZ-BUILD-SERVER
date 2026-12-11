@@ -8,7 +8,7 @@
   "completeness": "INCOMPLETE",
   "counts": {
     "legacy_search_candidates": 95,
-    "exact_catalog_manifests_fetched": 51,
+    "exact_catalog_manifests_fetched": 61,
     "source_commits_partially_reviewed": 11,
     "source_commits_not_audited": 566,
     "fully_cleared_for_translation": 0,
@@ -17,10 +17,10 @@
     "unresolved": 95,
     "source_commits_with_license_file_checked": 11,
     "translation_license_candidates": 11,
-    "manifest_verified": 51,
+    "manifest_verified": 61,
     "catalog_manifest_paths_verified": 577,
-    "catalog_manifest_contents_fetched": 51,
-    "catalog_manifest_contents_pending": 526,
+    "catalog_manifest_contents_fetched": 61,
+    "catalog_manifest_contents_pending": 516,
     "unresolved_catalog_applications": 577
   },
   "methodology": [
@@ -4366,52 +4366,82 @@
       {
         "path": "applications/GPIO/fencing_testbox/manifest.yml",
         "git_blob_sha": "cb29fc831fd318785b27684d0269774abda4a2d9",
-        "manifest_content_status": "NOT_FETCHED"
+        "manifest_content_status": "FETCHED",
+        "upstream_origin": "https://github.com/aarjaneiro/fencing_testbox/",
+        "upstream_commit_sha": "58e4fad8796fc295ea9e7a8da72fa62db1d6b8fe",
+        "source_subdir": null
       },
       {
         "path": "applications/GPIO/flashlight/manifest.yml",
         "git_blob_sha": "a037faa8ca3990d4e995df9d195dbf756144003b",
-        "manifest_content_status": "NOT_FETCHED"
+        "manifest_content_status": "FETCHED",
+        "upstream_origin": "https://github.com/xMasterX/all-the-plugins.git",
+        "upstream_commit_sha": "1066d17ad1e8fbf75cea5c6612d79ba539ec8a33",
+        "source_subdir": "apps_source_code/flipper-flashlight"
       },
       {
         "path": "applications/GPIO/flip_downloader/manifest.yml",
         "git_blob_sha": "c72d17a115ba74f4b4e473b2f75242600f11e85c",
-        "manifest_content_status": "NOT_FETCHED"
+        "manifest_content_status": "FETCHED",
+        "upstream_origin": "https://github.com/jblanked/FlipDownloader.git",
+        "upstream_commit_sha": "c10a100400d014ac70a9d228ae395fcab2ee3635",
+        "source_subdir": null
       },
       {
         "path": "applications/GPIO/flip_gemini/manifest.yml",
         "git_blob_sha": "e17aa124493dd4751239ff43c0c62f09f97d8b73",
-        "manifest_content_status": "NOT_FETCHED"
+        "manifest_content_status": "FETCHED",
+        "upstream_origin": "https://github.com/jblanked/FlipGemini.git",
+        "upstream_commit_sha": "64ea22ca7321e1b895a7868f63ab6cf9491e76db",
+        "source_subdir": null
       },
       {
         "path": "applications/GPIO/flip_library/manifest.yml",
         "git_blob_sha": "8c844392ac420301df0fb2a3fdb4001b71c3d0b7",
-        "manifest_content_status": "NOT_FETCHED"
+        "manifest_content_status": "FETCHED",
+        "upstream_origin": "https://github.com/jblanked/FlipLibrary.git",
+        "upstream_commit_sha": "f2643329da52b4448ff6b05181d9f9350bb06a02",
+        "source_subdir": null
       },
       {
         "path": "applications/GPIO/flip_map/manifest.yml",
         "git_blob_sha": "01e0476bd165341bdd4d648123731c3e92f31491",
-        "manifest_content_status": "NOT_FETCHED"
+        "manifest_content_status": "FETCHED",
+        "upstream_origin": "https://github.com/jblanked/FlipMap.git",
+        "upstream_commit_sha": "a931e36bdfff56ea8b2c908e116036ec288f9b4a",
+        "source_subdir": null
       },
       {
         "path": "applications/GPIO/flip_rpi/manifest.yml",
         "git_blob_sha": "bb20af0c6ca7992564d994ed095e8e4a625c102b",
-        "manifest_content_status": "NOT_FETCHED"
+        "manifest_content_status": "FETCHED",
+        "upstream_origin": "https://github.com/jblanked/FlipRPI.git",
+        "upstream_commit_sha": "7626374166230db1034f9a00f01c1c53639dd781",
+        "source_subdir": null
       },
       {
         "path": "applications/GPIO/flip_social/manifest.yml",
         "git_blob_sha": "7126410b6de667604b2cb1e4345b1e14e1674a59",
-        "manifest_content_status": "NOT_FETCHED"
+        "manifest_content_status": "FETCHED",
+        "upstream_origin": "https://github.com/jblanked/FlipSocial.git",
+        "upstream_commit_sha": "195976895a37dcd076c1a69c914de51fdac836eb",
+        "source_subdir": null
       },
       {
         "path": "applications/GPIO/flip_telegram/manifest.yml",
         "git_blob_sha": "b531b72e80438433068204c5efdd9c2e67873161",
-        "manifest_content_status": "NOT_FETCHED"
+        "manifest_content_status": "FETCHED",
+        "upstream_origin": "https://github.com/jblanked/FlipTelegram.git",
+        "upstream_commit_sha": "8a0a8a5672c33bd6cdf264b11da749696e35e342",
+        "source_subdir": null
       },
       {
         "path": "applications/GPIO/flip_trader/manifest.yml",
         "git_blob_sha": "ff99703ca1284cb593d3e8460975ff2d27cc5f9f",
-        "manifest_content_status": "NOT_FETCHED"
+        "manifest_content_status": "FETCHED",
+        "upstream_origin": "https://github.com/jblanked/FlipTrader.git",
+        "upstream_commit_sha": "1717a8ac7e916bd7a246b79971a5d602e018faf6",
+        "source_subdir": null
       },
       {
         "path": "applications/GPIO/flip_weather/manifest.yml",
@@ -7050,8 +7080,8 @@
       }
     ],
     "manifest_content_status_counts": {
-      "fetched": 51,
-      "not_fetched": 526
+      "fetched": 61,
+      "not_fetched": 516
     }
   }
 }
