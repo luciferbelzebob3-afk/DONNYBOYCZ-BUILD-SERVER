@@ -8,19 +8,22 @@
   "completeness": "INCOMPLETE",
   "counts": {
     "legacy_search_candidates": 95,
-    "exact_catalog_manifests_fetched": 1,
+    "exact_catalog_manifests_fetched": 11,
     "source_commits_partially_reviewed": 1,
-    "source_commits_not_audited": 94,
+    "source_commits_not_audited": 85,
     "fully_cleared_for_translation": 0,
     "translation_source_text_candidates": 1,
     "redistribution_fully_cleared": 0,
-    "unresolved": 95
+    "unresolved": 95,
+    "source_commits_with_license_file_checked": 10,
+    "translation_license_candidates": 10
   },
   "methodology": [
     "Manifest discovery is not exhaustive: 95 inherited Code Search candidates are not treated as the complete catalog inventory.",
     "A manifest's origin, commit_sha and optional subdir define the source revision and source root; catalog licensing is not inherited by app code.",
     "A missing file response is recorded as not found at the queried path, not proof that no equivalent notice exists elsewhere.",
-    "Git blob SHA values are recorded as returned by GitHub; they are not SHA-256 digests."
+    "Git blob SHA values are recorded as returned by GitHub; they are not SHA-256 digests.",
+    "Ten upstream repositories (including HAM) now have root LICENSE files fetched at manifest-pinned commits. This is a license-file check only, not a complete source/dependency/asset audit."
   ],
   "applications": [
     {
@@ -126,16 +129,31 @@
         "status": "NOT_AUDITED",
         "evidence": []
       },
-      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
-      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "translation_status": "TRANSLATION_CANDIDATE_LICENSE_CONDITIONS",
+      "redistribution_status": "REVIEW_REQUIRED_FULL_PACKAGE",
       "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
-      "audit_status": "NOT_AUDITED",
+      "audit_status": "SOURCE_LICENSE_VERIFIED_PARTIAL_AUDIT",
       "manifest_verified": false,
       "source_commit_verified": false,
       "manifest_blob_sha": null,
       "source_subdir": null,
-      "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "license_conclusion": "AGPL-3.0-only",
+      "evidence": [
+        {
+          "kind": "catalog_manifest",
+          "revision": "40bb074ceff19981ebf0936eb751c43b101224a7",
+          "path": "applications/NFC/dfc/manifest.yml",
+          "git_blob_sha": "976e961f0dbf48a5e6eb175b6c7e630c477590ba",
+          "url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/NFC/dfc/manifest.yml"
+        },
+        {
+          "kind": "upstream_license",
+          "revision": "c0fc24e66d843f6f7706ec544c61774cf764efb0",
+          "path": "LICENSE",
+          "git_blob_sha": "5806edf5c3256d384e26cf1f0eb7c0edf4924f78",
+          "url": "https://github.com/cindersocket/dfc-flipper/blob/c0fc24e66d843f6f7706ec544c61774cf764efb0/LICENSE"
+        }
+      ]
     },
     {
       "name": "seos",
@@ -165,16 +183,31 @@
         "status": "NOT_AUDITED",
         "evidence": []
       },
-      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
-      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "translation_status": "TRANSLATION_CANDIDATE_LICENSE_CONDITIONS",
+      "redistribution_status": "REVIEW_REQUIRED_FULL_PACKAGE",
       "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
-      "audit_status": "NOT_AUDITED",
+      "audit_status": "SOURCE_LICENSE_VERIFIED_PARTIAL_AUDIT",
       "manifest_verified": false,
       "source_commit_verified": false,
       "manifest_blob_sha": null,
       "source_subdir": null,
-      "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "license_conclusion": "AGPL-3.0-only",
+      "evidence": [
+        {
+          "kind": "catalog_manifest",
+          "revision": "40bb074ceff19981ebf0936eb751c43b101224a7",
+          "path": "applications/NFC/seos/manifest.yml",
+          "git_blob_sha": "69e07bdcb6d5a54ef426efef9baa3f89d82e1e98",
+          "url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/NFC/seos/manifest.yml"
+        },
+        {
+          "kind": "upstream_license",
+          "revision": "790612c25288e754802adb749db1b93807d37a77",
+          "path": "LICENSE",
+          "git_blob_sha": "fb17bc5b233f663d876d3ce1aae537966e3d3c15",
+          "url": "https://github.com/bettse/seos_compatible/blob/790612c25288e754802adb749db1b93807d37a77/LICENSE"
+        }
+      ]
     },
     {
       "name": "fcom",
@@ -204,16 +237,31 @@
         "status": "NOT_AUDITED",
         "evidence": []
       },
-      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
-      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "translation_status": "TRANSLATION_CANDIDATE_LICENSE_CONDITIONS",
+      "redistribution_status": "REVIEW_REQUIRED_FULL_PACKAGE",
       "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
-      "audit_status": "NOT_AUDITED",
+      "audit_status": "SOURCE_LICENSE_VERIFIED_PARTIAL_AUDIT",
       "manifest_verified": false,
       "source_commit_verified": false,
       "manifest_blob_sha": null,
       "source_subdir": null,
-      "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "license_conclusion": "GPL-3.0-only",
+      "evidence": [
+        {
+          "kind": "catalog_manifest",
+          "revision": "40bb074ceff19981ebf0936eb751c43b101224a7",
+          "path": "applications/GPIO/fcom/manifest.yml",
+          "git_blob_sha": "7200fc53b28f182b633d07c9ccc1c904f471d7ff",
+          "url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/GPIO/fcom/manifest.yml"
+        },
+        {
+          "kind": "upstream_license",
+          "revision": "36fd7080ba98871b50ae6925feb50826dd8d3c7f",
+          "path": "LICENSE",
+          "git_blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+          "url": "https://github.com/TylerWilley/flipper-f-com/blob/36fd7080ba98871b50ae6925feb50826dd8d3c7f/LICENSE"
+        }
+      ]
     },
     {
       "name": "atm",
@@ -243,16 +291,31 @@
         "status": "NOT_AUDITED",
         "evidence": []
       },
-      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
-      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "translation_status": "TRANSLATION_CANDIDATE_LICENSE_CONDITIONS",
+      "redistribution_status": "REVIEW_REQUIRED_FULL_PACKAGE",
       "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
-      "audit_status": "NOT_AUDITED",
+      "audit_status": "SOURCE_LICENSE_VERIFIED_PARTIAL_AUDIT",
       "manifest_verified": false,
       "source_commit_verified": false,
       "manifest_blob_sha": null,
       "source_subdir": null,
-      "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "license_conclusion": "MIT",
+      "evidence": [
+        {
+          "kind": "catalog_manifest",
+          "revision": "40bb074ceff19981ebf0936eb751c43b101224a7",
+          "path": "applications/Media/atm/manifest.yml",
+          "git_blob_sha": "43c695747b427fca85318f73967f77315ef9acfd",
+          "url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/Media/atm/manifest.yml"
+        },
+        {
+          "kind": "upstream_license",
+          "revision": "ef2250c528edeecd3b92643017a3d81ca0fb3403",
+          "path": "LICENSE",
+          "git_blob_sha": "beb6c02529a2c9b1324fa96c6988f0ca0bda8b8e",
+          "url": "https://github.com/apfxtech/FlipperATM/blob/ef2250c528edeecd3b92643017a3d81ca0fb3403/LICENSE"
+        }
+      ]
     },
     {
       "name": "mfkey",
@@ -282,16 +345,31 @@
         "status": "NOT_AUDITED",
         "evidence": []
       },
-      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
-      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "translation_status": "TRANSLATION_CANDIDATE_LICENSE_CONDITIONS",
+      "redistribution_status": "REVIEW_REQUIRED_FULL_PACKAGE",
       "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
-      "audit_status": "NOT_AUDITED",
+      "audit_status": "SOURCE_LICENSE_VERIFIED_PARTIAL_AUDIT",
       "manifest_verified": false,
       "source_commit_verified": false,
       "manifest_blob_sha": null,
-      "source_subdir": null,
-      "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "source_subdir": "mfkey",
+      "license_conclusion": "GPL-3.0-only",
+      "evidence": [
+        {
+          "kind": "catalog_manifest",
+          "revision": "40bb074ceff19981ebf0936eb751c43b101224a7",
+          "path": "applications/NFC/mfkey/manifest.yml",
+          "git_blob_sha": "92ca288b1c10afd808eecab960a45be0d6b084dd",
+          "url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/NFC/mfkey/manifest.yml"
+        },
+        {
+          "kind": "upstream_license",
+          "revision": "223db798266e8fcd1eedf772ecee675bf4db2f2c",
+          "path": "LICENSE",
+          "git_blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+          "url": "https://github.com/flipperdevices/flipperzero-good-faps/blob/223db798266e8fcd1eedf772ecee675bf4db2f2c/LICENSE"
+        }
+      ]
     },
     {
       "name": "weebo",
@@ -321,16 +399,31 @@
         "status": "NOT_AUDITED",
         "evidence": []
       },
-      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
-      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "translation_status": "TRANSLATION_CANDIDATE_LICENSE_CONDITIONS",
+      "redistribution_status": "REVIEW_REQUIRED_FULL_PACKAGE",
       "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
-      "audit_status": "NOT_AUDITED",
+      "audit_status": "SOURCE_LICENSE_VERIFIED_PARTIAL_AUDIT",
       "manifest_verified": false,
       "source_commit_verified": false,
       "manifest_blob_sha": null,
       "source_subdir": null,
-      "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "license_conclusion": "GPL-3.0-only",
+      "evidence": [
+        {
+          "kind": "catalog_manifest",
+          "revision": "40bb074ceff19981ebf0936eb751c43b101224a7",
+          "path": "applications/NFC/weebo/manifest.yml",
+          "git_blob_sha": "87c786f1064420f601dd1691a9ff5580cf530a44",
+          "url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/NFC/weebo/manifest.yml"
+        },
+        {
+          "kind": "upstream_license",
+          "revision": "c22ef9edd1452ddf96dbd607849d72706094c472",
+          "path": "LICENSE",
+          "git_blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+          "url": "https://github.com/bettse/weebo/blob/c22ef9edd1452ddf96dbd607849d72706094c472/LICENSE"
+        }
+      ]
     },
     {
       "name": "emrtd",
@@ -360,16 +453,31 @@
         "status": "NOT_AUDITED",
         "evidence": []
       },
-      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
-      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "translation_status": "TRANSLATION_CANDIDATE_LICENSE_CONDITIONS",
+      "redistribution_status": "REVIEW_REQUIRED_FULL_PACKAGE",
       "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
-      "audit_status": "NOT_AUDITED",
+      "audit_status": "SOURCE_LICENSE_VERIFIED_PARTIAL_AUDIT",
       "manifest_verified": false,
       "source_commit_verified": false,
       "manifest_blob_sha": null,
       "source_subdir": null,
-      "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "license_conclusion": "MIT",
+      "evidence": [
+        {
+          "kind": "catalog_manifest",
+          "revision": "40bb074ceff19981ebf0936eb751c43b101224a7",
+          "path": "applications/NFC/emrtd/manifest.yml",
+          "git_blob_sha": "da5632c60cfcf827d7baf44c063a5a30946db010",
+          "url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/NFC/emrtd/manifest.yml"
+        },
+        {
+          "kind": "upstream_license",
+          "revision": "6790427cc4ee5e86fadab9914a3d19362c20306b",
+          "path": "LICENSE",
+          "git_blob_sha": "34ec11917dc56f7da9e209d0838e35824a69159c",
+          "url": "https://github.com/filipsedivy/emrtd-flipperzero/blob/6790427cc4ee5e86fadab9914a3d19362c20306b/LICENSE"
+        }
+      ]
     },
     {
       "name": "pod",
@@ -399,16 +507,31 @@
         "status": "NOT_AUDITED",
         "evidence": []
       },
-      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
-      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "translation_status": "TRANSLATION_CANDIDATE_LICENSE_CONDITIONS",
+      "redistribution_status": "REVIEW_REQUIRED_FULL_PACKAGE",
       "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
-      "audit_status": "NOT_AUDITED",
+      "audit_status": "SOURCE_LICENSE_VERIFIED_PARTIAL_AUDIT",
       "manifest_verified": false,
       "source_commit_verified": false,
       "manifest_blob_sha": null,
       "source_subdir": null,
-      "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "license_conclusion": "MIT",
+      "evidence": [
+        {
+          "kind": "catalog_manifest",
+          "revision": "40bb074ceff19981ebf0936eb751c43b101224a7",
+          "path": "applications/Games/pod/manifest.yml",
+          "git_blob_sha": "de8e094a82863c97a86ace7bbdd2885df74d5199",
+          "url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/Games/pod/manifest.yml"
+        },
+        {
+          "kind": "upstream_license",
+          "revision": "bc7fadc8abd9431216324ed5af806bcc479ea8f1",
+          "path": "LICENSE",
+          "git_blob_sha": "d75e27c80d2fac662fd3c1e4b54b3b6232f50d97",
+          "url": "https://github.com/thecoolguy2001/flipper-pod/blob/bc7fadc8abd9431216324ed5af806bcc479ea8f1/LICENSE"
+        }
+      ]
     },
     {
       "name": "passy",
@@ -438,16 +561,31 @@
         "status": "NOT_AUDITED",
         "evidence": []
       },
-      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
-      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "translation_status": "TRANSLATION_CANDIDATE_LICENSE_CONDITIONS",
+      "redistribution_status": "REVIEW_REQUIRED_FULL_PACKAGE",
       "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
-      "audit_status": "NOT_AUDITED",
+      "audit_status": "SOURCE_LICENSE_VERIFIED_PARTIAL_AUDIT",
       "manifest_verified": false,
       "source_commit_verified": false,
       "manifest_blob_sha": null,
       "source_subdir": null,
-      "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "license_conclusion": "GPL-3.0-only",
+      "evidence": [
+        {
+          "kind": "catalog_manifest",
+          "revision": "40bb074ceff19981ebf0936eb751c43b101224a7",
+          "path": "applications/NFC/passy/manifest.yml",
+          "git_blob_sha": "c58dd8b4e2312c153e5bb3429134c4954807e530",
+          "url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/NFC/passy/manifest.yml"
+        },
+        {
+          "kind": "upstream_license",
+          "revision": "84820206d440499d4c4cdd40a95aa2f51f2993f2",
+          "path": "LICENSE",
+          "git_blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+          "url": "https://github.com/bettse/passy/blob/84820206d440499d4c4cdd40a95aa2f51f2993f2/LICENSE"
+        }
+      ]
     },
     {
       "name": "ublox",
@@ -477,16 +615,31 @@
         "status": "NOT_AUDITED",
         "evidence": []
       },
-      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
-      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "translation_status": "TRANSLATION_CANDIDATE_LICENSE_CONDITIONS",
+      "redistribution_status": "REVIEW_REQUIRED_FULL_PACKAGE",
       "blocking_reason": "Licence aplikácie ani práv k assetům nebyla ověřena v původním repozitáři na uvedeném commitu. Manifest katalogu není licencí aplikace.",
-      "audit_status": "NOT_AUDITED",
+      "audit_status": "SOURCE_LICENSE_VERIFIED_PARTIAL_AUDIT",
       "manifest_verified": false,
       "source_commit_verified": false,
       "manifest_blob_sha": null,
       "source_subdir": null,
-      "license_conclusion": "UNKNOWN",
-      "evidence": []
+      "license_conclusion": "GPL-3.0-only",
+      "evidence": [
+        {
+          "kind": "catalog_manifest",
+          "revision": "40bb074ceff19981ebf0936eb751c43b101224a7",
+          "path": "applications/GPIO/ublox/manifest.yml",
+          "git_blob_sha": "6ea42e95dc04a257d8979d9f75364d29ba4dd255",
+          "url": "https://github.com/flipperdevices/flipper-application-catalog/blob/40bb074ceff19981ebf0936eb751c43b101224a7/applications/GPIO/ublox/manifest.yml"
+        },
+        {
+          "kind": "upstream_license",
+          "revision": "1f47a5a8badd74a1d079eb7f0d1b10fb701e5fac",
+          "path": "LICENSE",
+          "git_blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+          "url": "https://github.com/liamhays/ublox/blob/1f47a5a8badd74a1d079eb7f0d1b10fb701e5fac/LICENSE"
+        }
+      ]
     },
     {
       "name": "quac",
