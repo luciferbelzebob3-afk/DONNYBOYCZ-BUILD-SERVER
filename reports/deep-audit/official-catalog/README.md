@@ -9,7 +9,7 @@
 - Existing baseline: PR #2, branch `work/audit-official-catalog`
 - New work branch: `work/deep-audit-official-catalog`
 - 95 inherited Code Search entries retained as candidate index only.
-- Exactly 1 catalog manifest fetched in this pass; 1 upstream app commit partially reviewed.
+- Initial pass: 1 catalog manifest (HAM) and its upstream app commit partially reviewed. Supplemental pass: 10 additional catalog manifests and their manifest-pinned upstream root LICENSE files fetched; cumulative verified total is 11 manifests and 11 root LICENSE checks.
 - A complete recursive tree listing was not obtained. Therefore the actual catalog manifest count is **unknown**; 95 is not asserted as complete.
 
 ## Verified manifest semantics
