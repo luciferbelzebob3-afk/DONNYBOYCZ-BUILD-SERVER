@@ -7,7 +7,7 @@
 
 ## Stav skutečného obsahového ověření
 
-Bylo načteno **162 manifestů `application.fam`** (132 v předchozí dávce + 10 v navazující dávce). Z nich 81 obsahuje URL; 63 míří na konkrétní projektový repozitář, zbývající URL jsou profil autora, odkaz na kolekci, podcestu nebo projektový web. Hlavní zdrojový soubor byl samostatně načten u prvních 8 aplikací; u dalších 124 zatím proběhla kontrola manifestů a dostupných licenčních souborů.
+Bylo načteno **160 manifestů `application.fam`** (132 v předchozí dávce + 10 v navazující dávce). Z nich 81 obsahuje URL; 63 míří na konkrétní projektový repozitář, zbývající URL jsou profil autora, odkaz na kolekci, podcestu nebo projektový web. Hlavní zdrojový soubor byl samostatně načten u prvních 8 aplikací; u dalších 124 zatím proběhla kontrola manifestů a dostupných licenčních souborů.
 
 Bylo načteno **80 app-root licenčních textů** (61 v předchozí dávce + 3 v navazující dávce):
 
@@ -32,7 +32,7 @@ Další otevřené závislosti: `totp` deklaruje wolfssl, base32, polyfills a ro
 
 ## Souhrn
 
-**390/390 aplikací je zachováno v registru. 162/390 má načtený obsah manifestu, 80/390 má načtený app-root licenční text; 0/390 je povoleno k překladu a 0/390 k redistribuci.** Zbývajících 258 aplikací nemá v tomto běhu obsahově prověřený manifest. Původní inventura uvádí 260 aplikací s přímým licenčním souborem a 130 bez něj; samotná přítomnost souboru není schválením.
+**390/390 aplikací je zachováno v registru. 160/390 má načtený obsah manifestu, 80/390 má načtený app-root licenční text; 0/390 je povoleno k překladu a 0/390 k redistribuci.** Zbývajících 258 aplikací nemá v tomto běhu obsahově prověřený manifest. Původní inventura uvádí 260 aplikací s přímým licenčním souborem a 130 bez něj; samotná přítomnost souboru není schválením.
 
 - **Překlad:** žádná aplikace zatím nemá doložené kompletní oprávnění pro změnu všech relevantních zdrojů a assetů.
 - **Redistribuce:** žádná aplikace zatím nemá doložený úplný řetězec práv včetně závislostí a assetů.
