@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "audit_scope": "INCOMPLETE — complete recursive inventory of 577 catalog manifest paths is verified; 11 manifest contents and pinned source licenses reviewed; 566 manifest contents and corresponding source commits remain to be audited.",
+  "audit_scope": "INCOMPLETE — complete recursive inventory of 577 catalog manifest paths is verified; 21 manifest contents and 11 upstream root licenses reviewed; 556 manifest contents and 566 source-license reviews remain pending.",
   "catalog_repository": "flipperdevices/flipper-application-catalog",
   "catalog_revision": "40bb074ceff19981ebf0936eb751c43b101224a7",
   "catalog_readme_blob_sha": "934527c7dde9568393d4c39847cebd8e83948b72",
@@ -8,19 +8,20 @@
   "completeness": "INCOMPLETE",
   "counts": {
     "legacy_search_candidates": 95,
-    "exact_catalog_manifests_fetched": 11,
+    "exact_catalog_manifests_fetched": 21,
     "source_commits_partially_reviewed": 11,
-    "source_commits_not_audited": 84,
+    "source_commits_not_audited": 566,
     "fully_cleared_for_translation": 0,
     "translation_source_text_candidates": 11,
     "redistribution_fully_cleared": 0,
     "unresolved": 95,
     "source_commits_with_license_file_checked": 11,
     "translation_license_candidates": 11,
-    "manifest_verified": 11,
+    "manifest_verified": 21,
     "catalog_manifest_paths_verified": 577,
     "catalog_manifest_contents_fetched": 21,
-    "catalog_manifest_contents_pending": 556
+    "catalog_manifest_contents_pending": 556,
+    "unresolved_catalog_applications": 577
   },
   "methodology": [
     "Manifest discovery is not exhaustive: 95 inherited Code Search candidates are not treated as the complete catalog inventory.",
