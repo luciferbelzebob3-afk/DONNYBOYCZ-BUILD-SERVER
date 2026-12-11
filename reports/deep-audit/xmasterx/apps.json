@@ -14,10 +14,10 @@
     "applications_with_resolved_upstream": 67,
     "translation_allowed": 0,
     "redistribution_allowed": 0,
-    "source_files_fetched": 26,
+    "source_files_fetched": 36,
     "applications_with_manifest_url_metadata": 85
   },
-  "limitations": "This register preserves all 390 inventory records. 180 distinct application.fam files belonging to inventoried applications and 93 app-root license texts have been fetched and reviewed at the pinned collection commit. Main source content was fetched for 16 applications. The dependency register separately records one additional App() plugin declaration nested in the POCSAG manifest. This is not a complete per-app audit: upstream provenance, full source scope, dependencies, assets and UI strings remain under review. Root GPL-3.0 is not inherited.",
+  "limitations": "This register preserves all 390 inventory records. 180 distinct application.fam files, 93 app-root license texts and main source files for 36 applications have been fetched at the pinned collection commit. For the ten latest sources, full files were fetched and the first eight lines checked for license notices; this does not establish full source provenance or license coverage. The dependency register separately records one additional App() plugin declaration nested in the POCSAG manifest. Upstream provenance, full source scope, dependencies, assets and UI strings remain under review. Root GPL-3.0 is not inherited.",
   "applications": [
     {
       "id": "4inrow_game",
@@ -19664,7 +19664,10 @@
           "notification"
         ],
         "fap_libs": [],
-        "license_blob_sha": null
+        "license_blob_sha": null,
+        "main_source_path": "non_catalog_apps/battery_reader/src/main.c",
+        "main_source_blob_sha": "f61700ed67796d2d4c672126691993cdc642b7d4",
+        "source_content_review": "FULL_FILE_FETCHED; FIRST_8_LINES_CHECKED_FOR_NOTICE_HEADER; NOT_FULL_SOURCE_AUDIT"
       }
     },
     {
@@ -20039,7 +20042,10 @@
         "fap_libs": [
           "ble_profile"
         ],
-        "license_blob_sha": null
+        "license_blob_sha": null,
+        "main_source_path": "non_catalog_apps/bt_hid_kodi/hid.c",
+        "main_source_blob_sha": "987af69b9bd0d9ec176dfded54c08452ac80ec1d",
+        "source_content_review": "FULL_FILE_FETCHED; FIRST_8_LINES_CHECKED_FOR_NOTICE_HEADER; NOT_FULL_SOURCE_AUDIT"
       }
     },
     {
@@ -20137,7 +20143,10 @@
           "dolphin"
         ],
         "fap_libs": [],
-        "license_blob_sha": null
+        "license_blob_sha": null,
+        "main_source_path": "non_catalog_apps/calendar/calendar.c",
+        "main_source_blob_sha": "d231c774256a109326e60c567e3f9bd53ac05ae9",
+        "source_content_review": "FULL_FILE_FETCHED; FIRST_8_LINES_CHECKED_FOR_NOTICE_HEADER; NOT_FULL_SOURCE_AUDIT"
       }
     },
     {
@@ -20358,7 +20367,10 @@
           "dialogs"
         ],
         "fap_libs": [],
-        "license_blob_sha": null
+        "license_blob_sha": null,
+        "main_source_path": "non_catalog_apps/can_tools/cantools_app.c",
+        "main_source_blob_sha": "15122b785416d3e388ef45789c2288e2421a28c1",
+        "source_content_review": "FULL_FILE_FETCHED; FIRST_8_LINES_CHECKED_FOR_NOTICE_HEADER; NOT_FULL_SOURCE_AUDIT"
       }
     },
     {
@@ -20756,7 +20768,10 @@
           "gui"
         ],
         "fap_libs": [],
-        "license_blob_sha": "61361ecc7aa0d535aeff6bff32610970874c895b"
+        "license_blob_sha": "61361ecc7aa0d535aeff6bff32610970874c895b",
+        "main_source_path": "non_catalog_apps/chess/flipchess.c",
+        "main_source_blob_sha": "ef8138baa9a6b84d442ed693ec92c3760c15e4ff",
+        "source_content_review": "FULL_FILE_FETCHED; FIRST_8_LINES_CHECKED_FOR_NOTICE_HEADER; NOT_FULL_SOURCE_AUDIT"
       }
     },
     {
@@ -20823,7 +20838,10 @@
           "gui"
         ],
         "fap_libs": [],
-        "license_blob_sha": null
+        "license_blob_sha": null,
+        "main_source_path": "non_catalog_apps/chess_clock/chess_clock.c",
+        "main_source_blob_sha": "f105f06993f7e300e0e36b50f6ec53f007a59c40",
+        "source_content_review": "FULL_FILE_FETCHED; FIRST_8_LINES_CHECKED_FOR_NOTICE_HEADER; NOT_FULL_SOURCE_AUDIT"
       }
     },
     {
@@ -20999,7 +21017,10 @@
         "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
         "declared_requires": [],
         "fap_libs": [],
-        "license_blob_sha": "0db4b5b1d928cac138f22cc5b2eb206f11c39e95"
+        "license_blob_sha": "0db4b5b1d928cac138f22cc5b2eb206f11c39e95",
+        "main_source_path": "non_catalog_apps/chief_cooker/chief_cooker.cpp",
+        "main_source_blob_sha": "8f0a0b1f9d5a888d3f061aeb3a0e4eeb72758883",
+        "source_content_review": "FULL_FILE_FETCHED; FIRST_8_LINES_CHECKED_FOR_NOTICE_HEADER; NOT_FULL_SOURCE_AUDIT"
       }
     },
     {
@@ -21076,7 +21097,10 @@
           "gui"
         ],
         "fap_libs": [],
-        "license_blob_sha": "a344236100004cf67e6a3ef06f65d7d354868950"
+        "license_blob_sha": "a344236100004cf67e6a3ef06f65d7d354868950",
+        "main_source_path": "non_catalog_apps/citybloxx/citybloxx.c",
+        "main_source_blob_sha": "5dd017463002215951cc7b5972be530e65242792",
+        "source_content_review": "FULL_FILE_FETCHED; FIRST_8_LINES_CHECKED_FOR_NOTICE_HEADER; NOT_FULL_SOURCE_AUDIT"
       }
     },
     {
@@ -21146,7 +21170,10 @@
         "fap_libs": [
           "ble_profile"
         ],
-        "license_blob_sha": null
+        "license_blob_sha": null,
+        "main_source_path": "non_catalog_apps/claude_remote_ble/claude_remote.c",
+        "main_source_blob_sha": "c354a934406374450d80ed98bfe7d46d75710a83",
+        "source_content_review": "FULL_FILE_FETCHED; FIRST_8_LINES_CHECKED_FOR_NOTICE_HEADER; NOT_FULL_SOURCE_AUDIT"
       }
     },
     {
@@ -21217,7 +21244,10 @@
           "gui"
         ],
         "fap_libs": [],
-        "license_blob_sha": null
+        "license_blob_sha": null,
+        "main_source_path": "non_catalog_apps/coffee_eeprom/coffee_eeprom.c",
+        "main_source_blob_sha": "8b64d87aea3ec2f0feae71ed861dce94bd968eca",
+        "source_content_review": "FULL_FILE_FETCHED; FIRST_8_LINES_CHECKED_FOR_NOTICE_HEADER; NOT_FULL_SOURCE_AUDIT"
       }
     },
     {
