@@ -104,3 +104,10 @@ Aktuální obsah tří hloubkových auditů byl znovu načten přímo z jejich v
 - Komunitní audit: načtení .gitsubtree dokládá deklarovaný původ, nikoli přesný commit ani shodu obsahu. Názvové shody nejsou důkaz duplicit.
 
 Vstupy nejsou připravené k bezpečnému sloučení do normalizovaného katalogu: každý zdrojový audit má neúplné důkazy a odlišnou datovou strukturu. Normalizátor ani testy nebyly spuštěny. Bez buildů, Actions a merge.
+
+
+### xMasterX – čtvrtá dávka
+
+Na větvi work/deep-audit-xmasterx byla doplněna čtvrtá dávka deseti aplikací: Allstar Firefly, AmiTool, BadUSB MSC, Ballu, BarCode ScannerE, Better Mouse, Bounce, CAN Commander, Carrier a CFS Tag Writer+. U všech deseti byly načteny manifest, app-root LICENSE a jeden hlavní zdrojový soubor. Licence: 5× GPL-3.0 a 5× MIT. Zaznamenány byly deklarované závislosti a čtyři přímé GitHub URL z manifestů. Ballu a Carrier sdílejí stejný blob MIT licence, který zároveň uvádí třetí licence LGPL-2.1 a ESPHome MIT/GPLv3; jejich skutečné pokrytí zdrojů zůstává otevřené.
+
+Aktuální počty po dávce: 170/390 manifestů, 90/390 app-root licencí, 26 hlavních zdrojových souborů, 171 záznamů závislostí (včetně vnořeného pluginu pocsag_pager_send). Detailní dependency review 0/390, uzavřená práva k assetům 0/390, překlad ALLOWED 0, redistribuce ALLOWED 0.
