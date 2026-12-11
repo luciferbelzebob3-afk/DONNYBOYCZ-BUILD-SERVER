@@ -8,16 +8,16 @@
   },
   "counts": {
     "applications": 390,
-    "manifest_contents_fetched": 170,
-    "license_texts_fetched": 90,
-    "applications_with_verified_license_text": 90,
+    "manifest_contents_fetched": 180,
+    "license_texts_fetched": 93,
+    "applications_with_verified_license_text": 93,
     "applications_with_resolved_upstream": 67,
     "translation_allowed": 0,
     "redistribution_allowed": 0,
     "source_files_fetched": 26,
     "applications_with_manifest_url_metadata": 85
   },
-  "limitations": "This register preserves all 390 inventory records. 160 distinct application.fam files belonging to inventoried applications and 80 app-root license texts have been fetched and reviewed at the pinned collection commit. Main source content was fetched for 16 applications. The dependency register separately records one additional App() plugin declaration nested in the POCSAG manifest. This is not a complete per-app audit: upstream provenance, full source scope, dependencies, assets and UI strings remain under review. Root GPL-3.0 is not inherited.",
+  "limitations": "This register preserves all 390 inventory records. 180 distinct application.fam files belonging to inventoried applications and 93 app-root license texts have been fetched and reviewed at the pinned collection commit. Main source content was fetched for 16 applications. The dependency register separately records one additional App() plugin declaration nested in the POCSAG manifest. This is not a complete per-app audit: upstream provenance, full source scope, dependencies, assets and UI strings remain under review. Root GPL-3.0 is not inherited.",
   "applications": [
     {
       "id": "4inrow_game",
@@ -19577,9 +19577,9 @@
     },
     {
       "id": "battery_reader",
-      "name": null,
-      "author": null,
-      "upstream_url": null,
+      "name": "I2C BMS Reader",
+      "author": "gazirov",
+      "upstream_url": "https://github.com/gazirov/battery_reader",
       "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe",
       "source_path": "non_catalog_apps/battery_reader",
       "application_manifest": "non_catalog_apps/battery_reader/application.fam",
@@ -19648,15 +19648,21 @@
         "Vendored dependency license compatibility not fully resolved"
       ],
       "deep_audit": {
-        "manifest_content_review": "NOT_REVIEWED",
-        "manifest_blob_sha": null,
-        "upstream_url": null,
+        "manifest_content_review": "CONTENT_FETCHED_METADATA_EXTRACTED",
+        "manifest_blob_sha": "382f30d0306393144e59d71d2aefdc2b8f79fea9",
+        "upstream_url": "https://github.com/gazirov/battery_reader",
         "license_text_review": "NO_APP_ROOT_LICENSE_FOUND",
         "translation_decision": "REVIEW",
         "redistribution_decision": "REVIEW",
         "asset_rights": "REVIEW",
         "dependency_review": "REVIEW",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "declared_requires": [
+          "gui",
+          "notification"
+        ],
+        "fap_libs": [],
+        "license_blob_sha": null
       }
     },
     {
@@ -19942,9 +19948,9 @@
     },
     {
       "id": "bt_hid_kodi",
-      "name": null,
-      "author": null,
-      "upstream_url": null,
+      "name": "BT Remote for Kodi",
+      "author": "coded-with-claws",
+      "upstream_url": "https://github.com/coded-with-claws/flipperzero-tools/tree/main/applications_user/bt_hid_kodi",
       "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe",
       "source_path": "non_catalog_apps/bt_hid_kodi",
       "application_manifest": "non_catalog_apps/bt_hid_kodi/application.fam",
@@ -20018,20 +20024,25 @@
         "Vendored dependency license compatibility not fully resolved"
       ],
       "deep_audit": {
-        "manifest_content_review": "NOT_REVIEWED",
-        "manifest_blob_sha": null,
-        "upstream_url": null,
+        "manifest_content_review": "CONTENT_FETCHED_METADATA_EXTRACTED",
+        "manifest_blob_sha": "ae8bb4dd4767e68e4f285902701300341b68b10f",
+        "upstream_url": "https://github.com/coded-with-claws/flipperzero-tools/tree/main/applications_user/bt_hid_kodi",
         "license_text_review": "NO_APP_ROOT_LICENSE_FOUND",
         "translation_decision": "REVIEW",
         "redistribution_decision": "REVIEW",
         "asset_rights": "REVIEW",
         "dependency_review": "REVIEW",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "declared_requires": [],
+        "fap_libs": [
+          "ble_profile"
+        ],
+        "license_blob_sha": null
       }
     },
     {
       "id": "calendar",
-      "name": null,
+      "name": "Calendar",
       "author": null,
       "upstream_url": null,
       "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe",
@@ -20110,15 +20121,21 @@
         "Vendored dependency license compatibility not fully resolved"
       ],
       "deep_audit": {
-        "manifest_content_review": "NOT_REVIEWED",
-        "manifest_blob_sha": null,
+        "manifest_content_review": "CONTENT_FETCHED_METADATA_EXTRACTED",
+        "manifest_blob_sha": "c33190abfce62cf6691a94fcfaecd24ad23ca77b",
         "upstream_url": null,
         "license_text_review": "NO_APP_ROOT_LICENSE_FOUND",
         "translation_decision": "REVIEW",
         "redistribution_decision": "REVIEW",
         "asset_rights": "REVIEW",
         "dependency_review": "REVIEW",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "declared_requires": [
+          "gui",
+          "dolphin"
+        ],
+        "fap_libs": [],
+        "license_blob_sha": null
       }
     },
     {
@@ -20275,9 +20292,9 @@
     },
     {
       "id": "can_tools",
-      "name": null,
-      "author": null,
-      "upstream_url": null,
+      "name": "CAN Tools",
+      "author": "Matthew KuKanich",
+      "upstream_url": "https://github.com/MatthewKuKanich/",
       "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe",
       "source_path": "non_catalog_apps/can_tools",
       "application_manifest": "non_catalog_apps/can_tools/application.fam",
@@ -20324,15 +20341,22 @@
         "Vendored dependency license compatibility not fully resolved"
       ],
       "deep_audit": {
-        "manifest_content_review": "NOT_REVIEWED",
-        "manifest_blob_sha": null,
-        "upstream_url": null,
+        "manifest_content_review": "CONTENT_FETCHED_METADATA_EXTRACTED",
+        "manifest_blob_sha": "d9b5e21c516f77bb98e3f2cd8e7cc3fcd3518412",
+        "upstream_url": "https://github.com/MatthewKuKanich/",
         "license_text_review": "NO_APP_ROOT_LICENSE_FOUND",
         "translation_decision": "REVIEW",
         "redistribution_decision": "REVIEW",
         "asset_rights": "REVIEW",
         "dependency_review": "REVIEW",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "declared_requires": [
+          "gui",
+          "storage",
+          "dialogs"
+        ],
+        "fap_libs": [],
+        "license_blob_sha": null
       }
     },
     {
@@ -20618,9 +20642,9 @@
     },
     {
       "id": "chess",
-      "name": null,
-      "author": null,
-      "upstream_url": null,
+      "name": "Chess",
+      "author": "Struan Clark (xtruan)",
+      "upstream_url": "https://github.com/xtruan/flipper-chess",
       "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe",
       "source_path": "non_catalog_apps/chess",
       "application_manifest": "non_catalog_apps/chess/application.fam",
@@ -20652,7 +20676,7 @@
         "non_catalog_apps/chess/views/flipchess_startscreen.c",
         "non_catalog_apps/chess/views/flipchess_startscreen.h"
       ],
-      "license": "REVIEW_REQUIRED",
+      "license": "MIT",
       "license_evidence": {
         "app_license_path": "non_catalog_apps/chess/LICENSE",
         "app_license_url": "https://github.com/xMasterX/all-the-plugins/blob/c6bb57f874a2f871209beea0382b765702f44ffe/non_catalog_apps/chess/LICENSE",
@@ -20717,22 +20741,27 @@
         "Vendored dependency license compatibility not fully resolved"
       ],
       "deep_audit": {
-        "manifest_content_review": "NOT_REVIEWED",
-        "manifest_blob_sha": null,
-        "upstream_url": null,
-        "license_text_review": "NOT_CONTENT_REVIEWED",
+        "manifest_content_review": "CONTENT_FETCHED_METADATA_EXTRACTED",
+        "manifest_blob_sha": "cb696433aef6fa2c7620263a2472b7a0d31d61cb",
+        "upstream_url": "https://github.com/xtruan/flipper-chess",
+        "license_text_review": "CONTENT_FETCHED_SPDX_IDENTIFIED",
         "translation_decision": "REVIEW",
         "redistribution_decision": "REVIEW",
         "asset_rights": "REVIEW",
         "dependency_review": "REVIEW",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "declared_requires": [
+          "gui"
+        ],
+        "fap_libs": [],
+        "license_blob_sha": "61361ecc7aa0d535aeff6bff32610970874c895b"
       }
     },
     {
       "id": "chess_clock",
-      "name": null,
-      "author": null,
-      "upstream_url": null,
+      "name": "Chess Clock",
+      "author": "@ihatecsv",
+      "upstream_url": "https://github.com/ihatecsv",
       "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe",
       "source_path": "non_catalog_apps/chess_clock",
       "application_manifest": "non_catalog_apps/chess_clock/application.fam",
@@ -20779,22 +20808,27 @@
         "Vendored dependency license compatibility not fully resolved"
       ],
       "deep_audit": {
-        "manifest_content_review": "NOT_REVIEWED",
-        "manifest_blob_sha": null,
-        "upstream_url": null,
+        "manifest_content_review": "CONTENT_FETCHED_METADATA_EXTRACTED",
+        "manifest_blob_sha": "154b6921b8e7830d3f741e099066f63a73b174a4",
+        "upstream_url": "https://github.com/ihatecsv",
         "license_text_review": "NO_APP_ROOT_LICENSE_FOUND",
         "translation_decision": "REVIEW",
         "redistribution_decision": "REVIEW",
         "asset_rights": "REVIEW",
         "dependency_review": "REVIEW",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "declared_requires": [
+          "gui"
+        ],
+        "fap_libs": [],
+        "license_blob_sha": null
       }
     },
     {
       "id": "chief_cooker",
-      "name": null,
-      "author": null,
-      "upstream_url": null,
+      "name": "Chief Cooker",
+      "author": "Denr01",
+      "upstream_url": "https://github.com/denr01/FZ-ChiefCooker",
       "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe",
       "source_path": "non_catalog_apps/chief_cooker",
       "application_manifest": "non_catalog_apps/chief_cooker/application.fam",
@@ -20854,7 +20888,7 @@
         "non_catalog_apps/chief_cooker/lib/ui/view/VariableItemListUiView.hpp",
         "non_catalog_apps/chief_cooker/lib/ui/view/item/UiVariableItem.hpp"
       ],
-      "license": "REVIEW_REQUIRED",
+      "license": "MIT",
       "license_evidence": {
         "app_license_path": "non_catalog_apps/chief_cooker/LICENSE",
         "app_license_url": "https://github.com/xMasterX/all-the-plugins/blob/c6bb57f874a2f871209beea0382b765702f44ffe/non_catalog_apps/chief_cooker/LICENSE",
@@ -20952,20 +20986,23 @@
         "Vendored dependency license compatibility not fully resolved"
       ],
       "deep_audit": {
-        "manifest_content_review": "NOT_REVIEWED",
-        "manifest_blob_sha": null,
-        "upstream_url": null,
-        "license_text_review": "NOT_CONTENT_REVIEWED",
+        "manifest_content_review": "CONTENT_FETCHED_METADATA_EXTRACTED",
+        "manifest_blob_sha": "5df136b58c61a316d8f8057db52e7d884260a855",
+        "upstream_url": "https://github.com/denr01/FZ-ChiefCooker",
+        "license_text_review": "CONTENT_FETCHED_SPDX_IDENTIFIED",
         "translation_decision": "REVIEW",
         "redistribution_decision": "REVIEW",
         "asset_rights": "REVIEW",
         "dependency_review": "REVIEW",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "declared_requires": [],
+        "fap_libs": [],
+        "license_blob_sha": "0db4b5b1d928cac138f22cc5b2eb206f11c39e95"
       }
     },
     {
       "id": "citybloxx",
-      "name": null,
+      "name": "City Bloxx",
       "author": null,
       "upstream_url": null,
       "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe",
@@ -20980,7 +21017,7 @@
         "non_catalog_apps/citybloxx/manipulations.h",
         "non_catalog_apps/citybloxx/types.h"
       ],
-      "license": "REVIEW_REQUIRED",
+      "license": "MIT",
       "license_evidence": {
         "app_license_path": "non_catalog_apps/citybloxx/LICENSE",
         "app_license_url": "https://github.com/xMasterX/all-the-plugins/blob/c6bb57f874a2f871209beea0382b765702f44ffe/non_catalog_apps/citybloxx/LICENSE",
@@ -21024,21 +21061,26 @@
         "Vendored dependency license compatibility not fully resolved"
       ],
       "deep_audit": {
-        "manifest_content_review": "NOT_REVIEWED",
-        "manifest_blob_sha": null,
+        "manifest_content_review": "CONTENT_FETCHED_METADATA_EXTRACTED",
+        "manifest_blob_sha": "231050c069530e8eb59e401ccb451f881ca6c8ca",
         "upstream_url": null,
-        "license_text_review": "NOT_CONTENT_REVIEWED",
+        "license_text_review": "CONTENT_FETCHED_SPDX_IDENTIFIED",
         "translation_decision": "REVIEW",
         "redistribution_decision": "REVIEW",
         "asset_rights": "REVIEW",
         "dependency_review": "REVIEW",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "declared_requires": [
+          "gui"
+        ],
+        "fap_libs": [],
+        "license_blob_sha": "a344236100004cf67e6a3ef06f65d7d354868950"
       }
     },
     {
       "id": "claude_remote_ble",
-      "name": null,
-      "author": null,
+      "name": "Agentic Remote",
+      "author": "Kasen Sansonetti",
       "upstream_url": null,
       "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe",
       "source_path": "non_catalog_apps/claude_remote_ble",
@@ -21086,20 +21128,28 @@
         "Vendored dependency license compatibility not fully resolved"
       ],
       "deep_audit": {
-        "manifest_content_review": "NOT_REVIEWED",
-        "manifest_blob_sha": null,
+        "manifest_content_review": "CONTENT_FETCHED_METADATA_EXTRACTED",
+        "manifest_blob_sha": "bcd580eca3a3df1bc04cf2b2dd6c2ce96c90f943",
         "upstream_url": null,
         "license_text_review": "NO_APP_ROOT_LICENSE_FOUND",
         "translation_decision": "REVIEW",
         "redistribution_decision": "REVIEW",
         "asset_rights": "REVIEW",
         "dependency_review": "REVIEW",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "declared_requires": [
+          "gui",
+          "bt"
+        ],
+        "fap_libs": [
+          "ble_profile"
+        ],
+        "license_blob_sha": null
       }
     },
     {
       "id": "coffee_eeprom",
-      "name": null,
+      "name": "Coffee EEPROM",
       "author": null,
       "upstream_url": null,
       "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe",
@@ -21152,15 +21202,20 @@
         "Vendored dependency license compatibility not fully resolved"
       ],
       "deep_audit": {
-        "manifest_content_review": "NOT_REVIEWED",
-        "manifest_blob_sha": null,
+        "manifest_content_review": "CONTENT_FETCHED_METADATA_EXTRACTED",
+        "manifest_blob_sha": "d27aa6182d3a47d79665be49411eca7a4e1986d5",
         "upstream_url": null,
         "license_text_review": "NO_APP_ROOT_LICENSE_FOUND",
         "translation_decision": "REVIEW",
         "redistribution_decision": "REVIEW",
         "asset_rights": "REVIEW",
         "dependency_review": "REVIEW",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "declared_requires": [
+          "gui"
+        ],
+        "fap_libs": [],
+        "license_blob_sha": null
       }
     },
     {
