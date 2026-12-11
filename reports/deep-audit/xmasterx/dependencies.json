@@ -1735,6 +1735,30 @@
         "EPL-1.0 and EDL-1.0 texts were referenced by source header but not fetched into this audit.",
         "Only representative source headers were checked; all 81 files and subcomponents remain to be inventoried."
       ]
+    },
+    {
+      "app_id": "FlipBIP",
+      "path": "non_catalog_apps/FlipBIP/lib/crypto",
+      "manifest_private_lib": "crypto",
+      "inventory_source_files": 129,
+      "license_status": "NOT_INDIVIDUALLY_REVIEWED",
+      "evidence": [
+        {
+          "file": "flipbip.c",
+          "blob_sha": "e7b73452cab44a7862395acf99647f32a294d9d6",
+          "finding": "Main source includes memzero.h and bip39.h from the vendored crypto tree; the app-root MIT license does not itself establish licenses for each vendored component."
+        }
+      ],
+      "checked_paths": [
+        "non_catalog_apps/FlipBIP/lib/crypto"
+      ],
+      "checked_paths_result": "SOURCE_TREE_PRESENT; INDIVIDUAL_LICENSES_NOT_CHECKED",
+      "status": "REVIEW_REQUIRED",
+      "notes": [
+        "application.fam declares fap_private_libs crypto.",
+        "Large vendored crypto tree includes many independently-authored algorithms and files; inspect per-file notices and origin before translation/redistribution.",
+        "No app-level clearance is inferred from the root MIT license."
+      ]
     }
   ]
 }
