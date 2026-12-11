@@ -9,10 +9,11 @@
   },
   "counts": {
     "applications": 95,
-    "application_licenses_identified": 1,
+    "application_licenses_identified": 10,
     "translation_allowed_source_only": 1,
     "redistribution_allowed": 0,
-    "review_required": 95
+    "review_required": 95,
+    "translation_license_candidates": 10
   },
   "policy": "No application, dependency or asset inherits the catalog repository's license. Absence of a license file or presence of a repository-level license is not treated as sufficient evidence for third-party components.",
   "applications": [
@@ -992,6 +993,306 @@
       "translation_status": "TRANSLATION_REVIEW_REQUIRED",
       "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
       "reason": "Původní zdrojový repozitář a připnutá revize nebyly v této etapě auditovány."
+    },
+    {
+      "app_id": "dfc",
+      "upstream": "https://github.com/cindersocket/dfc-flipper",
+      "revision": "c0fc24e66d843f6f7706ec544c61774cf764efb0",
+      "source_subdir": null,
+      "license_expression": "AGPL-3.0-only",
+      "license_file": {
+        "path": "LICENSE",
+        "git_blob_sha": "5806edf5c3256d384e26cf1f0eb7c0edf4924f78",
+        "url": "https://github.com/cindersocket/dfc-flipper/blob/c0fc24e66d843f6f7706ec544c61774cf764efb0/LICENSE"
+      },
+      "license_text_verified": true,
+      "translation": {
+        "status": "CANDIDATE_UNDER_IDENTIFIED_LICENSE",
+        "conditions": [
+          "Translation/modification permission follows the identified license for covered source only.",
+          "Preserve copyright and license notices and comply with copyleft/source-disclosure requirements where applicable.",
+          "No permission is inferred for third-party dependencies, assets, trademarks or separately licensed files."
+        ]
+      },
+      "redistribution": {
+        "status": "REVIEW_REQUIRED_FULL_PACKAGE",
+        "reason": "Root license verified; dependency graph, file-level headers, asset provenance and complete package contents not audited."
+      },
+      "notices": {
+        "LICENCE": "NOT_CHECKED",
+        "COPYING": "NOT_CHECKED",
+        "NOTICE": "NOT_CHECKED"
+      }
+    },
+    {
+      "app_id": "seos",
+      "upstream": "https://github.com/bettse/seos_compatible",
+      "revision": "790612c25288e754802adb749db1b93807d37a77",
+      "source_subdir": null,
+      "license_expression": "AGPL-3.0-only",
+      "license_file": {
+        "path": "LICENSE",
+        "git_blob_sha": "fb17bc5b233f663d876d3ce1aae537966e3d3c15",
+        "url": "https://github.com/bettse/seos_compatible/blob/790612c25288e754802adb749db1b93807d37a77/LICENSE"
+      },
+      "license_text_verified": true,
+      "translation": {
+        "status": "CANDIDATE_UNDER_IDENTIFIED_LICENSE",
+        "conditions": [
+          "Translation/modification permission follows the identified license for covered source only.",
+          "Preserve copyright and license notices and comply with copyleft/source-disclosure requirements where applicable.",
+          "No permission is inferred for third-party dependencies, assets, trademarks or separately licensed files."
+        ]
+      },
+      "redistribution": {
+        "status": "REVIEW_REQUIRED_FULL_PACKAGE",
+        "reason": "Root license verified; dependency graph, file-level headers, asset provenance and complete package contents not audited."
+      },
+      "notices": {
+        "LICENCE": "NOT_CHECKED",
+        "COPYING": "NOT_CHECKED",
+        "NOTICE": "NOT_CHECKED"
+      }
+    },
+    {
+      "app_id": "fcom",
+      "upstream": "https://github.com/TylerWilley/flipper-f-com",
+      "revision": "36fd7080ba98871b50ae6925feb50826dd8d3c7f",
+      "source_subdir": null,
+      "license_expression": "GPL-3.0-only",
+      "license_file": {
+        "path": "LICENSE",
+        "git_blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+        "url": "https://github.com/TylerWilley/flipper-f-com/blob/36fd7080ba98871b50ae6925feb50826dd8d3c7f/LICENSE"
+      },
+      "license_text_verified": true,
+      "translation": {
+        "status": "CANDIDATE_UNDER_IDENTIFIED_LICENSE",
+        "conditions": [
+          "Translation/modification permission follows the identified license for covered source only.",
+          "Preserve copyright and license notices and comply with copyleft/source-disclosure requirements where applicable.",
+          "No permission is inferred for third-party dependencies, assets, trademarks or separately licensed files."
+        ]
+      },
+      "redistribution": {
+        "status": "REVIEW_REQUIRED_FULL_PACKAGE",
+        "reason": "Root license verified; dependency graph, file-level headers, asset provenance and complete package contents not audited."
+      },
+      "notices": {
+        "LICENCE": "NOT_CHECKED",
+        "COPYING": "NOT_CHECKED",
+        "NOTICE": "NOT_CHECKED"
+      }
+    },
+    {
+      "app_id": "atm",
+      "upstream": "https://github.com/apfxtech/FlipperATM",
+      "revision": "ef2250c528edeecd3b92643017a3d81ca0fb3403",
+      "source_subdir": null,
+      "license_expression": "MIT",
+      "license_file": {
+        "path": "LICENSE",
+        "git_blob_sha": "beb6c02529a2c9b1324fa96c6988f0ca0bda8b8e",
+        "url": "https://github.com/apfxtech/FlipperATM/blob/ef2250c528edeecd3b92643017a3d81ca0fb3403/LICENSE"
+      },
+      "license_text_verified": true,
+      "translation": {
+        "status": "CANDIDATE_UNDER_IDENTIFIED_LICENSE",
+        "conditions": [
+          "Translation/modification permission follows the identified license for covered source only.",
+          "Preserve copyright and license notices and comply with copyleft/source-disclosure requirements where applicable.",
+          "No permission is inferred for third-party dependencies, assets, trademarks or separately licensed files."
+        ]
+      },
+      "redistribution": {
+        "status": "REVIEW_REQUIRED_FULL_PACKAGE",
+        "reason": "Root license verified; dependency graph, file-level headers, asset provenance and complete package contents not audited."
+      },
+      "notices": {
+        "LICENCE": "NOT_CHECKED",
+        "COPYING": "NOT_CHECKED",
+        "NOTICE": "NOT_CHECKED"
+      }
+    },
+    {
+      "app_id": "mfkey",
+      "upstream": "https://github.com/flipperdevices/flipperzero-good-faps",
+      "revision": "223db798266e8fcd1eedf772ecee675bf4db2f2c",
+      "source_subdir": "mfkey",
+      "license_expression": "GPL-3.0-only",
+      "license_file": {
+        "path": "LICENSE",
+        "git_blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+        "url": "https://github.com/flipperdevices/flipperzero-good-faps/blob/223db798266e8fcd1eedf772ecee675bf4db2f2c/LICENSE"
+      },
+      "license_text_verified": true,
+      "translation": {
+        "status": "CANDIDATE_UNDER_IDENTIFIED_LICENSE",
+        "conditions": [
+          "Translation/modification permission follows the identified license for covered source only.",
+          "Preserve copyright and license notices and comply with copyleft/source-disclosure requirements where applicable.",
+          "No permission is inferred for third-party dependencies, assets, trademarks or separately licensed files."
+        ]
+      },
+      "redistribution": {
+        "status": "REVIEW_REQUIRED_FULL_PACKAGE",
+        "reason": "Root license verified; dependency graph, file-level headers, asset provenance and complete package contents not audited."
+      },
+      "notices": {
+        "LICENCE": "NOT_CHECKED",
+        "COPYING": "NOT_CHECKED",
+        "NOTICE": "NOT_CHECKED"
+      }
+    },
+    {
+      "app_id": "weebo",
+      "upstream": "https://github.com/bettse/weebo",
+      "revision": "c22ef9edd1452ddf96dbd607849d72706094c472",
+      "source_subdir": null,
+      "license_expression": "GPL-3.0-only",
+      "license_file": {
+        "path": "LICENSE",
+        "git_blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+        "url": "https://github.com/bettse/weebo/blob/c22ef9edd1452ddf96dbd607849d72706094c472/LICENSE"
+      },
+      "license_text_verified": true,
+      "translation": {
+        "status": "CANDIDATE_UNDER_IDENTIFIED_LICENSE",
+        "conditions": [
+          "Translation/modification permission follows the identified license for covered source only.",
+          "Preserve copyright and license notices and comply with copyleft/source-disclosure requirements where applicable.",
+          "No permission is inferred for third-party dependencies, assets, trademarks or separately licensed files."
+        ]
+      },
+      "redistribution": {
+        "status": "REVIEW_REQUIRED_FULL_PACKAGE",
+        "reason": "Root license verified; dependency graph, file-level headers, asset provenance and complete package contents not audited."
+      },
+      "notices": {
+        "LICENCE": "NOT_CHECKED",
+        "COPYING": "NOT_CHECKED",
+        "NOTICE": "NOT_CHECKED"
+      }
+    },
+    {
+      "app_id": "emrtd",
+      "upstream": "https://github.com/filipsedivy/emrtd-flipperzero",
+      "revision": "6790427cc4ee5e86fadab9914a3d19362c20306b",
+      "source_subdir": null,
+      "license_expression": "MIT",
+      "license_file": {
+        "path": "LICENSE",
+        "git_blob_sha": "34ec11917dc56f7da9e209d0838e35824a69159c",
+        "url": "https://github.com/filipsedivy/emrtd-flipperzero/blob/6790427cc4ee5e86fadab9914a3d19362c20306b/LICENSE"
+      },
+      "license_text_verified": true,
+      "translation": {
+        "status": "CANDIDATE_UNDER_IDENTIFIED_LICENSE",
+        "conditions": [
+          "Translation/modification permission follows the identified license for covered source only.",
+          "Preserve copyright and license notices and comply with copyleft/source-disclosure requirements where applicable.",
+          "No permission is inferred for third-party dependencies, assets, trademarks or separately licensed files."
+        ]
+      },
+      "redistribution": {
+        "status": "REVIEW_REQUIRED_FULL_PACKAGE",
+        "reason": "Root license verified; dependency graph, file-level headers, asset provenance and complete package contents not audited."
+      },
+      "notices": {
+        "LICENCE": "NOT_CHECKED",
+        "COPYING": "NOT_CHECKED",
+        "NOTICE": "NOT_CHECKED"
+      }
+    },
+    {
+      "app_id": "pod",
+      "upstream": "https://github.com/thecoolguy2001/flipper-pod",
+      "revision": "bc7fadc8abd9431216324ed5af806bcc479ea8f1",
+      "source_subdir": null,
+      "license_expression": "MIT",
+      "license_file": {
+        "path": "LICENSE",
+        "git_blob_sha": "d75e27c80d2fac662fd3c1e4b54b3b6232f50d97",
+        "url": "https://github.com/thecoolguy2001/flipper-pod/blob/bc7fadc8abd9431216324ed5af806bcc479ea8f1/LICENSE"
+      },
+      "license_text_verified": true,
+      "translation": {
+        "status": "CANDIDATE_UNDER_IDENTIFIED_LICENSE",
+        "conditions": [
+          "Translation/modification permission follows the identified license for covered source only.",
+          "Preserve copyright and license notices and comply with copyleft/source-disclosure requirements where applicable.",
+          "No permission is inferred for third-party dependencies, assets, trademarks or separately licensed files."
+        ]
+      },
+      "redistribution": {
+        "status": "REVIEW_REQUIRED_FULL_PACKAGE",
+        "reason": "Root license verified; dependency graph, file-level headers, asset provenance and complete package contents not audited."
+      },
+      "notices": {
+        "LICENCE": "NOT_CHECKED",
+        "COPYING": "NOT_CHECKED",
+        "NOTICE": "NOT_CHECKED"
+      }
+    },
+    {
+      "app_id": "passy",
+      "upstream": "https://github.com/bettse/passy",
+      "revision": "84820206d440499d4c4cdd40a95aa2f51f2993f2",
+      "source_subdir": null,
+      "license_expression": "GPL-3.0-only",
+      "license_file": {
+        "path": "LICENSE",
+        "git_blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+        "url": "https://github.com/bettse/passy/blob/84820206d440499d4c4cdd40a95aa2f51f2993f2/LICENSE"
+      },
+      "license_text_verified": true,
+      "translation": {
+        "status": "CANDIDATE_UNDER_IDENTIFIED_LICENSE",
+        "conditions": [
+          "Translation/modification permission follows the identified license for covered source only.",
+          "Preserve copyright and license notices and comply with copyleft/source-disclosure requirements where applicable.",
+          "No permission is inferred for third-party dependencies, assets, trademarks or separately licensed files."
+        ]
+      },
+      "redistribution": {
+        "status": "REVIEW_REQUIRED_FULL_PACKAGE",
+        "reason": "Root license verified; dependency graph, file-level headers, asset provenance and complete package contents not audited."
+      },
+      "notices": {
+        "LICENCE": "NOT_CHECKED",
+        "COPYING": "NOT_CHECKED",
+        "NOTICE": "NOT_CHECKED"
+      }
+    },
+    {
+      "app_id": "ublox",
+      "upstream": "https://github.com/liamhays/ublox",
+      "revision": "1f47a5a8badd74a1d079eb7f0d1b10fb701e5fac",
+      "source_subdir": null,
+      "license_expression": "GPL-3.0-only",
+      "license_file": {
+        "path": "LICENSE",
+        "git_blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+        "url": "https://github.com/liamhays/ublox/blob/1f47a5a8badd74a1d079eb7f0d1b10fb701e5fac/LICENSE"
+      },
+      "license_text_verified": true,
+      "translation": {
+        "status": "CANDIDATE_UNDER_IDENTIFIED_LICENSE",
+        "conditions": [
+          "Translation/modification permission follows the identified license for covered source only.",
+          "Preserve copyright and license notices and comply with copyleft/source-disclosure requirements where applicable.",
+          "No permission is inferred for third-party dependencies, assets, trademarks or separately licensed files."
+        ]
+      },
+      "redistribution": {
+        "status": "REVIEW_REQUIRED_FULL_PACKAGE",
+        "reason": "Root license verified; dependency graph, file-level headers, asset provenance and complete package contents not audited."
+      },
+      "notices": {
+        "LICENCE": "NOT_CHECKED",
+        "COPYING": "NOT_CHECKED",
+        "NOTICE": "NOT_CHECKED"
+      }
     }
   ]
 }
