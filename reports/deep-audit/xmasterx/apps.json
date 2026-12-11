@@ -8,14 +8,14 @@
   },
   "counts": {
     "applications": 390,
-    "manifest_contents_fetched": 44,
-    "license_texts_fetched": 19,
-    "applications_with_verified_license_text": 19,
-    "applications_with_resolved_upstream": 36,
+    "manifest_contents_fetched": 54,
+    "license_texts_fetched": 27,
+    "applications_with_verified_license_text": 27,
+    "applications_with_resolved_upstream": 44,
     "translation_allowed": 0,
     "redistribution_allowed": 0,
     "source_files_fetched": 8,
-    "applications_with_manifest_url_metadata": 42
+    "applications_with_manifest_url_metadata": 52
   },
   "limitations": "This register preserves all 390 inventory records. It does not claim that 390 applications were individually audited. Only the five listed manifests and two app-root license texts were fetched in this execution; remaining records are explicitly marked NOT_REVIEWED. Root GPL-3.0 is not inherited.",
   "applications": [
@@ -3980,9 +3980,9 @@
     },
     {
       "id": "pomodoro",
-      "name": null,
-      "author": null,
-      "upstream_url": null,
+      "name": "Pomodoro Timer",
+      "author": "@sbrin",
+      "upstream_url": "https://github.com/sbrin/flipperzero_pomodoro",
       "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe",
       "source_path": "apps_source_code/pomodoro",
       "application_manifest": "apps_source_code/pomodoro/application.fam",
@@ -4008,7 +4008,9 @@
         "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
       },
       "dependencies": {
-        "declared_requires": null,
+        "declared_requires": [
+          "gui"
+        ],
         "vendored_libraries": [],
         "submodules": []
       },
@@ -4044,36 +4046,41 @@
           "apps_source_code/pomodoro/views/pomodoro_50.c",
           "apps_source_code/pomodoro/views/pomodoro_50.h"
         ],
-        "reason": "application.fam and source text were not individually parsed in this structural pass; license and asset scope require per-app verification"
+        "reason": "Manifest metadata fetched; main source text extraction and full rights review remain incomplete."
       },
       "distribution": {
         "status": "REDISTRIBUTION_REVIEW_REQUIRED",
         "reason": "Per-app license text, upstream rights, asset rights and dependency obligations require individual review"
       },
       "unresolved_problems": [
-        "Author and upstream URL not yet extracted from application.fam/README metadata",
-        "Per-app license text not yet read and SPDX identifier not confirmed",
         "Text strings have not yet been extracted for translation",
         "Asset provenance/license not individually verified",
-        "Vendored dependency license compatibility not fully resolved"
+        "Vendored dependency license compatibility not fully resolved",
+        "CC0-1.0 text fetched; scope across all source files/assets and third-party components remains unconfirmed."
       ],
       "deep_audit": {
-        "manifest_content_review": "NOT_REVIEWED",
-        "manifest_blob_sha": null,
-        "upstream_url": null,
-        "license_text_review": "NOT_CONTENT_REVIEWED",
+        "manifest_content_review": "CONTENT_FETCHED_METADATA_EXTRACTED",
+        "manifest_blob_sha": "7e0b74c1c956ff907354984e8cf313d308a89f63",
+        "upstream_url": "https://github.com/sbrin/flipperzero_pomodoro",
+        "license_text_review": "TEXT_FETCHED_CC0_1.0_SCOPE_UNCONFIRMED",
         "translation_decision": "REVIEW",
         "redistribution_decision": "REVIEW",
         "asset_rights": "REVIEW",
         "dependency_review": "REVIEW",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "declared_requires": [
+          "gui"
+        ],
+        "fap_libs": [],
+        "fap_private_libs": [],
+        "license_blob_sha": "0e259d42c996742e9e3cba14c677129b2c1b6311"
       }
     },
     {
       "id": "racegame",
-      "name": null,
-      "author": null,
-      "upstream_url": null,
+      "name": "Race",
+      "author": "@zyuhel",
+      "upstream_url": "https://github.com/zyuhel/flipperzero-racegame",
       "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe",
       "source_path": "apps_source_code/racegame",
       "application_manifest": "apps_source_code/racegame/application.fam",
@@ -4090,7 +4097,9 @@
         "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
       },
       "dependencies": {
-        "declared_requires": null,
+        "declared_requires": [
+          "gui"
+        ],
         "vendored_libraries": [],
         "submodules": []
       },
@@ -4108,36 +4117,41 @@
         "candidate_source_files": [
           "apps_source_code/racegame/race.c"
         ],
-        "reason": "application.fam and source text were not individually parsed in this structural pass; license and asset scope require per-app verification"
+        "reason": "Manifest metadata fetched; main source text extraction and full rights review remain incomplete."
       },
       "distribution": {
         "status": "REDISTRIBUTION_REVIEW_REQUIRED",
         "reason": "Per-app license text, upstream rights, asset rights and dependency obligations require individual review"
       },
       "unresolved_problems": [
-        "Author and upstream URL not yet extracted from application.fam/README metadata",
-        "Per-app license text not yet read and SPDX identifier not confirmed",
         "Text strings have not yet been extracted for translation",
         "Asset provenance/license not individually verified",
-        "Vendored dependency license compatibility not fully resolved"
+        "Vendored dependency license compatibility not fully resolved",
+        "GPL-3.0 text fetched; scope across all source files/assets and third-party components remains unconfirmed."
       ],
       "deep_audit": {
-        "manifest_content_review": "NOT_REVIEWED",
-        "manifest_blob_sha": null,
-        "upstream_url": null,
-        "license_text_review": "NOT_CONTENT_REVIEWED",
+        "manifest_content_review": "CONTENT_FETCHED_METADATA_EXTRACTED",
+        "manifest_blob_sha": "b8978ab1bd5c343927c2482e67efe2f9ccdc9bf2",
+        "upstream_url": "https://github.com/zyuhel/flipperzero-racegame",
+        "license_text_review": "TEXT_FETCHED_GPL_3.0_SCOPE_UNCONFIRMED",
         "translation_decision": "REVIEW",
         "redistribution_decision": "REVIEW",
         "asset_rights": "REVIEW",
         "dependency_review": "REVIEW",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "declared_requires": [
+          "gui"
+        ],
+        "fap_libs": [],
+        "fap_private_libs": [],
+        "license_blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
       }
     },
     {
       "id": "resistors",
-      "name": null,
-      "author": null,
-      "upstream_url": null,
+      "name": "Resistance calculator",
+      "author": "Lewis Westbury",
+      "upstream_url": "https://github.com/instantiator/flipper-zero-experimental-apps/tree/main/resistors",
       "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe",
       "source_path": "apps_source_code/resistors",
       "application_manifest": "apps_source_code/resistors/application.fam",
@@ -4212,36 +4226,41 @@
           "apps_source_code/resistors/src/scenes.c",
           "apps_source_code/resistors/src/scenes.h"
         ],
-        "reason": "application.fam and source text were not individually parsed in this structural pass; license and asset scope require per-app verification"
+        "reason": "Manifest metadata fetched; main source text extraction and full rights review remain incomplete."
       },
       "distribution": {
         "status": "REDISTRIBUTION_REVIEW_REQUIRED",
         "reason": "Per-app license text, upstream rights, asset rights and dependency obligations require individual review"
       },
       "unresolved_problems": [
-        "Author and upstream URL not yet extracted from application.fam/README metadata",
-        "Per-app license text not yet read and SPDX identifier not confirmed",
         "Text strings have not yet been extracted for translation",
         "Asset provenance/license not individually verified",
-        "Vendored dependency license compatibility not fully resolved"
+        "Vendored dependency license compatibility not fully resolved",
+        "fap_weburl is repository subdirectory URL; it does not identify a canonical project repository root.",
+        "MIT text fetched; scope across all source files/assets and third-party components remains unconfirmed."
       ],
       "deep_audit": {
-        "manifest_content_review": "NOT_REVIEWED",
-        "manifest_blob_sha": null,
-        "upstream_url": null,
-        "license_text_review": "NOT_CONTENT_REVIEWED",
+        "manifest_content_review": "CONTENT_FETCHED_METADATA_EXTRACTED",
+        "manifest_blob_sha": "0aae20f3c63477d984b1345388984dbcb7a35402",
+        "upstream_url": "https://github.com/instantiator/flipper-zero-experimental-apps/tree/main/resistors",
+        "license_text_review": "TEXT_FETCHED_MIT_SCOPE_UNCONFIRMED",
         "translation_decision": "REVIEW",
         "redistribution_decision": "REVIEW",
         "asset_rights": "REVIEW",
         "dependency_review": "REVIEW",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "declared_requires": null,
+        "fap_libs": [],
+        "fap_private_libs": [],
+        "upstream_url_type": "repository subdirectory URL",
+        "license_blob_sha": "3e9f616b105e884f6eb571451971459e54d5f2a1"
       }
     },
     {
       "id": "reversi",
-      "name": null,
-      "author": null,
-      "upstream_url": null,
+      "name": "Reversi",
+      "author": "@dimat",
+      "upstream_url": "https://github.com/dimat/flipperzero-reversi",
       "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe",
       "source_path": "apps_source_code/reversi",
       "application_manifest": "apps_source_code/reversi/application.fam",
@@ -4260,7 +4279,9 @@
         "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
       },
       "dependencies": {
-        "declared_requires": null,
+        "declared_requires": [
+          "gui"
+        ],
         "vendored_libraries": [],
         "submodules": []
       },
@@ -4284,36 +4305,41 @@
           "apps_source_code/reversi/reversi.c",
           "apps_source_code/reversi/reversi.h"
         ],
-        "reason": "application.fam and source text were not individually parsed in this structural pass; license and asset scope require per-app verification"
+        "reason": "Manifest metadata fetched; main source text extraction and full rights review remain incomplete."
       },
       "distribution": {
         "status": "REDISTRIBUTION_REVIEW_REQUIRED",
         "reason": "Per-app license text, upstream rights, asset rights and dependency obligations require individual review"
       },
       "unresolved_problems": [
-        "Author and upstream URL not yet extracted from application.fam/README metadata",
-        "Per-app license text not yet read and SPDX identifier not confirmed",
         "Text strings have not yet been extracted for translation",
         "Asset provenance/license not individually verified",
-        "Vendored dependency license compatibility not fully resolved"
+        "Vendored dependency license compatibility not fully resolved",
+        "MIT text fetched; scope across all source files/assets and third-party components remains unconfirmed."
       ],
       "deep_audit": {
-        "manifest_content_review": "NOT_REVIEWED",
-        "manifest_blob_sha": null,
-        "upstream_url": null,
-        "license_text_review": "NOT_CONTENT_REVIEWED",
+        "manifest_content_review": "CONTENT_FETCHED_METADATA_EXTRACTED",
+        "manifest_blob_sha": "a692aed30b0b9c28d056456b459d7dc8a786eaab",
+        "upstream_url": "https://github.com/dimat/flipperzero-reversi",
+        "license_text_review": "TEXT_FETCHED_MIT_SCOPE_UNCONFIRMED",
         "translation_decision": "REVIEW",
         "redistribution_decision": "REVIEW",
         "asset_rights": "REVIEW",
         "dependency_review": "REVIEW",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "declared_requires": [
+          "gui"
+        ],
+        "fap_libs": [],
+        "fap_private_libs": [],
+        "license_blob_sha": "70a4dd1b36778fc0a2d3b2f68f62d83b611ca892"
       }
     },
     {
       "id": "rootoflife",
-      "name": null,
-      "author": null,
-      "upstream_url": null,
+      "name": "Roots of Life",
+      "author": "@Xorboo",
+      "upstream_url": "https://github.com/Xorboo/root-of-life",
       "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe",
       "source_path": "apps_source_code/rootoflife",
       "application_manifest": "apps_source_code/rootoflife/application.fam",
@@ -4330,7 +4356,9 @@
         "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
       },
       "dependencies": {
-        "declared_requires": null,
+        "declared_requires": [
+          "gui"
+        ],
         "vendored_libraries": [],
         "submodules": []
       },
@@ -4354,36 +4382,41 @@
         "candidate_source_files": [
           "apps_source_code/rootoflife/roots_of_life_game.c"
         ],
-        "reason": "application.fam and source text were not individually parsed in this structural pass; license and asset scope require per-app verification"
+        "reason": "Manifest metadata fetched; main source text extraction and full rights review remain incomplete."
       },
       "distribution": {
         "status": "REDISTRIBUTION_REVIEW_REQUIRED",
         "reason": "Per-app license text, upstream rights, asset rights and dependency obligations require individual review"
       },
       "unresolved_problems": [
-        "Author and upstream URL not yet extracted from application.fam/README metadata",
-        "Per-app license text not yet read and SPDX identifier not confirmed",
         "Text strings have not yet been extracted for translation",
         "Asset provenance/license not individually verified",
-        "Vendored dependency license compatibility not fully resolved"
+        "Vendored dependency license compatibility not fully resolved",
+        "MIT text fetched; scope across all source files/assets and third-party components remains unconfirmed."
       ],
       "deep_audit": {
-        "manifest_content_review": "NOT_REVIEWED",
-        "manifest_blob_sha": null,
-        "upstream_url": null,
-        "license_text_review": "NOT_CONTENT_REVIEWED",
+        "manifest_content_review": "CONTENT_FETCHED_METADATA_EXTRACTED",
+        "manifest_blob_sha": "5d54d634130ff31ff85e45e9bd2774e594c1b097",
+        "upstream_url": "https://github.com/Xorboo/root-of-life",
+        "license_text_review": "TEXT_FETCHED_MIT_SCOPE_UNCONFIRMED",
         "translation_decision": "REVIEW",
         "redistribution_decision": "REVIEW",
         "asset_rights": "REVIEW",
         "dependency_review": "REVIEW",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "declared_requires": [
+          "gui"
+        ],
+        "fap_libs": [],
+        "fap_private_libs": [],
+        "license_blob_sha": "765f2a64b44165bb32b73da3091b901c660105ba"
       }
     },
     {
       "id": "rubiks_cube_scrambler",
-      "name": null,
-      "author": null,
-      "upstream_url": null,
+      "name": "Rubik's Cube Scrambler",
+      "author": "@RaZeSloth",
+      "upstream_url": "https://github.com/RaZeSloth/flipperzero-rubiks-cube-scrambler",
       "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe",
       "source_path": "apps_source_code/rubiks_cube_scrambler",
       "application_manifest": "apps_source_code/rubiks_cube_scrambler/application.fam",
@@ -4422,36 +4455,39 @@
           "apps_source_code/rubiks_cube_scrambler/scrambler.c",
           "apps_source_code/rubiks_cube_scrambler/scrambler.h"
         ],
-        "reason": "application.fam and source text were not individually parsed in this structural pass; license and asset scope require per-app verification"
+        "reason": "Manifest metadata fetched; main source text extraction and full rights review remain incomplete."
       },
       "distribution": {
         "status": "REDISTRIBUTION_REVIEW_REQUIRED",
         "reason": "Per-app license text, upstream rights, asset rights and dependency obligations require individual review"
       },
       "unresolved_problems": [
-        "Author and upstream URL not yet extracted from application.fam/README metadata",
-        "Per-app license text not yet read and SPDX identifier not confirmed",
         "Text strings have not yet been extracted for translation",
         "Asset provenance/license not individually verified",
-        "Vendored dependency license compatibility not fully resolved"
+        "Vendored dependency license compatibility not fully resolved",
+        "MIT text fetched; scope across all source files/assets and third-party components remains unconfirmed."
       ],
       "deep_audit": {
-        "manifest_content_review": "NOT_REVIEWED",
-        "manifest_blob_sha": null,
-        "upstream_url": null,
-        "license_text_review": "NOT_CONTENT_REVIEWED",
+        "manifest_content_review": "CONTENT_FETCHED_METADATA_EXTRACTED",
+        "manifest_blob_sha": "e5f4853a361492ee25863317284279f7b6d29c26",
+        "upstream_url": "https://github.com/RaZeSloth/flipperzero-rubiks-cube-scrambler",
+        "license_text_review": "TEXT_FETCHED_MIT_SCOPE_UNCONFIRMED",
         "translation_decision": "REVIEW",
         "redistribution_decision": "REVIEW",
         "asset_rights": "REVIEW",
         "dependency_review": "REVIEW",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "declared_requires": null,
+        "fap_libs": [],
+        "fap_private_libs": [],
+        "license_blob_sha": "4a6de25cbfbef3e66b25d85dfb77dd1a0cc30c20"
       }
     },
     {
       "id": "scorched_tanks",
-      "name": null,
-      "author": null,
-      "upstream_url": null,
+      "name": "Scorched Tanks",
+      "author": "@jasniec",
+      "upstream_url": "https://github.com/jasniec/flipper-scorched-tanks-game",
       "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe",
       "source_path": "apps_source_code/scorched_tanks",
       "application_manifest": "apps_source_code/scorched_tanks/application.fam",
@@ -4468,7 +4504,9 @@
         "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
       },
       "dependencies": {
-        "declared_requires": null,
+        "declared_requires": [
+          "gui"
+        ],
         "vendored_libraries": [],
         "submodules": []
       },
@@ -4486,36 +4524,41 @@
         "candidate_source_files": [
           "apps_source_code/scorched_tanks/scorched_tanks_game_app.c"
         ],
-        "reason": "application.fam and source text were not individually parsed in this structural pass; license and asset scope require per-app verification"
+        "reason": "Manifest metadata fetched; main source text extraction and full rights review remain incomplete."
       },
       "distribution": {
         "status": "REDISTRIBUTION_REVIEW_REQUIRED",
         "reason": "Per-app license text, upstream rights, asset rights and dependency obligations require individual review"
       },
       "unresolved_problems": [
-        "Author and upstream URL not yet extracted from application.fam/README metadata",
-        "Per-app license text not yet read and SPDX identifier not confirmed",
         "Text strings have not yet been extracted for translation",
         "Asset provenance/license not individually verified",
-        "Vendored dependency license compatibility not fully resolved"
+        "Vendored dependency license compatibility not fully resolved",
+        "GPL-3.0 text fetched; scope across all source files/assets and third-party components remains unconfirmed."
       ],
       "deep_audit": {
-        "manifest_content_review": "NOT_REVIEWED",
-        "manifest_blob_sha": null,
-        "upstream_url": null,
-        "license_text_review": "NOT_CONTENT_REVIEWED",
+        "manifest_content_review": "CONTENT_FETCHED_METADATA_EXTRACTED",
+        "manifest_blob_sha": "aa5d4341f278692860e153ffc53c1cf048843324",
+        "upstream_url": "https://github.com/jasniec/flipper-scorched-tanks-game",
+        "license_text_review": "TEXT_FETCHED_GPL_3.0_SCOPE_UNCONFIRMED",
         "translation_decision": "REVIEW",
         "redistribution_decision": "REVIEW",
         "asset_rights": "REVIEW",
         "dependency_review": "REVIEW",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "declared_requires": [
+          "gui"
+        ],
+        "fap_libs": [],
+        "fap_private_libs": [],
+        "license_blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
       }
     },
     {
       "id": "segment_clock",
-      "name": null,
-      "author": null,
-      "upstream_url": null,
+      "name": "Segment Clock",
+      "author": "sergo",
+      "upstream_url": "https://github.com/Sladkisnovraper/Segment-Clock-For-Flipper-Zero",
       "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe",
       "source_path": "apps_source_code/segment_clock",
       "application_manifest": "apps_source_code/segment_clock/application.fam",
@@ -4532,7 +4575,10 @@
         "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
       },
       "dependencies": {
-        "declared_requires": null,
+        "declared_requires": [
+          "gui",
+          "notification"
+        ],
         "vendored_libraries": [],
         "submodules": []
       },
@@ -4549,36 +4595,41 @@
         "candidate_source_files": [
           "apps_source_code/segment_clock/main.c"
         ],
-        "reason": "application.fam and source text were not individually parsed in this structural pass; license and asset scope require per-app verification"
+        "reason": "Manifest metadata fetched; main source text extraction and full rights review remain incomplete."
       },
       "distribution": {
         "status": "REDISTRIBUTION_REVIEW_REQUIRED",
         "reason": "Per-app license text, upstream rights, asset rights and dependency obligations require individual review"
       },
       "unresolved_problems": [
-        "Author and upstream URL not yet extracted from application.fam/README metadata",
         "Per-app license text not yet read and SPDX identifier not confirmed",
         "Text strings have not yet been extracted for translation",
         "Asset provenance/license not individually verified",
         "Vendored dependency license compatibility not fully resolved"
       ],
       "deep_audit": {
-        "manifest_content_review": "NOT_REVIEWED",
-        "manifest_blob_sha": null,
-        "upstream_url": null,
+        "manifest_content_review": "CONTENT_FETCHED_METADATA_EXTRACTED",
+        "manifest_blob_sha": "20a633bdef0abf9d136044c40583bf0186770fa8",
+        "upstream_url": "https://github.com/Sladkisnovraper/Segment-Clock-For-Flipper-Zero",
         "license_text_review": "NO_APP_ROOT_LICENSE_FOUND",
         "translation_decision": "REVIEW",
         "redistribution_decision": "REVIEW",
         "asset_rights": "REVIEW",
         "dependency_review": "REVIEW",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "declared_requires": [
+          "gui",
+          "notification"
+        ],
+        "fap_libs": [],
+        "fap_private_libs": []
       }
     },
     {
       "id": "servotester",
-      "name": null,
-      "author": null,
-      "upstream_url": null,
+      "name": "ServoTester",
+      "author": "Alexander Semion",
+      "upstream_url": "https://github.com/spin7ion/flipper-servotester",
       "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe",
       "source_path": "apps_source_code/servotester",
       "application_manifest": "apps_source_code/servotester/application.fam",
@@ -4595,7 +4646,9 @@
         "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
       },
       "dependencies": {
-        "declared_requires": null,
+        "declared_requires": [
+          "gui"
+        ],
         "vendored_libraries": [],
         "submodules": []
       },
@@ -4613,36 +4666,40 @@
         "candidate_source_files": [
           "apps_source_code/servotester/servotester.c"
         ],
-        "reason": "application.fam and source text were not individually parsed in this structural pass; license and asset scope require per-app verification"
+        "reason": "Manifest metadata fetched; main source text extraction and full rights review remain incomplete."
       },
       "distribution": {
         "status": "REDISTRIBUTION_REVIEW_REQUIRED",
         "reason": "Per-app license text, upstream rights, asset rights and dependency obligations require individual review"
       },
       "unresolved_problems": [
-        "Author and upstream URL not yet extracted from application.fam/README metadata",
         "Per-app license text not yet read and SPDX identifier not confirmed",
         "Text strings have not yet been extracted for translation",
         "Asset provenance/license not individually verified",
         "Vendored dependency license compatibility not fully resolved"
       ],
       "deep_audit": {
-        "manifest_content_review": "NOT_REVIEWED",
-        "manifest_blob_sha": null,
-        "upstream_url": null,
+        "manifest_content_review": "CONTENT_FETCHED_METADATA_EXTRACTED",
+        "manifest_blob_sha": "436a215ccbec1cb1af24ebc63db23168434a599f",
+        "upstream_url": "https://github.com/spin7ion/flipper-servotester",
         "license_text_review": "NO_APP_ROOT_LICENSE_FOUND",
         "translation_decision": "REVIEW",
         "redistribution_decision": "REVIEW",
         "asset_rights": "REVIEW",
         "dependency_review": "REVIEW",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "declared_requires": [
+          "gui"
+        ],
+        "fap_libs": [],
+        "fap_private_libs": []
       }
     },
     {
       "id": "sub_analyzer",
-      "name": null,
-      "author": null,
-      "upstream_url": null,
+      "name": "Sub Analyzer",
+      "author": "RocketGod",
+      "upstream_url": "https://betaskynet.com",
       "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe",
       "source_path": "apps_source_code/sub_analyzer",
       "application_manifest": "apps_source_code/sub_analyzer/application.fam",
@@ -4659,7 +4716,12 @@
         "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
       },
       "dependencies": {
-        "declared_requires": null,
+        "declared_requires": [
+          "gui",
+          "storage",
+          "notification",
+          "subghz"
+        ],
         "vendored_libraries": [],
         "submodules": []
       },
@@ -4681,29 +4743,39 @@
         "candidate_source_files": [
           "apps_source_code/sub_analyzer/sub_analyzer.c"
         ],
-        "reason": "application.fam and source text were not individually parsed in this structural pass; license and asset scope require per-app verification"
+        "reason": "Manifest metadata fetched; main source text extraction and full rights review remain incomplete."
       },
       "distribution": {
         "status": "REDISTRIBUTION_REVIEW_REQUIRED",
         "reason": "Per-app license text, upstream rights, asset rights and dependency obligations require individual review"
       },
       "unresolved_problems": [
-        "Author and upstream URL not yet extracted from application.fam/README metadata",
-        "Per-app license text not yet read and SPDX identifier not confirmed",
         "Text strings have not yet been extracted for translation",
         "Asset provenance/license not individually verified",
-        "Vendored dependency license compatibility not fully resolved"
+        "Vendored dependency license compatibility not fully resolved",
+        "fap_weburl is project website, not repository URL; it does not identify a canonical project repository root.",
+        "GPL-3.0 text fetched; scope across all source files/assets and third-party components remains unconfirmed."
       ],
       "deep_audit": {
-        "manifest_content_review": "NOT_REVIEWED",
-        "manifest_blob_sha": null,
-        "upstream_url": null,
-        "license_text_review": "NOT_CONTENT_REVIEWED",
+        "manifest_content_review": "CONTENT_FETCHED_METADATA_EXTRACTED",
+        "manifest_blob_sha": "a34d688ebeb07bede49eb0296bf1f207f093ed0e",
+        "upstream_url": "https://betaskynet.com",
+        "license_text_review": "TEXT_FETCHED_GPL_3.0_SCOPE_UNCONFIRMED",
         "translation_decision": "REVIEW",
         "redistribution_decision": "REVIEW",
         "asset_rights": "REVIEW",
         "dependency_review": "REVIEW",
-        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe"
+        "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+        "declared_requires": [
+          "gui",
+          "storage",
+          "notification",
+          "subghz"
+        ],
+        "fap_libs": [],
+        "fap_private_libs": [],
+        "upstream_url_type": "project website, not repository URL",
+        "license_blob_sha": "e62ec04cdeece724caeeeeaeb6ae1f6af1bb6b9a"
       }
     },
     {
