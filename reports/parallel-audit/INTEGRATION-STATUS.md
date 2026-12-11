@@ -111,3 +111,8 @@ Vstupy nejsou připravené k bezpečnému sloučení do normalizovaného katalog
 Na větvi work/deep-audit-xmasterx byla doplněna čtvrtá dávka deseti aplikací: Allstar Firefly, AmiTool, BadUSB MSC, Ballu, BarCode ScannerE, Better Mouse, Bounce, CAN Commander, Carrier a CFS Tag Writer+. U všech deseti byly načteny manifest, app-root LICENSE a jeden hlavní zdrojový soubor. Licence: 5× GPL-3.0 a 5× MIT. Zaznamenány byly deklarované závislosti a čtyři přímé GitHub URL z manifestů. Ballu a Carrier sdílejí stejný blob MIT licence, který zároveň uvádí třetí licence LGPL-2.1 a ESPHome MIT/GPLv3; jejich skutečné pokrytí zdrojů zůstává otevřené.
 
 Aktuální počty po dávce: 170/390 manifestů, 90/390 app-root licencí, 26 hlavních zdrojových souborů, 171 záznamů závislostí (včetně vnořeného pluginu pocsag_pager_send). Detailní dependency review 0/390, uzavřená práva k assetům 0/390, překlad ALLOWED 0, redistribuce ALLOWED 0.
+
+
+### xMasterX – pátá dávka
+
+Deset dalších manifestů: Battery Reader, BT Remote for Kodi, Calendar, CAN Tools, Chess, Chess Clock, Chief Cooker, City Bloxx, Agentic Remote a Coffee EEPROM. U tří byly načteny app-root MIT licence; sedm přesných root cest LICENSE nebylo nalezeno. U všech deseti byl následně načten hlavní zdrojový soubor; u prvních osmi řádků byla provedena pouze kontrola licenční/copyright hlavičky. Aktuální stav: 180/390 manifestů, 93/390 app-root licencí, 36 hlavních zdrojových souborů, 181 dependency záznamů. Detailní dependency review 0/390, asset rights uzavřeny 0/390, překlad a redistribuce ALLOWED 0.
