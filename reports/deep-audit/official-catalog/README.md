@@ -58,3 +58,53 @@ The hashes in these reports are Git blob SHAs returned by GitHub, not SHA-256 ch
 ## Safety of this audit
 
 No builds, tests, GitHub Actions, merges, firmware changes, or application forks were performed. Original audit files were not modified.
+
+
+## Supplemental evidence pass (2026-12-11)
+
+The candidate set was extended by fetching 10 additional catalog manifests at the same pinned catalog revision. Together with HAM, **11 exact manifests** and **11 root LICENSE files** were fetched at their manifest-pinned upstream commits. This is still only a subset of the 95 legacy Code Search candidates, and it does not establish the catalog's complete recursive manifest count.
+
+### Additional source-license findings
+
+| App ID | Pinned upstream commit | Root LICENSE result |
+|---|---|---|
+| dfc | `c0fc24e66d843f6f7706ec544c61774cf764efb0` | AGPL-3.0-only |
+| seos | `790612c25288e754802adb749db1b93807d37a77` | AGPL-3.0 |
+| fcom | `36fd7080ba98871b50ae6925feb50826dd8d3c7f` | GPL-3.0 |
+| atm | `ef2250c528edeecd3b92643017a3d81ca0fb3403` | MIT |
+| mfkey | `223db798266e8fcd1eedf772ecee675bf4db2f2c` | GPL-3.0 at repository root; app is in `mfkey/` |
+| weebo | `c22ef9edd1452ddf96dbd607849d72706094c472` | GPL-3.0 |
+| emrtd | `6790427cc4ee5e86fadab9914a3d19362c20306b` | MIT |
+| pod | `bc7fadc8abd9431216324ed5af806bcc479ea8f1` | MIT |
+| passy | `84820206d440499d4c4cdd40a95aa2f51f2993f2` | GPL-3.0 |
+| ublox | `1f47a5a8badd74a1d079eb7f0d1b10fb701e5fac` | GPL-3.0 |
+
+Blob SHAs and pinned source URLs are recorded in `apps.json` and `license-report.json`. These results identify repository-level license texts only; file headers, nested notices, dependencies and asset-specific rights remain open unless separately evidenced.
+
+### DFC dependency and asset evidence
+
+At the DFC pinned commit, `THIRD_PARTY_NOTICES.md` (blob `516c3294e6db4f8074d2809d987f92284cb125c9`) explicitly records:
+- DFC application code as AGPL-3.0-only;
+- `lib/core` (dfc-core) and `lib/tiny-crypto-c` as GPL-2.0-or-later;
+- µnit as MIT, test-only and not linked into the FAP;
+- Flipper SDK/firmware APIs under GPLv3, with individual components potentially carrying different terms;
+- five named inherited Flipper firmware image assets under GPLv3, with upstream origins listed in `asset-audit.json`.
+
+The DFC `.gitmodules` blob is `2495b5da4fc9e76f9ad99d27167eb5feaf4cabdb`. It identifies the two submodule URLs. Their exact gitlink commit IDs were not extracted in this pass; nested LICENSE paths queried through the parent repository are not available as ordinary files. The submodule commit pins and their license texts therefore remain to be verified directly in each dependency repository.
+
+### Catalog policy versus license
+
+The catalog's pinned `documentation/Contributing.md` (blob `82938cb8803cf9e0c16ff76c68538918497c4f7a`) requires submitted apps to use an Open Source License permitting the catalog infrastructure to build and distribute the app in binary form. That is a catalog admission requirement, **not** a blanket license grant from the catalog to third-party apps, dependencies or assets.
+
+At the same catalog revision, root `LICENSE`, `LICENCE`, `COPYING` and `NOTICE` were not found. This does not mean the catalog or its contents are public domain; no catalog-wide license permission is inferred. The catalog README blob is `934527c7dde9568393d4c39847cebd8e83948b72` and its manifest specification blob is `721881dee3d653d6f4385fa5fc7dc7d63d38d5c2`.
+
+### Updated counts
+
+- 95 legacy Code Search candidate records retained.
+- 11 exact catalog manifests fetched from that candidate set.
+- 11 upstream root LICENSE files checked at pinned commits.
+- 1 dependency-notice/submodule/asset-provenance review performed in depth (DFC).
+- 0 applications fully cleared for complete-package redistribution.
+- 95 candidates remain unresolved for full translation + package/asset/dependency clearance.
+
+No builds, tests, GitHub Actions, merges or changes to the original audit files were made.
