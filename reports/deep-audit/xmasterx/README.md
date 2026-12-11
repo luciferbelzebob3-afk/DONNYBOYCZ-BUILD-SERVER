@@ -117,3 +117,8 @@ Byly načteny manifesty `flipper_chronometer`, `flipper_evil_portal`, `flipper_h
 Bezpečnostní výjimky: lokalizace `flipper_evil_portal` je pozastavena kvůli funkci captive-portal, která může usnadňovat získávání přihlašovacích údajů; `flipper_tesla_mod` je pozastaven kvůli popsaným funkcím obcházení omezení FSD a potlačení upozornění řidiče. Nejde o licenční rozhodnutí, ale o samostatnou bezpečnostní bránu.
 
 Další nálezy: `flipper_hero` přebírá zvukový kód Doom a výslovně odkazuje na svolení MMX, které je nutné doložit; `flipper_longwave_clock` používá AGPL-3.0. Po dávce 8: 210/390 manifestů, 116/390 app-root licenčních textů a 66 reprezentativních zdrojových souborů. Překlad ALLOWED: 0. Redistribuce ALLOWED: 0.
+
+
+## První kompletní UI extrakce – RFID Metal Detector
+
+U `flipper-rfid-metal-detector` byl načten celý jediný aplikační zdrojový soubor (347 řádků) a zkontrolovány všechny jeho UI řetězce. Připraveno 8 českých návrhů a zachovány formátovací specifikátory `%u` a `%s`; navigační nápověda a interní identifikátory zůstávají beze změny. Výsledek je v `ui-extraction-flipper-rfid-metal-detector.json`. Jde o návrh, nikoli schválený překlad: upstream původ není potvrzen, práva k jednomu PNG assetu nejsou ověřena a pixelová šířka nebyla změřena na cílovém fontu. Zdrojový kód nebyl změněn.
