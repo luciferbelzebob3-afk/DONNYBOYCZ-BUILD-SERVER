@@ -38,3 +38,16 @@ Validátor vytváří `PROVENANCE_INCOMPLETE` jako varování, ale neblokuje `TR
 - Nebyly spuštěny testy ani normalizátor.
 - Nebyly spuštěny buildy ani GitHub Actions.
 - Nebyl proveden merge.
+
+
+## Následná statická kontrola – 2026-12-11
+
+Při opětovném čtení license_policy.py a validátoru byl nalezen další problém: překladová brána původně odmítala pouze výsledek klasifikace blocked, ale propouštěla také skupiny blocked_pending_review (například GPL-3.0 a Apache-2.0), pokud záznam obsahoval modification_permission=true. To neodpovídalo požadavku, aby licence byla přijata centrální politikou.
+
+### Oprava na integrační větvi
+
+- scripts/parallel_audit_validator.py: TRANSLATION_ALLOWED nyní vyžaduje, aby classify(spdx) vrátil přesně status=review_required; tím je automatická překladová brána omezena na skupinu notice. Neznámé licence a skupiny blocked_pending_review jsou odmítnuty.
+- tests/test_parallel_audit_validator.py: přidány regresní případy GPL-3.0 a Apache-2.0.
+- Změnové commity: validátor a4dc3d11468c539207029b4806c54ab9fdab367d; testy 3904f83720ddf24680ebb157bb5851df99800d94.
+
+Tato kontrola byla pouze statická. Testy nebyly spuštěny. Oprava nepředstavuje právní posouzení ani schválení konkrétní aplikace.
