@@ -8,7 +8,7 @@
   },
   "counts": {
     "applications": 390,
-    "license_texts_fetched": 61,
+    "license_texts_fetched": 64,
     "license_scope_confirmed": 0,
     "translation_allowed": 0,
     "redistribution_allowed": 0,
@@ -2272,16 +2272,16 @@
       "app_id": "usb_i2s",
       "source_path": "base_pack/usb_i2s",
       "license_file": "base_pack/usb_i2s/LICENSE",
-      "license_text_status": "NOT_CONTENT_REVIEWED",
-      "license_id": null,
-      "license_blob_sha": null,
-      "license_scope": "UNCONFIRMED",
+      "license_text_status": "CONTENT_FETCHED_SPDX_IDENTIFIED",
+      "license_id": "MIT",
+      "license_blob_sha": "5feecafff49a682395944952f4361edbc77851dc",
+      "license_scope": "APP_ROOT_LICENSE_TEXT_CONFIRMED_AT_PINNED_COLLECTION_COMMIT; file-level scope, dependencies and assets not exhaustively reviewed",
       "translation_status": "REVIEW",
       "redistribution_status": "REVIEW",
       "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
       "notes": [
-        "No individual license text review completed for this application.",
-        "Collection root GPL-3.0 is not treated as an app-level grant."
+        "App-root license text fetched and identified at pinned collection commit.",
+        "License scope across all source files, vendored code and assets is not established; no translation or redistribution clearance."
       ]
     },
     {
@@ -2336,16 +2336,16 @@
       "app_id": "wifi_marauder_companion",
       "source_path": "base_pack/wifi_marauder_companion",
       "license_file": "base_pack/wifi_marauder_companion/LICENSE",
-      "license_text_status": "NOT_CONTENT_REVIEWED",
-      "license_id": null,
-      "license_blob_sha": null,
-      "license_scope": "UNCONFIRMED",
+      "license_text_status": "CONTENT_FETCHED_SPDX_IDENTIFIED",
+      "license_id": "GPL-3.0",
+      "license_blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+      "license_scope": "APP_ROOT_LICENSE_TEXT_CONFIRMED_AT_PINNED_COLLECTION_COMMIT; file-level scope, dependencies and assets not exhaustively reviewed",
       "translation_status": "REVIEW",
       "redistribution_status": "REVIEW",
       "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
       "notes": [
-        "No individual license text review completed for this application.",
-        "Collection root GPL-3.0 is not treated as an app-level grant."
+        "App-root license text fetched and identified at pinned collection commit.",
+        "License scope across all source files, vendored code and assets is not established; no translation or redistribution clearance."
       ]
     },
     {
@@ -2384,16 +2384,16 @@
       "app_id": "24cxxprog",
       "source_path": "non_catalog_apps/24cxxprog",
       "license_file": "non_catalog_apps/24cxxprog/LICENSE",
-      "license_text_status": "NOT_CONTENT_REVIEWED",
-      "license_id": null,
-      "license_blob_sha": null,
-      "license_scope": "UNCONFIRMED",
+      "license_text_status": "CONTENT_FETCHED_SPDX_IDENTIFIED",
+      "license_id": "MIT",
+      "license_blob_sha": "40a37d95568b6e39f03563946300be5caaa796bb",
+      "license_scope": "APP_ROOT_LICENSE_TEXT_CONFIRMED_AT_PINNED_COLLECTION_COMMIT; file-level scope, dependencies and assets not exhaustively reviewed",
       "translation_status": "REVIEW",
       "redistribution_status": "REVIEW",
       "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
       "notes": [
-        "No individual license text review completed for this application.",
-        "Collection root GPL-3.0 is not treated as an app-level grant."
+        "App-root license text fetched and identified at pinned collection commit.",
+        "License scope across all source files, vendored code and assets is not established; no translation or redistribution clearance."
       ]
     },
     {
