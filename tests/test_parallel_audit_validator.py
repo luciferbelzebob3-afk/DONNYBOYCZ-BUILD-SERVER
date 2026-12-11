@@ -56,6 +56,18 @@ class ParallelAuditValidatorTests(unittest.TestCase):
         self.assertIn("TRANSLATION_WITHOUT_LICENSE", codes)
         self.assertIn("REDISTRIBUTION_WITHOUT_LICENSE", codes)
 
+    def test_unlisted_license_cannot_be_translation_allowed(self):
+        doc = self.clone()
+        doc["applications"][0]["license_spdx"] = "MadeUp-License-1.0"
+        codes = [e["code"] for e in validator.validate_document(doc)["errors"]]
+        self.assertIn("TRANSLATION_LICENSE_POLICY_BLOCKED", codes)
+
+    def test_translation_requires_resolved_source_path(self):
+        doc = self.clone()
+        doc["applications"][0]["app_path"] = "UPSTREAM_PATH_UNRESOLVED/example-app"
+        codes = [e["code"] for e in validator.validate_document(doc)["errors"]]
+        self.assertIn("TRANSLATION_PROVENANCE_INCOMPLETE", codes)
+
     def test_distribution_needs_all_obligation_reviews(self):
         doc = self.clone()
         doc["applications"][0]["license_evidence"]["notice_review"] = False
