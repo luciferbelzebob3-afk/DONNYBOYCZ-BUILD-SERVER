@@ -9,11 +9,11 @@
   },
   "counts": {
     "applications": 95,
-    "application_licenses_identified": 10,
+    "application_licenses_identified": 11,
     "translation_allowed_source_only": 1,
     "redistribution_allowed": 0,
     "review_required": 95,
-    "translation_license_candidates": 10
+    "translation_license_candidates": 11
   },
   "policy": "No application, dependency or asset inherits the catalog repository's license. Absence of a license file or presence of a repository-level license is not treated as sufficient evidence for third-party components.",
   "applications": [
