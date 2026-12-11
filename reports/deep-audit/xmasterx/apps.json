@@ -8,7 +8,7 @@
   },
   "counts": {
     "applications": 390,
-    "manifest_contents_fetched": 162,
+    "manifest_contents_fetched": 160,
     "license_texts_fetched": 80,
     "applications_with_verified_license_text": 80,
     "applications_with_resolved_upstream": 63,
@@ -17,7 +17,7 @@
     "source_files_fetched": 16,
     "applications_with_manifest_url_metadata": 81
   },
-  "limitations": "This register preserves all 390 inventory records. 162 application.fam manifest contents and 80 app-root license texts have been fetched and reviewed at the pinned collection commit. Main source content was fetched for 16 applications. This is not a complete per-app audit: upstream provenance, full source scope, dependencies, assets and UI strings remain under review. Root GPL-3.0 is not inherited.",
+  "limitations": "This register preserves all 390 inventory records. 160 distinct application.fam files belonging to inventoried applications and 80 app-root license texts have been fetched and reviewed at the pinned collection commit. Main source content was fetched for 16 applications. The dependency register separately records one additional App() plugin declaration nested in the POCSAG manifest. This is not a complete per-app audit: upstream provenance, full source scope, dependencies, assets and UI strings remain under review. Root GPL-3.0 is not inherited.",
   "applications": [
     {
       "id": "4inrow_game",
