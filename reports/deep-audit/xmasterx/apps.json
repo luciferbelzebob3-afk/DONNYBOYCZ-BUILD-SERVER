@@ -11,10 +11,11 @@
     "manifest_contents_fetched": 20,
     "license_texts_fetched": 10,
     "applications_with_verified_license_text": 10,
-    "applications_with_resolved_upstream": 20,
+    "applications_with_resolved_upstream": 18,
     "translation_allowed": 0,
     "redistribution_allowed": 0,
-    "source_files_fetched": 8
+    "source_files_fetched": 8,
+    "applications_with_manifest_url_metadata": 20
   },
   "limitations": "This register preserves all 390 inventory records. It does not claim that 390 applications were individually audited. Only the five listed manifests and two app-root license texts were fetched in this execution; remaining records are explicitly marked NOT_REVIEWED. Root GPL-3.0 is not inherited.",
   "applications": [
