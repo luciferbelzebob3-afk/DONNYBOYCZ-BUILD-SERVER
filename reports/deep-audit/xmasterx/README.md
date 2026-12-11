@@ -37,7 +37,7 @@ Další otevřené závislosti: `totp` deklaruje wolfssl, base32, polyfills a ro
 - **Překlad:** žádná aplikace zatím nemá doložené kompletní oprávnění pro změnu všech relevantních zdrojů a assetů.
 - **Redistribuce:** žádná aplikace zatím nemá doložený úplný řetězec práv včetně závislostí a assetů.
 - **Assety:** 3 125 souborů; práva a původ nejsou individuálně doloženy.
-- **Závislosti:** 152 deklarací z manifestů je zaznamenáno; detailní zdrojový dependency review zůstává otevřen pro všech 390 aplikací.
+- **Závislosti:** 162 deklarací z manifestů je zaznamenáno; detailní zdrojový dependency review zůstává otevřen pro všech 390 aplikací.
 - **Překladové řetězce:** systematické extrahování UI textů zatím nebylo dokončeno pro žádnou aplikaci.
 - Root GPL-3.0 není automaticky přenesena na jednotlivé aplikace.
 
@@ -45,7 +45,7 @@ Další otevřené závislosti: `totp` deklaruje wolfssl, base32, polyfills a ro
 
 - `apps.json` — všech 390 aplikací, zachované cesty, metadata a individuální stav důkazů.
 - `license-report.json` — licence, obsahové kontroly, upstream licence a oddělené stavy překladu/redistribuce.
-- `dependencies.json` — šest ověřených submodulů, 132 deklarací z manifestů a vendored dependency evidence.
+- `dependencies.json` — šest ověřených submodulů, 162 deklarací z manifestů a vendored dependency evidence.
 - `asset-audit.json` — inventář assetů a otevřená práva.
 - `translation-candidates.json` — žádné automatické ALLOWED; překlad i redistribuce odděleně.
 
