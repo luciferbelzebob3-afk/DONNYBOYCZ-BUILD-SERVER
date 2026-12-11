@@ -9,7 +9,7 @@
     "total_apps": 390,
     "reviewed_in_detail": 0,
     "unresolved": 390,
-    "manifest_metadata_reviewed": 91
+    "manifest_metadata_reviewed": 105
   },
   "submodules": [
     {
@@ -1031,6 +1031,156 @@
         "storage",
         "gui"
       ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "il_check",
+      "manifest_blob_sha": "095791895f413f8d0a24de89d68ec530f771864d",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "ir_scope",
+      "manifest_blob_sha": "ff95f0e4d911c2bdd1b205c7e9bd68a81333c4b2",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "jetpack_joyride",
+      "manifest_blob_sha": "bb4eaa8fb3ca316de08dd9e36724dd31c34ac418",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "lightmeter",
+      "manifest_blob_sha": "13242e10f795eedd718480baffe77a166cae97d1",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [
+        "BH1750",
+        "MAX44009"
+      ],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "mass_storage",
+      "manifest_blob_sha": "445675d7989aeef3ee9b1b4ca155240b70327b60",
+      "requires": [
+        "gui",
+        "dialogs"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "metronome",
+      "manifest_blob_sha": "e831350ec7c77180a1db3d36a7c0194210d9c05b",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "mfc_editor",
+      "manifest_blob_sha": "993251a1ccf8b599329816cc8ba51c9e850071b1",
+      "requires": [
+        "storage",
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "minesweeper",
+      "manifest_blob_sha": "f781e3ee00e929ba16af09a7c9721c0b2f3144cf",
+      "requires": [
+        "gui",
+        "storage"
+      ],
+      "fap_libs": [
+        "assets"
+      ],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "morse_code",
+      "manifest_blob_sha": "4ded3187f01e508284b8e02bf2564d42559a9476",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "mousejacker",
+      "manifest_blob_sha": "34d87aa7601549126f02cfaa3c2dbacbe0d7a30e",
+      "requires": [
+        "gui",
+        "dialogs"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [
+        "nrf24"
+      ],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "multi_converter",
+      "manifest_blob_sha": "89ce6018b5bd83c3017d0008abf37948b895afaf",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "music_player",
+      "manifest_blob_sha": "d896fe84b3adc6cf7e837555aa58dc4fab927691",
+      "requires": [
+        "gui",
+        "dialogs"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "nearby_files",
+      "manifest_blob_sha": "d5ded47dc2a9bf7cff42848fda8761db63f9c6e2",
+      "requires": null,
+      "fap_libs": [],
+      "fap_private_libs": [
+        "minmea"
+      ],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "nfc_eink",
+      "manifest_blob_sha": "af08b80a6e00858d2b5072fb0dfdcffa51bcb6b4",
+      "requires": null,
       "fap_libs": [],
       "fap_private_libs": [],
       "code_review": "NOT_EXHAUSTIVE"
