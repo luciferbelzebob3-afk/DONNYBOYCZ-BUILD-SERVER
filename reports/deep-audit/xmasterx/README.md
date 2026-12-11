@@ -7,9 +7,9 @@
 
 ## Stav skutečného obsahového ověření
 
-Bylo načteno **170 manifestů `application.fam`** (součet ověřený podle apps.json po čtvrté dávce). Z nich 85 obsahuje URL; 67 míří na konkrétní projektový repozitář, zbývající URL jsou profil autora, odkaz na kolekci, podcestu nebo projektový web. Hlavní zdrojový soubor byl samostatně načten u prvních 8 aplikací; u dalších 124 zatím proběhla kontrola manifestů a dostupných licenčních souborů.
+Bylo načteno **170 manifestů `application.fam`** (součet ověřený podle apps.json po čtvrté dávce). Z nich 85 obsahuje URL; 67 míří na konkrétní projektový repozitář, zbývající URL jsou profil autora, odkaz na kolekci, podcestu nebo projektový web. Hlavní zdrojový soubor byl načten u 26 aplikací; u všech zůstává otevřeno úplné extrahování UI řetězců a kontrola licencí závislostí a assetů.
 
-Bylo načteno **90 app-root licenčních textů** (61 v předchozí dávce + 3 v navazující dávce):
+Bylo načteno **90 app-root licenčních textů** napříč čtyřmi navazujícími dávkami.
 
 | Licence | Počet |
 |---|---:|
@@ -45,7 +45,7 @@ Další otevřené závislosti: `totp` deklaruje wolfssl, base32, polyfills a ro
 
 - `apps.json` — všech 390 aplikací, zachované cesty, metadata a individuální stav důkazů.
 - `license-report.json` — licence, obsahové kontroly, upstream licence a oddělené stavy překladu/redistribuce.
-- `dependencies.json` — šest ověřených submodulů, 161 záznamů závislostí z manifestů a vendored dependency evidence.
+- `dependencies.json` — šest ověřených submodulů, 171 záznamů závislostí z manifestů a vendored dependency evidence.
 - `asset-audit.json` — inventář assetů a otevřená práva.
 - `translation-candidates.json` — žádné automatické ALLOWED; překlad i redistribuce odděleně.
 
