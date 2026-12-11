@@ -8,13 +8,13 @@
   },
   "counts": {
     "applications": 390,
-    "manifest_contents_fetched": 190,
-    "license_texts_fetched": 102,
-    "applications_with_verified_license_text": 102,
-    "applications_with_resolved_upstream": 77,
+    "manifest_contents_fetched": 200,
+    "license_texts_fetched": 110,
+    "applications_with_verified_license_text": 110,
+    "applications_with_resolved_upstream": 82,
     "translation_allowed": 0,
     "redistribution_allowed": 0,
-    "source_files_fetched": 46,
+    "source_files_fetched": 56,
     "applications_with_manifest_url_metadata": 97
   },
   "limitations": "This register preserves all 390 inventory records. 190 distinct application.fam files, 102 app-root license texts and main source files for 46 applications have been fetched at the pinned collection commit. For the ten latest sources, full files were fetched and the first eight lines checked for license notices; this does not establish full source provenance or license coverage. The dependency register separately records one additional App() plugin declaration nested in the POCSAG manifest. Upstream provenance, full source scope, dependencies, assets and UI strings remain under review. Root GPL-3.0 is not inherited.",
@@ -23538,85 +23538,9 @@
         "status": "TRANSLATION_REVIEW_REQUIRED",
         "text_candidates": [],
         "candidate_source_files": [
-          "non_catalog_apps/flipcrypt/cipher_registry.c",
-          "non_catalog_apps/flipcrypt/cipher_registry.h",
-          "non_catalog_apps/flipcrypt/ciphers/adfgvx.c",
-          "non_catalog_apps/flipcrypt/ciphers/adfgvx.h",
-          "non_catalog_apps/flipcrypt/ciphers/adfgx.c",
-          "non_catalog_apps/flipcrypt/ciphers/adfgx.h",
-          "non_catalog_apps/flipcrypt/ciphers/aes.c",
-          "non_catalog_apps/flipcrypt/ciphers/aes.h",
-          "non_catalog_apps/flipcrypt/ciphers/aes128.c",
-          "non_catalog_apps/flipcrypt/ciphers/aes128.h",
-          "non_catalog_apps/flipcrypt/ciphers/affine.c",
-          "non_catalog_apps/flipcrypt/ciphers/affine.h",
-          "non_catalog_apps/flipcrypt/ciphers/atbash.c",
-          "non_catalog_apps/flipcrypt/ciphers/atbash.h",
-          "non_catalog_apps/flipcrypt/ciphers/baconian.c",
-          "non_catalog_apps/flipcrypt/ciphers/baconian.h",
-          "non_catalog_apps/flipcrypt/ciphers/beaufort.c",
-          "non_catalog_apps/flipcrypt/ciphers/beaufort.h",
-          "non_catalog_apps/flipcrypt/ciphers/bifid.c",
-          "non_catalog_apps/flipcrypt/ciphers/bifid.h",
-          "non_catalog_apps/flipcrypt/ciphers/blowfish.c",
-          "non_catalog_apps/flipcrypt/ciphers/blowfish.h",
-          "non_catalog_apps/flipcrypt/ciphers/caesar.c",
-          "non_catalog_apps/flipcrypt/ciphers/caesar.h",
-          "non_catalog_apps/flipcrypt/ciphers/des.c",
-          "non_catalog_apps/flipcrypt/ciphers/des.h",
-          "non_catalog_apps/flipcrypt/ciphers/null.c",
-          "non_catalog_apps/flipcrypt/ciphers/null.h",
-          "non_catalog_apps/flipcrypt/ciphers/playfair.c",
-          "non_catalog_apps/flipcrypt/ciphers/playfair.h",
-          "non_catalog_apps/flipcrypt/ciphers/polybius.c",
-          "non_catalog_apps/flipcrypt/ciphers/polybius.h",
-          "non_catalog_apps/flipcrypt/ciphers/porta.c",
-          "non_catalog_apps/flipcrypt/ciphers/porta.h",
-          "non_catalog_apps/flipcrypt/ciphers/railfence.c",
-          "non_catalog_apps/flipcrypt/ciphers/railfence.h",
-          "non_catalog_apps/flipcrypt/ciphers/rc4.c",
-          "non_catalog_apps/flipcrypt/ciphers/rc4.h",
-          "non_catalog_apps/flipcrypt/ciphers/rot13.c",
-          "non_catalog_apps/flipcrypt/ciphers/rot13.h",
-          "non_catalog_apps/flipcrypt/ciphers/scytale.c",
-          "non_catalog_apps/flipcrypt/ciphers/scytale.h",
-          "non_catalog_apps/flipcrypt/ciphers/trifid.c",
-          "non_catalog_apps/flipcrypt/ciphers/trifid.h",
-          "non_catalog_apps/flipcrypt/ciphers/vigenere.c",
-          "non_catalog_apps/flipcrypt/ciphers/vigenere.h",
-          "non_catalog_apps/flipcrypt/encoders/base16.c",
-          "non_catalog_apps/flipcrypt/encoders/base16.h",
-          "non_catalog_apps/flipcrypt/encoders/base32.c",
-          "non_catalog_apps/flipcrypt/encoders/base32.h",
-          "non_catalog_apps/flipcrypt/encoders/base58.c",
-          "non_catalog_apps/flipcrypt/encoders/base58.h",
-          "non_catalog_apps/flipcrypt/encoders/base64.c",
-          "non_catalog_apps/flipcrypt/encoders/base64.h",
-          "non_catalog_apps/flipcrypt/hashes/blake2.c",
-          "non_catalog_apps/flipcrypt/hashes/blake2.h",
-          "non_catalog_apps/flipcrypt/hashes/fnv.c",
-          "non_catalog_apps/flipcrypt/hashes/fnv.h",
-          "non_catalog_apps/flipcrypt/hashes/md2.c",
-          "non_catalog_apps/flipcrypt/hashes/md2.h",
-          "non_catalog_apps/flipcrypt/hashes/md5.c",
-          "non_catalog_apps/flipcrypt/hashes/md5.h",
-          "non_catalog_apps/flipcrypt/hashes/murmur3.c",
-          "non_catalog_apps/flipcrypt/hashes/murmur3.h",
-          "non_catalog_apps/flipcrypt/hashes/sha1.c",
-          "non_catalog_apps/flipcrypt/hashes/sha1.h",
-          "non_catalog_apps/flipcrypt/hashes/sha2.c",
-          "non_catalog_apps/flipcrypt/hashes/sha2.h",
-          "non_catalog_apps/flipcrypt/hashes/siphash.c",
-          "non_catalog_apps/flipcrypt/hashes/siphash.h",
-          "non_catalog_apps/flipcrypt/hashes/xxhash.c",
-          "non_catalog_apps/flipcrypt/hashes/xxhash.h",
-          "non_catalog_apps/flipcrypt/main.c",
-          "non_catalog_apps/flipcrypt/qrcode/qrcodegen.c",
-          "non_catalog_apps/flipcrypt/qrcode/qrcodegen.h",
-          "non_catalog_apps/flipcrypt/storage.c",
-          "non_catalog_apps/flipcrypt/storage.h"
+          "non_catalog_apps/flipcrypt/cipher_registry.c"
         ],
-        "reason": "application.fam and source text were not individually parsed in this structural pass; license and asset scope require per-app verification"
+        "reason": "Manifest, representative source and license evidence were fetched; complete source/UI/dependency/asset review is still required."
       },
       "distribution": {
         "status": "REDISTRIBUTION_REVIEW_REQUIRED",
@@ -23627,13 +23551,18 @@
         "Per-app license text not yet read and SPDX identifier not confirmed",
         "Text strings have not yet been extracted for translation",
         "Asset provenance/license not individually verified",
-        "Vendored dependency license compatibility not fully resolved"
+        "Vendored dependency license compatibility not fully resolved",
+        "Full source and copyright/header audit",
+        "Complete UI string extraction and translation coverage",
+        "Dependency and vendored-code license review",
+        "Asset provenance and rights review",
+        "Upstream content correspondence not independently established"
       ],
       "deep_audit": {
-        "manifest_content_review": "NOT_REVIEWED",
-        "manifest_blob_sha": null,
-        "upstream_url": null,
-        "license_text_review": "NOT_CONTENT_REVIEWED",
+        "manifest_content_review": "FULL_MANIFEST_FETCHED",
+        "manifest_blob_sha": "2358f66dde1f14b9b83629dc1021b8653169abc2",
+        "upstream_url": "https://github.com/Tyl3rA/FlipCrypt",
+        "license_text_review": "FULL_APP_ROOT_LICENSE_FETCHED",
         "translation_decision": "REVIEW",
         "redistribution_decision": "REVIEW",
         "asset_rights": "REVIEW",
@@ -23685,18 +23614,9 @@
         "status": "TRANSLATION_REVIEW_REQUIRED",
         "text_candidates": [],
         "candidate_source_files": [
-          "non_catalog_apps/flipjump/core/game.c",
-          "non_catalog_apps/flipjump/core/game.h",
-          "non_catalog_apps/flipjump/fap/draw.c",
-          "non_catalog_apps/flipjump/fap/draw.h",
-          "non_catalog_apps/flipjump/fap/main.c",
-          "non_catalog_apps/flipjump/fap/save.c",
-          "non_catalog_apps/flipjump/fap/save.h",
-          "non_catalog_apps/flipjump/fap/sfx.c",
-          "non_catalog_apps/flipjump/fap/sfx.h",
-          "non_catalog_apps/flipjump/fap/snapshot.h"
+          "non_catalog_apps/flipjump/core/game.c"
         ],
-        "reason": "application.fam and source text were not individually parsed in this structural pass; license and asset scope require per-app verification"
+        "reason": "Manifest, representative source and license evidence were fetched; complete source/UI/dependency/asset review is still required."
       },
       "distribution": {
         "status": "REDISTRIBUTION_REVIEW_REQUIRED",
@@ -23707,13 +23627,18 @@
         "Per-app license text not yet read and SPDX identifier not confirmed",
         "Text strings have not yet been extracted for translation",
         "Asset provenance/license not individually verified",
-        "Vendored dependency license compatibility not fully resolved"
+        "Vendored dependency license compatibility not fully resolved",
+        "Full source and copyright/header audit",
+        "Complete UI string extraction and translation coverage",
+        "Dependency and vendored-code license review",
+        "Asset provenance and rights review",
+        "Upstream content correspondence not independently established"
       ],
       "deep_audit": {
-        "manifest_content_review": "NOT_REVIEWED",
-        "manifest_blob_sha": null,
-        "upstream_url": null,
-        "license_text_review": "NOT_CONTENT_REVIEWED",
+        "manifest_content_review": "FULL_MANIFEST_FETCHED",
+        "manifest_blob_sha": "1d8e8fb9f8488a74f4cf4461fa24553de441755f",
+        "upstream_url": "https://github.com/koloideal/FlipJump",
+        "license_text_review": "FULL_APP_ROOT_LICENSE_FETCHED",
         "translation_decision": "REVIEW",
         "redistribution_decision": "REVIEW",
         "asset_rights": "REVIEW",
@@ -23762,15 +23687,9 @@
         "status": "TRANSLATION_REVIEW_REQUIRED",
         "text_candidates": [],
         "candidate_source_files": [
-          "non_catalog_apps/flipper-fighter-jet/autopilot.c",
-          "non_catalog_apps/flipper-fighter-jet/autopilot.h",
-          "non_catalog_apps/flipper-fighter-jet/fighterjet.c",
-          "non_catalog_apps/flipper-fighter-jet/game_settings.h",
-          "non_catalog_apps/flipper-fighter-jet/graphics.c",
-          "non_catalog_apps/flipper-fighter-jet/graphics.h",
-          "non_catalog_apps/flipper-fighter-jet/types.h"
+          "non_catalog_apps/flipper-fighter-jet/autopilot.c"
         ],
-        "reason": "application.fam and source text were not individually parsed in this structural pass; license and asset scope require per-app verification"
+        "reason": "Manifest, representative source and license evidence were fetched; complete source/UI/dependency/asset review is still required."
       },
       "distribution": {
         "status": "REDISTRIBUTION_REVIEW_REQUIRED",
@@ -23781,13 +23700,18 @@
         "Per-app license text not yet read and SPDX identifier not confirmed",
         "Text strings have not yet been extracted for translation",
         "Asset provenance/license not individually verified",
-        "Vendored dependency license compatibility not fully resolved"
+        "Vendored dependency license compatibility not fully resolved",
+        "Full source and copyright/header audit",
+        "Complete UI string extraction and translation coverage",
+        "Dependency and vendored-code license review",
+        "Asset provenance and rights review",
+        "Upstream content correspondence not independently established"
       ],
       "deep_audit": {
-        "manifest_content_review": "NOT_REVIEWED",
-        "manifest_blob_sha": null,
+        "manifest_content_review": "FULL_MANIFEST_FETCHED",
+        "manifest_blob_sha": "00a407005d7cf10b6194eb38e33e56f7b5a99aad",
         "upstream_url": null,
-        "license_text_review": "NO_APP_ROOT_LICENSE_FOUND",
+        "license_text_review": "NOT_FOUND_AT_EXACT_ROOT_PATH",
         "translation_decision": "REVIEW",
         "redistribution_decision": "REVIEW",
         "asset_rights": "REVIEW",
@@ -23832,7 +23756,7 @@
         "candidate_source_files": [
           "non_catalog_apps/flipper-keyller/executor_keychain.c"
         ],
-        "reason": "application.fam and source text were not individually parsed in this structural pass; license and asset scope require per-app verification"
+        "reason": "Manifest, representative source and license evidence were fetched; complete source/UI/dependency/asset review is still required."
       },
       "distribution": {
         "status": "REDISTRIBUTION_REVIEW_REQUIRED",
@@ -23843,13 +23767,18 @@
         "Per-app license text not yet read and SPDX identifier not confirmed",
         "Text strings have not yet been extracted for translation",
         "Asset provenance/license not individually verified",
-        "Vendored dependency license compatibility not fully resolved"
+        "Vendored dependency license compatibility not fully resolved",
+        "Full source and copyright/header audit",
+        "Complete UI string extraction and translation coverage",
+        "Dependency and vendored-code license review",
+        "Asset provenance and rights review",
+        "Upstream content correspondence not independently established"
       ],
       "deep_audit": {
-        "manifest_content_review": "NOT_REVIEWED",
-        "manifest_blob_sha": null,
-        "upstream_url": null,
-        "license_text_review": "NOT_CONTENT_REVIEWED",
+        "manifest_content_review": "FULL_MANIFEST_FETCHED",
+        "manifest_blob_sha": "614f161b2fa3431d19d9a27a1e1cccff4f5f61df",
+        "upstream_url": "https://github.com/EstebanFuentealba/Flipper-Keyller.git",
+        "license_text_review": "FULL_APP_ROOT_LICENSE_FETCHED",
         "translation_decision": "REVIEW",
         "redistribution_decision": "REVIEW",
         "asset_rights": "REVIEW",
@@ -23894,7 +23823,7 @@
         "candidate_source_files": [
           "non_catalog_apps/flipper-race-game/race_game.c"
         ],
-        "reason": "application.fam and source text were not individually parsed in this structural pass; license and asset scope require per-app verification"
+        "reason": "Manifest, representative source and license evidence were fetched; complete source/UI/dependency/asset review is still required."
       },
       "distribution": {
         "status": "REDISTRIBUTION_REVIEW_REQUIRED",
@@ -23905,13 +23834,18 @@
         "Per-app license text not yet read and SPDX identifier not confirmed",
         "Text strings have not yet been extracted for translation",
         "Asset provenance/license not individually verified",
-        "Vendored dependency license compatibility not fully resolved"
+        "Vendored dependency license compatibility not fully resolved",
+        "Full source and copyright/header audit",
+        "Complete UI string extraction and translation coverage",
+        "Dependency and vendored-code license review",
+        "Asset provenance and rights review",
+        "Upstream content correspondence not independently established"
       ],
       "deep_audit": {
-        "manifest_content_review": "NOT_REVIEWED",
-        "manifest_blob_sha": null,
+        "manifest_content_review": "FULL_MANIFEST_FETCHED",
+        "manifest_blob_sha": "aefbf2552f0b93d7dafcabc1ceb2a24fd0d4c36e",
         "upstream_url": null,
-        "license_text_review": "NOT_CONTENT_REVIEWED",
+        "license_text_review": "FULL_APP_ROOT_LICENSE_FETCHED",
         "translation_decision": "REVIEW",
         "redistribution_decision": "REVIEW",
         "asset_rights": "REVIEW",
@@ -23956,7 +23890,7 @@
         "candidate_source_files": [
           "non_catalog_apps/flipper-rfid-metal-detector/src/metal_detector.c"
         ],
-        "reason": "application.fam and source text were not individually parsed in this structural pass; license and asset scope require per-app verification"
+        "reason": "Manifest, representative source and license evidence were fetched; complete source/UI/dependency/asset review is still required."
       },
       "distribution": {
         "status": "REDISTRIBUTION_REVIEW_REQUIRED",
@@ -23967,13 +23901,18 @@
         "Per-app license text not yet read and SPDX identifier not confirmed",
         "Text strings have not yet been extracted for translation",
         "Asset provenance/license not individually verified",
-        "Vendored dependency license compatibility not fully resolved"
+        "Vendored dependency license compatibility not fully resolved",
+        "Full source and copyright/header audit",
+        "Complete UI string extraction and translation coverage",
+        "Dependency and vendored-code license review",
+        "Asset provenance and rights review",
+        "Upstream content correspondence not independently established"
       ],
       "deep_audit": {
-        "manifest_content_review": "NOT_REVIEWED",
-        "manifest_blob_sha": null,
+        "manifest_content_review": "FULL_MANIFEST_FETCHED",
+        "manifest_blob_sha": "4351ecdf644bcdb261f4f35eff0239b6c468c1c1",
         "upstream_url": null,
-        "license_text_review": "NOT_CONTENT_REVIEWED",
+        "license_text_review": "FULL_APP_ROOT_LICENSE_FETCHED",
         "translation_decision": "REVIEW",
         "redistribution_decision": "REVIEW",
         "asset_rights": "REVIEW",
@@ -24018,7 +23957,7 @@
         "candidate_source_files": [
           "non_catalog_apps/flipper-theme-manager/theme_manager.c"
         ],
-        "reason": "application.fam and source text were not individually parsed in this structural pass; license and asset scope require per-app verification"
+        "reason": "Manifest, representative source and license evidence were fetched; complete source/UI/dependency/asset review is still required."
       },
       "distribution": {
         "status": "REDISTRIBUTION_REVIEW_REQUIRED",
@@ -24029,13 +23968,18 @@
         "Per-app license text not yet read and SPDX identifier not confirmed",
         "Text strings have not yet been extracted for translation",
         "Asset provenance/license not individually verified",
-        "Vendored dependency license compatibility not fully resolved"
+        "Vendored dependency license compatibility not fully resolved",
+        "Full source and copyright/header audit",
+        "Complete UI string extraction and translation coverage",
+        "Dependency and vendored-code license review",
+        "Asset provenance and rights review",
+        "Upstream content correspondence not independently established"
       ],
       "deep_audit": {
-        "manifest_content_review": "NOT_REVIEWED",
-        "manifest_blob_sha": null,
-        "upstream_url": null,
-        "license_text_review": "NOT_CONTENT_REVIEWED",
+        "manifest_content_review": "FULL_MANIFEST_FETCHED",
+        "manifest_blob_sha": "3d67832bec2e5e56d7653dae18e4a0659a8aeda9",
+        "upstream_url": "https://github.com/Hoasker/flipper-theme-manager",
+        "license_text_review": "FULL_APP_ROOT_LICENSE_FETCHED",
         "translation_decision": "REVIEW",
         "redistribution_decision": "REVIEW",
         "asset_rights": "REVIEW",
@@ -24113,44 +24057,9 @@
         "status": "TRANSLATION_REVIEW_REQUIRED",
         "text_candidates": [],
         "candidate_source_files": [
-          "non_catalog_apps/flipper-tina/app.c",
-          "non_catalog_apps/flipper-tina/app.h",
-          "non_catalog_apps/flipper-tina/app_common.h",
-          "non_catalog_apps/flipper-tina/app_config.c",
-          "non_catalog_apps/flipper-tina/app_config.h",
-          "non_catalog_apps/flipper-tina/datalog.c",
-          "non_catalog_apps/flipper-tina/datalog.h",
-          "non_catalog_apps/flipper-tina/scenes/scene_config.h",
-          "non_catalog_apps/flipper-tina/scenes/scene_datalog.c",
-          "non_catalog_apps/flipper-tina/scenes/scene_dialog_exit.c",
-          "non_catalog_apps/flipper-tina/scenes/scene_dialog_stop.c",
-          "non_catalog_apps/flipper-tina/scenes/scene_edit_shunt.c",
-          "non_catalog_apps/flipper-tina/scenes/scene_edit_shunt_alt.c",
-          "non_catalog_apps/flipper-tina/scenes/scene_gauge.c",
-          "non_catalog_apps/flipper-tina/scenes/scene_settings.c",
-          "non_catalog_apps/flipper-tina/scenes/scene_shunt_switch.c",
-          "non_catalog_apps/flipper-tina/scenes/scene_wiring.c",
-          "non_catalog_apps/flipper-tina/scenes/scenes.c",
-          "non_catalog_apps/flipper-tina/scenes/scenes.h",
-          "non_catalog_apps/flipper-tina/sensor/ina209_driver.c",
-          "non_catalog_apps/flipper-tina/sensor/ina209_driver.h",
-          "non_catalog_apps/flipper-tina/sensor/ina219_driver.c",
-          "non_catalog_apps/flipper-tina/sensor/ina219_driver.h",
-          "non_catalog_apps/flipper-tina/sensor/ina226_driver.c",
-          "non_catalog_apps/flipper-tina/sensor/ina226_driver.h",
-          "non_catalog_apps/flipper-tina/sensor/ina228_driver.c",
-          "non_catalog_apps/flipper-tina/sensor/ina228_driver.h",
-          "non_catalog_apps/flipper-tina/sensor/sensor_driver.h",
-          "non_catalog_apps/flipper-tina/slice.c",
-          "non_catalog_apps/flipper-tina/slice.h",
-          "non_catalog_apps/flipper-tina/utils.c",
-          "non_catalog_apps/flipper-tina/utils.h",
-          "non_catalog_apps/flipper-tina/views/current_gauge.c",
-          "non_catalog_apps/flipper-tina/views/current_gauge.h",
-          "non_catalog_apps/flipper-tina/views/datalog_screen.c",
-          "non_catalog_apps/flipper-tina/views/datalog_screen.h"
+          "non_catalog_apps/flipper-tina/app.c"
         ],
-        "reason": "application.fam and source text were not individually parsed in this structural pass; license and asset scope require per-app verification"
+        "reason": "Manifest, representative source and license evidence were fetched; complete source/UI/dependency/asset review is still required."
       },
       "distribution": {
         "status": "REDISTRIBUTION_REVIEW_REQUIRED",
@@ -24161,13 +24070,18 @@
         "Per-app license text not yet read and SPDX identifier not confirmed",
         "Text strings have not yet been extracted for translation",
         "Asset provenance/license not individually verified",
-        "Vendored dependency license compatibility not fully resolved"
+        "Vendored dependency license compatibility not fully resolved",
+        "Full source and copyright/header audit",
+        "Complete UI string extraction and translation coverage",
+        "Dependency and vendored-code license review",
+        "Asset provenance and rights review",
+        "Upstream content correspondence not independently established"
       ],
       "deep_audit": {
-        "manifest_content_review": "NOT_REVIEWED",
-        "manifest_blob_sha": null,
-        "upstream_url": null,
-        "license_text_review": "NOT_CONTENT_REVIEWED",
+        "manifest_content_review": "FULL_MANIFEST_FETCHED",
+        "manifest_blob_sha": "72fe7c8dfa88d1c5f0e4ff33a03dbdd973c3c041",
+        "upstream_url": "https://github.com/cepetr/flipper-tina",
+        "license_text_review": "FULL_APP_ROOT_LICENSE_FETCHED",
         "translation_decision": "REVIEW",
         "redistribution_decision": "REVIEW",
         "asset_rights": "REVIEW",
@@ -24212,7 +24126,7 @@
         "candidate_source_files": [
           "non_catalog_apps/flipper_atomicdiceroller/flipper_atomicdiceroller.c"
         ],
-        "reason": "application.fam and source text were not individually parsed in this structural pass; license and asset scope require per-app verification"
+        "reason": "Manifest, representative source and license evidence were fetched; complete source/UI/dependency/asset review is still required."
       },
       "distribution": {
         "status": "REDISTRIBUTION_REVIEW_REQUIRED",
@@ -24223,13 +24137,18 @@
         "Per-app license text not yet read and SPDX identifier not confirmed",
         "Text strings have not yet been extracted for translation",
         "Asset provenance/license not individually verified",
-        "Vendored dependency license compatibility not fully resolved"
+        "Vendored dependency license compatibility not fully resolved",
+        "Full source and copyright/header audit",
+        "Complete UI string extraction and translation coverage",
+        "Dependency and vendored-code license review",
+        "Asset provenance and rights review",
+        "Upstream content correspondence not independently established"
       ],
       "deep_audit": {
-        "manifest_content_review": "NOT_REVIEWED",
-        "manifest_blob_sha": null,
+        "manifest_content_review": "FULL_MANIFEST_FETCHED",
+        "manifest_blob_sha": "6d0480a81c4bf4fd2f1913c4feff0881e1dfdc88",
         "upstream_url": null,
-        "license_text_review": "NO_APP_ROOT_LICENSE_FOUND",
+        "license_text_review": "SOURCE_HEADER_NOTICE_ONLY",
         "translation_decision": "REVIEW",
         "redistribution_decision": "REVIEW",
         "asset_rights": "REVIEW",
@@ -24284,21 +24203,9 @@
         "status": "TRANSLATION_REVIEW_REQUIRED",
         "text_candidates": [],
         "candidate_source_files": [
-          "non_catalog_apps/flipper_ccid_app/ccid_protocol.h",
-          "non_catalog_apps/flipper_ccid_app/ccid_test_app.c",
-          "non_catalog_apps/flipper_ccid_app/ccid_test_app_commands.c",
-          "non_catalog_apps/flipper_ccid_app/ccid_test_app_commands.h",
-          "non_catalog_apps/flipper_ccid_app/ccid_usb.c",
-          "non_catalog_apps/flipper_ccid_app/ccid_usb.h",
-          "non_catalog_apps/flipper_ccid_app/iso7816/iso7816_atr.h",
-          "non_catalog_apps/flipper_ccid_app/iso7816/iso7816_handler.c",
-          "non_catalog_apps/flipper_ccid_app/iso7816/iso7816_handler.h",
-          "non_catalog_apps/flipper_ccid_app/iso7816/iso7816_response.c",
-          "non_catalog_apps/flipper_ccid_app/iso7816/iso7816_response.h",
-          "non_catalog_apps/flipper_ccid_app/iso7816/iso7816_t0_apdu.c",
-          "non_catalog_apps/flipper_ccid_app/iso7816/iso7816_t0_apdu.h"
+          "non_catalog_apps/flipper_ccid_app/ccid_protocol.h"
         ],
-        "reason": "application.fam and source text were not individually parsed in this structural pass; license and asset scope require per-app verification"
+        "reason": "Manifest, representative source and license evidence were fetched; complete source/UI/dependency/asset review is still required."
       },
       "distribution": {
         "status": "REDISTRIBUTION_REVIEW_REQUIRED",
@@ -24309,13 +24216,18 @@
         "Per-app license text not yet read and SPDX identifier not confirmed",
         "Text strings have not yet been extracted for translation",
         "Asset provenance/license not individually verified",
-        "Vendored dependency license compatibility not fully resolved"
+        "Vendored dependency license compatibility not fully resolved",
+        "Full source and copyright/header audit",
+        "Complete UI string extraction and translation coverage",
+        "Dependency and vendored-code license review",
+        "Asset provenance and rights review",
+        "Upstream content correspondence not independently established"
       ],
       "deep_audit": {
-        "manifest_content_review": "NOT_REVIEWED",
-        "manifest_blob_sha": null,
+        "manifest_content_review": "FULL_MANIFEST_FETCHED",
+        "manifest_blob_sha": "a16291bde1fe69334cbef64ce56ab2338cef24c3",
         "upstream_url": null,
-        "license_text_review": "NOT_CONTENT_REVIEWED",
+        "license_text_review": "FULL_APP_ROOT_LICENSE_FETCHED",
         "translation_decision": "REVIEW",
         "redistribution_decision": "REVIEW",
         "asset_rights": "REVIEW",
