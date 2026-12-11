@@ -21,6 +21,159 @@
       "details": "air_arkanoid/engine points to flipperzero-game-engine commit e9ae35c61243982d06c9b06d8c65dea133129cf5."
     }
   ],
-  "app_level": "Vendored libraries, include dependencies and nested submodules were not exhaustively inspected per application.",
-  "license_policy": "Each dependency requires independent license and provenance evidence."
+  "app_level": "16 nested dependency manifests were read. 14 declared Git commit objects were retrievable; 2 checks remain inconclusive/unavailable. No per-dependency license text or asset rights have been reviewed yet. This does not constitute a complete application dependency inventory.",
+  "license_policy": "Each dependency requires independent license and provenance evidence.",
+  "nested_dependencies": [
+    {
+      "application_dependency_path": "air_arkanoid/engine",
+      "repository": "flipperdevices/flipperzero-game-engine",
+      "commit": "e9ae35c61243982d06c9b06d8c65dea133129cf5",
+      "commit_object_status": "VERIFIED_COMMIT_OBJECT",
+      "license_status": "NOT_REVIEWED",
+      "content_correspondence": "NOT_VERIFIED",
+      "redistribution_permission": "NOT_ASSESSED"
+    },
+    {
+      "application_dependency_path": "air_labyrinth/engine",
+      "repository": "flipperdevices/flipperzero-game-engine",
+      "commit": "1444d665d83be0fff504c1ac3447071612b994fe",
+      "commit_object_status": "VERIFIED_COMMIT",
+      "license_status": "NOT_REVIEWED",
+      "content_correspondence": "NOT_VERIFIED",
+      "redistribution_permission": "NOT_ASSESSED"
+    },
+    {
+      "application_dependency_path": "airmouse/lib/bmi160-api",
+      "repository": "boschsensortec/BMI160_SensorAPI",
+      "commit": "a15536688c2ee246975673bd3067e3d00f68410b",
+      "commit_object_status": "VERIFIED_COMMIT",
+      "license_status": "NOT_REVIEWED",
+      "content_correspondence": "NOT_VERIFIED",
+      "redistribution_permission": "NOT_ASSESSED"
+    },
+    {
+      "application_dependency_path": "airmouse/lib/lsm6ds3tr-api",
+      "repository": "STMicroelectronics/lsm6ds3tr-c-pid",
+      "commit": "6344d2a64dfcbfbe6aec3037b6e232d641f211ad",
+      "commit_object_status": "VERIFIED_COMMIT",
+      "license_status": "NOT_REVIEWED",
+      "content_correspondence": "NOT_VERIFIED",
+      "redistribution_permission": "NOT_ASSESSED"
+    },
+    {
+      "application_dependency_path": "airmouse/lib/lsm6dso-api",
+      "repository": "STMicroelectronics/stm32-lsm6dso",
+      "commit": "24788033c89e3148989e8d99d7e417edde0ae477",
+      "commit_object_status": "VERIFIED_COMMIT",
+      "license_status": "NOT_REVIEWED",
+      "content_correspondence": "NOT_VERIFIED",
+      "redistribution_permission": "NOT_ASSESSED"
+    },
+    {
+      "application_dependency_path": "blackjack/common",
+      "repository": "teeebor/flipper_helpers",
+      "commit": "4ef796c450428521fc576c8e5c993d027061414d",
+      "commit_object_status": "CHECK_INCONCLUSIVE",
+      "license_status": "NOT_REVIEWED",
+      "content_correspondence": "NOT_VERIFIED",
+      "redistribution_permission": "NOT_ASSESSED"
+    },
+    {
+      "application_dependency_path": "esp_flasher/lib/esp-serial-flasher",
+      "repository": "espressif/esp-serial-flasher",
+      "commit": "3c424d2d8f0f7c904638ae7b4aa33e708650e257",
+      "commit_object_status": "VERIFIED_COMMIT",
+      "license_status": "NOT_REVIEWED",
+      "content_correspondence": "NOT_VERIFIED",
+      "redistribution_permission": "NOT_ASSESSED"
+    },
+    {
+      "application_dependency_path": "esp_flasher/lib/esp-serial-flasher/submodules/stm32-cmake",
+      "repository": "ObKo/stm32-cmake",
+      "commit": "274dc90e1350459386d6ce24ed93bb954b90fafd",
+      "commit_object_status": "VERIFIED_COMMIT",
+      "license_status": "NOT_REVIEWED",
+      "content_correspondence": "NOT_VERIFIED",
+      "redistribution_permission": "NOT_ASSESSED"
+    },
+    {
+      "application_dependency_path": "gps_nmea/lib/minmea",
+      "repository": "kosma/minmea",
+      "commit": "85439b97dd4984c5efb84ce954b85088e781dae8",
+      "commit_object_status": "VERIFIED_COMMIT",
+      "license_status": "NOT_REVIEWED",
+      "content_correspondence": "NOT_VERIFIED",
+      "redistribution_permission": "NOT_ASSESSED"
+    },
+    {
+      "application_dependency_path": "lightmeter/lib/BH1750",
+      "repository": "oleksiikutuzov/flipperzero-BH1750",
+      "commit": "cf05c49076a54dc0559d193e5aec29ff7455aa65",
+      "commit_object_status": "VERIFIED_COMMIT",
+      "license_status": "NOT_REVIEWED",
+      "content_correspondence": "NOT_VERIFIED",
+      "redistribution_permission": "NOT_ASSESSED"
+    },
+    {
+      "application_dependency_path": "mp_flipper/lib/micropython",
+      "repository": "ofabel/mp-flipper",
+      "commit": "80f0dc2f91ea779215e6506eaa9abcacb484994f",
+      "commit_object_status": "VERIFIED_COMMIT",
+      "license_status": "NOT_REVIEWED",
+      "content_correspondence": "NOT_VERIFIED",
+      "redistribution_permission": "NOT_ASSESSED"
+    },
+    {
+      "application_dependency_path": "nearby_files/lib/minmea",
+      "repository": "kosma/minmea",
+      "commit": "b2c60df3c3261843e1787190402f11a686d4273e",
+      "commit_object_status": "VERIFIED_COMMIT",
+      "license_status": "NOT_REVIEWED",
+      "content_correspondence": "NOT_VERIFIED",
+      "redistribution_permission": "NOT_ASSESSED"
+    },
+    {
+      "application_dependency_path": "picopass/plugin",
+      "repository": "bettse/flipper-wiegand-plugin",
+      "commit": "dde619248681e51a1097c5a0eba7eae91aeddb9d",
+      "commit_object_status": "NOT_VERIFIED_SOURCE_UNAVAILABLE",
+      "license_status": "NOT_REVIEWED",
+      "content_correspondence": "NOT_VERIFIED",
+      "redistribution_permission": "NOT_ASSESSED"
+    },
+    {
+      "application_dependency_path": "pokemon_trading/lib/flipper-gblink",
+      "repository": "kbembedded/flipper-gblink",
+      "commit": "ecce5b6363adb067cef424eab09fead2f038baf5",
+      "commit_object_status": "VERIFIED_COMMIT",
+      "license_status": "NOT_REVIEWED",
+      "content_correspondence": "NOT_VERIFIED",
+      "redistribution_permission": "NOT_ASSESSED"
+    },
+    {
+      "application_dependency_path": "quadrastic/src/engine",
+      "repository": "flipperdevices/flipperzero-game-engine",
+      "commit": "8946381a4f50b0130c32dc4c26856a3bf87f6f95",
+      "commit_object_status": "VERIFIED_COMMIT",
+      "license_status": "NOT_REVIEWED",
+      "content_correspondence": "NOT_VERIFIED",
+      "redistribution_permission": "NOT_ASSESSED"
+    },
+    {
+      "application_dependency_path": "tasks/UFZ",
+      "repository": "MadLadSquad/UntitledFlipperZero",
+      "commit": "b475a96aade59ea56bad23341484a374322c9ad2",
+      "commit_object_status": "VERIFIED_COMMIT",
+      "license_status": "NOT_REVIEWED",
+      "content_correspondence": "NOT_VERIFIED",
+      "redistribution_permission": "NOT_ASSESSED"
+    }
+  ],
+  "summary": {
+    "nested_manifests_read": 16,
+    "commit_objects_retrievable": 14,
+    "commit_checks_inconclusive_or_unavailable": 2,
+    "dependency_licenses_reviewed": 0,
+    "dependency_content_matches_verified": 0
+  }
 }
