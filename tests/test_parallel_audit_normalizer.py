@@ -43,8 +43,21 @@ class NormalizerTests(unittest.TestCase):
         app = NORMALIZER.normalize("xmasterx", raw)[0]
         self.assertIsNone(app["license_spdx"])
         self.assertEqual(app["source_repository"], "xMasterX/all-the-plugins")
+        self.assertEqual(app["dependencies"][0]["name"], "libfoo")
         self.assertEqual(app["assets"][0]["license_spdx"], None)
         self.assertIn("source_record", app)
+
+    def test_date_only_audit_timestamp_is_normalized_to_datetime(self):
+        self.assertEqual(NORMALIZER.audit_timestamp({"audit_date": "2026-12-10"}),
+                         "2026-12-10T00:00:00Z")
+
+    def test_make_document_preserves_source_metadata(self):
+        raw = {"audit_date": "2026-12-10", "method": "sample", "duplicates": [],
+               "applications": []}
+        doc = NORMALIZER.make_document("community", raw)
+        self.assertEqual(doc["audit_generated_at"], "2026-12-10T00:00:00Z")
+        self.assertEqual(doc["source_metadata"]["method"], "sample")
+        self.assertIn("duplicates", doc["source_metadata"])
 
     def test_community_uses_per_application_source_commit(self):
         raw = {"applications": [{
