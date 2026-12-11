@@ -9,7 +9,7 @@
     "total_apps": 390,
     "reviewed_in_detail": 0,
     "unresolved": 390,
-    "manifest_metadata_reviewed": 132
+    "manifest_metadata_reviewed": 142
   },
   "submodules": [
     {
@@ -1488,6 +1488,98 @@
       "fap_private_libs": [],
       "code_review": "NOT_EXHAUSTIVE",
       "note": "Second App() declaration/plugin within the same application.fam file."
+    },
+    {
+      "app_id": "fpz_cntdown_timer-main",
+      "manifest_blob_sha": "dc2b1ed7cef456089cdc7f37b6400752b7c1b61c",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "uni_temp",
+      "manifest_blob_sha": "bf4bd6a4df53450265806c3343ed4c6e53c8ae7e",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [
+        "assets"
+      ],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "usb_i2s",
+      "manifest_blob_sha": "0819d8336e40d8c8a92e847b6f251082675fd3f3",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "video_game_module_tool",
+      "manifest_blob_sha": "0665015604db51bd54eb6b50784bc0b2859d4a74",
+      "requires": [
+        "gui",
+        "dialogs"
+      ],
+      "fap_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "wav_player",
+      "manifest_blob_sha": "eb117db830ec80272ccb95c349549ffd9c37c58c",
+      "requires": [],
+      "fap_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "weather_station",
+      "manifest_blob_sha": "81a1ee404bf57ce0c2c094fdfd6f19fbbbee206a",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "wifi_marauder_companion",
+      "manifest_blob_sha": "962b2f9bb583da584dc2127f43fe235326c7b2c5",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "wifi_scanner",
+      "manifest_blob_sha": "6a5d697ebda15ffe1a76b3363b42ea66ede1838b",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "zombiez",
+      "manifest_blob_sha": "cb6a50ee1c683e835dc01d6d717e151a2ee1928e",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "24cxxprog",
+      "manifest_blob_sha": "7aefcf4fe72c611af44987c1454192b9ba1e636c",
+      "requires": [
+        "gui",
+        "i2c"
+      ],
+      "fap_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
     }
   ],
   "notes": [
