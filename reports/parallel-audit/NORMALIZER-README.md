@@ -26,14 +26,14 @@ Vytvoří:
 - `community.normalized.json`
 - `normalization-report.json`
 
-Každý výstup je samostatný dokument, protože jednotlivé zdroje mají vlastní auditní revizi. Komunitní dokument může obsahovat více repozitářů; skutečný původ je proto uložen u každé aplikace.
+Každý výstup je samostatný dokument, protože jednotlivé zdroje mají vlastní auditní revizi. Komunitní dokument může obsahovat více repozitářů; skutečný původ je proto uložen u každé aplikace. Datum-only vstupy se převádějí na ISO 8601 datum a čas (`T00:00:00Z`), aby odpovídaly schématu. Původní metadata auditu (počty, omezení, zdrojové revize a seznam duplicit) se zachovávají v `source_metadata`.
 
 ## Bezpečnost a zachování dat
 
 - Původní záznam každé aplikace je beze změny zachován v `source_record`.
 - Neznámé údaje zůstávají `null`; skript nevymýšlí autory, upstream URL, commity, licence ani práva k assetům.
 - Přítomnost souboru LICENSE se nepovažuje za ověření jeho obsahu.
-- Licence kořenového repozitáře se nepřenáší automaticky na aplikace.
+- Licence kořenového repozitáře se nepřenáší automaticky na aplikace. Deklarované závislosti, vendored knihovny a submoduly se evidují odděleně bez domýšlení jejich licencí.
 - Stavy `TRANSLATION_ALLOWED` a `REDISTRIBUTION_ALLOWED` se nikdy nevytvářejí na základě odhadu. Zachovají se jen tehdy, pokud je explicitně obsahuje vstup; současné auditní vstupy mají stavy REVIEW_REQUIRED.
 - U oficiálního katalogu se cesta manifestu ukládá odděleně do `catalog_manifest_path`. Pokud cesta upstream zdrojového kódu není známa, `app_path` dostane výslovný placeholder `UPSTREAM_PATH_UNRESOLVED/<app_id>`.
 - `source_commit` a `source_repository` u aplikace označují skutečný repozitář a revizi zdrojové aplikace, pokud je audit doložil. Obálka dokumentu označuje revizi auditního výstupu v build-server repozitáři.
