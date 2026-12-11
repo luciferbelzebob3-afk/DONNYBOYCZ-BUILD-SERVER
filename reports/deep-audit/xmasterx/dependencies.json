@@ -9,7 +9,7 @@
     "total_apps": 390,
     "reviewed_in_detail": 0,
     "unresolved": 390,
-    "manifest_metadata_reviewed": 105
+    "manifest_metadata_reviewed": 119
   },
   "submodules": [
     {
@@ -1181,6 +1181,146 @@
       "app_id": "nfc_eink",
       "manifest_blob_sha": "af08b80a6e00858d2b5072fb0dfdcffa51bcb6b4",
       "requires": null,
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "nfc_magic",
+      "manifest_blob_sha": "ab29d4a4a7791e130f6dc267fa1950f44fb2c9f6",
+      "requires": [
+        "storage",
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "nfc_maker",
+      "manifest_blob_sha": "7d16d7783f7de548a9e3f7cde794002a05aa1ec9",
+      "requires": null,
+      "fap_libs": [
+        "assets"
+      ],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "nfc_rfid_detector",
+      "manifest_blob_sha": "68b0bc225e19e5ca404188f754a136049683a92d",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "nrfsniff",
+      "manifest_blob_sha": "5c526cec74bbbbcf4568de9fe2680fe0a30cf3c5",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [
+        "nrf24"
+      ],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "picopass",
+      "manifest_blob_sha": "c4a18fec0c1453908a2bc9f04f61dfd9f2714a0c",
+      "requires": [
+        "storage",
+        "gui"
+      ],
+      "fap_libs": [
+        "mbedtls"
+      ],
+      "fap_private_libs": [
+        "asn1",
+        "loclass"
+      ],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "playlist",
+      "manifest_blob_sha": "5989c56320e6cc636367e7596fb7c83120bfbb5b",
+      "requires": [
+        "storage",
+        "gui",
+        "dialogs",
+        "subghz"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "pocketlab",
+      "manifest_blob_sha": "58c3c19a95628a3a1867bc8068b28db740db1dc8",
+      "requires": null,
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "pocsag_pager",
+      "manifest_blob_sha": "b98043e67dbca37e2e874af91f7d9eb38e3c4650",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "protopirate",
+      "manifest_blob_sha": "4e8b992925e9443378c873cd130e996ed2537963",
+      "requires": null,
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "protoview",
+      "manifest_blob_sha": "e2b1964495c4a11e2dbdd0919a187a051f2db6e9",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "quac",
+      "manifest_blob_sha": "f81aa938b2c494be4c455c7738c74c0fbf742167",
+      "requires": null,
+      "fap_libs": [],
+      "fap_private_libs": [
+        "loclass"
+      ],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "radio_scanner",
+      "manifest_blob_sha": "255e2cf1e4769abe652d1a373742ea1b5a00f98e",
+      "requires": [
+        "gui",
+        "subghz"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "rolling_flaws",
+      "manifest_blob_sha": "e45f11eb9178ce872798a9ea4ddc8502bfe8c8c8",
+      "requires": [
+        "gui",
+        "subghz"
+      ],
       "fap_libs": [],
       "fap_private_libs": [],
       "code_review": "NOT_EXHAUSTIVE"
