@@ -8,7 +8,7 @@
   "completeness": "INCOMPLETE",
   "counts": {
     "legacy_search_candidates": 95,
-    "exact_catalog_manifests_fetched": 61,
+    "exact_catalog_manifests_fetched": 60,
     "source_commits_partially_reviewed": 11,
     "source_commits_not_audited": 566,
     "fully_cleared_for_translation": 0,
@@ -17,10 +17,10 @@
     "unresolved": 95,
     "source_commits_with_license_file_checked": 11,
     "translation_license_candidates": 11,
-    "manifest_verified": 61,
+    "manifest_verified": 60,
     "catalog_manifest_paths_verified": 577,
-    "catalog_manifest_contents_fetched": 61,
-    "catalog_manifest_contents_pending": 516,
+    "catalog_manifest_contents_fetched": 60,
+    "catalog_manifest_contents_pending": 517,
     "unresolved_catalog_applications": 577
   },
   "methodology": [
@@ -7080,8 +7080,8 @@
       }
     ],
     "manifest_content_status_counts": {
-      "fetched": 61,
-      "not_fetched": 516
+      "fetched": 60,
+      "not_fetched": 517
     }
   }
 }
