@@ -7,15 +7,15 @@
 
 ## Stav skutečného obsahového ověření
 
-Bylo načteno **105 manifestů `application.fam`**. Z nich 74 obsahuje URL; 57 míří na konkrétní projektový repozitář, zbývající URL jsou profil autora, odkaz na kolekci, podcestu nebo projektový web. Hlavní zdrojový soubor byl samostatně načten u prvních 8 aplikací; u dalších 97 zatím proběhla kontrola manifestů a dostupných licenčních souborů.
+Bylo načteno **119 manifestů `application.fam`**. Z nich 78 obsahuje URL; 60 míří na konkrétní projektový repozitář, zbývající URL jsou profil autora, odkaz na kolekci, podcestu nebo projektový web. Hlavní zdrojový soubor byl samostatně načten u prvních 8 aplikací; u dalších 111 zatím proběhla kontrola manifestů a dostupných licenčních souborů.
 
-Bylo načteno **49 app-root licenčních textů**:
+Bylo načteno **55 app-root licenčních textů**:
 
 | Licence | Počet |
 |---|---:|
-| GPL-3.0 | 27 |
-| MIT | 18 |
-| BSD-3-Clause | 2 |
+| GPL-3.0 | 30 |
+| MIT | 20 |
+| BSD-3-Clause | 3 |
 | BSD-2-Clause | 1 |
 | CC0-1.0 | 1 |
 
@@ -29,12 +29,12 @@ U airmon a bpmtapper byl navíc načten GPL-3.0 LICENSE také z upstream repozit
 
 ## Souhrn
 
-**390/390 aplikací je zachováno v registru. 105/390 má načtený obsah manifestu, 49/390 má načtený app-root licenční text; 0/390 je povoleno k překladu a 0/390 k redistribuci.** Zbývajících 285 aplikací nemá v tomto běhu obsahově prověřený manifest. Původní inventura uvádí 260 aplikací s přímým licenčním souborem a 130 bez něj; samotná přítomnost souboru není schválením.
+**390/390 aplikací je zachováno v registru. 119/390 má načtený obsah manifestu, 55/390 má načtený app-root licenční text; 0/390 je povoleno k překladu a 0/390 k redistribuci.** Zbývajících 271 aplikací nemá v tomto běhu obsahově prověřený manifest. Původní inventura uvádí 260 aplikací s přímým licenčním souborem a 130 bez něj; samotná přítomnost souboru není schválením.
 
 - **Překlad:** žádná aplikace zatím nemá doložené kompletní oprávnění pro změnu všech relevantních zdrojů a assetů.
 - **Redistribuce:** žádná aplikace zatím nemá doložený úplný řetězec práv včetně závislostí a assetů.
 - **Assety:** 3 125 souborů; práva a původ nejsou individuálně doloženy.
-- **Závislosti:** 105 manifestů má zaznamenané deklarované závislosti; detailní zdrojový dependency review zůstává otevřen pro všech 390 aplikací.
+- **Závislosti:** 119 manifestů má zaznamenané deklarované závislosti; detailní zdrojový dependency review zůstává otevřen pro všech 390 aplikací.
 - **Překladové řetězce:** systematické extrahování UI textů zatím nebylo dokončeno pro žádnou aplikaci.
 - Root GPL-3.0 není automaticky přenesena na jednotlivé aplikace.
 
@@ -42,7 +42,7 @@ U airmon a bpmtapper byl navíc načten GPL-3.0 LICENSE také z upstream repozit
 
 - `apps.json` — všech 390 aplikací, zachované cesty, metadata a individuální stav důkazů.
 - `license-report.json` — licence, obsahové kontroly, upstream licence a oddělené stavy překladu/redistribuce.
-- `dependencies.json` — šest ověřených submodulů, 105 deklarací z manifestů a vendored dependency evidence.
+- `dependencies.json` — šest ověřených submodulů, 119 deklarací z manifestů a vendored dependency evidence.
 - `asset-audit.json` — inventář assetů a otevřená práva.
 - `translation-candidates.json` — žádné automatické ALLOWED; překlad i redistribuce odděleně.
 
