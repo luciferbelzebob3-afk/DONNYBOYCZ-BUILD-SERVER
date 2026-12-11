@@ -4,83 +4,315 @@
   "title": "DONNY BOY CZ parallel application audit",
   "type": "object",
   "additionalProperties": false,
-  "required": ["schema_version", "audit_source", "audit_generated_at", "source_repository", "source_branch", "source_commit", "applications"],
+  "required": [
+    "schema_version",
+    "audit_source",
+    "audit_generated_at",
+    "source_repository",
+    "source_branch",
+    "source_commit",
+    "applications"
+  ],
   "properties": {
-    "schema_version": {"const": 1},
-    "audit_source": {"type": "string", "minLength": 1},
-    "audit_generated_at": {"type": "string", "format": "date-time"},
-    "source_repository": {"type": "string", "pattern": "^[^/\\s]+/[^/\\s]+$"},
-    "source_branch": {"type": "string", "minLength": 1},
-    "source_commit": {"type": "string", "pattern": "^[0-9a-fA-F]{40}$"},
-    "applications": {"type": "array", "items": {"$ref": "#/$defs/application"}}
+    "schema_version": {
+      "const": 1
+    },
+    "audit_source": {
+      "type": "string",
+      "minLength": 1
+    },
+    "audit_generated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "source_repository": {
+      "type": "string",
+      "pattern": "^[^/\\s]+/[^/\\s]+$"
+    },
+    "source_branch": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_commit": {
+      "type": "string",
+      "pattern": "^[0-9a-fA-F]{40}$"
+    },
+    "applications": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/application"
+      }
+    },
+    "source_metadata": {
+      "type": "object",
+      "description": "Original source audit metadata excluding application records",
+      "additionalProperties": true
+    }
   },
   "$defs": {
     "evidenceFile": {
       "type": "object",
-      "required": ["path", "sha256"],
+      "required": [
+        "path",
+        "sha256"
+      ],
       "properties": {
-        "path": {"type": "string", "minLength": 1},
-        "sha256": {"type": "string", "pattern": "^[0-9a-fA-F]{64}$"},
-        "kind": {"type": "string"}
+        "path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-fA-F]{64}$"
+        },
+        "kind": {
+          "type": "string"
+        }
       },
       "additionalProperties": true
     },
     "dependency": {
       "type": "object",
-      "required": ["name", "license_spdx"],
+      "required": [
+        "name",
+        "license_spdx"
+      ],
       "properties": {
-        "name": {"type": "string", "minLength": 1},
-        "license_spdx": {"type": ["string", "null"]},
-        "source_repository": {"type": ["string", "null"]},
-        "source_commit": {"type": ["string", "null"]},
-        "evidence_url": {"type": ["string", "null"], "format": "uri"}
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "license_spdx": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "source_repository": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "source_commit": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "evidence_url": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "uri"
+        }
       },
       "additionalProperties": true
     },
     "asset": {
       "type": "object",
-      "required": ["path", "origin", "license_spdx"],
+      "required": [
+        "path",
+        "origin",
+        "license_spdx"
+      ],
       "properties": {
-        "path": {"type": "string", "minLength": 1},
-        "origin": {"type": ["string", "null"]},
-        "license_spdx": {"type": ["string", "null"]},
-        "evidence_url": {"type": ["string", "null"], "format": "uri"}
+        "path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "origin": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "license_spdx": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "evidence_url": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "uri"
+        }
       },
       "additionalProperties": true
     },
     "application": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["app_id", "name", "source_repository", "source_branch", "source_commit", "upstream_url", "author", "app_path", "license_spdx", "license_evidence", "dependencies", "assets", "translation_status", "redistribution_status", "review_notes"],
+      "required": [
+        "app_id",
+        "name",
+        "source_repository",
+        "source_branch",
+        "source_commit",
+        "upstream_url",
+        "author",
+        "app_path",
+        "license_spdx",
+        "license_evidence",
+        "dependencies",
+        "assets",
+        "translation_status",
+        "redistribution_status",
+        "review_notes"
+      ],
       "properties": {
-        "app_id": {"type": "string", "minLength": 1},
-        "name": {"type": "string", "minLength": 1},
-        "source_repository": {"type": "string", "pattern": "^[^/\\s]+/[^/\\s]+$"},
-        "source_branch": {"type": "string", "minLength": 1},
-        "source_commit": {"type": "string", "pattern": "^[0-9a-fA-F]{40}$"},
-        "upstream_url": {"type": "string", "format": "uri"},
-        "author": {"type": "string", "minLength": 1},
-        "app_path": {"type": "string", "minLength": 1},
-        "license_spdx": {"type": ["string", "null"]},
+        "app_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_repository": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "source_branch": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "source_commit": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[0-9a-fA-F]{40}$"
+        },
+        "upstream_url": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "uri"
+        },
+        "author": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "app_path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "license_spdx": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
         "license_evidence": {
           "type": "object",
           "properties": {
-            "evidence_urls": {"type": "array", "items": {"type": "string", "format": "uri"}},
-            "license_files": {"type": "array", "items": {"$ref": "#/$defs/evidenceFile"}},
-            "copyright_preservation": {"type": ["boolean", "null"]},
-            "notice_review": {"type": ["boolean", "null"]},
-            "source_disclosure_review": {"type": ["boolean", "null"]},
-            "modification_permission": {"type": ["boolean", "null"]},
-            "compatibility_review": {"type": ["boolean", "null"]},
-            "review_approval": {"type": ["object", "null"]}
+            "evidence_urls": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "format": "uri"
+              }
+            },
+            "license_files": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/evidenceFile"
+              }
+            },
+            "copyright_preservation": {
+              "type": [
+                "boolean",
+                "null"
+              ]
+            },
+            "notice_review": {
+              "type": [
+                "boolean",
+                "null"
+              ]
+            },
+            "source_disclosure_review": {
+              "type": [
+                "boolean",
+                "null"
+              ]
+            },
+            "modification_permission": {
+              "type": [
+                "boolean",
+                "null"
+              ]
+            },
+            "compatibility_review": {
+              "type": [
+                "boolean",
+                "null"
+              ]
+            },
+            "review_approval": {
+              "type": [
+                "object",
+                "null"
+              ]
+            }
           },
           "additionalProperties": true
         },
-        "dependencies": {"type": "array", "items": {"$ref": "#/$defs/dependency"}},
-        "assets": {"type": "array", "items": {"$ref": "#/$defs/asset"}},
-        "translation_status": {"enum": ["TRANSLATION_ALLOWED", "TRANSLATION_REVIEW_REQUIRED", "TRANSLATION_BLOCKED"]},
-        "redistribution_status": {"enum": ["REDISTRIBUTION_ALLOWED", "REDISTRIBUTION_REVIEW_REQUIRED", "REDISTRIBUTION_BLOCKED"]},
-        "review_notes": {"type": "array", "items": {"type": "string"}}
+        "dependencies": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/dependency"
+          }
+        },
+        "assets": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/asset"
+          }
+        },
+        "translation_status": {
+          "enum": [
+            "TRANSLATION_ALLOWED",
+            "TRANSLATION_REVIEW_REQUIRED",
+            "TRANSLATION_BLOCKED"
+          ]
+        },
+        "redistribution_status": {
+          "enum": [
+            "REDISTRIBUTION_ALLOWED",
+            "REDISTRIBUTION_REVIEW_REQUIRED",
+            "REDISTRIBUTION_BLOCKED"
+          ]
+        },
+        "review_notes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "source_record": {
+          "type": "object",
+          "description": "Unmodified source audit record retained for traceability",
+          "additionalProperties": true
+        },
+        "catalog_manifest_path": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
       }
     }
   }

@@ -104,12 +104,28 @@ def validate_document(document, policy=None):
             _issue(warnings, "warning", "PROVENANCE_INCOMPLETE", ident,
                    "Chybí ověřitelný původ: repozitář, 40znakový commit a URL důkazu nebo hash licenčního souboru.")
 
+        license_classification = classify(spdx) if isinstance(spdx, str) and spdx and classify else None
         tstatus = app.get("translation_status")
         if tstatus not in TRANSLATION:
             _issue(errors, "error", "TRANSLATION_STATUS_INVALID", ident, "Neplatný stav překladu.")
-        elif tstatus == "TRANSLATION_ALLOWED" and evidence.get("modification_permission") is not True:
-            _issue(errors, "error", "TRANSLATION_PERMISSION_MISSING", ident,
-                   "Překlad povolen bez výslovně doloženého oprávnění k úpravám.")
+        elif tstatus == "TRANSLATION_ALLOWED":
+            if evidence.get("modification_permission") is not True:
+                _issue(errors, "error", "TRANSLATION_PERMISSION_MISSING", ident,
+                       "Překlad povolen bez výslovně doloženého oprávnění k úpravám.")
+            if not classify:
+                _issue(errors, "error", "TRANSLATION_LICENSE_POLICY_UNAVAILABLE", ident,
+                       "Centrální licenční politika není dostupná; překlad nelze schválit.")
+            elif (not isinstance(spdx, str) or not spdx or license_classification is None or
+                  license_classification.get("status") != "review_required"):
+                _issue(errors, "error", "TRANSLATION_LICENSE_POLICY_BLOCKED", ident,
+                       "Překlad nelze povolit: licence není podle centrální politiky v přijatelné skupině notice.")
+            if (not app.get("source_repository") or not isinstance(commit, str) or
+                    not SHA40.fullmatch(commit) or not origin_ok or
+                    not isinstance(app.get("app_path"), str) or
+                    app.get("app_path", "").startswith("UPSTREAM_PATH_UNRESOLVED/") or
+                    app.get("app_path") in {"", "UNKNOWN"}):
+                _issue(errors, "error", "TRANSLATION_PROVENANCE_INCOMPLETE", ident,
+                       "Překlad nelze povolit bez doloženého repozitáře, přesného commitu, cesty aplikace a licenčního důkazu.")
 
         rstatus = app.get("redistribution_status")
         if rstatus not in REDISTRIBUTION:
@@ -131,9 +147,8 @@ def validate_document(document, policy=None):
                        "Alespoň jeden asset nemá doložený původ nebo licenci.")
                 break
 
-        if isinstance(spdx, str) and spdx and classify:
-            classification = classify(spdx)
-            if classification["status"] == "blocked" and rstatus == "REDISTRIBUTION_ALLOWED":
+        if license_classification is not None:
+            if license_classification["status"] == "blocked" and rstatus == "REDISTRIBUTION_ALLOWED":
                 _issue(errors, "error", "LICENSE_POLICY_CONFLICT", ident,
                        "Distribuce povolena, ale centrální license_policy.py blokuje SPDX identifikátor.")
     return _result(errors, warnings)

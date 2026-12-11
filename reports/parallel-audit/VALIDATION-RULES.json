@@ -1,10 +1,28 @@
 {
   "schema_version": 1,
-  "identity_key": ["source_repository", "source_commit", "app_path"],
-  "translation_statuses": ["TRANSLATION_ALLOWED", "TRANSLATION_REVIEW_REQUIRED", "TRANSLATION_BLOCKED"],
-  "redistribution_statuses": ["REDISTRIBUTION_ALLOWED", "REDISTRIBUTION_REVIEW_REQUIRED", "REDISTRIBUTION_BLOCKED"],
+  "identity_key": [
+    "source_repository",
+    "source_commit",
+    "app_path"
+  ],
+  "translation_statuses": [
+    "TRANSLATION_ALLOWED",
+    "TRANSLATION_REVIEW_REQUIRED",
+    "TRANSLATION_BLOCKED"
+  ],
+  "redistribution_statuses": [
+    "REDISTRIBUTION_ALLOWED",
+    "REDISTRIBUTION_REVIEW_REQUIRED",
+    "REDISTRIBUTION_BLOCKED"
+  ],
   "translation_gate": {
-    "allowed_requires": ["known_app_license", "license_evidence.modification_permission=true"],
+    "allowed_requires": [
+      "known_app_license_accepted_by_license_policy",
+      "license_evidence.modification_permission=true",
+      "source_repository_and_exact_40_character_source_commit",
+      "resolved_app_path",
+      "license_evidence_url_or_hashed_license_file"
+    ],
     "independent_from_redistribution": true,
     "default_when_unproven": "TRANSLATION_REVIEW_REQUIRED"
   },
@@ -20,18 +38,39 @@
       "asset_review=passed",
       "obligations_review=passed"
     ],
-    "default_when_unproven": "REDISTRIBUTION_BLOCKED",
-    "repository_license_alone_is_sufficient": false
+    "default_when_unproven": "REDISTRIBUTION_REVIEW_REQUIRED",
+    "repository_license_alone_is_sufficient": false,
+    "blocked_when": "documented_license_prohibition_or_incompatible_rights"
   },
   "merge_policy": {
     "merge_only_after_all_three_audits_are_present": true,
     "preserve_audit_source_and_revision_metadata": true,
-    "deduplicate_by": ["source_repository", "source_commit", "app_path"],
+    "deduplicate_by": [
+      "source_repository",
+      "source_commit",
+      "app_path"
+    ],
     "same_app_different_commit_is_distinct_revision": true,
     "duplicate_identity_is_error": true,
     "do_not_silently_prefer_one_conflicting_record": true,
     "conflicting_records_require_manual_review": true
   },
-  "warning_codes": ["LICENSE_MISSING", "PROVENANCE_INCOMPLETE", "DEPENDENCY_LICENSE_MISSING", "ASSET_PROVENANCE_INCOMPLETE"],
-  "error_codes": ["JSON_SYNTAX", "SCHEMA_INVALID", "DUPLICATE_APP", "TRANSLATION_PERMISSION_MISSING", "REDISTRIBUTION_OBLIGATIONS_INCOMPLETE", "REVISION_APPROVAL_MISSING", "REVISION_APPROVAL_MISMATCH", "LICENSE_POLICY_CONFLICT"]
+  "warning_codes": [
+    "LICENSE_MISSING",
+    "DEPENDENCY_LICENSE_MISSING",
+    "ASSET_PROVENANCE_INCOMPLETE"
+  ],
+  "error_codes": [
+    "JSON_SYNTAX",
+    "SCHEMA_INVALID",
+    "DUPLICATE_APP",
+    "TRANSLATION_PERMISSION_MISSING",
+    "REDISTRIBUTION_OBLIGATIONS_INCOMPLETE",
+    "REVISION_APPROVAL_MISSING",
+    "REVISION_APPROVAL_MISMATCH",
+    "LICENSE_POLICY_CONFLICT",
+    "TRANSLATION_LICENSE_POLICY_BLOCKED",
+    "TRANSLATION_LICENSE_POLICY_UNAVAILABLE",
+    "TRANSLATION_PROVENANCE_INCOMPLETE"
+  ]
 }
