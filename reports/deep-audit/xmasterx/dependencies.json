@@ -8,7 +8,8 @@
   "application_dependency_review": {
     "total_apps": 390,
     "reviewed_in_detail": 0,
-    "unresolved": 390
+    "unresolved": 390,
+    "manifest_metadata_reviewed": 8
   },
   "submodules": [
     {
@@ -98,5 +99,85 @@
       "Existing inventory identifies some nested dependency directories but their individual license notices and provenance were not comprehensively read.",
       "No dependency is cleared solely because it is shipped inside an app directory."
     ]
-  }
+  },
+  "manifest_requirements_observed": [
+    {
+      "app_id": "4inrow_game",
+      "manifest_blob_sha": "5ea9ca34fde27d83c2fd5e97a388eeb95bd260e9",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "Snake_2",
+      "manifest_blob_sha": "0ae6bb78654f0cc3732e187f1b8b19cd12069927",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "airmon",
+      "manifest_blob_sha": "0d8dd543d69616afea682da6f4b0807453514dc9",
+      "requires": [
+        "gui",
+        "power"
+      ],
+      "fap_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "bluetooth-trigger",
+      "manifest_blob_sha": "d4baccb291b641e1fab58926e24a962902f93342",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [
+        "ble_profile"
+      ],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "bpmtapper",
+      "manifest_blob_sha": "4bb9ad03401cb4fe6a0acf3971fb11d5eeb5fc11",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "caesarcipher",
+      "manifest_blob_sha": "efa2f51cbe1cf7f9f5b5120cdf153e545f21010f",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "color_guess",
+      "manifest_blob_sha": "709e2168cfc8ed85efb620f761c496a3a51f9265",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "dice",
+      "manifest_blob_sha": "e6d619d32b09b07ae7009fd57ac4f44237cb0174",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    }
+  ],
+  "notes": [
+    "Eight application.fam files were fetched and their declared requires/fap_libs metadata recorded. This is not a full source-level dependency or vendored-license review; detailed dependency review remains open for all 390 apps."
+  ]
 }
