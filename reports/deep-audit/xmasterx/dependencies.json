@@ -9,7 +9,7 @@
     "total_apps": 390,
     "reviewed_in_detail": 0,
     "unresolved": 390,
-    "manifest_metadata_reviewed": 180
+    "manifest_metadata_reviewed": 190
   },
   "submodules": [
     {
@@ -1978,6 +1978,94 @@
       "requires": [
         "gui"
       ],
+      "fap_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "combocracker",
+      "manifest_blob_sha": "f69dcec42b0acbc45775bec11901540afc766251",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "controller_ducky",
+      "manifest_blob_sha": "84589e0f000b6b6ccc892ab13bc25db16a7ae803",
+      "requires": [
+        "gui",
+        "input"
+      ],
+      "fap_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "coolix_ac_remote",
+      "manifest_blob_sha": "78cc480cd77a1ffc758ff78fb3b46bad884e9486",
+      "requires": [],
+      "fap_libs": [
+        "infrared"
+      ],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "crane_remote",
+      "manifest_blob_sha": "baaa66c71c8857805ff438a2f916f1884014cd4c",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "cross_remote",
+      "manifest_blob_sha": "0d5122f09028fffa2d324b7900cb38bb581a74a3",
+      "requires": [],
+      "fap_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "crypto_dictionary_book",
+      "manifest_blob_sha": "170f6c4b930004c89e8e0b292d2c8b68b92c3ce5",
+      "requires": [
+        "gui",
+        "storage"
+      ],
+      "fap_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "daikin_ac_remote",
+      "manifest_blob_sha": "c93ae5ff465d87342a6e85b9f657c60d62e512c5",
+      "requires": [],
+      "fap_libs": [
+        "infrared"
+      ],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "dcf77_clock_spoof",
+      "manifest_blob_sha": "02a0029afce0320199835ea1544f48e01bfbf758",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "delonghi_ac_remote",
+      "manifest_blob_sha": "4e46a20295bfee1b1ae0494698440dfbc758da7e",
+      "requires": [],
+      "fap_libs": [
+        "infrared"
+      ],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "drifter",
+      "manifest_blob_sha": "b636b96be63bc64b8c32e2b2b01ea75c0ed6c840",
+      "requires": [],
       "fap_libs": [],
       "code_review": "NOT_EXHAUSTIVE"
     }
