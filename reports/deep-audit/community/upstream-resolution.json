@@ -12,8 +12,10 @@
     "previously_recorded_upstream_urls_in_detail": 41,
     "previously_recorded_explicit_commit_tokens_in_detail": 13,
     "upstream_commit_objects_verified_in_detailed_sample": 4,
-    "additional_commit_objects_verified_in_continuation_sample": 9,
-    "exact_full_app_content_correspondence_verified": 0
+    "exact_full_app_content_correspondence_verified": 0,
+    "additional_commit_tokens_checked_in_continuation": 10,
+    "commit_objects_retrievable_in_continuation_sample": 9,
+    "commit_tokens_not_found_in_continuation_sample": 1
   },
   "method": "All 238 root application .gitsubtree manifests at the pinned Momentum-Apps tree were fetched and read. The separate manifest-scan-index.json records all root paths and blob SHAs. The detailed parsed declaration records below remain a 40-manifest evidence sample; do not treat them as a complete per-app upstream mapping. Nested dependency manifests are separately indexed but not yet read.",
   "resolved": [],
@@ -484,5 +486,57 @@
     "The detailed declaration list below contains only the initial 40-manifest sample, not all 238 declarations.",
     "Commit existence checks prove only that a Git commit object is retrievable in the declared repository. They do not prove exact application-content correspondence or ancestry.",
     "Translation and redistribution remain unapproved pending individual license, dependency, and asset review."
+  ],
+  "commit_check_sample": [
+    {
+      "repository": "leedave/flipper-zero-evil-portal",
+      "sha": "735b84d6d24578551fe92d69657899350800db1a",
+      "result": "COMMIT_OBJECT_RETRIEVABLE"
+    },
+    {
+      "repository": "xMasterX/all-the-plugins",
+      "sha": "34f0a42a3fe539d73cda4a3879c4bbfa8e023e8c",
+      "result": "COMMIT_OBJECT_RETRIEVABLE"
+    },
+    {
+      "repository": "jamisonderek/flipboard",
+      "sha": "a2b670ea3b6387f6aab1f33b5b9b57f92e1f13e8",
+      "result": "COMMIT_OBJECT_RETRIEVABLE"
+    },
+    {
+      "repository": "lomalkin/flipper-zero-apps",
+      "sha": "ec79fc5b6ea2f9e655c69eec587460cbc3e7bcda",
+      "result": "COMMIT_OBJECT_RETRIEVABLE"
+    },
+    {
+      "repository": "ginkage/FlippAirMouse",
+      "sha": "628593fa346f63f561a23c9c5cf1259ad08b7a46",
+      "result": "COMMIT_NOT_FOUND_FOR_DECLARED_SHA"
+    },
+    {
+      "repository": "nmrr/flipperzero-geigercounter",
+      "sha": "4940ce4fb01e0d539f6695dc7286492ca71407d0",
+      "result": "COMMIT_OBJECT_RETRIEVABLE"
+    },
+    {
+      "repository": "oleksiikutuzov/flipperzero-lightmeter",
+      "sha": "671723ddba0eb8f0089fcd2e9901e0a535bb8724",
+      "result": "COMMIT_OBJECT_RETRIEVABLE"
+    },
+    {
+      "repository": "EstebanFuentealba/MALVEKE-Flipper-Zero",
+      "sha": "3e3a4aacbf3fffc741957a2a8bb19e4b9917966c",
+      "result": "COMMIT_OBJECT_RETRIEVABLE"
+    },
+    {
+      "repository": "eried/flipperzero-mayhem",
+      "sha": "4551109e79fd65a0f7530f31d8beb6fdc09118a3",
+      "result": "COMMIT_OBJECT_RETRIEVABLE"
+    },
+    {
+      "repository": "flipperdevices/flipperzero-good-faps",
+      "sha": "b791dea234f855155027bb46215dc60f3ddeb243",
+      "result": "COMMIT_OBJECT_RETRIEVABLE"
+    }
   ]
 }
