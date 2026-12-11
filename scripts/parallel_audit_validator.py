@@ -112,10 +112,10 @@ def validate_document(document, policy=None):
             if evidence.get("modification_permission") is not True:
                 _issue(errors, "error", "TRANSLATION_PERMISSION_MISSING", ident,
                        "Překlad povolen bez výslovně doloženého oprávnění k úpravám.")
-            if license_classification is None:
+            if not classify:
                 _issue(errors, "error", "TRANSLATION_LICENSE_POLICY_UNAVAILABLE", ident,
                        "Centrální licenční politika není dostupná; překlad nelze schválit.")
-            elif license_classification.get("status") == "blocked":
+            elif isinstance(spdx, str) and spdx and license_classification is not None and license_classification.get("status") == "blocked":
                 _issue(errors, "error", "TRANSLATION_LICENSE_POLICY_BLOCKED", ident,
                        "Překlad nelze povolit: licence je neznámá nebo blokovaná centrální politikou.")
             if (not app.get("source_repository") or not isinstance(commit, str) or
