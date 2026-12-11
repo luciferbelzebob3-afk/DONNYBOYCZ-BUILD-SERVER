@@ -1,0 +1,203 @@
+{
+  "schema_version": "1.0.0",
+  "audit_type": "xmasterx_manifest_and_license_followup_batch",
+  "source": {
+    "repository": "https://github.com/xMasterX/all-the-plugins",
+    "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe"
+  },
+  "manifests": [
+    {
+      "app_id": "FlipperWolfenstein",
+      "path": "non_catalog_apps/FlipperWolfenstein/application.fam",
+      "blob_sha": "96e9be285032bbff068911c68a0d7b1273a30f51",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "content_review": "CONTENT_FETCHED_METADATA_EXTRACTED"
+    },
+    {
+      "app_id": "LORA_term",
+      "path": "non_catalog_apps/LORA_term/application.fam",
+      "blob_sha": "3edc0bd8f843a698f03ad87032065f23c78f3678",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "content_review": "CONTENT_FETCHED_METADATA_EXTRACTED"
+    },
+    {
+      "app_id": "Matagotchi",
+      "path": "non_catalog_apps/Matagotchi/application.fam",
+      "blob_sha": "af7b5f324e293dd96b5c89f28841bc8dbb95d1f8",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "content_review": "CONTENT_FETCHED_METADATA_EXTRACTED"
+    },
+    {
+      "app_id": "ServoTesterApp",
+      "path": "non_catalog_apps/ServoTesterApp/application.fam",
+      "blob_sha": "698d91e04cc84bf5c93cd28b8e6dc9fa6aba7bb0",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "content_review": "CONTENT_FETCHED_METADATA_EXTRACTED"
+    },
+    {
+      "app_id": "SimonSays",
+      "path": "non_catalog_apps/SimonSays/application.fam",
+      "blob_sha": "d8df4793f611671bcddfef072deabfb3b19f94e8",
+      "requires": [],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "content_review": "CONTENT_FETCHED_METADATA_EXTRACTED"
+    },
+    {
+      "app_id": "TagTinker",
+      "path": "non_catalog_apps/TagTinker/application.fam",
+      "blob_sha": "3e8ade1ee2d183cd28d7486f82a9775b0ff927f8",
+      "requires": [
+        "gui",
+        "notification",
+        "dialogs",
+        "storage",
+        "bt",
+        "nfc",
+        "expansion"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "content_review": "CONTENT_FETCHED_METADATA_EXTRACTED"
+    },
+    {
+      "app_id": "ac_detector",
+      "path": "non_catalog_apps/ac_detector/application.fam",
+      "blob_sha": "14987125d09313cea4181e360932b52c9490fecb",
+      "requires": [],
+      "fap_libs": [
+        "infrared"
+      ],
+      "fap_private_libs": [],
+      "content_review": "CONTENT_FETCHED_METADATA_EXTRACTED"
+    },
+    {
+      "app_id": "ai_composer",
+      "path": "non_catalog_apps/ai_composer/application.fam",
+      "blob_sha": "225ccf4d2e5cc68aa9164d270d0c98d6b97d9992",
+      "requires": [],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "content_review": "CONTENT_FETCHED_METADATA_EXTRACTED"
+    },
+    {
+      "app_id": "air_labyrinth",
+      "path": "non_catalog_apps/air_labyrinth/application.fam",
+      "blob_sha": "13cd80994605feac344e8c2a6f16fdb0db37d4bb",
+      "requires": [],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "content_review": "CONTENT_FETCHED_METADATA_EXTRACTED"
+    },
+    {
+      "app_id": "airmouse",
+      "path": "non_catalog_apps/airmouse/application.fam",
+      "blob_sha": "df9aa170035d73556f3affbe5dee37cdd040c25b",
+      "requires": [],
+      "fap_libs": [
+        "ble_profile"
+      ],
+      "fap_private_libs": [
+        "bmi160-api",
+        "lsm6ds3tr-api",
+        "lsm6dso-api"
+      ],
+      "content_review": "CONTENT_FETCHED_METADATA_EXTRACTED"
+    }
+  ],
+  "app_root_licenses": [
+    {
+      "app_id": "FlipperWolfenstein",
+      "path": "non_catalog_apps/FlipperWolfenstein/LICENSE",
+      "spdx": "MIT",
+      "blob_sha": "986169a32d7f7af2c445b885721df1eb8d95789e"
+    },
+    {
+      "app_id": "LORA_term",
+      "path": "non_catalog_apps/LORA_term/LICENSE",
+      "spdx": "MIT",
+      "blob_sha": "c4613e7ea2e7fbfde9df5eae2262ac62554e921c"
+    },
+    {
+      "app_id": "Matagotchi",
+      "path": "non_catalog_apps/Matagotchi/LICENSE",
+      "spdx": "GPL-3.0",
+      "blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
+    },
+    {
+      "app_id": "ServoTesterApp",
+      "path": "non_catalog_apps/ServoTesterApp/LICENSE",
+      "spdx": "MIT",
+      "blob_sha": "80e7eebb0b88f691a91d2d7f5785091a66cbc0c0"
+    },
+    {
+      "app_id": "SimonSays",
+      "path": "non_catalog_apps/SimonSays/LICENSE",
+      "spdx": "GPL-3.0",
+      "blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
+    },
+    {
+      "app_id": "TagTinker",
+      "path": "non_catalog_apps/TagTinker/LICENSE",
+      "spdx": "GPL-3.0",
+      "blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
+    },
+    {
+      "app_id": "ac_detector",
+      "path": "non_catalog_apps/ac_detector/LICENSE",
+      "spdx": "MIT",
+      "blob_sha": "037f53bb1b4238eb07c345691fa50fd0416b91a2"
+    },
+    {
+      "app_id": "ai_composer",
+      "path": "non_catalog_apps/ai_composer/LICENSE",
+      "spdx": "MIT",
+      "blob_sha": "a75a9c897385b6ac88e190d9801dad71bb33aa2f"
+    },
+    {
+      "app_id": "air_labyrinth",
+      "path": "non_catalog_apps/air_labyrinth/LICENSE",
+      "spdx": "GPL-3.0",
+      "blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
+    },
+    {
+      "app_id": "airmouse",
+      "path": "non_catalog_apps/airmouse/LICENSE",
+      "spdx": "Apache-2.0",
+      "blob_sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+    }
+  ],
+  "source_files": [],
+  "special_findings": [
+    {
+      "app_id": "airmouse",
+      "finding": "Manifest declares three private sensor-driver libraries (bmi160-api, lsm6ds3tr-api, lsm6dso-api); their source origins and licenses remain unreviewed."
+    },
+    {
+      "app_id": "TagTinker",
+      "finding": "Manifest declares GUI, notification, dialogs, storage, Bluetooth, NFC and expansion dependencies; source-level review remains pending."
+    }
+  ],
+  "decisions": {
+    "translation_allowed": 0,
+    "redistribution_allowed": 0,
+    "license_scope_confirmed": 0,
+    "all_ten_manifest_records_remain_review": true
+  }
+}
