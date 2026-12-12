@@ -1,0 +1,207 @@
+{
+  "schema_version": "1.0.0",
+  "audit_type": "xmasterx_manifest_license_source_followup",
+  "source": {
+    "repository": "https://github.com/xMasterX/all-the-plugins",
+    "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe"
+  },
+  "summary": {
+    "applications": 10,
+    "manifest_contents_fetched": 10,
+    "app_root_license_texts_fetched": 7,
+    "app_root_license_not_found": 3,
+    "representative_source_files_fetched": 10,
+    "translation_allowed": 0,
+    "redistribution_allowed": 0
+  },
+  "records": [
+    {
+      "app_id": "fmtx",
+      "manifest_path": "non_catalog_apps/fmtx/application.fam",
+      "manifest_blob_sha": "6be9d23b2f123d56fc3ea1d007ed8c727dce62c3",
+      "entry_point": "flipper_zero_fmtx_app",
+      "requires": [
+        "gui",
+        "storage"
+      ],
+      "private_libs": [
+        "fmtx_vfo"
+      ],
+      "license_path": "non_catalog_apps/fmtx/LICENSE",
+      "license_spdx": "GPL-3.0",
+      "license_blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+      "source_path": "non_catalog_apps/fmtx/src/fmtx_app.c",
+      "source_blob_sha": "f90551ea28a82dd1a587424645f62621a2aea818",
+      "translation_status": "REVIEW_DEPENDENCIES_AND_ASSETS"
+    },
+    {
+      "app_id": "fn_test",
+      "manifest_path": "non_catalog_apps/fn_test/application.fam",
+      "manifest_blob_sha": "00607eadb69ca9ee4c89ac9789a4dc4925f68559",
+      "entry_point": "fn_test_app",
+      "requires": [
+        "gui",
+        "expansion",
+        "storage"
+      ],
+      "private_libs": [
+        "fn"
+      ],
+      "license_path": "non_catalog_apps/fn_test/LICENSE",
+      "license_spdx": "GPL-3.0",
+      "license_blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+      "source_path": "non_catalog_apps/fn_test/fn_test_app.c",
+      "source_blob_sha": "28f6f77912a92618b5f099ea868604c4f115dcb3",
+      "notes": [
+        "Application source contains Russian-language comments/documentation; this does not change license status."
+      ]
+    },
+    {
+      "app_id": "freq_analyzer_ext",
+      "manifest_path": "non_catalog_apps/freq_analyzer_ext/application.fam",
+      "manifest_blob_sha": "7a89261af6f52066f35cf7ce15cfa6de02034260",
+      "entry_point": "freq_anal_app",
+      "targets": [
+        "f7"
+      ],
+      "requires": [
+        "gui",
+        "cli",
+        "dialogs"
+      ],
+      "license_path": null,
+      "license_status": "NO_ROOT_LICENSE_FOUND",
+      "source_path": "non_catalog_apps/freq_analyzer_ext/subghz.c",
+      "source_blob_sha": "9c56c124427bedb76c0729cfff2297df5f18b3e8",
+      "translation_status": "BLOCKED_LICENSE_UNCLEAR"
+    },
+    {
+      "app_id": "fujitsu_ac_remote",
+      "manifest_path": "non_catalog_apps/fujitsu_ac_remote/application.fam",
+      "manifest_blob_sha": "c22db3e654ff461f7aa5ddc3fa13a894476cdff0",
+      "entry_point": "fujitsu_ac_remote_app",
+      "requires": [],
+      "license_path": "non_catalog_apps/fujitsu_ac_remote/LICENSE",
+      "license_spdx": "MIT",
+      "license_blob_sha": "037f53bb1b4238eb07c345691fa50fd0416b91a2",
+      "source_path": "non_catalog_apps/fujitsu_ac_remote/fujitsu_ac_remote.c",
+      "source_blob_sha": "ecaf5ee8489e4a7a97b84ea648747938679a48e9",
+      "third_party_notices": [
+        "Root LICENSE includes a Third-party notices section identifying UI/application-structure derivation from flipperzero-htw-ac-remote by sokogen under MIT; full notice and upstream source review required."
+      ],
+      "translation_status": "REVIEW_THIRD_PARTY_DERIVATION"
+    },
+    {
+      "app_id": "furious-birds",
+      "manifest_path": "non_catalog_apps/furious-birds/application.fam",
+      "manifest_blob_sha": "cc302c92952a35a937d77845acd72b1e8fbb00c3",
+      "entry_point": "furious_birds_app",
+      "requires": [
+        "gui"
+      ],
+      "license_path": "non_catalog_apps/furious-birds/LICENSE",
+      "license_spdx": "MIT",
+      "license_blob_sha": "0f40fd3d700e6fc1b91e61953d292ebe404941df",
+      "source_path": "non_catalog_apps/furious-birds/furious_birds.c",
+      "source_blob_sha": "977473aa5f437aa82f3ceb7cab2dabcff3609a6b",
+      "assets": [
+        "images/ (manifest icon assets)"
+      ],
+      "translation_status": "REVIEW_ASSETS_AND_ATTRIBUTION"
+    },
+    {
+      "app_id": "fz_fordradiocodes",
+      "manifest_path": "non_catalog_apps/fz_fordradiocodes/application.fam",
+      "manifest_blob_sha": "bd08dac5dadcd0903e9af6af74f4f6c828b83f13",
+      "entry_point": "fordradiocode_app_entry",
+      "requires": [
+        "gui",
+        "input",
+        "storage",
+        "stream"
+      ],
+      "license_path": "non_catalog_apps/fz_fordradiocodes/LICENSE",
+      "license_spdx": "GPL-3.0",
+      "license_blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+      "source_path": "non_catalog_apps/fz_fordradiocodes/fordradiocode_app.c",
+      "source_blob_sha": "eb9683a320eea8c3aa7adaebad5f945d01f25787"
+    },
+    {
+      "app_id": "fzreader",
+      "manifest_path": "non_catalog_apps/fzreader/application.fam",
+      "manifest_blob_sha": "3ddc083dc743e098301b502b9077058245e8cd2e",
+      "entry_point": "fzreader_app",
+      "targets": [
+        "f7"
+      ],
+      "requires": [
+        "storage",
+        "gui"
+      ],
+      "license_path": null,
+      "license_status": "NO_ROOT_LICENSE_FOUND",
+      "upstream_url": "https://github.com/Leptopt1los/fzreader",
+      "source_path": "non_catalog_apps/fzreader/fzreader_app.c",
+      "source_blob_sha": "f943852bd9175bfada7deda248693348f4ae757b",
+      "translation_status": "BLOCKED_LICENSE_UNCLEAR"
+    },
+    {
+      "app_id": "gb-pokemon-trading",
+      "manifest_path": "non_catalog_apps/gb-pokemon-trading/application.fam",
+      "manifest_blob_sha": "99d9767d16735961cf2eb4c8b31f883eb5339352",
+      "entry_point": "pokemon_app",
+      "requires": [
+        "gui"
+      ],
+      "private_libs": [
+        "flipper-gblink"
+      ],
+      "license_path": "non_catalog_apps/gb-pokemon-trading/LICENSE",
+      "license_spdx": "MIT",
+      "license_blob_sha": "2695349159fe6b1988bcd1e448b7beb79448fea8",
+      "source_path": "non_catalog_apps/gb-pokemon-trading/src/pokemon_app.c",
+      "source_blob_sha": "3e259f804939f3d4c176dfa7962211fbf5c7cb3f",
+      "third_party_review": [
+        "Bundled flipper-gblink library and assets require their own provenance/license verification."
+      ],
+      "translation_status": "REVIEW_DEPENDENCIES_AND_ASSETS"
+    },
+    {
+      "app_id": "gbhobbytech_pot_tester",
+      "manifest_path": "non_catalog_apps/gbhobbytech_pot_tester/application.fam",
+      "manifest_blob_sha": "e1d039ae98ac34c0a0d033e61d357331491b030b",
+      "entry_point": "pot_tester_app",
+      "requires": [
+        "gui"
+      ],
+      "license_path": "non_catalog_apps/gbhobbytech_pot_tester/LICENSE",
+      "license_spdx": "MIT",
+      "license_blob_sha": "49c8b51504eeec73c58faa09f9e907cdb6554a6d",
+      "source_path": "non_catalog_apps/gbhobbytech_pot_tester/pot_tester.c",
+      "source_blob_sha": "1766b9429a85e04556febbf4fe841a470221adf0"
+    },
+    {
+      "app_id": "gbhobbytech_sh1106_test",
+      "manifest_path": "non_catalog_apps/gbhobbytech_sh1106_test/application.fam",
+      "manifest_blob_sha": "b0af09bc8da74afdadbc9277aa1707dda21541c0",
+      "entry_point": "sh1106_app_main",
+      "requires": [
+        "gui"
+      ],
+      "license_path": null,
+      "license_status": "NO_ROOT_LICENSE_FOUND",
+      "upstream_url": "https://github.com/gbhobbytech/ssd1306_test",
+      "source_path": "non_catalog_apps/gbhobbytech_sh1106_test/sh1106_app.c",
+      "source_blob_sha": "b10c177d345a20df82929f44a2b9e99fe3303f76",
+      "translation_status": "BLOCKED_LICENSE_UNCLEAR"
+    }
+  ],
+  "notes": [
+    "All manifest/source/license blob hashes are from the pinned collection commit listed above.",
+    "The identical GPL-3.0 license blob SHA is present in fmtx, fn_test and fz_fordradiocodes; each app still needs full dependency and asset review.",
+    "No root LICENSE file was found at the exact paths for freq_analyzer_ext, fzreader and gbhobbytech_sh1106_test. This does not rule out an upstream license or per-file notices; treat these as BLOCKED pending provenance verification.",
+    "Fujitsu app LICENSE contains an explicit third-party derivation notice; preserve and inspect the complete notice before translation or redistribution.",
+    "No app in this batch is approved for translation or redistribution. Root licenses alone do not clear assets, dependencies, bundled code or upstream obligations.",
+    "No builds, tests, GitHub Actions, merges or PR merges were run."
+  ]
+}
