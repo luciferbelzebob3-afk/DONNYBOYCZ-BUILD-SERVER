@@ -1,0 +1,200 @@
+{
+  "schema_version": "1.0.0",
+  "audit_type": "xmasterx_manifest_license_source_followup",
+  "source": {
+    "repository": "https://github.com/xMasterX/all-the-plugins",
+    "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe"
+  },
+  "summary": {
+    "applications": 10,
+    "manifest_contents_fetched": 10,
+    "app_root_license_texts_fetched": 6,
+    "app_root_license_not_found": 4,
+    "representative_source_files_fetched": 10,
+    "third_party_license_texts_fetched": 1,
+    "translation_allowed": 0,
+    "redistribution_allowed": 0
+  },
+  "records": [
+    {
+      "app_id": "hid_file_transfer",
+      "manifest_path": "non_catalog_apps/hid_file_transfer/application.fam",
+      "manifest_blob_sha": "7dfe61945fb0dd57479833ba2ecf99f738709831",
+      "entry_point": "hidtransfer_app",
+      "requires": [
+        "gui",
+        "dialogs"
+      ],
+      "license_path": "non_catalog_apps/hid_file_transfer/LICENSE",
+      "license_spdx": "MIT",
+      "license_blob_sha": "c3628d63839a20ba72e598595077fb55363ba750",
+      "source_path": "non_catalog_apps/hid_file_transfer/main.c",
+      "source_blob_sha": "6ae90e82edf9d13903b6d0bc83e50f3edf9ee787",
+      "assets": [
+        "assets/"
+      ]
+    },
+    {
+      "app_id": "hitachi_ac_remote",
+      "manifest_path": "non_catalog_apps/hitachi_ac_remote/application.fam",
+      "manifest_blob_sha": "caa8b5ad30090f66fb371098e321d8b2b649474d",
+      "entry_point": "ac_remote_app",
+      "requires": [
+        "storage",
+        "gui",
+        "infrared"
+      ],
+      "private_libs": [
+        "hvac_hitachi"
+      ],
+      "license_path": "non_catalog_apps/hitachi_ac_remote/LICENSE",
+      "license_spdx": "MIT",
+      "license_blob_sha": "cbb27a75261aa682f5236cd1a6e6c7a21626bb2a",
+      "source_path": "non_catalog_apps/hitachi_ac_remote/ac_remote_app.c",
+      "source_blob_sha": "bdc8557d785e56872c5cba14bc165f5166e8ddc5",
+      "translation_status": "REVIEW_PRIVATE_LIBRARY_AND_ASSETS"
+    },
+    {
+      "app_id": "hotspot_arcade",
+      "manifest_path": "non_catalog_apps/hotspot_arcade/application.fam",
+      "manifest_blob_sha": "4c007f2668479e5641b61c1b86560b6b1e62e12d",
+      "entry_point": "hotspot_arcade_app",
+      "requires": [
+        "gui"
+      ],
+      "license_path": "non_catalog_apps/hotspot_arcade/LICENSE",
+      "license_spdx": "MIT",
+      "license_blob_sha": "ab48cde98fc26ae0b25f0b1abff361e6a36a72b0",
+      "source_path": "non_catalog_apps/hotspot_arcade/hotspot_arcade.c",
+      "source_blob_sha": "4972f1ed2e7ecb8016d4b68e7aa3809f6ef65edf",
+      "third_party_notices": [
+        {
+          "name": "esp-serial-flasher",
+          "license": "Apache-2.0",
+          "path": "non_catalog_apps/hotspot_arcade/lib/esp-serial-flasher/LICENSE",
+          "blob_sha": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+        },
+        {
+          "name": "AsyncTCP and ESPAsyncWebServer",
+          "license": "UNVERIFIED",
+          "path": "esp32/libs/ (as referenced by root LICENSE)"
+        }
+      ],
+      "assets": [
+        "assets (ESP firmware images, phone web bundle, trivia packs)",
+        "icons/"
+      ],
+      "translation_status": "REVIEW_ALL_BUNDLED_FIRMWARE_WEB_AND_THIRD_PARTY_ASSETS"
+    },
+    {
+      "app_id": "htw_ac_remote",
+      "manifest_path": "non_catalog_apps/htw_ac_remote/application.fam",
+      "manifest_blob_sha": "d151ea5014ace426bd2bcf036c2376745ce37b35",
+      "entry_point": "htw_ac_remote_app",
+      "license_path": "non_catalog_apps/htw_ac_remote/LICENSE",
+      "license_spdx": "MIT",
+      "license_blob_sha": "783b3fe07309c552a42ab1dd0857ee421566f6ee",
+      "source_path": "non_catalog_apps/htw_ac_remote/htw_ac_remote.c",
+      "source_blob_sha": "ff164f9502d00d685b36342f17f4da49b4f26a07",
+      "translation_status": "REVIEW_ASSETS_AND_ATTRIBUTION"
+    },
+    {
+      "app_id": "iconedit",
+      "manifest_path": "non_catalog_apps/iconedit/application.fam",
+      "manifest_blob_sha": "f09e6f559fce06c1d6dc3049c173714ba64e5a43",
+      "entry_point": "iconedit_app",
+      "license_path": null,
+      "license_status": "NO_ROOT_LICENSE_FOUND",
+      "upstream_url": "https://github.com/rdefeo/iconedit",
+      "source_path": "non_catalog_apps/iconedit/iconedit.c",
+      "source_blob_sha": "34d1aaba10ba04e2f4035bb487a8dc6d78bce326",
+      "assets": [
+        "images/"
+      ],
+      "translation_status": "BLOCKED_LICENSE_UNCLEAR"
+    },
+    {
+      "app_id": "ifttt",
+      "manifest_path": "non_catalog_apps/ifttt/application.fam",
+      "manifest_blob_sha": "764d2bf2873746fdbe2edd643355cb0cfeefdc2b",
+      "entry_point": "ifttt_virtual_button_app",
+      "requires": [
+        "gui"
+      ],
+      "license_path": null,
+      "license_status": "NO_ROOT_LICENSE_FOUND",
+      "source_path": "non_catalog_apps/ifttt/ifttt_virtual_button.c",
+      "source_blob_sha": "f45bd5eb322e51d26b532f0e3cbf4398b9540508",
+      "translation_status": "BLOCKED_LICENSE_UNCLEAR"
+    },
+    {
+      "app_id": "ir_raw_edit",
+      "manifest_path": "non_catalog_apps/ir_raw_edit/application.fam",
+      "manifest_blob_sha": "d1d43cf812c0895d475f12bbbf949c573887ef8f",
+      "entry_point": "ir_raw_edit_app",
+      "license_path": "non_catalog_apps/ir_raw_edit/LICENSE",
+      "license_spdx": "GPL-3.0",
+      "license_blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+      "upstream_url": "https://github.com/Lechnio/IR-RAW-Edit",
+      "source_path": "non_catalog_apps/ir_raw_edit/ir_raw_edit.c",
+      "source_blob_sha": "56dec978510db9fd4ef7041819ed2a55556d31bf"
+    },
+    {
+      "app_id": "ir_remote",
+      "manifest_path": "non_catalog_apps/ir_remote/application.fam",
+      "manifest_blob_sha": "c6c3de570bd5d69f5fc9099686fe03ec18fea221",
+      "entry_point": "infrared_remote_app",
+      "requires": [
+        "gui",
+        "dialogs"
+      ],
+      "license_path": null,
+      "license_status": "NO_ROOT_LICENSE_FOUND",
+      "upstream_url": "https://github.com/Hong5489/ir_remote",
+      "source_path": "non_catalog_apps/ir_remote/infrared_remote_app.c",
+      "source_blob_sha": "aa918bc7d794844bf4ed8a37bc1ec3509d61f1c8",
+      "assets": [
+        "images/"
+      ],
+      "translation_status": "BLOCKED_LICENSE_UNCLEAR"
+    },
+    {
+      "app_id": "iso15693_nfc_writer",
+      "manifest_path": "non_catalog_apps/iso15693_nfc_writer/application.fam",
+      "manifest_blob_sha": "d45874f9529fda84ae186190c83711d8f29215c7",
+      "entry_point": "iso15693_writer_app",
+      "requires": [
+        "nfc"
+      ],
+      "license_path": null,
+      "license_status": "NO_ROOT_LICENSE_FOUND",
+      "source_path": "non_catalog_apps/iso15693_nfc_writer/iso15693_writer_app.c",
+      "source_blob_sha": "0ed043e8c92c504cc3de7ce966c5f4b54dd4e004",
+      "assets": [
+        "assets/"
+      ],
+      "translation_status": "BLOCKED_LICENSE_UNCLEAR"
+    },
+    {
+      "app_id": "kelon_ac_remote",
+      "manifest_path": "non_catalog_apps/kelon_ac_remote/application.fam",
+      "manifest_blob_sha": "647da38f6514a5c87c41cd170f89c00de3c768a4",
+      "entry_point": "kelon_ac_remote_app",
+      "license_path": "non_catalog_apps/kelon_ac_remote/LICENSE",
+      "license_spdx": "MIT",
+      "license_blob_sha": "037f53bb1b4238eb07c345691fa50fd0416b91a2",
+      "source_path": "non_catalog_apps/kelon_ac_remote/kelon_ac_remote.c",
+      "source_blob_sha": "18936d56fe8b7d2fa65f0fc00eee19bf0f9008fa",
+      "translation_status": "REVIEW_THIRD_PARTY_DERIVATION"
+    }
+  ],
+  "notes": [
+    "All manifest/source/license blob hashes are from the pinned collection commit listed above.",
+    "Root LICENSE files were not found for IconEdit, IFTTT Btn, IR Remote and ISO 15693-3 NFC Writer. These remain blocked until upstream/per-file license evidence is checked.",
+    "Hotspot Arcade has an MIT app license and an Apache-2.0 notice for esp-serial-flasher. Its LICENSE also identifies bundled AsyncTCP and ESPAsyncWebServer dependencies in esp32/libs; their exact license texts and notices remain to be verified.",
+    "Hotspot Arcade packages a large set of ESP firmware images, web assets and trivia packs; translation/redistribution of each bundled component must be checked independently.",
+    "Hitachi AC Remote declares private library hvac_hitachi; its source and license scope need separate review. HTW, Hitachi and other IR apps have image/icon assets that must retain provenance.",
+    "No app in this batch is approved for translation or redistribution. Root licenses alone do not clear assets, dependencies, bundled code or upstream obligations.",
+    "No builds, tests, GitHub Actions, merges or PR merges were run."
+  ]
+}
