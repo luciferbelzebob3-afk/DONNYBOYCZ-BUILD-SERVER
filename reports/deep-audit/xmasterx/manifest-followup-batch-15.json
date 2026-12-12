@@ -1,0 +1,226 @@
+{
+  "schema_version": "1.0.0",
+  "audit_type": "xmasterx_manifest_license_source_followup",
+  "batch": 15,
+  "source": {
+    "repository": "https://github.com/xMasterX/all-the-plugins",
+    "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe"
+  },
+  "summary": {
+    "applications": 10,
+    "manifest_contents_fetched": 10,
+    "app_root_license_texts_fetched": 9,
+    "app_root_license_not_found": 1,
+    "representative_source_files_fetched": 10,
+    "translation_allowed": 0,
+    "redistribution_allowed": 0
+  },
+  "records": [
+    {
+      "app_id": "mitsubishi_heavy_ac_remote",
+      "manifest_path": "non_catalog_apps/mitsubishi_heavy_ac_remote/application.fam",
+      "manifest_blob_sha": "c3ea827bbb89687d69dc2aef6135623a8c1a172f",
+      "entry_point": "mitsubishi_heavy_ac_remote_app",
+      "fap_libs": [
+        "infrared"
+      ],
+      "license_path": "non_catalog_apps/mitsubishi_heavy_ac_remote/LICENSE",
+      "license_spdx": "MIT",
+      "license_blob_sha": "037f53bb1b4238eb07c345691fa50fd0416b91a2",
+      "source_path": "non_catalog_apps/mitsubishi_heavy_ac_remote/ir_build.h",
+      "source_blob_sha": "adc2471ab8a8f33b7c4a54b5f941e8e7887b8529",
+      "third_party_notices": [
+        "UI/application structure derived from sokogen/flipperzero-htw-ac-remote (MIT); IRremoteESP8266 LGPL-2.1 and ESPHome MIT/GPLv3 protocol references are declared."
+      ],
+      "translation_status": "REVIEW_THIRD_PARTY_DERIVATION_AND_SHARED_HEADER",
+      "redistribution_status": "REVIEW_ATTRIBUTION_AND_SOURCE_SCOPE"
+    },
+    {
+      "app_id": "morse_flipper",
+      "manifest_path": "non_catalog_apps/morse_flipper/application.fam",
+      "manifest_blob_sha": "9f1bd37683c874e2d1c438d4b3a497cfe6b7ef0c",
+      "entry_point": "morse_flipper_fap",
+      "requires": [
+        "gui"
+      ],
+      "license_path": "non_catalog_apps/morse_flipper/LICENSE",
+      "license_spdx": "GPL-3.0",
+      "license_blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+      "source_path": "non_catalog_apps/morse_flipper/src/firmware/cw.c",
+      "source_blob_sha": "53508db01f1af0c799aa46cb56a49a144ec05a99",
+      "assets_count": 2,
+      "translation_status": "REVIEW_LARGE_MODULAR_SOURCE_AND_CONTENT_ASSETS",
+      "redistribution_status": "REVIEW_GPL_SOURCE_AND_ALL_BUNDLED_CONTENT",
+      "notes": [
+        "Manifest lists a broad modular source set, plugins, radio/Morse training flows and content assets; one representative file is not a full string or dependency audit."
+      ]
+    },
+    {
+      "app_id": "morse_master",
+      "manifest_path": "non_catalog_apps/morse_master/application.fam",
+      "manifest_blob_sha": "9ffc2b1fb9a525a1e72abcff34391abcfdd734ee",
+      "entry_point": "morse_master_app",
+      "license_path": "non_catalog_apps/morse_master/LICENSE",
+      "license_spdx": "MIT",
+      "license_blob_sha": "93f98ce710691cb9a54a84c73f75520646d8bc60",
+      "source_path": "non_catalog_apps/morse_master/morse_master.c",
+      "source_blob_sha": "aa3a533304232a9abb0e02b043908e108f1e315a",
+      "assets_count": 30,
+      "upstream_url": "https://github.com/w84death/morse-master",
+      "translation_status": "REVIEW_IMAGE_ASSETS_AND_FULL_UI_STRING_EXTRACTION",
+      "redistribution_status": "REVIEW_MIT_ATTRIBUTION_AND_ASSET_SCOPE"
+    },
+    {
+      "app_id": "morse_trainer",
+      "manifest_path": "non_catalog_apps/morse_trainer/application.fam",
+      "manifest_blob_sha": "4e002cc957232fd0b1a271866812832e8b9f2375",
+      "entry_point": "morse_trainer_app",
+      "license_path": "non_catalog_apps/morse_trainer/LICENSE",
+      "license_spdx": "MIT",
+      "license_blob_sha": "d53361d3989f0283e491990dba597b76ae55b683",
+      "source_path": "non_catalog_apps/morse_trainer/helpers/curriculum.c",
+      "source_blob_sha": "e452bb9b286e1d564040fccdc94b0b953cab8617",
+      "assets": [
+        "icon.png"
+      ],
+      "translation_status": "REVIEW_LEARNING_CONTENT_AND_UI_STRINGS",
+      "redistribution_status": "REVIEW_MIT_ATTRIBUTION_AND_ASSET_SCOPE"
+    },
+    {
+      "app_id": "mousejacker_ms",
+      "manifest_path": "non_catalog_apps/mousejacker_ms/application.fam",
+      "manifest_blob_sha": "f28d51eb71aadbc354f8cf76f0c3d5fd4794bb3a",
+      "entry_point": "mousejacker_app",
+      "requires": [
+        "gui",
+        "dialogs"
+      ],
+      "private_libs": [
+        "nrf24"
+      ],
+      "license_path": "non_catalog_apps/mousejacker_ms/LICENSE",
+      "license_spdx": "GPL-3.0",
+      "license_blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+      "source_path": "non_catalog_apps/mousejacker_ms/NRF24_Mouse_Jacker_icons.h",
+      "source_blob_sha": "7d8acc4967d029f1df523d8dead17164b91218dd",
+      "assets": [
+        "images/"
+      ],
+      "translation_status": "REVIEW_PRIVATE_NRF24_LIBRARY_AND_ASSETS",
+      "redistribution_status": "REVIEW_GPL_AND_PRIVATE_LIBRARY_LICENSE"
+    },
+    {
+      "app_id": "mp_flipper",
+      "manifest_path": "non_catalog_apps/mp_flipper/application.fam",
+      "manifest_blob_sha": "11cf072992586531c83524c50c9ac8c3f7beab62",
+      "entry_point": "upython",
+      "requires": [],
+      "private_libs": [
+        "micropython",
+        "micropython-port"
+      ],
+      "license_path": "non_catalog_apps/mp_flipper/LICENSE.txt",
+      "license_spdx": "MIT",
+      "license_blob_sha": "06e2b5883b88b414e11e9ea2dc4b1555716939d7",
+      "source_path": "non_catalog_apps/mp_flipper/examples/dict_test.py",
+      "source_blob_sha": "a832a0c9eac4d8ce4cab70dd2c5a3475dd287d9f",
+      "assets": [
+        "images/",
+        "examples/",
+        "assets/"
+      ],
+      "translation_status": "REVIEW_MICROPYTHON_SUBLICENSES_AND_CONTENT",
+      "redistribution_status": "REVIEW_PRIVATE_MICROPYTHON_COMPONENTS",
+      "notes": [
+        "MIT app license does not override MicroPython and port library licenses; app packages examples and assets, and excludes vendored library folders from app sources."
+      ]
+    },
+    {
+      "app_id": "mq3_alcometer",
+      "manifest_path": "non_catalog_apps/mq3_alcometer/application.fam",
+      "manifest_blob_sha": "21c6cb499af809d116c0ceb5067530329a853edc",
+      "entry_point": "alcohol_sensor_app",
+      "requires": [
+        "gui",
+        "notification",
+        "storage"
+      ],
+      "license_path": "non_catalog_apps/mq3_alcometer/LICENSE",
+      "license_spdx": "GPL-3.0",
+      "license_blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+      "source_path": "non_catalog_apps/mq3_alcometer/alcohol_sensor_app.c",
+      "source_blob_sha": "2b92a2acc3c28b0ea941debbdf5e486196767106",
+      "assets": [
+        "icon.png"
+      ],
+      "translation_status": "REVIEW_UI_STRINGS_AND_SENSOR_CALIBRATION_TEXT",
+      "redistribution_status": "REVIEW_GPL_SOURCE_AND_ASSET_SCOPE"
+    },
+    {
+      "app_id": "mtools",
+      "manifest_path": "non_catalog_apps/mtools/application.fam",
+      "manifest_blob_sha": "9cba989ace372517a2f88dae1ee7830044f28803",
+      "entry_point": "mtools_app",
+      "requires": [
+        "gui"
+      ],
+      "license_path": "non_catalog_apps/mtools/LICENSE",
+      "license_spdx": "GPL-3.0",
+      "license_blob_sha": "53d1f3d01864c35841739c55aeba9700657627b7",
+      "source_path": "non_catalog_apps/mtools/features/about_ndef.c",
+      "source_blob_sha": "713883991566fd84298fbf7350e29a03a65bb5e1",
+      "assets": [
+        "images/"
+      ],
+      "upstream_url": "https://github.com/mtoolstec/flipper-mtools",
+      "translation_status": "REVIEW_NFC_DATA_AND_IMAGE_ASSETS",
+      "redistribution_status": "REVIEW_GPL_SOURCE_AND_ASSET_SCOPE"
+    },
+    {
+      "app_id": "multi_counter",
+      "manifest_path": "non_catalog_apps/multi_counter/application.fam",
+      "manifest_blob_sha": "d17937056b9ebb137f3f0227d18ff224f4bfb933",
+      "entry_point": "counterapp",
+      "requires": [
+        "gui"
+      ],
+      "license_path": "non_catalog_apps/multi_counter/LICENSE",
+      "license_spdx": "MIT",
+      "license_blob_sha": "867854a36d0287ccfd4eae39e02ae7d0f5e58d66",
+      "source_path": "non_catalog_apps/multi_counter/counter.c",
+      "source_blob_sha": "d4de198e41aaf28ff8a502888f9f4cc248069113",
+      "assets": [
+        "icons/"
+      ],
+      "upstream_url": "https://github.com/JadePossible/Flipper-Multi-Counter",
+      "translation_status": "REVIEW_ICON_PROVENANCE_AND_UI_STRINGS",
+      "redistribution_status": "REVIEW_MIT_ATTRIBUTION_AND_ASSETS"
+    },
+    {
+      "app_id": "music_beeper",
+      "manifest_path": "non_catalog_apps/music_beeper/application.fam",
+      "manifest_blob_sha": "ef45eaa03445073a44092949726077a5f5343f58",
+      "entry_point": "music_beeper_app",
+      "requires": [
+        "gui",
+        "dialogs"
+      ],
+      "license_path": null,
+      "license_status": "NO_ROOT_LICENSE_FOUND",
+      "source_path": "non_catalog_apps/music_beeper/music_beeper.c",
+      "source_blob_sha": "5a70351896391fc0c9a29659c408449ac964023f",
+      "assets": [
+        "icons/"
+      ],
+      "translation_status": "BLOCKED_LICENSE_UNCLEAR",
+      "redistribution_status": "BLOCKED_LICENSE_UNCLEAR"
+    }
+  ],
+  "notes": [
+    "All manifest/source/license blob hashes are from xMasterX/all-the-plugins at pinned commit c6bb57f874a2f871209beea0382b765702f44ffe.",
+    "Several apps use repeated GPL-3.0 license blob f288702d...; individual app license text presence is confirmed, but each app's full source and third-party dependency scope remains separate.",
+    "MP Flipper declares private MicroPython and MicroPython-port libraries; upstream MicroPython licensing and bundled examples/assets require a dedicated dependency audit.",
+    "Morse Flipper is a large modular application; translation eligibility cannot be inferred from its GPL root license without reviewing plugin/content assets and all sources.",
+    "No app in this batch is approved for translation or redistribution. No builds, tests, GitHub Actions, merges or PR merges were run."
+  ]
+}

@@ -1,0 +1,319 @@
+{
+  "schema_version": "1.0",
+  "audit_type": "xmasterx_manifest_license_source_followup",
+  "source": {
+    "repository": "xMasterX/all-the-plugins",
+    "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe"
+  },
+  "summary": {
+    "applications": 10,
+    "manifest_contents_fetched": 10,
+    "app_root_license_texts_fetched": 10,
+    "main_source_files_fetched": 10,
+    "license_classification": {
+      "GPL-3.0": 5,
+      "MIT": 5
+    },
+    "translation_allowed": 0,
+    "redistribution_allowed": 0
+  },
+  "records": [
+    {
+      "app_id": "allstar_firefly",
+      "app_name": "Allstar Firefly",
+      "author": "jlaughter",
+      "manifest_path": "non_catalog_apps/allstar_firefly/application.fam",
+      "manifest_blob_sha": "47c63605be8ee117b5c57dfe9eb65d132142193b",
+      "upstream_url": null,
+      "license_path": "non_catalog_apps/allstar_firefly/LICENSE",
+      "license_spdx": "MIT",
+      "license_blob_sha": "264773edce2de2913b605075d2010f13973889f0",
+      "main_source_path": "non_catalog_apps/allstar_firefly/allstar_firefly.c",
+      "main_source_blob_sha": "bb9d9109989e05b715d47696809ddf43901d8d05",
+      "declared_requires": [],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+      "source_header_review": "Only the first 35 lines of the fetched source file were inspected; this is not a full-file copyright/header audit.",
+      "open_items": [
+        "Exhaustive UI string extraction",
+        "Full dependency and vendored-code license review",
+        "Asset provenance and rights review",
+        "Upstream origin commit and source-content correspondence"
+      ]
+    },
+    {
+      "app_id": "ami_tool",
+      "app_name": "AmiTool",
+      "author": "Firefox2100",
+      "manifest_path": "non_catalog_apps/ami_tool/application.fam",
+      "manifest_blob_sha": "2e4bd999af819ee1d9124ed0e67dcab8be992fbe",
+      "upstream_url": "https://github.com/Firefox2100/ami-tool",
+      "license_path": "non_catalog_apps/ami_tool/LICENSE",
+      "license_spdx": "GPL-3.0",
+      "license_blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+      "main_source_path": "non_catalog_apps/ami_tool/ami_tool.c",
+      "main_source_blob_sha": "0e9405bd5b84c7e8cf1fcfaedb7bb1aee961fb62",
+      "declared_requires": [
+        "gui"
+      ],
+      "fap_libs": [
+        "mbedtls"
+      ],
+      "fap_private_libs": [],
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+      "source_header_review": "Only the first 35 lines of the fetched source file were inspected; this is not a full-file copyright/header audit.",
+      "open_items": [
+        "Exhaustive UI string extraction",
+        "Full dependency and vendored-code license review",
+        "Asset provenance and rights review",
+        "Upstream origin commit and source-content correspondence"
+      ]
+    },
+    {
+      "app_id": "badusb_msc",
+      "app_name": "BadUSB MSC",
+      "author": "ZombieDolphin",
+      "manifest_path": "non_catalog_apps/badusb_msc/application.fam",
+      "manifest_blob_sha": "65c63e9a62eb29e8d34d1bc48ac7eab9648d5bb9",
+      "upstream_url": "https://github.com/ZombieDolphin/BadUSB_MSC",
+      "license_path": "non_catalog_apps/badusb_msc/LICENSE",
+      "license_spdx": "GPL-3.0",
+      "license_blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+      "main_source_path": "non_catalog_apps/badusb_msc/bad_usb_app.c",
+      "main_source_blob_sha": "b35a1086a96e2a97b2eaf2c9e3c7a3fd512bbc8c",
+      "declared_requires": [
+        "gui",
+        "dialogs",
+        "storage"
+      ],
+      "fap_libs": [
+        "assets",
+        "ble_profile"
+      ],
+      "fap_private_libs": [],
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+      "source_header_review": "Only the first 35 lines of the fetched source file were inspected; this is not a full-file copyright/header audit.",
+      "open_items": [
+        "Exhaustive UI string extraction",
+        "Full dependency and vendored-code license review",
+        "Asset provenance and rights review",
+        "Upstream origin commit and source-content correspondence"
+      ]
+    },
+    {
+      "app_id": "ballu_ac_remote",
+      "app_name": "Ballu",
+      "author": "xMasterX",
+      "manifest_path": "non_catalog_apps/ballu_ac_remote/application.fam",
+      "manifest_blob_sha": "ddbd6998b2eec0385f4ed97071a11fe899a72471",
+      "upstream_url": null,
+      "license_path": "non_catalog_apps/ballu_ac_remote/LICENSE",
+      "license_spdx": "MIT",
+      "license_blob_sha": "037f53bb1b4238eb07c345691fa50fd0416b91a2",
+      "main_source_path": "non_catalog_apps/ballu_ac_remote/ballu_ac_remote.c",
+      "main_source_blob_sha": "9f7e383d05ddac3b59732ae57653be8768c0a34a",
+      "declared_requires": [],
+      "fap_libs": [
+        "infrared"
+      ],
+      "fap_private_libs": [],
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+      "source_header_review": "Only the first 35 lines of the fetched source file were inspected; this is not a full-file copyright/header audit.",
+      "open_items": [
+        "Exhaustive UI string extraction",
+        "Full dependency and vendored-code license review",
+        "Asset provenance and rights review",
+        "Upstream origin commit and source-content correspondence"
+      ]
+    },
+    {
+      "app_id": "bc_scanner_emulator",
+      "app_name": "BarCode ScannerE",
+      "author": "Igor Danilov",
+      "manifest_path": "non_catalog_apps/bc_scanner_emulator/application.fam",
+      "manifest_blob_sha": "aed9f7656eb768a25ba897c361cc1afeff7dc8e8",
+      "upstream_url": null,
+      "license_path": "non_catalog_apps/bc_scanner_emulator/LICENSE",
+      "license_spdx": "GPL-3.0",
+      "license_blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+      "main_source_path": "non_catalog_apps/bc_scanner_emulator/bc_scanner_app.c",
+      "main_source_blob_sha": "0f95036ab7c67bdb0723ac086128f04cd5ef0b83",
+      "declared_requires": [
+        "gui",
+        "dialogs",
+        "notification",
+        "rpc_start"
+      ],
+      "fap_libs": [
+        "assets"
+      ],
+      "fap_private_libs": [],
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+      "source_header_review": "Only the first 35 lines of the fetched source file were inspected; this is not a full-file copyright/header audit.",
+      "open_items": [
+        "Exhaustive UI string extraction",
+        "Full dependency and vendored-code license review",
+        "Asset provenance and rights review",
+        "Upstream origin commit and source-content correspondence"
+      ]
+    },
+    {
+      "app_id": "bettermouse",
+      "app_name": "Better Mouse",
+      "author": "timon",
+      "manifest_path": "non_catalog_apps/bettermouse/application.fam",
+      "manifest_blob_sha": "e8ae678612da98eed092f9488976e204132e1843",
+      "upstream_url": null,
+      "license_path": "non_catalog_apps/bettermouse/LICENSE",
+      "license_spdx": "GPL-3.0",
+      "license_blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+      "main_source_path": "non_catalog_apps/bettermouse/bettermouse.c",
+      "main_source_blob_sha": "887815e69edb001c4c19ee00a46b9754eb53fbb2",
+      "declared_requires": [],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+      "source_header_review": "Only the first 35 lines of the fetched source file were inspected; this is not a full-file copyright/header audit.",
+      "open_items": [
+        "Exhaustive UI string extraction",
+        "Full dependency and vendored-code license review",
+        "Asset provenance and rights review",
+        "Upstream origin commit and source-content correspondence"
+      ]
+    },
+    {
+      "app_id": "bounce",
+      "app_name": "Bounce",
+      "author": "Tom Varghese",
+      "manifest_path": "non_catalog_apps/bounce/application.fam",
+      "manifest_blob_sha": "8539773645f123f9408106e696f799168c7d7c5b",
+      "upstream_url": "https://github.com/tomxposed/flipper-bounce",
+      "license_path": "non_catalog_apps/bounce/LICENSE",
+      "license_spdx": "MIT",
+      "license_blob_sha": "13aeb71c6ecf1cacbcc9bc34b88164c0896a31d5",
+      "main_source_path": "non_catalog_apps/bounce/bounce.c",
+      "main_source_blob_sha": "dd53c5eee2b14a4ffc2e49d311cdae5221aa8cd2",
+      "declared_requires": [
+        "gui",
+        "storage",
+        "notification"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+      "source_header_review": "Only the first 35 lines of the fetched source file were inspected; this is not a full-file copyright/header audit.",
+      "open_items": [
+        "Exhaustive UI string extraction",
+        "Full dependency and vendored-code license review",
+        "Asset provenance and rights review",
+        "Upstream origin commit and source-content correspondence"
+      ]
+    },
+    {
+      "app_id": "can_commander",
+      "app_name": "CAN Commander",
+      "author": null,
+      "manifest_path": "non_catalog_apps/can_commander/application.fam",
+      "manifest_blob_sha": "a6813a5ce78eecc82e700be64dd5297b0f838b91",
+      "upstream_url": null,
+      "license_path": "non_catalog_apps/can_commander/LICENSE",
+      "license_spdx": "GPL-3.0",
+      "license_blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+      "main_source_path": "non_catalog_apps/can_commander/can_commander.c",
+      "main_source_blob_sha": "a659d98ea16918e6f4cd1c44a6b6a9f25de5829e",
+      "declared_requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+      "source_header_review": "Only the first 35 lines of the fetched source file were inspected; this is not a full-file copyright/header audit.",
+      "open_items": [
+        "Exhaustive UI string extraction",
+        "Full dependency and vendored-code license review",
+        "Asset provenance and rights review",
+        "Upstream origin commit and source-content correspondence"
+      ]
+    },
+    {
+      "app_id": "carrier_ac_remote",
+      "app_name": "Carrier",
+      "author": "xMasterX",
+      "manifest_path": "non_catalog_apps/carrier_ac_remote/application.fam",
+      "manifest_blob_sha": "037269f311f9ae5bc96c5b288f2a6009e31ef08c",
+      "upstream_url": null,
+      "license_path": "non_catalog_apps/carrier_ac_remote/LICENSE",
+      "license_spdx": "MIT",
+      "license_blob_sha": "037f53bb1b4238eb07c345691fa50fd0416b91a2",
+      "main_source_path": "non_catalog_apps/carrier_ac_remote/carrier_ac_remote.c",
+      "main_source_blob_sha": "bd6a38ed4f9181cc2382a1f0aed7f21f4ae4f62f",
+      "declared_requires": [],
+      "fap_libs": [
+        "infrared"
+      ],
+      "fap_private_libs": [],
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+      "source_header_review": "Only the first 35 lines of the fetched source file were inspected; this is not a full-file copyright/header audit.",
+      "open_items": [
+        "Exhaustive UI string extraction",
+        "Full dependency and vendored-code license review",
+        "Asset provenance and rights review",
+        "Upstream origin commit and source-content correspondence"
+      ]
+    },
+    {
+      "app_id": "cfs_tag_writer_plus",
+      "app_name": "CFS Tag Writer+",
+      "author": "BaniMun",
+      "manifest_path": "non_catalog_apps/cfs_tag_writer_plus/application.fam",
+      "manifest_blob_sha": "e8acadd1f3c2f439352fcf1b32dcd99ac28d6ab2",
+      "upstream_url": "https://github.com/BaniMun/cfs-tag-writer",
+      "license_path": "non_catalog_apps/cfs_tag_writer_plus/LICENSE",
+      "license_spdx": "MIT",
+      "license_blob_sha": "b61fa73aeaa3dcddba6b2f34997a160b7ef7195a",
+      "main_source_path": "non_catalog_apps/cfs_tag_writer_plus/src/core/cfs_scene.c",
+      "main_source_blob_sha": "5ca9a3d0d871481eae4396b4aa0f798dbce295ca",
+      "declared_requires": [],
+      "fap_libs": [
+        "mbedtls"
+      ],
+      "fap_private_libs": [],
+      "translation_status": "TRANSLATION_REVIEW_REQUIRED",
+      "redistribution_status": "REDISTRIBUTION_REVIEW_REQUIRED",
+      "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+      "source_header_review": "Only the first 35 lines of the fetched source file were inspected; this is not a full-file copyright/header audit.",
+      "open_items": [
+        "Exhaustive UI string extraction",
+        "Full dependency and vendored-code license review",
+        "Asset provenance and rights review",
+        "Upstream origin commit and source-content correspondence"
+      ]
+    }
+  ],
+  "special_findings": [
+    "Ballu and Carrier have identical app-root MIT license blob SHA, but this does not prove identical source or rights scope.",
+    "Ballu and Carrier license text also references third-party components under LGPL-2.1 and ESPHome MIT/GPLv3; component-level inclusion and coverage remain unverified.",
+    "Four manifests declare direct GitHub project URLs (AmiTool, BadUSB MSC, Bounce, CFS Tag Writer+); no upstream commit/content correspondence was verified.",
+    "Allstar Firefly, AmiTool, BadUSB MSC, BarCode ScannerE, Better Mouse, Bounce, CAN Commander, Carrier, Ballu and CFS Tag Writer+ remain REVIEW for translation and redistribution."
+  ],
+  "policy": "App-root license text alone does not clear vendored dependencies, SDK components, assets or third-party notices. No ALLOWED state is inferred."
+}

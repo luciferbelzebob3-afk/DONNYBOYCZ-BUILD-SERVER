@@ -1,0 +1,2180 @@
+{
+  "schema_version": "1.1.0",
+  "source": {
+    "repository": "https://github.com/xMasterX/all-the-plugins",
+    "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe"
+  },
+  "policy": "Do not infer that dependencies are absent from an empty structural list. Every app requires manifest/source-level dependency review.",
+  "application_dependency_review": {
+    "total_apps": 390,
+    "reviewed_in_detail": 0,
+    "unresolved": 390,
+    "manifest_metadata_reviewed": 190
+  },
+  "submodules": [
+    {
+      "id": "filter-scout",
+      "path": "base_pack/filter-scout",
+      "repository": "https://github.com/DarkFlippers/filter-scout",
+      "commit": "e536e27449d64dd53018c0ff705cb38a9b83d16f",
+      "license": "GPL-3.0",
+      "license_path": "LICENSE",
+      "license_blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+      "license_text_verified": true,
+      "license_scope": "SUBMODULE_REPOSITORY_LICENSE_CONFIRMED; per-file asset/dependency scope not exhaustively reviewed",
+      "translation": "LICENSE PERMITS MODIFICATION SUBJECT TO TERMS; app-level status remains REVIEW",
+      "redistribution": "LICENSE PERMITS DISTRIBUTION SUBJECT TO TERMS; app-level status remains REVIEW"
+    },
+    {
+      "id": "flipper-dallas-tester",
+      "path": "base_pack/flipper-dallas-tester",
+      "repository": "https://github.com/DarkFlippers/flipper-dallas-tester",
+      "commit": "4e5efb3aba12f2ac499dfb9ad03a4dc6c27e3ec6",
+      "license": "GPL-3.0",
+      "license_path": "LICENSE",
+      "license_blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+      "license_text_verified": true,
+      "license_scope": "SUBMODULE_REPOSITORY_LICENSE_CONFIRMED; per-file asset/dependency scope not exhaustively reviewed",
+      "translation": "LICENSE PERMITS MODIFICATION SUBJECT TO TERMS; app-level status remains REVIEW",
+      "redistribution": "LICENSE PERMITS DISTRIBUTION SUBJECT TO TERMS; app-level status remains REVIEW"
+    },
+    {
+      "id": "multi_fuzzer",
+      "path": "base_pack/multi_fuzzer",
+      "repository": "https://github.com/DarkFlippers/Multi_Fuzzer",
+      "commit": "4a91b5be7bf72f52e76404750bb9c992887e1849",
+      "license": "MIT",
+      "license_path": "LICENSE",
+      "license_blob_sha": "c24a18ce038377d8bd0e0cce0d2374d07d8e2feb",
+      "license_text_verified": true,
+      "license_scope": "SUBMODULE_REPOSITORY_LICENSE_CONFIRMED; per-file asset/dependency scope not exhaustively reviewed",
+      "translation": "LICENSE PERMITS MODIFICATION SUBJECT TO TERMS; app-level status remains REVIEW",
+      "redistribution": "LICENSE PERMITS DISTRIBUTION SUBJECT TO TERMS; app-level status remains REVIEW"
+    },
+    {
+      "id": "subbrute",
+      "path": "base_pack/subbrute",
+      "repository": "https://github.com/DarkFlippers/flipperzero-subbrute",
+      "commit": "f05b7d0368d34ba2c154a34d930f99345a9c7e18",
+      "license": "MIT",
+      "license_path": "LICENSE",
+      "license_blob_sha": "0a456052c07239bb4b760b3e781f16c4830c7ebe",
+      "license_text_verified": true,
+      "license_scope": "SUBMODULE_REPOSITORY_LICENSE_CONFIRMED; per-file asset/dependency scope not exhaustively reviewed",
+      "translation": "LICENSE PERMITS MODIFICATION SUBJECT TO TERMS; app-level status remains REVIEW",
+      "redistribution": "LICENSE PERMITS DISTRIBUTION SUBJECT TO TERMS; app-level status remains REVIEW"
+    },
+    {
+      "id": "super-sniffer-card",
+      "path": "base_pack/super-sniffer-card",
+      "repository": "https://github.com/DarkFlippers/super-sniffer-card",
+      "commit": "14bb1ca1a99fdbc87b6f4593f738fca530be4ee4",
+      "license": "GPL-3.0",
+      "license_path": "LICENSE",
+      "license_blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+      "license_text_verified": true,
+      "license_scope": "SUBMODULE_REPOSITORY_LICENSE_CONFIRMED; per-file asset/dependency scope not exhaustively reviewed",
+      "translation": "LICENSE PERMITS MODIFICATION SUBJECT TO TERMS; app-level status remains REVIEW",
+      "redistribution": "LICENSE PERMITS DISTRIBUTION SUBJECT TO TERMS; app-level status remains REVIEW"
+    },
+    {
+      "id": "varta",
+      "path": "base_pack/varta",
+      "repository": "https://github.com/DarkFlippers/varta",
+      "commit": "1c4f32d046a71f2a9b714a3eb8fcffc136faa3c4",
+      "license": "GPL-3.0",
+      "license_path": "LICENSE",
+      "license_blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+      "license_text_verified": true,
+      "license_scope": "SUBMODULE_REPOSITORY_LICENSE_CONFIRMED; per-file asset/dependency scope not exhaustively reviewed",
+      "translation": "LICENSE PERMITS MODIFICATION SUBJECT TO TERMS; app-level status remains REVIEW",
+      "redistribution": "LICENSE PERMITS DISTRIBUTION SUBJECT TO TERMS; app-level status remains REVIEW"
+    }
+  ],
+  "vendored_dependencies": {
+    "status": "REVIEW_REQUIRED",
+    "verified_count": 0,
+    "unresolved_app_count": 390,
+    "notes": [
+      "Existing inventory identifies some nested dependency directories but their individual license notices and provenance were not comprehensively read.",
+      "No dependency is cleared solely because it is shipped inside an app directory."
+    ]
+  },
+  "manifest_requirements_observed": [
+    {
+      "app_id": "4inrow_game",
+      "manifest_blob_sha": "5ea9ca34fde27d83c2fd5e97a388eeb95bd260e9",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "Snake_2",
+      "manifest_blob_sha": "0ae6bb78654f0cc3732e187f1b8b19cd12069927",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "airmon",
+      "manifest_blob_sha": "0d8dd543d69616afea682da6f4b0807453514dc9",
+      "requires": [
+        "gui",
+        "power"
+      ],
+      "fap_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "bluetooth-trigger",
+      "manifest_blob_sha": "d4baccb291b641e1fab58926e24a962902f93342",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [
+        "ble_profile"
+      ],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "bpmtapper",
+      "manifest_blob_sha": "4bb9ad03401cb4fe6a0acf3971fb11d5eeb5fc11",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "caesarcipher",
+      "manifest_blob_sha": "efa2f51cbe1cf7f9f5b5120cdf153e545f21010f",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "color_guess",
+      "manifest_blob_sha": "709e2168cfc8ed85efb620f761c496a3a51f9265",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "dice",
+      "manifest_blob_sha": "e6d619d32b09b07ae7009fd57ac4f44237cb0174",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "brainfuck",
+      "manifest_blob_sha": "7205794e10a0b5f8729e980e0171420bc9828b5d",
+      "requires": [
+        "storage",
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "calculator",
+      "manifest_blob_sha": "1053842db6df109089d006af14e607f67ff57a72",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "counter",
+      "manifest_blob_sha": "df145823ebe889cdbbe1af6074637f2c94efc297",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "esubghz_chat",
+      "manifest_blob_sha": "3b543fb87ebe55c0104420ae9626be474b50dadf",
+      "requires": [
+        "gui",
+        "subghz"
+      ],
+      "fap_libs": [
+        "mbedtls"
+      ],
+      "fap_private_libs": [
+        "parity"
+      ],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "eth_troubleshooter",
+      "manifest_blob_sha": "13a81bb9706da82dfd0f10b1e44943f1dcaec112",
+      "requires": [
+        "gui",
+        "power"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [
+        "ioLibrary_Driver"
+      ],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "flipp_pomodoro",
+      "manifest_blob_sha": "970cc15d6f6e4bb7343a2ba7ebeec5bd0abd2634",
+      "requires": [
+        "gui",
+        "notification",
+        "dolphin"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "flipper-asteroids",
+      "manifest_blob_sha": "7bd93413b53c6a67890a442e659bc1c4dd743f78",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "flipper-dcf77",
+      "manifest_blob_sha": "0fee307b47fa453fac5781d97a02e08bce3deef8",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "flipper-flashlight",
+      "manifest_blob_sha": "e0d11cf5038da283ec20f73ddf0dd0464308fe3d",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "flipper-xbox-controller",
+      "manifest_blob_sha": "ad54f29f3cb8805980fdf691787b2c47fcbf9eed",
+      "requires": [
+        "gui",
+        "dialogs",
+        "infrared"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "flipper_analog_clock",
+      "manifest_blob_sha": "ec96c1bc9ba1b8797060dccf7ed1949887301fb6",
+      "requires": [],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "flipper_geiger",
+      "manifest_blob_sha": "bc214a82ba4bdaed2db5e4616424966b8e179bd7",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "flipper_passgen",
+      "manifest_blob_sha": "c44bd5a60898cb7284b70ed1b3dd729cdbd26164",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "flipper_pong",
+      "manifest_blob_sha": "d33d9efae381fd9855ae5e9cd8ac7619cac87b7a",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "flipperzero-slots",
+      "manifest_blob_sha": "ed22c5e7726dbdea408892820222b0a97fec3aa8",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "flipperzero-text2sam",
+      "manifest_blob_sha": "1c5ab751f520c94998c2a689f97835be16338dba",
+      "requires": [
+        "gui",
+        "dialogs"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "flipperzero-tuning-fork",
+      "manifest_blob_sha": "3dd51479000f0c6e8d94ecb013a773a5c7489831",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "flipperzero-yatzee-main",
+      "manifest_blob_sha": "67921ddd71d958a8f74733b647211aac55a10c94",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "fz-em4100-generator",
+      "manifest_blob_sha": "725d06dbaa8ebb2caf5a60b7e562256eb09bb171",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "fz-reaction-game",
+      "manifest_blob_sha": "c4de082712a9f95a97f56c936fca406f40a64d7e",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "game_of_life",
+      "manifest_blob_sha": "40a82e637851625bb3fb6b054e5f88926513f222",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "gpio_7segment",
+      "manifest_blob_sha": "f268c14722485cc08ac5834e495ab920cbcf419e",
+      "requires": [
+        "gui",
+        "gpio"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "gpio_controller",
+      "manifest_blob_sha": "44c7147cdafc096109d0f0b8d33c5ebf189541b5",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "gpio_pins_reader",
+      "manifest_blob_sha": "717391d770d010154257515c8d955401f66be9de",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "hex_editor",
+      "manifest_blob_sha": "339b02d43151e7efa684de7c58ff480fd08c450b",
+      "requires": [
+        "gui",
+        "dialogs"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "ir_intervalometer",
+      "manifest_blob_sha": "88375aaf3f9408f5decb2a9826321c21aebc9b40",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "logic_analyzer",
+      "manifest_blob_sha": "568f0d8d78957dd811ef212438da0e55a9923eac",
+      "requires": [
+        "gui",
+        "storage",
+        "dialogs"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "mandelbrot",
+      "manifest_blob_sha": "301c12293d7c484fce03d9378812743d901f90a6",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "mifare_fuzzer",
+      "manifest_blob_sha": "5059813516c6c7a0f5d37ff8648fe6c17cc6a4da",
+      "requires": [
+        "nfc",
+        "storage",
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "montyhall",
+      "manifest_blob_sha": "c46da792e20875752779f996f78f20faa45d3ebc",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "musictracker",
+      "manifest_blob_sha": "6cfe729ea3f3a844580c2c8f63a40671c94fed36",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "nfc_apdu_runner",
+      "manifest_blob_sha": "478996485b4f6a73a68d3842b810f8e23697b699",
+      "requires": [],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "nupogodi_game",
+      "manifest_blob_sha": "55ffb406a115268b1b0946010dd357d8156f27fa",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "ocarina",
+      "manifest_blob_sha": "665f619a72dcd048228f017fd9b2ebba23f409d1",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "paint",
+      "manifest_blob_sha": "63fc26169ac8332a585ed7fcebd3936801e3c2ca",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "pomodoro",
+      "manifest_blob_sha": "7e0b74c1c956ff907354984e8cf313d308a89f63",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "racegame",
+      "manifest_blob_sha": "b8978ab1bd5c343927c2482e67efe2f9ccdc9bf2",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "resistors",
+      "manifest_blob_sha": "0aae20f3c63477d984b1345388984dbcb7a35402",
+      "requires": null,
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "reversi",
+      "manifest_blob_sha": "a692aed30b0b9c28d056456b459d7dc8a786eaab",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "rootoflife",
+      "manifest_blob_sha": "5d54d634130ff31ff85e45e9bd2774e594c1b097",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "rubiks_cube_scrambler",
+      "manifest_blob_sha": "e5f4853a361492ee25863317284279f7b6d29c26",
+      "requires": null,
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "scorched_tanks",
+      "manifest_blob_sha": "aa5d4341f278692860e153ffc53c1cf048843324",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "segment_clock",
+      "manifest_blob_sha": "20a633bdef0abf9d136044c40583bf0186770fa8",
+      "requires": [
+        "gui",
+        "notification"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "servotester",
+      "manifest_blob_sha": "436a215ccbec1cb1af24ebc63db23168434a599f",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "sub_analyzer",
+      "manifest_blob_sha": "a34d688ebeb07bede49eb0296bf1f207f093ed0e",
+      "requires": [
+        "gui",
+        "storage",
+        "notification",
+        "subghz"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "t-rex-runner",
+      "manifest_blob_sha": "f0da236c78092669b4fcfe25f98213ab8e19e5f3",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "t5577_multiwriter",
+      "manifest_blob_sha": "cbfc7798aa4528785985b8b381843c3b11107cbf",
+      "requires": null,
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "timelapse",
+      "manifest_blob_sha": "745a3f5e8b0e1a8eee1ba9d04be0e13f5ccf7226",
+      "requires": [
+        "gui",
+        "input",
+        "notification",
+        "gpio"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "tpms_receiver",
+      "manifest_blob_sha": "407d541d038381b56be25c411cd7b8e2b1ec84f9",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "uhf_rfid",
+      "manifest_blob_sha": "601b72fa061896946e4e270609cc81f1c61d8ccf",
+      "requires": [
+        "storage",
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "usb_hid_autofire",
+      "manifest_blob_sha": "122905143ad1b702af6894118c2c506d5532e914",
+      "requires": [
+        "gui",
+        "storage"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "usping",
+      "manifest_blob_sha": "1bec0ab5f1a983b577c143eae126236e6e7a5087",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "videopoker",
+      "manifest_blob_sha": "c4ad8cc2e89bf9bc9ff7d9b13c0b850552a09fba",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "wire_tester",
+      "manifest_blob_sha": "6a474dc9ce225e759bd4887430e58eeea57fee6a",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "ws2812b_tester",
+      "manifest_blob_sha": "de3a52e3930c416eb80338eb23caf0c1136e6de2",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "air_arkanoid",
+      "manifest_blob_sha": "705fcce3781e5aeed97f976c0d6581670d1572b2",
+      "requires": null,
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "air_mouse_ofw",
+      "manifest_blob_sha": "b2ad64e8c9bc497501c491e28f830767d713b858",
+      "requires": null,
+      "fap_libs": [
+        "ble_profile"
+      ],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "arkanoid",
+      "manifest_blob_sha": "4510f4fde7eb6bc299c9a69a7d88a591f95abcf7",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "avr_isp_programmer",
+      "manifest_blob_sha": "2479b6ea9d01dbef04aa789efc24380a875cff99",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [
+        "driver"
+      ],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "barcode_gen",
+      "manifest_blob_sha": "b0a5cf830ad8634073440d48d06ec9fbfe15b864",
+      "requires": [
+        "gui",
+        "storage"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "blackjack",
+      "manifest_blob_sha": "04668f102116bc3e5926689ebc71b82086191b6f",
+      "requires": [
+        "gui",
+        "storage",
+        "canvas"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "ble_spam",
+      "manifest_blob_sha": "3e97efe379e7dee529ebfd6745ce9f260eae2f75",
+      "requires": null,
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "bomberduck",
+      "manifest_blob_sha": "bba8761d0cc0d3db4b59cbc041881fa0199989ec",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "camera_suite",
+      "manifest_blob_sha": "59f17ec40f7d86fe3356c780710e4fd197b8886b",
+      "requires": [
+        "gui",
+        "storage"
+      ],
+      "fap_libs": [
+        "assets"
+      ],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "dap_link",
+      "manifest_blob_sha": "8a38d88ec5b6f12c8bd40b425bc3a68512565875",
+      "requires": [
+        "gui",
+        "dialogs"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [
+        "free-dap"
+      ],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "doom",
+      "manifest_blob_sha": "aed1e21391a9814f23614dde111a45fdcfeec2fe",
+      "requires": [
+        "gui",
+        "music_player"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "dtmf_dolphin",
+      "manifest_blob_sha": "4ed9eb9bb4dec872121dd358a3cb806ef07ef8f1",
+      "requires": [
+        "storage",
+        "gui",
+        "dialogs"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "esp8266_deauth",
+      "manifest_blob_sha": "5a2c7eed686f8adbea9cd740d3fe373e42f53bd8",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "flappy_bird",
+      "manifest_blob_sha": "c303684c7b81f659b6df0af45e3fcc02695e2e7d",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "flip_tdi",
+      "manifest_blob_sha": "06e7f76ebf8b417e6a05f010165d822b4ab0147d",
+      "requires": [
+        "gui",
+        "dialogs"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "flipnote",
+      "manifest_blob_sha": "6207500b8053bb0b60ab3885a2c49ff350356c3a",
+      "requires": [
+        "gui",
+        "storage"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "flipper_i2ctools",
+      "manifest_blob_sha": "246632984b7f4ef40c0627be09b6e10477bf5859",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "flipper_share",
+      "manifest_blob_sha": "2a5524fe088ea71f8dd6b2b69216042dc356b876",
+      "requires": null,
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "flipper_share_ir",
+      "manifest_blob_sha": "9c15ab926af56aab6128d34dc836eaaf330ac3d5",
+      "requires": null,
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "flipper_share_nfc",
+      "manifest_blob_sha": "e24c2285f9653de9095c8184a022d7c601fcf2d1",
+      "requires": null,
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "game15",
+      "manifest_blob_sha": "49a40d5e671870b8724b0c262b3df11fd96ef204",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "game_2048",
+      "manifest_blob_sha": "3d34d5582b0776e153ec6309977b4d387b901814",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "gps_nmea_uart",
+      "manifest_blob_sha": "75d739f8b7fcf563a94288f1cd349c6d8a4bd317",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [
+        "minmea"
+      ],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "hc_sr04",
+      "manifest_blob_sha": "0e518071106bcd461e97e72f126d6c9e9bc0886d",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "heap_defence_game",
+      "manifest_blob_sha": "794c2945dd223943e028b69c291139a3ebcb3d57",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "hex_viewer",
+      "manifest_blob_sha": "c67fe12c5cc2a8ea87f5fe41e3466ff8b0e32fdb",
+      "requires": [
+        "gui",
+        "dialogs"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "ibutton_converter",
+      "manifest_blob_sha": "9dc1c1ae593d21a949ab39f7e7f95c26d773832e",
+      "requires": [
+        "storage",
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "il_check",
+      "manifest_blob_sha": "095791895f413f8d0a24de89d68ec530f771864d",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "ir_scope",
+      "manifest_blob_sha": "ff95f0e4d911c2bdd1b205c7e9bd68a81333c4b2",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "jetpack_joyride",
+      "manifest_blob_sha": "bb4eaa8fb3ca316de08dd9e36724dd31c34ac418",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "lightmeter",
+      "manifest_blob_sha": "13242e10f795eedd718480baffe77a166cae97d1",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [
+        "BH1750",
+        "MAX44009"
+      ],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "mass_storage",
+      "manifest_blob_sha": "445675d7989aeef3ee9b1b4ca155240b70327b60",
+      "requires": [
+        "gui",
+        "dialogs"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "metronome",
+      "manifest_blob_sha": "e831350ec7c77180a1db3d36a7c0194210d9c05b",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "mfc_editor",
+      "manifest_blob_sha": "993251a1ccf8b599329816cc8ba51c9e850071b1",
+      "requires": [
+        "storage",
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "minesweeper",
+      "manifest_blob_sha": "f781e3ee00e929ba16af09a7c9721c0b2f3144cf",
+      "requires": [
+        "gui",
+        "storage"
+      ],
+      "fap_libs": [
+        "assets"
+      ],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "morse_code",
+      "manifest_blob_sha": "4ded3187f01e508284b8e02bf2564d42559a9476",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "mousejacker",
+      "manifest_blob_sha": "34d87aa7601549126f02cfaa3c2dbacbe0d7a30e",
+      "requires": [
+        "gui",
+        "dialogs"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [
+        "nrf24"
+      ],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "multi_converter",
+      "manifest_blob_sha": "89ce6018b5bd83c3017d0008abf37948b895afaf",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "music_player",
+      "manifest_blob_sha": "d896fe84b3adc6cf7e837555aa58dc4fab927691",
+      "requires": [
+        "gui",
+        "dialogs"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "nearby_files",
+      "manifest_blob_sha": "d5ded47dc2a9bf7cff42848fda8761db63f9c6e2",
+      "requires": null,
+      "fap_libs": [],
+      "fap_private_libs": [
+        "minmea"
+      ],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "nfc_eink",
+      "manifest_blob_sha": "af08b80a6e00858d2b5072fb0dfdcffa51bcb6b4",
+      "requires": null,
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "nfc_magic",
+      "manifest_blob_sha": "ab29d4a4a7791e130f6dc267fa1950f44fb2c9f6",
+      "requires": [
+        "storage",
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "nfc_maker",
+      "manifest_blob_sha": "7d16d7783f7de548a9e3f7cde794002a05aa1ec9",
+      "requires": null,
+      "fap_libs": [
+        "assets"
+      ],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "nfc_rfid_detector",
+      "manifest_blob_sha": "68b0bc225e19e5ca404188f754a136049683a92d",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "nrfsniff",
+      "manifest_blob_sha": "5c526cec74bbbbcf4568de9fe2680fe0a30cf3c5",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [
+        "nrf24"
+      ],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "picopass",
+      "manifest_blob_sha": "c4a18fec0c1453908a2bc9f04f61dfd9f2714a0c",
+      "requires": [
+        "storage",
+        "gui"
+      ],
+      "fap_libs": [
+        "mbedtls"
+      ],
+      "fap_private_libs": [
+        "asn1",
+        "loclass"
+      ],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "playlist",
+      "manifest_blob_sha": "5989c56320e6cc636367e7596fb7c83120bfbb5b",
+      "requires": [
+        "storage",
+        "gui",
+        "dialogs",
+        "subghz"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "pocketlab",
+      "manifest_blob_sha": "58c3c19a95628a3a1867bc8068b28db740db1dc8",
+      "requires": null,
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "pocsag_pager",
+      "manifest_blob_sha": "b98043e67dbca37e2e874af91f7d9eb38e3c4650",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "protopirate",
+      "manifest_blob_sha": "4e8b992925e9443378c873cd130e996ed2537963",
+      "requires": null,
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "protoview",
+      "manifest_blob_sha": "e2b1964495c4a11e2dbdd0919a187a051f2db6e9",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "quac",
+      "manifest_blob_sha": "f81aa938b2c494be4c455c7738c74c0fbf742167",
+      "requires": null,
+      "fap_libs": [],
+      "fap_private_libs": [
+        "loclass"
+      ],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "radio_scanner",
+      "manifest_blob_sha": "255e2cf1e4769abe652d1a373742ea1b5a00f98e",
+      "requires": [
+        "gui",
+        "subghz"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "rolling_flaws",
+      "manifest_blob_sha": "e45f11eb9178ce872798a9ea4ddc8502bfe8c8c8",
+      "requires": [
+        "gui",
+        "subghz"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "sentry_safe",
+      "manifest_blob_sha": "b1668a090ee9c72503c262c5cf32072a19f478bb",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "signal_generator",
+      "manifest_blob_sha": "8b0ad06a0c6dadfb028fd220e19b35abb908e76f",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "solitaire",
+      "manifest_blob_sha": "61f7f3235729cb2374c3d65c5ad3c728bd403c58",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "spectrum_analyzer",
+      "manifest_blob_sha": "90795d625c4823ccc0ebd6bf8e440cdefc9de9f3",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "spi_mem_manager",
+      "manifest_blob_sha": "7ec3948a5259b0c8153a93198608552dd56d2f2f",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [
+        "spi"
+      ],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "subghz-scheduler",
+      "manifest_blob_sha": "1790d6d6931284b938b68a72d513d3be91487268",
+      "requires": null,
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "subghz_wardriving",
+      "manifest_blob_sha": "69caac533ba4b51f55cea1dfebeddfe0bbe0db33",
+      "requires": null,
+      "fap_libs": [
+        "assets",
+        "hwdrivers"
+      ],
+      "fap_private_libs": [
+        "minmea",
+        "ubox"
+      ],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "swd_probe",
+      "manifest_blob_sha": "f7a5437fae0a3730287613dccc79711d2fd45da9",
+      "requires": [
+        "notification",
+        "gui",
+        "storage",
+        "dialogs",
+        "cli"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "tetris_game",
+      "manifest_blob_sha": "f30e61439aef613dde0fd804e19032dda582e88b",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "text_viewer",
+      "manifest_blob_sha": "2d2ee98e01eda1c1253525c3ae7e852bd62b5a4a",
+      "requires": [
+        "gui",
+        "dialogs"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "tictactoe_game",
+      "manifest_blob_sha": "98a8b068bc83ab1f4d6809f44b1bc70e786a95ea",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "totp",
+      "manifest_blob_sha": "df13ea4cac4a3d91ea87e74766fec7c1d6d05bda",
+      "requires": [
+        "gui",
+        "cli",
+        "dialogs",
+        "storage",
+        "input",
+        "notification",
+        "bt"
+      ],
+      "fap_libs": [
+        "ble_profile"
+      ],
+      "fap_private_libs": [
+        "base32",
+        "polyfills",
+        "roll_value",
+        "wolfssl"
+      ],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "uart_terminal",
+      "manifest_blob_sha": "216bfde6796330653f301c3205eb70a8bd4944c8",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "pocsag_pager_send",
+      "manifest_path": "base_pack/pocsag_pager/application.fam",
+      "manifest_blob_sha": "b98043e67dbca37e2e874af91f7d9eb38e3c4650",
+      "requires": [
+        "pocsag_pager"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE",
+      "note": "Second App() declaration/plugin within the same application.fam file."
+    },
+    {
+      "app_id": "fpz_cntdown_timer-main",
+      "manifest_blob_sha": "dc2b1ed7cef456089cdc7f37b6400752b7c1b61c",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "uni_temp",
+      "manifest_blob_sha": "bf4bd6a4df53450265806c3343ed4c6e53c8ae7e",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [
+        "assets"
+      ],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "usb_i2s",
+      "manifest_blob_sha": "0819d8336e40d8c8a92e847b6f251082675fd3f3",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "video_game_module_tool",
+      "manifest_blob_sha": "0665015604db51bd54eb6b50784bc0b2859d4a74",
+      "requires": [
+        "gui",
+        "dialogs"
+      ],
+      "fap_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "wav_player",
+      "manifest_blob_sha": "eb117db830ec80272ccb95c349549ffd9c37c58c",
+      "requires": [],
+      "fap_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "weather_station",
+      "manifest_blob_sha": "81a1ee404bf57ce0c2c094fdfd6f19fbbbee206a",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "wifi_marauder_companion",
+      "manifest_blob_sha": "962b2f9bb583da584dc2127f43fe235326c7b2c5",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "wifi_scanner",
+      "manifest_blob_sha": "6a5d697ebda15ffe1a76b3363b42ea66ede1838b",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "zombiez",
+      "manifest_blob_sha": "cb6a50ee1c683e835dc01d6d717e151a2ee1928e",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "24cxxprog",
+      "manifest_blob_sha": "7aefcf4fe72c611af44987c1454192b9ba1e636c",
+      "requires": [
+        "gui",
+        "i2c"
+      ],
+      "fap_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "DVD-Bounce",
+      "manifest_blob_sha": "a3f5e796449b7dfd91603351b8986a31a4e9e809",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "FlipBIP",
+      "manifest_blob_sha": "608918cfe59ba4d7c304bbc2fb601bb1d598ec92",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [
+        "crypto"
+      ],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "Flipper-Zero-Space-Impact-II",
+      "manifest_blob_sha": "3a01c3b526d834d43f97a8fe1a4554b612509d9b",
+      "requires": [],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "FlipperATM",
+      "manifest_blob_sha": "f61b3f8cebbb3e1916cfd580d3cc9d6d03c45587",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "FlipperArduventure",
+      "manifest_blob_sha": "13a63b538293ca6f060046dd03c0e1b960763f89",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "FlipperCatacombs",
+      "manifest_blob_sha": "28280832d3a3d46fc840449a9af74715ce6d2115",
+      "requires": [
+        "gui",
+        "notification"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "FlipperDrivin",
+      "manifest_blob_sha": "05bae2e16b2a0ac673e341d0e2f9ef52ddafa953",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "FlipperGolf",
+      "manifest_blob_sha": "a8b449809ac15c9180efd6d4c1f16b7da8caf9e6",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "FlipperMysticBalloon",
+      "manifest_blob_sha": "b43f1b3341c8d57c7688a16c042d6f93173c3023",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "FlipperPrinceOfArabia",
+      "manifest_blob_sha": "4f4703f1132b3e65d47f968dddaff1a256d3fe66",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "FlipperWolfenstein",
+      "manifest_blob_sha": "96e9be285032bbff068911c68a0d7b1273a30f51",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "LORA_term",
+      "manifest_blob_sha": "3edc0bd8f843a698f03ad87032065f23c78f3678",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "Matagotchi",
+      "manifest_blob_sha": "af7b5f324e293dd96b5c89f28841bc8dbb95d1f8",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "ServoTesterApp",
+      "manifest_blob_sha": "698d91e04cc84bf5c93cd28b8e6dc9fa6aba7bb0",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "SimonSays",
+      "manifest_blob_sha": "d8df4793f611671bcddfef072deabfb3b19f94e8",
+      "requires": [],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "TagTinker",
+      "manifest_blob_sha": "3e8ade1ee2d183cd28d7486f82a9775b0ff927f8",
+      "requires": [
+        "gui",
+        "notification",
+        "dialogs",
+        "storage",
+        "bt",
+        "nfc",
+        "expansion"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "ac_detector",
+      "manifest_blob_sha": "14987125d09313cea4181e360932b52c9490fecb",
+      "requires": [],
+      "fap_libs": [
+        "infrared"
+      ],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "ai_composer",
+      "manifest_blob_sha": "225ccf4d2e5cc68aa9164d270d0c98d6b97d9992",
+      "requires": [],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "air_labyrinth",
+      "manifest_blob_sha": "13cd80994605feac344e8c2a6f16fdb0db37d4bb",
+      "requires": [],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "airmouse",
+      "manifest_blob_sha": "df9aa170035d73556f3affbe5dee37cdd040c25b",
+      "requires": [],
+      "fap_libs": [
+        "ble_profile"
+      ],
+      "fap_private_libs": [
+        "bmi160-api",
+        "lsm6ds3tr-api",
+        "lsm6dso-api"
+      ],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "allstar_firefly",
+      "manifest_blob_sha": "47c63605be8ee117b5c57dfe9eb65d132142193b",
+      "requires": [],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "ami_tool",
+      "manifest_blob_sha": "2e4bd999af819ee1d9124ed0e67dcab8be992fbe",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [
+        "mbedtls"
+      ],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "badusb_msc",
+      "manifest_blob_sha": "65c63e9a62eb29e8d34d1bc48ac7eab9648d5bb9",
+      "requires": [
+        "gui",
+        "dialogs",
+        "storage"
+      ],
+      "fap_libs": [
+        "assets",
+        "ble_profile"
+      ],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "ballu_ac_remote",
+      "manifest_blob_sha": "ddbd6998b2eec0385f4ed97071a11fe899a72471",
+      "requires": [],
+      "fap_libs": [
+        "infrared"
+      ],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "bc_scanner_emulator",
+      "manifest_blob_sha": "aed9f7656eb768a25ba897c361cc1afeff7dc8e8",
+      "requires": [
+        "gui",
+        "dialogs",
+        "notification",
+        "rpc_start"
+      ],
+      "fap_libs": [
+        "assets"
+      ],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "bettermouse",
+      "manifest_blob_sha": "e8ae678612da98eed092f9488976e204132e1843",
+      "requires": [],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "bounce",
+      "manifest_blob_sha": "8539773645f123f9408106e696f799168c7d7c5b",
+      "requires": [
+        "gui",
+        "storage",
+        "notification"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "can_commander",
+      "manifest_blob_sha": "a6813a5ce78eecc82e700be64dd5297b0f838b91",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "carrier_ac_remote",
+      "manifest_blob_sha": "037269f311f9ae5bc96c5b288f2a6009e31ef08c",
+      "requires": [],
+      "fap_libs": [
+        "infrared"
+      ],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "cfs_tag_writer_plus",
+      "manifest_blob_sha": "e8acadd1f3c2f439352fcf1b32dcd99ac28d6ab2",
+      "requires": [],
+      "fap_libs": [
+        "mbedtls"
+      ],
+      "fap_private_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "battery_reader",
+      "manifest_blob_sha": "382f30d0306393144e59d71d2aefdc2b8f79fea9",
+      "requires": [
+        "gui",
+        "notification"
+      ],
+      "fap_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "bt_hid_kodi",
+      "manifest_blob_sha": "ae8bb4dd4767e68e4f285902701300341b68b10f",
+      "requires": [],
+      "fap_libs": [
+        "ble_profile"
+      ],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "calendar",
+      "manifest_blob_sha": "c33190abfce62cf6691a94fcfaecd24ad23ca77b",
+      "requires": [
+        "gui",
+        "dolphin"
+      ],
+      "fap_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "can_tools",
+      "manifest_blob_sha": "d9b5e21c516f77bb98e3f2cd8e7cc3fcd3518412",
+      "requires": [
+        "gui",
+        "storage",
+        "dialogs"
+      ],
+      "fap_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "chess",
+      "manifest_blob_sha": "cb696433aef6fa2c7620263a2472b7a0d31d61cb",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "chess_clock",
+      "manifest_blob_sha": "154b6921b8e7830d3f741e099066f63a73b174a4",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "chief_cooker",
+      "manifest_blob_sha": "5df136b58c61a316d8f8057db52e7d884260a855",
+      "requires": [],
+      "fap_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "citybloxx",
+      "manifest_blob_sha": "231050c069530e8eb59e401ccb451f881ca6c8ca",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "claude_remote_ble",
+      "manifest_blob_sha": "bcd580eca3a3df1bc04cf2b2dd6c2ce96c90f943",
+      "requires": [
+        "gui",
+        "bt"
+      ],
+      "fap_libs": [
+        "ble_profile"
+      ],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "coffee_eeprom",
+      "manifest_blob_sha": "d27aa6182d3a47d79665be49411eca7a4e1986d5",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "combocracker",
+      "manifest_blob_sha": "f69dcec42b0acbc45775bec11901540afc766251",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "controller_ducky",
+      "manifest_blob_sha": "84589e0f000b6b6ccc892ab13bc25db16a7ae803",
+      "requires": [
+        "gui",
+        "input"
+      ],
+      "fap_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "coolix_ac_remote",
+      "manifest_blob_sha": "78cc480cd77a1ffc758ff78fb3b46bad884e9486",
+      "requires": [],
+      "fap_libs": [
+        "infrared"
+      ],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "crane_remote",
+      "manifest_blob_sha": "baaa66c71c8857805ff438a2f916f1884014cd4c",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "cross_remote",
+      "manifest_blob_sha": "0d5122f09028fffa2d324b7900cb38bb581a74a3",
+      "requires": [],
+      "fap_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "crypto_dictionary_book",
+      "manifest_blob_sha": "170f6c4b930004c89e8e0b292d2c8b68b92c3ce5",
+      "requires": [
+        "gui",
+        "storage"
+      ],
+      "fap_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "daikin_ac_remote",
+      "manifest_blob_sha": "c93ae5ff465d87342a6e85b9f657c60d62e512c5",
+      "requires": [],
+      "fap_libs": [
+        "infrared"
+      ],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "dcf77_clock_spoof",
+      "manifest_blob_sha": "02a0029afce0320199835ea1544f48e01bfbf758",
+      "requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "delonghi_ac_remote",
+      "manifest_blob_sha": "4e46a20295bfee1b1ae0494698440dfbc758da7e",
+      "requires": [],
+      "fap_libs": [
+        "infrared"
+      ],
+      "code_review": "NOT_EXHAUSTIVE"
+    },
+    {
+      "app_id": "drifter",
+      "manifest_blob_sha": "b636b96be63bc64b8c32e2b2b01ea75c0ed6c840",
+      "requires": [],
+      "fap_libs": [],
+      "code_review": "NOT_EXHAUSTIVE"
+    }
+  ],
+  "notes": [
+    "Eight application.fam files were fetched and their declared requires/fap_libs metadata recorded. This is not a full source-level dependency or vendored-license review; detailed dependency review remains open for all 390 apps.",
+    "eth_troubleshooter embeds an 81-file ioLibrary_Driver tree. Representative WIZnet source headers contain BSD-style terms; MQTTClient.c separately references EPL-1.0 and EDL-1.0. No LICENSE/LICENSE.txt/COPYING file was found at the checked vendor root paths. This dependency remains REVIEW_REQUIRED.",
+    "totp manifest declares wolfssl, base32, polyfills and roll_value private libraries; separate license and source provenance remain unverified.",
+    "subghz_wardriving manifest includes assets/hwdrivers FAP libraries and embeds minmea/ubox source files for its plugin; individual notices remain to be checked.",
+    "The dependency register contains 160 distinct application manifest records plus one additional App() plugin declaration (`pocsag_pager_send`) nested in the POCSAG application.fam. The nested plugin is not a separate item in the 390-app inventory."
+  ],
+  "vendored_dependency_evidence": [
+    {
+      "app_id": "eth_troubleshooter",
+      "path": "apps_source_code/eth_troubleshooter/lib/ioLibrary_Driver",
+      "manifest_private_lib": "ioLibrary_Driver",
+      "inventory_source_files": 81,
+      "license_status": "MIXED_FILE_HEADER_NOTICES_REVIEW_REQUIRED",
+      "evidence": [
+        {
+          "file": "README.md",
+          "blob_sha": "3847c3aedbf7992cc5e4908829d0fb1086de6c65",
+          "finding": "Project describes WIZnet ioLibrary; no license terms found in inspected README text."
+        },
+        {
+          "file": "Ethernet/wizchip_conf.c",
+          "blob_sha": "4b0e0ff756f5aac6829bfc2bb57ae8bac31f5a9d",
+          "finding": "WIZnet copyright and BSD-style redistribution conditions in source header."
+        },
+        {
+          "file": "Ethernet/socket.c",
+          "blob_sha": "412a65d6d1dbeed126c279011430fdd529a59d48",
+          "finding": "WIZnet copyright and BSD-style redistribution conditions in source header."
+        },
+        {
+          "file": "Internet/DHCP/dhcp.c",
+          "blob_sha": "dee271032dad5d370d46b970843906d77fbb27f3",
+          "finding": "WIZnet copyright and BSD-style redistribution conditions in source header."
+        },
+        {
+          "file": "Internet/MQTT/MQTTClient.c",
+          "blob_sha": "6580aa1620ca94b4587fcc2cccb437597861359f",
+          "finding": "IBM copyright; source header references Eclipse Public License 1.0 and Eclipse Distribution License 1.0."
+        }
+      ],
+      "checked_paths": [
+        "lib/ioLibrary_Driver/LICENSE",
+        "lib/ioLibrary_Driver/LICENSE.txt",
+        "lib/ioLibrary_Driver/COPYING"
+      ],
+      "checked_paths_result": "NOT_FOUND",
+      "status": "REVIEW_REQUIRED",
+      "notes": [
+        "Mixed licensing notices indicate this vendor directory cannot be treated as one simple MIT/BSD license.",
+        "EPL-1.0 and EDL-1.0 texts were referenced by source header but not fetched into this audit.",
+        "Only representative source headers were checked; all 81 files and subcomponents remain to be inventoried."
+      ]
+    },
+    {
+      "app_id": "FlipBIP",
+      "path": "non_catalog_apps/FlipBIP/lib/crypto",
+      "manifest_private_lib": "crypto",
+      "inventory_source_files": 129,
+      "license_status": "NOT_INDIVIDUALLY_REVIEWED",
+      "evidence": [
+        {
+          "file": "flipbip.c",
+          "blob_sha": "e7b73452cab44a7862395acf99647f32a294d9d6",
+          "finding": "Main source includes memzero.h and bip39.h from the vendored crypto tree; the app-root MIT license does not itself establish licenses for each vendored component."
+        }
+      ],
+      "checked_paths": [
+        "non_catalog_apps/FlipBIP/lib/crypto"
+      ],
+      "checked_paths_result": "SOURCE_TREE_PRESENT; INDIVIDUAL_LICENSES_NOT_CHECKED",
+      "status": "REVIEW_REQUIRED",
+      "notes": [
+        "application.fam declares fap_private_libs crypto.",
+        "Large vendored crypto tree includes many independently-authored algorithms and files; inspect per-file notices and origin before translation/redistribution.",
+        "No app-level clearance is inferred from the root MIT license."
+      ]
+    },
+    {
+      "app_id": "airmouse",
+      "path": "non_catalog_apps/airmouse",
+      "manifest_private_libs": [
+        "bmi160-api",
+        "lsm6ds3tr-api",
+        "lsm6dso-api"
+      ],
+      "license_status": "NOT_INDIVIDUALLY_REVIEWED",
+      "evidence": [
+        {
+          "file": "application.fam",
+          "blob_sha": "df9aa170035d73556f3affbe5dee37cdd040c25b",
+          "finding": "Manifest declares three private sensor-driver libraries; individual source provenance and license notices not reviewed."
+        }
+      ],
+      "checked_paths": [
+        "bmi160-api",
+        "lsm6ds3tr-api",
+        "lsm6dso-api"
+      ],
+      "checked_paths_result": "MANIFEST_DECLARED; SOURCE_AND_LICENSE_REVIEW_PENDING",
+      "status": "REVIEW_REQUIRED",
+      "notes": [
+        "Apache-2.0 app-root license does not establish license coverage for separately vendored private libraries.",
+        "No source file or upstream commit was fetched for these private libraries."
+      ]
+    }
+  ]
+}

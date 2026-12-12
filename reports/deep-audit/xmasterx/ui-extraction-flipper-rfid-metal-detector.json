@@ -1,0 +1,129 @@
+{
+  "schema_version": "1.0.0",
+  "application": {
+    "id": "flipper-rfid-metal-detector",
+    "name": "RFID Metal Detector",
+    "source_repository": "xMasterX/all-the-plugins",
+    "source_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+    "source_file": "non_catalog_apps/flipper-rfid-metal-detector/src/metal_detector.c",
+    "source_blob_sha": "b0afbeb8dbf91ca2705bff774d4b9d70e8f9e65f",
+    "source_lines": 347,
+    "license": "MIT",
+    "license_file": "non_catalog_apps/flipper-rfid-metal-detector/LICENSE",
+    "license_blob_sha": "0634e87829fbf7edec0e57e46e9a59fcb3a6f673"
+  },
+  "locale": "cs-CZ",
+  "device_display": {
+    "ascii_only": true,
+    "width_px": 128,
+    "height_px": 64
+  },
+  "extraction_status": "ALL_UI_STRING_LITERALS_IN_THE_ONLY_APP_SOURCE_FILE_REVIEWED",
+  "translation_status": "PROPOSAL_ONLY_REVIEW_REQUIRED",
+  "policy": "No source file changed. Translation proposals remain unapproved until source provenance and asset scope are resolved. Preserve MIT copyright and permission notice in any modified/redistributed copy.",
+  "strings": [
+    {
+      "line": 103,
+      "source": "Metal Detector Help",
+      "candidate": "POMOC: DETEKTOR KOVU",
+      "decision": "ui",
+      "approved": false,
+      "pixel_check": "pending_device_font_validation"
+    },
+    {
+      "line": 106,
+      "source": "L/R: Adjust Sensitivity",
+      "candidate": "L/P: CITLIVOST",
+      "decision": "ui",
+      "approved": false,
+      "pixel_check": "pending_device_font_validation"
+    },
+    {
+      "line": 107,
+      "source": "OK: Cycle Alert Mode",
+      "candidate": "OK: ZMENA REZIMU",
+      "decision": "ui",
+      "approved": false,
+      "pixel_check": "pending_device_font_validation"
+    },
+    {
+      "line": 108,
+      "source": "Up/Down: Close Help",
+      "candidate": "NAHORU/DOLU: ZPET",
+      "decision": "ui",
+      "approved": false,
+      "pixel_check": "pending_device_font_validation"
+    },
+    {
+      "line": 109,
+      "source": "Detects metal via RFID freq",
+      "candidate": "HLEDA KOV PRES RFID",
+      "decision": "ui",
+      "approved": false,
+      "pixel_check": "pending_device_font_validation"
+    },
+    {
+      "line": 116,
+      "source": "Metal Detector",
+      "candidate": "DETEKTOR KOVU",
+      "decision": "ui",
+      "approved": false,
+      "pixel_check": "pending_device_font_validation"
+    },
+    {
+      "line": 119,
+      "source": "? [Up]",
+      "candidate": "? [Up]",
+      "decision": "unchanged_navigation_hint",
+      "approved": true,
+      "pixel_check": "not_applicable"
+    },
+    {
+      "line": 138,
+      "source": "Sens: %u  Mode: %s",
+      "candidate": "CITL: %u  REZIM: %s",
+      "decision": "ui_preserve_format_specifiers",
+      "approved": false,
+      "pixel_check": "pending_device_font_validation",
+      "preserved_placeholders": [
+        "%u",
+        "%s"
+      ]
+    },
+    {
+      "line": 155,
+      "source": "Metal: %u",
+      "candidate": "KOV: %u",
+      "decision": "ui_preserve_format_specifiers",
+      "approved": false,
+      "pixel_check": "pending_device_font_validation",
+      "preserved_placeholders": [
+        "%u"
+      ]
+    }
+  ],
+  "unchanged_literals": [
+    {
+      "source": "[S+V]",
+      "reason": "short alert-mode abbreviation"
+    },
+    {
+      "source": "[SND]",
+      "reason": "short alert-mode abbreviation"
+    },
+    {
+      "source": "[VIB]",
+      "reason": "short alert-mode abbreviation"
+    },
+    {
+      "source": "RFID_Sensor",
+      "reason": "thread identifier, not UI"
+    }
+  ],
+  "blockers": [
+    "Upstream author/provenance is not resolved in application.fam metadata.",
+    "One PNG icon asset is inventoried but its origin and rights are not verified.",
+    "Actual Flipper font pixel-width validation is pending.",
+    "No source modification or FAP build has been made."
+  ]
+}

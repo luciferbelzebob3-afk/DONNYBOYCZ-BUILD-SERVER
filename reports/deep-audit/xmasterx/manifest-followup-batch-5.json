@@ -1,0 +1,328 @@
+{
+  "schema_version": "1.0.0",
+  "audit_type": "xmasterx_manifest_and_license_followup_batch",
+  "source": {
+    "repository": "https://github.com/xMasterX/all-the-plugins",
+    "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe"
+  },
+  "summary": {
+    "applications": 10,
+    "manifest_contents_fetched": 10,
+    "app_root_license_texts_fetched": 3,
+    "app_root_license_not_found": 7,
+    "main_source_files_fetched": 10,
+    "translation_allowed": 0,
+    "redistribution_allowed": 0
+  },
+  "records": [
+    {
+      "app_id": "battery_reader",
+      "manifest_path": "non_catalog_apps/battery_reader/application.fam",
+      "manifest_blob_sha": "382f30d0306393144e59d71d2aefdc2b8f79fea9",
+      "author": "gazirov",
+      "upstream_url": "https://github.com/gazirov/battery_reader",
+      "declared_requires": [
+        "gui",
+        "notification"
+      ],
+      "fap_libs": [],
+      "license_path": "non_catalog_apps/battery_reader/LICENSE",
+      "license_spdx": null,
+      "license_blob_sha": null,
+      "license_text_status": "NOT_FOUND_AT_EXACT_ROOT_PATH",
+      "translation_status": "REVIEW",
+      "redistribution_status": "REVIEW",
+      "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+      "open_items": [
+        "Source header and full source scope review",
+        "Upstream origin commit and source-content correspondence",
+        "Vendored dependencies and asset provenance/rights",
+        "UI string extraction"
+      ],
+      "main_source_path": "non_catalog_apps/battery_reader/src/main.c",
+      "main_source_blob_sha": "f61700ed67796d2d4c672126691993cdc642b7d4",
+      "source_fetch_status": "FULL_FILE_FETCHED",
+      "source_header_review": "First 8 lines inspected; no explicit copyright/license notice seen in that prefix. This is not a full-file copyright/header or provenance audit."
+    },
+    {
+      "app_id": "bt_hid_kodi",
+      "manifest_path": "non_catalog_apps/bt_hid_kodi/application.fam",
+      "manifest_blob_sha": "ae8bb4dd4767e68e4f285902701300341b68b10f",
+      "author": "coded-with-claws",
+      "upstream_url": "https://github.com/coded-with-claws/flipperzero-tools/tree/main/applications_user/bt_hid_kodi",
+      "declared_requires": [],
+      "fap_libs": [
+        "ble_profile"
+      ],
+      "license_path": "non_catalog_apps/bt_hid_kodi/LICENSE",
+      "license_spdx": null,
+      "license_blob_sha": null,
+      "license_text_status": "NOT_FOUND_AT_EXACT_ROOT_PATH",
+      "translation_status": "REVIEW",
+      "redistribution_status": "REVIEW",
+      "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+      "open_items": [
+        "Source header and full source scope review",
+        "Upstream origin commit and source-content correspondence",
+        "Vendored dependencies and asset provenance/rights",
+        "UI string extraction"
+      ],
+      "main_source_path": "non_catalog_apps/bt_hid_kodi/hid.c",
+      "main_source_blob_sha": "987af69b9bd0d9ec176dfded54c08452ac80ec1d",
+      "source_fetch_status": "FULL_FILE_FETCHED",
+      "source_header_review": "First 8 lines inspected; no explicit copyright/license notice seen in that prefix. This is not a full-file copyright/header or provenance audit."
+    },
+    {
+      "app_id": "calendar",
+      "manifest_path": "non_catalog_apps/calendar/application.fam",
+      "manifest_blob_sha": "c33190abfce62cf6691a94fcfaecd24ad23ca77b",
+      "author": null,
+      "upstream_url": null,
+      "declared_requires": [
+        "gui",
+        "dolphin"
+      ],
+      "fap_libs": [],
+      "license_path": "non_catalog_apps/calendar/LICENSE",
+      "license_spdx": null,
+      "license_blob_sha": null,
+      "license_text_status": "NOT_FOUND_AT_EXACT_ROOT_PATH",
+      "translation_status": "REVIEW",
+      "redistribution_status": "REVIEW",
+      "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+      "open_items": [
+        "Source header and full source scope review",
+        "Upstream origin commit and source-content correspondence",
+        "Vendored dependencies and asset provenance/rights",
+        "UI string extraction"
+      ],
+      "main_source_path": "non_catalog_apps/calendar/calendar.c",
+      "main_source_blob_sha": "d231c774256a109326e60c567e3f9bd53ac05ae9",
+      "source_fetch_status": "FULL_FILE_FETCHED",
+      "source_header_review": "First 8 lines inspected; no explicit copyright/license notice seen in that prefix. This is not a full-file copyright/header or provenance audit."
+    },
+    {
+      "app_id": "can_tools",
+      "manifest_path": "non_catalog_apps/can_tools/application.fam",
+      "manifest_blob_sha": "d9b5e21c516f77bb98e3f2cd8e7cc3fcd3518412",
+      "author": "Matthew KuKanich",
+      "upstream_url": "https://github.com/MatthewKuKanich/",
+      "declared_requires": [
+        "gui",
+        "storage",
+        "dialogs"
+      ],
+      "fap_libs": [],
+      "license_path": "non_catalog_apps/can_tools/LICENSE",
+      "license_spdx": null,
+      "license_blob_sha": null,
+      "license_text_status": "NOT_FOUND_AT_EXACT_ROOT_PATH",
+      "translation_status": "REVIEW",
+      "redistribution_status": "REVIEW",
+      "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+      "open_items": [
+        "Source header and full source scope review",
+        "Upstream origin commit and source-content correspondence",
+        "Vendored dependencies and asset provenance/rights",
+        "UI string extraction"
+      ],
+      "main_source_path": "non_catalog_apps/can_tools/cantools_app.c",
+      "main_source_blob_sha": "15122b785416d3e388ef45789c2288e2421a28c1",
+      "source_fetch_status": "FULL_FILE_FETCHED",
+      "source_header_review": "First 8 lines inspected; no explicit copyright/license notice seen in that prefix. This is not a full-file copyright/header or provenance audit."
+    },
+    {
+      "app_id": "chess",
+      "manifest_path": "non_catalog_apps/chess/application.fam",
+      "manifest_blob_sha": "cb696433aef6fa2c7620263a2472b7a0d31d61cb",
+      "author": "Struan Clark (xtruan)",
+      "upstream_url": "https://github.com/xtruan/flipper-chess",
+      "declared_requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "license_path": "non_catalog_apps/chess/LICENSE",
+      "license_spdx": "MIT",
+      "license_blob_sha": "61361ecc7aa0d535aeff6bff32610970874c895b",
+      "license_text_status": "FULL_TEXT_FETCHED",
+      "translation_status": "REVIEW",
+      "redistribution_status": "REVIEW",
+      "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+      "open_items": [
+        "Source header and full source scope review",
+        "Upstream origin commit and source-content correspondence",
+        "Vendored dependencies and asset provenance/rights",
+        "UI string extraction"
+      ],
+      "main_source_path": "non_catalog_apps/chess/flipchess.c",
+      "main_source_blob_sha": "ef8138baa9a6b84d442ed693ec92c3760c15e4ff",
+      "source_fetch_status": "FULL_FILE_FETCHED",
+      "source_header_review": "First 8 lines inspected; no explicit copyright/license notice seen in that prefix. This is not a full-file copyright/header or provenance audit."
+    },
+    {
+      "app_id": "chess_clock",
+      "manifest_path": "non_catalog_apps/chess_clock/application.fam",
+      "manifest_blob_sha": "154b6921b8e7830d3f741e099066f63a73b174a4",
+      "author": "@ihatecsv",
+      "upstream_url": "https://github.com/ihatecsv",
+      "declared_requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "license_path": "non_catalog_apps/chess_clock/LICENSE",
+      "license_spdx": null,
+      "license_blob_sha": null,
+      "license_text_status": "NOT_FOUND_AT_EXACT_ROOT_PATH",
+      "translation_status": "REVIEW",
+      "redistribution_status": "REVIEW",
+      "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+      "open_items": [
+        "Source header and full source scope review",
+        "Upstream origin commit and source-content correspondence",
+        "Vendored dependencies and asset provenance/rights",
+        "UI string extraction"
+      ],
+      "main_source_path": "non_catalog_apps/chess_clock/chess_clock.c",
+      "main_source_blob_sha": "f105f06993f7e300e0e36b50f6ec53f007a59c40",
+      "source_fetch_status": "FULL_FILE_FETCHED",
+      "source_header_review": "First 8 lines inspected; no explicit copyright/license notice seen in that prefix. This is not a full-file copyright/header or provenance audit."
+    },
+    {
+      "app_id": "chief_cooker",
+      "manifest_path": "non_catalog_apps/chief_cooker/application.fam",
+      "manifest_blob_sha": "5df136b58c61a316d8f8057db52e7d884260a855",
+      "author": "Denr01",
+      "upstream_url": "https://github.com/denr01/FZ-ChiefCooker",
+      "declared_requires": [],
+      "fap_libs": [],
+      "license_path": "non_catalog_apps/chief_cooker/LICENSE",
+      "license_spdx": "MIT",
+      "license_blob_sha": "0db4b5b1d928cac138f22cc5b2eb206f11c39e95",
+      "license_text_status": "FULL_TEXT_FETCHED",
+      "translation_status": "REVIEW",
+      "redistribution_status": "REVIEW",
+      "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+      "open_items": [
+        "Source header and full source scope review",
+        "Upstream origin commit and source-content correspondence",
+        "Vendored dependencies and asset provenance/rights",
+        "UI string extraction"
+      ],
+      "main_source_path": "non_catalog_apps/chief_cooker/chief_cooker.cpp",
+      "main_source_blob_sha": "8f0a0b1f9d5a888d3f061aeb3a0e4eeb72758883",
+      "source_fetch_status": "FULL_FILE_FETCHED",
+      "source_header_review": "First 8 lines inspected; no explicit copyright/license notice seen in that prefix. This is not a full-file copyright/header or provenance audit."
+    },
+    {
+      "app_id": "citybloxx",
+      "manifest_path": "non_catalog_apps/citybloxx/application.fam",
+      "manifest_blob_sha": "231050c069530e8eb59e401ccb451f881ca6c8ca",
+      "author": null,
+      "upstream_url": null,
+      "declared_requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "license_path": "non_catalog_apps/citybloxx/LICENSE",
+      "license_spdx": "MIT",
+      "license_blob_sha": "a344236100004cf67e6a3ef06f65d7d354868950",
+      "license_text_status": "FULL_TEXT_FETCHED",
+      "translation_status": "REVIEW",
+      "redistribution_status": "REVIEW",
+      "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+      "open_items": [
+        "Source header and full source scope review",
+        "Upstream origin commit and source-content correspondence",
+        "Vendored dependencies and asset provenance/rights",
+        "UI string extraction"
+      ],
+      "main_source_path": "non_catalog_apps/citybloxx/citybloxx.c",
+      "main_source_blob_sha": "5dd017463002215951cc7b5972be530e65242792",
+      "source_fetch_status": "FULL_FILE_FETCHED",
+      "source_header_review": "First 8 lines inspected; no explicit copyright/license notice seen in that prefix. This is not a full-file copyright/header or provenance audit."
+    },
+    {
+      "app_id": "claude_remote_ble",
+      "manifest_path": "non_catalog_apps/claude_remote_ble/application.fam",
+      "manifest_blob_sha": "bcd580eca3a3df1bc04cf2b2dd6c2ce96c90f943",
+      "author": "Kasen Sansonetti",
+      "upstream_url": null,
+      "declared_requires": [
+        "gui",
+        "bt"
+      ],
+      "fap_libs": [
+        "ble_profile"
+      ],
+      "license_path": "non_catalog_apps/claude_remote_ble/LICENSE",
+      "license_spdx": null,
+      "license_blob_sha": null,
+      "license_text_status": "NOT_FOUND_AT_EXACT_ROOT_PATH",
+      "translation_status": "REVIEW",
+      "redistribution_status": "REVIEW",
+      "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+      "open_items": [
+        "Source header and full source scope review",
+        "Upstream origin commit and source-content correspondence",
+        "Vendored dependencies and asset provenance/rights",
+        "UI string extraction"
+      ],
+      "main_source_path": "non_catalog_apps/claude_remote_ble/claude_remote.c",
+      "main_source_blob_sha": "c354a934406374450d80ed98bfe7d46d75710a83",
+      "source_fetch_status": "FULL_FILE_FETCHED",
+      "source_header_review": "First 8 lines inspected; no explicit copyright/license notice seen in that prefix. This is not a full-file copyright/header or provenance audit."
+    },
+    {
+      "app_id": "coffee_eeprom",
+      "manifest_path": "non_catalog_apps/coffee_eeprom/application.fam",
+      "manifest_blob_sha": "d27aa6182d3a47d79665be49411eca7a4e1986d5",
+      "author": null,
+      "upstream_url": null,
+      "declared_requires": [
+        "gui"
+      ],
+      "fap_libs": [],
+      "license_path": "non_catalog_apps/coffee_eeprom/LICENSE",
+      "license_spdx": null,
+      "license_blob_sha": null,
+      "license_text_status": "NOT_FOUND_AT_EXACT_ROOT_PATH",
+      "translation_status": "REVIEW",
+      "redistribution_status": "REVIEW",
+      "evidence_commit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+      "open_items": [
+        "Source header and full source scope review",
+        "Upstream origin commit and source-content correspondence",
+        "Vendored dependencies and asset provenance/rights",
+        "UI string extraction"
+      ],
+      "main_source_path": "non_catalog_apps/coffee_eeprom/coffee_eeprom.c",
+      "main_source_blob_sha": "8b64d87aea3ec2f0feae71ed861dce94bd968eca",
+      "source_fetch_status": "FULL_FILE_FETCHED",
+      "source_header_review": "First 8 lines inspected; no explicit copyright/license notice seen in that prefix. This is not a full-file copyright/header or provenance audit."
+    }
+  ],
+  "special_findings": [
+    {
+      "app_id": "battery_reader",
+      "finding": "Manifest lists src/lib/crypto/sha1_digest.c; implementation provenance and license need separate review."
+    },
+    {
+      "app_id": "bt_hid_kodi",
+      "finding": "Manifest declares ble_profile and wildcard source glob; dependency/source scope review remains pending."
+    },
+    {
+      "app_id": "claude_remote_ble",
+      "finding": "Manifest declares gui, bt and ble_profile; no fap_weburl is declared in the manifest."
+    },
+    {
+      "app_id": "chief_cooker",
+      "finding": "The fetched chief_cooker.cpp is a short generated FBT icon wrapper (221 bytes); it is not the substantive app implementation. Actual implementation is spread across app/ and lib/ trees and requires separate source/dependency review."
+    }
+  ],
+  "decisions": {
+    "translation_allowed": 0,
+    "redistribution_allowed": 0,
+    "license_scope_confirmed": 0,
+    "all_ten_remain_review": true
+  }
+}

@@ -1,0 +1,189 @@
+{
+  "schema_version": "1.0.0",
+  "audit_type": "xmasterx_manifest_license_source_followup",
+  "source": {
+    "repository": "https://github.com/xMasterX/all-the-plugins",
+    "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe"
+  },
+  "summary": {
+    "applications": 10,
+    "manifest_contents_fetched": 10,
+    "app_root_license_texts_fetched": 7,
+    "app_root_license_not_found": 3,
+    "representative_source_files_fetched": 10,
+    "translation_allowed": 0,
+    "redistribution_allowed": 0
+  },
+  "records": [
+    {
+      "app_id": "genie-recorder",
+      "manifest_path": "non_catalog_apps/genie-recorder/application.fam",
+      "manifest_blob_sha": "130827cbda575590575407873ab398901b23a21e",
+      "entry_point": "genie_record_app",
+      "requires": [
+        "gui",
+        "subghz"
+      ],
+      "license_path": null,
+      "license_status": "NO_ROOT_LICENSE_FOUND",
+      "source_path": "non_catalog_apps/genie-recorder/genie.c",
+      "source_blob_sha": "d1f60af431fedf664d30b015a0a09506687d21ed",
+      "assets": [
+        "assets/genie.png"
+      ],
+      "translation_status": "BLOCKED_LICENSE_UNCLEAR"
+    },
+    {
+      "app_id": "ghost_esp_app",
+      "manifest_path": "non_catalog_apps/ghost_esp_app/application.fam",
+      "manifest_blob_sha": "b270d75e690be1b8a4171d8008682883c3e366ff",
+      "entry_point": "ghost_esp_app",
+      "requires": [],
+      "license_path": null,
+      "license_status": "NO_ROOT_LICENSE_FOUND",
+      "source_path": "non_catalog_apps/ghost_esp_app/src/main.c",
+      "source_blob_sha": "1f3ce65a0b5e7f9e8826bb7ecb8e436e9b38d8bf",
+      "assets": [
+        "images/"
+      ],
+      "translation_status": "BLOCKED_LICENSE_UNCLEAR"
+    },
+    {
+      "app_id": "goodweather_ac_remote",
+      "manifest_path": "non_catalog_apps/goodweather_ac_remote/application.fam",
+      "manifest_blob_sha": "dfb58ff5e11c8e58f980f59b657d94f95cc777a4",
+      "entry_point": "goodweather_ac_remote_app",
+      "requires": [],
+      "license_path": "non_catalog_apps/goodweather_ac_remote/LICENSE",
+      "license_spdx": "MIT",
+      "license_blob_sha": "037f53bb1b4238eb07c345691fa50fd0416b91a2",
+      "source_path": "non_catalog_apps/goodweather_ac_remote/goodweather_ac_remote.c",
+      "source_blob_sha": "f02968eceaa668bf88404926ab7fbcfc484cc4d6",
+      "third_party_notices": [
+        "LICENSE explicitly states UI/application structure derives from flipperzero-htw-ac-remote by sokogen under MIT; retain attribution and verify scope."
+      ],
+      "translation_status": "REVIEW_THIRD_PARTY_DERIVATION"
+    },
+    {
+      "app_id": "gps_rpc",
+      "manifest_path": "non_catalog_apps/gps_rpc/application.fam",
+      "manifest_blob_sha": "7252d7194fd0733fd2f6d2b4f3fd42fd7991dc89",
+      "entry_point": "gps_app",
+      "requires": [
+        "gui"
+      ],
+      "license_path": "non_catalog_apps/gps_rpc/LICENSE",
+      "license_spdx": "GPL-3.0",
+      "license_blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+      "source_path": "non_catalog_apps/gps_rpc/gps.c",
+      "source_blob_sha": "61387d5b82a38585aca1f050d4c864f888dd5ff6",
+      "notes": [
+        "Demonstration app for firmware GPS service; check firmware service/API compatibility and attribution separately."
+      ]
+    },
+    {
+      "app_id": "gps_track",
+      "manifest_path": "non_catalog_apps/gps_track/application.fam",
+      "manifest_blob_sha": "441557a4cf9e2c00f1477996a4c2ca0180a53817",
+      "entry_point": "gps_app",
+      "requires": [
+        "gui"
+      ],
+      "license_path": "non_catalog_apps/gps_track/LICENSE",
+      "license_spdx": "GPL-3.0",
+      "license_blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+      "source_path": "non_catalog_apps/gps_track/gps.c",
+      "source_blob_sha": "c93f1c44877d8afdf0ab026e433e786097f9c85c"
+    },
+    {
+      "app_id": "gree_ac_remote",
+      "manifest_path": "non_catalog_apps/gree_ac_remote/application.fam",
+      "manifest_blob_sha": "8f13d3210681505ba0d59dc7e45d459392f2f6a8",
+      "entry_point": "gree_ac_remote_app",
+      "requires": [],
+      "license_path": "non_catalog_apps/gree_ac_remote/LICENSE",
+      "license_spdx": "MIT",
+      "license_blob_sha": "037f53bb1b4238eb07c345691fa50fd0416b91a2",
+      "source_path": "non_catalog_apps/gree_ac_remote/gree_ac_remote.c",
+      "source_blob_sha": "59fa96fc715f5632b941f7810d55242f94a8e71f",
+      "third_party_notices": [
+        "LICENSE explicitly states UI/application structure derives from flipperzero-htw-ac-remote by sokogen under MIT; retain attribution and verify scope."
+      ],
+      "translation_status": "REVIEW_THIRD_PARTY_DERIVATION"
+    },
+    {
+      "app_id": "gta_vi_companion",
+      "manifest_path": "non_catalog_apps/gta_vi_companion/application.fam",
+      "manifest_blob_sha": "a9f162afcea0031e70ac39503d928e93573a121e",
+      "entry_point": "gta_vi_companion_app",
+      "targets": [
+        "f7"
+      ],
+      "license_path": null,
+      "license_status": "NO_ROOT_LICENSE_FOUND",
+      "source_path": "non_catalog_apps/gta_vi_companion/gta_vi_companion.c",
+      "source_blob_sha": "2f809e4bcc1f5faa02e3d2d1c52bcf0dfce77474",
+      "assets": [
+        "assets/",
+        "menu_icons/"
+      ],
+      "upstream_url": "https://github.com/RogueMaster/GTA_VI_Companion",
+      "third_party_review": [
+        "Game-related names, marks, content, catalogs and image assets require separate provenance/rights assessment; do not assume project source license grants rights to third-party GTA content."
+      ],
+      "translation_status": "BLOCKED_LICENSE_AND_CONTENT_REVIEW"
+    },
+    {
+      "app_id": "guess_the_number",
+      "manifest_path": "non_catalog_apps/guess_the_number/application.fam",
+      "manifest_blob_sha": "3d618976fbbf62a85dddd34eef59ab20b092f452",
+      "entry_point": "guess_the_number_app",
+      "license_path": "non_catalog_apps/guess_the_number/LICENSE",
+      "license_spdx": "MIT",
+      "license_blob_sha": "1a29b917f7dbb301f85efc40fe1a1b5eef2b8f8f",
+      "source_path": "non_catalog_apps/guess_the_number/guess_the_number.c",
+      "source_blob_sha": "42493a925abf340dcd38b7bbb0a7b33dc4413810"
+    },
+    {
+      "app_id": "haier_ac_remote",
+      "manifest_path": "non_catalog_apps/haier_ac_remote/application.fam",
+      "manifest_blob_sha": "24916d28a2499c85c906b7bb6223c31e8c42cf52",
+      "entry_point": "haier_ac_remote_app",
+      "requires": [],
+      "license_path": "non_catalog_apps/haier_ac_remote/LICENSE",
+      "license_spdx": "MIT",
+      "license_blob_sha": "037f53bb1b4238eb07c345691fa50fd0416b91a2",
+      "source_path": "non_catalog_apps/haier_ac_remote/haier_ac_remote.c",
+      "source_blob_sha": "596345eb9e3986198bff57adfbaab39cb336640e",
+      "third_party_notices": [
+        "LICENSE explicitly states UI/application structure derives from flipperzero-htw-ac-remote by sokogen under MIT; retain attribution and verify scope."
+      ],
+      "translation_status": "REVIEW_THIRD_PARTY_DERIVATION"
+    },
+    {
+      "app_id": "hangman_game",
+      "manifest_path": "non_catalog_apps/hangman_game/application.fam",
+      "manifest_blob_sha": "d1a5e756a40f14f5e31611007ec6f981f0ebe79e",
+      "entry_point": "hangman_main",
+      "license_path": "non_catalog_apps/hangman_game/LICENSE",
+      "license_spdx": "GPL-3.0",
+      "license_blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+      "source_path": "non_catalog_apps/hangman_game/hangman.c",
+      "source_blob_sha": "69c9a045af72c2b0cc087ace614ba0f25c015467",
+      "assets": [
+        "files/",
+        "images/"
+      ],
+      "translation_status": "REVIEW_ASSETS_AND_ATTRIBUTION"
+    }
+  ],
+  "notes": [
+    "All manifest/source/license blob hashes are from the pinned collection commit listed above.",
+    "No root LICENSE file was found at exact paths for Genie Door Recorder, Ghost ESP and GTA VI Companion; these remain blocked pending upstream/per-file license verification.",
+    "Goodweather, Gree and Haier each have MIT root license text with explicit third-party derivation notice to flipperzero-htw-ac-remote by sokogen; preserve the complete notice and confirm that upstream's license covers the reused UI/application structure.",
+    "GPS RPC and GPS Track have identical GPL-3.0 license blob; their entry point symbol is shared but the source paths are distinct.",
+    "GTA VI Companion contains content catalogs and image assets and links a separate RogueMaster repository; source license absence plus possible third-party game content prevents translation/redistribution approval.",
+    "No app in this batch is approved for translation or redistribution. Root licenses alone do not clear assets, dependencies, bundled code or upstream obligations.",
+    "No builds, tests, GitHub Actions, merges or PR merges were run."
+  ]
+}

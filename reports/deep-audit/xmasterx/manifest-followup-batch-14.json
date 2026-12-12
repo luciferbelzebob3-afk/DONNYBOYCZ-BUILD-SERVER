@@ -1,0 +1,255 @@
+{
+  "schema_version": "1.0.0",
+  "audit_type": "xmasterx_manifest_license_source_followup",
+  "batch": 14,
+  "source": {
+    "repository": "https://github.com/xMasterX/all-the-plugins",
+    "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe"
+  },
+  "summary": {
+    "applications": 10,
+    "manifest_contents_fetched": 10,
+    "app_root_license_texts_fetched": 7,
+    "app_root_license_not_found": 3,
+    "representative_source_files_fetched": 10,
+    "translation_allowed": 0,
+    "redistribution_allowed": 0
+  },
+  "records": [
+    {
+      "app_id": "meal_pager",
+      "manifest_path": "non_catalog_apps/meal_pager/application.fam",
+      "manifest_blob_sha": "c47ef5e4990387c70f9a4dd54ac2be417588bcfd",
+      "entry_point": "meal_pager_app",
+      "license_path": null,
+      "license_status": "NO_ROOT_LICENSE_FOUND",
+      "source_path": "non_catalog_apps/meal_pager/helpers/gui/int_input.c",
+      "source_blob_sha": "6ac51dfd56faabf2ec50ddae8827dc7da044b816",
+      "upstream_url": "https://github.com/leedave/flipper-zero-meal-pager",
+      "translation_status": "BLOCKED_LICENSE_UNCLEAR",
+      "redistribution_status": "BLOCKED_LICENSE_UNCLEAR",
+      "notes": [
+        "Manifest description explicitly describes brute-force triggering of restaurant pagers; treat functionality as security-sensitive and keep translation scope limited to benign UI/documentation until policy and upstream review are complete."
+      ]
+    },
+    {
+      "app_id": "memsic_2125",
+      "manifest_path": "non_catalog_apps/memsic_2125/application.fam",
+      "manifest_blob_sha": "3a7b6070d2efe8bd92b97e1fdbd668ae264f7d52",
+      "entry_point": "memsic_2125_app",
+      "requires": [
+        "gui"
+      ],
+      "license_path": null,
+      "license_status": "NO_ROOT_LICENSE_FOUND",
+      "source_path": "non_catalog_apps/memsic_2125/memsic_2125_app.c",
+      "source_blob_sha": "4050ba6e7a6ef14c176e63ae9c5535b8d22fcac0",
+      "third_party_references": [
+        "jamisonderek/flipper-zero-tutorials (source header attribution; license not verified)"
+      ],
+      "assets": [
+        "memsic_2125.png"
+      ],
+      "translation_status": "BLOCKED_LICENSE_UNCLEAR",
+      "redistribution_status": "BLOCKED_LICENSE_UNCLEAR"
+    },
+    {
+      "app_id": "metroflip",
+      "manifest_path": "non_catalog_apps/metroflip/application.fam",
+      "manifest_blob_sha": "2eddbfffe9507923ec4857d206a597d1162f1ff0",
+      "entry_point": "metroflip",
+      "license_path": "non_catalog_apps/metroflip/LICENSE",
+      "license_spdx": "GPL-3.0-only",
+      "license_blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+      "source_path": "non_catalog_apps/metroflip/api/calypso/calypso_i.h",
+      "source_blob_sha": "59c0c1e67b424ef86b97d3247ecffb778047c8ac",
+      "assets_count": 190,
+      "embedded_plugins": [
+        "charliecard",
+        "two_cities",
+        "calypso",
+        "metromoney",
+        "bip",
+        "clipper",
+        "itso",
+        "myki",
+        "opal",
+        "smartrider",
+        "troika",
+        "suica",
+        "gocard",
+        "renfe_sum10",
+        "tmoney",
+        "renfe_regular",
+        "nol",
+        "atr",
+        "tmobilitat",
+        "intertic",
+        "trt",
+        "santo_domingo"
+      ],
+      "translation_status": "REVIEW_PLUGIN_AND_ASSET_LICENSE_SCOPE",
+      "redistribution_status": "REVIEW_GPL_AND_PLUGIN_OBLIGATIONS",
+      "notes": [
+        "Manifest contains many embedded plugin App() declarations; treat each plugin's source, transit data and images as part of the complete license inventory, not as a single main-app string pass. Public transit card formats/data and branding need separate provenance review."
+      ]
+    },
+    {
+      "app_id": "mh_z19",
+      "manifest_path": "non_catalog_apps/mh_z19/application.fam",
+      "manifest_blob_sha": "1a5576f5eb06554a219ff4f7f1b9543c0967d7fa",
+      "entry_point": "mh_z19_app",
+      "requires": [
+        "gui"
+      ],
+      "license_path": null,
+      "license_status": "NO_ROOT_LICENSE_FOUND",
+      "source_path": "non_catalog_apps/mh_z19/mh_z19app.c",
+      "source_blob_sha": "29779fa25604caaa2cf6c5ebd5213f30b4a36672",
+      "assets": [
+        "media/ (icons)"
+      ],
+      "translation_status": "BLOCKED_LICENSE_UNCLEAR",
+      "redistribution_status": "BLOCKED_LICENSE_UNCLEAR"
+    },
+    {
+      "app_id": "microcity",
+      "manifest_path": "non_catalog_apps/microcity/application.fam",
+      "manifest_blob_sha": "7ee34f4b23668b632e2d867432def6230735c05f",
+      "entry_point": "microcity_app",
+      "requires": [
+        "gui"
+      ],
+      "license_path": "non_catalog_apps/microcity/LICENSE",
+      "license_spdx": "GPL-3.0-only",
+      "license_blob_sha": "94a9ed024d3859793618152ea559a168bbcbb5e2",
+      "source_path": "non_catalog_apps/microcity/game/Building.cpp",
+      "source_blob_sha": "f2d9edb303d8a3dee3f414fe5979fd1ecc19e802",
+      "upstream_url": "https://github.com/apfxtech/FlipperMicroCity.git",
+      "assets": [
+        ".catalog/icon_10px.png"
+      ],
+      "translation_status": "REVIEW_GAME_ASSETS_AND_FULL_UI_STRING_EXTRACTION",
+      "redistribution_status": "REVIEW_GPL_SOURCE_AND_ASSET_SCOPE"
+    },
+    {
+      "app_id": "microtd",
+      "manifest_path": "non_catalog_apps/microtd/application.fam",
+      "manifest_blob_sha": "9b550fe0091f839f79f45ed2a9a6b176ed93f6c1",
+      "entry_point": "arduboy_app",
+      "requires": [
+        "gui"
+      ],
+      "license_path": "non_catalog_apps/microtd/LICENSE",
+      "license_spdx": "CC0-1.0",
+      "license_blob_sha": "1625c1793607996fcfc46420e8aa2f3d2b7efd1e",
+      "source_path": "non_catalog_apps/microtd/game/main.cpp",
+      "source_blob_sha": "0136692cc8e74d7eacba7c4b748ff5ace51cc3ec",
+      "vendored_libraries": [
+        "lib/Arduboy2.h",
+        "lib/Arduino.h",
+        "lib/EEPROM.h",
+        "lib/scr/*.cpp"
+      ],
+      "upstream_url": "https://github.com/apfxtech/FlipperTowerDefense.git",
+      "translation_status": "REVIEW_VENDORED_ARDUBOY_COMPONENTS_AND_ASSETS",
+      "redistribution_status": "REVIEW_CC0_SCOPE_AND_THIRD_PARTY_LIBRARIES",
+      "notes": [
+        "CC0 root notice does not establish that vendored Arduboy/Arduino compatibility code is also CC0."
+      ]
+    },
+    {
+      "app_id": "midea_ac_remote",
+      "manifest_path": "non_catalog_apps/midea_ac_remote/application.fam",
+      "manifest_blob_sha": "60738de3b3c3c2d3fe578c9bbc6e8b28e224ec5f",
+      "entry_point": "midea_ac_remote_app",
+      "fap_libs": [
+        "infrared"
+      ],
+      "license_path": "non_catalog_apps/midea_ac_remote/LICENSE",
+      "license_spdx": "MIT",
+      "license_blob_sha": "037f53bb1b4238eb07c345691fa50fd0416b91a2",
+      "source_path": "non_catalog_apps/midea_ac_remote/ir_build.h",
+      "source_blob_sha": "adc2471ab8a8f33b7c4a54b5f941e8e7887b8529",
+      "third_party_notices": [
+        "UI/application structure derived from sokogen/flipperzero-htw-ac-remote (MIT); IRremoteESP8266 LGPL-2.1 and ESPHome MIT/GPLv3 are protocol references per notice."
+      ],
+      "translation_status": "REVIEW_THIRD_PARTY_DERIVATION_AND_SHARED_HEADER",
+      "redistribution_status": "REVIEW_ATTRIBUTION_AND_SOURCE_SCOPE"
+    },
+    {
+      "app_id": "mitsubishi_ac_remote",
+      "manifest_path": "non_catalog_apps/mitsubishi_ac_remote/application.fam",
+      "manifest_blob_sha": "93658ace2c7102d88399cd745b6bc9471141d5e0",
+      "entry_point": "mitsubishi_ac_remote_app",
+      "fap_libs": [
+        "infrared"
+      ],
+      "license_path": "non_catalog_apps/mitsubishi_ac_remote/LICENSE",
+      "license_spdx": "MIT",
+      "license_blob_sha": "037f53bb1b4238eb07c345691fa50fd0416b91a2",
+      "source_path": "non_catalog_apps/mitsubishi_ac_remote/ir_build.h",
+      "source_blob_sha": "adc2471ab8a8f33b7c4a54b5f941e8e7887b8529",
+      "third_party_notices": [
+        "UI/application structure derived from sokogen/flipperzero-htw-ac-remote (MIT); IRremoteESP8266 LGPL-2.1 and ESPHome MIT/GPLv3 are protocol references per notice."
+      ],
+      "translation_status": "REVIEW_THIRD_PARTY_DERIVATION_AND_SHARED_HEADER",
+      "redistribution_status": "REVIEW_ATTRIBUTION_AND_SOURCE_SCOPE"
+    },
+    {
+      "app_id": "mitsubishi_ac_remote_new_protocol",
+      "manifest_path": "non_catalog_apps/mitsubishi_ac_remote_new_protocol/application.fam",
+      "manifest_blob_sha": "145322a315d9736b3949214d305db7cbc05c2395",
+      "entry_point": "ac_remote_app",
+      "requires": [
+        "storage",
+        "gui",
+        "infrared"
+      ],
+      "private_libs": [
+        "hvac_mitsubishi"
+      ],
+      "license_path": "non_catalog_apps/mitsubishi_ac_remote_new_protocol/LICENSE",
+      "license_spdx": "MIT",
+      "license_blob_sha": "316384a29168f3999f403bd0b76868c6b3e8dde1",
+      "source_path": "non_catalog_apps/mitsubishi_ac_remote_new_protocol/ac_remote_app.c",
+      "source_blob_sha": "4c81ede4b5c7e11a4b95b90c1c38d3742f0dfe2e",
+      "assets": [
+        "assets/"
+      ],
+      "translation_status": "REVIEW_PRIVATE_LIBRARY_AND_ASSETS",
+      "redistribution_status": "REVIEW_PRIVATE_LIBRARY_AND_ASSETS"
+    },
+    {
+      "app_id": "mitsubishi_ac_remote_old",
+      "manifest_path": "non_catalog_apps/mitsubishi_ac_remote_old/application.fam",
+      "manifest_blob_sha": "e321d75062eb81e5aedae86cd70e958c31b7d43b",
+      "entry_point": "ac_remote_app",
+      "requires": [
+        "storage",
+        "gui",
+        "infrared"
+      ],
+      "private_libs": [
+        "hvac_mitsubishi"
+      ],
+      "license_path": "non_catalog_apps/mitsubishi_ac_remote_old/LICENSE",
+      "license_spdx": "MIT",
+      "license_blob_sha": "316384a29168f3999f403bd0b76868c6b3e8dde1",
+      "source_path": "non_catalog_apps/mitsubishi_ac_remote_old/ac_remote_app.c",
+      "source_blob_sha": "105618602f3b8372ee43d981caf1806fb1609539",
+      "assets": [
+        "assets/"
+      ],
+      "translation_status": "REVIEW_PRIVATE_LIBRARY_AND_ASSETS",
+      "redistribution_status": "REVIEW_PRIVATE_LIBRARY_AND_ASSETS"
+    }
+  ],
+  "notes": [
+    "All manifest/source/license blob hashes are from xMasterX/all-the-plugins at pinned commit c6bb57f874a2f871209beea0382b765702f44ffe.",
+    "Midea and Mitsubishi Full share identical MIT license and identical ir_build.h source blob; the common UI/protocol helper provenance should be recorded once and referenced consistently.",
+    "Mitsubishi New and Old use the same MIT license blob and declare private library hvac_mitsubishi; its contents and license boundary remain unresolved.",
+    "Metroflip manifest includes numerous embedded plugins and approximately 190 assets; its root GPL-3.0 text alone is insufficient to clear every data/image/plugin element.",
+    "No app in this batch is approved for translation or redistribution. No builds, tests, GitHub Actions, merges or PR merges were run."
+  ]
+}

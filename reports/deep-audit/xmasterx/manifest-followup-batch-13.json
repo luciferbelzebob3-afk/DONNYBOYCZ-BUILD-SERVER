@@ -1,0 +1,254 @@
+{
+  "schema_version": "1.0.0",
+  "audit_type": "xmasterx_manifest_license_source_followup",
+  "batch": 13,
+  "source": {
+    "repository": "https://github.com/xMasterX/all-the-plugins",
+    "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe"
+  },
+  "summary": {
+    "applications": 10,
+    "manifest_contents_fetched": 10,
+    "app_root_license_texts_fetched": 8,
+    "app_root_license_not_found": 2,
+    "representative_source_files_fetched": 10,
+    "translation_allowed": 0,
+    "redistribution_allowed": 0
+  },
+  "records": [
+    {
+      "app_id": "kelvinator_ac_remote",
+      "manifest_path": "non_catalog_apps/kelvinator_ac_remote/application.fam",
+      "manifest_blob_sha": "79ef8b8e7ab2b7ec0037f8cca85ca6bb75237570",
+      "entry_point": "kelvinator_ac_remote_app",
+      "requires": [],
+      "fap_libs": [
+        "infrared"
+      ],
+      "license_path": "non_catalog_apps/kelvinator_ac_remote/LICENSE",
+      "license_spdx": "MIT",
+      "license_blob_sha": "037f53bb1b4238eb07c345691fa50fd0416b91a2",
+      "source_path": "non_catalog_apps/kelvinator_ac_remote/ir_build.h",
+      "source_blob_sha": "adc2471ab8a8f33b7c4a54b5f941e8e7887b8529",
+      "third_party_notices": [
+        "UI/application structure derived from sokogen/flipperzero-htw-ac-remote (MIT); protocol definitions reference IRremoteESP8266 (LGPL-2.1) and ESPHome (MIT/GPLv3) with statement that no code copied."
+      ],
+      "translation_status": "REVIEW_THIRD_PARTY_DERIVATION_AND_SHARED_HEADER",
+      "redistribution_status": "REVIEW_ATTRIBUTION_AND_SOURCE_SCOPE"
+    },
+    {
+      "app_id": "key_copier",
+      "manifest_path": "non_catalog_apps/key_copier/application.fam",
+      "manifest_blob_sha": "7137ec11a6cf01fa5a98c401399b70409e071073",
+      "entry_point": "main_key_copier_app",
+      "requires": [
+        "gui"
+      ],
+      "license_path": "non_catalog_apps/key_copier/LICENSE",
+      "license_spdx": "MIT",
+      "license_blob_sha": "24ea0c5b7f866471a1d7516f3ed11c5e36e2bd1d",
+      "source_path": "non_catalog_apps/key_copier/key_copier.c",
+      "source_blob_sha": "eaa03bace0812eb7cda63dbe7a9dcfbd7cd412da",
+      "assets": [
+        "assets/QR_Code.png",
+        "assets/arrow_down.png",
+        "assets/icon.png",
+        "icon.png"
+      ],
+      "translation_status": "REVIEW_ASSET_PROVENANCE_AND_FULL_UI_STRING_EXTRACTION",
+      "redistribution_status": "REVIEW_ASSETS_AND_COMPLETE_SOURCE_SCOPE"
+    },
+    {
+      "app_id": "kyberwrite",
+      "manifest_path": "non_catalog_apps/kyberwrite/application.fam",
+      "manifest_blob_sha": "cf10d78b4f9b087e3bbec1f0de86d33ca19947bb",
+      "entry_point": "kyberwrite_app",
+      "requires": [
+        "gui",
+        "dialogs"
+      ],
+      "license_path": null,
+      "license_status": "NO_ROOT_LICENSE_FOUND",
+      "source_path": "non_catalog_apps/kyberwrite/kyberwrite.c",
+      "source_blob_sha": "4173c6ef685b06788a9470e4d5a4ce4f701f71bb",
+      "assets": [
+        "kyberwrite_icon.png"
+      ],
+      "translation_status": "BLOCKED_LICENSE_UNCLEAR",
+      "redistribution_status": "BLOCKED_LICENSE_UNCLEAR",
+      "notes": [
+        "Manifest describes programming EM4x05 tubes as Disney Galaxy's Edge kyber crystals; branding/trademark and content claims need review."
+      ]
+    },
+    {
+      "app_id": "laser_tag_game",
+      "manifest_path": "non_catalog_apps/laser_tag_game/application.fam",
+      "manifest_blob_sha": "e3f6bd54c29fa56c699c32482de4fd8fb2c4c1e9",
+      "entry_point": "laser_tag_app",
+      "requires": [
+        "gui",
+        "infrared"
+      ],
+      "fap_libs": [
+        "assets"
+      ],
+      "license_path": "non_catalog_apps/laser_tag_game/LICENSE",
+      "license_spdx": "GPL-3.0-only",
+      "license_blob_sha": "e62ec04cdeece724caeeeeaeb6ae1f6af1bb6b9a",
+      "source_path": "non_catalog_apps/laser_tag_game/game_state.c",
+      "source_blob_sha": "5a1ff4ee67255020f2ab56dc711be1d3e404a639",
+      "assets": [
+        "icons/laser_tag_10px.png"
+      ],
+      "upstream_url": "https://github.com/RocketGod-Git/Flipper-Zero-Laser-Tag",
+      "translation_status": "REVIEW_ASSET_RIGHTS_AND_FULL_UI_STRING_EXTRACTION",
+      "redistribution_status": "REVIEW_GPL_SOURCE_AND_ASSET_SCOPE"
+    },
+    {
+      "app_id": "ld_toypad_emulator",
+      "manifest_path": "non_catalog_apps/ld_toypad_emulator/application.fam",
+      "manifest_blob_sha": "2da23bf8d9b09334a6f55ca2c7d4ec04759e61c0",
+      "entry_point": "ldtoypad_app",
+      "requires": [
+        "gui"
+      ],
+      "license_path": null,
+      "license_status": "NO_ROOT_LICENSE_FOUND",
+      "source_path": "non_catalog_apps/ld_toypad_emulator/ToyPadEmu.c",
+      "source_blob_sha": "c28bd8914dac690d7d2876df233a678d1d25cad8",
+      "assets": [
+        "images/ (multiple LEGO/minifigure/toypad graphics)"
+      ],
+      "upstream_url": "https://github.com/SegerEnd/Flipper-Zero-LD-Toypad-Emulator",
+      "translation_status": "BLOCKED_LICENSE_AND_ASSET_RIGHTS",
+      "redistribution_status": "BLOCKED_LICENSE_AND_THIRD_PARTY_CONTENT",
+      "notes": [
+        "Source includes dolphin/dolphin.h; images and LEGO Dimensions/minifigure-related content need separate rights review."
+      ]
+    },
+    {
+      "app_id": "lg_ac_remote",
+      "manifest_path": "non_catalog_apps/lg_ac_remote/application.fam",
+      "manifest_blob_sha": "ea45725eb7964e2d9f3734e3e62e6e5998f9585b",
+      "entry_point": "lg_ac_remote_app",
+      "requires": [],
+      "fap_libs": [
+        "infrared"
+      ],
+      "license_path": "non_catalog_apps/lg_ac_remote/LICENSE",
+      "license_spdx": "MIT",
+      "license_blob_sha": "037f53bb1b4238eb07c345691fa50fd0416b91a2",
+      "source_path": "non_catalog_apps/lg_ac_remote/ir_build.h",
+      "source_blob_sha": "adc2471ab8a8f33b7c4a54b5f941e8e7887b8529",
+      "third_party_notices": [
+        "UI/application structure derived from sokogen/flipperzero-htw-ac-remote (MIT); protocol definitions reference IRremoteESP8266 (LGPL-2.1) and ESPHome (MIT/GPLv3) with statement that no code copied."
+      ],
+      "translation_status": "REVIEW_THIRD_PARTY_DERIVATION_AND_SHARED_HEADER",
+      "redistribution_status": "REVIEW_ATTRIBUTION_AND_SOURCE_SCOPE"
+    },
+    {
+      "app_id": "lidar_emulator",
+      "manifest_path": "non_catalog_apps/lidar_emulator/application.fam",
+      "manifest_blob_sha": "e42ca0ea27fc7393502efcc5bbcc409514e2c771",
+      "entry_point": "lidar_emulator_app",
+      "requires": [
+        "gui",
+        "storage",
+        "power"
+      ],
+      "license_path": "non_catalog_apps/lidar_emulator/LICENSE.txt",
+      "license_spdx": "GPL-3.0-only",
+      "license_blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+      "source_path": "non_catalog_apps/lidar_emulator/lidaremulator.c",
+      "source_blob_sha": "8491b5ce50cc83900b250fb4b85e6e0311511a25",
+      "assets": [
+        "icon.png"
+      ],
+      "upstream_url": "https://github.com/regaly/flipperzero-lidar_emulator",
+      "translation_status": "REVIEW_ASSET_RIGHTS_AND_FULL_UI_STRING_EXTRACTION",
+      "redistribution_status": "REVIEW_GPL_SOURCE_AND_ASSET_SCOPE"
+    },
+    {
+      "app_id": "magspoof_flipper",
+      "manifest_path": "non_catalog_apps/magspoof_flipper/application.fam",
+      "manifest_blob_sha": "3d8f03c09f22482e64b4e50839913c446b89eed4",
+      "entry_point": "mag_app",
+      "requires": [
+        "gui",
+        "storage",
+        "notification",
+        "dialogs"
+      ],
+      "license_path": "non_catalog_apps/magspoof_flipper/LICENSE",
+      "license_spdx": "MIT",
+      "license_blob_sha": "ac4d2d21a635950a6b10839042f20876a389cf33",
+      "source_path": "non_catalog_apps/magspoof_flipper/helpers/mag_helpers.c",
+      "source_blob_sha": "bce2c98153a41d5dd884cbdf49e224ff54d3f221",
+      "assets": [
+        "icons/ (Dolphin and key graphics)"
+      ],
+      "upstream_url": "https://github.com/zacharyweiss/magspoof_flipper",
+      "translation_status": "REVIEW_ASSET_PROVENANCE_AND_FULL_UI_STRING_EXTRACTION",
+      "redistribution_status": "REVIEW_ASSETS_AND_COMPLETE_SOURCE_SCOPE"
+    },
+    {
+      "app_id": "marauder_gui",
+      "manifest_path": "non_catalog_apps/marauder_gui/application.fam",
+      "manifest_blob_sha": "65043a088e99927235e87e48470b32071af2166e",
+      "entry_point": "marauder_gui_app",
+      "requires": [
+        "gui",
+        "storage"
+      ],
+      "license_path": "non_catalog_apps/marauder_gui/LICENSE",
+      "license_spdx": "MIT",
+      "license_blob_sha": "7a9e1fd59b9d969ea4e531cd6d67b9d65ddcc19e",
+      "source_path": "non_catalog_apps/marauder_gui/file/sequential_file.c",
+      "source_blob_sha": "189e06a1cd819a5221a991dbcb9bb928f4fe5001",
+      "assets": [
+        "assets/ (keyboard/navigation icons, warning dolphin)"
+      ],
+      "translation_status": "REVIEW_ASSET_PROVENANCE_AND_FULL_UI_STRING_EXTRACTION",
+      "redistribution_status": "REVIEW_ASSETS_AND_COMPLETE_SOURCE_SCOPE",
+      "notes": [
+        "Manifest describes ESP32 Marauder companion functions; the companion firmware and its own licensing are outside this app-root license and need separate review."
+      ]
+    },
+    {
+      "app_id": "mazeofdoom",
+      "manifest_path": "non_catalog_apps/mazeofdoom/application.fam",
+      "manifest_blob_sha": "c95aac4c7f8cd59283820bfeef0fe27ee3213dff",
+      "entry_point": "arduboy3d_app",
+      "requires": [
+        "gui"
+      ],
+      "license_path": "non_catalog_apps/mazeofdoom/LICENSE",
+      "license_spdx": "MIT",
+      "license_blob_sha": "b6483c6ea30572d503a8366fc845e658628c06a9",
+      "source_path": "non_catalog_apps/mazeofdoom/game/Defines.h",
+      "source_blob_sha": "4d46024ca5f0b7f1523b2fdf7eb406113e26b217",
+      "assets": [
+        "doom_10px.png",
+        "assets/ (compiled game graphics)"
+      ],
+      "vendored_libraries": [
+        "lib/EEPROM.h",
+        "lib/flipper.h",
+        "tools/assetgen/lodepng.cpp",
+        "tools/assetgen/lodepng.h"
+      ],
+      "translation_status": "REVIEW_ORIGINAL_GAME_ASSETS_AND_VENDORED_CODE",
+      "redistribution_status": "REVIEW_MIT_ATTRIBUTION_AND_THIRD_PARTY_COMPONENTS",
+      "notes": [
+        "MIT notice credits James Howard (original) and Apfxtech (Flipper port); lodepng source and generated game graphics require independent provenance/license checks."
+      ]
+    }
+  ],
+  "notes": [
+    "All fetched manifest/source/license blob hashes are from xMasterX/all-the-plugins at pinned commit c6bb57f874a2f871209beea0382b765702f44ffe.",
+    "The two LG/Kelvinator app manifests both point to the exact same ir_build.h blob SHA; this header is shared/copied and must be tracked once with its provenance and attribution.",
+    "No app in this batch is approved for translation or redistribution. A permissive root license does not automatically clear images, copied headers, external firmware, or embedded third-party content.",
+    "KyberWrite and LEGO Dimensions Toy Pad Emulator have no app-root LICENSE at the checked paths; both remain blocked.",
+    "No builds, tests, GitHub Actions, merges or PR merges were run."
+  ]
+}
