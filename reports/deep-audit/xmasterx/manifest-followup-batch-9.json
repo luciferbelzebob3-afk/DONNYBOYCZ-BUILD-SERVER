@@ -1,0 +1,178 @@
+{
+  "schema_version": "1.0.0",
+  "audit_type": "xmasterx_manifest_license_source_followup",
+  "source": {
+    "repository": "https://github.com/xMasterX/all-the-plugins",
+    "commit_sha": "c6bb57f874a2f871209beea0382b765702f44ffe"
+  },
+  "summary": {
+    "applications": 10,
+    "manifest_contents_fetched": 10,
+    "app_root_license_texts_fetched": 8,
+    "app_root_license_not_found": 2,
+    "representative_source_files_fetched": 8,
+    "source_paths_not_confirmed": 2,
+    "translation_allowed": 0,
+    "redistribution_allowed": 0
+  },
+  "records": [
+    {
+      "app_id": "flipper_wedge",
+      "manifest_path": "non_catalog_apps/flipper_wedge/application.fam",
+      "manifest_blob_sha": "3d82e0c0a17e165b12e11c5427f62646858c6f1c",
+      "requires": [
+        "gui",
+        "storage",
+        "nfc",
+        "lfrfid",
+        "bt"
+      ],
+      "fap_libs": [
+        "ble_profile"
+      ],
+      "upstream_url": "https://github.com/DangerousThings/flipper-wedge",
+      "license_path": "non_catalog_apps/flipper_wedge/LICENSE",
+      "license_spdx": "MIT",
+      "license_blob_sha": "e825fb9e54c218d694f7ea16fa5d68c8f458eca0",
+      "representative_source_path": "non_catalog_apps/flipper_wedge/flipper_wedge.c",
+      "representative_source_blob_sha": "5539446a2a97ddc8ebcf7006390f3a8e8226ca3f"
+    },
+    {
+      "app_id": "flipperscope",
+      "manifest_path": "non_catalog_apps/flipperscope/application.fam",
+      "manifest_blob_sha": "0159056231a008f8a0ed390371163b4c0161fc97",
+      "requires": [
+        "gui"
+      ],
+      "license_path": null,
+      "license_spdx": null,
+      "license_text_status": "NOT_FOUND_AT_EXACT_ROOT_PATH",
+      "representative_source_path": "non_catalog_apps/flipperscope/scope.c",
+      "representative_source_blob_sha": "49ca621d174911df6feebb5a7fb05bb9ff437219"
+    },
+    {
+      "app_id": "flipperzero-camera",
+      "manifest_path": "non_catalog_apps/flipperzero-camera/application.fam",
+      "manifest_blob_sha": "cc41e4e392d9c0d81cb62feb9d8d49a1a76267f8",
+      "requires": [
+        "gui"
+      ],
+      "upstream_url": "https://github.com/Z4urce/flipper-camera",
+      "license_path": "non_catalog_apps/flipperzero-camera/LICENSE",
+      "license_spdx": "BSD-3-Clause",
+      "license_blob_sha": "4729e896ab0a603745438c614d07ddd560328651",
+      "representative_source_path": "non_catalog_apps/flipperzero-camera/camera.c",
+      "representative_source_blob_sha": "01dcb131b1e243485cceb954413e3235308a68d2"
+    },
+    {
+      "app_id": "flipperzero-qrcode",
+      "manifest_path": "non_catalog_apps/flipperzero-qrcode/application.fam",
+      "manifest_blob_sha": "ed6b4f66ba5c61b113e554ebacd5dc5d609b6068",
+      "requires": [
+        "gui",
+        "dialogs"
+      ],
+      "upstream_url": "https://github.com/bmatcuk/flipperzero-qrcode",
+      "license_path": "non_catalog_apps/flipperzero-qrcode/LICENSE",
+      "license_spdx": "MIT",
+      "license_blob_sha": "85e7f6b4033acb6d841b324ad0318dcd20e928d0",
+      "representative_source_path": "non_catalog_apps/flipperzero-qrcode/qrcode.c",
+      "representative_source_blob_sha": "7a068a21cbf26265bdf128beb5558ccf38b2f405",
+      "third_party_notices": [
+        "qrcode.c attributes portions to Richard Moore and Project Nayuki; separate upstream/license provenance must be retained."
+      ]
+    },
+    {
+      "app_id": "flipperzero_gpioreader",
+      "manifest_path": "non_catalog_apps/flipperzero_gpioreader/application.fam",
+      "manifest_blob_sha": "4503c57fabc0153cf22ced2a0871e7c182bfaaea",
+      "requires": [
+        "gui"
+      ],
+      "license_path": "non_catalog_apps/flipperzero_gpioreader/LICENSE",
+      "license_spdx": "GPL-3.0",
+      "license_blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+      "representative_source_path": null,
+      "source_fetch_status": "ENTRY_POINT_SOURCE_PATH_NOT_YET_CONFIRMED"
+    },
+    {
+      "app_id": "flipperzero_mp3_player",
+      "manifest_path": "non_catalog_apps/flipperzero_mp3_player/application.fam",
+      "manifest_blob_sha": "be63b83c5b259303e0647bcc103a71e40935dfdb",
+      "requires": [
+        "gui",
+        "storage"
+      ],
+      "license_path": "non_catalog_apps/flipperzero_mp3_player/LICENSE",
+      "license_spdx": "MIT",
+      "license_blob_sha": "1a7d0a02cac3eb486b5707e831c9da0373c1d69a",
+      "representative_source_path": null,
+      "source_fetch_status": "ENTRY_POINT_SOURCE_PATH_NOT_YET_CONFIRMED",
+      "third_party_notices": [
+        "Root license explicitly states minimp3 is vendored under CC0-1.0 and points to MINIMP3_LICENSE; that exact notice file still needs fetching and verification."
+      ]
+    },
+    {
+      "app_id": "flipperzero_vb_migrate",
+      "manifest_path": "non_catalog_apps/flipperzero_vb_migrate/application.fam",
+      "manifest_blob_sha": "27fb7d33a471492e219335f8bc5013238741c948",
+      "requires": [
+        "gui",
+        "dialogs",
+        "notification",
+        "storage"
+      ],
+      "upstream_url": "https://github.com/GMMan/flipperzero-vb-migrate",
+      "license_path": "non_catalog_apps/flipperzero_vb_migrate/LICENSE",
+      "license_spdx": "GPL-3.0-or-later",
+      "license_blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+      "representative_source_path": "non_catalog_apps/flipperzero_vb_migrate/vb_migrate.c",
+      "representative_source_blob_sha": "06a5e4e7fa6c4a5c907a993740f0376752110797",
+      "source_header_spdx": "GPL-3.0-or-later"
+    },
+    {
+      "app_id": "flizzer_tracker",
+      "manifest_path": "non_catalog_apps/flizzer_tracker/application.fam",
+      "manifest_blob_sha": "49bd7db821367926eedb6bf576d65020df99c422",
+      "requires": [],
+      "upstream_url": "https://github.com/LTVA1/flizzer_tracker",
+      "license_path": "non_catalog_apps/flizzer_tracker/LICENSE",
+      "license_spdx": "MIT",
+      "license_blob_sha": "cd5059b4c2c62814c60300f490be3a59ec5fa956",
+      "representative_source_path": "non_catalog_apps/flizzer_tracker/flizzer_tracker.c",
+      "representative_source_blob_sha": "2a4e3cac7a5414022b38aeb4bd01527e854aa682"
+    },
+    {
+      "app_id": "fm_radio_controller",
+      "manifest_path": "non_catalog_apps/fm_radio_controller/application.fam",
+      "manifest_blob_sha": "a69aefc8e791a3c7f9d823918841c4ae84be176a",
+      "requires": [],
+      "license_path": "non_catalog_apps/fm_radio_controller/LICENSE",
+      "license_spdx": "GPL-3.0",
+      "license_blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+      "representative_source_path": "non_catalog_apps/fm_radio_controller/radio.c",
+      "representative_source_blob_sha": "fdcaec00cea346d648153f789332e1dc173f8a85",
+      "source_header_notice": "Source comment declares GPLv3; dependency TEA5767 directory still requires separate notice/license review."
+    },
+    {
+      "app_id": "fmf_to_sub",
+      "manifest_path": "non_catalog_apps/fmf_to_sub/application.fam",
+      "manifest_blob_sha": "1e56de32ccab29ac7893f9277648da1346127817",
+      "requires": [
+        "gui"
+      ],
+      "license_path": null,
+      "license_spdx": null,
+      "license_text_status": "NOT_FOUND_AT_EXACT_ROOT_PATH",
+      "representative_source_path": "non_catalog_apps/fmf_to_sub/app.c",
+      "representative_source_blob_sha": "cb496499d356af979a5a93d762ed5927a71db69d"
+    }
+  ],
+  "notes": [
+    "All manifest, license and source blob hashes are from the pinned collection commit listed above.",
+    "Exact app-root LICENSE lookup returned NOT_FOUND only for flipperscope and fmf_to_sub; this does not prove that no alternative license file, upstream license or per-file notice exists.",
+    "The GPL-3.0 license blob is identical for flipperzero_gpioreader, flipperzero_vb_migrate and fm_radio_controller; per-file notices and project scope still require review.",
+    "No candidate is approved for translation or redistribution. Root licenses do not clear assets, dependencies, vendored code or third-party notices.",
+    "No builds, tests, GitHub Actions or merges were run."
+  ]
+}
