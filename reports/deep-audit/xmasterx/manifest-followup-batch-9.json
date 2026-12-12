@@ -10,8 +10,8 @@
     "manifest_contents_fetched": 10,
     "app_root_license_texts_fetched": 8,
     "app_root_license_not_found": 2,
-    "representative_source_files_fetched": 8,
-    "source_paths_not_confirmed": 2,
+    "representative_source_files_fetched": 9,
+    "source_paths_not_confirmed": 1,
     "translation_allowed": 0,
     "redistribution_allowed": 0
   },
@@ -92,8 +92,9 @@
       "license_path": "non_catalog_apps/flipperzero_gpioreader/LICENSE",
       "license_spdx": "GPL-3.0",
       "license_blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
-      "representative_source_path": null,
-      "source_fetch_status": "ENTRY_POINT_SOURCE_PATH_NOT_YET_CONFIRMED"
+      "representative_source_path": "non_catalog_apps/flipperzero_gpioreader/gpio_app.c",
+      "source_fetch_status": "ENTRY_POINT_SOURCE_PATH_NOT_YET_CONFIRMED",
+      "representative_source_blob_sha": "4c489c66869cae4afe7e67829153d80b80d1fece"
     },
     {
       "app_id": "flipperzero_mp3_player",
@@ -110,6 +111,12 @@
       "source_fetch_status": "ENTRY_POINT_SOURCE_PATH_NOT_YET_CONFIRMED",
       "third_party_notices": [
         "Root license explicitly states minimp3 is vendored under CC0-1.0 and points to MINIMP3_LICENSE; that exact notice file still needs fetching and verification."
+      ],
+      "third_party_license_path": "non_catalog_apps/flipperzero_mp3_player/MINIMP3_LICENSE",
+      "third_party_license_spdx": "CC0-1.0",
+      "third_party_license_blob_sha": "2c4afabdb632b5d68e60c9fe9fe0b0819676a729",
+      "open_items": [
+        "Locate and inspect the app entry-point source and all other vendored files; root MIT and minimp3 CC0 notices do not clear all assets/dependencies."
       ]
     },
     {
@@ -173,6 +180,7 @@
     "Exact app-root LICENSE lookup returned NOT_FOUND only for flipperscope and fmf_to_sub; this does not prove that no alternative license file, upstream license or per-file notice exists.",
     "The GPL-3.0 license blob is identical for flipperzero_gpioreader, flipperzero_vb_migrate and fm_radio_controller; per-file notices and project scope still require review.",
     "No candidate is approved for translation or redistribution. Root licenses do not clear assets, dependencies, vendored code or third-party notices.",
-    "No builds, tests, GitHub Actions or merges were run."
+    "No builds, tests, GitHub Actions or merges were run.",
+    "Follow-up: fetched flipperzero_gpioreader/gpio_app.c (blob 4c489c66869cae4afe7e67829153d80b80d1fece) at the pinned commit. Fetched MINIMP3_LICENSE (CC0-1.0, blob 2c4afabdb632b5d68e60c9fe9fe0b0819676a729) at the pinned commit; it is the explicit third-party notice referenced by the MP3 Player root LICENSE."
   ]
 }
