@@ -1,0 +1,213 @@
+{
+  "schema_version": 1,
+  "locale": "cs-CZ",
+  "device_display": {
+    "ascii_only": true,
+    "width_px": 128,
+    "height_px": 64
+  },
+  "policy": "Proposal only. No source file is modified by this report. Each row needs contextual review and pixel-width validation before approved=true.",
+  "applications": [
+    {
+      "id": "flashlight",
+      "source_repository": "xMasterX/all-the-plugins",
+      "source_revision": "1066d17ad1e8fbf75cea5c6612d79ba539ec8a33",
+      "source_subdirectory": "apps_source_code/flipper-flashlight",
+      "source_file": "apps_source_code/flipper-flashlight/flashlight.c",
+      "source_file_blob_sha": "2a36f45593746d6ebfd7cb9e741ed36ca16dd302",
+      "license": "MIT",
+      "license_file_blob_sha": "28d693a7cc55601c8bc0ec89dd47c464dac5a533",
+      "strings": [
+        {
+          "line": 33,
+          "source": "Flashlight",
+          "candidate": "SVITILNA",
+          "decision": "ui",
+          "approved": false,
+          "pixel_check": "pending"
+        },
+        {
+          "line": 41,
+          "source": "Press OK button turn on",
+          "candidate": "STISKNI OK PRO ZAPNUTI",
+          "decision": "ui",
+          "approved": false,
+          "pixel_check": "pending"
+        },
+        {
+          "line": 43,
+          "source": "Light is on!",
+          "candidate": "SVITI!",
+          "decision": "ui",
+          "approved": false,
+          "pixel_check": "pending"
+        },
+        {
+          "line": 45,
+          "source": "Press OK button to off",
+          "candidate": "STISKNI OK PRO VYPNUTI",
+          "decision": "ui",
+          "approved": false,
+          "pixel_check": "pending"
+        }
+      ],
+      "status": "proposal_only",
+      "blockers": [
+        "dependency_review_pending",
+        "asset_review_pending",
+        "pixel_width_validation_pending"
+      ]
+    },
+    {
+      "id": "anki_remote",
+      "source_repository": "Blue5GD/Anki-Remote",
+      "source_revision": "0c74d5fbd824204fb0266aa030e683a452b32ee6",
+      "source_subdirectory": ".",
+      "source_file": "anki_remote.c",
+      "source_file_blob_sha": "05e421edf1fd2cd0f309e21d3ad32415d5e24374",
+      "license": "GPL-3.0",
+      "license_file_blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+      "strings": [
+        {
+          "line": 601,
+          "source": "Rename Preset:",
+          "candidate": "PREJMENOVAT SADU:",
+          "decision": "ui",
+          "approved": false,
+          "pixel_check": "pending"
+        },
+        {
+          "line": 722,
+          "source": "Custom BLE Remote",
+          "candidate": "VLASTNI BLE OVLADAC",
+          "decision": "ui",
+          "approved": false,
+          "pixel_check": "pending"
+        },
+        {
+          "line": 729,
+          "source": "Start",
+          "candidate": "START",
+          "decision": "ui",
+          "approved": false,
+          "pixel_check": "pending"
+        },
+        {
+          "line": 730,
+          "source": "Manage Presets",
+          "candidate": "SPRAVA SAD",
+          "decision": "ui",
+          "approved": false,
+          "pixel_check": "pending"
+        },
+        {
+          "line": 771,
+          "source": "BLE Remote",
+          "candidate": "BLE OVLADAC",
+          "decision": "ui",
+          "approved": false,
+          "pixel_check": "pending"
+        },
+        {
+          "line": 775,
+          "source": "Awaiting bluetooth",
+          "candidate": "CEKAM NA BLUETOOTH",
+          "decision": "ui",
+          "approved": false,
+          "pixel_check": "pending"
+        },
+        {
+          "line": 780,
+          "source": "Hold to exit",
+          "candidate": "PODRZ PRO KONEC",
+          "decision": "ui",
+          "approved": false,
+          "pixel_check": "pending"
+        },
+        {
+          "line": 830,
+          "source": "OK",
+          "candidate": "OK",
+          "decision": "ui",
+          "approved": false,
+          "pixel_check": "pending"
+        },
+        {
+          "line": 840,
+          "source": "Back",
+          "candidate": "ZPET",
+          "decision": "ui",
+          "approved": false,
+          "pixel_check": "pending"
+        },
+        {
+          "line": 901,
+          "source": "Manage Presets",
+          "candidate": "SPRAVA SAD",
+          "decision": "ui",
+          "approved": false,
+          "pixel_check": "pending"
+        },
+        {
+          "line": 926,
+          "source": "Edit Selected",
+          "candidate": "UPRAVIT VYBRANE",
+          "decision": "ui",
+          "approved": false,
+          "pixel_check": "pending"
+        },
+        {
+          "line": 928,
+          "source": "Rename Selected",
+          "candidate": "PREJMENOVAT",
+          "decision": "ui",
+          "approved": false,
+          "pixel_check": "pending"
+        },
+        {
+          "line": 932,
+          "source": "Delete Selected (disabled)",
+          "candidate": "SMAZAT (NEAKTIVNI)",
+          "decision": "ui",
+          "approved": false,
+          "pixel_check": "pending"
+        },
+        {
+          "line": 934,
+          "source": "Delete Selected",
+          "candidate": "SMAZAT",
+          "decision": "ui",
+          "approved": false,
+          "pixel_check": "pending"
+        },
+        {
+          "line": 937,
+          "source": "Create Preset",
+          "candidate": "NOVA SADA",
+          "decision": "ui",
+          "approved": false,
+          "pixel_check": "pending"
+        }
+      ],
+      "unchanged_literals": [
+        {
+          "line": 955,
+          "source": "<",
+          "reason": "navigation_symbol"
+        },
+        {
+          "line": 957,
+          "source": ">",
+          "reason": "navigation_symbol"
+        }
+      ],
+      "status": "proposal_only",
+      "blockers": [
+        "dependency_review_pending",
+        "asset_review_pending",
+        "pixel_width_validation_pending",
+        "full_ui_literal_coverage_not_established"
+      ]
+    }
+  ]
+}
