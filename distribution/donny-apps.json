@@ -1,0 +1,9 @@
+{
+ "schema_version": 2,
+ "firmware": "",
+ "api": "",
+ "target": "f7",
+ "generated_at": "",
+ "notice": "Prazdny katalog do prvniho behu workflow donny-apps.yml.",
+ "applications": []
+}

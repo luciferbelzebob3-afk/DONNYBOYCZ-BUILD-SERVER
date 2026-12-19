@@ -1,0 +1,122 @@
+import io, json, sys, tempfile, unittest, zipfile
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
+import donny_apps as d
+
+SHA = "a" * 40
+FIRMWARE = {"firmware": "1.0.7", "tag": "v1.0.7", "sdk_url": "u", "checksums_url": "c"}
+
+
+def app(appid, source="unleashed", repo="owner/repo", category="games", subdir="apps/x"):
+    return {"id": appid, "repository": repo, "revision": SHA, "subdir": subdir,
+            "source": source, "category": category}
+
+
+class CandidatesTest(unittest.TestCase):
+    def test_one_entry_per_app_from_the_best_source(self):
+        picked = d.candidates([
+            app("snake", source="RogueMaster/flipperzero-firmware-wPlugins", repo="rm/fw"),
+            app("snake", source="official", repo="author/snake"),
+            app("clock", source="Next-Flip/Momentum-Firmware"),
+        ])
+        self.assertEqual([(a["id"], a["repository"]) for a in picked],
+                         [("clock", "owner/repo"), ("snake", "author/snake")])
+
+    def test_unsafe_or_unknown_rows_are_dropped(self):
+        rows = [app("ok"), app("bad id"), app("disc", source="discovery"),
+                app("up", subdir="../x"), {**app("rev"), "revision": "main"},
+                app("cat", category="weird")]
+        picked = d.candidates(rows)
+        self.assertEqual([a["id"] for a in picked], ["cat", "ok"])
+        self.assertEqual(picked[0]["category"], "tools")
+
+
+class PlanTest(unittest.TestCase):
+    def licenses(self, mapping):
+        return lambda repo, rev: mapping.get(repo)
+
+    def test_only_licensed_apps_are_built(self):
+        plan = d.make_plan(
+            [app("a", repo="mit/a"), app("b", repo="none/b"), app("c", repo="gpl/c")],
+            FIRMWARE, "88.39", None,
+            self.licenses({"mit/a": "MIT", "gpl/c": "GPL-3.0"}), shards=4)
+        built = [i["id"] for s in plan["shards"] for i in s]
+        self.assertEqual(sorted(built), ["a", "c"])
+        self.assertEqual([s["id"] for s in plan["skipped"]], ["b"])
+        self.assertEqual(len(plan["shards"]), 2)
+
+    def test_unchanged_apps_are_reused_for_the_same_sdk(self):
+        previous = {"firmware": "1.0.7", "api": "88.39", "applications": [
+            {**app("a", repo="mit/a"), "download_url": "x"}]}
+        plan = d.make_plan([app("a", repo="mit/a")], FIRMWARE, "88.39", previous,
+                           self.licenses({"mit/a": "MIT"}), shards=3)
+        self.assertEqual(plan["reused"][0]["id"], "a")
+        self.assertEqual(plan["shards"], [[]])
+        newer_sdk = d.make_plan([app("a", repo="mit/a")], FIRMWARE, "88.40", previous,
+                                self.licenses({"mit/a": "MIT"}), shards=3)
+        self.assertEqual(newer_sdk["reused"], [])
+
+
+class FamTest(unittest.TestCase):
+    FAM = '''
+App(
+    appid="snake",
+    name="Snake Game",
+    apptype=FlipperAppType.EXTERNAL,
+    fap_version=(1, 4),
+    fap_category="Games",
+    fap_description="Classic",
+    fap_author="someone",
+)
+App(appid="helper", apptype=FlipperAppType.PLUGIN)
+'''
+
+    def test_reads_an_external_app_without_running_it(self):
+        self.assertEqual(d.fam_fields(self.FAM, "snake"), {
+            "name": "Snake Game", "version": "1.4", "fap_category": "Games",
+            "description": "Classic", "author": "someone"})
+
+    def test_a_plugin_is_not_an_app(self):
+        self.assertIsNone(d.fam_fields(self.FAM, "helper"))
+        self.assertIsNone(d.fam_fields(self.FAM, "missing"))
+
+
+class SdkTest(unittest.TestCase):
+    def test_api_comes_from_the_symbol_table(self):
+        with tempfile.TemporaryDirectory() as t:
+            path = Path(t) / "sdk.zip"
+            with zipfile.ZipFile(path, "w") as z:
+                z.writestr("sdk_headers/f7_sdk/targets/f7/api_symbols.csv",
+                           "entry,status,name,type,params\nVersion,+,88.39,,\n")
+            self.assertEqual(d.sdk_api(path), "88.39")
+
+    def test_latest_firmware_needs_an_sdk(self):
+        base = f"https://github.com/{d.FIRMWARE_REPO}/releases/download/v1.0.7/"
+        release = {"tag_name": "v1.0.7", "assets": [
+            {"name": "flipper-z-f7-sdk-1.0.7.zip", "browser_download_url": base + "flipper-z-f7-sdk-1.0.7.zip"},
+            {"name": "SHA256SUMS.txt", "browser_download_url": base + "SHA256SUMS.txt"}]}
+        fw = d.latest_firmware(lambda path: release)
+        self.assertEqual(fw["firmware"], "1.0.7")
+        release["assets"] = release["assets"][1:]
+        with self.assertRaises(SystemExit):
+            d.latest_firmware(lambda path: release)
+
+
+class ComposeTest(unittest.TestCase):
+    def test_catalog_lists_reused_and_new_apps(self):
+        plan = {"firmware": FIRMWARE, "api": "88.39", "target": "f7",
+                "reused": [{"id": "old", "download_url": "x"}], "skipped": []}
+        built = [{**app("new"), "license": "MIT", "name": "New", "version": "1",
+                  "description": "", "author": "", "sha256": "b" * 64, "size": 10}]
+        catalog = d.compose(plan, built, {"new": "https://github.com/o/r/releases/download/apps-1.0.7-1/new.fap"}, 0)
+        self.assertEqual([a["id"] for a in catalog["applications"]], ["new", "old"])
+        entry = catalog["applications"][0]
+        self.assertEqual(entry["license"], "MIT")
+        self.assertEqual(entry["category"], "games")
+        self.assertEqual(catalog["api"], "88.39")
+        self.assertEqual(catalog["schema_version"], 2)
+
+
+if __name__ == "__main__":
+    unittest.main()
