@@ -1526,5 +1526,77 @@
     "translation": "\"Otevre zaznam RAW .sub, najde skutecny signal v sumu a umozni sipkami vybrat zacatek a konec a ulozit orezany signal.\"",
     "context": ", fap_version = , fap_icon = , fap_icon_assets = , fap_description = <TEXT> , )",
     "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "0388bb15bb5ba751ce4734d14bfb9e32e9a3f95625e27a7e9e010cd305610988",
+    "path": "applications/main/nfc/helpers/mf_ultralight_key_recovery.c",
+    "source": "\"Card was not checked.\\nKey NOT erased.\"",
+    "translation": "\"Karta nebyla overena.\\nKlic NEBYL smazan.\"",
+    "context": "{ switch ( gate ) { case MfUltralightCRecoveryGateOk : return NULL ; case MfUltralightCRecoveryGateUnknown : return <TEXT> ; case MfUltralightCRecoveryGateReadFailed : return ; case",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "38b6b61948869e68622e31efc7a51025d1141944b200107931b696df47b926c5",
+    "path": "applications/main/nfc/helpers/mf_ultralight_key_recovery.c",
+    "source": "\"Card will not show its\\nconfiguration.\\nKey NOT erased.\"",
+    "translation": "\"Karta neukaze svou\\nkonfiguraci.\\nKlic NEBYL smazan.\"",
+    "context": "case MfUltralightCRecoveryGateOk : return NULL ; case MfUltralightCRecoveryGateUnknown : return ; case MfUltralightCRecoveryGateReadFailed : return <TEXT> ; case MfUltralightCRecoveryGateKeyLocked : return ; case",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "72c9171a1d4925827d7db3f513ed1e9866a239d697a1bf9dde7789de2610c80a",
+    "path": "applications/main/nfc/helpers/mf_ultralight_key_recovery.c",
+    "source": "\"Key pages are OTP-locked.\\nAttack cannot run.\\nKey NOT erased.\"",
+    "translation": "\"Stranky klice: zamek OTP.\\nUtok nelze spustit.\\nKlic NEBYL smazan.\"",
+    "context": "case MfUltralightCRecoveryGateUnknown : return ; case MfUltralightCRecoveryGateReadFailed : return ; case MfUltralightCRecoveryGateKeyLocked : return <TEXT> ; case MfUltralightCRecoveryGateAuth0Protected : return ; case",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "cb91cbcbc5cf214b48a2039949d49839ac9f93dd7bea15ded15ee0d18fef98ec",
+    "path": "applications/main/nfc/helpers/mf_ultralight_key_recovery.c",
+    "source": "\"AUTH0 protects the key.\\nNeeds a reader unlock.\\nKey NOT erased.\"",
+    "translation": "\"Klic chrani AUTH0.\\nNutne odemknout ctecku.\\nKlic NEBYL smazan.\"",
+    "context": "case MfUltralightCRecoveryGateReadFailed : return ; case MfUltralightCRecoveryGateKeyLocked : return ; case MfUltralightCRecoveryGateAuth0Protected : return <TEXT> ; case MfUltralightCRecoveryGatePrngGenuine : return ; case",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "b754154a3edc752272048d6deb5b2fa58ecfd7ffbaedfba2645ce114ededfa9e",
+    "path": "applications/main/nfc/helpers/mf_ultralight_key_recovery.c",
+    "source": "\"Genuine card: nonces do\\nnot repeat. No attack.\\nKey NOT erased.\"",
+    "translation": "\"Prava karta: nonce se\\nneopakuji. Bez utoku.\\nKlic NEBYL smazan.\"",
+    "context": "case MfUltralightCRecoveryGateKeyLocked : return ; case MfUltralightCRecoveryGateAuth0Protected : return ; case MfUltralightCRecoveryGatePrngGenuine : return <TEXT> ; case MfUltralightCRecoveryGatePrngInconclusive : return ; }",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "f16a9a70e7926d9fac8a4bc167f3de413b21ae1d9fce7d1b75a7addd39feda89",
+    "path": "applications/main/nfc/helpers/mf_ultralight_key_recovery.c",
+    "source": "\"Could not prove weak RNG.\\nKey NOT erased.\"",
+    "translation": "\"Slaby RNG neprokazan.\\nKlic NEBYL smazan.\"",
+    "context": "case MfUltralightCRecoveryGateAuth0Protected : return ; case MfUltralightCRecoveryGatePrngGenuine : return ; case MfUltralightCRecoveryGatePrngInconclusive : return <TEXT> ; } return ; } void mf_ultralight_c_recovery_data_init",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "868e1fbd9cfa93db2a2336659b33507c202a0c81c00be4f10e37a7eebf767fcb",
+    "path": "applications/main/nfc/helpers/mf_ultralight_key_recovery.c",
+    "source": "\"Unrecognised card state.\\nKey NOT erased.\"",
+    "translation": "\"Neznamy stav karty.\\nKlic NEBYL smazan.\"",
+    "context": "; case MfUltralightCRecoveryGatePrngGenuine : return ; case MfUltralightCRecoveryGatePrngInconclusive : return ; } return <TEXT> ; } void mf_ultralight_c_recovery_data_init ( MfUltralightCRecoveryData * data",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "ec6520ade67ed714c140d8ac3e2c0380ae75a8ec2dee50627af9aac0f456842a",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_extra_scenes.c",
+    "source": "\"\\nKey NOT erased.\"",
+    "translation": "\"\\nKlic NEBYL smazan.\"",
+    "context": ") # define KEY_RECOVERY_PRNG_MAX_ATTEMPTS ( 60 ) # define KEY_RECOVERY_MAX_ZERO_DRAWS ( 3 ) # define KEY_RECOVERY_TAIL_INTACT <TEXT> # define KEY_RECOVERY_TAIL_PARTIAL typedef enum { MfUltralightCRecoveryStepProbe",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "e3d713b1d442c50e66a311bd47d23f4f910442f98f78499636905f45d2d30490",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_extra_scenes.c",
+    "source": "\"\\nKey is PARTLY ERASED -\\nre-run to continue.\"",
+    "translation": "\"\\nKlic CASTECNE SMAZAN -\\npokracuj novym spustenim.\"",
+    "context": "( 60 ) # define KEY_RECOVERY_MAX_ZERO_DRAWS ( 3 ) # define KEY_RECOVERY_TAIL_INTACT # define KEY_RECOVERY_TAIL_PARTIAL <TEXT> typedef enum { MfUltralightCRecoveryStepProbe , MfUltralightCRecoveryStepSample , MfUltralightCRecoveryStepWipe",
+    "origin": "reviewed-dev-20261219"
   }
 ]
