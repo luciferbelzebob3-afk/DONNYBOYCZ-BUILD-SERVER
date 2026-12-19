@@ -1,0 +1,1190 @@
+{
+ "firmware": "1.0.7",
+ "api": "88.39",
+ "published": 942,
+ "built_now": 942,
+ "failed": [
+  {
+   "id": "esp_flasher",
+   "repository": "0xchocolate/flipperzero-esp-flasher",
+   "reason": "sestaveni selhalo: scons: *** Can't find absolute path for private_include (/tmp/tmpuo2oq0cr/esp_flasher/lib/esp-serial-flasher/private_include)  Stop.\nscons: Entering directory `/tmp/tmp446xzbjf/ufbt/current/scripts/ufbt'\n"
+  },
+  {
+   "id": "multi_fuzzer",
+   "repository": "DarkFlippers/Multi_Fuzzer",
+   "reason": "neni externi FAP"
+  },
+  {
+   "id": "filter-scout",
+   "repository": "DarkFlippers/filter-scout",
+   "reason": "neni externi FAP"
+  },
+  {
+   "id": "flipper-dallas-tester",
+   "repository": "DarkFlippers/flipper-dallas-tester",
+   "reason": "neni externi FAP"
+  },
+  {
+   "id": "subbrute",
+   "repository": "DarkFlippers/flipperzero-subbrute",
+   "reason": "neni externi FAP"
+  },
+  {
+   "id": "super-sniffer-card",
+   "repository": "DarkFlippers/super-sniffer-card",
+   "reason": "neni externi FAP"
+  },
+  {
+   "id": "vb_migrate",
+   "repository": "GMMan/flipperzero-vb-migrate",
+   "reason": "sestaveni selhalo:  function it appears in\n/tmp/tmphaaptjz6/vb_migrate/vb_tag.c:134:11: error: dereferencing 'void *' pointer [-Werror]\n  134 |     if(dev->mf_ul_data.type != MfUltralightTypeNTAGI2CPlus1K) return false;\n      |           ^~\n/tmp/tmphaaptjz6/vb_migrate/vb_tag.c:134:11: error: request for member 'mf_ul_data' in something not a structure or union\n\tCC\t/tmp/tmp446xzbjf/ufbt/build/vb_migrate/vb_migrate_icons.c\n\tCC\t/tmp/tmphaaptjz6/vb_migrate/scenes/vb_migrate_scene_delete_captures.c\n/tmp/tmphaaptjz6/vb_migrate/vb_tag.c:134:32: error: 'MfUltralightTypeNTAGI2CPlus1K' undeclared (first use in this function)\n  134 |     if(dev->mf_ul_data.type != MfUltralightTypeNTAGI2CPlus1K) return false;\n      |                                ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n/tmp/tmphaaptjz6/vb_migrate/vb_tag.c: In function 'vb_tag_get_bant_block':\n/tmp/tmphaaptjz6/vb_migrate/vb_tag.c:119:1: error: control reaches end of non-void function [-Werror=return-type]\n  119 | }\n      | ^\ncc1: all warnings being treated as errors\nscons: *** [/tmp/tmp446xzbjf/ufbt/build/vb_migrate/vb_tag.o] Error 1\nIn file included from /tmp/tmphaaptjz6/vb_migrate/scenes/vb_migrate_scene_delete_captures.c:19:\n/tmp/tmphaaptjz6/vb_migrate/scenes/../vb_migrate_i.h:37:10: fatal error: lib/nfc/nfc_worker.h: No such file or directory\n   37 | #include <lib/nfc/nfc_worker.h>\n      |          ^~~~~~~~~~~~~~~~~~~~~~\ncompilation terminated.\nscons: *** [/tmp/tmp446xzbjf/ufbt/build/vb_migrate/scenes/vb_migrate_scene_delete_captures.o] Error 1\n"
+  },
+  {
+   "id": "multi_counter",
+   "repository": "JadePossible/Flipper-Multi-Counter",
+   "reason": "sestaveni selhalo: multi_counter/counter.c:285:37: error: passing argument 1 of 'furi_mutex_release' from incompatible pointer type [-Werror=incompatible-pointer-types]\n  285 |                 furi_mutex_release(c->mutex);\n      |                                    ~^~~~~~~\n      |                                     |\n      |                                     FuriMutex ** {aka struct FuriMutex **}\n/tmp/tmp446xzbjf/ufbt/current/sdk_headers/f7_sdk/furi/core/mutex.h:50:42: note: expected 'FuriMutex *' {aka 'struct FuriMutex *'} but argument is of type 'FuriMutex **' {aka 'struct FuriMutex **'}\n   50 | FuriStatus furi_mutex_release(FuriMutex* instance);\n      |                               ~~~~~~~~~~~^~~~~~~~\n/tmp/tmpm1ka1q_c/multi_counter/counter.c:393:29: error: passing argument 1 of 'furi_mutex_release' from incompatible pointer type [-Werror=incompatible-pointer-types]\n  393 |         furi_mutex_release(c->mutex);\n      |                            ~^~~~~~~\n      |                             |\n      |                             FuriMutex ** {aka struct FuriMutex **}\n/tmp/tmp446xzbjf/ufbt/current/sdk_headers/f7_sdk/furi/core/mutex.h:50:42: note: expected 'FuriMutex *' {aka 'struct FuriMutex *'} but argument is of type 'FuriMutex **' {aka 'struct FuriMutex **'}\n   50 | FuriStatus furi_mutex_release(FuriMutex* instance);\n      |                               ~~~~~~~~~~~^~~~~~~~\ncc1: all warnings being treated as errors\nscons: *** [/tmp/tmp446xzbjf/ufbt/build/multi_counter/counter.o] Error 1\n"
+  },
+  {
+   "id": "tasks",
+   "repository": "MadLadSquad/FlipperTasks",
+   "reason": "sestaveni selhalo:  from /tmp/tmpfdx2m8zu/tasks/Scenes/Scenes.cpp:1:\n/tmp/tmpfdx2m8zu/tasks/Scenes/Scenes.hpp:5:10: fatal error: ../UFZ/UI.hpp: No such file or directory\n    5 | #include \"../UFZ/UI.hpp\"\n      |          ^~~~~~~~~~~~~~~\nIn file included from /tmp/tmpfdx2m8zu/tasks/Scenes/List.hpp:2,\n                 from /tmp/tmpfdx2m8zu/tasks/Scenes/List.cpp:1:\n/tmp/tmpfdx2m8zu/tasks/Scenes/Scenes.hpp:5:10: fatal error: ../UFZ/UI.hpp: No such file or directory\n    5 | #include \"../UFZ/UI.hpp\"\n      |          ^~~~~~~~~~~~~~~\ncompilation terminated.\ncompilation terminated.\nscons: *** [/tmp/tmp446xzbjf/ufbt/build/tasks/Scenes/List.o] Error 1\nscons: *** [/tmp/tmp446xzbjf/ufbt/build/tasks/Scenes/Scenes.o] Error 1\nIn file included from /tmp/tmpfdx2m8zu/tasks/Scenes/Input.hpp:2,\n                 from /tmp/tmpfdx2m8zu/tasks/Scenes/Input.cpp:1:\n/tmp/tmpfdx2m8zu/tasks/Scenes/Scenes.hpp:5:10: fatal error: ../UFZ/UI.hpp: No such file or directory\n    5 | #include \"../UFZ/UI.hpp\"\n      |          ^~~~~~~~~~~~~~~\ncompilation terminated.\nscons: *** [/tmp/tmp446xzbjf/ufbt/build/tasks/Scenes/Input.o] Error 1\nIn file included from /tmp/tmpfdx2m8zu/tasks/Scenes/Description.hpp:2,\n                 from /tmp/tmpfdx2m8zu/tasks/Scenes/Description.cpp:1:\n/tmp/tmpfdx2m8zu/tasks/Scenes/Scenes.hpp:5:10: fatal error: ../UFZ/UI.hpp: No such file or directory\n    5 | #include \"../UFZ/UI.hpp\"\n      |          ^~~~~~~~~~~~~~~\ncompilation terminated.\nscons: *** [/tmp/tmp446xzbjf/ufbt/build/tasks/Scenes/Description.o] Error 1\n"
+  },
+  {
+   "id": "subghz_add_manually",
+   "repository": "Next-Flip/Momentum-Firmware",
+   "reason": "sestaveni selhalo: scons: Entering directory `/tmp/tmpl4eh1zbo/ufbt/current/scripts/ufbt'\nModule cli_subghz has unknown parent cli\nFlipperManifestException: Missing application manifest for 'cli':\n  File \"/tmp/tmpl4eh1zbo/ufbt/current/scripts/ufbt/SConstruct\", line 249:\n    app_artifacts = appenv.BuildAppElf(app)\n  File \"/tmp/tmpl4eh1zbo/ufbt/toolchain/x86_64-linux/lib/python3.11/site-packages/SCons/Util/envs.py\", line 251:\n    return self.method(*nargs, **kwargs)\n  File \"/tmp/tmpl4eh1zbo/ufbt/current/scripts/fbt_tools/fbt_extapps.py\", line 310:\n    env[\"EXT_APPS\"][app.appid] = app_artifacts = app_builder.build()\n  File \"/tmp/tmpl4eh1zbo/ufbt/current/scripts/fbt_tools/fbt_extapps.py\", line 58:\n    return self._build_app()\n  File \"/tmp/tmpl4eh1zbo/ufbt/current/scripts/fbt_tools/fbt_extapps.py\", line 220:\n    if parent_app := self.app._appmanager.get(parent_app_id):\n  File \"/tmp/tmpl4eh1zbo/ufbt/current/scripts/fbt/appmanifest.py\", line 162:\n    raise FlipperManifestException(\n"
+  },
+  {
+   "id": "js_app",
+   "repository": "Next-Flip/Momentum-Firmware",
+   "reason": "sestaveni selhalo: \u001b[1;35m\nfbt: warning: Failed parsing manifest '/tmp/tmpue9fg2vm/js_app/application.fam' : App js_app of type FlipperAppType.EXTERNAL cannot have 'resources' in manifest\n\u001b[0m\u001b[33m\u001b[33mLoadAppManifest, line 139, \u001b[0min file \"/tmp/tmpl4eh1zbo/ufbt/current/scripts/fbt_tools/fbt_apps.py\"\n\u001b[0mscons: *** No targets specified and no Default() targets found.  Stop.\nscons: Entering directory `/tmp/tmpl4eh1zbo/ufbt/current/scripts/ufbt'\nFound nothing to build\n"
+  },
+  {
+   "id": "amiibo_emulator",
+   "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+   "reason": "sestaveni selhalo: scons: Entering directory `/tmp/tmpl4eh1zbo/ufbt/current/scripts/ufbt'\n\tCC\t/tmp/tmpzyd_cc31/amiibo_emulator/amiibo_app.c\n\tCC\t/tmp/tmpzyd_cc31/amiibo_emulator/amiibo_crypto.c\n\tCC\t/tmp/tmpzyd_cc31/amiibo_emulator/amiibo_names.c\n\tCC\t/tmp/tmpzyd_cc31/amiibo_emulator/menu_icons.c\n\tCC\t/tmp/tmpzyd_cc31/amiibo_emulator/splash_icon.c\n\tCDB\t/tmp/tmpzyd_cc31/amiibo_emulator/.vscode/compile_commands.json\n/tmp/tmpzyd_cc31/amiibo_emulator/amiibo_app.c: In function 'write_dump_at':\n/tmp/tmpzyd_cc31/amiibo_emulator/amiibo_app.c:1975:23: error: implicit declaration of function 'storage_common_rename_safe'; did you mean 'storage_common_rename'? [-Werror=implicit-function-declaration]\n 1975 |         if(existed && storage_common_rename_safe(app->storage, path, backup_path) != FSE_OK) break;\n      |                       ^~~~~~~~~~~~~~~~~~~~~~~~~~\n      |                       storage_common_rename\ncc1: all warnings being treated as errors\nscons: *** [/tmp/tmpl4eh1zbo/ufbt/build/amiibo_emulator/amiibo_app.o] Error 1\n"
+  },
+  {
+   "id": "bad_duck3",
+   "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+   "reason": "sestaveni selhalo: scons: Entering directory `/tmp/tmpl4eh1zbo/ufbt/current/scripts/ufbt'\n\tCC\t/tmp/tmpba0j19f1/bad_duck3/helpers/duck3_hid.c\n\tCC\t/tmp/tmpba0j19f1/bad_duck3/helpers/duck3_script.c\n\tCC\t/tmp/tmpba0j19f1/bad_duck3/scenes/bad_duck3_scene.c\n\tICONS\t/tmp/tmpl4eh1zbo/ufbt/build/bad_duck3/bad_duck3_icons.c\n/tmp/tmpba0j19f1/bad_duck3/helpers/duck3_hid.c:3:10: fatal error: bt/bt_service/bt_i.h: No such file or directory\n    3 | #include <bt/bt_service/bt_i.h>\n      |          ^~~~~~~~~~~~~~~~~~~~~~\ncompilation terminated.\n\tCDB\t/tmp/tmpba0j19f1/bad_duck3/.vscode/compile_commands.json\nscons: *** [/tmp/tmpl4eh1zbo/ufbt/build/bad_duck3/helpers/duck3_hid.o] Error 1\n"
+  },
+  {
+   "id": "ble_killer",
+   "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+   "reason": "sestaveni selhalo: scons: Entering directory `/tmp/tmpl4eh1zbo/ufbt/current/scripts/ufbt'\n\tCC\t/tmp/tmpu0eo2wrt/ble_killer/ble_killer.c\n\tCDB\t/tmp/tmpu0eo2wrt/ble_killer/.vscode/compile_commands.json\n/tmp/tmpu0eo2wrt/ble_killer/ble_killer.c:17:10: fatal error: cfw/cfw.h: No such file or directory\n   17 | #include <cfw/cfw.h>\n      |          ^~~~~~~~~~~\ncompilation terminated.\nscons: *** [/tmp/tmpl4eh1zbo/ufbt/build/ble_killer/ble_killer.o] Error 1\n"
+  },
+  {
+   "id": "4inrow_game",
+   "repository": "xMasterX/all-the-plugins",
+   "reason": "neni externi FAP"
+  },
+  {
+   "id": "Snake_2",
+   "repository": "xMasterX/all-the-plugins",
+   "reason": "neni externi FAP"
+  },
+  {
+   "id": "bluetooth-trigger",
+   "repository": "xMasterX/all-the-plugins",
+   "reason": "neni externi FAP"
+  },
+  {
+   "id": "bpmtapper",
+   "repository": "xMasterX/all-the-plugins",
+   "reason": "neni externi FAP"
+  },
+  {
+   "id": "caesarcipher",
+   "repository": "xMasterX/all-the-plugins",
+   "reason": "neni externi FAP"
+  },
+  {
+   "id": "dice",
+   "repository": "xMasterX/all-the-plugins",
+   "reason": "neni externi FAP"
+  },
+  {
+   "id": "flipper-asteroids",
+   "repository": "xMasterX/all-the-plugins",
+   "reason": "neni externi FAP"
+  },
+  {
+   "id": "flipper-dcf77",
+   "repository": "xMasterX/all-the-plugins",
+   "reason": "neni externi FAP"
+  },
+  {
+   "id": "flipper-flashlight",
+   "repository": "xMasterX/all-the-plugins",
+   "reason": "neni externi FAP"
+  },
+  {
+   "id": "flipper-xbox-controller",
+   "repository": "xMasterX/all-the-plugins",
+   "reason": "neni externi FAP"
+  },
+  {
+   "id": "flipper_analog_clock",
+   "repository": "xMasterX/all-the-plugins",
+   "reason": "neni externi FAP"
+  },
+  {
+   "id": "flipper_passgen",
+   "repository": "xMasterX/all-the-plugins",
+   "reason": "neni externi FAP"
+  },
+  {
+   "id": "flipperzero-slots",
+   "repository": "xMasterX/all-the-plugins",
+   "reason": "neni externi FAP"
+  },
+  {
+   "id": "flipperzero-text2sam",
+   "repository": "xMasterX/all-the-plugins",
+   "reason": "neni externi FAP"
+  },
+  {
+   "id": "flipperzero-tuning-fork",
+   "repository": "xMasterX/all-the-plugins",
+   "reason": "neni externi FAP"
+  },
+  {
+   "id": "flipperzero-yatzee-main",
+   "repository": "xMasterX/all-the-plugins",
+   "reason": "neni externi FAP"
+  },
+  {
+   "id": "fpz_cntdown_timer-main",
+   "repository": "xMasterX/all-the-plugins",
+   "reason": "neni externi FAP"
+  },
+  {
+   "id": "fz-em4100-generator",
+   "repository": "xMasterX/all-the-plugins",
+   "reason": "neni externi FAP"
+  },
+  {
+   "id": "fz-reaction-game",
+   "repository": "xMasterX/all-the-plugins",
+   "reason": "neni externi FAP"
+  },
+  {
+   "id": "game_of_life",
+   "repository": "xMasterX/all-the-plugins",
+   "reason": "neni externi FAP"
+  },
+  {
+   "id": "gpio_7segment",
+   "repository": "xMasterX/all-the-plugins",
+   "reason": "neni externi FAP"
+  },
+  {
+   "id": "gpio_pins_reader",
+   "repository": "xMasterX/all-the-plugins",
+   "reason": "neni externi FAP"
+  },
+  {
+   "id": "mandelbrot",
+   "repository": "xMasterX/all-the-plugins",
+   "reason": "neni externi FAP"
+  },
+  {
+   "id": "musictracker",
+   "repository": "xMasterX/all-the-plugins",
+   "reason": "neni externi FAP"
+  },
+  {
+   "id": "nupogodi_game",
+   "repository": "xMasterX/all-the-plugins",
+   "reason": "neni externi FAP"
+  },
+  {
+   "id": "pomodoro",
+   "repository": "xMasterX/all-the-plugins",
+   "reason": "neni externi FAP"
+  },
+  {
+   "id": "rootoflife",
+   "repository": "xMasterX/all-the-plugins",
+   "reason": "neni externi FAP"
+  },
+  {
+   "id": "t-rex-runner",
+   "repository": "xMasterX/all-the-plugins",
+   "reason": "neni externi FAP"
+  },
+  {
+   "id": "timelapse",
+   "repository": "xMasterX/all-the-plugins",
+   "reason": "neni externi FAP"
+  },
+  {
+   "id": "tpms_receiver",
+   "repository": "xMasterX/all-the-plugins",
+   "reason": "neni externi FAP"
+  },
+  {
+   "id": "ws2812b_tester",
+   "repository": "xMasterX/all-the-plugins",
+   "reason": "neni externi FAP"
+  },
+  {
+   "id": "air_mouse_ofw",
+   "repository": "xMasterX/all-the-plugins",
+   "reason": "neni externi FAP"
+  },
+  {
+   "id": "avr_isp_programmer",
+   "repository": "xMasterX/all-the-plugins",
+   "reason": "neni externi FAP"
+  },
+  {
+   "id": "barcode_gen",
+   "repository": "xMasterX/all-the-plugins",
+   "reason": "neni externi FAP"
+  },
+  {
+   "id": "blackjack",
+   "repository": "xMasterX/all-the-plugins",
+   "reason": "sestaveni selhalo: scons: Entering directory `/tmp/tmp5ndf07_9/ufbt/current/scripts/ufbt'\n\tCC\t/tmp/tmpipxw0284/blackjack/common/card.c\n\tCC\t/tmp/tmpipxw0284/blackjack/common/dml.c\n\tCC\t/tmp/tmpipxw0284/blackjack/common/menu.c\n\tCC\t/tmp/tmpipxw0284/blackjack/common/queue.c\n\tCC\t/tmp/tmpipxw0284/blackjack/common/ui.c\n\tICONS\t/tmp/tmp5ndf07_9/ufbt/build/blackjack/blackjack_icons.c\n/tmp/tmpipxw0284/blackjack/common/ui.c:2:10: fatal error: gui/canvas_i.h: No such file or directory\n    2 | #include <gui/canvas_i.h>\n      |          ^~~~~~~~~~~~~~~~\ncompilation terminated.\n\tCC\t/tmp/tmpipxw0284/blackjack/ui.c\nscons: *** [/tmp/tmp5ndf07_9/ufbt/build/blackjack/common/ui.o] Error 1\n"
+  },
+  {
+   "id": "esp8266_deauth",
+   "repository": "xMasterX/all-the-plugins",
+   "reason": "neni externi FAP"
+  },
+  {
+   "id": "flipper_i2ctools",
+   "repository": "xMasterX/all-the-plugins",
+   "reason": "neni externi FAP"
+  },
+  {
+   "id": "gps_nmea_uart",
+   "repository": "xMasterX/all-the-plugins",
+   "reason": "neni externi FAP"
+  },
+  {
+   "id": "heap_defence_game",
+   "repository": "xMasterX/all-the-plugins",
+   "reason": "neni externi FAP"
+  },
+  {
+   "id": "minesweeper",
+   "repository": "xMasterX/all-the-plugins",
+   "reason": "neni externi FAP"
+  },
+  {
+   "id": "mousejacker",
+   "repository": "xMasterX/all-the-plugins",
+   "reason": "neni externi FAP"
+  },
+  {
+   "id": "nrfsniff",
+   "repository": "xMasterX/all-the-plugins",
+   "reason": "neni externi FAP"
+  },
+  {
+   "id": "playlist",
+   "repository": "xMasterX/all-the-plugins",
+   "reason": "neni externi FAP"
+  },
+  {
+   "id": "protopirate",
+   "repository": "xMasterX/all-the-plugins",
+   "reason": "neni externi FAP"
+  },
+  {
+   "id": "rolling_flaws",
+   "repository": "xMasterX/all-the-plugins",
+   "reason": "sestaveni selhalo:   from /tmp/tmpz90g02pm/rolling_flaws/rolling_flaws_keeloq.h:3,\n                 from /tmp/tmpz90g02pm/rolling_flaws/rolling_flaws_keeloq.c:1:\n/tmp/tmpz90g02pm/rolling_flaws/rolling_flaws_subghz_receive.h:7:10: fatal error: lib/subghz/protocols/protocol_items.h: No such file or directory\n    7 | #include <lib/subghz/protocols/protocol_items.h>\n      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\ncompilation terminated.\n/tmp/tmpz90g02pm/rolling_flaws/rolling_flaws_send_keeloq.c:5:10: fatal error: lib/subghz/protocols/protocol_items.h: No such file or directory\n    5 | #include <lib/subghz/protocols/protocol_items.h>\n      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\ncompilation terminated.\nIn file included from /tmp/tmpz90g02pm/rolling_flaws/rolling_flaws_structs.h:10,\n                 from /tmp/tmpz90g02pm/rolling_flaws/rolling_flaws_settings.h:4,\n                 from /tmp/tmpz90g02pm/rolling_flaws/rolling_flaws_settings.c:1:\n/tmp/tmpz90g02pm/rolling_flaws/rolling_flaws_subghz_receive.h:7:10: fatal error: lib/subghz/protocols/protocol_items.h: No such file or directory\n    7 | #include <lib/subghz/protocols/protocol_items.h>\n      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\ncompilation terminated.\nscons: *** [/tmp/tmp5ndf07_9/ufbt/build/rolling_flaws/rolling_flaws_keeloq.o] Error 1\nscons: *** [/tmp/tmp5ndf07_9/ufbt/build/rolling_flaws/rolling_flaws_send_keeloq.o] Error 1\nscons: *** [/tmp/tmp5ndf07_9/ufbt/build/rolling_flaws/rolling_flaws_settings.o] Error 1\n"
+  },
+  {
+   "id": "sentry_safe",
+   "repository": "xMasterX/all-the-plugins",
+   "reason": "neni externi FAP"
+  },
+  {
+   "id": "subghz-scheduler",
+   "repository": "xMasterX/all-the-plugins",
+   "reason": "neni externi FAP"
+  },
+  {
+   "id": "subghz_wardriving",
+   "repository": "xMasterX/all-the-plugins",
+   "reason": "sestaveni selhalo: gr8p/subghz_wardriving/helpers/subghz_wardriving_gps_plugin.c\n\tLINK\t/tmp/tmp5ndf07_9/ufbt/build/subghz_plugin_gps_d.elf\n\tCC\t/tmp/tmphqvxgr8p/subghz_wardriving/helpers/subghz_wardriving_gps_rpc.c\n\tAPPMETA\t/tmp/tmp5ndf07_9/ufbt/build/subghz_plugin_gps.fal\n\tFAP\t/tmp/tmp5ndf07_9/ufbt/build/subghz_plugin_gps.fal\n\tFASTFAP\t/tmp/tmp5ndf07_9/ufbt/build/subghz_plugin_gps.fal\n\tINSTALL\t/tmp/tmphqvxgr8p/subghz_wardriving/dist/debug/subghz_plugin_gps_d.elf\n\tCC\t/tmp/tmphqvxgr8p/subghz_wardriving/helpers/subghz_wardriving_threshold_rssi.c\n\tCC\t/tmp/tmphqvxgr8p/subghz_wardriving/helpers/subghz_wardriving_txrx.c\n\tCC\t/tmp/tmphqvxgr8p/subghz_wardriving/helpers/subghz_wardriving_worker.c\nIn file included from /tmp/tmphqvxgr8p/subghz_wardriving/helpers/subghz_wardriving_threshold_rssi.c:3:\n/tmp/tmphqvxgr8p/subghz_wardriving/helpers/../subghz_wardriving_i.h:10:10: fatal error: assets_icons.h: No such file or directory\n   10 | #include <assets_icons.h>\n      |          ^~~~~~~~~~~~~~~~\ncompilation terminated.\nscons: *** [/tmp/tmp5ndf07_9/ufbt/build/subghz_wardriving/helpers/subghz_wardriving_threshold_rssi.o] Error 1\n/tmp/tmphqvxgr8p/subghz_wardriving/helpers/subghz_wardriving_txrx.c:3:10: fatal error: lib/subghz/protocols/protocol_items.h: No such file or directory\n    3 | #include <lib/subghz/protocols/protocol_items.h>\n      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\ncompilation terminated.\nscons: *** [/tmp/tmp5ndf07_9/ufbt/build/subghz_wardriving/helpers/subghz_wardriving_txrx.o] Error 1\n"
+  },
+  {
+   "id": "tetris_game",
+   "repository": "xMasterX/all-the-plugins",
+   "reason": "neni externi FAP"
+  },
+  {
+   "id": "tictactoe_game",
+   "repository": "xMasterX/all-the-plugins",
+   "reason": "neni externi FAP"
+  },
+  {
+   "id": "uni_temp",
+   "repository": "xMasterX/all-the-plugins",
+   "reason": "neni externi FAP"
+  },
+  {
+   "id": "wifi_marauder_companion",
+   "repository": "xMasterX/all-the-plugins",
+   "reason": "neni externi FAP"
+  },
+  {
+   "id": "wifi_scanner",
+   "repository": "xMasterX/all-the-plugins",
+   "reason": "sestaveni selhalo: scons: Entering directory `/tmp/tmp5ndf07_9/ufbt/current/scripts/ufbt'\n\tCC\t/tmp/tmpla30rrs5/wifi_scanner/wifi_scanner.c\n\tCDB\t/tmp/tmpla30rrs5/wifi_scanner/.vscode/compile_commands.json\n/tmp/tmpla30rrs5/wifi_scanner/wifi_scanner.c:6:10: fatal error: gui/canvas_i.h: No such file or directory\n    6 | #include <gui/canvas_i.h>\n      |          ^~~~~~~~~~~~~~~~\ncompilation terminated.\nscons: *** [/tmp/tmp5ndf07_9/ufbt/build/wifi_scanner/wifi_scanner.o] Error 1\n"
+  },
+  {
+   "id": "chief_cooker",
+   "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+   "reason": "sestaveni selhalo: scons: Entering directory `/tmp/tmpa7i0lhzo/ufbt/current/scripts/ufbt'\n\tCPP\t/tmp/tmplbxavfoo/chief_cooker/chief_cooker.cpp\n\tCDB\t/tmp/tmplbxavfoo/chief_cooker/.vscode/compile_commands.json\nIn file included from /tmp/tmplbxavfoo/chief_cooker/lib/hardware/subghz/SubGhzModule.hpp:20,\n                 from /tmp/tmplbxavfoo/chief_cooker/app/screen/SettingsScreen.hpp:7,\n                 from /tmp/tmplbxavfoo/chief_cooker/app/screen/ScanStationsScreen.hpp:3,\n                 from /tmp/tmplbxavfoo/chief_cooker/app/screen/MainMenuScreen.hpp:12,\n                 from /tmp/tmplbxavfoo/chief_cooker/app/App.hpp:8,\n                 from /tmp/tmplbxavfoo/chief_cooker/chief_cooker.cpp:4:\n/tmp/tmplbxavfoo/chief_cooker/lib/hardware/subghz/data/SubGhzReceivedDataImpl.hpp: In member function 'virtual uint32_t SubGhzReceivedDataImpl::GetHash()':\n/tmp/tmplbxavfoo/chief_cooker/lib/hardware/subghz/data/SubGhzReceivedDataImpl.hpp:23:44: error: 'const struct SubGhzProtocolDecoder' has no member named 'get_hash_data_long'; did you mean 'get_hash_data'?\n   23 |         return decoder->protocol->decoder->get_hash_data_long(decoder);\n      |                                            ^~~~~~~~~~~~~~~~~~\n      |                                            get_hash_data\nscons: *** [/tmp/tmpa7i0lhzo/ufbt/build/chief_cooker/chief_cooker.o] Error 1\n"
+  },
+  {
+   "id": "cli_gui",
+   "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+   "reason": "sestaveni selhalo: scons: Entering directory `/tmp/tmpa7i0lhzo/ufbt/current/scripts/ufbt'\n\tCC\t/tmp/tmpa_pg6jgz/cli_gui/cli_control.c\n\tCC\t/tmp/tmpa_pg6jgz/cli_gui/cligui_main.c\n\tCC\t/tmp/tmpa_pg6jgz/cli_gui/console_output.c\n\tCC\t/tmp/tmpa_pg6jgz/cli_gui/text_input.c\n/tmp/tmpa_pg6jgz/cli_gui/cli_control.c:2:10: fatal error: cli/cli_gui_bridge.h: No such file or directory\n    2 | #include <cli/cli_gui_bridge.h>\n      |          ^~~~~~~~~~~~~~~~~~~~~~\ncompilation terminated.\nscons: *** [/tmp/tmpa7i0lhzo/ufbt/build/cli_gui/cli_control.o] Error 1\n"
+  },
+  {
+   "id": "clippy",
+   "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+   "reason": "sestaveni selhalo: scons: Entering directory `/tmp/tmpa7i0lhzo/ufbt/current/scripts/ufbt'\n\tCC\t/tmp/tmp5fa47pld/clippy/helpers/bad_usb_hid.c\n\tICONS\t/tmp/tmpa7i0lhzo/ufbt/build/clippy/clippy_icons.c\n\tCC\t/tmp/tmp5fa47pld/clippy/helpers/ducky_script.c\n\tCC\t/tmp/tmp5fa47pld/clippy/helpers/ducky_script_keycodes.c\n\tCC\t/tmp/tmp5fa47pld/clippy/helpers/clippy_fatreader.c\n\tCC\t/tmp/tmp5fa47pld/clippy/helpers/mass_storage_scsi.c\n\tCC\t/tmp/tmp5fa47pld/clippy/helpers/mass_storage_usb.c\n\tCC\t/tmp/tmp5fa47pld/clippy/scenes/clippy_scene.c\nIn file included from /tmp/tmp5fa47pld/clippy/helpers/clippy_fatreader.h:5,\n                 from /tmp/tmp5fa47pld/clippy/helpers/clippy_fatreader.c:1:\n/tmp/tmp5fa47pld/clippy/helpers/../clippy_app_i.h:7:10: fatal error: storage/filesystem_api_internal.h: No such file or directory\n    7 | #include \"storage/filesystem_api_internal.h\"\n      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\ncompilation terminated.\nscons: *** [/tmp/tmpa7i0lhzo/ufbt/build/clippy/helpers/clippy_fatreader.o] Error 1\n"
+  },
+  {
+   "id": "dndolphins",
+   "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+   "reason": "sestaveni selhalo:    storage_common_rename\nIn file included from /tmp/tmpat3cmirb/dndolphins/dnd_profile_handoff.c:2:\n/tmp/tmpat3cmirb/dndolphins/dnd_fs.h: In function 'dnd_fs_recover_sort':\n/tmp/tmpat3cmirb/dndolphins/dnd_fs.h:87:39: error: implicit declaration of function 'storage_common_rename_safe'; did you mean 'storage_common_rename'? [-Werror=implicit-function-declaration]\n   87 |     if(error == FSE_NOT_EXIST) return storage_common_rename_safe(storage, backup, live) == FSE_OK;\n      |                                       ^~~~~~~~~~~~~~~~~~~~~~~~~~\n      |                                       storage_common_rename\n/tmp/tmpat3cmirb/dndolphins/dnd_inventory_transaction.c: In function 'dnd_txn_publish_entry':\n/tmp/tmpat3cmirb/dndolphins/dnd_inventory_transaction.c:193:20: error: implicit declaration of function 'storage_common_rename_safe'; did you mean 'storage_common_rename'? [-Werror=implicit-function-declaration]\n  193 |     if(has_live && storage_common_rename_safe(storage, live, backup) != FSE_OK) return false;\n      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~\n      |                    storage_common_rename\ncc1: all warnings being treated as errors\nscons: *** [/tmp/tmpa7i0lhzo/ufbt/build/dnd_journal/dnd_profile_handoff.o] Error 1\ncc1: all warnings being treated as errors\nscons: *** [/tmp/tmpa7i0lhzo/ufbt/build/dnd_journal/dnd_inventory_transaction.o] Error 1\ncc1: all warnings being treated as errors\nscons: *** [/tmp/tmpa7i0lhzo/ufbt/build/dnd_journal/dndjournal_fal.o] Error 1\n"
+  },
+  {
+   "id": "deauther",
+   "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+   "reason": "sestaveni selhalo: scons: Entering directory `/tmp/tmpa7i0lhzo/ufbt/current/scripts/ufbt'\n\tCC\t/tmp/tmprwevv_6k/deauther/esp8266_deauth.c\n\tCDB\t/tmp/tmprwevv_6k/deauther/.vscode/compile_commands.json\n/tmp/tmprwevv_6k/deauther/esp8266_deauth.c:6:10: fatal error: gui/canvas_i.h: No such file or directory\n    6 | #include <gui/canvas_i.h>\n      |          ^~~~~~~~~~~~~~~~\ncompilation terminated.\nscons: *** [/tmp/tmpa7i0lhzo/ufbt/build/deauther/esp8266_deauth.o] Error 1\n"
+  },
+  {
+   "id": "etchasketch",
+   "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+   "reason": "sestaveni selhalo: scons: Entering directory `/tmp/tmpa7i0lhzo/ufbt/current/scripts/ufbt'\n\tICONS\t/tmp/tmpa7i0lhzo/ufbt/build/etchasketch/etch_icons.c\n\tCDB\t/tmp/tmptcwziwg3/etchasketch/.vscode/compile_commands.json\n\tCC\t/tmp/tmpa7i0lhzo/ufbt/build/etchasketch/etch_icons.c\n\tCC\t/tmp/tmptcwziwg3/etchasketch/etch_a_sketch.c\n/tmp/tmptcwziwg3/etchasketch/etch_a_sketch.c:14:10: fatal error: assets_icons.h: No such file or directory\n   14 | #include <assets_icons.h>\n      |          ^~~~~~~~~~~~~~~~\ncompilation terminated.\nscons: *** [/tmp/tmpa7i0lhzo/ufbt/build/etchasketch/etch_a_sketch.o] Error 1\n"
+  },
+  {
+   "id": "evil_portal",
+   "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+   "reason": "sestaveni selhalo: scons: Entering directory `/tmp/tmpa7i0lhzo/ufbt/current/scripts/ufbt'\n\tICONS\t/tmp/tmpa7i0lhzo/ufbt/build/evil_portal/evil_portal_icons.c\n\tCC\t/tmp/tmpto0vezde/evil_portal/scenes/evil_portal_scene.c\n\tCDB\t/tmp/tmpto0vezde/evil_portal/.vscode/compile_commands.json\n\tCC\t/tmp/tmpa7i0lhzo/ufbt/build/evil_portal/evil_portal_icons.c\n\tCC\t/tmp/tmpto0vezde/evil_portal/scenes/evil_portal_scene_select_html.c\n\tCC\t/tmp/tmpto0vezde/evil_portal/scenes/evil_portal_scene_rename.c\n\tCC\t/tmp/tmpto0vezde/evil_portal/evil_portal_uart.c\n\tCC\t/tmp/tmpto0vezde/evil_portal/scenes/evil_portal_scene_console_output.c\n\tCC\t/tmp/tmpto0vezde/evil_portal/evil_portal_app.c\n\tCC\t/tmp/tmpto0vezde/evil_portal/helpers/evil_portal_storage.c\n/tmp/tmpto0vezde/evil_portal/scenes/evil_portal_scene_console_output.c:3:10: fatal error: m-string.h: No such file or directory\n    3 | #include <m-string.h>\n      |          ^~~~~~~~~~~~\ncompilation terminated.\nscons: *** [/tmp/tmpa7i0lhzo/ufbt/build/evil_portal/scenes/evil_portal_scene_console_output.o] Error 1\n"
+  },
+  {
+   "id": "blackhat",
+   "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+   "reason": "sestaveni selhalo: t/scenes/blackhat_scene_start.c\nIn file included from /tmp/tmp9hdiokye/blackhat/scenes/blackhat_scene_rename.c:1:\n/tmp/tmp9hdiokye/blackhat/scenes/../blackhat_app_i.h:19:10: fatal error: cfw/cfw.h: No such file or directory\n   19 | #include <cfw/cfw.h>\n      |          ^~~~~~~~~~~\ncompilation terminated.\nIn file included from /tmp/tmp9hdiokye/blackhat/scenes/blackhat_scene_console_output.c:1:\n/tmp/tmp9hdiokye/blackhat/scenes/../blackhat_app_i.h:19:10: fatal error: cfw/cfw.h: No such file or directory\n   19 | #include <cfw/cfw.h>\n      |          ^~~~~~~~~~~\ncompilation terminated.\nscons: *** [/tmp/tmpa7i0lhzo/ufbt/build/blackhat/scenes/blackhat_scene_rename.o] Error 1\nIn file included from /tmp/tmp9hdiokye/blackhat/scenes/blackhat_scene_scripts.c:1:\n/tmp/tmp9hdiokye/blackhat/scenes/../blackhat_app_i.h:19:10: fatal error: cfw/cfw.h: No such file or directory\n   19 | #include <cfw/cfw.h>\n      |          ^~~~~~~~~~~\ncompilation terminated.\nscons: *** [/tmp/tmpa7i0lhzo/ufbt/build/blackhat/scenes/blackhat_scene_console_output.o] Error 1\nscons: *** [/tmp/tmpa7i0lhzo/ufbt/build/blackhat/scenes/blackhat_scene_scripts.o] Error 1\nIn file included from /tmp/tmp9hdiokye/blackhat/scenes/blackhat_scene_start.c:1:\n/tmp/tmp9hdiokye/blackhat/scenes/../blackhat_app_i.h:19:10: fatal error: cfw/cfw.h: No such file or directory\n   19 | #include <cfw/cfw.h>\n      |          ^~~~~~~~~~~\ncompilation terminated.\nscons: *** [/tmp/tmpa7i0lhzo/ufbt/build/blackhat/scenes/blackhat_scene_start.o] Error 1\n"
+  },
+  {
+   "id": "flipboard_simon_rm",
+   "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+   "reason": "sestaveni selhalo: \u001b[1;35m\nfbt: warning: Failed parsing manifest '/tmp/tmpziyzs_zw/flipboard_simon_rm/application.fam' : App flipboard_simon_rm of type FlipperAppType.EXTERNAL cannot have 'resources' in manifest\n\u001b[0m\u001b[33m\u001b[33mLoadAppManifest, line 139, \u001b[0min file \"/tmp/tmpifwelydb/ufbt/current/scripts/fbt_tools/fbt_apps.py\"\n\u001b[0mscons: *** No targets specified and no Default() targets found.  Stop.\nscons: Entering directory `/tmp/tmpifwelydb/ufbt/current/scripts/ufbt'\nFound nothing to build\n"
+  },
+  {
+   "id": "freq_analyzer_ext",
+   "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+   "reason": "sestaveni selhalo: scons: Entering directory `/tmp/tmpifwelydb/ufbt/current/scripts/ufbt'\n\tCC\t/tmp/tmpw9ekjcju/freq_analyzer_ext/helpers/subghz_frequency_analyzer_worker.c\n\tCC\t/tmp/tmpw9ekjcju/freq_analyzer_ext/helpers/subghz_txrx.c\n\tCC\t/tmp/tmpw9ekjcju/freq_analyzer_ext/scenes/subghz_scene.c\n\tCC\t/tmp/tmpw9ekjcju/freq_analyzer_ext/scenes/subghz_scene_frequency_analyzer.c\n/tmp/tmpw9ekjcju/freq_analyzer_ext/helpers/subghz_frequency_analyzer_worker.c:2:10: fatal error: lib/drivers/cc1101.h: No such file or directory\n    2 | #include <lib/drivers/cc1101.h>\n      |          ^~~~~~~~~~~~~~~~~~~~~~\ncompilation terminated.\nscons: *** [/tmp/tmpifwelydb/ufbt/build/freq_analyzer_ext/helpers/subghz_frequency_analyzer_worker.o] Error 1\n/tmp/tmpw9ekjcju/freq_analyzer_ext/helpers/subghz_txrx.c:3:10: fatal error: lib/subghz/protocols/protocol_items.h: No such file or directory\n    3 | #include <lib/subghz/protocols/protocol_items.h>\n      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\ncompilation terminated.\nscons: *** [/tmp/tmpifwelydb/ufbt/build/freq_analyzer_ext/helpers/subghz_txrx.o] Error 1\n"
+  },
+  {
+   "id": "fz_nrf24_jammer",
+   "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+   "reason": "sestaveni selhalo: scons: Entering directory `/tmp/tmpifwelydb/ufbt/current/scripts/ufbt'\n\tICONS\t/tmp/tmpifwelydb/ufbt/build/fz_nrf24_jammer/fz_nrf24_jammer_icons.c\n\tCC\t/tmp/tmpcuahcn28/fz_nrf24_jammer/lib/nrf24/nrf24.c\n\tCDB\t/tmp/tmpcuahcn28/fz_nrf24_jammer/.vscode/compile_commands.json\nIn file included from /tmp/tmpcuahcn28/fz_nrf24_jammer/lib/nrf24/nrf24.c:1:\n/tmp/tmpcuahcn28/fz_nrf24_jammer/lib/nrf24/nrf24.h:5:10: fatal error: cfw/cfw.h: No such file or directory\n    5 | #include <cfw/cfw.h>\n      |          ^~~~~~~~~~~\ncompilation terminated.\nscons: *** [/tmp/tmpifwelydb/ufbt/build/fz_nrf24_jammer/lib/nrf24/nrf24.o] Error 1\n"
+  },
+  {
+   "id": "2048",
+   "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+   "reason": "sestaveni selhalo: scons: Entering directory `/tmp/tmpifwelydb/ufbt/current/scripts/ufbt'\n\tCC\t/tmp/tmp5w5qtus3/2048/font.c\n\tCC\t/tmp/tmp5w5qtus3/2048/game_2048.c\n\tCDB\t/tmp/tmp5w5qtus3/2048/.vscode/compile_commands.json\n/tmp/tmp5w5qtus3/2048/game_2048.c: In function 'game_2048_process_move':\n/tmp/tmp5w5qtus3/2048/game_2048.c:254:38: error: implicit declaration of function 'getRandomDeed' [-Werror=implicit-function-declaration]\n  254 |                         dolphin_deed(getRandomDeed());\n      |                                      ^~~~~~~~~~~~~\ncc1: all warnings being treated as errors\nscons: *** [/tmp/tmpifwelydb/ufbt/build/2048/game_2048.o] Error 1\n"
+  },
+  {
+   "id": "gpio_wi2c",
+   "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+   "reason": "sestaveni selhalo: gpio_scene_test.c\nIn file included from /tmp/tmpvuv4i90m/gpio_wi2c/scenes/gpio_scene_i2c_sfp.c:1:\n/tmp/tmpvuv4i90m/gpio_wi2c/scenes/../gpio_app_i.h:22:10: fatal error: assets_icons.h: No such file or directory\n   22 | #include <assets_icons.h>\n      |          ^~~~~~~~~~~~~~~~\ncompilation terminated.\nscons: *** [/tmp/tmpifwelydb/ufbt/build/gpio_wi2c/scenes/gpio_scene_i2c_sfp.o] Error 1\nIn file included from /tmp/tmpvuv4i90m/gpio_wi2c/scenes/gpio_scene_i2c_scanner.c:1:\n/tmp/tmpvuv4i90m/gpio_wi2c/scenes/../gpio_app_i.h:22:10: fatal error: assets_icons.h: No such file or directory\n   22 | #include <assets_icons.h>\n      |          ^~~~~~~~~~~~~~~~\ncompilation terminated.\nIn file included from /tmp/tmpvuv4i90m/gpio_wi2c/scenes/gpio_scene_start.c:4:\n/tmp/tmpvuv4i90m/gpio_wi2c/scenes/../gpio_app_i.h:22:10: fatal error: assets_icons.h: No such file or directory\n   22 | #include <assets_icons.h>\n      |          ^~~~~~~~~~~~~~~~\ncompilation terminated.\nscons: *** [/tmp/tmpifwelydb/ufbt/build/gpio_wi2c/scenes/gpio_scene_i2c_scanner.o] Error 1\nscons: *** [/tmp/tmpifwelydb/ufbt/build/gpio_wi2c/scenes/gpio_scene_start.o] Error 1\nIn file included from /tmp/tmpvuv4i90m/gpio_wi2c/scenes/gpio_scene_test.c:1:\n/tmp/tmpvuv4i90m/gpio_wi2c/scenes/../gpio_app_i.h:22:10: fatal error: assets_icons.h: No such file or directory\n   22 | #include <assets_icons.h>\n      |          ^~~~~~~~~~~~~~~~\ncompilation terminated.\nscons: *** [/tmp/tmpifwelydb/ufbt/build/gpio_wi2c/scenes/gpio_scene_test.o] Error 1\n"
+  },
+  {
+   "id": "gpio_reader_b",
+   "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+   "reason": "sestaveni selhalo: /tmp/tmpj1e9xo0h/gpio_reader_b/scenes/gpio_scene_reader.c:1:\n/tmp/tmpj1e9xo0h/gpio_reader_b/scenes/../gpio_app_i.h:19:10: fatal error: assets_icons.h: No such file or directory\n   19 | #include <assets_icons.h>\n      |          ^~~~~~~~~~~~~~~~\ncompilation terminated.\nIn file included from /tmp/tmpj1e9xo0h/gpio_reader_b/scenes/gpio_scene_start.c:1:\n/tmp/tmpj1e9xo0h/gpio_reader_b/scenes/../gpio_app_i.h:19:10: fatal error: assets_icons.h: No such file or directory\n   19 | #include <assets_icons.h>\n      |          ^~~~~~~~~~~~~~~~\ncompilation terminated.\nscons: *** [/tmp/tmpifwelydb/ufbt/build/gpio_reader_b/scenes/gpio_scene_reader.o] Error 1\nscons: *** [/tmp/tmpifwelydb/ufbt/build/gpio_reader_b/scenes/gpio_scene_start.o] Error 1\nIn file included from /tmp/tmpj1e9xo0h/gpio_reader_b/scenes/gpio_scene_test.c:1:\n/tmp/tmpj1e9xo0h/gpio_reader_b/scenes/../gpio_app_i.h:19:10: fatal error: assets_icons.h: No such file or directory\n   19 | #include <assets_icons.h>\n      |          ^~~~~~~~~~~~~~~~\ncompilation terminated.\nscons: *** [/tmp/tmpifwelydb/ufbt/build/gpio_reader_b/scenes/gpio_scene_test.o] Error 1\nIn file included from /tmp/tmpj1e9xo0h/gpio_reader_b/scenes/gpio_scene_usb_uart.c:1:\n/tmp/tmpj1e9xo0h/gpio_reader_b/scenes/../gpio_app_i.h:19:10: fatal error: assets_icons.h: No such file or directory\n   19 | #include <assets_icons.h>\n      |          ^~~~~~~~~~~~~~~~\ncompilation terminated.\nscons: *** [/tmp/tmpifwelydb/ufbt/build/gpio_reader_b/scenes/gpio_scene_usb_uart.o] Error 1\n"
+  },
+  {
+   "id": "nmea_gps",
+   "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+   "reason": "sestaveni selhalo: scons: Entering directory `/tmp/tmpifwelydb/ufbt/current/scripts/ufbt'\n\tCC\t/tmp/tmpbnolz_y0/nmea_gps/gps.c\n\tCC\t/tmp/tmpbnolz_y0/nmea_gps/gps_uart.c\n\tCC\t/tmp/tmpbnolz_y0/nmea_gps/lib/minmea/minmea.c\n\tCDB\t/tmp/tmpbnolz_y0/nmea_gps/.vscode/compile_commands.json\nIn file included from /tmp/tmpbnolz_y0/nmea_gps/gps.c:1:\n/tmp/tmpbnolz_y0/nmea_gps/gps_uart.h:6:10: fatal error: cfw/cfw.h: No such file or directory\n    6 | #include <cfw/cfw.h>\n      |          ^~~~~~~~~~~\ncompilation terminated.\nscons: *** [/tmp/tmpifwelydb/ufbt/build/nmea_gps/gps.o] Error 1\nIn file included from /tmp/tmpbnolz_y0/nmea_gps/gps_uart.c:4:\n/tmp/tmpbnolz_y0/nmea_gps/gps_uart.h:6:10: fatal error: cfw/cfw.h: No such file or directory\n    6 | #include <cfw/cfw.h>\n      |          ^~~~~~~~~~~\ncompilation terminated.\nscons: *** [/tmp/tmpifwelydb/ufbt/build/nmea_gps/gps_uart.o] Error 1\n"
+  },
+  {
+   "id": "gta_vi_companion",
+   "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+   "reason": "sestaveni selhalo: scons: Entering directory `/tmp/tmpifwelydb/ufbt/current/scripts/ufbt'\n\tCC\t/tmp/tmp4yaomn09/gta_vi_companion/gta_nfc_link.c\n\tCC\t/tmp/tmp4yaomn09/gta_vi_companion/url_ndef.c\n\tCC\t/tmp/tmp4yaomn09/gta_vi_companion/url_nfc.c\n\tCC\t/tmp/tmp4yaomn09/gta_vi_companion/gta_loading_fal.c\n\tICONS\t/tmp/tmpifwelydb/ufbt/build/gta_vi_companion/gta_vi_companion_icons.c\n/tmp/tmp4yaomn09/gta_vi_companion/gta_loading_fal.c:4:10: fatal error: assets_icons.h: No such file or directory\n    4 | #include <assets_icons.h>\n      |          ^~~~~~~~~~~~~~~~\ncompilation terminated.\nscons: *** [/tmp/tmpifwelydb/ufbt/build/gta_loading/gta_loading_fal.o] Error 1\n"
+  },
+  {
+   "id": "hidtransfer",
+   "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+   "reason": "sestaveni selhalo: scons: Entering directory `/tmp/tmpifwelydb/ufbt/current/scripts/ufbt'\n\tCC\t/tmp/tmphhcd3cm2/hidtransfer/main.c\n\tCC\t/tmp/tmphhcd3cm2/hidtransfer/usbif.c\n\tICONS\t/tmp/tmpifwelydb/ufbt/build/hidtransfer/hidtransfer_icons.c\n\tCDB\t/tmp/tmphhcd3cm2/hidtransfer/.vscode/compile_commands.json\n/tmp/tmphhcd3cm2/hidtransfer/usbif.c:2:10: fatal error: furi_hal_usb_i.h: No such file or directory\n    2 | #include \"furi_hal_usb_i.h\"\n      |          ^~~~~~~~~~~~~~~~~~\ncompilation terminated.\nscons: *** [/tmp/tmpifwelydb/ufbt/build/hidtransfer/usbif.o] Error 1\n"
+  },
+  {
+   "id": "kyberwrite",
+   "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+   "reason": "sestaveni selhalo: config.c\n\tCC\t/tmp/tmp0zwjk2o6/kyberwrite/scenes/kyberwrite_scene_hint.c\n\tCC\t/tmp/tmp0zwjk2o6/kyberwrite/scenes/kyberwrite_scene_menu.c\n\tCC\t/tmp/tmp0zwjk2o6/kyberwrite/scenes/kyberwrite_scene_read.c\n\tCC\t/tmp/tmp0zwjk2o6/kyberwrite/scenes/kyberwrite_scene_result.c\n\tCC\t/tmp/tmp0zwjk2o6/kyberwrite/scenes/kyberwrite_scene_splash.c\n\tCC\t/tmp/tmp0zwjk2o6/kyberwrite/scenes/kyberwrite_scene_writing.c\n/tmp/tmp0zwjk2o6/kyberwrite/scenes/kyberwrite_scene_read.c: In function 'show_result':\n/tmp/tmp0zwjk2o6/kyberwrite/scenes/kyberwrite_scene_read.c:99:56: error: 'LFRFIDProtocolEM410032' undeclared (first use in this function); did you mean 'LFRFIDProtocolEM4100_32'?\n   99 |     if(protocol != LFRFIDProtocolEM4100 && protocol != LFRFIDProtocolEM410032 &&\n      |                                                        ^~~~~~~~~~~~~~~~~~~~~~\n      |                                                        LFRFIDProtocolEM4100_32\n/tmp/tmp0zwjk2o6/kyberwrite/scenes/kyberwrite_scene_read.c:99:56: note: each undeclared identifier is reported only once for each function it appears in\n/tmp/tmp0zwjk2o6/kyberwrite/scenes/kyberwrite_scene_read.c:100:20: error: 'LFRFIDProtocolEM410016' undeclared (first use in this function); did you mean 'LFRFIDProtocolEM4100_16'?\n  100 |        protocol != LFRFIDProtocolEM410016) {\n      |                    ^~~~~~~~~~~~~~~~~~~~~~\n      |                    LFRFIDProtocolEM4100_16\nscons: *** [/tmp/tmpp4z1567g/ufbt/build/kyberwrite/scenes/kyberwrite_scene_read.o] Error 1\n"
+  },
+  {
+   "id": "cam_camera",
+   "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+   "reason": "sestaveni selhalo: scons: Entering directory `/tmp/tmpp4z1567g/ufbt/current/scripts/ufbt'\n\tCC\t/tmp/tmph5cdlrn7/cam_camera/camera.c\n\tICONS\t/tmp/tmpp4z1567g/ufbt/build/cam_camera/esp32cam_camera_icons.c\n\tCDB\t/tmp/tmph5cdlrn7/cam_camera/.vscode/compile_commands.json\nIn file included from /tmp/tmph5cdlrn7/cam_camera/camera.c:1:\n/tmp/tmph5cdlrn7/cam_camera/camera.h:24:10: fatal error: assets_icons.h: No such file or directory\n   24 | #include <assets_icons.h>\n      |          ^~~~~~~~~~~~~~~~\ncompilation terminated.\nscons: *** [/tmp/tmpp4z1567g/ufbt/build/cam_camera/camera.o] Error 1\n"
+  },
+  {
+   "id": "cam_marauder",
+   "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+   "reason": "sestaveni selhalo: auder_validators.c\n\tCC\t/tmp/tmpp4z1567g/ufbt/build/cam_marauder/mayhem_marauder_icons.c\n\tCC\t/tmp/tmpk8bknn8h/cam_marauder/wifi_marauder_uart.c\n\tCC\t/tmp/tmpk8bknn8h/cam_marauder/scenes/wifi_marauder_scene_user_input.c\n\tCC\t/tmp/tmpk8bknn8h/cam_marauder/scenes/wifi_marauder_scene_script_stage_add.c\nIn file included from /tmp/tmpk8bknn8h/cam_marauder/wifi_marauder_uart.c:1:\n/tmp/tmpk8bknn8h/cam_marauder/wifi_marauder_app_i.h:25:10: fatal error: assets_icons.h: No such file or directory\n   25 | #include <assets_icons.h>\n      |          ^~~~~~~~~~~~~~~~\ncompilation terminated.\nscons: *** [/tmp/tmpp4z1567g/ufbt/build/cam_marauder/wifi_marauder_uart.o] Error 1\nIn file included from /tmp/tmpk8bknn8h/cam_marauder/scenes/wifi_marauder_scene_script_stage_add.c:1:\n/tmp/tmpk8bknn8h/cam_marauder/scenes/../wifi_marauder_app_i.h:25:10: fatal error: assets_icons.h: No such file or directory\n   25 | #include <assets_icons.h>\n      |          ^~~~~~~~~~~~~~~~\ncompilation terminated.\nscons: *** [/tmp/tmpp4z1567g/ufbt/build/cam_marauder/scenes/wifi_marauder_scene_script_stage_add.o] Error 1\nIn file included from /tmp/tmpk8bknn8h/cam_marauder/scenes/wifi_marauder_scene_user_input.c:1:\n/tmp/tmpk8bknn8h/cam_marauder/scenes/../wifi_marauder_app_i.h:25:10: fatal error: assets_icons.h: No such file or directory\n   25 | #include <assets_icons.h>\n      |          ^~~~~~~~~~~~~~~~\ncompilation terminated.\nscons: *** [/tmp/tmpp4z1567g/ufbt/build/cam_marauder/scenes/wifi_marauder_scene_user_input.o] Error 1\n"
+  },
+  {
+   "id": "cam_morse_flasher",
+   "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+   "reason": "sestaveni selhalo: scons: Entering directory `/tmp/tmpp4z1567g/ufbt/current/scripts/ufbt'\n\tCC\t/tmp/tmp041cmn1_/cam_morse_flasher/scenes/uart_terminal_scene.c\n\tCC\t/tmp/tmp041cmn1_/cam_morse_flasher/scenes/uart_terminal_scene_console_output.c\n\tCC\t/tmp/tmp041cmn1_/cam_morse_flasher/scenes/uart_terminal_scene_start.c\n\tCC\t/tmp/tmp041cmn1_/cam_morse_flasher/scenes/uart_terminal_scene_text_input.c\n\tCC\t/tmp/tmp041cmn1_/cam_morse_flasher/uart_terminal_app.c\n\tCC\t/tmp/tmp041cmn1_/cam_morse_flasher/uart_terminal_uart.c\n\tCC\t/tmp/tmp041cmn1_/cam_morse_flasher/uart_validators.c\n/tmp/tmp041cmn1_/cam_morse_flasher/scenes/uart_terminal_scene_text_input.c: In function 'uart_terminal_scene_text_input_on_enter':\n/tmp/tmp041cmn1_/cam_morse_flasher/scenes/uart_terminal_scene_text_input.c:37:5: error: implicit declaration of function 'text_input_show_illegal_symbols' [-Werror=implicit-function-declaration]\n   37 |     text_input_show_illegal_symbols(text_input, true);\n      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n\tICONS\t/tmp/tmpp4z1567g/ufbt/build/cam_morse_flasher/mayhem_morseflash_icons.c\ncc1: all warnings being treated as errors\nscons: *** [/tmp/tmpp4z1567g/ufbt/build/cam_morse_flasher/scenes/uart_terminal_scene_text_input.o] Error 1\n"
+  },
+  {
+   "id": "azerty_mouse_jacker",
+   "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+   "reason": "sestaveni selhalo: scons: Entering directory `/tmp/tmpp4z1567g/ufbt/current/scripts/ufbt'\n\tICONS\t/tmp/tmpp4z1567g/ufbt/build/azerty_mouse_jacker/nrf24_azerty_mouse_jacker_icons.c\n\tCC\t/tmp/tmpr6ylpozk/azerty_mouse_jacker/mousejacker_ducky.c\n\tCC\t/tmp/tmpr6ylpozk/azerty_mouse_jacker/lib/nrf24/nrf24.c\n\tCDB\t/tmp/tmpr6ylpozk/azerty_mouse_jacker/.vscode/compile_commands.json\n\tCC\t/tmp/tmpp4z1567g/ufbt/build/azerty_mouse_jacker/nrf24_azerty_mouse_jacker_icons.c\n\tCC\t/tmp/tmpr6ylpozk/azerty_mouse_jacker/mousejacker.c\n/tmp/tmpr6ylpozk/azerty_mouse_jacker/mousejacker.c: In function 'process_ducky_file':\n/tmp/tmpr6ylpozk/azerty_mouse_jacker/mousejacker.c:188:26: error: implicit declaration of function 'getRandomDeed' [-Werror=implicit-function-declaration]\n  188 |             dolphin_deed(getRandomDeed());\n      |                          ^~~~~~~~~~~~~\n\tAR\t/tmp/tmpp4z1567g/ufbt/build/azerty_mouse_jacker/nrf24\n\tRANLIB\t/tmp/tmpp4z1567g/ufbt/build/azerty_mouse_jacker/nrf24\ncc1: all warnings being treated as errors\nscons: *** [/tmp/tmpp4z1567g/ufbt/build/azerty_mouse_jacker/mousejacker.o] Error 1\n"
+  },
+  {
+   "id": "mouse_jacker_ms",
+   "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+   "reason": "sestaveni selhalo: scons: Entering directory `/tmp/tmpp4z1567g/ufbt/current/scripts/ufbt'\n\tICONS\t/tmp/tmpp4z1567g/ufbt/build/mouse_jacker_ms/nrf24_mouse_jacker_ms_icons.c\n\tCC\t/tmp/tmpvew429zn/mouse_jacker_ms/mousejacker_ducky.c\n\tCC\t/tmp/tmpvew429zn/mouse_jacker_ms/lib/nrf24/nrf24.c\n\tCDB\t/tmp/tmpvew429zn/mouse_jacker_ms/.vscode/compile_commands.json\n\tCC\t/tmp/tmpp4z1567g/ufbt/build/mouse_jacker_ms/nrf24_mouse_jacker_ms_icons.c\n\tCC\t/tmp/tmpvew429zn/mouse_jacker_ms/mousejacker.c\n/tmp/tmpvew429zn/mouse_jacker_ms/mousejacker.c: In function 'process_ducky_file':\n/tmp/tmpvew429zn/mouse_jacker_ms/mousejacker.c:190:26: error: implicit declaration of function 'getRandomDeed' [-Werror=implicit-function-declaration]\n  190 |             dolphin_deed(getRandomDeed());\n      |                          ^~~~~~~~~~~~~\n\tAR\t/tmp/tmpp4z1567g/ufbt/build/mouse_jacker_ms/nrf24\n\tRANLIB\t/tmp/tmpp4z1567g/ufbt/build/mouse_jacker_ms/nrf24\ncc1: all warnings being treated as errors\nscons: *** [/tmp/tmpp4z1567g/ufbt/build/mouse_jacker_ms/mousejacker.o] Error 1\n"
+  },
+  {
+   "id": "ibutton_fuzzer",
+   "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+   "reason": "sestaveni selhalo: \u001b[1;35m\nfbt: warning: Failed parsing manifest '/tmp/tmpe9f0el0g/ibutton_fuzzer/application.fam' : App ibutton_fuzzer of type FlipperAppType.EXTERNAL cannot have 'resources' in manifest\n\u001b[0m\u001b[33m\u001b[33mLoadAppManifest, line 139, \u001b[0min file \"/tmp/tmpp4z1567g/ufbt/current/scripts/fbt_tools/fbt_apps.py\"\n\u001b[0mscons: *** No targets specified and no Default() targets found.  Stop.\nscons: Entering directory `/tmp/tmpp4z1567g/ufbt/current/scripts/ufbt'\nFound nothing to build\n"
+  },
+  {
+   "id": "nfc_comparator",
+   "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+   "reason": "sestaveni selhalo: ke6/nfc_comparator/scenes/nfc_comparator_scene_compare_menu.c\n\tCC\t/tmp/tmpz1zhzke6/nfc_comparator/scenes/nfc_comparator_scene_physical_compare_scan.c\n\tCC\t/tmp/tmpz1zhzke6/nfc_comparator/scenes/nfc_comparator_scene_data_breakdown.c\n\tCC\t/tmp/tmpz1zhzke6/nfc_comparator/scenes/nfc_comparator_scene_main_menu.c\n\tCC\t/tmp/tmpz1zhzke6/nfc_comparator/nfc_comparator.c\n\tCC\t/tmp/tmpz1zhzke6/nfc_comparator/scenes/nfc_comparator_scene_finder_settings.c\n\tCC\t/tmp/tmpz1zhzke6/nfc_comparator/scenes/nfc_comparator_scene_digital_finder_select.c\n\tCC\t/tmp/tmpz1zhzke6/nfc_comparator/scenes/nfc_comparator_scene_finder_results.c\n/tmp/tmpz1zhzke6/nfc_comparator/scenes/nfc_comparator_scene_finder_settings.c: In function 'nfc_comparator_finder_settings_scene_on_enter':\n/tmp/tmpz1zhzke6/nfc_comparator/scenes/nfc_comparator_scene_finder_settings.c:30:5: error: implicit declaration of function 'variable_item_list_set_header'; did you mean 'variable_item_list_get_view'? [-Werror=implicit-function-declaration]\n   30 |     variable_item_list_set_header(nfc_comparator->views.variable_item_list, \"Finder Settings\");\n      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n      |     variable_item_list_get_view\n\tCC\t/tmp/tmpz1zhzke6/nfc_comparator/scenes/nfc_comparator_scene_select_nfc_card.c\ncc1: all warnings being treated as errors\n\tCC\t/tmp/tmpz1zhzke6/nfc_comparator/scenes/nfc_comparator_scene_digital_finder_search.c\nscons: *** [/tmp/tmpp4z1567g/ufbt/build/nfc_comparator/scenes/nfc_comparator_scene_finder_settings.o] Error 1\n"
+  },
+  {
+   "id": "nfc_playlist",
+   "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+   "reason": "sestaveni selhalo: c_playlist/scenes/nfc_playlist_scene_settings.c\n\tCC\t/tmp/tmpsbsh5nwc/nfc_playlist/scenes/nfc_play_scene_failed_to_load_playlist.c\ncc1: all warnings being treated as errors\nscons: *** [/tmp/tmpp4z1567g/ufbt/build/nfc_playlist/lib/playlist_worker/nfc_playlist_worker.o] Error 1\nIn file included from /tmp/tmpsbsh5nwc/nfc_playlist/scenes/nfc_playlist_scene_settings.c:1:\n/tmp/tmpsbsh5nwc/nfc_playlist/scenes/../nfc_playlist.h:21:10: fatal error: assets_icons.h: No such file or directory\n   21 | #include <assets_icons.h>\n      |          ^~~~~~~~~~~~~~~~\ncompilation terminated.\nIn file included from /tmp/tmpsbsh5nwc/nfc_playlist/scenes/nfc_playlist_scene_main_menu.c:1:\n/tmp/tmpsbsh5nwc/nfc_playlist/scenes/../nfc_playlist.h:21:10: fatal error: assets_icons.h: No such file or directory\n   21 | #include <assets_icons.h>\n      |          ^~~~~~~~~~~~~~~~\ncompilation terminated.\nscons: *** [/tmp/tmpp4z1567g/ufbt/build/nfc_playlist/scenes/nfc_playlist_scene_settings.o] Error 1\nscons: *** [/tmp/tmpp4z1567g/ufbt/build/nfc_playlist/scenes/nfc_playlist_scene_main_menu.o] Error 1\nIn file included from /tmp/tmpsbsh5nwc/nfc_playlist/scenes/nfc_play_scene_failed_to_load_playlist.c:1:\n/tmp/tmpsbsh5nwc/nfc_playlist/scenes/../nfc_playlist.h:21:10: fatal error: assets_icons.h: No such file or directory\n   21 | #include <assets_icons.h>\n      |          ^~~~~~~~~~~~~~~~\ncompilation terminated.\nscons: *** [/tmp/tmpp4z1567g/ufbt/build/nfc_playlist/scenes/nfc_play_scene_failed_to_load_playlist.o] Error 1\n"
+  },
+  {
+   "id": "nightstandclock",
+   "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+   "reason": "sestaveni selhalo: scons: Entering directory `/tmp/tmpp4z1567g/ufbt/current/scripts/ufbt'\n\tCC\t/tmp/tmpe2q70rkv/nightstandclock/clock_app.c\n\tCDB\t/tmp/tmpe2q70rkv/nightstandclock/.vscode/compile_commands.json\n/tmp/tmpe2q70rkv/nightstandclock/clock_app.c:10:10: fatal error: cfw/settings.h: No such file or directory\n   10 | #include <cfw/settings.h>\n      |          ^~~~~~~~~~~~~~~~\ncompilation terminated.\nscons: *** [/tmp/tmpp4z1567g/ufbt/build/nightstandclock/clock_app.o] Error 1\n"
+  },
+  {
+   "id": "batch",
+   "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+   "reason": "sestaveni selhalo: scons: Entering directory `/tmp/tmpp4z1567g/ufbt/current/scripts/ufbt'\n\tCC\t/tmp/tmp38aiastl/batch/nrf24batch.c\n\tCC\t/tmp/tmp38aiastl/batch/lib/nrf24/nrf24.c\n\tCDB\t/tmp/tmp38aiastl/batch/.vscode/compile_commands.json\nIn file included from /tmp/tmp38aiastl/batch/lib/nrf24/nrf24.c:3:\n/tmp/tmp38aiastl/batch/lib/nrf24/nrf24.h:5:10: fatal error: cfw/cfw.h: No such file or directory\n    5 | #include <cfw/cfw.h>\n      |          ^~~~~~~~~~~\ncompilation terminated.\nscons: *** [/tmp/tmpp4z1567g/ufbt/build/batch/lib/nrf24/nrf24.o] Error 1\nIn file included from /tmp/tmp38aiastl/batch/nrf24batch.c:4:\n/tmp/tmp38aiastl/batch/nrf24batch.h:12:10: fatal error: power/power_service/power_i.h: No such file or directory\n   12 | #include <power/power_service/power_i.h>\n      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\ncompilation terminated.\nscons: *** [/tmp/tmpp4z1567g/ufbt/build/batch/nrf24batch.o] Error 1\n"
+  },
+  {
+   "id": "mouse_jacker",
+   "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+   "reason": "sestaveni selhalo: scons: Entering directory `/tmp/tmpp4z1567g/ufbt/current/scripts/ufbt'\n\tICONS\t/tmp/tmpp4z1567g/ufbt/build/mouse_jacker/nrf24_mouse_jacker_icons.c\n\tCC\t/tmp/tmp43xjpit9/mouse_jacker/mousejacker_ducky.c\n\tCC\t/tmp/tmp43xjpit9/mouse_jacker/stdstring.c\n\tCC\t/tmp/tmp43xjpit9/mouse_jacker/lib/nrf24/nrf24.c\nIn file included from /tmp/tmp43xjpit9/mouse_jacker/mousejacker_ducky.h:8,\n                 from /tmp/tmp43xjpit9/mouse_jacker/mousejacker_ducky.c:1:\n/tmp/tmp43xjpit9/mouse_jacker/lib/nrf24/nrf24.h:5:10: fatal error: cfw/cfw.h: No such file or directory\n    5 | #include <cfw/cfw.h>\n      |          ^~~~~~~~~~~\ncompilation terminated.\nIn file included from /tmp/tmp43xjpit9/mouse_jacker/lib/nrf24/nrf24.c:1:\n/tmp/tmp43xjpit9/mouse_jacker/lib/nrf24/nrf24.h:5:10: fatal error: cfw/cfw.h: No such file or directory\n    5 | #include <cfw/cfw.h>\n      |          ^~~~~~~~~~~\ncompilation terminated.\n\tCDB\t/tmp/tmp43xjpit9/mouse_jacker/.vscode/compile_commands.json\nscons: *** [/tmp/tmpp4z1567g/ufbt/build/mouse_jacker/lib/nrf24/nrf24.o] Error 1\nscons: *** [/tmp/tmpp4z1567g/ufbt/build/mouse_jacker/mousejacker_ducky.o] Error 1\n"
+  },
+  {
+   "id": "scanner",
+   "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+   "reason": "sestaveni selhalo:    30.7%\n#################################                                         46.3%\n############################################                              62.5%\n#######################################################                   77.4%\n##################################################################        92.1%\n######################################################################## 100.0%\ndone\nRemoving old toolchain..done\nUnpacking toolchain to '/tmp/tmp5it99fkr/ufbt/toolchain':\n################################################################################ 100.0%\nlinking toolchain to 'current'..done\nCleaning up..done\nscons: Entering directory `/tmp/tmp5it99fkr/ufbt/current/scripts/ufbt'\n\tCC\t/tmp/tmpq4pul9o_/scanner/nrf24scan.c\n\tCC\t/tmp/tmpq4pul9o_/scanner/lib/nrf24/nrf24.c\n\tCDB\t/tmp/tmpq4pul9o_/scanner/.vscode/compile_commands.json\nIn file included from /tmp/tmpq4pul9o_/scanner/lib/nrf24/nrf24.c:3:\n/tmp/tmpq4pul9o_/scanner/lib/nrf24/nrf24.h:5:10: fatal error: cfw/cfw.h: No such file or directory\n    5 | #include <cfw/cfw.h>\n      |          ^~~~~~~~~~~\ncompilation terminated.\nscons: *** [/tmp/tmp5it99fkr/ufbt/build/scanner/lib/nrf24/nrf24.o] Error 1\nIn file included from /tmp/tmpq4pul9o_/scanner/nrf24scan.c:13:\n/tmp/tmpq4pul9o_/scanner/lib/nrf24/nrf24.h:5:10: fatal error: cfw/cfw.h: No such file or directory\n    5 | #include <cfw/cfw.h>\n      |          ^~~~~~~~~~~\ncompilation terminated.\nscons: *** [/tmp/tmp5it99fkr/ufbt/build/scanner/nrf24scan.o] Error 1\n"
+  },
+  {
+   "id": "sniffer",
+   "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+   "reason": "sestaveni selhalo: scons: Entering directory `/tmp/tmp5it99fkr/ufbt/current/scripts/ufbt'\n\tCC\t/tmp/tmpc0_cv4p_/sniffer/nrfsniff.c\n\tCC\t/tmp/tmpc0_cv4p_/sniffer/stdstring.c\n\tCC\t/tmp/tmpc0_cv4p_/sniffer/lib/nrf24/nrf24.c\n\tCDB\t/tmp/tmpc0_cv4p_/sniffer/.vscode/compile_commands.json\nIn file included from /tmp/tmpc0_cv4p_/sniffer/lib/nrf24/nrf24.c:1:\n/tmp/tmpc0_cv4p_/sniffer/lib/nrf24/nrf24.h:5:10: fatal error: cfw/cfw.h: No such file or directory\n    5 | #include <cfw/cfw.h>\n      |          ^~~~~~~~~~~\ncompilation terminated.\nscons: *** [/tmp/tmp5it99fkr/ufbt/build/sniffer/lib/nrf24/nrf24.o] Error 1\nIn file included from /tmp/tmpc0_cv4p_/sniffer/nrfsniff.c:9:\n/tmp/tmpc0_cv4p_/sniffer/lib/nrf24/nrf24.h:5:10: fatal error: cfw/cfw.h: No such file or directory\n    5 | #include <cfw/cfw.h>\n      |          ^~~~~~~~~~~\ncompilation terminated.\nscons: *** [/tmp/tmp5it99fkr/ufbt/build/sniffer/nrfsniff.o] Error 1\n"
+  },
+  {
+   "id": "nrf24_jammer",
+   "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+   "reason": "sestaveni selhalo: scons: Entering directory `/tmp/tmp5it99fkr/ufbt/current/scripts/ufbt'\n\tICONS\t/tmp/tmp5it99fkr/ufbt/build/nrf24_jammer/nrf24_jammer_icons.c\n\tCC\t/tmp/tmpj72345ks/nrf24_jammer/lib/nrf24/nrf24.c\n\tCC\t/tmp/tmpj72345ks/nrf24_jammer/lib/string_polyfill/stringp.c\n\tCDB\t/tmp/tmpj72345ks/nrf24_jammer/.vscode/compile_commands.json\nIn file included from /tmp/tmpj72345ks/nrf24_jammer/lib/nrf24/nrf24.c:1:\n/tmp/tmpj72345ks/nrf24_jammer/lib/nrf24/nrf24.h:5:10: fatal error: cfw/cfw.h: No such file or directory\n    5 | #include <cfw/cfw.h>\n      |          ^~~~~~~~~~~\ncompilation terminated.\nscons: *** [/tmp/tmp5it99fkr/ufbt/build/nrf24_jammer/lib/nrf24/nrf24.o] Error 1\n"
+  },
+  {
+   "id": "sniffer_ms",
+   "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+   "reason": "sestaveni selhalo: scons: Entering directory `/tmp/tmp5it99fkr/ufbt/current/scripts/ufbt'\n\tCC\t/tmp/tmpa5uqudul/sniffer_ms/nrfsniff.c\n\tCC\t/tmp/tmpa5uqudul/sniffer_ms/lib/nrf24/nrf24.c\n\tCDB\t/tmp/tmpa5uqudul/sniffer_ms/.vscode/compile_commands.json\nIn file included from /tmp/tmpa5uqudul/sniffer_ms/lib/nrf24/nrf24.c:1:\n/tmp/tmpa5uqudul/sniffer_ms/lib/nrf24/nrf24.h:5:10: fatal error: cfw/cfw.h: No such file or directory\n    5 | #include <cfw/cfw.h>\n      |          ^~~~~~~~~~~\ncompilation terminated.\nscons: *** [/tmp/tmp5it99fkr/ufbt/build/sniffer_ms/lib/nrf24/nrf24.o] Error 1\nIn file included from /tmp/tmpa5uqudul/sniffer_ms/nrfsniff.c:10:\n/tmp/tmpa5uqudul/sniffer_ms/lib/nrf24/nrf24.h:5:10: fatal error: cfw/cfw.h: No such file or directory\n    5 | #include <cfw/cfw.h>\n      |          ^~~~~~~~~~~\ncompilation terminated.\nscons: *** [/tmp/tmp5it99fkr/ufbt/build/sniffer_ms/nrfsniff.o] Error 1\n"
+  },
+  {
+   "id": "plugin_demo",
+   "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+   "reason": "sestaveni selhalo: scons: Entering directory `/tmp/tmp5it99fkr/ufbt/current/scripts/ufbt'\n\tCC\t/tmp/tmp74j807ql/plugin_demo/bc_demo.c\n\tCC\t/tmp/tmp74j807ql/plugin_demo/err.c\n\tCDB\t/tmp/tmp74j807ql/plugin_demo/.vscode/compile_commands.json\n/tmp/tmp74j807ql/plugin_demo/bc_demo.c:20:10: fatal error: gui/gui_i.h: No such file or directory\n   20 | #include <gui/gui_i.h>\n      |          ^~~~~~~~~~~~~\ncompilation terminated.\nscons: *** [/tmp/tmp5it99fkr/ufbt/build/plugin_demo/bc_demo.o] Error 1\n"
+  },
+  {
+   "id": "postman",
+   "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+   "reason": "sestaveni selhalo: l_no_c/postman/app/scene/build_http_call/build_http_call.c\n\tCC\t/tmp/tmp5ol_no_c/postman/app/scene/build_http_headers/build_http_headers.c\n\tCC\t/tmp/tmp5ol_no_c/postman/app/scene/build_http_list/build_http_list.c\n\tCC\t/tmp/tmp5ol_no_c/postman/app/modules/uart_text_input/uart_text_input.c\n\tCC\t/tmp/tmp5ol_no_c/postman/app/scene/connect/connect.c\n\tCC\t/tmp/tmp5ol_no_c/postman/app/scene/connect_details/connect_details.c\n\tCC\t/tmp/tmp5ol_no_c/postman/app/scene/connect_favs/connect_favs.c\n\tCC\t/tmp/tmp5ol_no_c/postman/app/scene/display/display.c\n\tCC\t/tmp/tmp5ol_no_c/postman/app/scene/download/download.c\n\tCC\t/tmp/tmp5ol_no_c/postman/app/scene/get/get.c\n\tCC\t/tmp/tmp5ol_no_c/postman/app/scene/get_url_list/get_url_list.c\n\tCC\t/tmp/tmp5ol_no_c/postman/app/scene/main_menu/main_menu.c\n\tCC\t/tmp/tmp5ol_no_c/postman/app/scene/post/post.c\n\tCC\t/tmp/tmp5ol_no_c/postman/app/scene/post_url_list/post_url_list.c\n\tCC\t/tmp/tmp5ol_no_c/postman/app/scene/setup_dialog/setup_dialog.c\n\tCC\t/tmp/tmp5ol_no_c/postman/app/scene/text_input/text_input.c\n\tCC\t/tmp/tmp5ol_no_c/postman/app/scene/scene.c\n\tCC\t/tmp/tmp5ol_no_c/postman/app/uart/uart.c\n\tCC\t/tmp/tmp5ol_no_c/postman/app/utils/response/response.c\n\tCC\t/tmp/tmp5ol_no_c/postman/app/utils/trimwhitespace/trimwhitespace.c\n/tmp/tmp5ol_no_c/postman/app/uart/uart.c:8:10: fatal error: cfw/cfw.h: No such file or directory\n    8 | #include <cfw/cfw.h>\n      |          ^~~~~~~~~~~\ncompilation terminated.\nscons: *** [/tmp/tmp5it99fkr/ufbt/build/postman/app/uart/uart.o] Error 1\n"
+  },
+  {
+   "id": "proxmark5",
+   "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+   "reason": "sestaveni selhalo: ark5/pages/status_page.c\n\tCC\t/tmp/tmpwxdu226y/proxmark5/pages/status_page_tests.c\n\tCC\t/tmp/tmpwxdu226y/proxmark5/pages/status_report.c\n\tCC\t/tmp/tmpwxdu226y/proxmark5/pages/waveform_page.c\n\tCC\t/tmp/tmpwxdu226y/proxmark5/pages/write_tag_page.c\n\tCC\t/tmp/tmpwxdu226y/proxmark5/readers/bigbuf.c\n\tCC\t/tmp/tmpwxdu226y/proxmark5/readers/em4100.c\n\tCC\t/tmp/tmpwxdu226y/proxmark5/readers/hf_waveform.c\n\tCC\t/tmp/tmpwxdu226y/proxmark5/readers/lf_capture.c\n\tCC\t/tmp/tmpwxdu226y/proxmark5/readers/simple_readers.c\n\tCC\t/tmp/tmpwxdu226y/proxmark5/readers/t5577.c\n/tmp/tmpwxdu226y/proxmark5/readers/em4100.c: In function 'decode_em':\n/tmp/tmpwxdu226y/proxmark5/readers/em4100.c:77:26: error: 'LFRFIDProtocolEM410032' undeclared (first use in this function); did you mean 'LFRFIDProtocolEM4100_32'?\n   77 |         lfrfid_protocols[LFRFIDProtocolEM410032],\n      |                          ^~~~~~~~~~~~~~~~~~~~~~\n      |                          LFRFIDProtocolEM4100_32\n/tmp/tmpwxdu226y/proxmark5/readers/em4100.c:77:26: note: each undeclared identifier is reported only once for each function it appears in\n/tmp/tmpwxdu226y/proxmark5/readers/em4100.c:78:26: error: 'LFRFIDProtocolEM410016' undeclared (first use in this function); did you mean 'LFRFIDProtocolEM4100_16'?\n   78 |         lfrfid_protocols[LFRFIDProtocolEM410016],\n      |                          ^~~~~~~~~~~~~~~~~~~~~~\n      |                          LFRFIDProtocolEM4100_16\nscons: *** [/tmp/tmp5it99fkr/ufbt/build/proxmark5/readers/em4100.o] Error 1\n"
+  },
+  {
+   "id": "remote_analyzer",
+   "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+   "reason": "sestaveni selhalo: scons: Entering directory `/tmp/tmp5it99fkr/ufbt/current/scripts/ufbt'\n\tCC\t/tmp/tmp_yzmf8mw/remote_analyzer/plugins/frequency_analyzer/ra_fa_plugin.c\n\tCC\t/tmp/tmp_yzmf8mw/remote_analyzer/plugins/frequency_analyzer/ra_fa_view.c\n\tCC\t/tmp/tmp_yzmf8mw/remote_analyzer/plugins/frequency_analyzer/ra_fa_worker.c\n\tCC\t/tmp/tmp_yzmf8mw/remote_analyzer/plugins/decode_raw/ra_raw.c\n/tmp/tmp_yzmf8mw/remote_analyzer/plugins/frequency_analyzer/ra_fa_view.c:8:10: fatal error: assets_icons.h: No such file or directory\n    8 | #include <assets_icons.h>\n      |          ^~~~~~~~~~~~~~~~\ncompilation terminated.\n/tmp/tmp_yzmf8mw/remote_analyzer/plugins/frequency_analyzer/ra_fa_worker.c:3:10: fatal error: lib/drivers/cc1101.h: No such file or directory\n    3 | #include <lib/drivers/cc1101.h>\n      |          ^~~~~~~~~~~~~~~~~~~~~~\ncompilation terminated.\nscons: *** [/tmp/tmp5it99fkr/ufbt/build/remote_analyzer_fa/plugins/frequency_analyzer/ra_fa_view.o] Error 1\nscons: *** [/tmp/tmp5it99fkr/ufbt/build/remote_analyzer_fa/plugins/frequency_analyzer/ra_fa_worker.o] Error 1\n"
+  },
+  {
+   "id": "saflip",
+   "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+   "reason": "sestaveni selhalo: /saflip/scenes/saflip_scene_file_select.c\nIn file included from /tmp/tmpmquq2ht2/saflip/scenes/saflip_scene_detect_card.c:1:\n/tmp/tmpmquq2ht2/saflip/scenes/../saflip.h:30:10: fatal error: assets_icons.h: No such file or directory\n   30 | #include <assets_icons.h>\n      |          ^~~~~~~~~~~~~~~~\ncompilation terminated.\nIn file included from /tmp/tmpmquq2ht2/saflip/scenes/saflip_scene_edit.c:1:\n/tmp/tmpmquq2ht2/saflip/scenes/../saflip.h:30:10: fatal error: assets_icons.h: No such file or directory\n   30 | #include <assets_icons.h>\n      |          ^~~~~~~~~~~~~~~~\nscons: *** [/tmp/tmp5it99fkr/ufbt/build/saflip/scenes/saflip_scene_detect_card.o] Error 1\nIn file included from /tmp/tmpmquq2ht2/saflip/scenes/saflip_scene_emulate.c:1:\n/tmp/tmpmquq2ht2/saflip/scenes/../saflip.h:30:10: fatal error: assets_icons.h: No such file or directory\n   30 | #include <assets_icons.h>\n      |          ^~~~~~~~~~~~~~~~\ncompilation terminated.\ncompilation terminated.\nscons: *** [/tmp/tmp5it99fkr/ufbt/build/saflip/scenes/saflip_scene_edit.o] Error 1\nscons: *** [/tmp/tmp5it99fkr/ufbt/build/saflip/scenes/saflip_scene_emulate.o] Error 1\nIn file included from /tmp/tmpmquq2ht2/saflip/scenes/saflip_scene_file_select.c:1:\n/tmp/tmpmquq2ht2/saflip/scenes/../saflip.h:30:10: fatal error: assets_icons.h: No such file or directory\n   30 | #include <assets_icons.h>\n      |          ^~~~~~~~~~~~~~~~\ncompilation terminated.\nscons: *** [/tmp/tmp5it99fkr/ufbt/build/saflip/scenes/saflip_scene_file_select.o] Error 1\n"
+  },
+  {
+   "id": "shapshup",
+   "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+   "reason": "sestaveni selhalo: scons: Entering directory `/tmp/tmp5it99fkr/ufbt/current/scripts/ufbt'\n\tICONS\t/tmp/tmp5it99fkr/ufbt/build/shapshup/shapshup_icons.c\n\tCC\t/tmp/tmpjp_16utn/shapshup/helpers/shapshup_files.c\n\tCC\t/tmp/tmpjp_16utn/shapshup/scenes/shapshup_scene.c\n\tCDB\t/tmp/tmpjp_16utn/shapshup/.vscode/compile_commands.json\nIn file included from /tmp/tmpjp_16utn/shapshup/helpers/shapshup_files.c:1:\n/tmp/tmpjp_16utn/shapshup/helpers/shapshup_files.h:6:10: fatal error: flipper_format_stream_i.h: No such file or directory\n    6 | #include <flipper_format_stream_i.h>\n      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~\ncompilation terminated.\nscons: *** [/tmp/tmp5it99fkr/ufbt/build/shapshup/helpers/shapshup_files.o] Error 1\n"
+  },
+  {
+   "id": "snake",
+   "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+   "reason": "sestaveni selhalo:                                                        19.6%\n#####################                                                     30.1%\n#############################                                             41.4%\n#######################################                                   54.3%\n#################################################                         68.3%\n########################################################                  78.3%\n################################################################          89.4%\n######################################################################## 100.0%\ndone\nRemoving old toolchain..done\nUnpacking toolchain to '/tmp/tmpylj4p0t3/ufbt/toolchain':\n################################################################################ 100.0%\nlinking toolchain to 'current'..done\nCleaning up..done\nscons: Entering directory `/tmp/tmpylj4p0t3/ufbt/current/scripts/ufbt'\n\tCC\t/tmp/tmpyuqtpb7c/snake/helpers/snake_file_handler.c\n\tCC\t/tmp/tmpyuqtpb7c/snake/snake_game.c\n\tCDB\t/tmp/tmpyuqtpb7c/snake/.vscode/compile_commands.json\n/tmp/tmpyuqtpb7c/snake/snake_game.c: In function 'snake_game_render_callback':\n/tmp/tmpyuqtpb7c/snake/snake_game.c:103:22: error: implicit declaration of function 'getRandomDeed' [-Werror=implicit-function-declaration]\n  103 |         dolphin_deed(getRandomDeed());\n      |                      ^~~~~~~~~~~~~\ncc1: all warnings being treated as errors\nscons: *** [/tmp/tmpylj4p0t3/ufbt/build/snake/snake_game.o] Error 1\n"
+  },
+  {
+   "id": "subghz_bruteforcer",
+   "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+   "reason": "sestaveni selhalo: scons: Entering directory `/tmp/tmpylj4p0t3/ufbt/current/scripts/ufbt'\n\tCC\t/tmp/tmp7f1sm0db/subghz_bruteforcer/helpers/subbrute_radio_device_loader.c\n\tCC\t/tmp/tmp7f1sm0db/subghz_bruteforcer/helpers/subbrute_worker.c\n\tICONS\t/tmp/tmpylj4p0t3/ufbt/build/subghz_bruteforcer/subghz_bruteforcer_icons.c\n\tCC\t/tmp/tmp7f1sm0db/subghz_bruteforcer/scenes/subbute_scene.c\n\tCC\t/tmp/tmp7f1sm0db/subghz_bruteforcer/subbrute_device.c\n\tCC\t/tmp/tmp7f1sm0db/subghz_bruteforcer/scenes/subbrute_scene_run_attack.c\n\tCC\t/tmp/tmp7f1sm0db/subghz_bruteforcer/views/subbrute_attack_view.c\n\tCC\t/tmp/tmp7f1sm0db/subghz_bruteforcer/scenes/subbrute_scene_start.c\n/tmp/tmp7f1sm0db/subghz_bruteforcer/views/subbrute_attack_view.c:9:10: fatal error: assets_icons.h: No such file or directory\n    9 | #include <assets_icons.h>\n      |          ^~~~~~~~~~~~~~~~\ncompilation terminated.\nscons: *** [/tmp/tmpylj4p0t3/ufbt/build/subghz_bruteforcer/views/subbrute_attack_view.o] Error 1\n"
+  },
+  {
+   "id": "trex_runner",
+   "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+   "reason": "sestaveni selhalo: scons: Entering directory `/tmp/tmpylj4p0t3/ufbt/current/scripts/ufbt'\n\tICONS\t/tmp/tmpylj4p0t3/ufbt/build/trex_runner/trex_runner_icons.c\n\tCDB\t/tmp/tmpdzntguyn/trex_runner/.vscode/compile_commands.json\n\tCC\t/tmp/tmpylj4p0t3/ufbt/build/trex_runner/trex_runner_icons.c\n\tCC\t/tmp/tmpdzntguyn/trex_runner/trexrunner.c\n/tmp/tmpdzntguyn/trex_runner/trexrunner.c: In function 'render_callback':\n/tmp/tmpdzntguyn/trex_runner/trexrunner.c:185:26: error: implicit declaration of function 'getRandomDeed' [-Werror=implicit-function-declaration]\n  185 |             dolphin_deed(getRandomDeed());\n      |                          ^~~~~~~~~~~~~\ncc1: all warnings being treated as errors\nscons: *** [/tmp/tmpylj4p0t3/ufbt/build/trex_runner/trexrunner.o] Error 1\n"
+  },
+  {
+   "id": "tanks",
+   "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+   "reason": "sestaveni selhalo: scons: Entering directory `/tmp/tmpylj4p0t3/ufbt/current/scripts/ufbt'\n\tCC\t/tmp/tmpace0wja0/tanks/helpers/radio_device_loader.c\n\tICONS\t/tmp/tmpylj4p0t3/ufbt/build/tanks/tanks_icons.c\n\tCDB\t/tmp/tmpace0wja0/tanks/.vscode/compile_commands.json\n\tCC\t/tmp/tmpylj4p0t3/ufbt/build/tanks/tanks_icons.c\n\tCC\t/tmp/tmpace0wja0/tanks/tanks_game.c\n/tmp/tmpace0wja0/tanks/tanks_game.c:11:10: fatal error: lib/subghz/protocols/princeton.h: No such file or directory\n   11 | #include <lib/subghz/protocols/princeton.h>\n      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\ncompilation terminated.\nscons: *** [/tmp/tmpylj4p0t3/ufbt/build/tanks/tanks_game.o] Error 1\n"
+  },
+  {
+   "id": "tesla_mod_esp32_port",
+   "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+   "reason": "sestaveni selhalo: \nscons: *** No source files found for tesla_mod_esp32_port\nFile \"/tmp/tmpylj4p0t3/ufbt/current/scripts/fbt_tools/fbt_extapps.py\", line 171, in _build_app\nscons: Entering directory `/tmp/tmpylj4p0t3/ufbt/current/scripts/ufbt'\n"
+  },
+  {
+   "id": "tullave",
+   "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+   "reason": "sestaveni selhalo: scons: Entering directory `/tmp/tmpylj4p0t3/ufbt/current/scripts/ufbt'\n\tCC\t/tmp/tmpqzjcwfvx/tullave/scenes/tullave_scene.c\n\tICONS\t/tmp/tmpylj4p0t3/ufbt/build/tullave/tullave_icons.c\n\tCC\t/tmp/tmpqzjcwfvx/tullave/lib/tullave/protocols/tullave_poller.c\n\tCC\t/tmp/tmpqzjcwfvx/tullave/lib/tullave/tullave_data.c\n\tCDB\t/tmp/tmpqzjcwfvx/tullave/.vscode/compile_commands.json\nIn file included from /tmp/tmpqzjcwfvx/tullave/lib/tullave/protocols/tullave_poller.c:1:\n/tmp/tmpqzjcwfvx/tullave/lib/tullave/protocols/tullave_poller.h:4:10: fatal error: nfc/protocols/nfc_poller_base.h: No such file or directory\n    4 | #include <nfc/protocols/nfc_poller_base.h>\n      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\ncompilation terminated.\nscons: *** [/tmp/tmpylj4p0t3/ufbt/build/tullave/lib/tullave/protocols/tullave_poller.o] Error 1\n"
+  },
+  {
+   "id": "uid_brute_smarter",
+   "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+   "reason": "sestaveni selhalo: scons: Entering directory `/tmp/tmpylj4p0t3/ufbt/current/scripts/ufbt'\n\tCC\t/tmp/tmp1k4o3nfn/uid_brute_smarter/uid_brute_smarter.c\n\tCC\t/tmp/tmp1k4o3nfn/uid_brute_smarter/pattern_engine.c\n\tCC\t/tmp/tmp1k4o3nfn/uid_brute_smarter/scenes/uid_brute_smarter_scene_about.c\n\tCDB\t/tmp/tmp1k4o3nfn/uid_brute_smarter/.vscode/compile_commands.json\n/tmp/tmp1k4o3nfn/uid_brute_smarter/uid_brute_smarter.c:44:10: fatal error: nfc/helpers/nfc_supported_cards.h: No such file or directory\n   44 | #include <nfc/helpers/nfc_supported_cards.h>\n      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\ncompilation terminated.\nscons: *** [/tmp/tmpylj4p0t3/ufbt/build/uid_brute_smarter/uid_brute_smarter.o] Error 1\n"
+  },
+  {
+   "id": "temp_sensors_reader",
+   "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+   "reason": "sestaveni selhalo: scons: Entering directory `/tmp/tmpylj4p0t3/ufbt/current/scripts/ufbt'\n\tICONS\t/tmp/tmpylj4p0t3/ufbt/build/temp_sensors_reader/unitemp_icons.c\n\tCC\t/tmp/tmpwdamxaj9/temp_sensors_reader/helpers/unitemp_gpio.c\n\tCC\t/tmp/tmpwdamxaj9/temp_sensors_reader/helpers/unitemp_utils.c\n\tCC\t/tmp/tmpwdamxaj9/temp_sensors_reader/interfaces/i2c_sensor.c\n\tCC\t/tmp/tmpwdamxaj9/temp_sensors_reader/helpers/unitemp_draw.c\n\tCC\t/tmp/tmpwdamxaj9/temp_sensors_reader/interfaces/onewire_sensor.c\n\tCC\t/tmp/tmpwdamxaj9/temp_sensors_reader/interfaces/singlewire_sensor.c\n\tCC\t/tmp/tmpwdamxaj9/temp_sensors_reader/interfaces/spi_sensor.c\n\tCC\t/tmp/tmpwdamxaj9/temp_sensors_reader/scenes/unitemp_scene.c\n\tCC\t/tmp/tmpwdamxaj9/temp_sensors_reader/scenes/unitemp_scene_about.c\n\tCC\t/tmp/tmpwdamxaj9/temp_sensors_reader/scenes/unitemp_scene_delete_confirm.c\n\tCC\t/tmp/tmpwdamxaj9/temp_sensors_reader/scenes/unitemp_scene_delete_success.c\n\tCC\t/tmp/tmpwdamxaj9/temp_sensors_reader/scenes/unitemp_scene_help.c\n\tCC\t/tmp/tmpwdamxaj9/temp_sensors_reader/scenes/unitemp_scene_menu.c\n\tCC\t/tmp/tmpwdamxaj9/temp_sensors_reader/scenes/unitemp_scene_monitor.c\n/tmp/tmpwdamxaj9/temp_sensors_reader/scenes/unitemp_scene_help.c:21:10: fatal error: assets_icons.h: No such file or directory\n   21 | #include <assets_icons.h>\n      |          ^~~~~~~~~~~~~~~~\ncompilation terminated.\nscons: *** [/tmp/tmpylj4p0t3/ufbt/build/temp_sensors_reader/scenes/unitemp_scene_help.o] Error 1\n"
+  },
+  {
+   "id": "fib_sdk_example",
+   "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+   "reason": "sestaveni selhalo: scons: *** [/tmp/tmpylj4p0t3/ufbt/build/fib_sdk_example/vendor/internet_bridge/examples/flipper_bridge_client/example_app.o] Source `/tmp/tmp4jdssswd/fib_sdk_example/vendor/internet_bridge/examples/flipper_bridge_client/example_app.c' not found, needed by target `/tmp/tmpylj4p0t3/ufbt/build/fib_sdk_example/vendor/internet_bridge/examples/flipper_bridge_client/example_app.o'.\nscons: Entering directory `/tmp/tmpylj4p0t3/ufbt/current/scripts/ufbt'\n"
+  },
+  {
+   "id": "wardriver",
+   "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+   "reason": "sestaveni selhalo: scons: Entering directory `/tmp/tmpylj4p0t3/ufbt/current/scripts/ufbt'\n\tCC\t/tmp/tmprmjfnkdy/wardriver/helpers/minmea.c\n\tICONS\t/tmp/tmpylj4p0t3/ufbt/build/wardriver/wardriver_icons.c\n\tCDB\t/tmp/tmprmjfnkdy/wardriver/.vscode/compile_commands.json\n\tCC\t/tmp/tmprmjfnkdy/wardriver/wardriver.c\n\tCC\t/tmp/tmprmjfnkdy/wardriver/wardriver_uart.c\n\tCC\t/tmp/tmpylj4p0t3/ufbt/build/wardriver/wardriver_icons.c\nIn file included from /tmp/tmprmjfnkdy/wardriver/wardriver.c:1:\n/tmp/tmprmjfnkdy/wardriver/wardriver.h:7:10: fatal error: assets_icons.h: No such file or directory\n    7 | #include <assets_icons.h>\n      |          ^~~~~~~~~~~~~~~~\ncompilation terminated.\nscons: *** [/tmp/tmpylj4p0t3/ufbt/build/wardriver/wardriver.o] Error 1\nIn file included from /tmp/tmprmjfnkdy/wardriver/wardriver_uart.h:1,\n                 from /tmp/tmprmjfnkdy/wardriver/wardriver_uart.c:1:\n/tmp/tmprmjfnkdy/wardriver/wardriver.h:7:10: fatal error: assets_icons.h: No such file or directory\n    7 | #include <assets_icons.h>\n      |          ^~~~~~~~~~~~~~~~\ncompilation terminated.\nscons: *** [/tmp/tmpylj4p0t3/ufbt/build/wardriver/wardriver_uart.o] Error 1\n"
+  },
+  {
+   "id": "wendigo",
+   "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+   "reason": "sestaveni selhalo: _setup_channel.c\n/tmp/tmp04iim01h/wendigo/scenes/wendigo_scene_setup.c: In function 'wendigo_scene_setup_on_enter':\n/tmp/tmp04iim01h/wendigo/scenes/wendigo_scene_setup.c:150:5: error: implicit declaration of function 'variable_item_list_set_header'; did you mean 'variable_item_list_get_view'? [-Werror=implicit-function-declaration]\n  150 |     variable_item_list_set_header(app->var_item_list, NULL);\n      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n      |     variable_item_list_get_view\ncc1: all warnings being treated as errors\nscons: *** [/tmp/tmpylj4p0t3/ufbt/build/wendigo/scenes/wendigo_scene_pnl_list.o] Error 1\ncc1: all warnings being treated as errors\nscons: *** [/tmp/tmpylj4p0t3/ufbt/build/wendigo/scenes/wendigo_scene_setup.o] Error 1\n/tmp/tmp04iim01h/wendigo/scenes/wendigo_scene_setup_channel.c: In function 'wendigo_scene_setup_channel_on_enter':\n/tmp/tmp04iim01h/wendigo/scenes/wendigo_scene_setup_channel.c:71:5: error: implicit declaration of function 'variable_item_list_set_header'; did you mean 'variable_item_list_get_view'? [-Werror=implicit-function-declaration]\n   71 |     variable_item_list_set_header(var_item_list, NULL);\n      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n      |     variable_item_list_get_view\ncc1: all warnings being treated as errors\nscons: *** [/tmp/tmpylj4p0t3/ufbt/build/wendigo/scenes/wendigo_scene_setup_channel.o] Error 1\ncc1: all warnings being treated as errors\nscons: *** [/tmp/tmpylj4p0t3/ufbt/build/wendigo/scenes/wendigo_scene_device_list.o] Error 1\n"
+  },
+  {
+   "id": "wifi_deauther_v2",
+   "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+   "reason": "sestaveni selhalo: le_output.c:1:\n/tmp/tmpz6k4wbb3/wifi_deauther_v2/scenes/../wifi_deauther_app_i.h:15:10: fatal error: cfw/cfw.h: No such file or directory\n   15 | #include <cfw/cfw.h>\n      |          ^~~~~~~~~~~\ncompilation terminated.\nIn file included from /tmp/tmpz6k4wbb3/wifi_deauther_v2/scenes/wifi_deauther_scene_start.c:1:\n/tmp/tmpz6k4wbb3/wifi_deauther_v2/scenes/../wifi_deauther_app_i.h:15:10: fatal error: cfw/cfw.h: No such file or directory\n   15 | #include <cfw/cfw.h>\n      |          ^~~~~~~~~~~\ncompilation terminated.\nscons: *** [/tmp/tmpylj4p0t3/ufbt/build/wifi_deauther_v2/scenes/wifi_deauther_scene_console_output.o] Error 1\nscons: *** [/tmp/tmpylj4p0t3/ufbt/build/wifi_deauther_v2/scenes/wifi_deauther_scene_start.o] Error 1\nIn file included from /tmp/tmpz6k4wbb3/wifi_deauther_v2/scenes/wifi_deauther_scene_text_input.c:1:\n/tmp/tmpz6k4wbb3/wifi_deauther_v2/scenes/../wifi_deauther_app_i.h:15:10: fatal error: cfw/cfw.h: No such file or directory\n   15 | #include <cfw/cfw.h>\n      |          ^~~~~~~~~~~\ncompilation terminated.\nscons: *** [/tmp/tmpylj4p0t3/ufbt/build/wifi_deauther_v2/scenes/wifi_deauther_scene_text_input.o] Error 1\nIn file included from /tmp/tmpz6k4wbb3/wifi_deauther_v2/wifi_deauther_app.c:1:\n/tmp/tmpz6k4wbb3/wifi_deauther_v2/wifi_deauther_app_i.h:15:10: fatal error: cfw/cfw.h: No such file or directory\n   15 | #include <cfw/cfw.h>\n      |          ^~~~~~~~~~~\ncompilation terminated.\nscons: *** [/tmp/tmpylj4p0t3/ufbt/build/wifi_deauther_v2/wifi_deauther_app.o] Error 1\n"
+  },
+  {
+   "id": "wifi_marauder",
+   "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+   "reason": "sestaveni selhalo: scenes/wifi_marauder_scene_log_viewer.c\n\tCC\t/tmp/tmpd18o5vhv/wifi_marauder/script/menu/wifi_marauder_script_stage_menu_scan.c\n\tCC\t/tmp/tmpd18o5vhv/wifi_marauder/script/wifi_marauder_script_executor.c\n\tCC\t/tmp/tmpd18o5vhv/wifi_marauder/scenes/wifi_marauder_scene_settings_init.c\n\tCC\t/tmp/tmpd18o5vhv/wifi_marauder/scenes/wifi_marauder_scene_script_edit_list.c\n\tCC\t/tmp/tmpd18o5vhv/wifi_marauder/script/menu/wifi_marauder_script_stage_menu_sniffdeauth.c\n\tCC\t/tmp/tmpd18o5vhv/wifi_marauder/wifi_marauder_ep.c\n\tCC\t/tmp/tmpd18o5vhv/wifi_marauder/scenes/wifi_marauder_scene_text_input.c\n\tCC\t/tmp/tmpd18o5vhv/wifi_marauder/scenes/wifi_marauder_scene_script_settings.c\n\tCC\t/tmp/tmpd18o5vhv/wifi_marauder/script/menu/wifi_marauder_script_stage_menu_sniffpwn.c\n/tmp/tmpd18o5vhv/wifi_marauder/scenes/wifi_marauder_scene_text_input.c: In function 'wifi_marauder_scene_text_input_on_enter':\n/tmp/tmpd18o5vhv/wifi_marauder/scenes/wifi_marauder_scene_text_input.c:106:5: error: implicit declaration of function 'text_input_show_illegal_symbols' [-Werror=implicit-function-declaration]\n  106 |     text_input_show_illegal_symbols(text_input, true);\n      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n\tCC\t/tmp/tmpd18o5vhv/wifi_marauder/script/menu/wifi_marauder_script_stage_menu_beaconap.c\ncc1: all warnings being treated as errors\n\tCC\t/tmp/tmpd18o5vhv/wifi_marauder/script/menu/wifi_marauder_script_stage_menu_deauth.c\nscons: *** [/tmp/tmpylj4p0t3/ufbt/build/wifi_marauder/scenes/wifi_marauder_scene_text_input.o] Error 1\n"
+  },
+  {
+   "id": "zeroflasher360",
+   "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+   "reason": "sestaveni selhalo: scons: Entering directory `/tmp/tmp05nv68p8/ufbt/current/scripts/ufbt'\n\tCC\t/tmp/tmp42gudwak/zeroflasher360/zeroflasher360/zeroflasher360.c\n\tCC\t/tmp/tmp42gudwak/zeroflasher360/zeroflasher360/zf_files.c\n\tCC\t/tmp/tmp42gudwak/zeroflasher360/zeroflasher360/zf_probe.c\n\tCC\t/tmp/tmp42gudwak/zeroflasher360/zeroflasher360/zf_import.c\n/tmp/tmp42gudwak/zeroflasher360/zeroflasher360/zf_files.c: In function 'zf_rename_backup':\n/tmp/tmp42gudwak/zeroflasher360/zeroflasher360/zf_files.c:152:22: error: implicit declaration of function 'storage_common_rename_safe'; did you mean 'storage_common_rename'? [-Werror=implicit-function-declaration]\n  152 |     FS_Error moved = storage_common_rename_safe(s, old, dest);\n      |                      ^~~~~~~~~~~~~~~~~~~~~~~~~~\n      |                      storage_common_rename\n\tCC\t/tmp/tmp42gudwak/zeroflasher360/zeroflasher360/zf_compare.c\n\tCC\t/tmp/tmp42gudwak/zeroflasher360/zeroflasher360/zf_checks.c\n\tCC\t/tmp/tmp42gudwak/zeroflasher360/zeroflasher360/zf_uart.c\ncc1: all warnings being treated as errors\nscons: *** [/tmp/tmp05nv68p8/ufbt/build/zeroflasher360/zeroflasher360/zf_files.o] Error 1\n"
+  },
+  {
+   "id": "archive_browser",
+   "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+   "reason": "sestaveni selhalo: er/archive_i.h:6:10: fatal error: gui/gui_i.h: No such file or directory\n    6 | #include <gui/gui_i.h>\n      |          ^~~~~~~~~~~~~\ncompilation terminated.\nscons: *** [/tmp/tmp05nv68p8/ufbt/build/archive_browser/archive.o] Error 1\nIn file included from /tmp/tmpgdqwjuao/archive_browser/helpers/archive_launch.h:3,\n                 from /tmp/tmpgdqwjuao/archive_browser/helpers/archive_launch.c:1:\n/tmp/tmpgdqwjuao/archive_browser/helpers/archive_files.h:8:10: fatal error: cfw/cfw.h: No such file or directory\n    8 | #include <cfw/cfw.h>\n      |          ^~~~~~~~~~~\ncompilation terminated.\nIn file included from /tmp/tmpgdqwjuao/archive_browser/helpers/archive_apps.h:3,\n                 from /tmp/tmpgdqwjuao/archive_browser/helpers/archive_apps.c:1:\n/tmp/tmpgdqwjuao/archive_browser/helpers/archive_files.h:8:10: fatal error: cfw/cfw.h: No such file or directory\n    8 | #include <cfw/cfw.h>\n      |          ^~~~~~~~~~~\ncompilation terminated.\nscons: *** [/tmp/tmp05nv68p8/ufbt/build/archive_browser/helpers/archive_launch.o] Error 1\nscons: *** [/tmp/tmp05nv68p8/ufbt/build/archive_browser/helpers/archive_apps.o] Error 1\nIn file included from /tmp/tmpgdqwjuao/archive_browser/helpers/archive_browser.c:1:\n/tmp/tmpgdqwjuao/archive_browser/helpers/archive_files.h:8:10: fatal error: cfw/cfw.h: No such file or directory\n    8 | #include <cfw/cfw.h>\n      |          ^~~~~~~~~~~\ncompilation terminated.\nscons: *** [/tmp/tmp05nv68p8/ufbt/build/archive_browser/helpers/archive_browser.o] Error 1\n"
+  },
+  {
+   "id": "nice_o_code",
+   "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+   "reason": "sestaveni selhalo: scons: Entering directory `/tmp/tmp05nv68p8/ufbt/current/scripts/ufbt'\n\tCC\t/tmp/tmpv3pzsxp1/nice_o_code/helpers/radio_device_loader.c\n\tCC\t/tmp/tmpv3pzsxp1/nice_o_code/raw/nice_o_raw.c\n\tICONS\t/tmp/tmp05nv68p8/ufbt/build/nice_o_code/nice_o_code_icons.c\n\tCDB\t/tmp/tmpv3pzsxp1/nice_o_code/.vscode/compile_commands.json\n\tCC\t/tmp/tmp05nv68p8/ufbt/build/nice_o_code/nice_o_code_icons.c\n\tCC\t/tmp/tmpv3pzsxp1/nice_o_code/nice_o_code.c\n/tmp/tmpv3pzsxp1/nice_o_code/nice_o_code.c:33:10: fatal error: lib/subghz/protocols/protocol_items.h: No such file or directory\n   33 | #include <lib/subghz/protocols/protocol_items.h>\n      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\ncompilation terminated.\nscons: *** [/tmp/tmp05nv68p8/ufbt/build/nice_o_code/nice_o_code.o] Error 1\n"
+  },
+  {
+   "id": "secplus_pin",
+   "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+   "reason": "sestaveni selhalo: scons: Entering directory `/tmp/tmp05nv68p8/ufbt/current/scripts/ufbt'\n\tCC\t/tmp/tmppag6wpck/secplus_pin/helpers/radio_device_loader.c\n\tICONS\t/tmp/tmp05nv68p8/ufbt/build/secplus_pin/secplus_pin_icons.c\n\tCC\t/tmp/tmppag6wpck/secplus_pin/secplus_pin_radio.c\n\tCDB\t/tmp/tmppag6wpck/secplus_pin/.vscode/compile_commands.json\n\tCC\t/tmp/tmp05nv68p8/ufbt/build/secplus_pin/secplus_pin_icons.c\n\tCC\t/tmp/tmppag6wpck/secplus_pin/secplus_pin.c\nIn file included from /tmp/tmppag6wpck/secplus_pin/secplus_pin_radio.c:1:\n/tmp/tmppag6wpck/secplus_pin/secplus_pin_radio.h:7:10: fatal error: lib/subghz/protocols/protocol_items.h: No such file or directory\n    7 | #include <lib/subghz/protocols/protocol_items.h>\n      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\ncompilation terminated.\nscons: *** [/tmp/tmp05nv68p8/ufbt/build/secplus_pin/secplus_pin_radio.o] Error 1\nIn file included from /tmp/tmppag6wpck/secplus_pin/secplus_pin.c:19:\n/tmp/tmppag6wpck/secplus_pin/secplus_pin_radio.h:7:10: fatal error: lib/subghz/protocols/protocol_items.h: No such file or directory\n    7 | #include <lib/subghz/protocols/protocol_items.h>\n      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\ncompilation terminated.\nscons: *** [/tmp/tmp05nv68p8/ufbt/build/secplus_pin/secplus_pin.o] Error 1\n"
+  },
+  {
+   "id": "seed_capturer",
+   "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+   "reason": "sestaveni selhalo: scons: Entering directory `/tmp/tmp05nv68p8/ufbt/current/scripts/ufbt'\n\tCC\t/tmp/tmpnaejjv4w/seed_capturer/helpers/radio_device_loader.c\n\tCC\t/tmp/tmpnaejjv4w/seed_capturer/raw/seed_raw.c\n\tICONS\t/tmp/tmp05nv68p8/ufbt/build/seed_capturer/seed_capturer_icons.c\n\tCDB\t/tmp/tmpnaejjv4w/seed_capturer/.vscode/compile_commands.json\n\tCC\t/tmp/tmp05nv68p8/ufbt/build/seed_capturer/seed_capturer_icons.c\n\tCC\t/tmp/tmpnaejjv4w/seed_capturer/seed_capturer.c\n/tmp/tmpnaejjv4w/seed_capturer/seed_capturer.c:29:10: fatal error: lib/subghz/protocols/protocol_items.h: No such file or directory\n   29 | #include <lib/subghz/protocols/protocol_items.h>\n      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\ncompilation terminated.\nscons: *** [/tmp/tmp05nv68p8/ufbt/build/seed_capturer/seed_capturer.o] Error 1\n"
+  },
+  {
+   "id": "nearby_files",
+   "repository": "Stichoza/flipper-nearby-files",
+   "reason": "sestaveni selhalo: scons: Entering directory `/tmp/tmp05nv68p8/ufbt/current/scripts/ufbt'\n\tCC\t/tmp/tmp1ynimzyc/nearby_files/scenes/nearby_files_scene.c\n\tCC\t/tmp/tmp1ynimzyc/nearby_files/scenes/nearby_files_scene_about.c\n\tCC\t/tmp/tmp1ynimzyc/nearby_files/scenes/nearby_files_scene_add_gps.c\n\tCC\t/tmp/tmp1ynimzyc/nearby_files/scenes/nearby_files_scene_file_list.c\n\tCC\t/tmp/tmp1ynimzyc/nearby_files/scenes/nearby_files_scene_gps_baudrate.c\n\tCC\t/tmp/tmp1ynimzyc/nearby_files/scenes/nearby_files_scene_menu.c\n\tCC\t/tmp/tmp1ynimzyc/nearby_files/scenes/nearby_files_scene_start.c\n\tICONS\t/tmp/tmp05nv68p8/ufbt/build/nearby_files/nearby_files_icons.c\n\tCC\t/tmp/tmp1ynimzyc/nearby_files/gps_reader.c\n/tmp/tmp1ynimzyc/nearby_files/gps_reader.c:2:10: fatal error: minmea.h: No such file or directory\n    2 | #include <minmea.h>\n      |          ^~~~~~~~~~\ncompilation terminated.\nscons: *** [/tmp/tmp05nv68p8/ufbt/build/nearby_files/gps_reader.o] Error 1\n"
+  },
+  {
+   "id": "passy",
+   "repository": "bettse/passy",
+   "reason": "sestaveni selhalo: scons: Entering directory `/tmp/tmp05nv68p8/ufbt/current/scripts/ufbt'\n\tCC\t/tmp/tmpr8qfsyqf/passy/scenes/passy_scene.c\n\tICONS\t/tmp/tmp05nv68p8/ufbt/build/passy/passy_icons.c\n\tCC\t/tmp/tmpr8qfsyqf/passy/bsearch.c\n\tCC\t/tmp/tmpr8qfsyqf/passy/memmem.c\n\tCC\t/tmp/tmpr8qfsyqf/passy/passy_common.c\n\tCC\t/tmp/tmpr8qfsyqf/passy/secure_messaging.c\n\tCC\t/tmp/tmpr8qfsyqf/passy/lib/asn1/Application1.c\n\tCC\t/tmp/tmp05nv68p8/ufbt/build/passy/passy_icons.c\n\tCC\t/tmp/tmpr8qfsyqf/passy/scenes/passy_scene_adv_warning.c\n\tCC\t/tmp/tmpr8qfsyqf/passy/scenes/passy_scene_auth_menu.c\n\tCC\t/tmp/tmpr8qfsyqf/passy/scenes/passy_scene_passport_number_input.c\n\tCC\t/tmp/tmpr8qfsyqf/passy/scenes/passy_scene_main_menu.c\n\tCC\t/tmp/tmpr8qfsyqf/passy/scenes/passy_scene_delete.c\n\tCC\t/tmp/tmpr8qfsyqf/passy/passy_reader.c\n\tCC\t/tmp/tmpr8qfsyqf/passy/scenes/passy_scene_known_issues.c\n\tCC\t/tmp/tmpr8qfsyqf/passy/scenes/passy_scene_delete_success.c\n\tCC\t/tmp/tmpr8qfsyqf/passy/scenes/passy_scene_read_success.c\n/tmp/tmpr8qfsyqf/passy/passy_reader.c: In function 'passy_reader_poller_callback':\n/tmp/tmpr8qfsyqf/passy/passy_reader.c:617:13: error: enumeration value 'Iso14443_4aErrorSendExtra' not handled in switch [-Werror=switch]\n  617 |             switch(error) {\n      |             ^~~~~~\n\tCC\t/tmp/tmpr8qfsyqf/passy/scenes/passy_scene_doe_input.c\n\tCC\t/tmp/tmpr8qfsyqf/passy/scenes/passy_scene_read_error.c\ncc1: all warnings being treated as errors\nscons: *** [/tmp/tmp05nv68p8/ufbt/build/passy/passy_reader.o] Error 1\n"
+  },
+  {
+   "id": "air_arkanoid",
+   "repository": "flipperdevices/flipperzero-good-faps",
+   "reason": "sestaveni selhalo: kanoid/fonts/fonts.c\n\tCC\t/tmp/tmp2o7cmcp_/air_arkanoid/levels/level_game.c\n\tCC\t/tmp/tmp2o7cmcp_/air_arkanoid/levels/level_menu.c\n\tCC\t/tmp/tmp2o7cmcp_/air_arkanoid/levels/level_message.c\nIn file included from /tmp/tmp2o7cmcp_/air_arkanoid/levels/level_game.h:2,\n                 from /tmp/tmp2o7cmcp_/air_arkanoid/levels/level_game.c:1:\n/tmp/tmp2o7cmcp_/air_arkanoid/levels/../game.h:2:10: fatal error: engine/engine.h: No such file or directory\n    2 | #include \"engine/engine.h\"\n      |          ^~~~~~~~~~~~~~~~~\ncompilation terminated.\nIn file included from /tmp/tmp2o7cmcp_/air_arkanoid/levels/level_menu.h:2,\n                 from /tmp/tmp2o7cmcp_/air_arkanoid/levels/level_menu.c:1:\n/tmp/tmp2o7cmcp_/air_arkanoid/levels/../game.h:2:10: fatal error: engine/engine.h: No such file or directory\n    2 | #include \"engine/engine.h\"\n      |          ^~~~~~~~~~~~~~~~~\ncompilation terminated.\nscons: *** [/tmp/tmpmbxp6g_g/ufbt/build/air_arkanoid/levels/level_menu.o] Error 1\nscons: *** [/tmp/tmpmbxp6g_g/ufbt/build/air_arkanoid/levels/level_game.o] Error 1\nIn file included from /tmp/tmp2o7cmcp_/air_arkanoid/levels/level_message.h:2,\n                 from /tmp/tmp2o7cmcp_/air_arkanoid/levels/level_message.c:2:\n/tmp/tmp2o7cmcp_/air_arkanoid/levels/../game.h:2:10: fatal error: engine/engine.h: No such file or directory\n    2 | #include \"engine/engine.h\"\n      |          ^~~~~~~~~~~~~~~~~\ncompilation terminated.\nscons: *** [/tmp/tmpmbxp6g_g/ufbt/build/air_arkanoid/levels/level_message.o] Error 1\n"
+  },
+  {
+   "id": "air_mouse",
+   "repository": "ginkage/FlippAirMouse",
+   "reason": "sestaveni selhalo: \nscons: *** No sources gathered for private library FlipperApplication.Library(name='lsm6ds3tr-api', fap_include_paths=['.'], sources=['*.c*'], cflags=['-Wno-error'], cdefines=[], cincludes=[])\nFile \"/tmp/tmpmbxp6g_g/ufbt/current/scripts/fbt_tools/fbt_extapps.py\", line 129, in _build_private_lib\nscons: Entering directory `/tmp/tmpmbxp6g_g/ufbt/current/scripts/ufbt'\n"
+  },
+  {
+   "id": "stepcounter",
+   "repository": "grugnoymeme/flipperzero-StepCounter-fap",
+   "reason": "sestaveni selhalo: scons: Entering directory `/tmp/tmpmbxp6g_g/ufbt/current/scripts/ufbt'\n\tCC\t/tmp/tmpzn2z94g1/stepcounter/stepcounter.c\n\tCDB\t/tmp/tmpzn2z94g1/stepcounter/.vscode/compile_commands.json\n/tmp/tmpzn2z94g1/stepcounter/stepcounter.c: In function 'step_counter_app':\n/tmp/tmpzn2z94g1/stepcounter/stepcounter.c:113:45: error: passing argument 2 of 'view_port_input_callback_set' from incompatible pointer type [-Werror=incompatible-pointer-types]\n  113 |     view_port_input_callback_set(view_port, input_callback, stepContext->queue);\n      |                                             ^~~~~~~~~~~~~~\n      |                                             |\n      |                                             void (*)(InputEvent *, FuriMessageQueue *) {aka void (*)(InputEvent *, struct FuriMessageQueue *)}\nIn file included from /tmp/tmpmbxp6g_g/ufbt/current/sdk_headers/f7_sdk/applications/services/gui/gui.h:8,\n                 from /tmp/tmpzn2z94g1/stepcounter/stepcounter.c:5:\n/tmp/tmpmbxp6g_g/ufbt/current/sdk_headers/f7_sdk/applications/services/gui/view_port.h:100:27: note: expected 'ViewPortInputCallback' {aka 'void (*)(InputEvent *, void *)'} but argument is of type 'void (*)(InputEvent *, FuriMessageQueue *)' {aka 'void (*)(InputEvent *, struct FuriMessageQueue *)'}\n  100 |     ViewPortInputCallback callback,\n      |     ~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~\ncc1: all warnings being treated as errors\nscons: *** [/tmp/tmpmbxp6g_g/ufbt/build/stepcounter/stepcounter.o] Error 1\n"
+  },
+  {
+   "id": "quadrastic",
+   "repository": "ivanbarsukov/flipperzero-quadrastic",
+   "reason": "sestaveni selhalo: /input_converter.c\n\tCC\t/tmp/tmp33rd4c96/quadrastic/src/gui_bridge/view_module_descriptions.c\n\tCC\t/tmp/tmp33rd4c96/quadrastic/src/gui_bridge/view_module_entity.c\n\tCC\t/tmp/tmp33rd4c96/quadrastic/src/levels/level_about/about_entity.c\nIn file included from /tmp/tmp33rd4c96/quadrastic/src/gui_bridge/view_module_entity.c:18:\n/tmp/tmp33rd4c96/quadrastic/src/gui_bridge/view_module_entity.h:20:10: fatal error: src/engine/entity.h: No such file or directory\n   20 | #include \"src/engine/entity.h\"\n      |          ^~~~~~~~~~~~~~~~~~~~~\ncompilation terminated.\nscons: *** [/tmp/tmpmbxp6g_g/ufbt/build/quadrastic/src/gui_bridge/view_module_entity.o] Error 1\nIn file included from /tmp/tmp33rd4c96/quadrastic/src/levels/level_about/about_entity.c:18:\n/tmp/tmp33rd4c96/quadrastic/src/levels/level_about/about_entity.h:20:10: fatal error: src/engine/entity.h: No such file or directory\n   20 | #include \"src/engine/entity.h\"\n      |          ^~~~~~~~~~~~~~~~~~~~~\ncompilation terminated.\nscons: *** [/tmp/tmpmbxp6g_g/ufbt/build/quadrastic/src/levels/level_about/about_entity.o] Error 1\nIn file included from /tmp/tmp33rd4c96/quadrastic/src/gui_bridge/input_converter.c:18:\n/tmp/tmp33rd4c96/quadrastic/src/gui_bridge/input_converter.h:24:10: fatal error: src/engine/game_engine.h: No such file or directory\n   24 | #include \"src/engine/game_engine.h\"\n      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~\ncompilation terminated.\nscons: *** [/tmp/tmpmbxp6g_g/ufbt/build/quadrastic/src/gui_bridge/input_converter.o] Error 1\n"
+  },
+  {
+   "id": "air_labyrinth",
+   "repository": "jamisonderek/flipper-zero-tutorials",
+   "reason": "sestaveni selhalo: scons: Entering directory `/tmp/tmpmbxp6g_g/ufbt/current/scripts/ufbt'\n\tCC\t/tmp/tmp9seq894c/air_labyrinth/game.c\n\tCDB\t/tmp/tmp9seq894c/air_labyrinth/.vscode/compile_commands.json\nIn file included from /tmp/tmp9seq894c/air_labyrinth/game.c:12:\n/tmp/tmp9seq894c/air_labyrinth/game.h:2:10: fatal error: engine/engine.h: No such file or directory\n    2 | #include \"engine/engine.h\"\n      |          ^~~~~~~~~~~~~~~~~\ncompilation terminated.\nscons: *** [/tmp/tmpmbxp6g_g/ufbt/build/air_labyrinth/game.o] Error 1\n"
+  },
+  {
+   "id": "pokemon",
+   "repository": "kbembedded/Flipper-Zero-Game-Boy-Pokemon-Trading",
+   "reason": "sestaveni selhalo: \nscons: *** No sources gathered for private library FlipperApplication.Library(name='flipper-gblink', fap_include_paths=['gblink/include', './'], sources=['gblink/*.c'], cflags=[], cdefines=[], cincludes=[])\nFile \"/tmp/tmpmbxp6g_g/ufbt/current/scripts/fbt_tools/fbt_extapps.py\", line 129, in _build_private_lib\nscons: Entering directory `/tmp/tmpmbxp6g_g/ufbt/current/scripts/ufbt'\n"
+  },
+  {
+   "id": "flipper_gb_printer",
+   "repository": "kbembedded/flipper-gb-printer",
+   "reason": "sestaveni selhalo: \nscons: *** No sources gathered for private library FlipperApplication.Library(name='flipper-gblink', fap_include_paths=['.'], sources=['*.c*'], cflags=[], cdefines=[], cincludes=[])\nFile \"/tmp/tmpmbxp6g_g/ufbt/current/scripts/fbt_tools/fbt_extapps.py\", line 129, in _build_private_lib\nscons: Entering directory `/tmp/tmpmbxp6g_g/ufbt/current/scripts/ufbt'\n"
+  },
+  {
+   "id": "401_digilab",
+   "repository": "lab-401/fzDigiLab",
+   "reason": "adresar aplikace chybi"
+  },
+  {
+   "id": "access_audit",
+   "repository": "matthewkayne/flipper-access-audit",
+   "reason": "sestaveni selhalo: scons: Entering directory `/tmp/tmp1snd185j/ufbt/current/scripts/ufbt'\n\tCC\t/tmp/tmpuq2t8b8y/access_audit/core/iclass_provider.c\n\tCC\t/tmp/tmpuq2t8b8y/access_audit/core/observation_provider.c\n\tCC\t/tmp/tmpuq2t8b8y/access_audit/core/report.c\n\tCC\t/tmp/tmpuq2t8b8y/access_audit/core/rfid_provider.c\n/tmp/tmpuq2t8b8y/access_audit/core/rfid_provider.c: In function 'lfrfid_protocol_to_card_type':\n/tmp/tmpuq2t8b8y/access_audit/core/rfid_provider.c:24:10: error: 'LFRFIDProtocolEM410032' undeclared (first use in this function); did you mean 'LFRFIDProtocolEM4100_32'?\n   24 |     case LFRFIDProtocolEM410032:\n      |          ^~~~~~~~~~~~~~~~~~~~~~\n      |          LFRFIDProtocolEM4100_32\n/tmp/tmpuq2t8b8y/access_audit/core/rfid_provider.c:24:10: note: each undeclared identifier is reported only once for each function it appears in\n/tmp/tmpuq2t8b8y/access_audit/core/rfid_provider.c:25:10: error: 'LFRFIDProtocolEM410016' undeclared (first use in this function); did you mean 'LFRFIDProtocolEM4100_16'?\n   25 |     case LFRFIDProtocolEM410016:\n      |          ^~~~~~~~~~~~~~~~~~~~~~\n      |          LFRFIDProtocolEM4100_16\nscons: *** [/tmp/tmp1snd185j/ufbt/build/access_audit/core/rfid_provider.o] Error 1\n"
+  },
+  {
+   "id": "secret_toggle",
+   "repository": "nostrumuva/secret_toggle",
+   "reason": "sestaveni selhalo: xjp_r2z/secret_toggle/util.c\n\tCDB\t/tmp/tmprxjp_r2z/secret_toggle/.vscode/compile_commands.json\n\tCC\t/tmp/tmp1snd185j/ufbt/build/secret_toggle/secret_toggle_icons.c\n/tmp/tmprxjp_r2z/secret_toggle/secret_toggle.c: In function 'secret_toggle_app':\n/tmp/tmprxjp_r2z/secret_toggle/secret_toggle.c:273:51: error: passing argument 2 of 'view_port_input_callback_set' from incompatible pointer type [-Werror=incompatible-pointer-types]\n  273 |         view_port_input_callback_set(newViewPort, input_callback, newFuriMessageQueue);\n      |                                                   ^~~~~~~~~~~~~~\n      |                                                   |\n      |                                                   void (*)(InputEvent *, FuriMessageQueue *) {aka void (*)(InputEvent *, struct FuriMessageQueue *)}\nIn file included from /tmp/tmp1snd185j/ufbt/current/sdk_headers/f7_sdk/applications/services/gui/gui.h:8,\n                 from /tmp/tmprxjp_r2z/secret_toggle/secret_toggle.c:10:\n/tmp/tmp1snd185j/ufbt/current/sdk_headers/f7_sdk/applications/services/gui/view_port.h:100:27: note: expected 'ViewPortInputCallback' {aka 'void (*)(InputEvent *, void *)'} but argument is of type 'void (*)(InputEvent *, FuriMessageQueue *)' {aka 'void (*)(InputEvent *, struct FuriMessageQueue *)'}\n  100 |     ViewPortInputCallback callback,\n      |     ~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~\ncc1: all warnings being treated as errors\nscons: *** [/tmp/tmp1snd185j/ufbt/build/secret_toggle/secret_toggle.o] Error 1\n"
+  },
+  {
+   "id": "upython",
+   "repository": "ofabel/mp-flipper",
+   "reason": "sestaveni selhalo: \nscons: *** No sources gathered for private library FlipperApplication.Library(name='micropython', fap_include_paths=['.'], sources=['*.c*'], cflags=['-Wno-error', '-w', '-mcpu=cortex-m4', '-mfloat-abi=hard', '-mfpu=fpv4-sp-d16', '-mthumb', '-fsingle-precision-constant', '-fno-math-errno'], cdefines=[], cincludes=['.'])\nFile \"/tmp/tmp1snd185j/ufbt/current/scripts/fbt_tools/fbt_extapps.py\", line 129, in _build_private_lib\nscons: Entering directory `/tmp/tmp1snd185j/ufbt/current/scripts/ufbt'\n"
+  },
+  {
+   "id": "lightmeter",
+   "repository": "oleksiikutuzov/flipperzero-lightmeter",
+   "reason": "sestaveni selhalo: scons: Entering directory `/tmp/tmp1snd185j/ufbt/current/scripts/ufbt'\n\tCC\t/tmp/tmplpgk_w34/lightmeter/gui/scenes/config/lightmeter_scene.c\n\tICONS\t/tmp/tmp1snd185j/ufbt/build/lightmeter/lightmeter_icons.c\n\tCC\t/tmp/tmplpgk_w34/lightmeter/lightmeter_helper.c\nscons: *** [/tmp/tmp1snd185j/ufbt/build/lightmeter/lib/BH1750/BH1750.o] Source `/tmp/tmplpgk_w34/lightmeter/lib/BH1750/BH1750.c' not found, needed by target `/tmp/tmp1snd185j/ufbt/build/lightmeter/lib/BH1750/BH1750.o'.\n"
+  },
+  {
+   "id": "deadzone",
+   "repository": "retrooper/deadzone",
+   "reason": "sestaveni selhalo: scons: Entering directory `/tmp/tmp1snd185j/ufbt/current/scripts/ufbt'\n\tCC\t/tmp/tmpozb0oppp/deadzone/game.c\n\tCC\t/tmp/tmpozb0oppp/deadzone/game_level.c\n\tCC\t/tmp/tmpozb0oppp/deadzone/game_menu.c\n\tCC\t/tmp/tmpozb0oppp/deadzone/genann.c\nIn file included from /tmp/tmpozb0oppp/deadzone/game_menu.c:1:\n/tmp/tmpozb0oppp/deadzone/game_menu.h:2:10: fatal error: engine/engine.h: No such file or directory\n    2 | #include <engine/engine.h>\n      |          ^~~~~~~~~~~~~~~~~\ncompilation terminated.\nscons: *** [/tmp/tmp1snd185j/ufbt/build/deadzone/game_menu.o] Error 1\nIn file included from /tmp/tmpozb0oppp/deadzone/game.c:1:\n/tmp/tmpozb0oppp/deadzone/game.h:3:10: fatal error: engine/game_engine.h: No such file or directory\n    3 | #include <engine/game_engine.h>\n      |          ^~~~~~~~~~~~~~~~~~~~~~\ncompilation terminated.\nIn file included from /tmp/tmpozb0oppp/deadzone/game_level.c:1:\n/tmp/tmpozb0oppp/deadzone/game_level.h:4:10: fatal error: engine/engine.h: No such file or directory\n    4 | #include <engine/engine.h>\n      |          ^~~~~~~~~~~~~~~~~\ncompilation terminated.\nscons: *** [/tmp/tmp1snd185j/ufbt/build/deadzone/game.o] Error 1\nscons: *** [/tmp/tmp1snd185j/ufbt/build/deadzone/game_level.o] Error 1\n"
+  },
+  {
+   "id": "canfdhs",
+   "repository": "serma-safety-security/Flipper-Zero-CAN-FD-HS-SW",
+   "reason": "sestaveni selhalo: s/usb_can_bridge.cpp:148:25: error: expected primary-expression before ')' token\n  148 |         Cli* cli = (Cli*)furi_record_open(RECORD_CLI);\n      |                         ^\n/tmp/tmptpce3hnw/canfdhs/usb_can_bridge.cpp:149:9: error: 'cli_session_close' was not declared in this scope\n  149 |         cli_session_close(cli);\n      |         ^~~~~~~~~~~~~~~~~\n/tmp/tmptpce3hnw/canfdhs/usb_can_bridge.cpp: In function 'int32_t usb_can_worker(void*)':\n/tmp/tmptpce3hnw/canfdhs/usb_can_bridge.cpp:317:5: error: 'Cli' was not declared in this scope\n  317 |     Cli* cli = (Cli*)furi_record_open(RECORD_CLI);\n      |     ^~~\n/tmp/tmptpce3hnw/canfdhs/usb_can_bridge.cpp:317:10: error: 'cli' was not declared in this scope\n  317 |     Cli* cli = (Cli*)furi_record_open(RECORD_CLI);\n      |          ^~~\n/tmp/tmptpce3hnw/canfdhs/usb_can_bridge.cpp:317:21: error: expected primary-expression before ')' token\n  317 |     Cli* cli = (Cli*)furi_record_open(RECORD_CLI);\n      |                     ^\n/tmp/tmptpce3hnw/canfdhs/usb_can_bridge.cpp:318:28: error: 'cli_vcp' was not declared in this scope; did you mean 'CliVcp'?\n  318 |     cli_session_open(cli, &cli_vcp);\n      |                            ^~~~~~~\n      |                            CliVcp\n/tmp/tmptpce3hnw/canfdhs/usb_can_bridge.cpp:318:5: error: 'cli_session_open' was not declared in this scope\n  318 |     cli_session_open(cli, &cli_vcp);\n      |     ^~~~~~~~~~~~~~~~\nscons: *** [/tmp/tmp1snd185j/ufbt/build/canfdhs/usb_can_bridge.o] Error 1\n"
+  },
+  {
+   "id": "smack_my_dolphin_up",
+   "repository": "siberianbot/smack-my-dolphin-up",
+   "reason": "sestaveni selhalo: scons: Entering directory `/tmp/tmp1snd185j/ufbt/current/scripts/ufbt'\n\tCC\t/tmp/tmpw6vk3yd_/smack_my_dolphin_up/smack_my_dolphin_up.c\n\tCDB\t/tmp/tmpw6vk3yd_/smack_my_dolphin_up/.vscode/compile_commands.json\n/tmp/tmpw6vk3yd_/smack_my_dolphin_up/smack_my_dolphin_up.c: In function 'reset':\n/tmp/tmpw6vk3yd_/smack_my_dolphin_up/smack_my_dolphin_up.c:84:5: error: too few arguments to function 'power_reboot'\n   84 |     power_reboot(PowerBootModeNormal);\n      |     ^~~~~~~~~~~~\nIn file included from /tmp/tmpw6vk3yd_/smack_my_dolphin_up/smack_my_dolphin_up.c:3:\n/tmp/tmp1snd185j/ufbt/current/sdk_headers/f7_sdk/applications/services/power/power_service/power.h:70:6: note: declared here\n   70 | void power_reboot(Power* power, PowerBootMode mode);\n      |      ^~~~~~~~~~~~\nscons: *** [/tmp/tmp1snd185j/ufbt/build/smack_my_dolphin_up/smack_my_dolphin_up.o] Error 1\n"
+  }
+ ],
+ "skipped": [
+  {
+   "id": "401_light_msg",
+   "repository": "lab-401/fzLightMessenger",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "arduventure",
+   "repository": "apfxtech/FlipperArduventure",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "brainy",
+   "repository": "deya-eldeen/flipperzero-brainy",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "bzzbzz",
+   "repository": "ikiruneo/bzzbzz",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "camera_suite",
+   "repository": "CodyTolene/Flipper-Zero-Camera-Suite",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "can_tools",
+   "repository": "MatthewKuKanich/FlipperCANTools",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "clock_o_dial",
+   "repository": "ManeFunction/clock-o-dial--fz",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "co2_logger",
+   "repository": "harryob2/co2_logger",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "cobalt_dungeon_zero",
+   "repository": "tlhunter/cobalt-dungeon-lite",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "dfc",
+   "repository": "cindersocket/dfc-flipper",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "digital_kaleidoscope",
+   "repository": "JamesR555/digital_kaleidoscope",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "dolphin_dash",
+   "repository": "rasulkireev/dolphin-dash",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "dvd_screensaver",
+   "repository": "shantih19/flipper_dvd_screensaver",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "elementis_zeta",
+   "repository": "jahziel1/Elementis-Zeta",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "fcom",
+   "repository": "TylerWilley/flipper-f-com",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "fighterjet",
+   "repository": "Erbonator3000/flipper-fighter-jet",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "findmy",
+   "repository": "MatthewKuKanich/FindMyFlipper",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "flip_downloader",
+   "repository": "jblanked/FlipDownloader",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "flip_gemini",
+   "repository": "jblanked/FlipGemini",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "flip_library",
+   "repository": "jblanked/FlipLibrary",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "flip_map",
+   "repository": "jblanked/FlipMap",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "flip_social",
+   "repository": "jblanked/FlipSocial",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "flip_telegram",
+   "repository": "jblanked/FlipTelegram",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "flip_trader",
+   "repository": "jblanked/FlipTrader",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "flip_weather",
+   "repository": "jblanked/FlipWeather",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "flip_wifi",
+   "repository": "jblanked/FlipWiFi",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "flipper_avocado_zero",
+   "repository": "Endika/flipper-avocado-zero",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "flipper_blinker",
+   "repository": "T3chieJack/FlipperBlinker",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "flipper_habit_flow",
+   "repository": "Endika/flipper-habit-flow",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "flipper_http",
+   "repository": "jblanked/FlipperHTTP-App",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "flipper_hyper_focus_calc",
+   "repository": "Endika/flipper-hyper-focus-calc",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "flipper_impostor_game",
+   "repository": "Endika/flipper-impostor-game",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "flipper_prime_factors",
+   "repository": "gbritoda/flipper0-prime_factors",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "flipper_share",
+   "repository": "lomalkin/flipper-zero-apps",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "flipper_share_ir",
+   "repository": "lomalkin/flipper-zero-apps",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "flipper_share_nfc",
+   "repository": "lomalkin/flipper-zero-apps",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "flipper_trivia_zero",
+   "repository": "Endika/flipper-trivia-zero",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "flipper_tutu",
+   "repository": "Endika/flipper-tutu",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "flipper_xremote",
+   "repository": "kala13x/flipper-xremote",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "flipperscope",
+   "repository": "anfractuosity/flipperscope",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "flippy_road",
+   "repository": "rkilpadi/flippy-road",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "fzreader",
+   "repository": "Leptopt1los/fzreader",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "gbhobbytech_sh1106_test",
+   "repository": "gbhobbytech/ssd1306_test",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "gemini_ia",
+   "repository": "d4rks1d33/Gemini-Flipper",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "ghost_esp",
+   "repository": "GhostESP-Revival/GhostESP-FlipperCompanion",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "ghouls",
+   "repository": "jblanked/Ghouls-Flipper",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "hotspot_arcade",
+   "repository": "tarikbc/hotspot-arcade",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "iconedit",
+   "repository": "rdefeo/iconedit",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "ironwyrm",
+   "repository": "Atompunk78/IRONWYRM",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "jetpack_game",
+   "repository": "timstrasser/flipper-jetpack-game",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "k2_rfid",
+   "repository": "mitchsurp/K2-RFID-Flipper",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "kcline",
+   "repository": "HappyAmos/Flipper_FAPS",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "ldtoypad",
+   "repository": "SegerEnd/Flipper-Zero-LD-Toypad-Emulator",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "magicband_plus_lights",
+   "repository": "Haw8411/magic-band-plus-lights",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "max31855",
+   "repository": "skotopes/flipperzero_max31855",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "mfp_reader",
+   "repository": "Defensor7/flipperzero-mfp-reader",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "mhz19_uart",
+   "repository": "skotopes/flipperzero_mhz19_uart",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "miband_nfc",
+   "repository": "LucaTomei/flipper-miband-nfc-writer",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "mp3_player",
+   "repository": "coolshrimp/flipperzero-mp3-player",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "multi_tally",
+   "repository": "aseypalich1/flipper-multi-counter",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "network_subnet",
+   "repository": "aaumkar/network_subnet",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "nfc_maker",
+   "repository": "Next-Flip/Momentum-Apps",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "nfc_stock_manager",
+   "repository": "Endika/flipper-nfc-stock",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "nrf24channelscanner",
+   "repository": "htotoo/NRF24ChannelScanner",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "p1x_network_defender",
+   "repository": "w84death/network-defender",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "password_manager",
+   "repository": "Rrycbarm/flipperZeroPasswordManager",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "picopass",
+   "repository": "bettse/picopass",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "pinball0",
+   "repository": "rdefeo/pinball0",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "polk_magnifimini_remote",
+   "repository": "varunyellina/flipper-ir-remote-polkmagnifi",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "princeofarabia",
+   "repository": "apfxtech/FlipperPrinceOfArabia",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "quac",
+   "repository": "rdefeo/quac",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "racso_sokoban",
+   "repository": "Racso/fzero-apps",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "racso_ultimate_tic_tac_toe",
+   "repository": "Racso/fzero-apps",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "racso_zero",
+   "repository": "Racso/fzero-apps",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "rs41_tracker",
+   "repository": "yeckel/RS41flipper",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "san_morse",
+   "repository": "sanjorgek/san-morse-flipper",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "simu_hz_monitor",
+   "repository": "aojald/simu-remote-reader",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "skid_city",
+   "repository": "H4W9/SKIDcity_App",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "spaceimpactii985e",
+   "repository": "Erbonator3000/Flipper-Zero-Space-Impact-II",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "ssd1306_test",
+   "repository": "martinbogo/ssd1306_test",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "sub_dup_finder",
+   "repository": "Endika/flipper-sub-dup",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "swimmy_fish",
+   "repository": "Invizabel/fish",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "telink_sws",
+   "repository": "ngxson/flipper-telink",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "tesla_mod",
+   "repository": "hypery11/flipper-tesla-fsd",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "tree_ident",
+   "repository": "fgreil/mitzi-tree-ident",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "usb_midi",
+   "repository": "kribesk/flipper-zero-usb-midi",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "vk_thermo",
+   "repository": "VivoKey/vkthermo-flipper",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "volorsavanna",
+   "repository": "Invizabel/VolorSavanna",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "voltcalc_app",
+   "repository": "HappyAmos/Flipper_FAPS",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "water_sensor_reader",
+   "repository": "MatveyStrelov/flipper-water-sensor",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "web_crawler",
+   "repository": "jblanked/WebCrawler-FlipperZero",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "wolfenduino",
+   "repository": "apfxtech/FlipperWolfenstein",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "xbox_postcode_reader",
+   "repository": "coolshrimp/flipperzero-xbox-post-code-reader",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "xremote",
+   "repository": "leedave/flipper-zero-cross-remote",
+   "reason": "licence nenalezena"
+  },
+  {
+   "id": "zero_buster",
+   "repository": "DonJulve/Zero_Buster",
+   "reason": "licence nenalezena"
+  }
+ ]
+}
