@@ -4643,9 +4643,15 @@
         "status": "pending_license_and_validation",
         "subdir": "source/flipper"
       },
-      "attempts": 0,
+      "attempts": 1,
       "policy": "27ee4d80a634c92b581bc920f3f3100b6d21c46af53705852ff300abc3d51bef",
-      "status": "pending"
+      "publication_allowed": false,
+      "receipt": {
+        "conclusion": "success",
+        "job_id": 155867624552,
+        "run_id": 50514242645
+      },
+      "status": "trial_job_passed"
     },
     "016e8542e8bfcb6a17848d96167646ccba9b926a236eae89c538f0e1ac51947d": {
       "app": {
@@ -5064,9 +5070,15 @@
         "status": "pending_license_and_validation",
         "subdir": "."
       },
-      "attempts": 0,
+      "attempts": 1,
       "policy": "27ee4d80a634c92b581bc920f3f3100b6d21c46af53705852ff300abc3d51bef",
-      "status": "pending"
+      "publication_allowed": false,
+      "receipt": {
+        "conclusion": "failure",
+        "job_id": 155867624540,
+        "run_id": 50514242645
+      },
+      "status": "failed"
     },
     "01abc4ae7e1364ddabbf947f7cc9db8a8638ca46232cae1ff13086fa89696ca0": {
       "app": {
@@ -5380,9 +5392,15 @@
         "status": "pending_license_and_validation",
         "subdir": "applications/external/samsung_ac_remote_full"
       },
-      "attempts": 0,
+      "attempts": 1,
       "policy": "27ee4d80a634c92b581bc920f3f3100b6d21c46af53705852ff300abc3d51bef",
-      "status": "pending"
+      "publication_allowed": false,
+      "receipt": {
+        "conclusion": "success",
+        "job_id": 155867624621,
+        "run_id": 50514242645
+      },
+      "status": "trial_job_passed"
     },
     "01e983687b347e671e6cee309326c648358ea6103ee36e0b4d7b71fb4531ec32": {
       "app": {
@@ -5708,9 +5726,15 @@
         "status": "pending_license_and_validation",
         "subdir": "."
       },
-      "attempts": 0,
+      "attempts": 1,
       "policy": "27ee4d80a634c92b581bc920f3f3100b6d21c46af53705852ff300abc3d51bef",
-      "status": "pending"
+      "publication_allowed": false,
+      "receipt": {
+        "conclusion": "success",
+        "job_id": 155867624555,
+        "run_id": 50514242645
+      },
+      "status": "trial_job_passed"
     },
     "020fde56d608edd9963f26f482a9ea83ed41d191e8f2afa9b32cf6302b2418d3": {
       "app": {
@@ -5724,9 +5748,15 @@
         "status": "pending_license_and_validation",
         "subdir": "applications/external/esp8266_deauth"
       },
-      "attempts": 0,
+      "attempts": 1,
       "policy": "27ee4d80a634c92b581bc920f3f3100b6d21c46af53705852ff300abc3d51bef",
-      "status": "pending"
+      "publication_allowed": false,
+      "receipt": {
+        "conclusion": "failure",
+        "job_id": 155867624603,
+        "run_id": 50514242645
+      },
+      "status": "failed"
     },
     "0213920cb40ff41d65870c871960141e31b17d11f3730f0c59a5117feec1c5a8": {
       "app": {
@@ -5763,9 +5793,15 @@
         "status": "pending_license_and_validation",
         "subdir": "applications/external/sigroam"
       },
-      "attempts": 0,
+      "attempts": 1,
       "policy": "27ee4d80a634c92b581bc920f3f3100b6d21c46af53705852ff300abc3d51bef",
-      "status": "pending"
+      "publication_allowed": false,
+      "receipt": {
+        "conclusion": "success",
+        "job_id": 155867624563,
+        "run_id": 50514242645
+      },
+      "status": "trial_job_passed"
     },
     "021772854feaccda2d1ff003f484440bfcb98019d40ca12fedb93a6b1c8685dd": {
       "app": {
@@ -6545,9 +6581,15 @@
         "status": "pending_license_and_validation",
         "subdir": "Misc/orgasmotron"
       },
-      "attempts": 0,
+      "attempts": 1,
       "policy": "27ee4d80a634c92b581bc920f3f3100b6d21c46af53705852ff300abc3d51bef",
-      "status": "pending"
+      "publication_allowed": false,
+      "receipt": {
+        "conclusion": "success",
+        "job_id": 155867624554,
+        "run_id": 50514242645
+      },
+      "status": "trial_job_passed"
     },
     "0278c873d58f6c5ee2516f812f3af637c2b3892e488e6deb725ee53c140baed3": {
       "app": {
@@ -6601,9 +6643,15 @@
         "status": "pending_license_and_validation",
         "subdir": "applications/external/cell_lab"
       },
-      "attempts": 0,
+      "attempts": 1,
       "policy": "27ee4d80a634c92b581bc920f3f3100b6d21c46af53705852ff300abc3d51bef",
-      "status": "pending"
+      "publication_allowed": false,
+      "receipt": {
+        "conclusion": "success",
+        "job_id": 155867624624,
+        "run_id": 50514242645
+      },
+      "status": "trial_job_passed"
     },
     "02828b9e01bc603772fb62e164fa482ea0f5b7bc9539511b574b6902ea144ffc": {
       "app": {
@@ -6618,9 +6666,15 @@
         "status": "pending_license_and_validation",
         "subdir": "base_pack/arkanoid"
       },
-      "attempts": 0,
+      "attempts": 1,
       "policy": "27ee4d80a634c92b581bc920f3f3100b6d21c46af53705852ff300abc3d51bef",
-      "status": "pending"
+      "publication_allowed": false,
+      "receipt": {
+        "conclusion": "success",
+        "job_id": 155867624547,
+        "run_id": 50514242645
+      },
+      "status": "trial_job_passed"
     },
     "028509da646dab34b7bdf287c12a479732fff88286a2876147e7a2ff19f4bf56": {
       "app": {
@@ -6650,9 +6704,15 @@
         "status": "pending_license_and_validation",
         "subdir": "applications/external/racegame"
       },
-      "attempts": 0,
+      "attempts": 1,
       "policy": "27ee4d80a634c92b581bc920f3f3100b6d21c46af53705852ff300abc3d51bef",
-      "status": "pending"
+      "publication_allowed": false,
+      "receipt": {
+        "conclusion": "success",
+        "job_id": 155867624537,
+        "run_id": 50514242645
+      },
+      "status": "trial_job_passed"
     },
     "028b651d6b70ad69480d29dec225ff40a8aa6bb561dce67380d9844ff5cce9e0": {
       "app": {
@@ -7084,9 +7144,15 @@
         "status": "pending_license_and_validation",
         "subdir": "applications/external/battery_checker"
       },
-      "attempts": 0,
+      "attempts": 1,
       "policy": "27ee4d80a634c92b581bc920f3f3100b6d21c46af53705852ff300abc3d51bef",
-      "status": "pending"
+      "publication_allowed": false,
+      "receipt": {
+        "conclusion": "success",
+        "job_id": 155867624590,
+        "run_id": 50514242645
+      },
+      "status": "trial_job_passed"
     },
     "02bdd05ba4f0e3abfc40f45f564edbc62728019d5a0d2f1d4eb5bc9e3e3b93fb": {
       "app": {
@@ -7477,9 +7543,15 @@
         "status": "pending_license_and_validation",
         "subdir": "flipper/now_playing"
       },
-      "attempts": 0,
+      "attempts": 1,
       "policy": "27ee4d80a634c92b581bc920f3f3100b6d21c46af53705852ff300abc3d51bef",
-      "status": "pending"
+      "publication_allowed": false,
+      "receipt": {
+        "conclusion": "success",
+        "job_id": 155867624626,
+        "run_id": 50514242645
+      },
+      "status": "trial_job_passed"
     },
     "02fba61247f97a9bf42cbc83f7818438403d7fb3085c8e49378aac56b842cb36": {
       "app": {
