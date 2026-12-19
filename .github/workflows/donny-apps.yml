@@ -1,0 +1,111 @@
+name: DONNY BOY CZ - katalog aplikaci
+# Kompiluje aplikace z kompatibilnich zdroju BEZE ZMEN proti SDK posledniho
+# vydani DONNY BOY CZ a zverejnuje je pro Android aplikaci DonnyBoy.
+# Nic se nepreklada ani neupravuje; bere se jen licence povolujici sireni.
+on:
+  workflow_dispatch:
+    inputs:
+      full:
+        description: Sestavit vse znovu, i to, co se nezmenilo
+        type: boolean
+        default: false
+  schedule:
+    - cron: '30 3 * * *'
+  push:
+    branches: [main]
+    paths:
+      - scripts/donny_apps.py
+      - .github/workflows/donny-apps.yml
+  # Na PR se overi cela cesta na nekolika aplikacich, bez zverejneni.
+  pull_request:
+    paths:
+      - scripts/donny_apps.py
+      - tests/test_donny_apps.py
+      - .github/workflows/donny-apps.yml
+permissions:
+  contents: read
+concurrency:
+  group: donny-apps-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  plan:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    outputs:
+      shards: ${{ steps.plan.outputs.shards }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s tests -p test_donny_apps.py -v
+      - id: plan
+        env:
+          GH_TOKEN: ${{ github.token }}
+          FULL: ${{ inputs.full && '--full' || '' }}
+          SMOKE: ${{ github.event_name == 'pull_request' && '--limit 4 --shards 1' || '' }}
+        run: python3 scripts/donny_apps.py plan plan.json $FULL $SMOKE
+      - uses: actions/upload-artifact@v6
+        with:
+          name: donny-apps-plan
+          path: plan.json
+  build:
+    needs: plan
+    runs-on: ubuntu-24.04
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: ${{ fromJSON(needs.plan.outputs.shards) }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v7
+        with:
+          name: donny-apps-plan
+      - name: Install uFBT
+        run: python3 -m pip install --user ufbt==0.2.6
+      - name: Build shard ${{ matrix.shard }}
+        run: python3 scripts/donny_apps.py build plan.json ${{ matrix.shard }} out
+      - uses: actions/upload-artifact@v6
+        with:
+          name: donny-apps-shard-${{ matrix.shard }}
+          path: out/
+          if-no-files-found: error
+  publish:
+    needs: [plan, build]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.event_name == 'pull_request' && github.sha || 'main' }}
+      - uses: actions/download-artifact@v7
+        with:
+          name: donny-apps-plan
+      - uses: actions/download-artifact@v7
+        with:
+          pattern: donny-apps-shard-*
+          path: shards
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+          DRY: ${{ github.event_name == 'pull_request' && '--dry-run' || '' }}
+        run: python3 scripts/donny_apps.py publish plan.json shards --repo "$GITHUB_REPOSITORY" $DRY
+      - uses: actions/upload-artifact@v6
+        with:
+          name: donny-apps-catalog
+          path: |
+            distribution/donny-apps.json
+            distribution/donny-apps-report.json
+      - name: Commit catalog
+        if: github.event_name != 'pull_request'
+        run: |
+          git add distribution/donny-apps.json distribution/donny-apps-report.json
+          if ! git diff --cached --quiet; then
+            git -c user.name=donny-build -c user.email=donny-build@users.noreply.github.com commit -m "Aktualizovat katalog aplikaci DONNY BOY"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi

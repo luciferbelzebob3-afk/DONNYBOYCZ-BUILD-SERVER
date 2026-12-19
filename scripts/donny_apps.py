@@ -1,0 +1,538 @@
+"""Sestavi katalog aplikaci DONNY BOY: kompatibilni FAP z vice zdroju.
+
+Aplikace se NEPREKLADAJI ani neupravuji. Kazda se jen zkompiluje beze zmeny
+proti SDK posledniho vydani DONNY BOY CZ. Do katalogu se dostane jen aplikace,
+ktera
+  * ma licenci povolujici sireni (config/license-policy.json),
+  * je externi FAP (FlipperAppType.EXTERNAL) a
+  * se pro API DONNY BOY opravdu sestavi.
+
+Tri kroky, kazdy samostatny prikaz, aby sestaveni slo rozdelit do vice uloh:
+
+  plan     vybere vydani DONNY BOY, projde inventar zdroju, overi licence a
+           rozdeli aplikace k sestaveni do skupin (shards)
+  build    sestavi jednu skupinu s uFBT a vydanym SDK
+  publish  nahraje FAP do vydani build serveru a zapise
+           distribution/donny-apps.json, ktery cte Android aplikace
+"""
+from __future__ import annotations
+
+import argparse
+import ast
+import hashlib
+import json
+import os
+import re
+import shutil
+import subprocess
+import sys
+import tempfile
+import time
+import urllib.error
+import urllib.request
+import zipfile
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+
+FIRMWARE_REPO = "luciferbelzebob3-afk/DONNYBOYCZ"
+INVENTORY = ROOT / "distribution/source-catalog.json"
+OUTPUT = ROOT / "distribution/donny-apps.json"
+LICENSE_POLICY = ROOT / "config/license-policy.json"
+TARGET = "f7"
+SCHEMA_VERSION = 2
+
+# GitHub dovoli nejvys 1000 souboru v jednom vydani.
+ASSETS_PER_RELEASE = 900
+
+# Poradi zdroju pri duplicite stejneho appid: oficialni katalog Flipperu ma
+# prednost, potom oficialni sbirka good-faps, all-the-plugins (Unleashed, ze
+# ktereho DONNY BOY vychazi) a nakonec sbirky ostatnich firmwaru.
+SOURCE_PRIORITY = {
+    "official": 0,
+    "flipperdevices/flipperzero-good-faps": 1,
+    "unleashed": 2,
+    "Next-Flip/Momentum-Firmware": 3,
+    "RogueMaster/flipperzero-firmware-wPlugins": 4,
+}
+
+CATEGORY_KEYS = {
+    "subghz", "rfid", "nfc", "infrared", "gpio", "ibutton", "usb", "games",
+    "media", "tools", "bluetooth",
+}
+
+SAFE_ID = re.compile(r"^[A-Za-z0-9_.-]+$")
+SAFE_REPO = re.compile(r"^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$")
+SAFE_SHA = re.compile(r"^[0-9a-f]{40}$")
+
+
+# --------------------------------------------------------------------- GitHub
+
+def github(path: str, *, token: str | None = None, accept: str | None = None):
+    headers = {"Accept": accept or "application/vnd.github+json",
+               "User-Agent": "donny-apps"}
+    token = token or os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN")
+    if token:
+        headers["Authorization"] = "Bearer " + token
+    request = urllib.request.Request("https://api.github.com/" + path, headers=headers)
+    for attempt in range(4):
+        try:
+            with urllib.request.urlopen(request, timeout=30) as response:
+                return json.load(response)
+        except urllib.error.HTTPError as error:
+            if error.code == 404:
+                return None
+            if error.code in (403, 429, 500, 502, 503) and attempt < 3:
+                time.sleep(5 * (attempt + 1))
+                continue
+            raise
+    return None
+
+
+def download(url: str, target: Path, limit: int = 256 * 1024 * 1024) -> None:
+    request = urllib.request.Request(url, headers={"User-Agent": "donny-apps"})
+    with urllib.request.urlopen(request, timeout=120) as response, target.open("wb") as out:
+        total = 0
+        while chunk := response.read(1 << 20):
+            total += len(chunk)
+            if total > limit:
+                raise ValueError(f"{url} is larger than {limit} bytes")
+            out.write(chunk)
+
+
+# -------------------------------------------------------------------- firmware
+
+def latest_firmware(fetch=github) -> dict:
+    """Posledni stabilni vydani DONNY BOY a jeho SDK."""
+    release = fetch(f"repos/{FIRMWARE_REPO}/releases/latest")
+    if not isinstance(release, dict):
+        raise SystemExit("Vydani DONNY BOY nelze nacist")
+    tag = release.get("tag_name", "")
+    version = tag.removeprefix("v")
+    if not re.fullmatch(r"\d+\.\d+\.\d+a?", version):
+        raise SystemExit(f"Neocekavany tag vydani: {tag!r}")
+    sdk = sums = None
+    for asset in release.get("assets", []):
+        name = asset.get("name", "")
+        url = asset.get("browser_download_url", "")
+        if not url.startswith(f"https://github.com/{FIRMWARE_REPO}/releases/download/"):
+            continue
+        if name == f"flipper-z-{TARGET}-sdk-{version}.zip":
+            sdk = url
+        elif name == "SHA256SUMS.txt":
+            sums = url
+    if not sdk or not sums:
+        raise SystemExit(f"Vydani {tag} nema SDK nebo SHA256SUMS.txt")
+    return {"firmware": version, "tag": tag, "sdk_url": sdk, "checksums_url": sums}
+
+
+def sdk_api(archive: Path) -> str:
+    """Verze API, kterou SDK nabizi, z jeho api_symbols.csv."""
+    with zipfile.ZipFile(archive) as z:
+        for name in z.namelist():
+            if name.endswith(f"targets/{TARGET}/api_symbols.csv"):
+                for line in z.read(name).decode(errors="replace").splitlines():
+                    parts = line.split(",")
+                    if len(parts) >= 3 and parts[0] == "Version":
+                        if re.fullmatch(r"\d+\.\d+", parts[2]):
+                            return parts[2]
+    raise SystemExit("SDK nema api_symbols.csv s verzi API")
+
+
+def fetch_sdk(firmware: dict, directory: Path) -> Path:
+    """Stahne SDK a overi ho proti SHA256SUMS.txt vydani."""
+    directory.mkdir(parents=True, exist_ok=True)
+    archive = directory / "sdk.zip"
+    sums = directory / "SHA256SUMS.txt"
+    download(firmware["sdk_url"], archive)
+    download(firmware["checksums_url"], sums, limit=1024 * 1024)
+    name = firmware["sdk_url"].rsplit("/", 1)[1]
+    expected = None
+    for line in sums.read_text().splitlines():
+        parts = line.split()
+        if len(parts) == 2 and parts[1].lstrip("*") == name:
+            expected = parts[0].lower()
+    actual = hashlib.sha256(archive.read_bytes()).hexdigest()
+    if expected is None or actual != expected:
+        raise SystemExit(f"Kontrolni soucet SDK {name} nesouhlasi")
+    return archive
+
+
+# --------------------------------------------------------------------- licence
+
+def allowed_licenses() -> set[str]:
+    policy = json.loads(LICENSE_POLICY.read_text())
+    return {spdx for group in policy.values() for spdx in group}
+
+
+def normalize_spdx(spdx: str | None) -> str | None:
+    """GitHub hlasi GPL bez -only/-or-later ("GPL-3.0"); politika je pise cele."""
+    if spdx in {"GPL-2.0", "GPL-3.0", "LGPL-2.1", "LGPL-3.0", "AGPL-3.0"}:
+        return spdx + "-only"
+    return spdx
+
+
+def repository_license(repository: str, revision: str, fetch=github) -> str | None:
+    """SPDX licence repozitare v dane revizi, jak ji rozpozna GitHub."""
+    data = fetch(f"repos/{repository}/license?ref={revision}")
+    if not isinstance(data, dict):
+        return None
+    spdx = (data.get("license") or {}).get("spdx_id")
+    return spdx if spdx and spdx != "NOASSERTION" else None
+
+
+# ------------------------------------------------------------------------ plan
+
+def candidates(inventory: list[dict]) -> list[dict]:
+    """Jedna polozka na appid, ze zdroje s nejvyssi prioritou."""
+    best: dict[str, dict] = {}
+    for app in inventory:
+        source = app.get("source")
+        if source not in SOURCE_PRIORITY:
+            continue
+        appid, repo, rev = app.get("id"), app.get("repository"), app.get("revision")
+        subdir = app.get("subdir") or "."
+        if not (isinstance(appid, str) and SAFE_ID.match(appid)):
+            continue
+        if not (isinstance(repo, str) and SAFE_REPO.match(repo)):
+            continue
+        if not (isinstance(rev, str) and SAFE_SHA.match(rev)):
+            continue
+        if subdir.startswith("/") or ".." in Path(subdir).parts:
+            continue
+        item = {
+            "id": appid,
+            "repository": repo,
+            "revision": rev,
+            "subdir": subdir,
+            "source": source,
+            "category": app.get("category") if app.get("category") in CATEGORY_KEYS else "tools",
+        }
+        current = best.get(appid)
+        if current is None or SOURCE_PRIORITY[source] < SOURCE_PRIORITY[current["source"]]:
+            best[appid] = item
+    return [best[k] for k in sorted(best)]
+
+
+def reusable(previous: dict | None, firmware: str, api: str) -> dict[str, dict]:
+    """Drive sestavene aplikace, ktere se pro stejne SDK nemusi stavet znovu."""
+    if not previous or previous.get("firmware") != firmware or previous.get("api") != api:
+        return {}
+    return {
+        app["id"]: app
+        for app in previous.get("applications", [])
+        if isinstance(app, dict) and app.get("id")
+    }
+
+
+def make_plan(inventory, firmware, api, previous, license_of, shards: int,
+              limit: int | None = None) -> dict:
+    allowed = allowed_licenses()
+    keep = reusable(previous, firmware["firmware"], api)
+    licenses: dict[tuple[str, str], str | None] = {}
+    build, reused, skipped = [], [], []
+    for item in candidates(inventory):
+        key = (item["repository"], item["revision"])
+        if key not in licenses:
+            licenses[key] = license_of(*key)
+        spdx = normalize_spdx(licenses[key])
+        if spdx not in allowed:
+            skipped.append({**item, "reason": f"licence {spdx or 'nenalezena'}"})
+            continue
+        item["license"] = spdx
+        old = keep.get(item["id"])
+        if old and all(old.get(k) == item[k] for k in ("repository", "revision", "subdir")):
+            reused.append(old)
+            continue
+        build.append(item)
+    if limit is not None:
+        build = build[:limit]
+    # Skupiny podle repozitare, aby kazda uloha stahovala co nejmene zdroju.
+    build.sort(key=lambda i: (i["repository"], i["subdir"]))
+    shards = max(1, min(shards, len(build) or 1))
+    size = -(-len(build) // shards) if build else 0
+    groups = [build[i * size:(i + 1) * size] for i in range(shards)] if build else [[]]
+    return {
+        "firmware": firmware,
+        "api": api,
+        "target": TARGET,
+        "shards": groups,
+        "reused": reused,
+        "skipped": skipped,
+    }
+
+
+# ----------------------------------------------------------------------- build
+
+def fam_fields(text: str, appid: str) -> dict | None:
+    """Metadata externi aplikace z application.fam; manifest se nespousti."""
+    tree = ast.parse(text)
+    for node in tree.body:
+        if not (isinstance(node, ast.Expr) and isinstance(node.value, ast.Call)):
+            continue
+        call = node.value
+        if not (isinstance(call.func, ast.Name) and call.func.id == "App"):
+            continue
+        fields = {}
+        for kw in call.keywords:
+            try:
+                fields[kw.arg] = ast.literal_eval(kw.value)
+            except ValueError:
+                if isinstance(kw.value, ast.Attribute):
+                    fields[kw.arg] = kw.value.attr
+        if fields.get("appid") != appid or fields.get("apptype") != "EXTERNAL":
+            continue
+        version = fields.get("fap_version")
+        if isinstance(version, tuple):
+            version = ".".join(str(v) for v in version)
+        return {
+            "name": str(fields.get("name") or appid),
+            "version": str(version) if version else "",
+            "fap_category": str(fields.get("fap_category") or ""),
+            "description": str(fields.get("fap_description") or ""),
+            "author": str(fields.get("fap_author") or ""),
+        }
+    return None
+
+
+def checkout(repository: str, revision: str, subdirs: list[str], target: Path) -> None:
+    """Ridke stazeni jen potrebnych adresaru jedne revize."""
+    def git(*args):
+        subprocess.run(["git", *args], cwd=target, check=True,
+                       stdout=subprocess.DEVNULL, stderr=subprocess.PIPE, timeout=1800)
+    target.mkdir(parents=True)
+    git("init", "-q")
+    git("remote", "add", "origin", f"https://github.com/{repository}.git")
+    git("config", "core.symlinks", "false")
+    if "." not in subdirs:
+        git("sparse-checkout", "set", "--no-cone", *[f"/{s}/" for s in subdirs])
+    git("fetch", "-q", "--depth", "1", "--filter=blob:none", "origin", revision)
+    git("checkout", "-q", "FETCH_HEAD")
+
+
+def setup_ufbt(sdk: Path, home: Path, env: dict) -> None:
+    from ufbt_setup import normalize
+    env["UFBT_HOME"] = str(home)
+    subprocess.run(["ufbt", "update", "--hw-target", TARGET, "--local", str(sdk)],
+                   env=env, check=True, timeout=900)
+    # SDK DONNY BOY nese v priznaku -DFW_ORIGIN mezeru ("DONNY BOY").
+    print(json.dumps(normalize(str(home))))
+
+
+def build_one(item: dict, tree: Path, env: dict, out: Path) -> dict:
+    app = (tree / item["subdir"]).resolve()
+    if not app.is_relative_to(tree.resolve()) or not app.is_dir():
+        raise RuntimeError("adresar aplikace chybi")
+    fam = app / "application.fam"
+    if not fam.is_file() or fam.is_symlink():
+        raise RuntimeError("chybi application.fam")
+    meta = fam_fields(fam.read_text(errors="replace"), item["id"])
+    if meta is None:
+        raise RuntimeError("neni externi FAP")
+    with tempfile.TemporaryDirectory() as temp:
+        work = Path(temp) / item["id"]
+        shutil.copytree(app, work, symlinks=False, ignore_dangling_symlinks=True)
+        result = subprocess.run(["ufbt"], cwd=work, env=env, stdout=subprocess.PIPE,
+                                stderr=subprocess.STDOUT, text=True, errors="replace",
+                                timeout=900)
+        if result.returncode != 0:
+            raise RuntimeError("sestaveni selhalo: " + result.stdout[-1500:])
+        fap = work / "dist" / f"{item['id']}.fap"
+        if not fap.is_file() or fap.is_symlink():
+            raise RuntimeError("sestaveni nevytvorilo " + fap.name)
+        data = fap.read_bytes()
+    (out / f"{item['id']}.fap").write_bytes(data)
+    return {**item, **meta, "sha256": hashlib.sha256(data).hexdigest(), "size": len(data)}
+
+
+def run_build(plan: dict, shard: int, out: Path) -> None:
+    items = plan["shards"][shard]
+    out.mkdir(parents=True, exist_ok=True)
+    built, failed = [], []
+    if items:
+        with tempfile.TemporaryDirectory() as temp:
+            temp = Path(temp)
+            sdk = fetch_sdk(plan["firmware"], temp / "sdk")
+            if sdk_api(sdk) != plan["api"]:
+                raise SystemExit("API SDK se od planu lisi")
+            env = {k: v for k, v in os.environ.items()
+                   if k in {"PATH", "HOME", "LANG", "LC_ALL", "TMPDIR"}}
+            setup_ufbt(sdk, temp / "ufbt", env)
+            by_repo: dict[tuple[str, str], list[dict]] = {}
+            for item in items:
+                by_repo.setdefault((item["repository"], item["revision"]), []).append(item)
+            for n, ((repo, rev), group) in enumerate(by_repo.items()):
+                tree = temp / f"src{n}"
+                try:
+                    checkout(repo, rev, sorted({i["subdir"] for i in group}), tree)
+                except Exception as error:  # noqa: BLE001 - zapsano do failed
+                    failed += [{**i, "reason": f"stazeni selhalo: {error}"} for i in group]
+                    continue
+                for item in group:
+                    try:
+                        built.append(build_one(item, tree, env, out))
+                        print("OK  ", item["id"])
+                    except Exception as error:  # noqa: BLE001 - zapsano do failed
+                        failed.append({**item, "reason": str(error)[-2000:]})
+                        print("FAIL", item["id"], str(error)[:200])
+                shutil.rmtree(tree, ignore_errors=True)
+    (out / "built.json").write_text(json.dumps(built, indent=1))
+    (out / "failed.json").write_text(json.dumps(failed, indent=1))
+    print(f"shard {shard}: {len(built)} sestaveno, {len(failed)} selhalo")
+
+
+# --------------------------------------------------------------------- publish
+
+def release_tags(firmware: str, count: int) -> list[str]:
+    return [f"apps-{firmware}-{n + 1}" for n in range(max(1, count))]
+
+
+def catalog_entry(item: dict, url: str, updated_at: int) -> dict:
+    return {
+        "id": item["id"],
+        "name": item.get("name") or item["id"],
+        "version": item.get("version", ""),
+        "category": item.get("category", "tools"),
+        "description": item.get("description", ""),
+        "author": item.get("author", ""),
+        "repository": item["repository"],
+        "revision": item["revision"],
+        "subdir": item["subdir"],
+        "license": item.get("license"),
+        "source": item["source"],
+        "download_url": url,
+        "sha256": item["sha256"],
+        "size": item["size"],
+        "updated_at": updated_at,
+    }
+
+
+def compose(plan: dict, built: list[dict], urls: dict[str, str], now: int) -> dict:
+    apps = {app["id"]: app for app in plan["reused"]}
+    for item in built:
+        apps[item["id"]] = catalog_entry(item, urls[item["id"]], now)
+    return {
+        "schema_version": SCHEMA_VERSION,
+        "firmware": plan["firmware"]["firmware"],
+        "api": plan["api"],
+        "target": plan["target"],
+        "generated_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(now)),
+        "notice": "Aplikace jsou zkompilovane beze zmen z puvodnich zdroju; "
+                  "licence a zdroj kazde aplikace jsou uvedeny u polozky.",
+        "applications": [apps[k] for k in sorted(apps)],
+    }
+
+
+def upload(repo: str, tag: str, files: list[Path]) -> None:
+    exists = subprocess.run(["gh", "release", "view", tag, "--repo", repo],
+                            capture_output=True).returncode == 0
+    if not exists:
+        subprocess.run(["gh", "release", "create", tag, "--repo", repo, "--title",
+                        f"Aplikace pro DONNY BOY ({tag})", "--notes",
+                        "FAP zkompilovane beze zmen proti SDK DONNY BOY CZ. "
+                        "Zdroj a licence kazde aplikace jsou v distribution/donny-apps.json.",
+                        "--latest=false"], check=True)
+    for start in range(0, len(files), 50):
+        subprocess.run(["gh", "release", "upload", tag, "--repo", repo, "--clobber",
+                        *map(str, files[start:start + 50])], check=True)
+
+
+def run_publish(plan: dict, built_dirs: list[Path], repo: str, dry_run: bool) -> None:
+    built, failed, files = [], [], {}
+    # download-artifact rozbali jediny artefakt bez podadresare, vice artefaktu
+    # kazdy do vlastniho - proto se hleda kazdy built.json pod zadanymi cestami.
+    directories = sorted({p.parent for root in built_dirs for p in root.rglob("built.json")})
+    if not directories:
+        raise SystemExit("Zadny built.json k zverejneni")
+    for directory in directories:
+        for item in json.loads((directory / "built.json").read_text()):
+            fap = directory / f"{item['id']}.fap"
+            if hashlib.sha256(fap.read_bytes()).hexdigest() != item["sha256"]:
+                raise SystemExit(f"{fap} se po sestaveni zmenil")
+            built.append(item)
+            files[item["id"]] = fap
+        failed += json.loads((directory / "failed.json").read_text())
+    built.sort(key=lambda i: i["id"])
+    firmware = plan["firmware"]["firmware"]
+    # Nove FAP do vydani, ktera jeste nejsou plna, aby stare odkazy zustaly.
+    taken = {}
+    for app in plan["reused"]:
+        tag = app["download_url"].split("/releases/download/", 1)[1].split("/", 1)[0]
+        taken[tag] = taken.get(tag, 0) + 1
+    urls, uploads, n = {}, {}, 0
+    for item in built:
+        while True:
+            tag = release_tags(firmware, n + 1)[n]
+            if taken.get(tag, 0) < ASSETS_PER_RELEASE:
+                break
+            n += 1
+        taken[tag] = taken.get(tag, 0) + 1
+        uploads.setdefault(tag, []).append(files[item["id"]])
+        urls[item["id"]] = f"https://github.com/{repo}/releases/download/{tag}/{item['id']}.fap"
+    if not dry_run:
+        for tag, paths in uploads.items():
+            upload(repo, tag, paths)
+    catalog = compose(plan, built, urls, int(time.time()))
+    OUTPUT.write_text(json.dumps(catalog, indent=1, ensure_ascii=False) + "\n")
+    report = ROOT / "distribution/donny-apps-report.json"
+    report.write_text(json.dumps({
+        "firmware": firmware,
+        "api": plan["api"],
+        "published": len(catalog["applications"]),
+        "built_now": len(built),
+        "failed": [{k: f[k] for k in ("id", "repository", "reason")} for f in failed],
+        "skipped": [{k: s[k] for k in ("id", "repository", "reason")} for s in plan["skipped"]],
+    }, indent=1, ensure_ascii=False) + "\n")
+    print(f"katalog: {len(catalog['applications'])} aplikaci, nove {len(built)}, "
+          f"selhalo {len(failed)}, bez licence {len(plan['skipped'])}")
+
+
+# ------------------------------------------------------------------------ main
+
+def main(argv=None) -> None:
+    parser = argparse.ArgumentParser(description=__doc__,
+                                     formatter_class=argparse.RawDescriptionHelpFormatter)
+    sub = parser.add_subparsers(dest="command", required=True)
+    p = sub.add_parser("plan")
+    p.add_argument("output", type=Path)
+    p.add_argument("--shards", type=int, default=12)
+    p.add_argument("--limit", type=int)
+    p.add_argument("--full", action="store_true", help="nepouzit drive sestavene FAP")
+    b = sub.add_parser("build")
+    b.add_argument("plan", type=Path)
+    b.add_argument("shard", type=int)
+    b.add_argument("output", type=Path)
+    u = sub.add_parser("publish")
+    u.add_argument("plan", type=Path)
+    u.add_argument("built", type=Path, nargs="+")
+    u.add_argument("--repo", default=os.environ.get("GITHUB_REPOSITORY", ""))
+    u.add_argument("--dry-run", action="store_true")
+    a = parser.parse_args(argv)
+
+    if a.command == "plan":
+        firmware = latest_firmware()
+        with tempfile.TemporaryDirectory() as temp:
+            api = sdk_api(fetch_sdk(firmware, Path(temp)))
+        inventory = json.loads(INVENTORY.read_text())["applications"]
+        previous = None if a.full or not OUTPUT.exists() else json.loads(OUTPUT.read_text())
+        plan = make_plan(inventory, firmware, api, previous,
+                         lambda r, v: repository_license(r, v), a.shards, a.limit)
+        a.output.write_text(json.dumps(plan, indent=1))
+        print(f"DONNY BOY {firmware['firmware']} API {api}: "
+              f"{sum(map(len, plan['shards']))} k sestaveni, {len(plan['reused'])} beze zmeny, "
+              f"{len(plan['skipped'])} bez povolene licence")
+        github_output = os.environ.get("GITHUB_OUTPUT")
+        if github_output:
+            with open(github_output, "a") as out:
+                out.write("shards=" + json.dumps(list(range(len(plan["shards"])))) + "\n")
+    elif a.command == "build":
+        run_build(json.loads(a.plan.read_text()), a.shard, a.output)
+    else:
+        if not SAFE_REPO.match(a.repo):
+            raise SystemExit("Chybi --repo")
+        run_publish(json.loads(a.plan.read_text()), a.built, a.repo, a.dry_run)
+
+
+if __name__ == "__main__":
+    main()
