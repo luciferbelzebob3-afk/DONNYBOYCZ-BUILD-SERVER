@@ -440,7 +440,12 @@ def upload(repo: str, tag: str, files: list[Path]) -> None:
 
 def run_publish(plan: dict, built_dirs: list[Path], repo: str, dry_run: bool) -> None:
     built, failed, files = [], [], {}
-    for directory in built_dirs:
+    # download-artifact rozbali jediny artefakt bez podadresare, vice artefaktu
+    # kazdy do vlastniho - proto se hleda kazdy built.json pod zadanymi cestami.
+    directories = sorted({p.parent for root in built_dirs for p in root.rglob("built.json")})
+    if not directories:
+        raise SystemExit("Zadny built.json k zverejneni")
+    for directory in directories:
         for item in json.loads((directory / "built.json").read_text()):
             fap = directory / f"{item['id']}.fap"
             if hashlib.sha256(fap.read_bytes()).hexdigest() != item["sha256"]:

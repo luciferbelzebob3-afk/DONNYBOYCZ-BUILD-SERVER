@@ -118,5 +118,34 @@ class ComposeTest(unittest.TestCase):
         self.assertEqual(catalog["schema_version"], 2)
 
 
+class PublishTest(unittest.TestCase):
+    def test_finds_shards_with_or_without_a_subdirectory(self):
+        plan = {"firmware": FIRMWARE, "api": "88.39", "target": "f7", "reused": [], "skipped": []}
+        with tempfile.TemporaryDirectory() as t:
+            root = Path(t)
+            for shard, appid in (("", "a"), ("donny-apps-shard-1", "b")):
+                folder = root / shard
+                folder.mkdir(exist_ok=True)
+                data = appid.encode()
+                (folder / f"{appid}.fap").write_bytes(data)
+                (folder / "built.json").write_text(json.dumps([{
+                    **app(appid), "license": "MIT", "sha256": d.hashlib.sha256(data).hexdigest(),
+                    "size": 1}]))
+                (folder / "failed.json").write_text("[]")
+            out = root / "catalog.json"
+            report = root / "report.json"
+            old = (d.OUTPUT, d.ROOT)
+            d.OUTPUT, d.ROOT = out, root
+            (root / "distribution").mkdir()
+            try:
+                d.run_publish(plan, [root], "o/r", dry_run=True)
+            finally:
+                d.OUTPUT, d.ROOT = old
+            catalog = json.loads(out.read_text())
+            self.assertEqual([a["id"] for a in catalog["applications"]], ["a", "b"])
+            self.assertTrue(catalog["applications"][0]["download_url"].endswith(
+                "/releases/download/apps-1.0.7-1/a.fap"))
+
+
 if __name__ == "__main__":
     unittest.main()

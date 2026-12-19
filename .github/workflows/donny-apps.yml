@@ -14,7 +14,6 @@ on:
   push:
     branches: [main]
     paths:
-      - distribution/source-catalog.json
       - scripts/donny_apps.py
       - .github/workflows/donny-apps.yml
   # Na PR se overi cela cesta na nekolika aplikacich, bez zverejneni.
@@ -94,7 +93,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           DRY: ${{ github.event_name == 'pull_request' && '--dry-run' || '' }}
-        run: python3 scripts/donny_apps.py publish plan.json shards/* --repo "$GITHUB_REPOSITORY" $DRY
+        run: python3 scripts/donny_apps.py publish plan.json shards --repo "$GITHUB_REPOSITORY" $DRY
       - uses: actions/upload-artifact@v6
         with:
           name: donny-apps-catalog
