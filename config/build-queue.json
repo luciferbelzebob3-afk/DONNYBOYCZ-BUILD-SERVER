@@ -10813,9 +10813,15 @@
         "status": "pending_license_and_validation",
         "subdir": "."
       },
-      "attempts": 0,
+      "attempts": 1,
       "policy": "bbe6edbf3ac5cb620a0166a2fac0f6f81a5ffd4e291ff1726d3e2b32fb930885",
-      "status": "pending"
+      "publication_allowed": false,
+      "receipt": {
+        "conclusion": "success",
+        "job_id": 156393646246,
+        "run_id": 50682689245
+      },
+      "status": "trial_job_passed"
     },
     "04773a7d4758f50975ac1a6c38e1c97e8fdb97d2d46dd698f30c5a8f3897708c": {
       "app": {
@@ -11193,9 +11199,15 @@
         "status": "pending_license_and_validation",
         "subdir": "applications/external/laser_rangefinder"
       },
-      "attempts": 0,
+      "attempts": 1,
       "policy": "bbe6edbf3ac5cb620a0166a2fac0f6f81a5ffd4e291ff1726d3e2b32fb930885",
-      "status": "pending"
+      "publication_allowed": false,
+      "receipt": {
+        "conclusion": "success",
+        "job_id": 156393646259,
+        "run_id": 50682689245
+      },
+      "status": "trial_job_passed"
     },
     "04a08c954b44e584935a6c9f8694ec8abd7103309a0a5bbffc23a8702cf6861f": {
       "app": {
@@ -12201,9 +12213,15 @@
         "status": "pending_license_and_validation",
         "subdir": "base_pack/flipper_share_nfc"
       },
-      "attempts": 0,
+      "attempts": 1,
       "policy": "bbe6edbf3ac5cb620a0166a2fac0f6f81a5ffd4e291ff1726d3e2b32fb930885",
-      "status": "pending"
+      "publication_allowed": false,
+      "receipt": {
+        "conclusion": "success",
+        "job_id": 156393646269,
+        "run_id": 50682689245
+      },
+      "status": "trial_job_passed"
     },
     "05436c1962368583c9b1cae79e5fc1a9bda4be171cc73a853484f730697184a5": {
       "app": {
@@ -12217,9 +12235,15 @@
         "status": "pending_license_and_validation",
         "subdir": "apps_source_code/rootoflife"
       },
-      "attempts": 0,
+      "attempts": 1,
       "policy": "bbe6edbf3ac5cb620a0166a2fac0f6f81a5ffd4e291ff1726d3e2b32fb930885",
-      "status": "pending"
+      "publication_allowed": false,
+      "receipt": {
+        "conclusion": "success",
+        "job_id": 156393646256,
+        "run_id": 50682689245
+      },
+      "status": "trial_job_passed"
     },
     "05485f1d8d5336b5bd5231ed847469ea149f78a8fc976084b94c80a096b76995": {
       "app": {
@@ -12270,9 +12294,15 @@
         "status": "pending_license_and_validation",
         "subdir": "base_pack/pocsag_pager"
       },
-      "attempts": 0,
+      "attempts": 1,
       "policy": "bbe6edbf3ac5cb620a0166a2fac0f6f81a5ffd4e291ff1726d3e2b32fb930885",
-      "status": "pending"
+      "publication_allowed": false,
+      "receipt": {
+        "conclusion": "success",
+        "job_id": 156393646257,
+        "run_id": 50682689245
+      },
+      "status": "trial_job_passed"
     },
     "054d0a09eb31d6c92471baacb4a3e603bc575ddb6de4c561a88f1ff5d7887e1a": {
       "app": {
@@ -12627,9 +12657,15 @@
         "status": "pending_license_and_validation",
         "subdir": "applications/external/flipper_deal_with_it"
       },
-      "attempts": 0,
+      "attempts": 1,
       "policy": "bbe6edbf3ac5cb620a0166a2fac0f6f81a5ffd4e291ff1726d3e2b32fb930885",
-      "status": "pending"
+      "publication_allowed": false,
+      "receipt": {
+        "conclusion": "success",
+        "job_id": 156393646287,
+        "run_id": 50682689245
+      },
+      "status": "trial_job_passed"
     },
     "05793740ecf7292c256a904f926bfe2b62b67f8362d3b062cdb431cecc6e7699": {
       "app": {
@@ -13242,9 +13278,15 @@
         "status": "pending_license_and_validation",
         "subdir": "."
       },
-      "attempts": 0,
+      "attempts": 1,
       "policy": "bbe6edbf3ac5cb620a0166a2fac0f6f81a5ffd4e291ff1726d3e2b32fb930885",
-      "status": "pending"
+      "publication_allowed": false,
+      "receipt": {
+        "conclusion": "failure",
+        "job_id": 156393646291,
+        "run_id": 50682689245
+      },
+      "status": "failed"
     },
     "05c2fa582ba4a9e55f3ac7e20bc0829e8d9d139509d53fd80bf3ba16ac7e3372": {
       "app": {
@@ -13413,9 +13455,15 @@
         "status": "pending_license_and_validation",
         "subdir": "."
       },
-      "attempts": 0,
+      "attempts": 1,
       "policy": "bbe6edbf3ac5cb620a0166a2fac0f6f81a5ffd4e291ff1726d3e2b32fb930885",
-      "status": "pending"
+      "publication_allowed": false,
+      "receipt": {
+        "conclusion": "success",
+        "job_id": 156393646274,
+        "run_id": 50682689245
+      },
+      "status": "trial_job_passed"
     },
     "05d6d3fa5876350e5c01fa3f6add02f6c1e0a388f50d71fb2868cd175c50451a": {
       "app": {
@@ -13504,9 +13552,15 @@
         "status": "pending_license_and_validation",
         "subdir": "applications/external/usb_midi"
       },
-      "attempts": 0,
+      "attempts": 1,
       "policy": "bbe6edbf3ac5cb620a0166a2fac0f6f81a5ffd4e291ff1726d3e2b32fb930885",
-      "status": "pending"
+      "publication_allowed": false,
+      "receipt": {
+        "conclusion": "success",
+        "job_id": 156393646308,
+        "run_id": 50682689245
+      },
+      "status": "trial_job_passed"
     },
     "05e5ccb97e9ea7799fb4d3ad6d90932245be486819cf217295796eb405685bbb": {
       "app": {
@@ -13765,9 +13819,15 @@
         "status": "pending_license_and_validation",
         "subdir": "base_pack/game_2048"
       },
-      "attempts": 0,
+      "attempts": 1,
       "policy": "bbe6edbf3ac5cb620a0166a2fac0f6f81a5ffd4e291ff1726d3e2b32fb930885",
-      "status": "pending"
+      "publication_allowed": false,
+      "receipt": {
+        "conclusion": "success",
+        "job_id": 156393646307,
+        "run_id": 50682689245
+      },
+      "status": "trial_job_passed"
     },
     "06138ab12bbb20acd26e00596587f32c26e9f3de0fcb10c86fb01c4606baa8a7": {
       "app": {
@@ -14184,9 +14244,15 @@
         "status": "pending_license_and_validation",
         "subdir": "apps_source_code/gpio_pins_reader"
       },
-      "attempts": 0,
+      "attempts": 1,
       "policy": "bbe6edbf3ac5cb620a0166a2fac0f6f81a5ffd4e291ff1726d3e2b32fb930885",
-      "status": "pending"
+      "publication_allowed": false,
+      "receipt": {
+        "conclusion": "success",
+        "job_id": 156393646241,
+        "run_id": 50682689245
+      },
+      "status": "trial_job_passed"
     },
     "0646f6569279bc6ea25b0f21399fb24365face4a629ed5179abaaf747fc8fa4f": {
       "app": {
@@ -14257,9 +14323,15 @@
         "status": "pending_license_and_validation",
         "subdir": "applications/external/flipper_share_nfc"
       },
-      "attempts": 0,
+      "attempts": 1,
       "policy": "bbe6edbf3ac5cb620a0166a2fac0f6f81a5ffd4e291ff1726d3e2b32fb930885",
-      "status": "pending"
+      "publication_allowed": false,
+      "receipt": {
+        "conclusion": "success",
+        "job_id": 156393646325,
+        "run_id": 50682689245
+      },
+      "status": "trial_job_passed"
     },
     "0655c25584493c15c76d795655f8aaa87272ebd6a91780d7287a7734375e0ce5": {
       "app": {
