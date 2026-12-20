@@ -1,0 +1,506 @@
+[
+  {
+    "id": "5e7fb3089df379db058af258006ece4586b7eca4c5eb60cdc0e80ce31fab778b",
+    "path": "applications/main/nfc/plugins/supported_cards/microel.c",
+    "source": "\"\\e#Microel Card\\n\"",
+    "translation": "\"\\e#Karta Microel\\n\"",
+    "context": "> block [ 5 ] . data [ 5 ] ) ; furi_string_cat_printf ( parsed_data , <TEXT> ) ; furi_string_cat_printf ( parsed_data , )",
+    "origin": "existing"
+  },
+  {
+    "id": "7c6bbe6165052f61ec7d956f892f2772fc757763b7aad197c9669259d676f0b4",
+    "path": "applications/main/nfc/plugins/supported_cards/mizip.c",
+    "source": "\"\\e#MiZIP Card\\n\"",
+    "translation": "\"\\e#Karta MiZIP\\n\"",
+    "context": ") { FURI_LOG_D ( TAG , ) ; break ; } furi_string_cat_printf ( parsed_data , <TEXT> ) ; furi_string_cat_printf ( parsed_data , )",
+    "origin": "existing"
+  },
+  {
+    "id": "bcd06568a419bfea8d837ca0b43b44840be2e8b5b78e50dff8fb4092cbd57b49",
+    "path": "applications/main/nfc/plugins/supported_cards/mykey.c",
+    "source": "\"\\e#Bricked!\\nBlock 6 is 0!\"",
+    "translation": "\"\\e#Tag nefunkcni!\\nBlok 6 je 0!\"",
+    "context": "data - > blocks [ 6 ] = = 0 ) { furi_string_cat ( parsed_data , <TEXT> ) ; return true ; } bool is_blank",
+    "origin": "existing"
+  },
+  {
+    "id": "4b76b91f036f9021c4b99b013b1a53049b009f2c944cb3e864b0eabe53062a74",
+    "path": "applications/main/nfc/plugins/supported_cards/ndef.c",
+    "source": "\"\\e#NDEF Format Data\\nCard: %s\\n\"",
+    "translation": "\"\\e#Data formatovani NDEF\\nKarta: %s\\n\"",
+    "context": "endif # define NDEF_TITLE ( device , parsed_data ) \\ furi_string_printf ( \\ parsed_data , \\ <TEXT> , \\ nfc_device_get_name ( device , NfcDeviceNameTypeFull )",
+    "origin": "existing"
+  },
+  {
+    "id": "0f032cf9252dabea82ba051705f694f13c077fb52ae763002ffd43313e26df4a",
+    "path": "applications/main/nfc/plugins/supported_cards/plantain.c",
+    "source": "\"\\e#Plantain Card\"",
+    "translation": "\"\\e#Karta Plantain\"",
+    "context": "void printf_plantain_data ( FuriString * parsed_data , PlantainData * purse ) { furi_string_printf ( parsed_data , <TEXT> ) ; furi_string_cat_printf ( parsed_data , ,",
+    "origin": "existing"
+  },
+  {
+    "id": "0c4b177f4350afbaa384a55f466c009a4ab2ae780f97f386612b30f735238b1a",
+    "path": "applications/main/nfc/plugins/supported_cards/plantain.c",
+    "source": "\"\\n\\n\\e#PPK Ticket:\\n\"",
+    "translation": "\"\\n\\n\\e#Listek PPK:\\n\"",
+    "context": "bool ticket_number ) { if ( ticket_number = = 0 ) { furi_string_cat_printf ( parsed_data , <TEXT> ) ; switch ( ticket - > first_ticket_marker",
+    "origin": "existing"
+  },
+  {
+    "id": "39e2cf7a741e2fdebb9e271dd5f445827b53b940ca4a3fe51d949e7e64fcfe6c",
+    "path": "applications/main/nfc/plugins/supported_cards/sevppk_tk.c",
+    "source": "\"\\e#Unknown SevPPK Card\\n  TICKET BLOCKS NOT READ \\n\\nRUN A DICTIONARY ATTACK\\nTO READ THE TICKET SECTORS\\n\"",
+    "translation": "\"\\e#Neznama karta SevPPK\\n  BLOKY LISTKU NEJSOU NACTENE \\n\\nPOUZIT SLOVNIKOVY UTOK\\nPRO NACTENI SEKTORU LISTKU\\n\"",
+    "context": "ticket_number ) { if ( ! ticket - > blocks_read ) { furi_string_cat_printf ( parsed_data , <TEXT> ) ; return ; } if ( ticket",
+    "origin": "existing"
+  },
+  {
+    "id": "52fe3135a766cb0c0cfadeb41690cdb6a7a0c5fdc5913bcba9a0c0311ea4f92a",
+    "path": "applications/main/nfc/plugins/supported_cards/sevppk_tk.c",
+    "source": "\"\\e#Unknown SevPPK Card\\n   NO TICKET DATA FOUND \\n\\nTHE TICKET IS NOT ISSUED\\nOR LAYOUT IS UNKNOWN\\n\"",
+    "translation": "\"\\e#Neznama karta SevPPK\\n   DATA LISTKU NENALEZENA \\n\\nLISTEK NENI VYDANY\\nNEBO MA NEZNAME ROZLOZENI\\n\"",
+    "context": "if ( ticket - > departure_uic = = 0 x0000 ) { furi_string_cat_printf ( parsed_data , <TEXT> ) ; return ; } else { if",
+    "origin": "existing"
+  },
+  {
+    "id": "d426990fe36f99d64b7261d5916920ded7ecfd75970b7107700cc5a06bab9cf1",
+    "path": "applications/main/nfc/plugins/supported_cards/sevppk_tk.c",
+    "source": "\"\\e#SevPPK Transport Card\\n\"",
+    "translation": "\"\\e#SevPPK doprava\\n\"",
+    "context": "; } else { if ( ticket_number = = 0 ) { furi_string_cat_printf ( parsed_data , <TEXT> ) ; switch ( ticket - > first_ticket_marker",
+    "origin": "existing"
+  },
+  {
+    "id": "757cedadd5025f6f0da71542200ae64b897ec3925c81e71ab00eceb13db408bb",
+    "path": "applications/main/nfc/plugins/supported_cards/sevppk_tk.c",
+    "source": "\"\\e#Second Ticket:\"",
+    "translation": "\"\\e#Druhy listek:\"",
+    "context": ", ticket - > first_ticket_marker ) ; } } else { furi_string_cat_printf ( parsed_data , <TEXT> ) ; switch ( ticket - > second_ticket_marker",
+    "origin": "existing"
+  },
+  {
+    "id": "5c843eb6b91672642e7ad835772dde9484916c1a9a52bc1f0745a344d18970ea",
+    "path": "applications/main/nfc/plugins/supported_cards/sk_tk.c",
+    "source": "\"\\e#Unknown SKPPK Card\\n  TICKET BLOCKS NOT READ \\n\\nRUN A DICTIONARY ATTACK\\nTO READ THE TICKET SECTORS\\n\"",
+    "translation": "\"\\e#Neznama karta SKPPK\\n  BLOKY LISTKU NEJSOU NACTENE \\n\\nPOUZIT SLOVNIKOVY UTOK\\nPRO NACTENI SEKTORU LISTKU\\n\"",
+    "context": "ticket_number ) { if ( ! ticket - > blocks_read ) { furi_string_cat_printf ( parsed_data , <TEXT> ) ; return ; } if ( ticket",
+    "origin": "existing"
+  },
+  {
+    "id": "534349486469e39b3ee4360e3e7f3c9cd73cb89dc4a4eb74ed7dcb1b7ebfa644",
+    "path": "applications/main/nfc/plugins/supported_cards/sk_tk.c",
+    "source": "\"\\e#Unknown SKPPK Card\\n   NO TICKET DATA FOUND \\n\\nTHE TICKET IS NOT ISSUED\\nOR LAYOUT IS UNKNOWN\\n\"",
+    "translation": "\"\\e#Neznama karta SKPPK\\n   DATA LISTKU NENALEZENA \\n\\nLISTEK NENI VYDANY\\nNEBO MA NEZNAME ROZLOZENI\\n\"",
+    "context": "if ( ticket - > departure_uic = = 0 x0000 ) { furi_string_cat_printf ( parsed_data , <TEXT> ) ; return ; } else { if",
+    "origin": "existing"
+  },
+  {
+    "id": "5bccb4a81f27055a059be1e2f199ec0c7b8d5b2bdf4926cbaf7e23a132fd040e",
+    "path": "applications/main/nfc/plugins/supported_cards/sk_tk.c",
+    "source": "\"\\e#Second Ticket:\\n\"",
+    "translation": "\"\\e#Druhy listek:\\n\"",
+    "context": ", ticket - > first_ticket_marker ) ; } } else { furi_string_cat_printf ( parsed_data , <TEXT> ) ; switch ( ticket - > second_ticket_marker",
+    "origin": "existing"
+  },
+  {
+    "id": "abbbfdc94d61a8ce0767a2e7efc398955045d965fa610ab2c6cc69adf4da49d6",
+    "path": "applications/main/nfc/plugins/supported_cards/smartrider.c",
+    "source": "\"Unknown\"",
+    "translation": "\"Neznamy\"",
+    "context": "CONCESSION_TYPES ) ) ? CONCESSION_TYPES [ token ] : NULL ; return type ? type : <TEXT> ; } static bool authenticate_and_read ( Nfc *",
+    "origin": "existing"
+  },
+  {
+    "id": "a0119a8a8fe570a7c194e842d8c05cc405cdf14ce9436cc02eb05ea73bbd8b5a",
+    "path": "applications/main/nfc/plugins/supported_cards/smartrider.c",
+    "source": "\"\\e#SmartRider\\nBalance: $%lu.%02lu\\nConcession: %s\\nSerial: %s%s\\n\"",
+    "translation": "\"\\e#SmartRider\\nZustatek: $%lu.%02lu\\nSleva: %s\\nSeriove cislo: %s%s\\n\"",
+    "context": "trips [ j + 1 ] = temp ; } } } furi_string_printf ( parsed_data , <TEXT> , sr_data . balance / 100 ,",
+    "origin": "existing"
+  },
+  {
+    "id": "47f221590d7e6997d3270767bc437afd603d7562cea8a0d14bc65709fff53ae7",
+    "path": "applications/main/nfc/plugins/supported_cards/smartrider.c",
+    "source": "\"Total Cost: $%u.%02u\\nAuto-Load: $%u.%02u/$%u.%02u\\n\\e#Tag On/Off History\\n\"",
+    "translation": "\"Celkem utraceno: $%u.%02u\\nAutomaticke dobijeni: $%u.%02u/$%u.%02u\\n\\e#Historie nastupu a vystupu\\n\"",
+    "context": "[ j + 1 ] = temp ; } } } furi_string_printf ( parsed_data , <TEXT> , sr_data . balance / 100 , sr_data",
+    "origin": "existing"
+  },
+  {
+    "id": "badf566cb4f298764ff7a0feda99c28ddccd4e746d4628f4d851fa9de48a930e",
+    "path": "applications/main/nfc/plugins/supported_cards/social_moscow.c",
+    "source": "\"\\e#Social \\ecard\\nNumber: %06lx %02x %010llx %x\\n\"",
+    "translation": "\"\\e#Social \\ecard\\nCislo: %06lx %02x %010llx %x\\n\"",
+    "context": "& data - > block [ 16 ] , ground_result ) ; furi_string_cat_printf ( parsed_data , <TEXT> , card_code , card_region , card_number , card_control",
+    "origin": "existing"
+  },
+  {
+    "id": "3236bb4f6089d1a76026b458406e4e499a771d61f7aac01de6b523ac7ca1ec29",
+    "path": "applications/main/nfc/plugins/supported_cards/sonicare.c",
+    "source": "\"\\e#Philips Sonicare head\\nColor: %s\\nTime brushed: %02.0f:%02.0f:%02ld\\n\"",
+    "translation": "\"\\e#Hlavice Philips Sonicare\\nBarva: %s\\nDoba cisteni: %02.0f:%02.0f:%02ld\\n\"",
+    "context": "default : furi_string_printf ( head_type_str , ) ; break ; } furi_string_printf ( parsed_data , <TEXT> , furi_string_get_cstr ( head_type_str ) , floor (",
+    "origin": "existing"
+  },
+  {
+    "id": "454791812e35b385e5d1a0373bc6563c810015c01f8bc6f00382765431a929fd",
+    "path": "applications/main/nfc/plugins/supported_cards/szppk_so.c",
+    "source": "\"\\e#Unknown SZPPK Card\\n  TICKET BLOCKS NOT READ \\n\\nRUN A DICTIONARY ATTACK\\nTO READ THE TICKET SECTORS\\n\"",
+    "translation": "\"\\e#Neznama karta SZPPK\\n  BLOKY LISTKU NEJSOU NACTENE \\n\\nPOUZIT SLOVNIKOVY UTOK\\nPRO NACTENI SEKTORU LISTKU\\n\"",
+    "context": "parsed_data ) { if ( ! ticket - > blocks_read ) { furi_string_cat_printf ( parsed_data , <TEXT> ) ; return ; } if ( ticket",
+    "origin": "existing"
+  },
+  {
+    "id": "1853a46a517f2ca2c07835aaebbdfbdac2a2ed5477475c33d8ae2c864175eb01",
+    "path": "applications/main/nfc/plugins/supported_cards/szppk_so.c",
+    "source": "\"\\e#Unknown SZPPK Card\\n   NO TICKET DATA FOUND \\n\\nTHE TICKET IS NOT ISSUED\\nOR LAYOUT IS UNKNOWN\\n\"",
+    "translation": "\"\\e#Neznama karta SZPPK\\n   DATA LISTKU NENALEZENA \\n\\nLISTEK NENI VYDANY\\nNEBO MA NEZNAME ROZLOZENI\\n\"",
+    "context": "if ( ticket - > departure_uic = = 0 x0000 ) { furi_string_cat_printf ( parsed_data , <TEXT> ) ; return ; } else { furi_string_cat_printf",
+    "origin": "existing"
+  },
+  {
+    "id": "539f5a37e37ef80aa7731473750ba507dfe828b2ba940bca436c452f451b336b",
+    "path": "applications/main/nfc/plugins/supported_cards/szppk_so.c",
+    "source": "\"\\e#SZPPK Accompany Card\\nValid on: %02d-%02d-%04d\\nStation: > %s\\n\"",
+    "translation": "\"\\e#SZPPK doprovod\\nPlatnost: %02d-%02d-%04d\\nStanice: > %s\\n\"",
+    "context": "furi_string_cat_printf ( parsed_data , ) ; return ; } else { furi_string_cat_printf ( parsed_data , <TEXT> , ticket - > valid_from . day ,",
+    "origin": "existing"
+  },
+  {
+    "id": "e7531974164a13589d5b79a64d19bb4028eec2fb68620016e8a7f3280b58b886",
+    "path": "applications/main/nfc/plugins/supported_cards/szppk_so.c",
+    "source": "\"\\e#Unknown SZPPK Card\\n  TICKET BLOCKS NOT READ \\n\\nRUN A DICTIONARY ATTACK\\nTO READ THE TICKET SECTORS\\n\"",
+    "translation": "\"\\e#Neznama karta SZPPK\\n  BLOKY LISTKU NEJSOU NACTENE \\n\\nPOUZIT SLOVNIKOVY UTOK\\nPRO NACTENI SEKTORU LISTKU\\n\"",
+    "context": "ticket_number ) { if ( ! ticket - > blocks_read ) { furi_string_cat_printf ( parsed_data , <TEXT> ) ; return ; } if ( ticket",
+    "origin": "existing"
+  },
+  {
+    "id": "0b6ad67b07e218a7fea628d71618342e8669f1867f2fd20c4f889034d7ac216e",
+    "path": "applications/main/nfc/plugins/supported_cards/szppk_so.c",
+    "source": "\"\\e#Unknown SZPPK Card\\n   NO TICKET DATA FOUND \\n\\nTHE TICKET IS NOT ISSUED\\nOR LAYOUT IS UNKNOWN\\n\"",
+    "translation": "\"\\e#Neznama karta SZPPK\\n   DATA LISTKU NENALEZENA \\n\\nLISTEK NENI VYDANY\\nNEBO MA NEZNAME ROZLOZENI\\n\"",
+    "context": "if ( ticket - > departure_uic = = 0 x0000 ) { furi_string_cat_printf ( parsed_data , <TEXT> ) ; return ; } else { if",
+    "origin": "existing"
+  },
+  {
+    "id": "1551c1bf86d58e6df22caec554d803a328397172908f74235db9103372503881",
+    "path": "applications/main/nfc/plugins/supported_cards/szppk_so.c",
+    "source": "\"\\e#SZPPK Transport Card\\n\"",
+    "translation": "\"\\e#SZPPK doprava\\n\"",
+    "context": "; } else { if ( ticket_number = = 0 ) { furi_string_cat_printf ( parsed_data , <TEXT> ) ; switch ( ticket - > first_ticket_marker",
+    "origin": "existing"
+  },
+  {
+    "id": "3f7cf82a4fc538777bfb642d50ddd66bb2c8bd5a05283ff3839f4a7b36af47b6",
+    "path": "applications/main/nfc/plugins/supported_cards/szppk_so.c",
+    "source": "\"\\e#Second Ticket:\\n\"",
+    "translation": "\"\\e#Druhy listek:\\n\"",
+    "context": ", ticket - > first_ticket_marker ) ; } } else { furi_string_cat_printf ( parsed_data , <TEXT> ) ; switch ( ticket - > second_ticket_marker",
+    "origin": "existing"
+  },
+  {
+    "id": "2d5b1f3656a921228e4870287ab06e5b239b80787a0f24187feef6517995936a",
+    "path": "applications/main/nfc/plugins/supported_cards/troika.c",
+    "source": "\"\\e#Troyka card\\n\"",
+    "translation": "\"\\e#Karta Troyka\\n\"",
+    "context": "& data - > block [ 16 ] , tat_result ) ; furi_string_cat_printf ( parsed_data , <TEXT> ) ; if ( is_metro_data_present & & !",
+    "origin": "existing"
+  },
+  {
+    "id": "2ae8d9d8544124505ccff96990c8e756dd5e5afc8e8e7419871374b4b31cd21d",
+    "path": "applications/main/nfc/plugins/supported_cards/umarsh.c",
+    "source": "\"\\e#Umarsh\\nCard number: %lu\\nRegion: %02u\\nTerminal number: %lu\\nRefill counter: %u\\nBalance: %u.%02u RUR\"",
+    "translation": "\"\\e#Umarsh\\nCislo karty: %lu\\nRegion: %02u\\nCislo terminalu: %lu\\nPocet dobiti: %u\\nZustatek: %u.%02u RUR\"",
+    "context": "locale_format_date ( last_refill_datetime_str , & last_refill_datetime , date_format , separator ) ; furi_string_cat_printf ( parsed_data , <TEXT> , card_number , region_number , terminal_number , refill_counter",
+    "origin": "existing"
+  },
+  {
+    "id": "6e33f1d87e901e7e3fa8f20cbb51fc66ce4bb99037b9b32eeb37f10ecb569ef5",
+    "path": "applications/main/nfc/plugins/supported_cards/washcity.c",
+    "source": "\"\\e#WashCity\\nCard number: %0*llX\"",
+    "translation": "\"\\e#WashCity\\nCislo karty: %0*llX\"",
+    "context": ") ; uint64_t card_number = bit_lib_bytes_to_num_be ( uid , uid_len ) ; furi_string_printf ( parsed_data , <TEXT> , uid_len * 2 , card_number ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "fa7d70b8ba9c20edf66f11470f465bbb04b6078be0cd87a42161334c58437e43",
+    "path": "applications/main/nfc/plugins/supported_cards/zolotaya_korona.c",
+    "source": "\"\\e#Zolotaya korona\\nCard number: %u%015llu\\nRegion: %u\\nBalance: %lu.%02u RUR\\nPrev. balance: %lu.%02u RUR\"",
+    "translation": "\"\\e#Zolotaya korona\\nCislo karty: %u%015llu\\nRegion: %u\\nZustatek: %lu.%02u RUR\\nPredchozi zustatek: %lu.%02u RUR\"",
+    "context": "last_trip_time_str , & last_trip_datetime , locale_get_time_format ( ) , false ) ; furi_string_cat_printf ( parsed_data , <TEXT> , card_number_prefix , card_number_postfix , region_number , balance_rub",
+    "origin": "existing"
+  },
+  {
+    "id": "7a110a80eae801681eb40ab5d809729864a2c67e52e960b040f10e33d5012de2",
+    "path": "applications/main/nfc/plugins/supported_cards/zolotaya_korona_online.c",
+    "source": "\"\\e#Zolotaya korona\\nCard number: %u%015llu\\nTariff: %02X.%02X: %s\\nRegion: %u\\n\"",
+    "translation": "\"\\e#Zolotaya korona\\nCislo karty: %u%015llu\\nTarif: %02X.%02X: %s\\nRegion: %u\\n\"",
+    "context": "; const uint8_t region_number = bit_lib_bytes_to_num_be ( block_start_ptr , 1 ) ; furi_string_cat_printf ( parsed_data , <TEXT> , card_number_prefix , card_number_postfix , tariff / 256",
+    "origin": "existing"
+  },
+  {
+    "id": "a7c6bdb258c242dec4f68961092f304ff454c9a45cdb2ebcdc73473abbee3d28",
+    "path": "applications/main/nfc/scenes/nfc_scene_debug.c",
+    "source": "\"Field\"",
+    "translation": "\"Pole\"",
+    "context": "= context ; VariableItemList * list = nfc_get_variable_item_list ( nfc ) ; variable_item_list_add ( list , <TEXT> , 0 , NULL , NULL ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "08a93e39aee924d9afb769f1cdac89605dde737234e7ffa8aa36d5b0d05a7945",
+    "path": "applications/main/nfc/scenes/nfc_scene_delete.c",
+    "source": "\"\\e#Delete\\e#\\n%s?\"",
+    "translation": "\"\\e#Smazat\\e#\\n%s?\"",
+    "context": "context ; FuriString * temp_str ; temp_str = furi_string_alloc ( ) ; furi_string_printf ( temp_str , <TEXT> , furi_string_get_cstr ( nfc - > file_name )",
+    "origin": "existing"
+  },
+  {
+    "id": "90c339bbf3a4233832cfecc77374b05e86b5ca0495254eaabc2a9030339140f6",
+    "path": "applications/main/nfc/scenes/nfc_scene_detect.c",
+    "source": "\"Reading\"",
+    "translation": "\"Ctu\"",
+    "context": "- > nfc_supported_cards ) ; nfc_show_loading_popup ( instance , false ) ; nfc_show_hold_card_popup ( instance , <TEXT> ) ; nfc_detected_protocols_reset ( instance - > detected_protocols",
+    "origin": "existing"
+  },
+  {
+    "id": "3e380e9ab9522f9edd2b2c60b88fec426d0617337ce93b33547193e91b3b2daf",
+    "path": "applications/main/subghz/plugins/signal_settings/subghz_scene_signal_settings.c",
+    "source": "\"Not available\\nfor this\\nprotocol !\"",
+    "translation": "\"Pro tento\\nprotokol neni\\ndostupne!\"",
+    "context": "value_index ] ) ; variable_item_set_locked ( item , ( counter_mode = = 0 xff ) , <TEXT> ) ; subghz_block_generic_global . cnt_is_available = false ;",
+    "origin": "existing"
+  },
+  {
+    "id": "ef85af9895861f7c5e0ef3cc846ae97a28601385810764c74bb6ba01a87887a6",
+    "path": "applications/main/subghz/plugins/signal_settings/subghz_scene_signal_settings.c",
+    "source": "\"Not available\\nfor this\\nprotocol !\"",
+    "translation": "\"Pro tento\\nprotokol neni\\ndostupne!\"",
+    "context": "item , furi_string_get_cstr ( tmp_text ) ) ; variable_item_set_locked ( item , ( button_not_available ) , <TEXT> ) ; char freq_buf [ 12 ] =",
+    "origin": "existing"
+  },
+  {
+    "id": "1a2e56f8eba261e3f5367ade90f0f50ffbd938a77e753a0a69bd68984e4d5f84",
+    "path": "applications/main/subghz/scenes/subghz_scene_delete.c",
+    "source": "\"\\e#Delete\\e#\\n%s?\\n\"",
+    "translation": "\"\\e#Smazat\\e#\\n%s?\\n\"",
+    "context": "path_extract_filename ( subghz - > file_path , text , true ) ; furi_string_cat_printf ( text_out , <TEXT> , furi_string_get_cstr ( text ) ) ; furi_string_reset",
+    "origin": "existing"
+  },
+  {
+    "id": "e33f40b7e59332edde36da5571e01e7e6441c9c85a56a5f254e2a90955446e7f",
+    "path": "applications/main/subghz/scenes/subghz_scene_delete_raw.c",
+    "source": "\"\\e#Delete\\e#\\n%s?\"",
+    "translation": "\"\\e#Smazat\\e#\\n%s?\"",
+    "context": "file_path , file_name , true ) ; snprintf ( delete_str , sizeof ( delete_str ) , <TEXT> , furi_string_get_cstr ( file_name ) ) ; furi_string_free",
+    "origin": "existing"
+  },
+  {
+    "id": "2b8042272c75917b73355682342ed8f01985e349073e68adbabf2922c9324c76",
+    "path": "applications/main/subghz/scenes/subghz_scene_more_raw.c",
+    "source": "\"Rename\"",
+    "translation": "\"Prejmenovat\"",
+    "context": ", SubmenuIndexRawEditor , subghz_scene_more_raw_submenu_callback , subghz ) ; } submenu_add_item ( subghz - > submenu , <TEXT> , SubmenuIndexEdit , subghz_scene_more_raw_submenu_callback , subghz ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "1dd16510f1e066aaf70234f14a61b19176fc6e59e45a04c47c0e779826f226bb",
+    "path": "applications/main/subghz/scenes/subghz_scene_receiver_config.c",
+    "source": "\"OFF\"",
+    "translation": "\"VYP\"",
+    "context": "SubGhzProtocolFlag_Decodable | SubGhzProtocolFlag_BinRAW , } ; const char * const combobox_text [ COMBO_BOX_COUNT ] = { <TEXT> , , } ; static void subghz_scene_receiver_config_format_freq",
+    "origin": "existing"
+  },
+  {
+    "id": "59a92be8b0dfd65b131c5fc9c0c27ff484197da79ffa7b98bc065c4f3704424a",
+    "path": "applications/main/subghz/scenes/subghz_scene_receiver_config.c",
+    "source": "\"ON\"",
+    "translation": "\"ZAP\"",
+    "context": "SubGhzProtocolFlag_BinRAW , } ; const char * const combobox_text [ COMBO_BOX_COUNT ] = { , <TEXT> , } ; static void subghz_scene_receiver_config_format_freq ( char",
+    "origin": "existing"
+  },
+  {
+    "id": "5e653d03aa05471702ab2512cb062113d660bd80f5833476c8afd426e5d64ce0",
+    "path": "applications/main/subghz/scenes/subghz_scene_receiver_config.c",
+    "source": "\"Hopping\"",
+    "translation": "\"Preladovani\"",
+    "context": ") ; variable_item_set_current_value_text ( hopping_item , hopping_mode_text [ 0 ] ) ; variable_item_set_item_label ( hopping_item , <TEXT> ) ; } } subghz_txrx_set_tx_power ( preset .",
+    "origin": "existing"
+  },
+  {
+    "id": "c0ecfbb990b82cecda6f3320340bf7b0ef44f75e6c13c796a0adc83612a1a2f0",
+    "path": "applications/main/subghz/scenes/subghz_scene_receiver_config.c",
+    "source": "\"Hopping\"",
+    "translation": "\"Preladovani\"",
+    "context": ", frequency , preset . data , preset . data_size ) ; variable_item_set_item_label ( item , <TEXT> ) ; } else { if ( frequency_item",
+    "origin": "existing"
+  },
+  {
+    "id": "a88c326a48c7fee3a61f0ce7a0e71846bee9cf8fa59f9fe2daa63ed6d0cd9329",
+    "path": "applications/main/subghz/scenes/subghz_scene_receiver_config.c",
+    "source": "\"Hopping RSSI\"",
+    "translation": "\"Preladovani RSSI\"",
+    "context": "( manual_freq_item ) { variable_item_set_current_value_text ( manual_freq_item , ) ; } variable_item_set_item_label ( item , <TEXT> ) ; } subghz - > last_settings -",
+    "origin": "existing"
+  },
+  {
+    "id": "8dbd3735e2a7df3e5dbd25a502acd8d537b8ecbc51a9e9e1987ba97295fa53ff",
+    "path": "applications/main/subghz/scenes/subghz_scene_receiver_config.c",
+    "source": "\"Frequency\"",
+    "translation": "\"Frekvence\"",
+    "context": "SubGhzSceneReadRAW ) = = SubGhzCustomEventManagerSet ) ; item = variable_item_list_add ( subghz - > variable_item_list , <TEXT> , subghz_setting_get_frequency_count ( setting ) , subghz_scene_receiver_config_set_frequency ,",
+    "origin": "existing"
+  },
+  {
+    "id": "a9354359ce8122531d83e149b7396590f652eb87999f5e54c3d94f504556b334",
+    "path": "applications/main/subghz/scenes/subghz_scene_receiver_config.c",
+    "source": "\"Modulation\"",
+    "translation": "\"Modulace\"",
+    "context": "( manual_freq_item , text_buf ) ; } item = variable_item_list_add ( subghz - > variable_item_list , <TEXT> , subghz_setting_get_preset_count ( setting ) , subghz_scene_receiver_config_set_preset ,",
+    "origin": "existing"
+  },
+  {
+    "id": "bf0078147e95b07dbafcb7ef513f530a2baf7c3018defd4c6f267efca48c1a70",
+    "path": "applications/main/subghz/scenes/subghz_scene_receiver_config.c",
+    "source": "\"Ignore ReversRB2\"",
+    "translation": "\"Ignorovat ReversRB2\"",
+    "context": ", combobox_text [ value_index ] ) ; item = variable_item_list_add ( subghz - > variable_item_list , <TEXT> , COMBO_BOX_COUNT , subghz_scene_receiver_config_set_reversrb2 , subghz ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "39b5739b01abd3673b4bbe47bba48c64fd70d145c96087c1f9c004d6d0c64751",
+    "path": "applications/main/subghz/scenes/subghz_scene_receiver_config.c",
+    "source": "\"Reset to default\"",
+    "translation": "\"Obnovit vychozi\"",
+    "context": "] ) ; if ( ! is_read_raw ) { variable_item_list_add ( subghz - > variable_item_list , <TEXT> , 1 , NULL , NULL ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "8cc2048a3878715546ec12439b0d608b7b0575da77ecd0f1310abc7661ae16b6",
+    "path": "applications/main/subghz/scenes/subghz_scene_receiver_config.c",
+    "source": "\"Lock Keyboard\"",
+    "translation": "\"Zamknout klavesnici\"",
+    "context": "NULL ) ; item_index_reset = item_count + + ; variable_item_list_add ( subghz - > variable_item_list , <TEXT> , 1 , NULL , NULL ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "6f9f9bfe8c55eb7b4c0e60178d384ad15aa68dbd828438f410ee61ed3d64a24f",
+    "path": "applications/main/subghz/scenes/subghz_scene_receiver_config.c",
+    "source": "\"RSSI Threshold:\"",
+    "translation": "\"Prah RSSI:\"",
+    "context": "item_count + + ; } else { item = variable_item_list_add ( subghz - > variable_item_list , <TEXT> , RAW_THRESHOLD_RSSI_COUNT , subghz_scene_receiver_config_set_raw_threshold_rssi , subghz ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "41b7e18632ec259dbaf41c84e870c437480e2882afd06b52636dfad19c4cdf16",
+    "path": "applications/services/storage/storage_cli.c",
+    "source": "\"\\r\\nReady?\\r\\n\"",
+    "translation": "\"\\r\\nPripraveno?\\r\\n\"",
+    "context": "data = malloc ( buffer_size ) ; while ( file_size > 0 ) { printf ( <TEXT> ) ; if ( getchar ( ) =",
+    "origin": "existing"
+  },
+  {
+    "id": "f88bc839f85be3a84355b09ba514a189a55d9640a77af17268e7514e53fcb430",
+    "path": "applications/settings/desktop_settings/scenes/desktop_settings_scene_start.c",
+    "source": "\"PIN Setup\"",
+    "translation": "\"Nastaveni PINu\"",
+    "context": "app - > variable_item_list ; VariableItem * item ; uint8_t value_index ; variable_item_list_add ( variable_item_list , <TEXT> , 1 , NULL , NULL ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "e570a5b8b3ea0b7942617080cab0baa455c1cda33367b8f3d564952bcc597c5f",
+    "path": "applications/settings/desktop_settings/scenes/desktop_settings_scene_start.c",
+    "source": "\"Change Flipper Name\"",
+    "translation": "\"Zmenit nazev Flipperu\"",
+    "context": ") ; variable_item_set_current_value_text ( item , clock_enable_text [ value_index ] ) ; variable_item_list_add ( variable_item_list , <TEXT> , 0 , NULL , app ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "4430efe3d94060016936fbd6b3be7ff09bfebae5c5c8e735277d7529c915f95c",
+    "path": "applications/system/hid_app/views/hid_mouse_jiggler.c",
+    "source": "\"Waiting for\\nConnection...\"",
+    "translation": "\"Cekam na\\npripojeni...\"",
+    "context": "& ! model - > connected ) { elements_multiline_text ( canvas , AlignLeft , 48 , <TEXT> ) ; } else { elements_multiline_text ( canvas",
+    "origin": "existing"
+  },
+  {
+    "id": "eb126e24ea9a68c1a6a26384a1cb1f76b1b61c0c415d0906c2034210b3ceba63",
+    "path": "applications/system/hid_app/views/hid_mouse_jiggler.c",
+    "source": "\"Press Start\\nto jiggle\"",
+    "translation": "\"Stiskni Spustit\\npro pohyb mysi\"",
+    "context": "48 , ) ; } else { elements_multiline_text ( canvas , AlignLeft , 48 , <TEXT> ) ; } # else elements_multiline_text ( canvas",
+    "origin": "existing"
+  },
+  {
+    "id": "6f172a1e3ff77ad8fbe3c52d1ed829b1d21324e816385fa48f6cda37c79c7f64",
+    "path": "applications/system/hid_app/views/hid_mouse_jiggler.c",
+    "source": "\"Press Start\\nto jiggle\"",
+    "translation": "\"Stiskni Spustit\\npro pohyb mysi\"",
+    "context": "48 , ) ; } # else elements_multiline_text ( canvas , AlignLeft , 48 , <TEXT> ) ; # endif canvas_set_font ( canvas ,",
+    "origin": "existing"
+  },
+  {
+    "id": "e9e648e6064cc707d5762f25175bdf1e318a5d431cc2b17d153eda306012dda8",
+    "path": "applications/system/sim800/scenes/sim800_scene_sms_source.c",
+    "source": "\"Use a preset\"",
+    "translation": "\"Pouzit vzor\"",
+    "context": ", SubmenuIndexType , sim800_submenu_callback , app ) ; submenu_add_lockable_item ( app - > submenu , <TEXT> , SubmenuIndexPreset , sim800_submenu_callback , app , app",
+    "origin": "existing"
+  },
+  {
+    "id": "9b5a98f45586b0c095de78e0d50cc97ddb2a7d912959e25b8241c63295dee875",
+    "path": "applications/system/sim800/views/sim800_entry_view.c",
+    "source": "\"Re-dial\"",
+    "translation": "\"Znovu\"",
+    "context": "elements_button_left ( canvas , ) ; elements_button_center ( canvas , m - > redial ? <TEXT> : ) ; if ( m -",
+    "origin": "existing"
+  },
+  {
+    "id": "85d918917dab358f4bde6645e15bda93fe439d43c6f472276c7233d3e9e02da4",
+    "path": "applications/system/sim800/views/sim800_entry_view.c",
+    "source": "\"Call\"",
+    "translation": "\"Volat\"",
+    "context": "canvas , ) ; elements_button_center ( canvas , m - > redial ? : <TEXT> ) ; if ( m - > editable",
+    "origin": "existing"
+  },
+  {
+    "id": "3d76a871eba6027337989799bf5a7908634ed2a8580da69c7e963363214a7e5d",
+    "path": "applications/system/sim800/views/sim800_entry_view.c",
+    "source": "\"Edit\"",
+    "translation": "\"Upravit\"",
+    "context": ": ) ; if ( m - > editable ) elements_button_right ( canvas , <TEXT> ) ; } static bool sim800_entry_view_input ( InputEvent",
+    "origin": "existing"
+  },
+  {
+    "id": "dc1be70a853cbc322efb3fde69b0068a386f4defee1a8b7b4f08af53531ea881",
+    "path": "lib/ibutton/protocols/dallas/dallas_common.c",
+    "source": "\"\\e#CRC Error\\e#\\n\"",
+    "translation": "\"\\e#Chyba CRC\\e#\\n\"",
+    "context": "dallas_common_render_crc_error ( FuriString * result , const DallasCommonRomData * rom_data ) { furi_string_set ( result , <TEXT> ) ; const size_t data_size = sizeof (",
+    "origin": "existing"
+  },
+  {
+    "id": "328377093731521091cc703263d2ac3bc33164e94ef235d6b8c75d23fe760e44",
+    "path": "lib/ibutton/protocols/dallas/protocol_ds1971.c",
+    "source": "\"\\e#Memory Data\\n--------------------\\n\"",
+    "translation": "\"\\e#Data pameti\\n--------------------\\n\"",
+    "context": "iButtonProtocolData * protocol_data ) { const DS1971ProtocolData * data = protocol_data ; furi_string_cat_printf ( result , <TEXT> ) ; pretty_format_bytes_hex_canonical ( result , DS1971_DATA_BYTE_COUNT ,",
+    "origin": "existing"
+  },
+  {
+    "id": "19236e3db07e8d16d15f47d91a3784490dab9f2616c078b27cabfb224d9df197",
+    "path": "lib/ibutton/protocols/dallas/protocol_ds1992.c",
+    "source": "\"\\e#Memory Data\\n--------------------\\n\"",
+    "translation": "\"\\e#Data pameti\\n--------------------\\n\"",
+    "context": "iButtonProtocolData * protocol_data ) { const DS1992ProtocolData * data = protocol_data ; furi_string_cat_printf ( result , <TEXT> ) ; pretty_format_bytes_hex_canonical ( result , DS1992_DATA_BYTE_COUNT ,",
+    "origin": "existing"
+  },
+  {
+    "id": "c836779b3b3584a2abbafd28f5d1412f6aad761ea6c6aec78992da3d3eca5ddd",
+    "path": "lib/ibutton/protocols/dallas/protocol_ds1996.c",
+    "source": "\"\\e#Memory Data\\n--------------------\\n\"",
+    "translation": "\"\\e#Data pameti\\n--------------------\\n\"",
+    "context": "iButtonProtocolData * protocol_data ) { const DS1996ProtocolData * data = protocol_data ; furi_string_cat_printf ( result , <TEXT> ) ; pretty_format_bytes_hex_canonical ( result , DS1996_DATA_BYTE_COUNT ,",
+    "origin": "existing"
+  }
+]
