@@ -3,7 +3,7 @@
  "firmware": "1.0.8",
  "api": "88.39",
  "target": "f7",
- "generated_at": "2026-12-20T09:52:57Z",
+ "generated_at": "2026-12-21T11:09:37Z",
  "notice": "Aplikace jsou zkompilovane beze zmen z puvodnich zdroju; licence a zdroj kazde aplikace jsou uvedeny u polozky.",
  "applications": [
   {
@@ -1204,14 +1204,14 @@
    "description": "Flood BLE advertisements to cause spammy and annoying popups/notifications",
    "author": "@WillyJL @ECTO-1A @Spooks4576",
    "repository": "xMasterX/all-the-plugins",
-   "revision": "e88841065b0fb9e96e6a682b62fdd95ee8453a87",
+   "revision": "bb681448da96ae892391e45bc685976ae8613ec4",
    "subdir": "base_pack/ble_spam",
    "license": "GPL-3.0-only",
    "source": "unleashed",
    "download_url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ-BUILD-SERVER/releases/download/apps-1.0.8-1/ble_spam.fap",
-   "sha256": "b3ec14569bde1afab4e71cf5af6bde5cb9104b97886d4cc9c7e606857fab17f6",
+   "sha256": "9ff4527919e1bd79ef572a12887dfd3279a6414e5a006e140d9d8eaad41cecf5",
    "size": 73572,
-   "updated_at": 1797760377
+   "updated_at": 1797851377
   },
   {
    "id": "bleepsentry",
@@ -6780,14 +6780,14 @@
    "description": "HC-SR(04) Distance sensor reader",
    "author": "@xMasterX (first implementation by @Sanqui)",
    "repository": "xMasterX/all-the-plugins",
-   "revision": "e88841065b0fb9e96e6a682b62fdd95ee8453a87",
+   "revision": "bb681448da96ae892391e45bc685976ae8613ec4",
    "subdir": "base_pack/hc_sr04",
    "license": "GPL-3.0-only",
    "source": "unleashed",
    "download_url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ-BUILD-SERVER/releases/download/apps-1.0.8-1/hc_sr04.fap",
-   "sha256": "f676c1165eb5e4bc97d1a159e8b23b828f00eaa60ffb0c56a7547addcdf26ea6",
+   "sha256": "53eb6ab7840a123a6a7dd7c0b8ec0b10a5a7c58b52a73c49aed88abcc04636b7",
    "size": 7604,
-   "updated_at": 1797760377
+   "updated_at": 1797851377
   },
   {
    "id": "hc_sr04_dist_sensor",
@@ -7715,14 +7715,14 @@
    "description": "",
    "author": "",
    "repository": "xMasterX/all-the-plugins",
-   "revision": "e88841065b0fb9e96e6a682b62fdd95ee8453a87",
+   "revision": "bb681448da96ae892391e45bc685976ae8613ec4",
    "subdir": "base_pack/jetpack_joyride",
    "license": "GPL-3.0-only",
    "source": "unleashed",
    "download_url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ-BUILD-SERVER/releases/download/apps-1.0.8-1/jetpack_joyride.fap",
-   "sha256": "662cb8308e1254d0d4ed153074fbac861ce8a7e6c0e3cfb449509d5282fc7ae5",
+   "sha256": "8f3a3a57120aee18a29d89414b115a07334c8fca5b94bab5065d027c04fdfeaf",
    "size": 15524,
-   "updated_at": 1797760377
+   "updated_at": 1797851377
   },
   {
    "id": "jiggler",
@@ -14799,19 +14799,19 @@
   {
    "id": "unitemp",
    "name": "Temp sensors reader",
-   "version": "2.1",
+   "version": "2.2",
    "category": "gpio",
    "description": "Universal temperature sensors reader",
    "author": "Quenon",
    "repository": "quen0n/unitemp-flipperzero",
-   "revision": "ae6271000f9f4a06ea8f36bb86229159331d9e6e",
+   "revision": "982eb9e8ea13d3f192a8b26cec040f599e5ebf2a",
    "subdir": ".",
    "license": "GPL-3.0-only",
    "source": "official",
    "download_url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ-BUILD-SERVER/releases/download/apps-1.0.8-1/unitemp.fap",
-   "sha256": "7f269f382ef8417ce5da2df0cc1e0ea6d07830456073919305310c751dd0ec6c",
-   "size": 107816,
-   "updated_at": 1797760377
+   "sha256": "0c85293d48ec7e06632054ad5d522c22bb77aa77e4948aa7475d1b2e5927ec23",
+   "size": 108916,
+   "updated_at": 1797851377
   },
   {
    "id": "universal_tpms_dashboard",
@@ -14906,14 +14906,14 @@
    "description": "USB Audio Class 1 sound card: stereo 16-bit up to 96 kHz / 24-bit up to 48 kHz, I2S (SAI1) on GPIO header, optional MCLK",
    "author": "xMasterX(MMX)",
    "repository": "xMasterX/all-the-plugins",
-   "revision": "e88841065b0fb9e96e6a682b62fdd95ee8453a87",
+   "revision": "bb681448da96ae892391e45bc685976ae8613ec4",
    "subdir": "base_pack/usb_i2s",
    "license": "GPL-3.0-only",
    "source": "unleashed",
    "download_url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ-BUILD-SERVER/releases/download/apps-1.0.8-1/usb_i2s.fap",
-   "sha256": "0b45cf1533dc912b04105f7dbfda2787f1f407d47f7bb79899fbae325d2d56d3",
+   "sha256": "104bdc3156da23c39fb359990f387664f2239f1a820cbb863fad9b8482bcf115",
    "size": 28376,
-   "updated_at": 1797760377
+   "updated_at": 1797851377
   },
   {
    "id": "usb_internet_bridge",
