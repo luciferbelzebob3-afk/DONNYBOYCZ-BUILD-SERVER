@@ -3,7 +3,7 @@
  "firmware": "1.0.8",
  "api": "88.39",
  "target": "f7",
- "generated_at": "2026-12-21T11:09:37Z",
+ "generated_at": "2026-12-22T10:44:22Z",
  "notice": "Aplikace jsou zkompilovane beze zmen z puvodnich zdroju; licence a zdroj kazde aplikace jsou uvedeny u polozky.",
  "applications": [
   {
@@ -1204,14 +1204,14 @@
    "description": "Flood BLE advertisements to cause spammy and annoying popups/notifications",
    "author": "@WillyJL @ECTO-1A @Spooks4576",
    "repository": "xMasterX/all-the-plugins",
-   "revision": "bb681448da96ae892391e45bc685976ae8613ec4",
+   "revision": "66d41b432a9d5ebe10a4a25575a4a7bd374dcdf4",
    "subdir": "base_pack/ble_spam",
    "license": "GPL-3.0-only",
    "source": "unleashed",
    "download_url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ-BUILD-SERVER/releases/download/apps-1.0.8-1/ble_spam.fap",
-   "sha256": "9ff4527919e1bd79ef572a12887dfd3279a6414e5a006e140d9d8eaad41cecf5",
+   "sha256": "dd46eefd0c9d1fb674ff8b9067648137bea6e3304d0c80566d587274871f6e17",
    "size": 73572,
-   "updated_at": 1797851377
+   "updated_at": 1797936262
   },
   {
    "id": "bleepsentry",
@@ -6780,14 +6780,14 @@
    "description": "HC-SR(04) Distance sensor reader",
    "author": "@xMasterX (first implementation by @Sanqui)",
    "repository": "xMasterX/all-the-plugins",
-   "revision": "bb681448da96ae892391e45bc685976ae8613ec4",
+   "revision": "66d41b432a9d5ebe10a4a25575a4a7bd374dcdf4",
    "subdir": "base_pack/hc_sr04",
    "license": "GPL-3.0-only",
    "source": "unleashed",
    "download_url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ-BUILD-SERVER/releases/download/apps-1.0.8-1/hc_sr04.fap",
-   "sha256": "53eb6ab7840a123a6a7dd7c0b8ec0b10a5a7c58b52a73c49aed88abcc04636b7",
+   "sha256": "389c43f2a3a125c279287fd783164e17bfe008dc48ab92de5dbce680669606e6",
    "size": 7604,
-   "updated_at": 1797851377
+   "updated_at": 1797936262
   },
   {
    "id": "hc_sr04_dist_sensor",
@@ -7715,14 +7715,14 @@
    "description": "",
    "author": "",
    "repository": "xMasterX/all-the-plugins",
-   "revision": "bb681448da96ae892391e45bc685976ae8613ec4",
+   "revision": "66d41b432a9d5ebe10a4a25575a4a7bd374dcdf4",
    "subdir": "base_pack/jetpack_joyride",
    "license": "GPL-3.0-only",
    "source": "unleashed",
    "download_url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ-BUILD-SERVER/releases/download/apps-1.0.8-1/jetpack_joyride.fap",
-   "sha256": "8f3a3a57120aee18a29d89414b115a07334c8fca5b94bab5065d027c04fdfeaf",
+   "sha256": "43274856d0bd4392a0fbd462bdbd0f3ce9cbfc06eb20a73a5026b6a0e35efd7a",
    "size": 15524,
-   "updated_at": 1797851377
+   "updated_at": 1797936262
   },
   {
    "id": "jiggler",
@@ -14906,14 +14906,14 @@
    "description": "USB Audio Class 1 sound card: stereo 16-bit up to 96 kHz / 24-bit up to 48 kHz, I2S (SAI1) on GPIO header, optional MCLK",
    "author": "xMasterX(MMX)",
    "repository": "xMasterX/all-the-plugins",
-   "revision": "bb681448da96ae892391e45bc685976ae8613ec4",
+   "revision": "66d41b432a9d5ebe10a4a25575a4a7bd374dcdf4",
    "subdir": "base_pack/usb_i2s",
    "license": "GPL-3.0-only",
    "source": "unleashed",
    "download_url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ-BUILD-SERVER/releases/download/apps-1.0.8-1/usb_i2s.fap",
-   "sha256": "104bdc3156da23c39fb359990f387664f2239f1a820cbb863fad9b8482bcf115",
+   "sha256": "7dcfdab572b64c0a0727955024121a899e07c6e581fedc38588bc9651c6d076f",
    "size": 28376,
-   "updated_at": 1797851377
+   "updated_at": 1797936262
   },
   {
    "id": "usb_internet_bridge",
