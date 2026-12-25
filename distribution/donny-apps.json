@@ -3,7 +3,7 @@
  "firmware": "1.0.8",
  "api": "88.39",
  "target": "f7",
- "generated_at": "2026-12-24T10:57:22Z",
+ "generated_at": "2026-12-25T11:03:00Z",
  "notice": "Aplikace jsou zkompilovane beze zmen z puvodnich zdroju; licence a zdroj kazde aplikace jsou uvedeny u polozky.",
  "applications": [
   {
@@ -1306,14 +1306,14 @@
    "description": "Flood BLE advertisements to cause spammy and annoying popups/notifications",
    "author": "@WillyJL @ECTO-1A @Spooks4576",
    "repository": "xMasterX/all-the-plugins",
-   "revision": "509064585bd87bb0f3aa70e054fba286413a6c5a",
+   "revision": "963aab27903bded68caf06be6cc94082235d8d90",
    "subdir": "base_pack/ble_spam",
    "license": "GPL-3.0-only",
    "source": "unleashed",
    "download_url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ-BUILD-SERVER/releases/download/apps-1.0.8-1/ble_spam.fap",
-   "sha256": "928c08c92f9ccec16d392c247e27783afdc00309362484e5b6b86d385319502e",
+   "sha256": "c585e685af0fbce98bad502066bec562c27594a72654d8381b088b774526b936",
    "size": 73572,
-   "updated_at": 1798109842
+   "updated_at": 1798196580
   },
   {
    "id": "bleepsentry",
@@ -6967,14 +6967,14 @@
    "description": "HC-SR(04) Distance sensor reader",
    "author": "@xMasterX (first implementation by @Sanqui)",
    "repository": "xMasterX/all-the-plugins",
-   "revision": "509064585bd87bb0f3aa70e054fba286413a6c5a",
+   "revision": "963aab27903bded68caf06be6cc94082235d8d90",
    "subdir": "base_pack/hc_sr04",
    "license": "GPL-3.0-only",
    "source": "unleashed",
    "download_url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ-BUILD-SERVER/releases/download/apps-1.0.8-1/hc_sr04.fap",
-   "sha256": "8249b486ade5d416daf6b5449c1b28fdc4b2ac154f7c790bef56ab19cf3fc8bb",
+   "sha256": "3f5307794b8aba1d06521601f32e75cd2155245ec8145d5be4d391bc675a7940",
    "size": 7604,
-   "updated_at": 1798109842
+   "updated_at": 1798196580
   },
   {
    "id": "hc_sr04_dist_sensor",
@@ -7902,14 +7902,14 @@
    "description": "",
    "author": "",
    "repository": "xMasterX/all-the-plugins",
-   "revision": "509064585bd87bb0f3aa70e054fba286413a6c5a",
+   "revision": "963aab27903bded68caf06be6cc94082235d8d90",
    "subdir": "base_pack/jetpack_joyride",
    "license": "GPL-3.0-only",
    "source": "unleashed",
    "download_url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ-BUILD-SERVER/releases/download/apps-1.0.8-1/jetpack_joyride.fap",
-   "sha256": "c3be101d235af76c95b9bbc88a08ea12ec0cae5a00d2a64ebe0367a26cbb396a",
+   "sha256": "f9b9eeb4bf491a793f7a65e6f6e2b789988b6dd9ce1a3b445125e5d390055e35",
    "size": 15524,
-   "updated_at": 1798109842
+   "updated_at": 1798196580
   },
   {
    "id": "jiggler",
@@ -12672,23 +12672,6 @@
    "updated_at": 1798109842
   },
   {
-   "id": "seader",
-   "name": "Seader",
-   "version": "4.3",
-   "category": "nfc",
-   "description": "",
-   "author": "bettse",
-   "repository": "bettse/seader",
-   "revision": "287c7ce6bfacbe6179e3cf80bd5924f8a89cc3d8",
-   "subdir": ".",
-   "license": "GPL-3.0-only",
-   "source": "official",
-   "download_url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ-BUILD-SERVER/releases/download/apps-1.0.8-1/seader.fap",
-   "sha256": "5826dbf6c9fd19f8354cd386f4b55ca11a7c4aed96a5b451ccb707b56f2ab5ae",
-   "size": 203388,
-   "updated_at": 1797760377
-  },
-  {
    "id": "segment_clock",
    "name": "Segment Clock",
    "version": "1.0",
@@ -14355,6 +14338,23 @@
    "updated_at": 1798109842
   },
   {
+   "id": "text_processor",
+   "name": "Text processor",
+   "version": "2.5",
+   "category": "tools",
+   "description": "View and edit text files, including HEX mode, without a computer or smartphone.",
+   "author": "@Fortunate",
+   "repository": "xMasterX/all-the-plugins",
+   "revision": "963aab27903bded68caf06be6cc94082235d8d90",
+   "subdir": "base_pack/text_processor",
+   "license": "GPL-3.0-only",
+   "source": "unleashed",
+   "download_url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ-BUILD-SERVER/releases/download/apps-1.0.8-1/text_processor.fap",
+   "sha256": "e7d2921f422d313aea4327789b7070092118c3a025ea1382c356e248d8ed5af0",
+   "size": 37580,
+   "updated_at": 1798196580
+  },
+  {
    "id": "text_viewer",
    "name": "Text Viewer",
    "version": "1.7",
@@ -15348,14 +15348,14 @@
    "description": "USB Audio Class 1 sound card: stereo 16-bit up to 96 kHz / 24-bit up to 48 kHz, I2S (SAI1) on GPIO header, optional MCLK",
    "author": "xMasterX(MMX)",
    "repository": "xMasterX/all-the-plugins",
-   "revision": "509064585bd87bb0f3aa70e054fba286413a6c5a",
+   "revision": "963aab27903bded68caf06be6cc94082235d8d90",
    "subdir": "base_pack/usb_i2s",
    "license": "GPL-3.0-only",
    "source": "unleashed",
    "download_url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ-BUILD-SERVER/releases/download/apps-1.0.8-2/usb_i2s.fap",
-   "sha256": "7c5917e23f24bebae2908493f797076ee785c8a5d69eb206dbf92e75782629fd",
+   "sha256": "ae03b2fb48ab95a82a3dd5b4f0dbdb9f7b796ad39494ee569e8f089c2c9454f0",
    "size": 28376,
-   "updated_at": 1798109842
+   "updated_at": 1798196580
   },
   {
    "id": "usb_internet_bridge",
