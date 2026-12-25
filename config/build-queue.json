@@ -19552,9 +19552,15 @@
         "status": "pending_license_and_validation",
         "subdir": "applications/external/sigroam"
       },
-      "attempts": 0,
+      "attempts": 1,
       "policy": "bbe6edbf3ac5cb620a0166a2fac0f6f81a5ffd4e291ff1726d3e2b32fb930885",
-      "status": "pending"
+      "publication_allowed": false,
+      "receipt": {
+        "conclusion": "success",
+        "job_id": 159935523660,
+        "run_id": 51735249942
+      },
+      "status": "trial_job_passed"
     },
     "074d442df201585b626e89c5148d9f5330ff78ce1b20f01d69426e89bbaaa19b": {
       "app": {
@@ -20389,9 +20395,15 @@
         "status": "pending_license_and_validation",
         "subdir": "applications/external/skidcity"
       },
-      "attempts": 0,
+      "attempts": 1,
       "policy": "bbe6edbf3ac5cb620a0166a2fac0f6f81a5ffd4e291ff1726d3e2b32fb930885",
-      "status": "pending"
+      "publication_allowed": false,
+      "receipt": {
+        "conclusion": "success",
+        "job_id": 159935523693,
+        "run_id": 51735249942
+      },
+      "status": "trial_job_passed"
     },
     "07bacb0f5b6c261311220939a762a81d582b1427d00f456fceeea5e917381f5a": {
       "app": {
@@ -21341,9 +21353,15 @@
         "status": "pending_license_and_validation",
         "subdir": "applications/external/key_copier_italia"
       },
-      "attempts": 0,
+      "attempts": 1,
       "policy": "bbe6edbf3ac5cb620a0166a2fac0f6f81a5ffd4e291ff1726d3e2b32fb930885",
-      "status": "pending"
+      "publication_allowed": false,
+      "receipt": {
+        "conclusion": "success",
+        "job_id": 159935523724,
+        "run_id": 51735249942
+      },
+      "status": "trial_job_passed"
     },
     "0822e71a69daf7186fd04fcbac137cdd060b5d99509f099bda8d9f098abf9e80": {
       "app": {
@@ -21473,9 +21491,15 @@
         "status": "pending_license_and_validation",
         "subdir": "applications/external/rfidmaker"
       },
-      "attempts": 0,
+      "attempts": 1,
       "policy": "bbe6edbf3ac5cb620a0166a2fac0f6f81a5ffd4e291ff1726d3e2b32fb930885",
-      "status": "pending"
+      "publication_allowed": false,
+      "receipt": {
+        "conclusion": "success",
+        "job_id": 159935523741,
+        "run_id": 51735249942
+      },
+      "status": "trial_job_passed"
     },
     "0830f154703e13fc809750fc7094ca306811ee2774958d1f1d494e9da2fa24f5": {
       "app": {
@@ -21562,9 +21586,15 @@
         "status": "pending_license_and_validation",
         "subdir": "applications/external/tiv_led_hodiny"
       },
-      "attempts": 0,
+      "attempts": 1,
       "policy": "bbe6edbf3ac5cb620a0166a2fac0f6f81a5ffd4e291ff1726d3e2b32fb930885",
-      "status": "pending"
+      "publication_allowed": false,
+      "receipt": {
+        "conclusion": "success",
+        "job_id": 159935523747,
+        "run_id": 51735249942
+      },
+      "status": "trial_job_passed"
     },
     "0841130692b8a98b597393032fb054e992336836912dcb845df65be15acc41ad": {
       "app": {
@@ -21579,9 +21609,15 @@
         "status": "pending_license_and_validation",
         "subdir": "applications/external/infrafi"
       },
-      "attempts": 0,
+      "attempts": 1,
       "policy": "bbe6edbf3ac5cb620a0166a2fac0f6f81a5ffd4e291ff1726d3e2b32fb930885",
-      "status": "pending"
+      "publication_allowed": false,
+      "receipt": {
+        "conclusion": "success",
+        "job_id": 159935523714,
+        "run_id": 51735249942
+      },
+      "status": "trial_job_passed"
     },
     "084773f27c9fc413c52cfdad2c84b056d55f6a08653571808e6e1641f0d52949": {
       "app": {
@@ -22213,9 +22249,15 @@
         "status": "pending_license_and_validation",
         "subdir": "applications/external/sam"
       },
-      "attempts": 0,
+      "attempts": 1,
       "policy": "bbe6edbf3ac5cb620a0166a2fac0f6f81a5ffd4e291ff1726d3e2b32fb930885",
-      "status": "pending"
+      "publication_allowed": false,
+      "receipt": {
+        "conclusion": "failure",
+        "job_id": 159935523691,
+        "run_id": 51735249942
+      },
+      "status": "failed"
     },
     "08805b3ef507b5c851694a92d7e23238275311f1ae169d05ffb75a2dee60577a": {
       "app": {
@@ -22951,9 +22993,15 @@
         "status": "pending_license_and_validation",
         "subdir": "applications/external/nfctools"
       },
-      "attempts": 0,
+      "attempts": 1,
       "policy": "bbe6edbf3ac5cb620a0166a2fac0f6f81a5ffd4e291ff1726d3e2b32fb930885",
-      "status": "pending"
+      "publication_allowed": false,
+      "receipt": {
+        "conclusion": "success",
+        "job_id": 159935523709,
+        "run_id": 51735249942
+      },
+      "status": "trial_job_passed"
     },
     "08e6c98ddd0ba8d4b4ae168ebfc0bc174301ea91fdd644ee0c5242f4d0ae0d48": {
       "app": {
@@ -23116,9 +23164,15 @@
         "status": "pending_license_and_validation",
         "subdir": "applications/external/fmf_to_sub"
       },
-      "attempts": 0,
+      "attempts": 1,
       "policy": "bbe6edbf3ac5cb620a0166a2fac0f6f81a5ffd4e291ff1726d3e2b32fb930885",
-      "status": "pending"
+      "publication_allowed": false,
+      "receipt": {
+        "conclusion": "success",
+        "job_id": 159935523721,
+        "run_id": 51735249942
+      },
+      "status": "trial_job_passed"
     },
     "0904b45a9b4948315e18f75dab5f38639179f6fdb262f6a95f28ba1fd8fa5271": {
       "app": {
@@ -24131,9 +24185,15 @@
         "status": "pending_license_and_validation",
         "subdir": "applications/external/pod"
       },
-      "attempts": 0,
+      "attempts": 1,
       "policy": "bbe6edbf3ac5cb620a0166a2fac0f6f81a5ffd4e291ff1726d3e2b32fb930885",
-      "status": "pending"
+      "publication_allowed": false,
+      "receipt": {
+        "conclusion": "success",
+        "job_id": 159935523814,
+        "run_id": 51735249942
+      },
+      "status": "trial_job_passed"
     },
     "097490766b5b2653097194047772c9e8427e0f3814a965a816493b5bacc8f6ee": {
       "app": {
@@ -24197,9 +24257,15 @@
         "status": "pending_license_and_validation",
         "subdir": "applications/external/ir_remote_maker"
       },
-      "attempts": 0,
+      "attempts": 1,
       "policy": "bbe6edbf3ac5cb620a0166a2fac0f6f81a5ffd4e291ff1726d3e2b32fb930885",
-      "status": "pending"
+      "publication_allowed": false,
+      "receipt": {
+        "conclusion": "success",
+        "job_id": 159935523684,
+        "run_id": 51735249942
+      },
+      "status": "trial_job_passed"
     },
     "0989eddeff9052671e463a90c020437a33c19669288bb758812e0bb4f22b3abb": {
       "app": {
@@ -24246,9 +24312,15 @@
         "status": "pending_license_and_validation",
         "subdir": "applications/external/name_gen"
       },
-      "attempts": 0,
+      "attempts": 1,
       "policy": "bbe6edbf3ac5cb620a0166a2fac0f6f81a5ffd4e291ff1726d3e2b32fb930885",
-      "status": "pending"
+      "publication_allowed": false,
+      "receipt": {
+        "conclusion": "success",
+        "job_id": 159935523688,
+        "run_id": 51735249942
+      },
+      "status": "trial_job_passed"
     },
     "0994de545995c0ce7162ae9d7b3fea59c281c956b3823c5316be6439d3f59c3c": {
       "app": {
