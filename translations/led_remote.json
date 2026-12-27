@@ -1,0 +1,24 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "18-Keys Remote": "Ovladac 18 tlac.",
+  "24-Keys Remote": "Ovladac 24 tlac.",
+  "Learn: %s": "Uceni: %s",
+  "Point remote\\nand press button": "Namir ovladac\\na stiskni tlacitko",
+  "Learn Buttons": "Naucit tlacitka",
+  "Use Remote": "Pouzit ovladac",
+  "Switch Profile": "Zmenit profil",
+  "Remote Type": "Typ ovladace",
+  "Remote Style": "Vzhled ovladace",
+  "Use Profile": "Pouzit profil",
+  "Rename": "Prejmenovat",
+  "Delete": "Smazat",
+  "Profiles": "Profily",
+  "[+ New Profile]": "[+ Novy profil]",
+  "Circle": "Kruh",
+  "Grid": "Mrizka"
+ }
+}

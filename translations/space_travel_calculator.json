@@ -1,0 +1,32 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "VENUS": "VENUSE",
+  "MERCURY": "MERKUR",
+  "MOON": "MESIC",
+  "EARTH": "ZEME",
+  "NO PATH": "BEZ TRASY",
+  "LAUNCH: %s": "START: %s",
+  "FLIGHT: %dy %dd": "LET: %dr %dd",
+  "FLIGHT: %dd": "LET: %dd",
+  "BURN: %s %.0f": "ZAZEH: %s %.0f",
+  "WINDOW: OPTIMAL": "OKNO: IDEALNI",
+  "WINDOW: GOOD": "OKNO: DOBRE",
+  "WINDOW: FAIR": "OKNO: UJDE",
+  "WINDOW: POOR": "OKNO: SPATNE",
+  "TRANSFER": "PRELET",
+  "IMPRACTICAL": "NEPRAKTICKY",
+  "LONG-PRESS OK": "PODRZ OK",
+  "TO FIND WINDOW": "PRO HLEDANI OKNA",
+  "PHASE": "FAZE",
+  "NOW:   %+.0f": "NYNI:  %+.0f",
+  "ERROR: %+.0f": "CHYBA: %+.0f",
+  "DEPARTURES": "ODLETY",
+  "NO WINDOWS FOUND": "ZADNE OKNO",
+  "WITHIN 1 YEAR": "DO 1 ROKU",
+  "%d. %s %4.1f %dy%dd": "%d. %s %4.1f %dr%dd"
+ }
+}

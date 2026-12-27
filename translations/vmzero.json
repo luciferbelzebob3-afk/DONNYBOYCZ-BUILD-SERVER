@@ -1,0 +1,16 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "Resume": "Pokracovat",
+  "Switch game...": "Jina hra...",
+  "hold Back to exit game": "drz Zpet pro konec hry",
+  "Select a game...": "Vyber hru...",
+  "Exit": "Konec",
+  "Cannot open that file": "Soubor nelze otevrit",
+  "That file is empty": "Soubor je prazdny",
+  "Not enough memory": "Malo pameti"
+ }
+}

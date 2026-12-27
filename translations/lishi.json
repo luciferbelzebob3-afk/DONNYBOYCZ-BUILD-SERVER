@@ -1,0 +1,19 @@
+{
+ "repository": "evillero/lishi",
+ "revision": "7a7e33091549271777f0842bf01f726eff805096",
+ "license": "AGPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "LISHI Main Menu": "LISHI hlavni menu",
+  "Key Type": "Typ klice",
+  "Show": "Ukazat",
+  "About": "O aplikaci",
+  "Select Key Type": "Vyber typ klice",
+  "LISHI Key View": "LISHI nahled klice",
+  "Val:%d/%d": "Hod:%d/%d",
+  "Version: 0.3": "Verze: 0.3",
+  "by evillero": "od evillero",
+  "Hyundai and KIA": "Hyundai a KIA",
+  "VAG group": "Skupina VAG"
+ }
+}

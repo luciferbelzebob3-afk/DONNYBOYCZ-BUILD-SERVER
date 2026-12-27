@@ -1,0 +1,24 @@
+{
+ "repository": "zinongli/KeyCopier",
+ "revision": "ec2c7b46b8be8e1e667055421c543f1380b32d9a",
+ "license": "MIT",
+ "reviewed": false,
+ "strings": {
+  "Enter name": "Zadej nazev",
+  "Select Key Format": "Vyber format klice",
+  "Measure": "Zmerit",
+  "Save": "Ulozit",
+  "Load": "Nacist",
+  "Video Instruction": "Video navod",
+  "Check out": "Mrkni na video",
+  "@TalkingSasquach's": "@TalkingSasquach,",
+  "video from decoding": "jak rozlustit klic",
+  "a key to eventually": "a nakonec si",
+  "3D-printing a copy!": "vytisknout 3D kopii!",
+  "Back": "Zpet",
+  "Key Maker App 1.5\\nAuthor: @Torron\\n\\nTo measure your key:\\n\\n1. Place ": "Key Maker App 1.5\\nAutor: @Torron\\n\\nZmereni klice:\\n\\n1. Poloz ",
+  "it on top of the screen.\\n\\n2. Use the contour to align your key.\\n\\n3. ": "ho nahoru na displej.\\n\\n2. Zarovnej klic podle obrysu.\\n\\n3. ",
+  "one eye closed.\\n\\nGithub: github.com/zinongli/KeyCopier \\n\\nSpecial ": "jednim okem.\\n\\nGithub: github.com/zinongli/KeyCopier \\n\\nZvlastni ",
+  "thanks to Derek Jamison's Skeleton App Template.": "diky Derek Jamisonovi za sablonu Skeleton App."
+ }
+}

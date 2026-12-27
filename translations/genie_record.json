@@ -1,0 +1,30 @@
+{
+ "repository": "jamisonderek/flipper-zero-tutorials",
+ "revision": "bd21796c034ed76738fa71bacb83cb099ad6f559",
+ "license": "MIT",
+ "reviewed": false,
+ "strings": {
+  "Select": "Vyber",
+  "Genie File": "Genie soubor",
+  "Genie Sub-Ghz Recorder!!!": "Genie Sub-Ghz nahravac!!!",
+  "A7/GND to Genie remote": "A7/GND k ovladaci Genie",
+  "Click %ld": "Klik %ld",
+  "Prev %ld": "Pred. %ld",
+  "Got %ld": "Mam %ld",
+  "Remaining codes %ld": "Zbyva kodu %ld",
+  "SEND": "POSLI",
+  "Genie Sub-Ghz Sender!!!": "Genie Sub-Ghz vysilac!!!",
+  "KEY: %08lx %08lx": "KLIC: %08lx %08lx",
+  "Last sent: %d of %d": "Poslano: %d z %d",
+  "Remote not fully captured!": "Ovladac neni cely nacten!",
+  "Last sent: %d": "Naposledy: %d",
+  "Press OK to send next code.": "OK: poslat dalsi kod.",
+  "Long press OK to reset code.": "Drz OK: reset kodu.",
+  "NO .GNE FILE LOADED": "NENI NACTEN .GNE",
+  "Send": "Odeslat",
+  "Config": "Nastaveni",
+  "Learn": "Ucit",
+  "About": "O aplikaci",
+  "Next code: %08lX": "Dalsi kod: %08lX"
+ }
+}

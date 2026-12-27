@@ -1,0 +1,27 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "NFC Fuzzer Running": "NFC Fuzzer bezi",
+  "Anomalies: %lu": "Anomalie: %lu",
+  "[View Results]": "[Vysledky]",
+  "[Settings]": "[Nastaveni]",
+  "Fuzz Strategy": "Strategie fuzzu",
+  "Anomalies Found": "Nalezene anomalie",
+  "(No anomalies)": "(Zadne anomalie)",
+  "(Memory error)": "(Chyba pameti)",
+  "Anomaly: %s\\n": "Anomalie: %s\\n",
+  "Payload (%u bytes):\\n%s\\n": "Data (%u bajtu):\\n%s\\n",
+  "Response (%u bytes):\\n%s": "Odpoved (%u B):\\n%s",
+  "Payload:": "Data:",
+  "Off": "Vyp",
+  "On": "Zap",
+  "Unlimited": "Bez limitu",
+  "Timeout": "Limit",
+  "Inter-test Delay": "Pauza testu",
+  "Auto-stop": "Auto stop",
+  "Max Cases": "Max testu"
+ }
+}

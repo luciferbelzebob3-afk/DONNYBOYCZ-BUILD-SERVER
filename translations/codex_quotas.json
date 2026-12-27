@@ -1,0 +1,23 @@
+{
+ "repository": "MrOlim7/codex-quotas-flipper",
+ "revision": "be679a4d84b418dfd5f83b00ed01ff86117e8555",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "Checking": "Overuji",
+  "Last reading": "Posledni cteni",
+  "Waiting for USB": "Cekam na USB",
+  "Demo mode": "Demo rezim",
+  "Connect to PC": "Pripoj k PC",
+  "Check PC": "Zkontroluj PC",
+  "Waiting for relay": "Cekam na relay",
+  "Quotas unavailable": "Kvoty nedostupne",
+  "Live": "Zive",
+  "Time to reset": "Do resetu",
+  "Used": "Vyuzito",
+  "Remaining": "Zbyva",
+  "5 h quota": "Kvota 5 h",
+  "Weekly quota": "Tydenni kvota",
+  "OK Quotas": "OK Kvoty"
+ }
+}

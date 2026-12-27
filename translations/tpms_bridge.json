@@ -1,0 +1,17 @@
+{
+ "repository": "VishovVladimir/flipper-zero-tpms",
+ "revision": "f4064c1f5331c7a58b1783edeae0fe76ddc92816",
+ "license": "MIT",
+ "reviewed": false,
+ "strings": {
+  " wake": " buzeni",
+  "Listening...": "Nasloucham...",
+  "Right: wake sensor": "Vpravo: vzbudit cidlo",
+  "Up/Down: band, mode": "Svisle: pasmo, rezim",
+  "R:wake": "P:vzbud",
+  "no pressure": "bez tlaku",
+  "peak %ld": "max %ld",
+  "frames %lu": "ramce %lu",
+  "age %s": "stari %s"
+ }
+}
