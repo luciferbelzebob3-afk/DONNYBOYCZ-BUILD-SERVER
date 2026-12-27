@@ -44,7 +44,32 @@ OUTPUT = ROOT / "distribution/donny-apps.json"
 LICENSE_POLICY = ROOT / "config/license-policy.json"
 TARGET = "f7"
 TRANSLATIONS = ROOT / "translations"
+DESCRIPTIONS_CS = ROOT / "distribution/descriptions-cs.json"
+DEFAULT_ICON = ROOT / "assets/donny_default_icon.png"
 SCHEMA_VERSION = 2
+
+
+def descriptions_cs() -> dict[str, str]:
+    if not DESCRIPTIONS_CS.is_file():
+        return {}
+    return json.loads(DESCRIPTIONS_CS.read_text())
+
+
+def assign_default_icon(work: Path, fam_text: str) -> bool:
+    """Kdyz aplikace nema vlastni fap_icon, pridel jí vychozi ikonu DONNY BOY."""
+    if "fap_icon" in fam_text:
+        return False
+    (work / "assets").mkdir(exist_ok=True)
+    shutil.copy(DEFAULT_ICON, work / "assets" / "donny_default_icon.png")
+    patched = re.sub(
+        r"(\n[ \t]*appid=[^\n]*\n)",
+        r'\1    fap_icon="assets/donny_default_icon.png",\n',
+        fam_text, count=1,
+    )
+    if patched == fam_text:
+        raise ValueError("nelze pridat fap_icon do application.fam")
+    (work / "application.fam").write_text(patched)
+    return True
 
 # GitHub dovoli nejvys 1000 souboru v jednom vydani.
 ASSETS_PER_RELEASE = 900
@@ -372,6 +397,9 @@ def build_one(item: dict, tree: Path, env: dict, out: Path) -> dict:
     with tempfile.TemporaryDirectory() as temp:
         work = Path(temp) / item["id"]
         shutil.copytree(app, work, symlinks=False, ignore_dangling_symlinks=True)
+        icon = "original"
+        if assign_default_icon(work, fam.read_text(errors="replace")):
+            icon = "default"
         translated = None
         translation = translation_for(item)
         if translation:
@@ -397,7 +425,7 @@ def build_one(item: dict, tree: Path, env: dict, out: Path) -> dict:
     item = {k: v for k, v in item.items() if k != "translation"}
     if translated:
         item.update(translation=translated, language="cs")
-    return {**item, **meta, "sha256": hashlib.sha256(data).hexdigest(), "size": len(data)}
+    return {**item, **meta, "icon": icon, "sha256": hashlib.sha256(data).hexdigest(), "size": len(data)}
 
 
 def run_build(plan: dict, shard: int, out: Path) -> None:
@@ -443,12 +471,15 @@ def release_tags(firmware: str, count: int) -> list[str]:
 
 
 def catalog_entry(item: dict, url: str, updated_at: int) -> dict:
+    cs = descriptions_cs().get(item["id"])
     return {
         "id": item["id"],
         "name": item.get("name") or item["id"],
         "version": item.get("version", ""),
         "category": item.get("category", "tools"),
-        "description": item.get("description", ""),
+        "description": cs or item.get("description", ""),
+        "description_en": item.get("description", ""),
+        "icon": item.get("icon", "original"),
         "author": item.get("author", ""),
         "repository": item["repository"],
         "revision": item["revision"],
