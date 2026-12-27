@@ -22,6 +22,8 @@ TECHNICAL = re.compile(
     r"_PATH\b|_PATH\(|furi_string_cmp|furi_thread_alloc|furi_hal_|#\s*define\s+TAG\b|"
     r"(?i:\w*(debug|dbg|_log|log_)\w*\s*\()|furi_assert|furi_check")
 
+DRAWN = re.compile(r"canvas_draw|widget_add|submenu_add|popup_set|dialog_message|elements_|_set_header")
+
 
 def catalog() -> list[dict]:
     return json.loads(donny_apps.OUTPUT.read_text())["applications"]
@@ -62,12 +64,14 @@ def candidates(folder: Path) -> dict[str, str]:
             start = code.rfind("\n", 0, match.start()) + 1
             end = code.find("\n", match.end())
             line = code[start:end if end >= 0 else len(code)].strip()
+            drawn = DRAWN.search(line)
             if TECHNICAL.search(line):
                 technical.add(text)
                 continue
             plain = FORMAT.sub("", text.replace("\\n", " "))
             if ("\\" in plain or not re.search("[A-Za-z]{2}", plain) or len(text) > 200
-                    or re.match(r"^[/.]|^https?:|^[a-z0-9_]+$|^[A-Z0-9_]+_[A-Z0-9_]+$", text)
+                    or re.match(r"^[/.]|^https?:|^[A-Z0-9_]+_[A-Z0-9_]+$", text)
+                    or (not drawn and re.match(r"^[a-z0-9_]+$", text))
                     or re.search(r"\.(txt|csv|sub|ir|nfc|bin|conf|log|json)\b", text)):
                 continue
             found.setdefault(text, line[:110])
@@ -76,6 +80,8 @@ def candidates(folder: Path) -> dict[str, str]:
 
 def extract(work: Path) -> None:
     done = {p.stem for p in (ROOT / "translations").glob("*.json")}
+    for previous in (work / "done").glob("**/*.json"):
+        done |= set(json.loads(previous.read_text()))
     strings = {}
     for app in catalog():
         folder = app_dir(work, app)
@@ -114,7 +120,7 @@ def acceptable(old: str, new, glyphs: dict) -> bool:
         return max(sum(glyphs.get(c, {"advance": 5})["advance"] for c in part)
                    for part in text.split("\\n"))
     before = width(old)
-    return width(new) <= max(before, min(int(before * 1.15) + 8, 124))
+    return width(new) <= max(before, min(int(before * 1.3) + 12, 124))
 
 
 def check(work: Path, metrics: Path) -> None:

@@ -12,7 +12,6 @@
   "MED": "STR",
   "HIGH": "MAX",
   "QUIET": "TICHO",
-  "PWR": "NAP",
   "SEND": "VYSL",
   "MODE": "REZIM",
   "FUNCS": "FUNKCE",
@@ -20,7 +19,6 @@
   "SWING": "KYVANI",
   "ON": "ZAP",
   "SET": "NAST",
-  "CLR": "SMAZ",
   "OFF": "VYP",
   "FAVS": "OBLIB"
  }

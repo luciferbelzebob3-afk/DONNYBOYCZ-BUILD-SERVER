@@ -4,10 +4,6 @@
  "license": "GPL-3.0-only",
  "reviewed": false,
  "strings": {
-  "Off": "Vyp",
-  "Error": "Chyba",
-  "OFF": "VYP",
-  "ERR": "CHY",
   "Hold a FreeStyle Libre": "Prilozte FreeStyle Libre",
   "sensor to back of Flipper": "senzor na zada Flipperu",
   "Back:exit": "Zpet:konec",
