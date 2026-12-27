@@ -31,7 +31,7 @@ def apply(source: Path, strings: dict[str, str]) -> None:
     for path in sorted(source.rglob("*.c")):
         if path.is_symlink():
             continue
-        code = path.read_bytes().decode("utf-8")
+        code = path.read_bytes().decode("utf-8", "surrogateescape")
         result = LITERAL.sub(replace, code)
         if result != code:
             changed[path] = result
@@ -39,7 +39,7 @@ def apply(source: Path, strings: dict[str, str]) -> None:
     if missing:
         raise ValueError(f"retezce nenalezeny: {sorted(missing)}")
     for path, code in changed.items():
-        path.write_bytes(code.encode("utf-8"))
+        path.write_bytes(code.encode("utf-8", "surrogateescape"))
 
 
 if __name__ == "__main__":
