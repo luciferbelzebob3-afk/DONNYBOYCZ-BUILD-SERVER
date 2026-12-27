@@ -2,7 +2,7 @@
  "repository": "Adhamura/gitphin",
  "revision": "6df76f965f269307a8771b2f2f3008d1fc56d217",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Starting USB": "Startuji USB",
   "STUCK": "ZASEKLO",

@@ -2,7 +2,7 @@
  "repository": "xMasterX/all-the-plugins",
  "revision": "a2004a3539c50ced20f6f24e61ba17c1dd86460b",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Back": "Zpet",
   "Delete": "Smazat",

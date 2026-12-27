@@ -2,7 +2,7 @@
  "repository": "flipperdevices/flipperzero-good-faps",
  "revision": "55328b486971e49078a955a7c086e4463fa6843b",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Unknown": "Neznamy",
   "Information": "Informace",

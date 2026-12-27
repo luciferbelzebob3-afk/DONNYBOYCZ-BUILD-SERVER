@@ -2,7 +2,7 @@
  "repository": "xMasterX/all-the-plugins",
  "revision": "17a788eb2f14006cdfb44ccfda186bf97a8fe9b1",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Game Over": "Konec hry",
   "Lines: %u": "Rady: %u",

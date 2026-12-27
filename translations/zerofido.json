@@ -2,7 +2,7 @@
  "repository": "MinorGlitch/zerofido",
  "revision": "358ef94d1047bc98e189c68f350c1e45010598f9",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Key": "Klic",
   "Attest": "Atest",

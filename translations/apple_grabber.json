@@ -2,7 +2,7 @@
  "repository": "d7d8/apple-grabber",
  "revision": "c662ff193ac361ed602670b688f33fa622e9e71a",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "AppleGame": "Jablka",
   "Press OK": "Stiskni OK",

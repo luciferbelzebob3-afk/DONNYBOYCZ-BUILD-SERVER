@@ -2,7 +2,7 @@
  "repository": "rseufert/hanzi_cards",
  "revision": "1fcbe34f17b8a36c3c1bb88e8b10228fc987895c",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Numbers": "Cisla",
   "Food": "Jidlo",

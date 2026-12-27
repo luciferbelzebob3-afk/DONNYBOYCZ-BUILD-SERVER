@@ -2,7 +2,7 @@
  "repository": "Mushi0/FlippFlash",
  "revision": "ed5654f82d3ae3d6c88e5d8a843c4e7edb266b49",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Right: next card": "Vpravo: dalsi karta",
   "OK: flip front/back": "OK: otocit lic/rub",

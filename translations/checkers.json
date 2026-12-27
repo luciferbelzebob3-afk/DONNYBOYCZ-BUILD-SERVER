@@ -2,7 +2,7 @@
  "repository": "H4W9/FlipCheckers",
  "revision": "cea8a945bdafaf1e8304c8950dbe4d01eb9139ed",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Input": "Vstup",
   "Classic checkers game for\\n": "Klasicka dama pro\\n",

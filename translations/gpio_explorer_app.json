@@ -2,7 +2,7 @@
  "repository": "EvgeniGenchev07/gpio_explorer",
  "revision": "a1e00e3f97e5f3981e86f3e5701164eb4c78fd5c",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "RGB Light": "RGB svetlo",
   "GPIO Reader": "Ctecka GPIO",

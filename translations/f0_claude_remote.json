@@ -2,7 +2,7 @@
  "repository": "petr-korobeinikov/f0-claude-remote",
  "revision": "afaf7a20634116c46c43a2fb5284fc6ef8a94d5e",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Vibration": "Vibrace",
   "Backlight": "Podsviceni",

@@ -2,7 +2,7 @@
  "repository": "piersroberts/flippercd",
  "revision": "9efbba8c04c2b7bb6e212e78cc6e0d97282cf560",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Emulates a USB\\n": "Emuluje USB\\n",
   "CD/DVD-ROM drive.\\n": "mechaniku CD/DVD.\\n",

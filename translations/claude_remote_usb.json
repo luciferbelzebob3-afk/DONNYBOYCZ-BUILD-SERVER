@@ -2,7 +2,7 @@
  "repository": "Wet-wr-Labs/claupper",
  "revision": "b1a8363c4b11a8d17c5cc5bf009231d37573fc92",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Installing": "Instalace",
   "Update anytime:\\n": "Aktualizace:\\n",

@@ -2,7 +2,7 @@
  "repository": "jamisonderek/flipper-zero-tutorials",
  "revision": "ca9efc0342c62ec96a5a5c39c3b9cf680899408e",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "freq < %03d.%02d >": "frek < %03d.%02d >",
   "game < %03d  >": "hra < %03d  >",

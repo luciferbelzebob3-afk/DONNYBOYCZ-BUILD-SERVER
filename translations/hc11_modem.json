@@ -2,7 +2,7 @@
  "repository": "Giraut/flipper_zero_hc11_wireless_modem",
  "revision": "043c1454c69c101162789576cd689a1325f3f970",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Send data to/from a HC-11": "Data z/do modulu HC-11",
   "wireless RF UART module ": "bezdratovy UART modul ",

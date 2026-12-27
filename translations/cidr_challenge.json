@@ -2,7 +2,7 @@
  "repository": "AlastorApps/cidrchallengef0",
  "revision": "41437a5b1f1ceefe4bbc50a63a8267f3ecc0b6b2",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "CIDR Challenge Stats": "Statistiky CIDR Challenge",
   "CIDR Challenge Settings": "Nastaveni CIDR Challenge",

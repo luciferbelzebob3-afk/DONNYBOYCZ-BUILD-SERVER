@@ -2,7 +2,7 @@
  "repository": "Abzac/fliprogue",
  "revision": "d5664b63497687f42ad5a4a3c74f95457d2e6566",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Wall hurts": "Zed boli",
   "Cube digests you.": "Kostka te travi.",

@@ -2,7 +2,7 @@
  "repository": "thecoolguy2001/flipper-wifi-radio",
  "revision": "b2baba7465328fa02cd00bbfb94577e32c4e2e4f",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "No board": "Chybi deska",
   "Seat the devboard on": "Nasad devboard na",

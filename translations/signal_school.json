@@ -2,7 +2,7 @@
  "repository": "barismert98/signal-school",
  "revision": "11a09ec6aa8c79af550ae85255feaaed1b0de9c3",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Identical. A fixed code\\nrepeats exactly.": "Stejne. Pevny kod se\\nopakuje presne.",
   "Identical. Probably the\\nsame press.": "Stejne. Asi totez\\nstisknuti.",

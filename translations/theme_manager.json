@@ -2,7 +2,7 @@
  "repository": "Hoasker/flipper-theme-manager",
  "revision": "3587d19e064f93c691f3ba185f3b3321fd40116a",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Favorite %s: %s": "Oblibene %s: %s",
   "Applying theme...": "Pouzivam motiv...",

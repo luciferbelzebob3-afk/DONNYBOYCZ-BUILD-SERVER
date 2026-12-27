@@ -2,7 +2,7 @@
  "repository": "dok2d/fz-W5500-lan-analyse",
  "revision": "8c892cafe9570b9d900d3f157ce5d0ef28298b8e",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Enter IP address:": "Zadej IP adresu:",
   "<> move  ^v 0-9  OK send": "<> posun  ^v 0-9  OK odesli",

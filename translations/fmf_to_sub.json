@@ -2,7 +2,7 @@
  "repository": "jamisonderek/flipper-zero-tutorials",
  "revision": "09ed9f6bd69bdae141469ab150bc2df698843d14",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Frequency": "Frekvence",
   "Modulation": "Modulace",

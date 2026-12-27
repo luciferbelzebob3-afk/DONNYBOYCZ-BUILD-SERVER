@@ -2,7 +2,7 @@
  "repository": "ZeroNinx/flipper-zero-taiko-player",
  "revision": "3ab2b3cf2a90d799d4f7e302488fb3971741549a",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "WAV missing.\\nPrepare songs on PC\\nand copy to SD card.": "Chybi WAV.\\nPriprav pisne na PC\\na zkopiruj na SD.",
   "Use 8-bit mono PCM WAV\\n(8000 - 48000 Hz).\\nPrepare songs on PC.": "Pouzij 8bit mono PCM WAV\\n(8000 - 48000 Hz).\\nPriprav pisne na PC.",

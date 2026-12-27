@@ -2,7 +2,7 @@
  "repository": "bettse/seos_compatible",
  "revision": "790612c25288e754802adb749db1b93807d37a77",
  "license": "AGPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "External BLE": "Externi BLE",
   "Native BLE": "Nativni BLE",

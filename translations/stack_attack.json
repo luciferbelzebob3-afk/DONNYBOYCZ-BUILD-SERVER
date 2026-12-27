@@ -2,7 +2,7 @@
  "repository": "Negenii/flipper-stack-attack",
  "revision": "658e60e82930888e8a9c703bac34a4e83a7b0db5",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "SCORE": "SKORE",
   "Original": "Puvodni",

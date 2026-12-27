@@ -2,7 +2,7 @@
  "repository": "kidbomb/flipper-ccid-app",
  "revision": "60cf9352f0e95c266cd065e1f5f7627851f27d19",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Insert smartcard": "Vlozte kartu",
   "Remove smartcard": "Vyjmete kartu"

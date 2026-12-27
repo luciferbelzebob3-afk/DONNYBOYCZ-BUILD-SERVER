@@ -2,7 +2,7 @@
  "repository": "xtruan/flipper-enigma",
  "revision": "d29abc555a889c643edd0ee3ad2fda3ad9f57cf6",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Input message": "Zadej zpravu",
   "Input plugboard or X to disable": "Zadej propojky, X = vyp",

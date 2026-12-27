@@ -2,7 +2,7 @@
  "repository": "Mohnki/dragotchi-flipper",
  "revision": "ce8f21ca62c8fee772007c40c59d3e29ddfe0716",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Hoarder": "Krecek",
   "Trinket Keeper": "Strazce cetek",

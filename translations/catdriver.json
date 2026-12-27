@@ -2,7 +2,7 @@
  "repository": "EVL87/catwardrive",
  "revision": "81158c3e3428adbb2f5335771c23e20e934677f0",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "ALL": "VSE",
   "Settings": "Nastaveni",

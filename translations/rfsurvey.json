@@ -2,7 +2,7 @@
  "repository": "tbelbek/flipper-rf-survey",
  "revision": "749fa1107a2aa52aab220a070cffcf6ccf41fdeb",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "300 remote": "300 ovladac",
   "310 garage": "310 garaz",

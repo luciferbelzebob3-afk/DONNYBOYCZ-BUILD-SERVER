@@ -2,7 +2,7 @@
  "repository": "DonJulve/Flipper-Zero-PC-Monitor-USB",
  "revision": "9b22c5f5c3d8f3045c378ca825b921e8683031b4",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Waiting for connection...": "Cekam na pripojeni...",
   "Download back-end": "Stahni aplikaci",

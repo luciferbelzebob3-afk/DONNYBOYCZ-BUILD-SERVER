@@ -2,7 +2,7 @@
  "repository": "zuyan9/Flipper-Zero-Kindle-Click",
  "revision": "a8cfd74c5b8ea52f8bb59e653ab05dd03472a7f0",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Right": "Vpravo",
   "Left": "Vlevo",

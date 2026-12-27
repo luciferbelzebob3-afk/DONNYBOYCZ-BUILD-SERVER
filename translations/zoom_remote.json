@@ -2,7 +2,7 @@
  "repository": "Mableton/zoom_remote",
  "revision": "305dc88e44246fee405e7ed08e922b2757c47c10",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "ON": "ZAP",
   "OFF": "VYP",

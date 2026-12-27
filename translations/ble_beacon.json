@@ -2,7 +2,7 @@
  "repository": "steanlab/BLE-Beacon",
  "revision": "0db4410582726de8df6367fac7d7fd5a58384b6b",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "BLE Beacon Simulator": "Simulator BLE beaconu",
   "for Flipper Zero": "pro Flipper Zero",

@@ -2,7 +2,7 @@
  "repository": "Arckanos/FlipPass",
  "revision": "713d79f3121dd3c31d9191211ebf916af8672fdd",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Status": "Stav",
   "Working": "Pracuji",

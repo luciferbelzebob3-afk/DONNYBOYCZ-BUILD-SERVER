@@ -2,7 +2,7 @@
  "repository": "pwschattenberg/cfs-tag-writer",
  "revision": "f0399a8cfd5fc9b59c8aa5e0a7b37d1638759b7c",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Unknown": "Neznamy",
   "Generic": "Obecna",

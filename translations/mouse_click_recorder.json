@@ -2,7 +2,7 @@
  "repository": "0x78f1935/Click-Recorder",
  "revision": "e39b3b323de927a18ad47c0a597b1ce85af6680f",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Click Recorder": "Zaznam kliku",
   "Record Clicks": "Nahrat kliky",

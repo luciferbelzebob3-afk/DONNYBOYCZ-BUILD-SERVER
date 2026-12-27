@@ -2,7 +2,7 @@
  "repository": "SeanChangX/flipper-ssh-runner",
  "revision": "663e7bcca6784e8ad7500bf1566620caf0e30452",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Cannot read key file": "Nelze cist klic",
   "Cannot read script": "Nelze cist skript",

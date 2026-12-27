@@ -2,7 +2,7 @@
  "repository": "Cheesedog223/20Q_Flipper0",
  "revision": "a5e0b59d1e7a35f31d0e37911f2faa96444ce1ee",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "read failed": "cteni selhalo",
   "not a 20q data file": "neni datovy soubor 20q",

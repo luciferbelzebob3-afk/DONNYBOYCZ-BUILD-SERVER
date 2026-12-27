@@ -2,7 +2,7 @@
  "repository": "qw3rtty/flipperzero-qrcode-generator",
  "revision": "c1d2591ef69e93eef5dc681ac3b5c1370c70a5d4",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "QRCode Generator": "Generator QR kodu",
   "Generate": "Vytvorit",

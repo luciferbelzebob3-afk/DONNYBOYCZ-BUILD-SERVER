@@ -2,7 +2,7 @@
  "repository": "barismert98/flipper-ear-trainer",
  "revision": "fdfd0d6ed6114366f501efb8de2025a5cc35f18f",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Major": "Durovy",
   "bright, resolved": "jasny, uzavreny",

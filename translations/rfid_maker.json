@@ -2,7 +2,7 @@
  "repository": "jeremydbean/FlipperRFIDMaker",
  "revision": "39ff1e359257197140ba6b1fa2ac530fc39f9296",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Facility code": "Kod objektu",
   "Card number": "Cislo karty",

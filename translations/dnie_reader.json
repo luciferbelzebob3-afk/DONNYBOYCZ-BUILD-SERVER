@@ -2,7 +2,7 @@
  "repository": "daniqed/flipper-identity",
  "revision": "064758188c7118c337f0ee3a4102986d142b198d",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "MISMATCH": "NESHODA",
   "not included": "neni soucasti",

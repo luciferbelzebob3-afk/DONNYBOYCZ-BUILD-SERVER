@@ -2,7 +2,7 @@
  "repository": "sokogen/flipperzero-htw-ac-remote",
  "revision": "a4680f9967cbfd0a29142b64bab77a9c803e0584",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Off": "Vyp",
   "Cool": "Chlad",

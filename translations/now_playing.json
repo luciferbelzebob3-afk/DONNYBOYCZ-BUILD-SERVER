@@ -2,7 +2,7 @@
  "repository": "Vchekryzhov/mac-media-remote",
  "revision": "af3f44e319c27b46b1fe058a6f5a96ec27239f22",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Reading player...": "Nacitam prehravac...",
   "Player changed": "Prehravac zmenen",

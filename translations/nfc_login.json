@@ -2,7 +2,7 @@
  "repository": "Play2BReal/NFC-Login",
  "revision": "52c9ad80b759493003477757472bd4971f717e3f",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "(unnamed)": "(bez nazvu)",
   "Edit Card": "Uprava karty",

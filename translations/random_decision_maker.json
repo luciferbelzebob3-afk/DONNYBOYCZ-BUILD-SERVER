@@ -2,7 +2,7 @@
  "repository": "Gerijacki/random_decision_maker",
  "revision": "828eae48324db81fd472594c3f78fee42a5d1ccd",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "My Decisions": "Moje volby",
   "+ Add decision": "+ Pridat volbu",

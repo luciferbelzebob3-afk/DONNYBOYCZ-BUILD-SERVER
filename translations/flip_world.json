@@ -2,7 +2,7 @@
  "repository": "jblanked/FlipWorld",
  "revision": "24bf2a267d2215c6e420e40bd01d19bd19a56397",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Send AT command to UART": "Poslat AT prikaz na UART"
  }

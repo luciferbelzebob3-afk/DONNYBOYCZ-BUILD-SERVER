@@ -2,7 +2,7 @@
  "repository": "quen0n/unitemp-flipperzero",
  "revision": "982eb9e8ea13d3f192a8b26cec040f599e5ebf2a",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "1-wire": "1 vodic",
   "Single wire": "1 vodic",

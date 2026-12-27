@@ -2,7 +2,7 @@
  "repository": "cepetr/sio2flip",
  "revision": "a3df8a032e132f0a07a396cb39d37b3ed49343d0",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Standard": "Standardni",
   "Image not loaded": "Obraz nenacten",

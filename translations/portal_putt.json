@@ -2,7 +2,7 @@
  "repository": "rseufert/portal_putt",
  "revision": "b5e1a80650f354d8696a59ffa18d72377f037324",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "SPAGHETTIFIED": "SPAGETIFIKACE",
   "DRAGON FIRE": "DRACI OHEN",

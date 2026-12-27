@@ -2,7 +2,7 @@
  "repository": "RogueMaster/flipperzero-firmware-wPlugins",
  "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "created by Marcopiiit": "vytvoril Marcopiiit",
   "Could not extract keys from dump.\\n%s": "Klice z dumpu nelze ziskat.\\n%s",

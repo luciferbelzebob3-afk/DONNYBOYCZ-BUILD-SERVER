@@ -2,7 +2,7 @@
  "repository": "tbelbek/flipper-ir-pad",
  "revision": "b9ffeafeadfbf070516193b23f5be1fd0b2e9a9c",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Power": "Napaj.",
   "Empty remote": "Prazdny ovladac",

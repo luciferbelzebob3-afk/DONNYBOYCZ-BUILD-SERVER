@@ -2,7 +2,7 @@
  "repository": "ad2120/Hit-the-Number",
  "revision": "8b861fd3863be46705cc54a84036004ab7ed36cd",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Hit The Number!": "Uhodni cislo!",
   "Play The Game": "Hrat hru",

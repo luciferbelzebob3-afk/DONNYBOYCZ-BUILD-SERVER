@@ -2,7 +2,7 @@
  "repository": "amd989/InfraFi",
  "revision": "3d739385633369ed85c010c68274f51fb35b975c",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Enter Password:": "Zadej heslo:",
   "Open": "Otevrena",

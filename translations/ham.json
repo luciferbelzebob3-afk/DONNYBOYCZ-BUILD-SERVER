@@ -2,7 +2,7 @@
  "repository": "lumen-rot/flipper-ham",
  "revision": "041be3d1dd4edd310d5165b5515ef8ef368884ba",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Finished": "Hotovo",
   "Typing": "Pisu",

@@ -2,7 +2,7 @@
  "repository": "sillygir1/flipperzero-fnaf",
  "revision": "bdedd7cb64a283db042234f76cb5d8331b17729d",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Something unexpected happened just now": "Stalo se neco necekaneho",
   "Audio only": "Jen zvuk",

@@ -2,7 +2,7 @@
  "repository": "MrOlim7/codex-quotas-flipper",
  "revision": "be679a4d84b418dfd5f83b00ed01ff86117e8555",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Checking": "Overuji",
   "Last reading": "Posledni cteni",

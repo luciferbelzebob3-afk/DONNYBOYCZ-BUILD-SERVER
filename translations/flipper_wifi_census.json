@@ -2,7 +2,7 @@
  "repository": "Endika/flipper-wifi-census",
  "revision": "4b90bc74acbacca39dab03e64bbc78dcf79be274",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "\\nPhones behind those\\nrandom MACs: %u-%u\\n(same model shares a\\nfingerprint, so ": "\\nTelefony za temito\\nnahod. MAC: %u-%u\\n(stejny model ma\\nstejny otisk, proto ",
   "the\\nlow end is a floor)": "je\\ndolni mez minimum)",

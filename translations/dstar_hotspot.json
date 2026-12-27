@@ -2,7 +2,7 @@
  "repository": "jdmills-edu/flipper-dstar-hotspot",
  "revision": "4a4e5934f2c4836e4cbed5c6cfb9af26700387ac",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Normal": "Normalni",
   "Inverted": "Obracena",

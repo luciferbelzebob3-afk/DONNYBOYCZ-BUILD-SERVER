@@ -2,7 +2,7 @@
  "repository": "Zinetick/ghost_tracker",
  "revision": "5b99285ec1b489be5d72974f800e6bbf8a718910",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "EMF: HALL SENSOR": "EMF: HALLOVO CIDLO",
   "(optional, SS49E)": "(volitelne, SS49E)",

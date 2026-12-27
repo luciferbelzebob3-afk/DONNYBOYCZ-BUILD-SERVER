@@ -2,7 +2,7 @@
  "repository": "sistemasorp/flipper-ld2410_human_detector",
  "revision": "57cf20e742712946d73f39014c2619a9be6e76e8",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "LD2410 Human Detector": "LD2410 detektor osob",
   "UART INIT ERROR": "CHYBA INIT UART",

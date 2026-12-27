@@ -2,7 +2,7 @@
  "repository": "WithSecureLabs/usb-consumer-control",
  "revision": "a8f46f7af6d1563243f3f847d2aa933524a17636",
  "license": "Apache-2.0",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "About": "O aplikaci",
   "Help": "Pomoc",

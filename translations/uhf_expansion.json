@@ -2,7 +2,7 @@
  "repository": "mtoolstec/fz-uhf-expansion",
  "revision": "9beb0f94d1f653230dda7842ea5d4675796cc278",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Inventory": "Inventura",
   "Tag Tools": "Nastroje tagu",

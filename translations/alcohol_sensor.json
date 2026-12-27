@@ -2,7 +2,7 @@
  "repository": "serjantlk/MQ-3-Alcometer",
  "revision": "3bfc1cb93d619201d6ce24df5f836cc859ccfe50",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Sober": "Strizlivy",
   "Light": "Lehce",

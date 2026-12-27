@@ -2,7 +2,7 @@
  "repository": "RogueMaster/flipperzero-firmware-wPlugins",
  "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "light the room to see in it. It does\\n": "mistnost osvitit, aby v ni videla.\\n",
   "eyes cannot register. Nyx turns that\\n": "oko nezachyti. Nyx z teto\\n",

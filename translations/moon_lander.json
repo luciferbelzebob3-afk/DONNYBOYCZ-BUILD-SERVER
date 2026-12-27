@@ -2,7 +2,7 @@
  "repository": "FToThe3rdPower/flipperMoonLander",
  "revision": "f7169d26721e9af33bcd57432f0d6ae6cce6f15b",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "LANDED!": "PRISTANI!",
   "OK / Back: menu": "OK / Zpet: menu",

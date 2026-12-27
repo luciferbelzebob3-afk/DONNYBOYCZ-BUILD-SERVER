@@ -2,7 +2,7 @@
  "repository": "BaniMun/cfs-tag-writer",
  "revision": "e7d3198fe468a684de20c52d37cd6ce9d2ee614c",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Retry": "Znovu",
   "Unknown": "Neznamy",

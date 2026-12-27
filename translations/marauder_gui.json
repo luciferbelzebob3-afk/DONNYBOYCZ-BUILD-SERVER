@@ -2,7 +2,7 @@
  "repository": "mel4mi/Marauder-GUI-Flipper",
  "revision": "e9202a82e635c34b2564e016a9f5b654a0293a16",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Durdur: Ok": "Zastavit: Ok",
   "Stop: Ok": "Zastavit: Ok",

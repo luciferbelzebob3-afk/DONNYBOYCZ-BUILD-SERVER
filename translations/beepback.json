@@ -2,7 +2,7 @@
  "repository": "h4sw5q2wr9-byte/BEEPBACK",
  "revision": "9adcaa1361405e444fb9988b131b19daa2d6d870",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "PLAY": "HRAT",
   "HOW TO PLAY": "JAK HRAT",

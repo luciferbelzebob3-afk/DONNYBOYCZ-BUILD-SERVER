@@ -2,7 +2,7 @@
  "repository": "sureserverman/internet-time-screen",
  "revision": "f31a05f75907dc92e23794a9c16a1e3e5c5b6024",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Back cancel  LongOK demo": "Zpet zrusit  drzOK demo",
   "OK: Start sync": "OK: Spustit sync",

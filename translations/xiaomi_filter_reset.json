@@ -2,7 +2,7 @@
  "repository": "khmm12/flipper-xiaomi-filter-reset",
  "revision": "38ed9eb7bd39388477ddb9ed1b122d6daa0db898",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Clears the filter-life\\n": "Maze citac zivotnosti\\n",
   "counter on Xiaomi air\\n": "na tagu filtru cisticky\\n",

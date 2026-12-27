@@ -2,7 +2,7 @@
  "repository": "mitchsurp/Tonies-Capture-Flipper",
  "revision": "90f325786fef393dfd39fa14e2d50ac885aa3af3",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Keep": "Nechat",
   "Rename": "Prejmenovat",

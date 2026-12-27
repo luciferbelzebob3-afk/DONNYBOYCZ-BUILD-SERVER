@@ -2,7 +2,7 @@
  "repository": "Gl1tchub/Flipperzero-SD-SPI",
  "revision": "afed9816e5c1fae868e7267c9ad5c665d2372ab8",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "SD Status": "SD Stav",
   "SD Lock": "SD Zamknout",

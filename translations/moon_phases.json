@@ -2,7 +2,7 @@
  "repository": "w84death/moon-phases",
  "revision": "5d6380dccf5a7fa56abac6593a6d90c3e6777b95",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "New Moon": "Nov",
   "Waxing Crescent": "Dorustajici srpek",

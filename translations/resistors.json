@@ -2,7 +2,7 @@
  "repository": "xMasterX/all-the-plugins",
  "revision": "1066d17ad1e8fbf75cea5c6612d79ba539ec8a33",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "3-bar resistor": "Rezistor 3 pruhy",
   "4-bar resistor": "Rezistor 4 pruhy",

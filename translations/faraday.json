@@ -2,7 +2,7 @@
  "repository": "at0m-b0mb/Faraday-FlipperZero",
  "revision": "934a3bd105d45e4b4bcc517ab5c80f60357e045c",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "SEALED": "TESNE",
   "STRONG": "SILNE",

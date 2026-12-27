@@ -2,7 +2,7 @@
  "repository": "AlexeySmirnov74/YRM100X_PRO",
  "revision": "f737db720f1f0b9e84b82b45eeddbb67d3880e02",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Read (Multi)": "Cist (Multi)",
   "Read Full(Multi)": "Cist vse(Multi)",

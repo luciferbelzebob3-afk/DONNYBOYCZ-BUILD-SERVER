@@ -2,7 +2,7 @@
  "repository": "Maranello89/KeyCopier-Italia",
  "revision": "9d0aac497b53fcbf6fae7e46ec46e77b6688cc9d",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Enter name": "Zadej nazev",
   "Select Key Format": "Vyber format klice",

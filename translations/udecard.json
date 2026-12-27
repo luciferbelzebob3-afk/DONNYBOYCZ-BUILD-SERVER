@@ -2,7 +2,7 @@
  "repository": "hahnworks/UDECard",
  "revision": "53bf53fd4b66d003da2e56a95de09893683ebbe3",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Not an NFC file.": "Neni to NFC soubor.",
   "Not a MifareClassic card.": "Neni karta MifareClassic.",

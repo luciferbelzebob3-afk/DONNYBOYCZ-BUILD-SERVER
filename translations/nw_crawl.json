@@ -2,7 +2,7 @@
  "repository": "rseufert/nw_crawl",
  "revision": "7ffcd194734cb906f8272007103498482a929cf6",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Powell's Books. Shh.": "Powell's Books. Pst.",
   "Food carts! Smells great.": "Stanky s jidlem! Mnam.",

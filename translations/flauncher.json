@@ -2,7 +2,7 @@
  "repository": "tbelbek/flipper-fav-launcher",
  "revision": "f0d45e6743b67e8dc01f8c326b285db24df77c54",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "No favorites": "Zadne oblibene",
   "Pin items in Archive": "Pripni je v Archivu"

@@ -2,7 +2,7 @@
  "repository": "T-Damer/flipper-ai-dashboard",
  "revision": "788d8e97d3ea7133d8a44d312dedc156e806f384",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Weekly": "Tydne",
   "Hide": "Skryt",

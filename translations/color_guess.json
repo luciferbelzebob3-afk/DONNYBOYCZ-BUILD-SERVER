@@ -2,7 +2,7 @@
  "repository": "leedave/flipper-zero-color-guess",
  "revision": "448aac8416686eb43a4e54e9ee784243c32a0615",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Play Game": "Hrat",
   "OFF": "VYP",

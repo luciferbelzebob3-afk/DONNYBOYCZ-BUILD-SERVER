@@ -2,7 +2,7 @@
  "repository": "flamebarke/biovault-flipper",
  "revision": "98be332a51f6fd4e321db84199767193ec0d2c42",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Vault": "Trezor",
   "No tag / no response": "Zadny tag/odpoved",

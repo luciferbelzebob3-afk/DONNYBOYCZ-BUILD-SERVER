@@ -2,7 +2,7 @@
  "repository": "lsalik2/FlipperAnimationSwitcher",
  "revision": "ec9d20f583bd87fc45d4697e8c0a4f1391df944b",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   " by ": " od ",
   "Source code:": "Zdrojovy kod:",

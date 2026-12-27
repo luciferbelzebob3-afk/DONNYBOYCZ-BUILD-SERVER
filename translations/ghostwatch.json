@@ -2,7 +2,7 @@
  "repository": "anubisdarkwatch/GhostWatch",
  "revision": "87cc94911e090eed4b48ba673e4aa57e8f619785",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "NOMINAL": "V NORME",
   "ADVISORY": "UPOZORNENI",

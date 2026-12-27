@@ -2,7 +2,7 @@
  "repository": "Bastelsaal/tonuino-flipper-zero",
  "revision": "11de379b67b37d24bb1812dd8c361b8f2b5c9999",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "for Flipper Zero\\n\\n": "pro Flipper Zero\\n\\n",
   "Version: %s\\n": "Verze: %s\\n",

@@ -2,7 +2,7 @@
  "repository": "barismert98/flipper-morse-trainer",
  "revision": "4c2117fa824a46380f079438dc35850f0720f1b5",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Challenge!": "Vyzva!",
   "Morse Trainer\\n": "Trener morseovky\\n",

@@ -2,7 +2,7 @@
  "repository": "RogueMaster/flipperzero-firmware-wPlugins",
  "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "ADDR Index": "Index ADDR",
   "KB. Layout": "Rozlozeni kl.",
@@ -49,7 +49,7 @@
   "Address found : %s": "Nalezena adresa : %s",
   "Min. Channel": "Min. kanal",
   "Max. Channel": "Max. kanal",
-  "Scan Time (\u00b5s)": "Cas skenu (us)",
+  "Scan Time (µs)": "Cas skenu (us)",
   "Result: SUCCESS": "Vysledek: USPECH",
   "Result: FAILED": "Vysledek: CHYBA",
   "No ack payload received...": "ACK payload neprisel...",

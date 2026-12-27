@@ -2,7 +2,7 @@
  "repository": "RogerF5-Security/Mayan_decoder",
  "revision": "8b927d6218b21344c958c06978266a104282f856",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Mayan Decoder": "Maysky dekoder",
   "OK Start   Back Exit": "OK Start   Zpet Konec",

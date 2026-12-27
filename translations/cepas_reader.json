@@ -2,7 +2,7 @@
  "repository": "smolbun/flipper-cepas",
  "revision": "aa4eeaec195cd9097215b4d6956cc2dace743937",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Top-up": "Dobiti",
   "Bus refund": "Vratka bus",

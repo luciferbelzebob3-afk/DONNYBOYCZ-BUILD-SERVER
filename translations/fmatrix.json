@@ -2,7 +2,7 @@
  "repository": "misterwaztaken/fmatrix",
  "revision": "1a54a13dbd50be98574035ada9616c6327ac297b",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Max Fall Speed": "Max rychl. padu",
   "Min Fall Speed": "Min rychl. padu",

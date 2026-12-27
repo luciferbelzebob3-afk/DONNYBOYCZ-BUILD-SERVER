@@ -2,7 +2,7 @@
  "repository": "vladatman/pc-health-remote",
  "revision": "6d0ed38b3e85bfd374fcbcbb04380dcb7317cd32",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Close %s": "Zavri %s",
   "Check fans / dust": "Zkontr. vetraky/prach",

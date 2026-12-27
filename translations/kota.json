@@ -2,7 +2,7 @@
  "repository": "cobanov/kota",
  "revision": "c8b0fd6bd0188d3d9eb5b5798e5daf7006be37b2",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "BT off": "BT vyp",
   "%s ago": "pred %s",

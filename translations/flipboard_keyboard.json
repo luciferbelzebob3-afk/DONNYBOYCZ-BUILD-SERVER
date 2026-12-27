@@ -2,7 +2,7 @@
  "repository": "jamisonderek/flipboard",
  "revision": "b2e0374a4c2b4451d9d39a5fbc4eb08bb0280b98",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Keystroke": "Klavesa",
   "Count": "Pocet",

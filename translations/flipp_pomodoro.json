@@ -2,7 +2,7 @@
  "repository": "xMasterX/all-the-plugins",
  "revision": "8de80ce513fcf5a9735b9f3e6713268bf9e4397f",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Focusing...": "Soustredeni...",
   "Short Break...": "Kratka pauza...",

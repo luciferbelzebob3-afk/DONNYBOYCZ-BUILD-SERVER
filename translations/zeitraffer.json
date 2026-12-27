@@ -2,7 +2,7 @@
  "repository": "theageoflove/flipperzero-zeitraffer",
  "revision": "20dcb663bc23e24dce16b8d68398979a69514ed5",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "ALL": "VSE",
   "Set: BULB %li sec": "Nast: BULB %li s",

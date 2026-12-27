@@ -2,7 +2,7 @@
  "repository": "SAMS0N1TE/ZeroMesh",
  "revision": "094dd0665540646e71298985a2c573c68a8b77d6",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Primary": "Hlavni",
   "Channel 1": "Kanal 1",

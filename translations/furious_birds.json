@@ -2,7 +2,7 @@
  "repository": "bmstr-ru/furious-birds",
  "revision": "79a8506a7b42c0ad96833b82bf65f44b0005b9b4",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "No more attempts!": "Dosly pokusy!",
   "Your score: %ld": "Tve skore: %ld",

@@ -2,7 +2,7 @@
  "repository": "jdmills-edu/flipper-morse-beacon",
  "revision": "9b8d05c280e926f56793ffa2d6b86be6295cc4aa",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   ", start-to-start": ", od startu",
   ", end-to-start": ", od konce",

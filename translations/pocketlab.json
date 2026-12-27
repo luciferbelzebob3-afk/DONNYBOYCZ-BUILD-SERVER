@@ -2,7 +2,7 @@
  "repository": "PerfectoWeb/flipper-pocketlab",
  "revision": "4286d1dbf946a4e05efaa9afc8fd9779f7b8af56",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Basics": "Zaklady",
   "Infrared": "Infracervene",

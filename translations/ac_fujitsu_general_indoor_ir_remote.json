@@ -2,7 +2,7 @@
  "repository": "j-stud-res/flipper-ac-fujitsu-general-remote",
  "revision": "0241fb8135437bb856ebb1bc7e73970688395dd7",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Cool": "Chlazeni",
   "Dry": "Suseni",

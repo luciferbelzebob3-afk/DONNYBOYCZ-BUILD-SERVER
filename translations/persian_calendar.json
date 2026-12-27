@@ -2,7 +2,7 @@
  "repository": "AmirNcode/flipper-persian-calendar",
  "revision": "880ae20c81afea13f38c398764083ec3f7a34626",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Jan": "Led",
   "Feb": "Uno",

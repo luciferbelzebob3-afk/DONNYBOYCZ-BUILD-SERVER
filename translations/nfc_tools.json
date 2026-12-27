@@ -2,7 +2,7 @@
  "repository": "wakdev/nfctools-fz",
  "revision": "f0325d6761ebf8b20f03230463fac30d4d7a71bf",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "SELECT PICC failed\\n%02X %02X": "SELECT PICC selhal\\n%02X %02X",
   "SELECT PICC failed\\n(no response)": "SELECT PICC selhal\\n(bez odpovedi)",

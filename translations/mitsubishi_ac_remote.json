@@ -2,7 +2,7 @@
  "repository": "achistyakov/flipperzero-mitsubishi-ac-remote",
  "revision": "22ca60ccb21395ce8c1681d40140c1914912570f",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "AC remote": "Klimatizace"
  }

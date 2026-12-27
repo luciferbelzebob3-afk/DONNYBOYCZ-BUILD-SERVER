@@ -2,7 +2,7 @@
  "repository": "at0m-b0mb/Specter-FlipperZero",
  "revision": "079474ba10c54fc7f9e23d4f896a2982dda0a64e",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "No carrier": "Bez nosne",
   "Hold still": "Nehybej se",

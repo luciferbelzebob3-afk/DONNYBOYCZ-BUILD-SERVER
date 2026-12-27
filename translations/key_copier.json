@@ -2,7 +2,7 @@
  "repository": "zinongli/KeyCopier",
  "revision": "ec2c7b46b8be8e1e667055421c543f1380b32d9a",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Enter name": "Zadej nazev",
   "Select Key Format": "Vyber format klice",

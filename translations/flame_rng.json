@@ -2,7 +2,7 @@
  "repository": "OrionW06/Flame-RNG",
  "revision": "662baaab0566bec5c33a1332ade3fbc03623955a",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "New value! Press OK to save": "Nova hodnota! OK ulozi",
   "Waiting for IR signal...": "Cekam na IR signal..."

@@ -2,7 +2,7 @@
  "repository": "mdaskalov/flipperzero-clock",
  "revision": "63bb18a07d577f183d25c633ab120327cb4a0fa3",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Saturday": "Sobota",
   "Sunday": "Nedele",

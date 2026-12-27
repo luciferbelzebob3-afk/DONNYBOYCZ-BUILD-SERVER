@@ -2,7 +2,7 @@
  "repository": "RogueMaster/flipperzero-firmware-wPlugins",
  "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "FuseZero v1.0\\nDesigned by Marcopiiit": "FuseZero v1.0\\nNavrhl Marcopiiit",
   "FuseZero by Marcopiiit": "FuseZero od Marcopiiit",

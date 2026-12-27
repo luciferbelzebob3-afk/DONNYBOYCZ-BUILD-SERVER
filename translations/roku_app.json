@@ -2,7 +2,7 @@
  "repository": "sifi11/Flipper-Roku-App",
  "revision": "7f893ee8ed55f226682549c4940cc857ef6f1367",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Down": "Dolu",
   "Left": "Vlevo",

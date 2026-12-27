@@ -2,7 +2,7 @@
  "repository": "mrc19056/flipper-race-game",
  "revision": "794197bedd786c35db1801895743f53dfb2c9a39",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "EASY": "LEHKA",
   "HARD": "TEZKA",

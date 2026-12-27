@@ -2,7 +2,7 @@
  "repository": "cepetr/flipper-tina",
  "revision": "f21f4bd5d7274eafe4e3f22e8d6135db55f1a313",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Unknown": "Neznamy",
   "Low": "Nizka",

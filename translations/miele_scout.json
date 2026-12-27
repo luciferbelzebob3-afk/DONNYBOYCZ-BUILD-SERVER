@@ -2,7 +2,7 @@
  "repository": "kallevaravas/flipper-miele-scout",
  "revision": "5cfcf8582e60f9ec742de61bc042524df02cf9da",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "DRIVE": "JIZDA",
   "UP": "NAH",

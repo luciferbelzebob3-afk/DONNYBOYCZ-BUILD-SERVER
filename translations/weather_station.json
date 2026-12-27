@@ -2,7 +2,7 @@
  "repository": "flipperdevices/flipperzero-good-faps",
  "revision": "6b838dc6ac03a6675048957063a35a7ed4f41f20",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Temp:%3.1f C Hum:%d%%": "Tepl:%3.1f C Vlh:%d%%",
   "Sum ok: 0x%hhX": "Soucet ok: 0x%hhX",

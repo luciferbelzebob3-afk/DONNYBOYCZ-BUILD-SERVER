@@ -2,7 +2,7 @@
  "repository": "ccady/Celebrity",
  "revision": "39a5e531be10af4bf021c07d178c881dabb2d10d",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Failed to load strings file.": "Nelze nacist soubor textu.",
   "No people match. Change the filter in Settings.": "Nikdo nevyhovuje. Zmen filtr v Nastaveni.",

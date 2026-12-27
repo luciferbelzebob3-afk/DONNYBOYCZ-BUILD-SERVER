@@ -2,7 +2,7 @@
  "repository": "shalebridge/flipper-subghz-scheduler",
  "revision": "9a26680fda60d0e5cb459bc08e7c57d19fc3c574",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Success!": "Hotovo!",
   "Author:": "Autor:",

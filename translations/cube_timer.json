@@ -2,7 +2,7 @@
  "repository": "navarr393/CubeTimer",
  "revision": "0723a4047023bc79a956fdfbaf28363f9640ae4a",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Best: %s": "Nej: %s",
   "Solves: %lu": "Slozeni: %lu",

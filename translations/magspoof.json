@@ -2,7 +2,7 @@
  "repository": "zacharyweiss/magspoof_flipper",
  "revision": "be6fdbf8af4a4a6ea08b812732474d6c71d6bbd5",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Track %d": "Stopa %d",
   "Version: %s\\n": "Verze: %s\\n",

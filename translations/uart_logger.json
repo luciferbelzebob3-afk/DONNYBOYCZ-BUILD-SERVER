@@ -2,7 +2,7 @@
  "repository": "2p4g0/flipper-uart-logger",
  "revision": "80f58139b460ed72958ec2855fb6cb7c9a2ef123",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "App data": "Data app",
   "SD root": "Koren SD",

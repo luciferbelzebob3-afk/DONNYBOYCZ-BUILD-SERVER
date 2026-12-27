@@ -2,7 +2,7 @@
  "repository": "pionaiki/fz-tarot",
  "revision": "0de4417aaa709ff6225c9548d6c52501726bc04c",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "The Fool": "Blazen",
   "The Magician": "Mag",

@@ -2,7 +2,7 @@
  "repository": "xtruan/flipper-chess",
  "revision": "f850ffbc6d8ca9c9e12c3a2bab16d5cbb009365e",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Input": "Vstup",
   "New Game": "Nova hra",

@@ -2,7 +2,7 @@
  "repository": "expected-ingot/flipper-xinput",
  "revision": "48b3b146edc0de2f0e6cf0b0f23463fc3f3f8b3f",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Connecting...": "Pripojuji...",
   "Hold": "Drz",

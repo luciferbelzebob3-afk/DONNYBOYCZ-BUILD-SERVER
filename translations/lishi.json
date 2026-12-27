@@ -2,7 +2,7 @@
  "repository": "evillero/lishi",
  "revision": "7a7e33091549271777f0842bf01f726eff805096",
  "license": "AGPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "LISHI Main Menu": "LISHI hlavni menu",
   "Key Type": "Typ klice",

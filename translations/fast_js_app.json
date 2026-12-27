@@ -2,7 +2,7 @@
  "repository": "jblanked/FastJS-FlipperZero",
  "revision": "f3c1156640a8b3ff41c9e155b90d7baceff6bbb1",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "--- DONE ---": "--- HOTOVO ---",
   "--- ERROR ---": "--- CHYBA ---",

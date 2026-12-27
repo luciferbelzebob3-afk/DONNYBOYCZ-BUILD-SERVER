@@ -2,7 +2,7 @@
  "repository": "vazgen3201/flipper-subghz-editor",
  "revision": "264a61b2e328a817ab6eec73b3b153d5b1539aed",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Error": "Chyba",
   "Out of Range!": "Mimo rozsah!",

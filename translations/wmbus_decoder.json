@@ -2,7 +2,7 @@
  "repository": "RogueMaster/flipperzero-firmware-wPlugins",
  "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Radio mode: %c, format: %s\\nRSSI: %d dBm\\nManufacturer: %s\\nDevice type: %02X\\nCI field: %02X\\nMeter ID: %s\\n---\\nQuality: %s\\nParser: %s\\nSecurity: %s\\n---\\n": "Rezim radia: %c, format: %s\\nRSSI: %d dBm\\nVyrobce: %s\\nTyp zarizeni: %02X\\nCI pole: %02X\\nID meridla: %s\\n---\\nKvalita: %s\\nParser: %s\\nZabezp.: %s\\n---\\n",
   "Radio mode: %c, format: %s\\nRSSI: %d dBm\\nManufacturer: -\\nDevice type: --\\nCI field: --\\nMeter ID: -\\n---\\nQuality: %s\\nParser: %s\\nSecurity: -\\n---\\nPacket length=%u bytes": "Rezim radia: %c, format: %s\\nRSSI: %d dBm\\nVyrobce: -\\nTyp zarizeni: --\\nCI pole: --\\nID meridla: -\\n---\\nKvalita: %s\\nParser: %s\\nZabezp.: -\\n---\\nDelka paketu=%u B",

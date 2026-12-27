@@ -2,7 +2,7 @@
  "repository": "anders-dc/timed-remote",
  "revision": "3609fbfe951db5e1fac604ce4e0570bb7b7a926e",
  "license": "ISC",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Signal Sent!": "Signal odeslan!",
   "Select IR File": "Vyber IR soubor",

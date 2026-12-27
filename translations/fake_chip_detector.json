@@ -2,7 +2,7 @@
  "repository": "hleserg/flipper-fake-chip-detector",
  "revision": "596862c52646cd5a4b461edb8fc81d9ff430418c",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "9-axis fusion IMU": "9osa fuzni IMU",
   "Pressure sensor": "Snimac tlaku",

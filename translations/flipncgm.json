@@ -2,7 +2,7 @@
  "repository": "darendarrow/flipnCGM",
  "revision": "4524fb0e6d679e20a185191851921352f2104f83",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Off": "Vyp",
   "Error": "Chyba",

@@ -2,7 +2,7 @@
  "repository": "coolshrimp/flipperzero-walkie-talkie",
  "revision": "843e8785ffc09bc3d70c57eaac137f62eef8e368",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Menu": "Nabidka",
   "Listen Now": "Poslouchat",

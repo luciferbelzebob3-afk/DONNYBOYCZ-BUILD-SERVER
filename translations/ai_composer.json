@@ -2,7 +2,7 @@
  "repository": "TheProductAgency/flipper-ai-composer",
  "revision": "2da3f1e27f9c5e1e293c08e70496fd613a111627",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Random": "Nahodne",
   "Saved melody_%03u": "Ulozeno melody_%03u",

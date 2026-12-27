@@ -2,7 +2,7 @@
  "repository": "blackjackprostudio/optimal-blackjack-flipper",
  "revision": "70751c7ff65877c3580f4c61abbe2f5942c70703",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "TABLE RULES": "PRAVIDLA STOLU",
   "SPLIT & SURR": "ROZDEL A VZDEJ",

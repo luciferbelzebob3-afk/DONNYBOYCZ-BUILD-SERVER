@@ -2,7 +2,7 @@
  "repository": "RogueMaster/flipperzero-firmware-wPlugins",
  "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Different lengths: not\\nthe same kind of signal.": "Jina delka: neni to\\nstejny druh signalu.",
   "No bits to compare.": "Zadne bity k porovnani.",

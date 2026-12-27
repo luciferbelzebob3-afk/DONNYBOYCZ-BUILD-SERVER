@@ -2,7 +2,7 @@
  "repository": "RogueMaster/flipperzero-firmware-wPlugins",
  "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Couldn't save your change.\\nIt wasn't written to the SD card.": "Zmenu nelze ulozit.\\nNezapsala se na SD kartu.",
   "Streak: %u": "Serie: %u",

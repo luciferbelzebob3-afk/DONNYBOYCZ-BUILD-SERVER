@@ -2,7 +2,7 @@
  "repository": "Timon-sys/Bettermouse",
  "revision": "c15318bb7de850d7a995c33978e4adaa60878aa5",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Max speed": "Max rychlost",
   "Pre-ramp": "Poc. rychl.",

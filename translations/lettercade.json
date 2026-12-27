@@ -2,7 +2,7 @@
  "repository": "andreimagic/flipper-lettercade",
  "revision": "38ea5359b147db95d959a6e7c0b1aa6c8cdbd979",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Paused": "Pauza",
   "Score: %u": "Skore: %u",

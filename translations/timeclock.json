@@ -2,7 +2,7 @@
  "repository": "vladpereverzyev/flipper-staff-time-clock",
  "revision": "2740af5927cba561bc1bba8890008985899c8d0a",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Badge": "Karta",
   "Staff Time Clock": "Dochazka",

@@ -2,7 +2,7 @@
  "repository": "gztproject/avr-updi",
  "revision": "176685a31f2e8193828fd3868656af4eb088ff4d",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Data after EOF": "Data po EOF",
   "Address past end of flash": "Adresa za koncem flash",

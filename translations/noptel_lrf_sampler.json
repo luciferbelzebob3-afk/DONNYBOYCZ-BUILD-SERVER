@@ -2,7 +2,7 @@
  "repository": "Giraut/flipper_zero_noptel_lrf_sampler",
  "revision": "6b78ca9018d64372db6ca4af2831eda7b57526a7",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Get measurements from a": "Nacti mereni z",
   "GPIO pin connections": "Zapojeni GPIO pinu",

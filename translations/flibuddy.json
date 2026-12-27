@@ -2,7 +2,7 @@
  "repository": "sokogen/flipperzero-flibuddy",
  "revision": "895eb237913e41a821216fa481e0c91b3f4f1e6b",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Net": "Cista",
   "Gross": "Hruba",

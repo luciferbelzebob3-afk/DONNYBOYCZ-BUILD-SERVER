@@ -2,7 +2,7 @@
  "repository": "paul-sopin/flipper-quadratic-solver",
  "revision": "6bb4b232bdaaa5a4ad0e3ec775b418b5a4cb7291",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Not a quadratic equation.": "Neni kvadraticka.",
   "No real roots.": "Nema realne koreny.",

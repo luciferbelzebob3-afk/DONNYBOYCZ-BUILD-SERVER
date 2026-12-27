@@ -2,7 +2,7 @@
  "repository": "DavidBerdik/flipper-mouse-jiggler",
  "revision": "17d839dae86be76d073dadff5121b7412c175132",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Switching to HID mode...": "Prepinam na HID...",
   "Please wait": "Cekejte",

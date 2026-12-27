@@ -2,7 +2,7 @@
  "repository": "NirochiCode/flipper-dhikr",
  "revision": "69eb7dfbd8d732cb10ecf7bf42b047751558821d",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Nothing to undo": "Neni co vratit",
   "SD card not readable.\\n": "SD kartu nelze cist.\\n",

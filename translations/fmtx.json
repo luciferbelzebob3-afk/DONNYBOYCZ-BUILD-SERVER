@@ -2,7 +2,7 @@
  "repository": "yo3gnd/fmtx",
  "revision": "12fd39a84e5d2f97f76653fa223befb182207498",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "RX not available": "RX neni dostupne",
   "PLL lock failed": "PLL se nezamkl",

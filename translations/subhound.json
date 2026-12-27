@@ -2,7 +2,7 @@
  "repository": "maxwalks/subhound",
  "revision": "ea0976a2e2bfac54a1e372e4df81497a5af8bd18",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "[N0] Only %lu set bit(s) - effectively empty capture": "[N0] Jen %lu bitu v 1 - prakticky prazdny zaznam",
   "[N2] zero_ratio=%.1f%%, only %lu set bits - background noise": "[N2] zero_ratio=%.1f%%, jen %lu bitu v 1 - sum pozadi",

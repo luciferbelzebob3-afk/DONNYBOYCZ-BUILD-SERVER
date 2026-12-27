@@ -2,7 +2,7 @@
  "repository": "gbhobbytech/flipper-ac-multi-remote",
  "revision": "2edaa78782726b4b2a1be7dd0126beee8e641fae",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "QUIET": "TICHY",
   "LEARN REMOTE": "UCIT OVLADAC",

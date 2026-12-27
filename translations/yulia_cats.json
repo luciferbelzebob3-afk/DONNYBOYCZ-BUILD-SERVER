@@ -2,7 +2,7 @@
  "repository": "rseufert/yulia_cats",
  "revision": "697ee9c36cbd74ccc1a1d951ffe47710350f17be",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Feed": "Nakrmit",
   "Play": "Hrat si",

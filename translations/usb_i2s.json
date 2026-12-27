@@ -2,7 +2,7 @@
  "repository": "xMasterX/all-the-plugins",
  "revision": "bd8ac0d371bf54d3174bc928adb0039571c5231e",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Internal": "Interni",
   "MCLK out": "MCLK ven",

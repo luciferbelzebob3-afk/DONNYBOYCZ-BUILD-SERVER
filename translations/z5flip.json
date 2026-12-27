@@ -2,7 +2,7 @@
  "repository": "Tobirg/z5flip",
  "revision": "76dcc837ad6ef8edf404f0d0608ef174e432d105",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Done!": "Hotovo!",
   "from controller": "z radice",

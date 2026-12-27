@@ -2,7 +2,7 @@
  "repository": "alaviation/flipper-telemeter",
  "revision": "5d8441a5e22338ea80ddd446181a6ad5b7c404c7",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Telemeter": "Dalkomer",
   "> Storm": "> Bourka",

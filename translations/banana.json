@@ -2,7 +2,7 @@
  "repository": "DrEverr/FlipperApps",
  "revision": "d8c17e5000a31c3088c6c0b85680f1748168d379",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Exit": "Konec",
   "Banana is love": "Banan je laska",

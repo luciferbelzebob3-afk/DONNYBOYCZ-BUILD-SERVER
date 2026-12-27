@@ -2,7 +2,7 @@
  "repository": "eric-m-holub/controller-ducky",
  "revision": "9eeb6e1224a6965ae1b68773b635fb9301d12c44",
  "license": "Apache-2.0",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Running": "Bezi",
   "Waiting for host": "Cekam na host",

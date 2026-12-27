@@ -2,7 +2,7 @@
  "repository": "DuskEngServices/lanternfall-flipper",
  "revision": "decd855719d1837435272efa16ada9447ac37d43",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Stick": "Klacek",
   "Iron sword": "Zelezny mec",

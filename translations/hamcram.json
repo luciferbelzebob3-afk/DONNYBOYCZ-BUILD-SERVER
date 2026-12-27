@@ -2,7 +2,7 @@
  "repository": "NicPWNs/HamCram",
  "revision": "e3bac65584c8d46a7591c2b3024b11cb9ee61e2c",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Nothing to study": "Neni co studovat",
   "Every question here needs\\na figure. See Settings.": "Kazda otazka chce\\nobrazek. Viz Nastaveni.",

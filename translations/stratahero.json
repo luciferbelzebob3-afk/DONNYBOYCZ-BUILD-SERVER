@@ -2,7 +2,7 @@
  "repository": "maximkulkin/flipper-zero-stratagem-hero",
  "revision": "dc97d57ddcbca0ae4a565ab62c81fc7711c98d4d",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Train": "Trenink",
   "Round %d": "Kolo %d",

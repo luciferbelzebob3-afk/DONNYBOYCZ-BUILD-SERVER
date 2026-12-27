@@ -2,7 +2,7 @@
  "repository": "polarikus/flipper-zero_fn_tester",
  "revision": "42b911eaf484fa2ebe51c791228d599fa953dfad",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Template with\\nscenes and views": "Sablona se\\nscenami a pohledy",
   "About": "O aplikaci",

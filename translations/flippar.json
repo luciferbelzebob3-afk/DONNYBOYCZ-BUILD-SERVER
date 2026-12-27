@@ -2,7 +2,7 @@
  "repository": "jsammarco/FlipPar",
  "revision": "ed882a83b5ef41198f9e5999546499b3545a3afb",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "FlipPar Setup": "Nastaveni FlipPar",
   "%c Holes: %u": "%c Jamky: %u",

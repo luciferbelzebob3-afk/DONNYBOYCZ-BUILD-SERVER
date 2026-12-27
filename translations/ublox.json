@@ -2,7 +2,7 @@
  "repository": "liamhays/ublox",
  "revision": "1f47a5a8badd74a1d079eb7f0d1b10fb701e5fac",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Information": "Informace",
   "Version: %s\\n": "Verze: %s\\n",

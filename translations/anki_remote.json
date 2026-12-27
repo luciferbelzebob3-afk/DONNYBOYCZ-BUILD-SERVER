@@ -2,7 +2,7 @@
  "repository": "Blue5GD/Anki-Remote",
  "revision": "0c74d5fbd824204fb0266aa030e683a452b32ee6",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Preset": "Predvolba",
   "Default": "Vychozi",

@@ -2,7 +2,7 @@
  "repository": "MrModd/Matagotchi",
  "revision": "7b5d3d0545cbb90d9b8215b7104b1b94a3854bef",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "in current stage %u (%lu XP already present in current stage)": "v teto fazi %u (%lu XP uz v teto fazi)",
   "HU: %lu/%d": "HL: %lu/%d",

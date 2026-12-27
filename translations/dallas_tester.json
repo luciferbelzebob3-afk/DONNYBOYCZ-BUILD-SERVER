@@ -2,7 +2,7 @@
  "repository": "RogueMaster/flipperzero-firmware-wPlugins",
  "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "100-160: healthy.\\n": "100-160: v poradku.\\n",
   "80-90: strict intercoms\\n": "80-90: prisne zvonky\\n",

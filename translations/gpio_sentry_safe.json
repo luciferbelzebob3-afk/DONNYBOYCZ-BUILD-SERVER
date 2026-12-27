@@ -2,7 +2,7 @@
  "repository": "H4ckd4ddy/flipperzero-sentry-safe-plugin",
  "revision": "03bef91f24195fac3f1e6562d46ea4c5321d0c0b",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Sending...": "Odesilam...",
   "Done !": "Hotovo !",

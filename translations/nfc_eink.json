@@ -2,7 +2,7 @@
  "repository": "RebornedBrain/nfc_eink",
  "revision": "edd3900c30608e9301be85bbe997833e54a1f220",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Send error photo via\\nsupport.flipper.net": "Foto chyby posli na\\nsupport.flipper.net",
   "Choose Manufacturer": "Vyber vyrobce",

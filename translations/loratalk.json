@@ -2,7 +2,7 @@
  "repository": "patr1k/loratalk",
  "revision": "22d2288e0c1adf9bc79e8d6326232f746fe5e1f2",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "No response": "Bez odpovedi",
   "Module not found": "Modul nenalezen",

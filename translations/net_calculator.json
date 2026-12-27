@@ -2,7 +2,7 @@
  "repository": "WolfRorDev/Net-Calculator-for-Flipper-Zero",
  "revision": "ae8088442a402f0f75700e9a9927fb64023b3c21",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "No subnet requests.\\n": "Zadne podsite.\\n",
   "Add host counts first.": "Nejdriv zadej hosty.",

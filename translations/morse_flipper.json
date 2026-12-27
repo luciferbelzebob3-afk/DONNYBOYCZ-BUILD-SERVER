@@ -2,7 +2,7 @@
  "repository": "yo3gnd/morse-flipper",
  "revision": "9526db7000dcab96d6e8c9ce48185f7a97f963e6",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Back": "Zpet",
   "Version: ": "Verze: ",

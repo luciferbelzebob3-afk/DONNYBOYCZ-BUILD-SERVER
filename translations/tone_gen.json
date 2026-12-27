@@ -2,7 +2,7 @@
  "repository": "GEMISIS/tone_gen",
  "revision": "6dc1a236fe0c395261b9edbfb594d61352355c16",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Sine": "Sinus",
   "Square": "Obdelnik",

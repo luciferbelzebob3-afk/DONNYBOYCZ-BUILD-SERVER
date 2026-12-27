@@ -2,7 +2,7 @@
  "repository": "MatthewKuKanich/flipper-radar",
  "revision": "1c1dc75dcec0acb79ee7445192735e2c72fa81a6",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Microwave Radar": "Mikrovlnny radar",
   "Active": "Aktivni",

@@ -2,7 +2,7 @@
  "repository": "KostaD02/FlipperLog",
  "revision": "046457e820c4c13e8ed95c0e8ddbcfc95a7c288f",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Warn": "Varovani",
   "Error": "Chyba",

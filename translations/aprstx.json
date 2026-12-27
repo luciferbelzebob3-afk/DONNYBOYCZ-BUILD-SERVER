@@ -2,7 +2,7 @@
  "repository": "yo3gnd/flipper-zero-aprs-tx",
  "revision": "c012ff09123320b598803ac1c3e1387b5c1b31aa",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "None": "Zadna",
   "Custom": "Vlastni",

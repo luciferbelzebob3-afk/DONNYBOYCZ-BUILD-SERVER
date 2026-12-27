@@ -2,7 +2,7 @@
  "repository": "TollyH/flipper-apps",
  "revision": "3f7d07b1655ef5277e650156846e1bd8357a2b3c",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Would you like to edit the\\nmodified file (recommended)\\nor the original file?": "Chces upravit zmeneny\\nsoubor (doporuceno)\\nnebo puvodni soubor?",
   "Changing this data may\\ninhibit writing to the card\\nor could brick the card.": "Zmena dat muze\\nzablokovat zapis na kartu\\nnebo ji znicit.",

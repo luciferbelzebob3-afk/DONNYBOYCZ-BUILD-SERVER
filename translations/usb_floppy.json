@@ -2,7 +2,7 @@
  "repository": "piersroberts/flipperfloppy",
  "revision": "c3008155e9afb03af89d556b2af485d00a3eb500",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Emulates a USB\\n": "Emuluje USB\\n",
   "floppy drive from a\\n": "disketovou mechaniku z\\n",

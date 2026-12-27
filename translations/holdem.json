@@ -2,7 +2,7 @@
  "repository": "code-phreak/flipper-holdem",
  "revision": "f2e41e71f7633ed76622ea57088b0c928b095020",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Game Over": "Konec hry",
   "You Won!": "Vyhral jsi!",

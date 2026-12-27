@@ -2,7 +2,7 @@
  "repository": "rseufert/jiggler",
  "revision": "f3bfffe259317b2155385957b8966efe1a2da61c",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Nudge": "Strc",
   "Wiggle": "Vrteni",

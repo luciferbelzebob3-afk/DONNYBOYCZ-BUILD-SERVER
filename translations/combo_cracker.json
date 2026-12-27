@@ -2,7 +2,7 @@
  "repository": "CharlesTheGreat77/ComboCracker-FZ",
  "revision": "a1325a583d5e34320f567e87100f87dd4a0e5c6a",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "How to use:\\n": "Jak pouzivat:\\n",
   "First lock value:\\n": "Prvni hodnota zamku:\\n",

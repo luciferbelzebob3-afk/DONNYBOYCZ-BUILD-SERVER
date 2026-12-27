@@ -2,7 +2,7 @@
  "repository": "tbelbek/flipper-app-search",
  "revision": "3f2620ef4367f04c3974903c2670927aad5815d7",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Most used first": "Nejpouzivanejsi",
   "No matches": "Zadna shoda",

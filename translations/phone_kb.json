@@ -2,7 +2,7 @@
  "repository": "CarlAntaya/phonekb",
  "revision": "7d7f5e825678fd448e58df86bfa2d9d5b7de6ccb",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Phone Keyboard": "Klavesnice mobilu",
   "Phone: connected": "Mobil: pripojen",

@@ -2,7 +2,7 @@
  "repository": "RogueMaster/flipperzero-firmware-wPlugins",
  "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Failed to load node 1": "Nelze nacist uzel 1",
   "Think of a person,\\nplace, or thing...": "Mysli na osobu,\\nmisto nebo vec...",

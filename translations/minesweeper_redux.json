@@ -2,7 +2,7 @@
  "repository": "squee72564/F0_Minesweeper_Fap",
  "revision": "07714b4c3c19ee77315b98c33f0170b33d1a3045",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Save Settings?": "Ulozit zmeny?",
   "Warning: Saving will reset\\nthe game with the\\nselected settings.": "Pozor: Ulozeni restartuje\\nhru s vybranym\\nnastavenim.",

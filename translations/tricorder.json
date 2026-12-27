@@ -2,7 +2,7 @@
  "repository": "rseufert/tricorder",
  "revision": "b9c7430246e338fa8804e9ddd2f9993ec621d7a2",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "KEY": "KLIC",
   "ALL": "VSE",

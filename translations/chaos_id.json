@@ -2,7 +2,7 @@
  "repository": "cybersantana83/ChaosID",
  "revision": "c7d9b5c6ce1b683e93c9b5e541d9cd9384a8bcea",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Controle de acesso predial basico": "Zakladni pristup do budov",
   "None (UID in clear)": "Zadne (UID otevrene)",

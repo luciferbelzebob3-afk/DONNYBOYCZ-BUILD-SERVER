@@ -2,7 +2,7 @@
  "repository": "thecoolguy2001/flipper-pack-track",
  "revision": "304f2fe0821bd439cfe8121349be0dc03dd51865",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Package": "Balik",
   "Tracking number": "Cislo zasilky",

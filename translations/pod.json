@@ -2,7 +2,7 @@
  "repository": "thecoolguy2001/flipper-pod",
  "revision": "bc7fadc8abd9431216324ed5af806bcc479ea8f1",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Orca": "Kosatka",
   "Dolphin": "Delfin",

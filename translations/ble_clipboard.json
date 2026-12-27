@@ -2,7 +2,7 @@
  "repository": "otcan/ble-clipboard",
  "revision": "8e5b65ecd2a42191f07b9af435566be7163f937f",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Stop": "Zastavit",
   "Exit": "Konec",

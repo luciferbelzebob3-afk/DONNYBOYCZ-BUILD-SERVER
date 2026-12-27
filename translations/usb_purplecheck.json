@@ -2,7 +2,7 @@
  "repository": "RogerF5-Security/USB-PurpleCheck",
  "revision": "efa4f84496ec4473b168269a80e3747201ae859b",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Storage read/write": "Disk cteni/zapis",
   "Storage read-only": "Disk jen pro cteni",

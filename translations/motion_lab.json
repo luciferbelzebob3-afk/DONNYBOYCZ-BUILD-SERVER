@@ -2,7 +2,7 @@
  "repository": "thecoolguy2001/flipper-motion-lab",
  "revision": "c32e4b71c5cf1af9e2f66e01331d555fd26d32d9",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "MOTION LAB": "LAB POHYBU",
   "Swing Meter": "Mereni svihu",

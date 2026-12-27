@@ -2,7 +2,7 @@
  "repository": "kamylwnb/FlipTok_Live_Chat",
  "revision": "ec66a72c550a8ac12ce296a32794499d395ebfc2",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Live Chat": "Zivy chat",
   "Waiting for": "Cekam na",

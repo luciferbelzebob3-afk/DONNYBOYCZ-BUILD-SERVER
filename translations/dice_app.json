@@ -2,7 +2,7 @@
  "repository": "Ka3u6y6a/flipper-zero-dice",
  "revision": "7411293b775a1643291491bbfd67602f9cfa715d",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Heads": "Panna",
   "Tails": "Orel"

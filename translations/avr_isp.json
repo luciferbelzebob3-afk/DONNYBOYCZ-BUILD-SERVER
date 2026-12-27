@@ -2,7 +2,7 @@
  "repository": "flipperdevices/flipperzero-good-faps",
  "revision": "a9c6700663c0eb8b9bed884eff5545c4ab818358",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Disconnect\\ncompanion app to\\nuse this function.": "Odpoj mobilni\\napku pro\\ntuto funkci.",
   "Wrong chip. Connected (%02X %02X %02X), read from file (%02X %02X %02X)": "Spatny cip. Pripojen (%02X %02X %02X), v souboru (%02X %02X %02X)",

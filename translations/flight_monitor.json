@@ -2,7 +2,7 @@
  "repository": "kamylwnb/flight_monitor",
  "revision": "6dadcca2ab1313cc1874a36c1fec4903f7a4ee72",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "ALTITUDE": "VYSKA",
   "meters": "metry",

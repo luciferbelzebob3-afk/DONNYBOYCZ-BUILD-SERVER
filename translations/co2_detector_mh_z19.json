@@ -2,7 +2,7 @@
  "repository": "razerhome/flipper-zero-co2-mh-z19",
  "revision": "00fd95d7c37099703537e9878629519bc64eba11",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Calibration offset:": "Korekce kalibrace:",
   "Adjust with <- -> (step 5)": "Uprav <- -> (krok 5)",

@@ -2,7 +2,7 @@
  "repository": "leedave/Leeds-Flipper-Zero-Applications",
  "revision": "0876a7da9af1824cd3eed2bfb9954f333fa8a762",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Strong": "Silne",
   "Pulsed": "Pulzy",

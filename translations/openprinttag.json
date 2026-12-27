@@ -2,7 +2,7 @@
  "repository": "Houzvicka/FlipperPrintTag",
  "revision": "4d277f44e3a65364426905fc48ace1220908ca4c",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Full weight (g)": "Plna vaha (g)",
   "Empty spool (g)": "Prazdna civka (g)",

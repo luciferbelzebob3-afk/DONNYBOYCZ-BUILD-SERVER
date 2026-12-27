@@ -2,7 +2,7 @@
  "repository": "PilotOfAsuka/cell_lab_fliperzero",
  "revision": "d9151384c09a4ab6872c2fd4ca562a608c71195a",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Cell": "Bunka",
   "Start life": "Poc. zivot",

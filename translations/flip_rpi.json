@@ -2,7 +2,7 @@
  "repository": "jblanked/FlipRPI",
  "revision": "7626374166230db1034f9a00f01c1c53639dd781",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Awaiting data...": "Cekam na data...",
   "Error": "Chyba",

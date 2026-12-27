@@ -2,7 +2,7 @@
  "repository": "rseufert/spectre",
  "revision": "b658c3cf0f84ad17ec94d6ce3f2e2f4029e62e54",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "SENSE": "CIT",
   "VOICE": "HLAS",

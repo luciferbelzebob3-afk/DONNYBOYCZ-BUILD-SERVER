@@ -2,7 +2,7 @@
  "repository": "coolshrimp/flipperzero-fm-radio",
  "revision": "f54692a8847ae7de5a4655262a14be71b05c625f",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Seek": "Hledat",
   "Tune": "Ladit",

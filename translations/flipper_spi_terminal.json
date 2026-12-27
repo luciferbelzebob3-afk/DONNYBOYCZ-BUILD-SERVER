@@ -2,7 +2,7 @@
  "repository": "janwiesemann/flipper-spi-terminal",
  "revision": "72c4e8de18dd49d6e32e7f016c983eafc4e245dd",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "By JAN WIESEMANN.de\\n": "Od JAN WIESEMANN.de\\n",
   "=== Pin configuration ===\\n": "=== Zapojeni pinu ===\\n",

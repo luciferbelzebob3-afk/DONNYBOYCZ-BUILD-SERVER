@@ -2,7 +2,7 @@
  "repository": "EstebanFuentealba/MALVEKE-Flipper-Zero",
  "revision": "9da31fdcfbe5f23255cdc5800b85256ec431630e",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Photo Viewer": "Prohlizec fotek",
   "Settings": "Nastaveni",

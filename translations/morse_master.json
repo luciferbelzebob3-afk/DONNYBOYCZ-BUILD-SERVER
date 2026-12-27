@@ -2,7 +2,7 @@
  "repository": "w84death/morse-master",
  "revision": "f6028bcfcbe6f14e94e6c4684db45759d11cc1b1",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Learn": "Ucit se",
   "Practice": "Trenink",

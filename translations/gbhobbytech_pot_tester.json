@@ -2,7 +2,7 @@
  "repository": "gbhobbytech/flipper-pot-tester",
  "revision": "44cc77a12f71049a7f4a1e3d169f1f69f596cbb8",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "MOVE": "POHYB",
   "SELECT": "VYBRAT",

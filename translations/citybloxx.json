@@ -2,7 +2,7 @@
  "repository": "Milk-Cool/fz-citybloxx",
  "revision": "2efc2ed6a9b461fb94f94d43ebd1f37ff3c2aabd",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Game over": "Konec hry"
  }

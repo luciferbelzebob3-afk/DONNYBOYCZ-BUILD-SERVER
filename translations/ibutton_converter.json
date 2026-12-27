@@ -2,7 +2,7 @@
  "repository": "Leptopt1los/ibutton_converter",
  "revision": "9d191d71f2811d928625900de36de914071b3d6d",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Save": "Ulozit",
   "Protocol is not supported": "Protokol neni podporovan",

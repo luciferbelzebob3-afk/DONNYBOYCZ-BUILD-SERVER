@@ -2,7 +2,7 @@
  "repository": "EstebanFuentealba/MALVEKE-Flipper-Zero",
  "revision": "8e3ad6ec8ab59631318ec0cd190943a26eace014",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Cartridge Information": "Info o cartridge",
   "Parse error": "Chyba dat",

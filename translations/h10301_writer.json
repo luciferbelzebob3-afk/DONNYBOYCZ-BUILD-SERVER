@@ -2,7 +2,7 @@
  "repository": "Zacvr/h10301_writer",
  "revision": "9807cf071b0fdc4a99d11987518909bc90be251c",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "H10301 Writer": "Zapis H10301",
   "Writing in progress...": "Probiha zapis...",

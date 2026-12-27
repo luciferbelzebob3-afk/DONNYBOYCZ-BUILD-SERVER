@@ -2,7 +2,7 @@
  "repository": "Endika/flipper-gurpil",
  "revision": "b0904214c28be1c73377e2f02f7bedb2be9ad021",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   " by Endika\\n": " od Endika\\n",
   "Adaptation of the\\n": "Adaptace webove\\n",

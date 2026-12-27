@@ -2,7 +2,7 @@
  "repository": "snowsign/fdxb-maker",
  "revision": "506a5d58c2c2ba6d13a11608e520d8ddb57f6540",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Wipe data block?": "Smazat datovy blok?",
   "There is existing data in\\n": "V datovem bloku jsou\\n",

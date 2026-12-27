@@ -2,7 +2,7 @@
  "repository": "Matt-London/pause_timer",
  "revision": "71d570d22f61acf642fce098d6524a251ca7d10f",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Countdown": "Odpocet",
   "Press Back to cancel": "Zpet pro zruseni",

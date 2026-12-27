@@ -2,7 +2,7 @@
  "repository": "dpshde/bible-bsb",
  "revision": "c4c7a01666a01a4bdafb5a99c47117ef054f14f2",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Numbers": "Numeri",
   "Deuteronomy": "Deuteronomium",

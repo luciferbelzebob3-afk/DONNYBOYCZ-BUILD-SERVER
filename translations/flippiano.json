@@ -2,7 +2,7 @@
  "repository": "bergr22/FlipPiano",
  "revision": "7aa5bd3ec1c2a2596ef766f988214f136cc01b83",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "VOL:": "HL.:"
  }

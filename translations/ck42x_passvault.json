@@ -2,7 +2,7 @@
  "repository": "lordbuffcloud/flipper-ck42x-passvault",
  "revision": "b51e3a71316b0e3d4fa3e52018c41113b805ef7b",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "+ Add New Password": "+ Pridat nove heslo",
   "About / ck42x.com": "O aplikaci / ck42x.com",

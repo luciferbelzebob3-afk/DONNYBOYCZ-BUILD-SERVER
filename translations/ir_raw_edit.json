@@ -2,7 +2,7 @@
  "repository": "Lechnio/IR-RAW-Edit",
  "revision": "40b7d426a8e4121399dc3c0b19e3f8fd118ace4b",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Nothing in A..B": "V A..B nic neni",
   "Range too small": "Rozsah je maly",

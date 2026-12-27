@@ -2,7 +2,7 @@
  "repository": "Tristus1er/flipperzero-i2c-tools-cli",
  "revision": "b53daecaa8eb0628e60e9f1f285dab8285dd41ec",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "page": "strana",
   "Back: menu": "Zpet: menu",

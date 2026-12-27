@@ -2,7 +2,7 @@
  "repository": "morty517/flipnote",
  "revision": "3905afb0592ba0a401feffc3255e69d61315b3c4",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "New": "Novy",
   "Open": "Otevrit",

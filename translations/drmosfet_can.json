@@ -2,7 +2,7 @@
  "repository": "kamylwnb/DrMosfetCan",
  "revision": "8e0e7d2141d979f50ae64e933e21c947747e30ba",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "By Dr Mosfet": "Od Dr Mosfet",
   "Waiting for frames...": "Cekam na ramce...",

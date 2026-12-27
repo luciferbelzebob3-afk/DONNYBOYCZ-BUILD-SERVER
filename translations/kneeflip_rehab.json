@@ -2,7 +2,7 @@
  "repository": "daryalok/KneeFlip-Rehab",
  "revision": "799478cd0adc8b51acf347f110908bf64b7507e8",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "KneeFlip Rehab is a timer and counter tool ": "KneeFlip Rehab je jen casovac a pocitadlo. ",
   "only. It does not provide medical advice, ": "Neposkytuje lekarske rady, ",

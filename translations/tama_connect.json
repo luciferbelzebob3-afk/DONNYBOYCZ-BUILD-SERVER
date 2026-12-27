@@ -2,7 +2,7 @@
  "repository": "s2013p/TamaConnect",
  "revision": "10da0030af78d6f4d5ba688a97f99ccb6e9ba8f0",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Choose character": "Vyber postavu",
   "Mailman [0]": "Postak [0]",

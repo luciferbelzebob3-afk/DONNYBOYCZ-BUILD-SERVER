@@ -2,7 +2,7 @@
  "repository": "steanlab/flipper-elements",
  "revision": "901705f03b8755be7024eb6b4750f82bc5f607d8",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Hydrogen": "Vodik",
   "diatomic nonmetal": "dvouatom. nekov",

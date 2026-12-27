@@ -2,7 +2,7 @@
  "repository": "DarkFlippers/varta",
  "revision": "39f309135d03a97ea1eadc1b9fb2372b7086d253",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Hold: %s": "Drz: %s",
   "Cancel": "Zrusit",

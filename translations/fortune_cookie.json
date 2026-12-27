@@ -2,7 +2,7 @@
  "repository": "evillero/fortune_cookie",
  "revision": "2dd905b19ebebdf793f2d75f164c891927ae1af6",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Believe in yourself!": "Ver si!",
   "Every day is a new opportunity.": "Kazdy den je nova sance.",
@@ -15,8 +15,8 @@
   "Be the reason someone smiles today.": "Rozesmej dnes nekoho.",
   "You are stronger than you think.": "Jsi silnejsi, nez si myslis.",
   "The best way out is always through.": "Nejlepsi cesta ven vede skrz.",
-  "Don\u2019t wait for opportunity. Create it.": "Necekej na prilezitost. Vytvor ji.",
-  "Believe you can and you\u2019re halfway there.": "Ver, ze to jde, a jsi v puli cesty.",
+  "Don’t wait for opportunity. Create it.": "Necekej na prilezitost. Vytvor ji.",
+  "Believe you can and you’re halfway there.": "Ver, ze to jde, a jsi v puli cesty.",
   "Your vibe attracts your tribe.": "Tva nalada pritahuje tve lidi.",
   "Keep pushing forward no matter what.": "Jdi dal, at se deje cokoli.",
   "Every accomplishment starts with the decision to try.": "Kazdy uspech zacina rozhodnutim to zkusit.",
@@ -24,7 +24,7 @@
   "To win without fighting is the highest victory.": "Zvitezit bez boje je nejvyssi vitezstvi.",
   "Victory belongs to the most persevering.": "Vitezstvi patri tem nejvytrvalejsim.",
   "Dream bigger. Do bigger.": "Sni vic. Delej vic.",
-  "Don\u2019t stop when you\u2019re tired. Stop when you\u2019re done.": "Nekonci unavou. Skonci, az to dodelas.",
+  "Don’t stop when you’re tired. Stop when you’re done.": "Nekonci unavou. Skonci, az to dodelas.",
   "Dream it. Wish it. Do it.": "Sni. Prej si. Udelej."
  }
 }

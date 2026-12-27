@@ -2,7 +2,7 @@
  "repository": "gorshunovr/period_tracker",
  "revision": "351b6035c16fa75537504208f83fbc20086438ef",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Enter PIN": "Zadej PIN",
   "OK: digit  Back: del": "OK: cislo  Back: smaz",

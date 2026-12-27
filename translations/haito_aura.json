@@ -2,7 +2,7 @@
  "repository": "alainszerdahelyi/haito-aura",
  "revision": "19a2816590fc50f36bdd1683fe8432dc6eef3eb2",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "CC1101 not ready": "CC1101 neni ready",
   "NRF24 not found.": "NRF24 nenalezen.",

@@ -2,7 +2,7 @@
  "repository": "LTVA1/flizzer_tracker",
  "revision": "f27480df8c8d7da1e972104497c1c2c1a4786f4d",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Internal": "Vnitrni",
   "External": "Vnejsi",

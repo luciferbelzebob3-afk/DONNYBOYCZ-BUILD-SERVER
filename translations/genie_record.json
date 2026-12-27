@@ -2,7 +2,7 @@
  "repository": "jamisonderek/flipper-zero-tutorials",
  "revision": "bd21796c034ed76738fa71bacb83cb099ad6f559",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Select": "Vyber",
   "Genie File": "Genie soubor",

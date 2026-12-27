@@ -2,7 +2,7 @@
  "repository": "NoodleNugget-com/handpan_chords",
  "revision": "42be5d572eb12a2d18e885c517837a564ee6c0e8",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Slow": "Pomalu",
   "Med": "Stredne",

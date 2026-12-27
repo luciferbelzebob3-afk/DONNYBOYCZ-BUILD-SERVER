@@ -2,7 +2,7 @@
  "repository": "sanoobis/IR-Builder",
  "revision": "5b292b2656bc6966e6b87ff48116412c2d0de3c5",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Preparing...": "Pripravuji...",
   "Opened %lu keys: %lu mapped to the controller, %lu in Other keys.": "Otevreno %lu klaves: %lu na ovladaci, %lu v Ostatnich.",

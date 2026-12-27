@@ -2,7 +2,7 @@
  "repository": "ghedo/flipper-playground",
  "revision": "1c415ac282e3fbd2c19c1b6e2aa0dd7f574e8a0d",
  "license": "BSD-2-Clause",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Press OK to send": "OK = odeslat"
  }

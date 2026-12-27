@@ -2,7 +2,7 @@
  "repository": "smallwat3r/flipperzero-moisture-sensor",
  "revision": "492098ba7d229fe52ea011ee6753ae957f0ed805",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Dry (ADC)": "Sucho (ADC)",
   "Wet (ADC)": "Mokro (ADC)",

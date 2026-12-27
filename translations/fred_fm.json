@@ -2,7 +2,7 @@
  "repository": "pchmielewski1/tea5767-pt22xx-fm-radio-with-volume-control",
  "revision": "08a71d93b1957c7db105ae77d7c4924bd3526c61",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Poor": "Slaby",
   "Fair": "Slusny",

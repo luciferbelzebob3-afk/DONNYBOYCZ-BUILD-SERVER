@@ -2,7 +2,7 @@
  "repository": "Prevo128/flipper-guess-the-number",
  "revision": "a8f6f1c20f9443a125b1fd146c511694cb27b626",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Playing with default range.": "Hrajes s vychozim rozsahem.",
   "Playing with floor %ld and ceiling %ld.": "Hrajes od %ld do %ld.",

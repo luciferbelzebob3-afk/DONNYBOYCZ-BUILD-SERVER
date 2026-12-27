@@ -2,7 +2,7 @@
  "repository": "jsammarco/FlipIRFreq",
  "revision": "c1e72d3474bee801c49a357aa0586c9228a1946e",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "BURST": "DAVKA",
   "CARR": "NOSNA",

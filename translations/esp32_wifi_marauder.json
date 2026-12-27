@@ -2,7 +2,7 @@
  "repository": "0xchocolate/flipperzero-wifi-marauder",
  "revision": "5dc2fd6828a0ceede3145ca434e1d6c36747a723",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Press BACK to send stopscan\\n": "BACK posle stopscan\\n",
   "The log is empty! :(\\nTry sending a command?\\n\\nSaving pcaps to flipper sdcard: %s\\nSaving logs to flipper sdcard: %s": "Log je prazdny! :(\\nZkus poslat prikaz?\\n\\nPcap na SD kartu Flipperu: %s\\nLogy na SD kartu Flipperu: %s",

@@ -2,7 +2,7 @@
  "repository": "evillero/vin_decoder",
  "revision": "d0dbc90176e053185d89fab771e5ca754e4db12a",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Enter VIN": "Zadat VIN",
   "About": "O aplikaci",

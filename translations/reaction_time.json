@@ -2,7 +2,7 @@
  "repository": "luvrltop/ReactionTime",
  "revision": "fd706fd314fd53942dbb0f81db44a44147e8f01b",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Reaction Time Game": "Test rychlosti",
   "Test your reaction time!": "Zmer svou reakci!",

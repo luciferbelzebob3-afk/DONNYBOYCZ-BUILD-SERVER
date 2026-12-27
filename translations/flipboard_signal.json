@@ -2,7 +2,7 @@
  "repository": "jamisonderek/flipboard",
  "revision": "a2b670ea3b6387f6aab1f33b5b9b57f92e1f13e8",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "ACTION:": "AKCE:",
   "Keystroke": "Klavesa",

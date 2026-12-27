@@ -2,7 +2,7 @@
  "repository": "alcdaniel/flipper-servo-tester-hw",
  "revision": "da5549b0849fafa52a319e98c69ec7218fedfa04",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "MANUAL": "RUCNE",
   "CENTER": "STRED",

@@ -2,7 +2,7 @@
  "repository": "TheProductAgency/flipper-subscriber-counter",
  "revision": "a3e46f9b0b440a792aa7481ed42201be1b19b0a7",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Out of memory\\nRestart the app": "Malo pameti\\nRestartuj appku",
   "in %lu:%02lu": "za %lu:%02lu",

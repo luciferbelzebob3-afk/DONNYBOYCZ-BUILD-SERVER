@@ -2,7 +2,7 @@
  "repository": "RogueMaster/flipperzero-firmware-wPlugins",
  "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "More than one storage thread!\\nPlease report this error to the\\napplication developer.": "Vice vlaken uloziste!\\nNahlas tuto chybu\\nvyvojari aplikace.",
   "SD Card ready\\nConnect computer": "SD karta pripravena\\nPripoj pocitac",

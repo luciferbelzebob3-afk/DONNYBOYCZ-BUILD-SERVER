@@ -2,7 +2,7 @@
  "repository": "mowi12/uulm-card-zero",
  "revision": "3e237881b643ff1db0464f5b1bfc8e26d4b6822e",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "week %u/%u": "tyden %u/%u",
   "Campus purse": "Konto kampusu",

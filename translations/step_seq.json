@@ -2,7 +2,7 @@
  "repository": "rseufert/step_seq",
  "revision": "c2cf61a9948567e08add890beeb4eb171bfe3c42",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Note": "Nota",
   "Accent": "Akcent",

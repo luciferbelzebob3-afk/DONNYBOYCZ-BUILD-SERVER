@@ -2,7 +2,7 @@
  "repository": "mdaskalov/dcf77-clock-sync",
  "revision": "51846ed5071bebda1f499e25df3e00942cdc2c30",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Mon": "Po",
   "Tue": "Ut",

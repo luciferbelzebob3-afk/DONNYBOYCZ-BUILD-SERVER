@@ -2,7 +2,7 @@
  "repository": "LN4CY/lasko-2519-timer",
  "revision": "3c6db647a608383300abb6bcba129964040dc672",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Lasko 2519 Timer": "Casovac Lasko 2519",
   "Start with Fan OFF!": "Zacni s vypnutym!",

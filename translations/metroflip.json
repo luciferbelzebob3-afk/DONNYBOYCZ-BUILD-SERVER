@@ -2,7 +2,7 @@
  "repository": "luu176/Metroflip",
  "revision": "97bdbb9af28caf78856ac9333bb2576f1194dd52",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Belgium": "Belgie",
   "Canada": "Kanada",

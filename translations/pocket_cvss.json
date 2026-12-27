@@ -2,7 +2,7 @@
  "repository": "vavkamil/pocket-cvss",
  "revision": "c911a5f7aa41f2338d019443f4f48ecc448a33f2",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Attack Vector": "Vektor utoku",
   "Network": "Sit",

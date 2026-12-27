@@ -2,7 +2,7 @@
  "repository": "AlexTaran/flipperzero",
  "revision": "016307aaea59ac6776b6dbc3f5557d9b06ef0042",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "New Game": "Nova hra",
   "Exit": "Konec",

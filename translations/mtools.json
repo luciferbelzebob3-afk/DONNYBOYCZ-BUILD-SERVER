@@ -2,7 +2,7 @@
  "repository": "mtoolstec/flipper-mtools",
  "revision": "f89b3d3607770f3fc7503468525337a3b0455d44",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Read from tag": "Nacist z tagu",
   "Enter manually": "Zadat rucne",

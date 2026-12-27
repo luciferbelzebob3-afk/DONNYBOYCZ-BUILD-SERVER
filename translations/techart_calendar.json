@@ -2,7 +2,7 @@
  "repository": "techartdev/Calendar",
  "revision": "3f29994837002986dbf9afc117338d5ee633c1ee",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Press": "Stiskni"
  }

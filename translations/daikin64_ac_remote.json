@@ -2,7 +2,7 @@
  "repository": "mrcalifornium/flipperzero-daikin64-ac-remote",
  "revision": "e5f0d882efdd4d8cc5f5cde26599dd2288158726",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "COOL": "CHLAD",
   "HEAT": "TOPI",

@@ -2,7 +2,7 @@
  "repository": "fidian/flipper-hid-app",
  "revision": "f4a4c3e663838a2f1363f638b3366d4e03b78d79",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Keynote Vertical": "Keynote na vysku",
   "Keyboard": "Klavesnice",

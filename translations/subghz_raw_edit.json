@@ -2,7 +2,7 @@
  "repository": "Lechnio/SubGHz-RAW-Edit",
  "revision": "ff171e7dc0f7cf2ee0f9e4c38f65ac28920f38e5",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Nothing in A..B": "V A..B nic neni",
   "Range too small": "Rozsah je maly",

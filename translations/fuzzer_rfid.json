@@ -2,7 +2,7 @@
  "repository": "DarkFlippers/Multi_Fuzzer",
  "revision": "2ecfcd857da54b7a08014d14d7b46eb235b72695",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Default Values": "Vychozi hodnoty",
   "BF Customer ID": "BF ID zakaznika",

@@ -2,7 +2,7 @@
  "repository": "arha/flipper-dcf77",
  "revision": "d66ae61045bc42add0f381fa42b11688494ab709",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Start minute": "Zacatek minuty",
   "Abnormal": "Abnormalni",

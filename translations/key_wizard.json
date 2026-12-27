@@ -2,7 +2,7 @@
  "repository": "vazgen3201/flipper-key-wizard",
  "revision": "01237fac252a97a6cc359f7ddf2d9b5d6ceae76b",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Unknown": "Neznamy",
   "AUTO 3-in-1": "AUTO 3v1",

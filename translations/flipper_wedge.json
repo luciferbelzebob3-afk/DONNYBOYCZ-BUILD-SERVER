@@ -2,7 +2,7 @@
  "repository": "DangerousThings/flipper-wedge",
  "revision": "ac2ee356d6ad1d21e31591697684f8cd835f7310",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Default (QWERTY)": "Vychozi (QWERTY)",
   "Custom": "Vlastni",

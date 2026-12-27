@@ -2,7 +2,7 @@
  "repository": "sukvojte/wch_swio_flasher",
  "revision": "75266a7da1ceb3283321827cea8666421bf3a075",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "with support by": "s podporou od",
   "Get chip info": "Info o cipu",

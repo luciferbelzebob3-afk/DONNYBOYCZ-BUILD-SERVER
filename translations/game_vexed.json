@@ -2,7 +2,7 @@
  "repository": "dlvoy/flipper-zero-vexed",
  "revision": "2e06b39e03967c629608e2895f96f8a6f1a08387",
  "license": "GPL-2.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "based on Vexed 2.2": "dle Vexed 2.2",
   "Exit": "Konec",

@@ -2,7 +2,7 @@
  "repository": "y-dejong/nfcurl",
  "revision": "1e243e49e6c8f60f7094d52e5ed5914b4323d29a",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "NFC Device Created": "NFC zarizeni hotovo",
   "Edit": "Upravit",

@@ -2,7 +2,7 @@
  "repository": "kamylwnb/smoke_free",
  "revision": "2a493e251a5d2787f7afb430a656d3e2091277a1",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Next goal: 1 hour": "Dalsi cil: 1 hodina",
   "Next goal: 12 hours": "Dalsi cil: 12 hodin",

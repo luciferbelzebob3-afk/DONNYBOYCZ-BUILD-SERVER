@@ -2,7 +2,7 @@
  "repository": "xtruan/FlipBIP",
  "revision": "27d4ed44c2ff76868debfcc5d50dc247cd94c2a2",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Import mnemonic seed": "Import mnemotechniky",
   "Import seed (success)": "Import seedu (OK)",

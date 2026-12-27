@@ -2,7 +2,7 @@
  "repository": "WildBoar-Lab/WildBoar-Lab",
  "revision": "bf0e2340c8a15be8c3ccbc8f640d901a9977b343",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Already saved": "Uz ulozeno",
   "Memory full": "Pamet je plna",

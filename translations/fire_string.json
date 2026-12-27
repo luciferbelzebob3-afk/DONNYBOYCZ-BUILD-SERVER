@@ -2,7 +2,7 @@
  "repository": "RyanAboueljoud/Fire-String",
  "revision": "9bb86ec5d9ebdcb90121c45fc66255d660c93ac0",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Information": "Informace",
   "Version: %s\\n": "Verze: %s\\n",

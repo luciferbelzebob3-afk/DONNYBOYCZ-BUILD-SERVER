@@ -2,7 +2,7 @@
  "repository": "gebeto/flipper-xbox-controller",
  "revision": "6b429c5b853c348470d5b6019c37b2ec5067a397",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Hold": "Drz",
   "Play": "Hrat",

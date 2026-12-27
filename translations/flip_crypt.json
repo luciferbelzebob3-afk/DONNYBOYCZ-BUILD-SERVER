@@ -2,7 +2,7 @@
  "repository": "Tyl3rA/FlipCrypt",
  "revision": "4f94f27f9450788714a71a9e49fb3c177d5fd987",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Key must be 16 bytes": "Klic musi mit 16 bajtu",
   "Invalid hex length": "Neplatna delka hex",

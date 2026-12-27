@@ -2,7 +2,7 @@
  "repository": "keetsta/wol-flipper",
  "revision": "d93e9a6f11245745a97957487a51bcbdcc0f5921",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Done": "Hotovo",
   "USART is busy": "USART je obsazen",

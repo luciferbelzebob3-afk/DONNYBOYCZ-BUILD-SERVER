@@ -2,7 +2,7 @@
  "repository": "VishovVladimir/flipper-zero-tpms",
  "revision": "f4064c1f5331c7a58b1783edeae0fe76ddc92816",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   " wake": " buzeni",
   "Listening...": "Nasloucham...",

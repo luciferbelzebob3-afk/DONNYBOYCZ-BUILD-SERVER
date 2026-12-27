@@ -2,7 +2,7 @@
  "repository": "flipperdevices/flipperzero-good-faps",
  "revision": "223db798266e8fcd1eedf772ecee675bf4db2f2c",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Cracking: %d/%d - in prog.": "Lamu: %d/%d - probiha",
   "Round: %d/%d - ETA %02d Sec": "Kolo: %d/%d - zbyva %02d s",

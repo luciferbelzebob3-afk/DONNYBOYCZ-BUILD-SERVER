@@ -2,7 +2,7 @@
  "repository": "RogueMaster/flipperzero-firmware-wPlugins",
  "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Loading": "Nacitam",
   "WiFi Scanner": "Hledani WiFi",
@@ -78,6 +78,6 @@
   "Status: LISTENING...\\n\\n": "Stav: NASLOUCHAM...\\n\\n",
   "[Waiting for UART data...]\\n": "[Cekam na data UART...]\\n",
   "Status: ACTIVE\\n\\n": "Stav: AKTIVNI\\n\\n",
-  "=== UART TERMINAL ===\\n115200 baud, GPIO %s\\nBW16 PB2\u2190TX  PB1\u2192RX\\nStatus: ACTIVE\\n\\n[...truncated...]\\n": "=== TERMINAL UART ===\\n115200 baud, GPIO %s\\nBW16 PB2<TX  PB1>RX\\nStav: AKTIVNI\\n\\n[...zkraceno...]\\n"
+  "=== UART TERMINAL ===\\n115200 baud, GPIO %s\\nBW16 PB2←TX  PB1→RX\\nStatus: ACTIVE\\n\\n[...truncated...]\\n": "=== TERMINAL UART ===\\n115200 baud, GPIO %s\\nBW16 PB2<TX  PB1>RX\\nStav: AKTIVNI\\n\\n[...zkraceno...]\\n"
  }
 }

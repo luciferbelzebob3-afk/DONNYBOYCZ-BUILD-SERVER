@@ -2,7 +2,7 @@
  "repository": "bettse/weebo",
  "revision": "c22ef9edd1452ddf96dbd607849d72706094c472",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Emulating": "Emuluji",
   "Prev": "Predch",

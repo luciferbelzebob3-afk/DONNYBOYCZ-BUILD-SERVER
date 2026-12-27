@@ -2,7 +2,7 @@
  "repository": "Manawyrm/ntag5_thermometer",
  "revision": "e5e35e5407c93ec25ec7d535a15b5bd4f39a329f",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Arm": "Paze",
   "Chest": "Hrudnik",

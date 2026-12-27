@@ -2,7 +2,7 @@
  "repository": "jamisonderek/flipper-zero-tutorials",
  "revision": "ef5dfb57fbb559fe760c15dcfc6c4b6abbd19b15",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   " - ERROR": " - CHYBA",
   "Button: %d": "Tlacitko: %d",

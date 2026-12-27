@@ -2,7 +2,7 @@
  "repository": "RogerF5-Security/NFC_QR_Presenter",
  "revision": "843b96e8ed3e5a2fb5a665c5af4467b9dd2f002c",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "NFC idle": "NFC necinne",
   "NDEF ready": "NDEF pripraven",

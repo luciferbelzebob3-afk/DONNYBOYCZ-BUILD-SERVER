@@ -2,7 +2,7 @@
  "repository": "jxw1102/flipper-claude-buddy",
  "revision": "bbf355a23c6f6b1d80817ba0077fb2febe57e54d",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Permission": "Povoleni",
   "Working...": "Pracuji...",

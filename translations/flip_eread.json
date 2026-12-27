@@ -2,7 +2,7 @@
  "repository": "daniebker/flipper_ereader",
  "revision": "f2eca7a08e7176f1567dd88aa0bb49aae0e657ff",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Bookmarks (%u)": "Zalozky (%u)",
   "Remove bookmark": "Odebrat zalozku",

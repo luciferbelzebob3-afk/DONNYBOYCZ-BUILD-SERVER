@@ -2,7 +2,7 @@
  "repository": "mete888/flipper_usb_to_wifi",
  "revision": "9fd8101aa941e7a82fff6466013001a74d0698a6",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Test Connection": "Test pripojeni",
   "Get Sample Text": "Stahnout ukazku",

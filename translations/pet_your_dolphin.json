@@ -2,7 +2,7 @@
  "repository": "dwight9339/pet_your_dolphin",
  "revision": "517a2c279b2aad6de8ff6015aa836676ab0d6f19",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Press": "Stisk",
   "to pet": "hladit",

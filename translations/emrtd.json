@@ -2,7 +2,7 @@
  "repository": "filipsedivy/emrtd-flipperzero",
  "revision": "6790427cc4ee5e86fadab9914a3d19362c20306b",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Automatic": "Automaticky",
   "No error": "Bez chyby",

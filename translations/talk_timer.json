@@ -2,7 +2,7 @@
  "repository": "Mableton/talk_timer",
  "revision": "346a4200e0553ba7a19104fa4beb9aecf59ac5e9",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "On": "Zap",
   "Off": "Vyp",

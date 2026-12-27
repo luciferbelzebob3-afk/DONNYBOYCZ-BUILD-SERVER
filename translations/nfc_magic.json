@@ -2,7 +2,7 @@
  "repository": "flipperdevices/flipperzero-good-faps",
  "revision": "e1311a6da20491b20c32bfc7c00c6b6da5c7a9a7",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "UID may be non-\\nrewritable. Check data after writing": "UID mozna nelze\\nprepsat. Po zapisu over data",
   "No data in selected file": "V souboru nejsou data",

@@ -2,7 +2,7 @@
  "repository": "rseufert/grimoire",
  "revision": "2f09b2c1e06575e1d51a70bbaf5ab103dc990258",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "PENDULUM": "KYVADLO",
   "WAND": "HULKA",

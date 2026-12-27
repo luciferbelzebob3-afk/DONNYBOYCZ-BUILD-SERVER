@@ -2,7 +2,7 @@
  "repository": "Nitepone/flipper-intervalometer",
  "revision": "a80d4f530ff0da18ea91b5183c1131a766e63642",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Init Time": "Zpozdeni",
   "Seq Time": "Cas serie",

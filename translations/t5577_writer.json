@@ -2,7 +2,7 @@
  "repository": "zinongli/T5577_Raw_Writer",
  "revision": "96fd8e8f3495bfbe2ce7cd65760d1e5eeba80115",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Direct": "Primy",
   "Modulation": "Modulace",

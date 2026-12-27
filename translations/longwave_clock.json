@@ -2,7 +2,7 @@
  "repository": "m7i-org/flipper_longwave_clock",
  "revision": "85317993287ae00334423d88cde220212e791732",
  "license": "AGPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Mon": "Po",
   "Tue": "Ut",

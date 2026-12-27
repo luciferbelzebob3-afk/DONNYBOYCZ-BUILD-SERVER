@@ -2,7 +2,7 @@
  "repository": "biotechnicallc/SmartHome",
  "revision": "80a43f207227e87fa43ac3a877a197c7a2764a36",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "White": "Bila",
   "Warm White": "Tepla bila",

@@ -2,7 +2,7 @@
  "repository": "molodos/dcf77-clock-spoof",
  "revision": "b7adfdcc22b38fb5608ef8923e3769ef2e42b269",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Mon": "Po",
   "Tue": "Ut",

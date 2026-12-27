@@ -2,7 +2,7 @@
  "repository": "mentoster/flipper-hero",
  "revision": "397580153d091cade8cc82c0c587d71400c2c3e9",
  "license": "MIT",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Round Bonus": "Bonus za kolo",
   "Time Bonus": "Bonus za cas",

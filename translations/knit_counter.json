@@ -2,7 +2,7 @@
  "repository": "fridgepoet/knit-counter",
  "revision": "77d9b5084a9328f6edd95d5bd880f09a02ce0239",
  "license": "GPL-3.0-only",
- "reviewed": false,
+ "reviewed": true,
  "strings": {
   "Counter": "Pocitadlo"
  }
