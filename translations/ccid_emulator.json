@@ -1,0 +1,21 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "APDU Monitor": "Monitor APDU",
+  "Waiting for APDUs...": "Cekam na APDU...",
+  "No card loaded": "Karta nenactena",
+  "Rules: %u": "Pravidla: %u",
+  "Press OK to activate": "Stiskni OK pro aktivaci",
+  "Activate": "Aktivovat",
+  "USB Device": "USB zarizeni",
+  "Default (SDK fixed)": "Vychozi (dle SDK)",
+  "(no .ccid files found)": "(zadne .ccid soubory)",
+  "[Settings]": "[Nastaveni]",
+  "CCID Emulator": "Emulator CCID",
+  "Default (1234:5678)": "Vychozi (1234:5678)",
+  "Generic Reader": "Obecna ctecka"
+ }
+}

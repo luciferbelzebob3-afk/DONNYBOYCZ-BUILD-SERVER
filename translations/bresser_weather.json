@@ -1,0 +1,26 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "5-in-1": "5v1",
+  "6-in-1": "6v1",
+  "Rain gauge": "Srazkomer",
+  "Weather station": "Meteostanice",
+  "Thermo/hygro": "Teplo/vlhko",
+  "Soil sensor": "Cidlo pudy",
+  "Leak sensor": "Cidlo uniku",
+  "Unknown": "Neznamy",
+  "Weather 5in1": "Meteo 5v1",
+  "Unknown sensor": "Nezname cidlo",
+  "radio error": "chyba radia",
+  "Waiting for a sensor...": "Cekam na cidlo...",
+  "%u sensors  %lu frames": "%u cidel  %lu ramcu",
+  "Bresser 5-in-1 / 6-in-1": "Bresser 5v1 / 6v1",
+  "No sensor selected": "Nevybrano cidlo",
+  "Wind:": "Vitr:",
+  "Rain:": "Dest:",
+  "Batt:": "Bat:"
+ }
+}

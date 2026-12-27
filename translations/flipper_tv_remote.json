@@ -1,0 +1,33 @@
+{
+ "repository": "jmanion0139/flipper_tv_remote",
+ "revision": "9ce9d3e90bf684bef77f96927048854659786a3f",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "Cancel": "Zrusit",
+  "  === Center ===": "  === Stred ===",
+  "  === Bottom ===": "  === Dole ===",
+  "Down     - Down": "Dolu     - Dolu",
+  "Dn[Hold] - Vol Dn": "Dolu[drz] - Vol-",
+  "Lt[Hold] - Ch Dn": "Vlevo[drz] - Ch-",
+  "OK[Hold] - Home": "OK[drz]  - Domu",
+  "Back     - Back": "Zpet     - Zpet",
+  "Up       - Vol Up": "Nahoru   - Vol+",
+  "Down     - Vol Dn": "Dolu     - Vol-",
+  "Left     - Ch Dn": "Vlevo    - Ch-",
+  "Right    - Ch Up": "Vpravo   - Ch+",
+  "by @jmanion0139": "od @jmanion0139",
+  "License: GPL v3": "Licence: GPL v3",
+  "Vertical": "Na vysku",
+  "Horizontal": "Na sirku",
+  "Default": "Vychozi",
+  "Single": "Jednou",
+  "Continuous": "Stale",
+  "Orientation:": "Orientace:",
+  "Type: RAW": "Typ: RAW",
+  "Learning complete!": "Uceni dokonceno!",
+  "and press the button.": "a stiskni tlacitko.",
+  "Signal Received!": "Signal prijat!",
+  "Retry": "Znovu"
+ }
+}

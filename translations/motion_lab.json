@@ -1,0 +1,33 @@
+{
+ "repository": "thecoolguy2001/flipper-motion-lab",
+ "revision": "c32e4b71c5cf1af9e2f66e01331d555fd26d32d9",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "MOTION LAB": "LAB POHYBU",
+  "Swing Meter": "Mereni svihu",
+  "peak force, tempo": "max sila, tempo",
+  "Motion Logger": "Zaznam pohybu",
+  "record to CSV": "zaznam do CSV",
+  "hit %lums": "uder %lums",
+  "rotation": "rotace",
+  "force": "sila",
+  "Again": "Znovu",
+  "Capturing...": "Snimam...",
+  "Ready": "Pripraven",
+  "now %s g": "ted %s g",
+  "best %s g": "max %s g",
+  "%lu captured": "zachyceno %lu",
+  "Swing or tap the Flipper.": "Mavni nebo tukni Flipper.",
+  "Hold still first.": "Nejdriv drz v klidu.",
+  "Write failed": "Zapis selhal",
+  "Check the SD card": "Zkontroluj SD kartu",
+  "Recording": "Nahravam",
+  "Logger": "Zaznam",
+  "%lu:%02lu  %lu pts": "%lu:%02lu  %lu bodu",
+  "Stop": "Zastavit",
+  "Record": "Nahrat",
+  "No module": "Chybi modul",
+  "Attach the Video Game\\nModule and restart\\nthis app.": "Pripoj Video Game\\nModule a restartuj\\naplikaci."
+ }
+}

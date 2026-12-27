@@ -1,0 +1,23 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "TX error": "Chyba TX",
+  "Transmit": "Vysilat",
+  "Version 1.2beta": "Verze 1.2beta",
+  "created by Marcopiiit": "vytvoril Marcopiiit",
+  "OK:%u altri:%u": "OK:%u jine:%u",
+  "Waiting for": "Cekam na",
+  "sensor": "cidlo",
+  "dflt": "vych",
+  "PAIR %u/4": "PAR %u/4",
+  "Wake up sensors": "Probud cidla",
+  "Left/Right: position": "Vlevo/vpravo: pozice",
+  "ID already in use!": "ID uz se pouziva!",
+  "Assign 4 wheels (%u/4)": "Prirad 4 kola (%u/4)",
+  "OK: delete?": "OK: smazat?",
+  "Deleted": "Smazano"
+ }
+}

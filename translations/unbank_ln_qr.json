@@ -1,0 +1,29 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "Unbank is a non-custodial exchange that allows users to ": "Unbank je nekustodialni smenarna, kde muzes ",
+  "via the lightning network. Learn more at unbank.com.": "pres lightning network. Vice na unbank.com.",
+  "QR error": "Chyba QR",
+  "BTCLN QR Generator": "BTCLN QR generator",
+  "Choose Wallet": "Vyber penezenku",
+  "Quick QR": "Rychle QR",
+  "Download Unbank": "Stahnout Unbank",
+  "About Unbank": "O Unbank",
+  "Show QR": "Zobrazit QR",
+  "Edit Username": "Upravit jmeno",
+  "Write NFC Tag": "Zapsat NFC tag",
+  "Username (+%s)": "Jmeno (+%s)",
+  "Select Tag Type": "Vyber typ tagu",
+  "NFC File Saved": "NFC soubor ulozen",
+  "NFC Save Failed": "Chyba ulozeni NFC",
+  "1. Open NFC app": "1. Otevri NFC app",
+  "3. Pick file & Write": "3. Vyber a Write",
+  "4. Hold blank NTAG": "4. Priloz prazdny NTAG",
+  "Could not save file.": "Soubor nelze ulozit.",
+  "Check SD card and": "Zkontroluj SD kartu",
+  "Press Back to return": "Zpet pro navrat"
+ }
+}

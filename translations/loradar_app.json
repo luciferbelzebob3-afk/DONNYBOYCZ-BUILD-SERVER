@@ -1,0 +1,21 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "Config": "Volby",
+  "ON": "ZAP",
+  "OFF": "VYP",
+  "Enabled": "Zapnuto",
+  "Disabled": "Vypnuto",
+  "TX Preamble": "TX preambule",
+  "RX Preamble": "RX preambule",
+  "Power": "Vykon",
+  "IQ Inverted": "IQ inverzni",
+  "Public LoraWan": "Verejna LoraWan",
+  "OTAA join": "OTAA pripojeni",
+  "Reiceive Mode": "Rezim prijmu",
+  "Send Msg": "Poslat zpravu"
+ }
+}
