@@ -13,6 +13,6 @@
   "No solution": "Bez reseni",
   "%d %c %d = %d (exact)": "%d %c %d = %d (presne)",
   "%d %c %d = %d (diff %d)": "%d %c %d = %d (rozdil %d)",
-  "Back: previous   OK: restart": "Zpet: menu   OK: znovu"
+  "Back: previous   OK: restart": "Zpet: predchozi   OK: znovu"
  }
 }
