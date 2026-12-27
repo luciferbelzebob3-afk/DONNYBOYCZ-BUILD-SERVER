@@ -1,0 +1,33 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "TX error": "Chyba TX",
+  "Transmit": "Vysilat",
+  "created by Marcopiiit": "autor: Marcopiiit",
+  "OK:%u altri:%u": "OK:%u jine:%u",
+  "Waiting for": "Cekam na",
+  "sensor": "cidlo",
+  "Save vehicle": "Ulozit vuz",
+  "Load vehicle": "Nacist vuz",
+  "Delete vehicle": "Smazat vuz",
+  "Up/Down: value": "Up/Down: cislo",
+  "Left/Right: digit": "Left/Right: misto",
+  "Listening: 433.92 MHz": "Poslech: 433.92 MHz",
+  "Scan": "Sken",
+  "Wake up sensors": "Probud cidla",
+  "Delete car": "Smazat vuz",
+  "OK: delete": "OK: smazat",
+  "Vehicle name": "Nazev vozu",
+  "Up/Down: letter": "Up/Down: znak",
+  "Left/Right: position": "Left/Right: pozice",
+  "Fixed 433 FSK": "Pevne 433 FSK",
+  "ID already in use!": "ID uz se pouziva!",
+  "Duplicate wheel %s!": "Dvojite kolo %s!",
+  "Assign 4 wheels (%u/4)": "Prirad 4 kola (%u/4)",
+  "OK: delete?": "OK: smazat?",
+  "Deleted": "Smazano"
+ }
+}

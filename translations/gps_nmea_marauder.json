@@ -1,0 +1,21 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "Baudrate set to:": "Rychlost nastavena:",
+  "Backlight enabled": "Podsviceni zapnuto",
+  "Backlight disabled": "Podsviceni vypnuto",
+  "Marauder GPS stream": "Marauder GPS proud",
+  "restarted": "restartovan",
+  "Speed unit set to:": "Jednotka rychlosti:",
+  "Latitude": "Sirka",
+  "Longitude": "Delka",
+  "Course": "Kurz",
+  "Speed": "Rychlost",
+  "Altitude": "Vyska",
+  "Satellites": "Satelity",
+  "Last Fix": "Posl. fix"
+ }
+}

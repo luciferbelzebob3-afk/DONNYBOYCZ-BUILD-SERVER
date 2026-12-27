@@ -1,0 +1,21 @@
+{
+ "repository": "xMasterX/all-the-plugins",
+ "revision": "1066d17ad1e8fbf75cea5c6612d79ba539ec8a33",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "Baudrate set to:": "Rychlost nastavena:",
+  "Backlight enabled": "Podsviceni zapnuto",
+  "Backlight disabled": "Podsviceni vypnuto",
+  "Deep sleep enabled": "Hluboky spanek zap",
+  "Deep sleep disabled": "Hluboky spanek vyp",
+  "Speed unit set to:": "Jednotka rychlosti:",
+  "Latitude": "Sirka",
+  "Longitude": "Delka",
+  "Course": "Kurz",
+  "Speed": "Rychlost",
+  "Altitude": "Vyska",
+  "Satellites": "Satelity",
+  "Last Fix": "Posl. fix"
+ }
+}
