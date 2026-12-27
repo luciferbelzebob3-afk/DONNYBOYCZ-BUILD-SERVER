@@ -1,0 +1,24 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "Basic": "Zakladni",
+  "Enh.Basic": "Lepsi zakl.",
+  "Random": "Nahodny",
+  "Empty": "Prazdny",
+  "Mode": "Rezim",
+  "Freq": "Frekv.",
+  "Output": "Vystup",
+  "Timing": "Casovani",
+  "Speed": "Rychlost",
+  "Density": "Hustota",
+  "IR Jammer": "IR rusicka",
+  "JAMMING": "RUSIM",
+  "IDLE": "KLID",
+  "Jams": "Ruseni",
+  "Stop": "Zastavit",
+  "Start": "Spustit"
+ }
+}

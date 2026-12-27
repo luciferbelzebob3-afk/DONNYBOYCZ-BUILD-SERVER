@@ -1,0 +1,21 @@
+{
+ "repository": "flipperdevices/flipperzero-good-faps",
+ "revision": "b791dea234f855155027bb46215dc60f3ddeb243",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "Install %s?": "Nahrat %s?",
+  "Cancel": "Zrusit",
+  "Install": "Nahrat",
+  "Retry": "Znovu",
+  "Installation Failed!": "Instalace selhala!",
+  "This file is\\ncorrupted or\\nunsupported": "Soubor je\\nposkozeny nebo\\nnepodporovany",
+  "The module was\\ndisconnected\\nduring the update": "Modul byl\\nodpojen behem\\naktualizace",
+  "An unknown error\\nhas occurred": "Nastala\\nneznama chyba",
+  "Install Video\\nGame Module": "Instalace Video\\nGame Module",
+  "Install Official Firmware": "Nahrat oficialni firmware",
+  "Install Firmware from File": "Nahrat firmware ze souboru",
+  "Video Game Module\\nUpdated": "Video Game Module\\naktualizovan",
+  "INSTALLING": "INSTALUJI"
+ }
+}

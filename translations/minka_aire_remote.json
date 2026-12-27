@@ -1,0 +1,29 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "This firmware doesn't allow\\n%lu.%03lu MHz in your region": "Firmware nepovoluje\\n%lu.%03lu MHz v regionu",
+  "Green": "Zelena",
+  "Room %u": "Pokoj %u",
+  "Lower": "Dolni",
+  "Upper": "Horni",
+  "Off": "Vyp",
+  "Low": "Nizka",
+  "Medium": "Stredni",
+  "High": "Vysoka",
+  "Light": "Svetlo",
+  "Fan": "Vent.",
+  "Room": "Pokoj",
+  "Rooms": "Pokoje",
+  "+ Add room": "+ Pridat pokoj",
+  "Remote LED": "LED ovladace",
+  "Learn from remote": "Ucit z ovladace",
+  "Reverse fan": "Otocit vent.",
+  "Delete room": "Smazat pokoj",
+  "Room name": "Nazev pokoje",
+  "Learn remote": "Ucit ovladac",
+  "Hold the stop button\\non the original remote": "Podrz tlacitko stop\\nna puvodnim ovladaci"
+ }
+}

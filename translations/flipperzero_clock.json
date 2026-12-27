@@ -1,0 +1,27 @@
+{
+ "repository": "mdaskalov/flipperzero-clock",
+ "revision": "63bb18a07d577f183d25c633ab120327cb4a0fa3",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "Saturday": "Sobota",
+  "Sunday": "Nedele",
+  "Monday": "Pondeli",
+  "Tuesday": "Utery",
+  "Wednesday": "Streda",
+  "Thursday": "Ctvrtek",
+  "Friday": "Patek",
+  "JAN": "LED",
+  "FEB": "UNO",
+  "MAR": "BRE",
+  "APR": "DUB",
+  "MAI": "KVE",
+  "JUN": "CVN",
+  "JUL": "CVC",
+  "AUG": "SRP",
+  "SEP": "ZAR",
+  "OCT": "RIJ",
+  "NOV": "LIS",
+  "DEC": "PRO"
+ }
+}

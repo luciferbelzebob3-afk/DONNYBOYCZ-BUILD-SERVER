@@ -1,0 +1,29 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "fixed.": "opraven.",
+  "Couldn't save your changes.\\nNothing was written.": "Zmeny neulozeny.\\nNic se nezapsalo.",
+  "My sensors": "Moje senzory",
+  "Add sensor": "Pridat senzor",
+  "OK: use  Long OK: edit": "OK: pouzit  Drz: uprav",
+  "Edit sensor": "Upravit senzor",
+  "(name)": "(nazev)",
+  "%sSave": "%sUlozit",
+  "%sDelete": "%sSmazat",
+  "Sensor": "Senzor",
+  "Calculate": "Spocitat",
+  "Credits": "Autori",
+  "Name": "Nazev",
+  "Couldn't read your saved sensors.\\nA copy was kept as:\\n%s": "Senzory nelze nacist.\\nKopie ulozena jako:\\n%s",
+  "Couldn't read your saved sensors, and every backup slot is full.\\n": "Senzory nelze nacist a vsechny zalohy jsou plne.\\n",
+  "Changes won't be saved until it's cleared.\\nIt's still at:\\n%s": "Zmeny se neulozi, dokud se to neuvolni.\\nSoubor je stale v:\\n%s",
+  "Couldn't read your saved sensors, and the unreadable copy couldn't be set ": "Senzory nelze nacist a necitelnou kopii nelze dat ",
+  "aside.\\nChanges won't be saved until this is fixed.": "stranou.\\nZmeny se neulozi, dokud se to neopravi.",
+  "Couldn't check your saved sensors (storage error).\\n": "Senzory nelze overit (chyba uloziste).\\n",
+  "Changes won't be saved until this is fixed.": "Zmeny se neulozi, dokud se to neopravi.",
+  "Focal: %umm  f/%.1f": "Ohnisko: %umm  f/%.1f"
+ }
+}

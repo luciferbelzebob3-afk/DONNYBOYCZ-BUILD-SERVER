@@ -1,0 +1,22 @@
+{
+ "repository": "flipperdevices/flipperzero-good-faps",
+ "revision": "55328b486971e49078a955a7c086e4463fa6843b",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "Information": "Informace",
+  "Version: %s\\n": "Verze: %s\\n",
+  "Developed by: %s\\n": "Autor: %s\\n",
+  "Description": "Popis",
+  "What it can do:": "Co umi:",
+  "- Emulate FT232H Async bitbang mode, max freq 50kHz \\n": "- Emulace FT232H Async bitbang, max 50kHz \\n",
+  "- Emulate FT232H Sync bitbang mode, max freq 70kHz \\n": "- Emulace FT232H Sync bitbang, max 70kHz \\n",
+  "- Emulate FT232H MPSSE mode, max freq 70kHz \\n": "- Emulace FT232H MPSSE, max 70kHz \\n",
+  "- Emulate FT232H SPI mode (half duplex), fix freq 2MHz, max block size 4096 byte\\n": "- Emulace FT232H SPI (half duplex), pevne 2MHz, max blok 4096 bajtu\\n",
+  "WiringUart": "Zapojeni UART",
+  "WiringSpi": "Zapojeni SPI",
+  "WiringGpio": "Zapojeni GPIO",
+  "About": "O aplikaci",
+  "More": "Vice"
+ }
+}

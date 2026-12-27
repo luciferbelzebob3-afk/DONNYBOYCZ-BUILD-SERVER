@@ -1,0 +1,27 @@
+{
+ "repository": "alaviation/flipper-telemeter",
+ "revision": "5d8441a5e22338ea80ddd446181a6ad5b7c404c7",
+ "license": "MIT",
+ "reviewed": false,
+ "strings": {
+  "Telemeter": "Dalkomer",
+  "> Storm": "> Bourka",
+  "  Storm": "  Bourka",
+  "> Cannon": "> Delo",
+  "  Cannon": "  Delo",
+  "Air %ld C": "Vzduch %ld C",
+  "Temp": "Teplota",
+  "Storm": "Bourka",
+  "Cannon": "Delo",
+  "OK on flash": "OK pri blesku",
+  "OK on flame": "OK pri ohni",
+  "Starts the timer": "Spusti stopky",
+  "Back": "Zpet",
+  "Listening...": "Posloucham...",
+  "OK on thunder": "OK pri hromu",
+  "OK on boom": "OK pri rane",
+  "Cancel": "Zrusit",
+  "Distance (m)": "Vzdalenost (m)",
+  "Again": "Znovu"
+ }
+}

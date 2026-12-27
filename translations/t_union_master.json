@@ -1,0 +1,20 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "missing UNI2GBK DB file!": "chybi DB UNI2GBK!",
+  "missing CFont-GBK DB!": "chybi DB CFont-GBK!",
+  "missing CFont-ASC DB!": "chybi DB CFont-ASC!",
+  "Read": "Cist",
+  "History": "Historie",
+  "Settings": "Nastaveni",
+  "About": "O aplikaci",
+  "Terminal ID": "ID terminalu",
+  "Type": "Typ",
+  "Err:\u65e0\u6743\u9650\\nNotPresent": "Err: Bez prav\\nNotPresent",
+  "Err:\u534f\u8bae\u9519\u8bef\\nProtocol": "Err: Protokol\\nProtocol",
+  "\u6d4b\u8bd5Test": "Test"
+ }
+}

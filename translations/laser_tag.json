@@ -1,0 +1,21 @@
+{
+ "repository": "RocketGod-git/Flipper-Zero-Laser-Tag",
+ "revision": "5276029b510ef3a7d94a73aa7aa6c7c5c0657cba",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "SELECT TEAM": "VYBER TYM",
+  "LEFT": "VLEVO",
+  "RIGHT": "VPRAVO",
+  "RED": "RUDY",
+  "BLUE": "MODRY",
+  "GAME OVER!": "KONEC HRY!",
+  "Press OK to Restart": "OK pro novou hru",
+  "Team: Red": "Tym: Rudy",
+  "Team: Blue": "Tym: Modry",
+  "Health:": "Zdravi:",
+  "Ammo:": "Naboje:",
+  "Press 'Down' to Reload": "Dolu = prebit",
+  "GAME OVER": "KONEC HRY"
+ }
+}

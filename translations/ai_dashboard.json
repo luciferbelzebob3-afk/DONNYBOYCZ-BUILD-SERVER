@@ -1,0 +1,25 @@
+{
+ "repository": "T-Damer/flipper-ai-dashboard",
+ "revision": "788d8e97d3ea7133d8a44d312dedc156e806f384",
+ "license": "MIT",
+ "reviewed": false,
+ "strings": {
+  "Weekly": "Tydne",
+  "Hide": "Skryt",
+  "Off": "Vyp",
+  "On": "Zap",
+  "No sync yet": "Zatim bez synch.",
+  "Usage window": "Okno vyuziti",
+  "Reset unknown": "Reset neznamy",
+  "No signal": "Zadny signal",
+  "Run bridge sync first": "Nejdriv synchr. bridge",
+  "All hidden": "Vse skryto",
+  "Unhide providers in settings": "Zobraz je v nastaveni",
+  "No Detail": "Bez detailu",
+  "Return to overview": "Vrat se na prehled",
+  "Window: %s": "Okno: %s",
+  "Tier: %s": "Uroven: %s",
+  "Autoscroll": "Autoposun",
+  "Never dim": "Netlumit"
+ }
+}

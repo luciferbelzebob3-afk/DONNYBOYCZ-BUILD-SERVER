@@ -1,0 +1,18 @@
+{
+ "repository": "koloideal/FlipJump",
+ "revision": "98f515d61fc80fd2799b7cb9cc5ee8a913567abb",
+ "license": "MIT",
+ "reviewed": false,
+ "strings": {
+  "main menu": "hlavni menu",
+  "made by kolo": "vytvoril kolo",
+  "game over": "konec hry",
+  "score: ": "skore: ",
+  "coins: ": "mince: ",
+  "NEW RECORD!": "NOVY REKORD!",
+  "best: ": "rekord: ",
+  "ok - retry": "ok - znovu",
+  "back - menu": "zpet - menu",
+  "ok - toggle": "ok - prepnout"
+ }
+}

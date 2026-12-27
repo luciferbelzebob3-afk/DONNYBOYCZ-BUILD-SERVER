@@ -1,0 +1,31 @@
+{
+ "repository": "petr-korobeinikov/f0-claude-remote",
+ "revision": "afaf7a20634116c46c43a2fb5284fc6ef8a94d5e",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "Vibration": "Vibrace",
+  "Backlight": "Podsviceni",
+  "Reconnecting...": "Obnovuji...",
+  "Connect the cable": "Pripoj kabel",
+  "Connected": "Pripojeno",
+  "Listening": "Posloucham",
+  "Release OK to stop": "Pust OK pro konec",
+  "No link": "Bez spojeni",
+  "Switch to": "Prepnout na",
+  "HOLD": "DRZ",
+  "Reconnect stopped": "Obnova zastavena",
+  "Any button: retry": "Tlacitko: znovu",
+  "exit": "konec",
+  "Options": "Volby",
+  "Keys are not sent": "Klavesy se neposilaji",
+  "Voice stopped: release OK": "Hlas vypnut: pust OK",
+  "TAP": "KLIK",
+  "effort high": "usili velke",
+  "effort max": "usili max",
+  "Off": "Vyp",
+  "EXIT": "KONEC",
+  "BACK": "ZPET",
+  "On": "Zap"
+ }
+}

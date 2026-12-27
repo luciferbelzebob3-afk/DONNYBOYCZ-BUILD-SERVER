@@ -1,0 +1,26 @@
+{
+ "repository": "TheProductAgency/flipper-ai-composer",
+ "revision": "2da3f1e27f9c5e1e293c08e70496fd613a111627",
+ "license": "MIT",
+ "reviewed": false,
+ "strings": {
+  "Random": "Nahodne",
+  "Saved melody_%03u": "Ulozeno melody_%03u",
+  "Could not save": "Nelze ulozit",
+  "Style": "Styl",
+  "Blend with": "Michat s",
+  "Blend": "Mix",
+  "Creativity": "Kreativita",
+  "Key": "Tonina",
+  "Volume": "Hlasitost",
+  "Off": "Vyp",
+  "OK compose": "OK sloz",
+  "Composing...": "Skladam...",
+  "Save": "Ulozit",
+  "New": "Nova",
+  "Replay": "Znovu",
+  "Classical": "Klasika",
+  "Folk": "Lidova",
+  "Game": "Herni"
+ }
+}

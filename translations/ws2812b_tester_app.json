@@ -1,0 +1,24 @@
+{
+ "repository": "xMasterX/all-the-plugins",
+ "revision": "a2004a3539c50ced20f6f24e61ba17c1dd86460b",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "LED Pin": "Pin LED",
+  "LED Count": "Pocet LED",
+  "LED Pattern": "Vzor LED",
+  "Green": "Zelena",
+  "Blue": "Modra",
+  "White": "Bila",
+  "LED Speed": "Rychlost LED",
+  "Stopped": "Stoji",
+  "Slow": "Pomalu",
+  "Medium": "Stredne",
+  "Fast": "Rychle",
+  "LED Brightness": "Jas LED",
+  "Enable +5V pin": "Zapnout pin +5V",
+  "Yes": "Ano",
+  "No": "Ne",
+  "About": "O aplikaci"
+ }
+}

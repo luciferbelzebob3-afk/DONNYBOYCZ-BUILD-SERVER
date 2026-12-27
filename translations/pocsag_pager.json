@@ -1,0 +1,26 @@
+{
+ "repository": "xMasterX/all-the-plugins",
+ "revision": "1066d17ad1e8fbf75cea5c6612d79ba539ec8a33",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "Memory is FULL": "Pamet je PLNA",
+  "Information": "Informace",
+  "Version: %s\\n": "Verze: %s\\n",
+  "Developed by:\\n%s\\n\\n": "Autor:\\n%s\\n\\n",
+  "Description": "Popis",
+  "Supported protocols:\\nPOCSAG 512\\nPOCSAG 1200\\nPOCSAG 2400\\n": "Podporovane protokoly:\\nPOCSAG 512\\nPOCSAG 1200\\nPOCSAG 2400\\n",
+  "OFF": "VYP",
+  "ON": "ZAP",
+  "Frequency:": "Frekvence:",
+  "Modulation:": "Modulace:",
+  "Lock Keyboard": "Zamknout klavesy",
+  "Receive messages": "Prijem zprav",
+  "About": "O aplikaci",
+  "Config": "Nastav",
+  "Scanning...": "Skenuji...",
+  "Locked": "Zamceno",
+  "To unlock\\npress:": "Pro odemceni\\nstiskni:",
+  "Unlocked": "Odemceno"
+ }
+}

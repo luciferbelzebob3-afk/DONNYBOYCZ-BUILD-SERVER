@@ -1,0 +1,18 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "Wait Pong\\nFrom\\nAnother End": "Cekam Pong\\nod\\ndruhe strany",
+  "Wait Card Data\\nFrom\\nAnother End": "Cekam data\\nod\\ndruhe strany",
+  "Wait Req": "Cekam Req",
+  "Wait Resp": "Cekam Resp",
+  "Wait Pong\\nFrom \\nAnother End": "Cekam Pong\\nod \\ndruhe strany",
+  "Apply card to\\nthe back": "Priloz kartu\\nzezadu",
+  "Now interacting\\nwith\\nAnother End\\nand Card": "Komunikuji\\ns\\ndruhou stranou\\na kartou",
+  "As Card": "Jako karta",
+  "As Reader": "Jako ctecka",
+  "Config": "Nastaveni"
+ }
+}

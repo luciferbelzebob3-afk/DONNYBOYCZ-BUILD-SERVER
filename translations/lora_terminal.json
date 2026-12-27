@@ -1,0 +1,15 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "LoRA terminal for Flipper\\n\\nI'm on github: aafksab\\n\\nThis app is a modified\\nUART Terminal,\\nThanks cool4uma(github)\\nfor great code and app.\\n\\n": "LoRA terminal pro Flipper\\n\\nJsem na githubu: aafksab\\n\\nAplikace je upraveny\\nUART Terminal,\\nDiky cool4uma(github)\\nza skvely kod a appku.\\n\\n",
+  "Press BACK to return\\n": "Zpet pro navrat\\n",
+  "Console": "Konzole",
+  "Send command": "Poslat prikaz",
+  "Fast cmd": "Rychly prikaz",
+  "Send command to UART": "Poslat prikaz na UART",
+  "This name\\nexists!\\nChoose\\nanother one.": "Tento nazev\\nexistuje!\\nZvol\\njiny."
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "Rusty Tractor": "Rezavy traktor",
+  "Shopping Cart": "Nakupni vozik",
+  "Moped 50cc": "Moped 50ccm",
+  "Clown Car": "Auto klauna",
+  "Golf Cart": "Golfovy vozik",
+  "U-Haul Van": "Dodavka U-Haul",
+  "Amazon Drone": "Dron Amazon",
+  "Riding Lawn Mower": "Zahradni traktor",
+  "Broken Hoverboard": "Vadny hoverboard",
+  "RC Car": "RC auto",
+  "Gas Tanker": "Cisterna",
+  "WAS HERE": "BYL TADY",
+  "CAR STEALING MODE": "REZIM KRADEZE AUT",
+  ">> Injecting packets...": ">> Vkladam pakety...",
+  "CAR SCANNER MODE": "REZIM SKENU AUT",
+  "Press OK to scan": "Stiskni OK pro sken"
+ }
+}

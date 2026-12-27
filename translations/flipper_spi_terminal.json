@@ -1,0 +1,17 @@
+{
+ "repository": "janwiesemann/flipper-spi-terminal",
+ "revision": "72c4e8de18dd49d6e32e7f016c983eafc4e245dd",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "By JAN WIESEMANN.de\\n": "Od JAN WIESEMANN.de\\n",
+  "=== Pin configuration ===\\n": "=== Zapojeni pinu ===\\n",
+  "=== Terminal View ===\\n": "=== Terminal ===\\n",
+  "Use the 'Up' and 'Down' keys to scroll.\\n": "Posouvej klavesami Nahoru a Dolu.\\n",
+  "Press 'Back' to navigate to the main menu.\\n": "Stiskni Zpet pro hlavni menu.\\n",
+  "Hold 'Back' to clear the screen buffer.": "Podrz Zpet pro smazani obrazovky.",
+  "Press OK for help": "OK = napoveda",
+  "Scrolling:\\n": "Posouvani:\\n",
+  "CAUTION: Flipper Zero's pins are only 5V tolerant, if they are configured as an input. Due to this limitation, only 3.3V signals should be used!\\n": "POZOR: Piny Flipper Zero snesou 5V jen jako vstupy. Kvuli tomuto omezeni pouzivej pouze 3.3V signaly!\\n"
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "RF Scan:": "RF sken:",
+  "ON": "ZAP",
+  "OFF": "VYP",
+  "NFC Scan:": "NFC sken:",
+  "IR Scan:": "IR sken:",
+  "App Created by:": "Aplikaci vytvoril:",
+  "Back": "Zpet",
+  "RF Scanning:": "RF skenovani:",
+  "NFC Scanning:": "NFC skenovani:",
+  "IR Scanning:": "IR skenovani:",
+  "Sensitivity:": "Citlivost:",
+  "Exit Menu": "Zavrit menu",
+  "Low": "Nizka",
+  "Med": "Stred",
+  "High": "Vysoka",
+  "Select": "Vybrat",
+  "Status: Idle": "Stav: Necinny",
+  "Status: Scanning RF": "Stav: Skenuji RF",
+  "Status: Scanning NFC": "Stav: Skenuji NFC",
+  "Status: Scanning IR": "Stav: Skenuji IR",
+  "Threat: %d/10": "Hrozba: %d/10",
+  "En: %s%s%s": "Zap: %s%s%s",
+  "Det:": "Nal:",
+  "None": "Nic",
+  "Stop": "Zastavit"
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "No SD card or\\napp data found.\\nThis app will not\\nwork without\\nrequired files.": "Chybi SD karta\\nnebo data.\\nBez potrebnych\\nsouboru nelze\\npracovat.",
+  "Back": "Zpet",
+  "Connection\\nis active!": "Spojeni\\nje aktivni!",
+  "Disconnect from\\nPC or phone to\\nuse this function.": "Odpoj od PC\\nci telefonu pro\\ntuto funkci.",
+  "RPC mode": "Rezim RPC",
+  "Waiting for\\ndata from phone...": "Cekam na data\\nz telefonu...",
+  "Received %u bytes": "Prijato %u B",
+  "Sent %u bytes": "Odeslano %u B",
+  "USB not ready\\nor send error": "USB nepripraveno\\nnebo chyba",
+  "Disconnect to exit": "Odpoj pro konec",
+  "File is Empty!": "Prazdny soubor!",
+  "Can\u2019t open the file": "Soubor nelze otevrit",
+  "Run": "Spustit",
+  "Stop": "Zastavit",
+  "File ERROR": "CHYBA souboru",
+  "ERROR:": "CHYBA:",
+  "delay %lus": "cekani %lus"
+ }
+}

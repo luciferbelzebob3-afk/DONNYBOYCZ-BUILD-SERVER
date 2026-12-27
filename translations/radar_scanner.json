@@ -1,0 +1,18 @@
+{
+ "repository": "MatthewKuKanich/flipper-radar",
+ "revision": "1c1dc75dcec0acb79ee7445192735e2c72fa81a6",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "Microwave Radar": "Mikrovlnny radar",
+  "Active": "Aktivni",
+  "On Standby": "Pohotovost",
+  "Presence Detected": "Zjistena osoba",
+  "No Presence": "Nikdo tu neni",
+  "Muted": "Ztlumeno",
+  "Alt-PinoutEnabled": "Alt. piny zap.",
+  "Alt-PinoutDisabled": "Alt. piny vyp.",
+  "Alt-Pinout Enabled": "Alt. piny zap.",
+  "Alt-Pinout Disabled": "Alt. piny vyp."
+ }
+}

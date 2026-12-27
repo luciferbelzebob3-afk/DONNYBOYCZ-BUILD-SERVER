@@ -1,0 +1,32 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "Voltage & Safety": "Napeti a bezpeci",
+  "Display Guide": "Popis displeje",
+  "Controls": "Ovladani",
+  "CSV Logging": "Zaznam CSV",
+  "3.3V MAX on all pins": "MAX 3.3V na vsech",
+  "PA4: 5V tolerant": "PA4: snese 5V",
+  "Others: 3.3V ONLY": "Ostatni: JEN 3.3V",
+  "No pull resistors": "Bez pull rezistoru",
+  "Never short to VCC!": "Nezkratuj na VCC!",
+  "Each row = one pin": "Kazdy radek = pin",
+  "Labels: A7,A6...C0": "Popisky: A7,A6...C0",
+  "Waveform scrolls left": "Prubeh roluje vlevo",
+  "Filled box = HIGH": "Plny box = HIGH",
+  "Outline box = LOW": "Obrys boxu = LOW",
+  "OK hold  clr history": "OK drz  smaz hist.",
+  "UP/DOWN  rate change": "NAHORU/DOLU  rychlost",
+  "BACK     exit to menu": "ZPET     do menu",
+  "* header = CSV active": "* v zahlavi = CSV",
+  "Auto-logs to SD card": "Automaticky na SD",
+  "Cols: sample,A7..C0": "Sl: vzorek,A7..C0",
+  "GPIO Logic Analyzer": "Logicky analyzator GPIO",
+  "Start Analyzer": "Spustit analyzu",
+  "Instructions": "Navod",
+  "About": "O aplikaci"
+ }
+}

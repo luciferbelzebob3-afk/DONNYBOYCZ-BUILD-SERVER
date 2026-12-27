@@ -1,0 +1,15 @@
+{
+ "repository": "regaly/flipperzero-lidar_emulator",
+ "revision": "8c792ad5ae48143209ad04dc75055976dba12f22",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "Internal": "Interni",
+  "OFF": "VYP",
+  "ON": "ZAP",
+  "IR Output": "IR vystup",
+  "5V on GPIO": "5V na GPIO",
+  "Predefined GUNs": "Prednastavene radary",
+  "Settings": "Nastaveni"
+ }
+}

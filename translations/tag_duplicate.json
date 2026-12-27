@@ -1,0 +1,25 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "Preparing...": "Pripravuji...",
+  "Comparing tags...": "Porovnavam tagy...",
+  "Log is empty": "Log je prazdny",
+  "< Delete": "< Smazat",
+  "OK: View": "OK: Zobr.",
+  "Read": "Cist",
+  "Place the tag on the\\nback of the Flipper...": "Priloz tag na\\nzada Flipperu...",
+  "UID: %s\\nNFC folder not found": "UID: %s\\nSlozka NFC chybi",
+  "UID: %s\\n\\nSaved as:\\n%s": "UID: %s\\n\\nUlozeno jako:\\n%s",
+  "UID: %s\\n\\nNot found": "UID: %s\\n\\nNenalezeno",
+  "Result": "Vysledek",
+  "Error": "Chyba",
+  "NFC folder not found": "Slozka NFC nenalezena",
+  "No duplicates found.\\n\\nFiles checked: %u": "Zadne duplicity.\\n\\nZkontrolovano: %u",
+  "Check duplicate": "Hledat duplicity",
+  "v1.0\\ncreated by Marcopiiit": "v1.0\\nautor Marcopiiit",
+  "About": "O aplikaci"
+ }
+}

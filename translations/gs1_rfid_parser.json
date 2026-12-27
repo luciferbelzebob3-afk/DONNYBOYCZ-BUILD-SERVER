@@ -1,0 +1,18 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "True": "Ano",
+  "False": "Ne",
+  "Not Implemented": "Nepodporovano",
+  "Scan for Tags": "Hledat tagy",
+  "Failed to find UHF Antenna": "UHF antena nenalezena",
+  "Search for UHF Reader": "Hledat UHF ctecku",
+  "Error Getting Device Information": "Chyba cteni info o zarizeni",
+  "See logs for details": "Podrobnosti v logu",
+  "Raw Data": "Data",
+  "Looking for UHF Tags": "Hledam UHF tagy"
+ }
+}

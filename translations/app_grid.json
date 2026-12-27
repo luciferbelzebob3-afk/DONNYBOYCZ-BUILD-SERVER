@@ -1,0 +1,31 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "Reading apps": "Nacitam aplikace",
+  "Icons": "Ikony",
+  "Compact": "Kompakt",
+  "Cover": "Obal",
+  "Shelf": "Police",
+  "Flow": "Proud",
+  "Dock": "Dok",
+  "Ring": "Kruh",
+  "Tiles": "Dlazdice",
+  "Pages": "Stranky",
+  "Filled": "Vyplneny",
+  "Outline": "Obrys",
+  "Dots": "Tecky",
+  "Corners": "Rohy",
+  "Lift": "Zdvih",
+  "Pinned": "Pripnute",
+  "Recent": "Nedavne",
+  "Layout": "Rozlozeni",
+  "Highlight": "Zvyrazneni",
+  "Settings": "Nastaveni",
+  "OK: done": "OK: hotovo",
+  "No apps found": "Zadne aplikace",
+  "Put .fap files in SD/apps": "Dej .fap soubory na SD/apps"
+ }
+}

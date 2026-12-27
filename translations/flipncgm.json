@@ -1,0 +1,18 @@
+{
+ "repository": "darendarrow/flipnCGM",
+ "revision": "4524fb0e6d679e20a185191851921352f2104f83",
+ "license": "MIT",
+ "reviewed": false,
+ "strings": {
+  "Off": "Vyp",
+  "Error": "Chyba",
+  "Hold a FreeStyle Libre": "Priloz senzor Libre",
+  "sensor to back of Flipper": "k zadni strane Flipperu",
+  "Back:exit": "Zpet:konec",
+  "FreeStyle Libre Serial:": "Seriove c. FreeStyle Libre:",
+  "OK: scan again  Back: exit": "OK: znovu  Zpet: konec",
+  "Not a Libre sensor": "Toto neni senzor Libre",
+  "Tap a FreeStyle Libre CGM": "Priloz FreeStyle Libre CGM",
+  "OK: try again  Back: exit": "OK: znovu  Zpet: konec"
+ }
+}

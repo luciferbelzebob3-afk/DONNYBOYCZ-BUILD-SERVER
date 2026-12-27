@@ -1,0 +1,26 @@
+{
+ "repository": "alcdaniel/flipper-servo-tester-hw",
+ "revision": "da5549b0849fafa52a319e98c69ec7218fedfa04",
+ "license": "MIT",
+ "reviewed": false,
+ "strings": {
+  "MANUAL": "RUCNE",
+  "CENTER": "STRED",
+  "SWEEP": "KYVANI",
+  "mode": "rezim",
+  "pages": "strany",
+  "WIRING  top header": "ZAPOJENI  horni lista",
+  "red": "cerv.",
+  "yellow": "zluta",
+  "brown": "hneda",
+  "PULSE = POSITION": "PULZ = POLOHA",
+  "Servo follows pulse width": "Servo sleduje sirku pulzu",
+  "travel depends on servo": "rozsah zavisi na servu",
+  "Buzzing at an end =": "Bzuci na konci =",
+  "end stop. Back off!": "doraz. Couvni!",
+  "5V rail: max 1.2 A.": "Vetev 5V: max 1.2 A.",
+  "Big servo: external": "Velke servo: externi",
+  "5-6V supply, common GND.": "zdroj 5-6V, spolecna GND.",
+  "PWM pin is 3.3V logic.": "PWM pin ma logiku 3.3V."
+ }
+}

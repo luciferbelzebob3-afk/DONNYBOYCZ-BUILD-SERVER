@@ -1,0 +1,29 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "[No ESP32]": "[Neni ESP32]",
+  "[scanning]": "[skenuji]",
+  "[stopped]": "[stoji]",
+  "Needs ESP32 with BLE radio": "Nutne ESP32 s BLE radiem",
+  "(NOT the S2 WiFi Dev Board)": "(NE S2 WiFi Dev Board)",
+  "ESP32-WROOM or ESP32-S3 only": "Jen ESP32-WROOM ci S3",
+  "S2 has WiFi only, no BT": "S2 ma jen WiFi, ne BT",
+  "Scanning via ESP32...": "Skenuji pres ESP32...",
+  "No devices": "Zadna zarizeni",
+  "If no results appear, your": "Kdyz nic nenajde, tvoje",
+  "ESP32 may lack BLE radio.": "ESP32 asi nema BLE.",
+  "S2 Dev Board = WiFi only": "S2 Dev Board = jen WiFi",
+  "Any": "Vse",
+  "Time": "Cas",
+  "Off": "Vyp",
+  "On": "Zap",
+  "Min RSSI": "Min. RSSI",
+  "Sort by": "Radit dle",
+  "Log to SD": "Log na SD",
+  "Settings": "Nastaveni",
+  "(unknown)": "(nezname)"
+ }
+}

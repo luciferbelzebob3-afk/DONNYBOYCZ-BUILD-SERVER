@@ -1,0 +1,24 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "Start Delay": "Zpozdeni",
+  "<None>": "<Zadne>",
+  "reset all": "nulovat vse",
+  "[OK]/[Back]": "[OK]/[Zpet]",
+  "Reset all": "Obnovit",
+  "defaults?": "vychozi?",
+  "[OK]  Yes": "[OK]  Ano",
+  "[Back] No": "[Zpet] Ne",
+  "Configure & OK": "Nastav a OK",
+  "<Rpts:Inf>": "<Opak:Nek>",
+  "<Rpts:%lu>": "<Opak:%lu>",
+  "^Files:%lu v": "^Soub:%lu v",
+  "<Dur:%.1fs>": "<Doba:%.1fs>",
+  "[OK]Inf x%lu": "[OK]Nek x%lu",
+  "Wait F%lu/%lu": "Cekam F%lu/%lu",
+  "Protocol": "Protokol"
+ }
+}

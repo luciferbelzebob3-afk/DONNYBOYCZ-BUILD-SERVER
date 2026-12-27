@@ -1,0 +1,17 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "MTP Connection": "MTP spojeni",
+  "Disconnect or": "Odpoj nebo",
+  "Press": "Stiskni",
+  "Plug me into computer!": "Pripoj me k pocitaci!",
+  "Exit": "Konec",
+  "Waiting for USB": "Cekam na USB",
+  "Connection...": "spojeni...",
+  "Internal Storage": "Vnitrni pamet",
+  "SD Card": "SD karta"
+ }
+}

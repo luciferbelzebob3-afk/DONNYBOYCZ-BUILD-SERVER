@@ -1,0 +1,30 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "External": "Externi",
+  "Internal": "Interni",
+  "* EDIT": "* UPRAVIT",
+  "* DELETE": "* SMAZAT",
+  "START": "SPUSTIT",
+  "DOWN": "DOLU",
+  "NORTH": "SEVER",
+  "SOUTH": "JIH",
+  "EAST": "VYCHOD",
+  "WEST": "ZAPAD",
+  "Need C, channel\\n0-F, then 6\\ndigits\\n(e.g. C8123456)": "Nutne C, kanal\\n0-F, pak 6\\ncislic\\n(napr. C8123456)",
+  "Serial: C + chan + 6 digits": "C + kanal + 6 cislic",
+  "Telecrane Control": "Ovladani Telecrane",
+  "New RC from Serial": "Novy ze serioveho c.",
+  "(no remotes saved)": "(zadne ovladace)",
+  "Name: %s": "Nazev: %s",
+  "Serial: %s": "Ser. c.: %s",
+  "Name for the new RC": "Nazev noveho ovladace",
+  "OK: continue  Back: exit": "OK: dal  Zpet: konec",
+  "Sniffing channels...": "Prohledavam kanaly...",
+  "channel: C%1X": "kanal: C%1X",
+  "Back: stop": "Zpet: zastavit"
+ }
+}

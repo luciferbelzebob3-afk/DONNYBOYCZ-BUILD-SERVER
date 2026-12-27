@@ -1,0 +1,14 @@
+{
+ "repository": "molykima/Flipper-Lottery-Number-Generator",
+ "revision": "4a592b8e6e0cc1c01944712bd4c50c86acf9072e",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "Lottery Number Picker": "Vyber cisel loterie",
+  "About": "O aplikaci",
+  "Enjoy and feel free to submit any PR's for different ticket\\n": "Bavte se a posilejte PR pro dalsi druhy\\n",
+  "types!\\n\\n": "tiketu!\\n\\n",
+  "Created by molykima at:\\n": "Vytvoril molykima na:\\n",
+  "Under GPL V3\\n": "Pod GPL V3\\n"
+ }
+}

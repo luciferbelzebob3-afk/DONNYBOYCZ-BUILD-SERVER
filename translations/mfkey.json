@@ -1,0 +1,24 @@
+{
+ "repository": "flipperdevices/flipperzero-good-faps",
+ "revision": "223db798266e8fcd1eedf772ecee675bf4db2f2c",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "Cracking: %d/%d - in prog.": "Lamu: %d/%d - probiha",
+  "Round: %d/%d - ETA %02d Sec": "Kolo: %d/%d - zbyva %02d s",
+  "Total ETA %03d Sec": "Celkem zbyva %03d s",
+  "Dict solves: %d (in progress)": "Ze slovniku: %d (probiha)",
+  "Keys in dict: %d": "Klicu ve slovniku: %d",
+  "Complete": "Hotovo",
+  "Keys added to user dict: %d": "Pridano do slovniku: %d",
+  "SEN key candidates: %d": "Kandidati SEN klicu: %d",
+  "Ready": "Hotov",
+  "Start": "Spustit",
+  "Collect nonces by reading": "Ziskej nonce ctenim",
+  "tag or reader in NFC app:": "tagu ci ctecky v NFC:",
+  "Error": "Chyba",
+  "No nonces found": "Zadne nonce",
+  "Nonces already cracked": "Nonce uz prolomeny",
+  "No free RAM": "Neni volna RAM"
+ }
+}

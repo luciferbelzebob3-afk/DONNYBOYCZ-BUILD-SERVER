@@ -1,0 +1,24 @@
+{
+ "repository": "hahnworks/UDECard",
+ "revision": "53bf53fd4b66d003da2e56a95de09893683ebbe3",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "Not an NFC file.": "Neni to NFC soubor.",
+  "Not a MifareClassic card.": "Neni karta MifareClassic.",
+  "Unknown error.": "Neznama chyba.",
+  "Reading": "Ctu",
+  "Put UDECard\\nnext to\\nFlipper's back": "Priloz UDECard\\nk zadni casti\\nFlipperu",
+  "Gathering keys failed.": "Ziskani klicu selhalo.",
+  "Not a UDECard.": "Neni to UDECard.",
+  "Read": "Cist",
+  "Load": "Nacist",
+  "About": "O aplikaci",
+  "Don't move": "Nehybat",
+  "Card lost / Error occured.": "Karta ztracena / Chyba.",
+  "Member type: %s %s": "Typ clena: %s %s",
+  "Balance: %d.%02d EUR %s": "Stav: %d.%02d EUR %s",
+  "Transactions: %d %s": "Transakce: %d %s",
+  "(Parsing error: %03i)": "(Chyba cteni: %03i)"
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "repository": "xtruan/flipper-enigma",
+ "revision": "d29abc555a889c643edd0ee3ad2fda3ad9f57cf6",
+ "license": "MIT",
+ "reviewed": false,
+ "strings": {
+  "Input message": "Zadej zpravu",
+  "Input plugboard or X to disable": "Zadej propojky, X = vyp",
+  "Plugboard disabled": "Propojky vypnuty",
+  "Error parsing plugboard!\\n": "Chyba cteni propojek!\\n",
+  "The plugboard text must be\\n": "Text propojek musi mit\\n",
+  "an even number of unique \\n": "sudy pocet ruznych \\n",
+  "letters. These are interpret-\\n": "pismen. Ta se berou jako\\n",
+  "ed as connected pairs.\\n": "propojene dvojice.\\n",
+  "There is a maximum of 10\\n": "Nejvyse je mozne 10\\n",
+  "connections (20 letters).\\n": "spojeni (20 pismen).\\n",
+  "To disable the plugboard,\\n": "Pro vypnuti propojek\\n",
+  "input the letter 'X'.": "zadej pismeno 'X'.",
+  "Message Entry": "Zadani zpravy",
+  "Rotor Settings": "Nastaveni rotoru",
+  "Plugboard Settings": "Nastaveni propojek",
+  "ON": "ZAP",
+  "OFF": "VYP",
+  "Reflector:": "Reflektor:",
+  "-> Position:": "-> Pozice:",
+  "-> Ring Setting:": "-> Prstenec:",
+  "Vibro/Haptic:": "Vibrace:",
+  "Start": "Spustit"
+ }
+}

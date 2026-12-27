@@ -1,0 +1,26 @@
+{
+ "repository": "yo3gnd/fmtx",
+ "revision": "12fd39a84e5d2f97f76653fa223befb182207498",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "RX not available": "RX neni dostupne",
+  "PLL lock failed": "PLL se nezamkl",
+  "Invalid freq": "Spatna frekv.",
+  "TX allowed": "TX povoleno",
+  "RX only": "Jen RX",
+  "Back": "Zpet",
+  "Built by Richard, YO3GND, a ham radio operator who enjoys embedded engineering and DSP.\\n\\n": "Vytvoril Richard, YO3GND, radioamater, ktereho bavi embedded vyvoj a DSP.\\n\\n",
+  "This began as a Morse Flipper spike: send audio to a Baofeng without an audio lead. It worked, so it became its own thing.\\n\\n": "Zacalo to jako pokus v Morse Flipper: poslat zvuk do Baofengu bez kabelu. Fungovalo to, tak vznikla samostatna vec.\\n\\n",
+  "A first-order sigma-delta modulator turns PCM into one-bit PDM. Each bit selects a CC1101 FSK deviation, approximating narrowband FM audio.\\n\\n": "Sigma-delta modulator 1. radu meni PCM na jednobitove PDM. Kazdy bit voli FSK deviaci CC1101 a priblizne tak tvori uzkopasmovy FM zvuk.\\n\\n",
+  "The CC1101 is not an audio transmitter. Its carrier can wander during long transmissions; receiver AFC and bandwidth tolerate some drift. FM capture does not fix it.": "CC1101 neni audio vysilac. Nosna muze pri dlouhem vysilani ujizdet; AFC a sirka pasma prijimace cast driftu snesou. FM capture to neopravi.",
+  "Next": "Dalsi",
+  "Gain: %u%s": "Zisk: %u%s",
+  "Down: filt %s": "Dolu: filtr %s",
+  "Start": "Spustit",
+  "Choose file": "Vybrat soubor",
+  "Settings": "Nastaveni",
+  "About": "O aplikaci",
+  "Transmit frequency": "Vysilaci frekvence"
+ }
+}

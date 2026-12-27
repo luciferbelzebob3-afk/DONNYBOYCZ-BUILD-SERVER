@@ -1,0 +1,22 @@
+{
+ "repository": "EstebanFuentealba/MALVEKE-Flipper-Zero",
+ "revision": "8e3ad6ec8ab59631318ec0cd190943a26eace014",
+ "license": "MIT",
+ "reviewed": false,
+ "strings": {
+  "Cartridge Information": "Info o cartridge",
+  "Parse error": "Chyba dat",
+  "None": "Nic",
+  "NO": "NE",
+  "Game Code / REV": "Kod hry / REV",
+  "ROM Checksum": "Soucet ROM",
+  "ROM Size": "Velikost ROM",
+  "Save Type": "Typ ulozeni",
+  "Loading...": "Nacitam...",
+  "Refresh...": "Obnovuji...",
+  "Connect Malveke": "Pripoj Malveke",
+  "to the Flipper and": "k Flipperu",
+  "and Insert GBA": "a vloz GBA",
+  "Cartridge": "cartridge"
+ }
+}

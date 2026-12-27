@@ -1,0 +1,18 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "Custom": "Vlastni",
+  "Starting scan...": "Spoustim sken...",
+  "On": "Zap",
+  "Off": "Vyp",
+  "Waterfall": "Vodopad",
+  "Select Band": "Vyber pasmo",
+  "[Settings]": "[Nastaveni]",
+  "Step Size": "Krok",
+  "Peak Hold": "Drzet max",
+  "View Mode": "Zobrazeni"
+ }
+}

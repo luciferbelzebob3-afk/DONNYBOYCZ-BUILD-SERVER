@@ -1,0 +1,31 @@
+{
+ "repository": "morty517/flipnote",
+ "revision": "3905afb0592ba0a401feffc3255e69d61315b3c4",
+ "license": "MIT",
+ "reviewed": false,
+ "strings": {
+  "New": "Novy",
+  "Open": "Otevrit",
+  "Save": "Ulozit",
+  "Save As": "Ulozit jako",
+  "Find": "Najit",
+  "Find+Replace": "Najit+Nahradit",
+  "Paste Line": "Vlozit radek",
+  "Delete Row": "Smazat radek",
+  "Clear All": "Smazat vse",
+  "Goto Row": "Jit na radek",
+  "Scale": "Meritko",
+  "Row Numbers": "Cisla radku",
+  "First Row": "Prvni radek",
+  "Last Row": "Posledni radek",
+  "no match": "nenalezeno",
+  "%s(new)": "%s(novy)",
+  "Scale %.2f": "Meritko %.2f",
+  "Row# [%s]": "Radek# [%s]",
+  "ON": "ZAP",
+  "OFF": "VYP",
+  "Replace with": "Nahradit za",
+  "(new)": "(novy)",
+  "Edit Line": "Upravit radek"
+ }
+}

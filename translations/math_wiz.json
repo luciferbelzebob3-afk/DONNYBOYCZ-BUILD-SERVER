@@ -1,0 +1,30 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "Polynomial: ": "Polynom: ",
+  "Main Menu:": "Hlavni nabidka:",
+  "UP: Instructions": "NAHORU: Navod",
+  "OK: Set X Value": "OK: Nastavit X",
+  "BACK: Exit App": "ZPET: Ukoncit",
+  "Set X Value: %.2lf": "Hodnota X: %.2lf",
+  "UP: Increase": "NAHORU: Zvysit",
+  "DOWN: Decrease": "DOLU: Snizit",
+  "OK: Confirm BACK: Cancel": "OK: Potvrdit ZPET: Zrusit",
+  "Set coefficient for x^%d: %.2lf": "Koeficient u x^%d: %.2lf",
+  "UP/DOWN: Adjust": "NAHORU/DOLU: Zmena",
+  "OK: Next Coefficient": "OK: Dalsi koeficient",
+  "BACK: Return to Polynomial": "ZPET: Na polynom",
+  "LEFT/RIGHT: Scroll": "VLEVO/VPRAVO: Posun",
+  "BACK: Return to Menu": "ZPET: Do nabidky",
+  "Calculus Options:": "Moznosti analyzy:",
+  "UP: Derivative": "NAHORU: Derivace",
+  "DOWN: Integral": "DOLU: Integral",
+  "Instructions:": "Navod:",
+  "Navigate the app:": "Ovladani aplikace:",
+  "- UP/DOWN/LEFT/RIGHT": "- Sipky vsemi smery",
+  "Unexpected Mode": "Neznamy rezim"
+ }
+}
