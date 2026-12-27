@@ -1,0 +1,27 @@
+{
+ "repository": "Endika/flipper-gurpil",
+ "revision": "b0904214c28be1c73377e2f02f7bedb2be9ad021",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  " by Endika\\n": " od Endika\\n",
+  "Adaptation of the\\n": "Adaptace webove\\n",
+  "web game Gurpil\\n": "hry Gurpil\\n",
+  "License: GPLv3\\n": "Licence: GPLv3\\n",
+  "Match your wheel to\\n": "Prizpusob kolo\\n",
+  "the ground to go\\n": "terenu a jed\\n",
+  "faster. Reach check-\\n": "rychleji. Kontrolni\\n",
+  "points for more time.\\n": "body pridaji cas.\\n",
+  "Up: circle\\n": "Nahoru: kruh\\n",
+  "Right: line\\n": "Vpravo: cara\\n",
+  "Down: square\\n": "Dolu: ctverec\\n",
+  "Left: triangle\\n": "Vlevo: trojuhelnik\\n",
+  "Play": "Hrat",
+  "How to play": "Jak hrat",
+  "Credits": "Autori",
+  "Game Over": "Konec hry",
+  "Distance: %ldm": "Draha: %ldm",
+  "Best: %ldm": "Rekord: %ldm",
+  "New best!": "Novy rekord!"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  " by Endika\\n": " od Endika\\n",
+  "Adaptation of the\\n": "Adaptace webove\\n",
+  "web game Gurpil\\n": "hry Gurpil\\n",
+  "License: GPLv3\\n": "Licence: GPLv3\\n",
+  "Match your wheel to\\n": "Prizpusob kolo\\n",
+  "the ground to go\\n": "terenu a pojed\\n",
+  "faster. Reach check-\\n": "rychleji. Dojed k\\n",
+  "points for more time.\\n": "bodum pro dalsi cas.\\n",
+  "Up: circle\\n": "Nahoru: kruh\\n",
+  "Right: line\\n": "Vpravo: cara\\n",
+  "Down: square\\n": "Dolu: ctverec\\n",
+  "Left: triangle\\n": "Vlevo: trojuhelnik\\n",
+  "Play": "Hrat",
+  "How to play": "Jak hrat",
+  "Credits": "Autori",
+  "Game Over": "Konec hry",
+  "Distance: %ldm": "Draha: %ldm",
+  "Best: %ldm": "Rekord: %ldm",
+  "New best!": "Novy rekord!"
+ }
+}
