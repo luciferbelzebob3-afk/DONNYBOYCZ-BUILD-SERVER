@@ -1,0 +1,31 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "Receiving via ": "Prijem pres ",
+  "Verifying... %lu%%": "Overovani... %lu%%",
+  "Verifying...": "Overovani...",
+  "%u%%  %lu KB  stalled": "%u%%  %lu KB  stoji",
+  "%u%%  %lu KB  ETA %s": "%u%%  %lu KB  zbyva %s",
+  "Saved to:\\n%.*s\\n%lu Bps  %s": "Ulozeno do:\\n%.*s\\n%lu Bps  %s",
+  "Success!": "Hotovo!",
+  "Hash failed": "Chyba hashe",
+  "Hold ~2cm apart\\nWaiting for announce...": "Drz ~2cm od sebe\\nCekani na ohlaseni...",
+  "Sending via ": "Odesilani pres ",
+  "Complete! %lu bytes read": "Hotovo! Precteno %lu B",
+  "Calc checksum...%lu%%": "Pocitam soucet...%lu%%",
+  "No file selected": "Nevybran soubor",
+  "File Selected": "Vybrany soubor",
+  "File Info": "O souboru",
+  "Version: %s\\n": "Verze: %s\\n",
+  "Developed by: %s\\n": "Vytvoril: %s\\n",
+  "For experimental usage only!": "Jen pro experimentalni uziti!",
+  "Description": "Popis",
+  "Also: Sub-GHz, IR, NFC & more - see Github.\\n": "Take: Sub-GHz, IR, NFC aj. - viz Github.\\n",
+  "Send via ": "Odeslat pres ",
+  "Receive via ": "Prijmout pres ",
+  "About": "O aplikaci"
+ }
+}

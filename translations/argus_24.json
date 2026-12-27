@@ -1,0 +1,29 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "HID DISABLED": "HID VYPNUTO",
+  "UNKNOWN %u": "NEZNAME %u",
+  "3. Pocket Fax + Badge": "3. Kapesni fax+odznak",
+  "7. HW Self-Test (5V)": "7. Test HW (5V)",
+  "#%u NOTE %u (%uHz)": "#%u NOTA %u (%uHz)",
+  "Up/Dn:Pick OK:Open Back:Quit": "Up/Dn:Vyber OK:Otevri Zpet",
+  "FHSS RX listening...": "FHSS RX posloucha...",
+  "Check 5V nRF24 (Tool 7)": "Over 5V nRF24 (test 7)",
+  "OK:Ping >:QuickSend Back:Menu": "OK:Ping >:Rychle Zpet:Menu",
+  "Turret: %s  USB-HID: %s": "Vez: %s  USB-HID: %s",
+  "OFF": "VYP",
+  "(waiting)": "(cekam)",
+  "Ready: ALERT/IR/GPIO/HID/RF": "Ceka: ALERT/IR/GPIO/HID/RF",
+  "OK:Arm  >:ToggleHID  Back": "OK:Aktiv >:HID  Zpet",
+  "OK:Lead Note  LongOK:Clock": "OK:Nota  DrzOK:Takt",
+  "(jamming)": "(rusi se)",
+  "Back:Menu (Sub-ms 2.4GHz)": "Zpet:Menu (Sub-ms 2.4GHz)",
+  "Up/Dn:Thr </>:Yaw HoldOK:Bind": "Up/Dn:Thr </>:Yaw DrzOK:Par",
+  "OK:NextGadget  Back:Restore": "OK:Dalsi  Zpet:Obnovit",
+  "NO": "NE",
+  "OK:Re-scan  Back:Menu": "OK:Znovu  Zpet:Menu"
+ }
+}

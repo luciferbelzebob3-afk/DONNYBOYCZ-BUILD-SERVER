@@ -1,0 +1,25 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "NRF24 FAIL\\nRF=%02X SET=%02X CFG=%02X\\nAW=%02X ST=%02X": "NRF24 CHYBA\\nRF=%02X SET=%02X CFG=%02X\\nAW=%02X ST=%02X",
+  "FAIL": "CHYBA",
+  "Unknown": "Neznamy",
+  "Initializing...": "Spoustim...",
+  "Channel Scanner": "Skener kanalu",
+  "NRF24 Signal Gen": "NRF24 generator",
+  "About": "O aplikaci",
+  "for Hackers": "pro hackery",
+  "scan to open": "naskenuj",
+  "Authorized testing": "Jen povolene",
+  "only. Mind local": "testovani. Dodrzuj",
+  "SIGNAL GEN": "GENERATOR",
+  "RUN": "BEZI",
+  "STOP": "STOJI",
+  "OK Run": "OK Spust",
+  "SAVED!": "ULOZENO!",
+  "PAUSE": "PAUZA"
+ }
+}
