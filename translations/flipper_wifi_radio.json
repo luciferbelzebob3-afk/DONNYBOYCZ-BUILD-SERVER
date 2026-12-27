@@ -1,0 +1,32 @@
+{
+ "repository": "thecoolguy2001/flipper-wifi-radio",
+ "revision": "b2baba7465328fa02cd00bbfb94577e32c4e2e4f",
+ "license": "MIT",
+ "reviewed": false,
+ "strings": {
+  "No board": "Chybi deska",
+  "Seat the devboard on": "Nasad devboard na",
+  "the GPIO header.": "konektor GPIO.",
+  "Track": "Skladba",
+  "Cannot open file": "Nelze otevrit soubor",
+  "Pick another track.": "Vyber jinou skladbu.",
+  "Not a CBR MP3": "Neni CBR MP3",
+  "MPEG1 Layer III only,": "Jen MPEG1 Layer III,",
+  "constant bitrate.": "staly datovy tok.",
+  "On air": "Vysila se",
+  "%u listening": "Posluchacu: %u",
+  "no track": "bez skladby",
+  "Pause": "Pauza",
+  "Replay": "Znovu",
+  "Play": "Hrat",
+  "Name: %s": "Nazev: %s",
+  "(default)": "(vychozi)",
+  "Settings": "Nastaveni",
+  "Reset name": "Obnovit nazev",
+  "Join WiFi:\\nFlipper Radio%s%s\\n\\nThen open\\n192.168.4.1\\nin any browser.": "Pripoj WiFi:\\nFlipper Radio%s%s\\n\\nPak otevri\\n192.168.4.1\\nv prohlizeci.",
+  "About": "O aplikaci",
+  "Station name": "Nazev stanice",
+  "Choose track": "Vybrat skladbu",
+  "Now playing": "Prave hraje"
+ }
+}

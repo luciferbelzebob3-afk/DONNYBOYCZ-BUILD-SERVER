@@ -1,0 +1,19 @@
+{
+ "repository": "xMasterX/all-the-plugins",
+ "revision": "1066d17ad1e8fbf75cea5c6612d79ba539ec8a33",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "no init": "bez initu",
+  "init ok": "init OK",
+  "pwr on": "zapnuto",
+  "mac init": "init MAC",
+  "static ip": "staticka IP",
+  "dhcp req.": "DHCP dotaz",
+  "mask": "maska",
+  "IP address:\\n %d.%d.%d.%d": "IP adresa:\\n %d.%d.%d.%d",
+  "SM Mask:\\n %d.%d.%d.%d": "Maska site:\\n %d.%d.%d.%d",
+  "Gate way:\\n %d.%d.%d.%d": "Brana:\\n %d.%d.%d.%d",
+  "DNS Server:\\n %d.%d.%d.%d": "DNS server:\\n %d.%d.%d.%d"
+ }
+}
