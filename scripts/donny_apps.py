@@ -546,10 +546,23 @@ def run_publish(plan: dict, built_dirs: list[Path], repo: str, dry_run: bool) ->
     built.sort(key=lambda i: i["id"])
     firmware = plan["firmware"]["firmware"]
     # Nove FAP do vydani, ktera jeste nejsou plna, aby stare odkazy zustaly.
+    # Odhad z plan["reused"] muze byt pod skutecnym poctem priloh (napr. po
+    # rucnim nahrani navic), takže se dorovna na skutecny pocet z GitHubu -
+    # jinak publish spadne az pri uploadu na GitHubem tvrdy limit 1000.
+    real_counts = {}
+    if not dry_run:
+        r = subprocess.run(["gh", "api", f"repos/{repo}/releases", "--paginate"],
+                           capture_output=True, text=True)
+        if r.returncode == 0:
+            for release in json.loads(r.stdout):
+                if release["tag_name"].startswith(f"apps-{firmware}-"):
+                    real_counts[release["tag_name"]] = len(release["assets"])
     taken = {}
     for app in plan["reused"]:
         tag = app["download_url"].split("/releases/download/", 1)[1].split("/", 1)[0]
         taken[tag] = taken.get(tag, 0) + (2 if app.get("translation") else 1)
+    for tag, count in real_counts.items():
+        taken[tag] = max(taken.get(tag, 0), count)
     urls, uploads, n = {}, {}, 0
     for item in built:
         while True:
