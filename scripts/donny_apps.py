@@ -522,8 +522,16 @@ def upload(repo: str, tag: str, files: list[Path]) -> None:
                         "Zdroj a licence kazde aplikace jsou v distribution/donny-apps.json.",
                         "--latest=false"], check=True)
     for start in range(0, len(files), 50):
-        subprocess.run(["gh", "release", "upload", tag, "--repo", repo, "--clobber",
-                        *map(str, files[start:start + 50])], check=True)
+        batch = ["gh", "release", "upload", tag, "--repo", repo, "--clobber",
+                 *map(str, files[start:start + 50])]
+        for attempt in range(5):
+            r = subprocess.run(batch, capture_output=True, text=True)
+            if r.returncode == 0:
+                break
+            if "rate limit" not in r.stderr.lower() or attempt == 4:
+                raise subprocess.CalledProcessError(r.returncode, batch, r.stdout, r.stderr)
+            time.sleep(30 * (attempt + 1))
+        time.sleep(2)
 
 
 def run_publish(plan: dict, built_dirs: list[Path], repo: str, dry_run: bool) -> None:
