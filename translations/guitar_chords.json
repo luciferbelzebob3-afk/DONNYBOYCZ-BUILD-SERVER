@@ -1,0 +1,14 @@
+{
+ "repository": "NoodleNugget-com/flipper-guitar-chords",
+ "revision": "e98240c2a1049eb69016d8e09c42b55e5ac29035",
+ "license": "MIT",
+ "reviewed": false,
+ "strings": {
+  "No chord": "Zadny akord",
+  "by KingBoa": "od KingBoa",
+  "Press any key": "Stiskni klavesu",
+  "Progression": "Postup",
+  "Practice": "Cviceni",
+  "not in library": "neni v knihovne"
+ }
+}
