@@ -1,0 +1,27 @@
+{
+ "repository": "anders-dc/timed-remote",
+ "revision": "3609fbfe951db5e1fac604ce4e0570bb7b7a926e",
+ "license": "ISC",
+ "reviewed": true,
+ "strings": {
+  "Signal Sent!": "Signal odeslan!",
+  "Select IR File": "Vyber IR soubor",
+  "(No IR files found)": "(Zadne IR soubory)",
+  "(Error reading directory)": "(Chyba cteni slozky)",
+  "Select Signal": "Vyber signal",
+  "(No signals in file)": "(Soubor bez signalu)",
+  "(Error reading file)": "(Chyba cteni souboru)",
+  "Countdown": "Odpocet",
+  "Scheduled": "Na cas",
+  "Off": "Vyp",
+  "Unlimited": "Bez limitu",
+  "Mode": "Rezim",
+  "Hours": "Hodiny",
+  "Minutes": "Minuty",
+  "Seconds": "Sekundy",
+  "Repeat": "Opakovat",
+  ">> Start Timer <<": ">> Spustit <<",
+  "Repeat: %d/%d": "Opakovani: %d/%d",
+  "Repeat: Unlimited": "Opakovat: stale"
+ }
+}

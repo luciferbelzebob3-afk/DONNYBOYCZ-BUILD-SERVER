@@ -1,0 +1,32 @@
+{
+ "repository": "lsalik2/FlipperAnimationSwitcher",
+ "revision": "ec9d20f583bd87fc45d4697e8c0a4f1391df944b",
+ "license": "MIT",
+ "reviewed": true,
+ "strings": {
+  " by ": " od ",
+  "Source code:": "Zdrojovy kod:",
+  "No animations found": "Zadne animace",
+  "Min Butthurt": "Min nastvani",
+  "Max Butthurt": "Max nastvani",
+  "Min Level": "Min uroven",
+  "Max Level": "Max uroven",
+  "Weight": "Vaha",
+  "No playlists yet": "Zatim zadne playlisty",
+  "Delete Playlist?": "Smazat playlist?",
+  "Create Playlist": "Vytvorit playlist",
+  "Choose Playlist": "Vybrat playlist",
+  "Backup Playlist": "Zalohovat playlist",
+  "Delete Playlist": "Smazat playlist",
+  "About / Help": "O aplikaci / Pomoc",
+  "Playlist Exists": "Playlist existuje",
+  "Name cannot\\nbe empty": "Nazev nesmi\\nbyt prazdny",
+  "Name cannot\\nstart with '.'": "Nazev nesmi\\nzacinat '.'",
+  "Name contains\\nillegal character": "Nazev ma\\nzakazany znak",
+  "Playlist name:": "Nazev playlistu:",
+  "Could not read\\nplaylist file.": "Nelze nacist\\nsoubor playlistu.",
+  "(empty playlist)": "(prazdny playlist)",
+  "Playlist Applied!": "Playlist nastaven!",
+  "Reboot now to load\\nthe new animations?": "Restartovat a nacist\\nnove animace?"
+ }
+}

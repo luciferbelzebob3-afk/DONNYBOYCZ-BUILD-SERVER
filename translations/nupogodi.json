@@ -1,0 +1,11 @@
+{
+ "repository": "sionyx/flipper_nupogodi",
+ "revision": "afdae127be3498ea5104a13f157aac0512e80bf2",
+ "license": "MIT",
+ "reviewed": true,
+ "strings": {
+  "Game Paused": "Hra pozastavena",
+  "Exit": "Konec",
+  "Go": "Dal"
+ }
+}

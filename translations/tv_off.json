@@ -1,0 +1,16 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "Loading codes...": "Nacitam kody...",
+  "No TV power codes found": "Zadne kody pro TV",
+  "Update SD card databases": "Aktualizuj databaze na SD",
+  "Sending": "Vysilam",
+  "Pause": "Pauza",
+  "Resume": "Dale",
+  "Done": "Hotovo",
+  "Again": "Znovu"
+ }
+}

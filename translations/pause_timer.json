@@ -1,0 +1,23 @@
+{
+ "repository": "Matt-London/pause_timer",
+ "revision": "71d570d22f61acf642fce098d6524a251ca7d10f",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "Countdown": "Odpocet",
+  "Press Back to cancel": "Zpet pro zruseni",
+  "Complete!": "Hotovo!",
+  "IR Signal Sent": "IR signal odeslan",
+  "Press any key to return": "Tlacitko pro navrat",
+  "IR Learning": "Uceni IR",
+  "Waiting for IR signal...": "Cekam na IR signal...",
+  "Point remote at Flipper": "Namir ovladac na Flipper",
+  "Signal Learned!": "Signal naucen!",
+  "Press OK to continue": "OK pro pokracovani",
+  "Protocol: %d": "Protokol: %d",
+  "Raw: %d timings": "Raw: %d casu",
+  "No signal received": "Signal neprijat",
+  "START": "SPUSTIT",
+  "LEARN": "UCIT"
+ }
+}

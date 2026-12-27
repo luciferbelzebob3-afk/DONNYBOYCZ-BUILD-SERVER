@@ -1,0 +1,29 @@
+{
+ "repository": "piersroberts/flipperfloppy",
+ "revision": "c3008155e9afb03af89d556b2af485d00a3eb500",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "Emulates a USB\\n": "Emuluje USB\\n",
+  "floppy drive from a\\n": "disketovou mechaniku z\\n",
+  "720K or 1.44M .img\\n": "720K ci 1.44M .img\\n",
+  "disk image on the\\n": "obrazu disku na\\n",
+  "SD card.\\n\\n": "SD karte.\\n\\n",
+  "Put images in\\n": "Obrazy vloz do\\n",
+  "Not a floppy image": "Neni obraz diskety",
+  "Image must be exactly\\n720K (737280 bytes) or\\n1.44M (1474560 bytes)": "Obraz musi mit presne\\n720K (737280 bajtu) nebo\\n1.44M (1474560 bajtu)",
+  "Off": "Vyp",
+  "On": "Zap",
+  "Select disk image": "Vybrat obraz disku",
+  "Transport": "Prenos",
+  "Write protect": "Ochrana zapisu",
+  "About": "O aplikaci",
+  "Connection\\nis active!": "Spojeni\\nje aktivni!",
+  "Disconnect from\\nPC or phone to\\nuse this function.": "Odpoj se od\\nPC ci telefonu pro\\npouziti funkce.",
+  "USB Error": "Chyba USB",
+  "Check your USB cable": "Zkontroluj USB kabel",
+  "and try again": "a zkus to znovu",
+  "Back": "Zpet",
+  "USB Floppy": "USB disketa"
+ }
+}

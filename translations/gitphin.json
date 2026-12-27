@@ -1,0 +1,22 @@
+{
+ "repository": "Adhamura/gitphin",
+ "revision": "6df76f965f269307a8771b2f2f3008d1fc56d217",
+ "license": "MIT",
+ "reviewed": true,
+ "strings": {
+  "Starting USB": "Startuji USB",
+  "STUCK": "ZASEKLO",
+  "Pushing": "Odesilam",
+  "Pulling": "Stahuji",
+  "Transfer": "Prenos",
+  "Done": "Hotovo",
+  "Packing": "Balim",
+  "Busy": "Pracuji",
+  "Ready": "Pripraven",
+  "Waiting for PC": "Cekam na PC",
+  "Done: ": "Hotovo: ",
+  "%lu of %lu KB": "%lu z %lu KB",
+  "Done: %lu KB": "Hotovo: %lu KB",
+  "Back: exit": "Zpet: konec"
+ }
+}

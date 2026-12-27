@@ -1,0 +1,17 @@
+{
+ "repository": "flipperdevices/flipperzero-good-faps",
+ "revision": "55328b486971e49078a955a7c086e4463fa6843b",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "Enter image name": "Zadej nazev obrazu",
+  "Select disk image": "Vybrat obraz disku",
+  "Connection\\nis active!": "Spojeni\\nje aktivni!",
+  "Disconnect from\\nPC or phone to\\nuse this function.": "Pro tuto funkci\\nodpoj od PC\\nnebo telefonu.",
+  "USB Error": "Chyba USB",
+  "Check your USB cable": "Zkontroluj USB kabel",
+  "and try again": "a zkus to znovu",
+  "Back": "Zpet",
+  "USB Mass Storage": "USB uloziste"
+ }
+}

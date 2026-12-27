@@ -1,0 +1,26 @@
+{
+ "repository": "j-stud-res/flipper-ac-fujitsu-general-remote",
+ "revision": "0241fb8135437bb856ebb1bc7e73970688395dd7",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "Cool": "Chlazeni",
+  "Dry": "Suseni",
+  "Heat": "Topeni",
+  "Power: off": "Napajeni: vyp",
+  "Power: on": "Napajeni: zap",
+  "ON": "ZAP",
+  "OFF": "VYP",
+  "Timer": "Casovac",
+  "Cancel": "Zrusit",
+  "Sleep": "Spanek",
+  "Power": "Napajeni",
+  "Sleep after:": "Usnout za:",
+  "Confirm": "Potvrdit",
+  "ON->OFF": "ZAP->VYP",
+  "OFF->ON": "VYP->ZAP",
+  "Mode:": "Rezim:",
+  "ON Time:": "Cas zapnuti:",
+  "OFF Time:": "Cas vypnuti:"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "My Decisions": "Moje volby",
+  "+ Add decision": "+ Pridat volbu",
+  "[<]Delete [>]Spin": "[<]Smazat [>]Tocit",
+  "[<]Delete (min.2 decisions)": "[<]Smazat (min.2 volby)",
+  "[OK]Add [>]Spin": "[OK]Pridat [>]Tocit",
+  "[OK]Add (min.2 to spin)": "[OK]Pridat (min.2)",
+  "New decision:": "Nova volba:",
+  "Spinning...": "Tocim...",
+  "Waiting...": "Cekej...",
+  "The decision is:": "Rozhodnuti je:",
+  "[OK]Again [BACK]Menu": "[OK]Znovu [ZPET]Menu"
+ }
+}

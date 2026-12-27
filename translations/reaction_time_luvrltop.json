@@ -1,0 +1,26 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "Reaction Time Game": "Hra na reakcni cas",
+  "Test your reaction time!": "Otestuj svou reakci!",
+  "Average of %lu: %lu ms": "Prumer z %lu: %lu ms",
+  "Reset": "Nulovat",
+  "Start": "Spustit",
+  "About": "Info",
+  "Wait...": "Cekej...",
+  "PRESS!!!": "STISKNI!!!",
+  "Failed...": "Nevyslo...",
+  "You pressed too early": "Stiskl jsi moc brzy",
+  "Continue": "Pokracovat",
+  "Nice!": "Pekne!",
+  "Your reaction time was:": "Tvuj reakcni cas:",
+  "Again": "Znovu",
+  "Reaction Time %s": "Reakcni cas %s",
+  "Developed by luvrltop": "Vytvoril luvrltop",
+  "Hint:": "Tip:",
+  "Try getting a score under": "Zkus dosahnout casu pod"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "Counter": "Pocitadlo",
+  "Lighter": "Svetlo",
+  "Wire tester": "Test vodicu",
+  "Voltmeter": "Voltmetr",
+  "OFF": "VYP",
+  "EXTERNAL": "EXTERNI",
+  "SCREEN": "DISPLEJ",
+  "LED: WHITE": "LED: BILA",
+  "LED: GREEN": "LED: ZELENA",
+  "LED: BLUE": "LED: MODRA",
+  "Testing...": "Testuji..."
+ }
+}

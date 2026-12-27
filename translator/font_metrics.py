@@ -9,7 +9,7 @@ def extract(root):
     paths=["applications/services/gui/canvas.c","lib/u8g2/u8g2_fonts.c","lib/u8g2/u8g2_font.c","lib/u8g2/u8g2.h","lib/u8g2/u8x8.h","lib/u8g2/u8x8_8x8.c"]
     hashes={p:hashlib.sha256((root/p).read_bytes()).hexdigest() for p in paths}
     canvas=(root/paths[0]).read_text()
-    source=(root/paths[1]).read_text()
+    source=(root/paths[1]).read_text(encoding="latin-1")
     arrays=[]
     for name,symbol in FONTS.items():
         if not re.search(r"font\s*==\s*"+name+r"\s*\)\s*\{[^}]*u8g2_SetFont\(&canvas->fb,\s*"+symbol+r"\)",canvas):raise ValueError("Font mapping changed: "+name)
@@ -22,7 +22,7 @@ def extract(root):
         code.append('for(int c=32;c<=126;c++){int d=u8g2_GetGlyphWidth(&u,c); if(d>0) printf("'+name+' %d %d %d %d\\n",c,d,u.font_decode.glyph_width,u.glyph_x_offset);}')
     code.append('return 0;}')
     with tempfile.TemporaryDirectory() as tmp:
-        tmp=Path(tmp);(tmp/"probe.c").write_text("\n".join(code))
+        tmp=Path(tmp);(tmp/"probe.c").write_text("\n".join(code),encoding="latin-1")
         lib=root/"lib/u8g2"
         subprocess.run(["cc","-std=c99","-O2","-ffunction-sections","-fdata-sections","-I",str(lib),str(tmp/"probe.c"),str(lib/"u8g2_font.c"),"-Wl,--gc-sections","-o",str(tmp/"probe")],check=True)
         output=subprocess.check_output([str(tmp/"probe")],text=True)

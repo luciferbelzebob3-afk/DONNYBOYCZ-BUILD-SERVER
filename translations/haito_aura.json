@@ -1,0 +1,25 @@
+{
+ "repository": "alainszerdahelyi/haito-aura",
+ "revision": "19a2816590fc50f36bdd1683fe8432dc6eef3eb2",
+ "license": "MIT",
+ "reviewed": true,
+ "strings": {
+  "CC1101 not ready": "CC1101 neni ready",
+  "NRF24 not found.": "NRF24 nenalezen.",
+  "AIO board: set the": "AIO deska: dej",
+  "switch to NRF24.": "prepinac na NRF24.",
+  "433 MHz: remotes": "433 MHz: ovladace",
+  "868 MHz: sensors/alarms": "868 MHz: cidla/alarmy",
+  "no signal": "bez signalu",
+  "Tone on": "Ton zap",
+  "Tone off": "Ton vyp",
+  "ESP32 not responding.": "ESP32 neodpovida.",
+  "switch to ESP32.": "prepinac na ESP32.",
+  "Marauder firmware on?": "Bezi fw Marauder?",
+  "Scanning networks ...": "Hledam site ...",
+  "See the radio around you": "Zobraz radio kolem sebe",
+  "Use with permission only": "Pouzij jen s povolenim",
+  "Locator (Sub-GHz)": "Lokator (Sub-GHz)",
+  "Language: English": "Jazyk: Cestina"
+ }
+}

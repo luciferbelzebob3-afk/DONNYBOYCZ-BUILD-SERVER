@@ -1,0 +1,31 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "Generate": "Generovat",
+  "Settings": "Nastaveni",
+  "About": "O aplikaci",
+  "Language": "Jazyk",
+  "Source": "Zdroj",
+  "Mash OK!": "Mackej OK!",
+  "Point a remote": "Namir ovladac",
+  "Listening...": "Posloucham...",
+  "By ": "Autor: ",
+  "only: it never transmits.\\n\\nLicense: GPLv3\\n": "prijem: nikdy nevysila.\\n\\nLicence: GPLv3\\n",
+  "Corpus error": "Chyba korpusu",
+  "Corpus file not found": "Korpus nenalezen",
+  "Line": "Radek",
+  "Radio busy - pick another source": "Radio obsazeno - zvol jiny zdroj",
+  "Bad header": "Vadna hlavicka",
+  "Missing section": "Chybi sekce",
+  "Column too short": "Kratky sloupec",
+  "Too many pieces": "Moc casti",
+  "Bad text": "Vadny text",
+  "Piece too long": "Cast je dlouha",
+  "Piece 2 not invariant": "Cast 2 neni nemenna",
+  "English": "Anglictina",
+  "Spanish": "Spanelstina"
+ }
+}

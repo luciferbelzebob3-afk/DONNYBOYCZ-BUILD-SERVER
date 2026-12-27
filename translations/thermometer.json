@@ -1,0 +1,27 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "Addr: ": "Adresa: ",
+  "Resolution: %u bit\\n": "Rozliseni: %u bit\\n",
+  "Temperature: %.4f*C": "Teplota: %.4f*C",
+  "Information": "Informace",
+  "Version: %s\\n": "Verze: %s\\n",
+  "Description": "Popis",
+  "Reading data from various\\ntemperature sensors\\n\\n": "Cteni dat z ruznych\\nteplotnich senzoru\\n\\n",
+  "Cancel": "Zrusit",
+  "Delete": "Smazat",
+  "Stop logging?": "Zastavit zaznam?",
+  "Stop": "Zastavit",
+  "Waiting...": "Cekam...",
+  "Rows %lu": "Radky %lu",
+  "Err %lu": "Chyby %lu",
+  "SD write failed!": "Zapis na SD selhal!",
+  "Waiting\\nfor device ...": "Cekam na\\nzarizeni ...",
+  "Read": "Cist",
+  "Clear logs": "Smazat logy",
+  "About": "O aplikaci"
+ }
+}

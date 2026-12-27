@@ -1,0 +1,24 @@
+{
+ "repository": "H4ckd4ddy/flipperzero-sentry-safe-plugin",
+ "revision": "03bef91f24195fac3f1e6562d46ea4c5321d0c0b",
+ "license": "MIT",
+ "reviewed": true,
+ "strings": {
+  "Sending...": "Odesilam...",
+  "Done !": "Hotovo !",
+  "Open safes by overwritting": "Otevre trezor prepsanim",
+  "code with a new one, using": "kodu novym pomoci",
+  "a vulnerability.": "zranitelnosti.",
+  "Place wires, chose code,": "Zapoj draty, zvol kod,",
+  "press OK, it's open !": "stiskni OK, otevreno !",
+  "+-----[WIRING]-----+": "+----[ZAPOJENI]----+",
+  " BLACK  <-->  GND  ": " CERNY  <-->  GND  ",
+  " GREEN  <-->  C1   ": " ZELENY <-->  C1   ",
+  "Use arrows to select & edit": "Sipky: vyber a uprava",
+  "'P' = Primary code": "'P' = Hlavni kod",
+  "'S' = Secondary code": "'S' = Druhy kod",
+  "Set code to 00000 to delete": "Kod 00000 = smazat",
+  "Thanks to ArsLock": "Diky ArsLock",
+  "Press OK = Send": "Stisk OK = Odeslat"
+ }
+}

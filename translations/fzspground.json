@@ -1,0 +1,9 @@
+{
+ "repository": "alanfortlink/fzspground",
+ "revision": "fd3c2480001828801434c4f2616739daca50fbc2",
+ "license": "MIT",
+ "reviewed": true,
+ "strings": {
+  "Debris: %d": "Trosky: %d"
+ }
+}

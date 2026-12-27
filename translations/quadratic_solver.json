@@ -1,0 +1,19 @@
+{
+ "repository": "paul-sopin/flipper-quadratic-solver",
+ "revision": "6bb4b232bdaaa5a4ad0e3ec775b418b5a4cb7291",
+ "license": "MIT",
+ "reviewed": true,
+ "strings": {
+  "Not a quadratic equation.": "Neni kvadraticka.",
+  "No real roots.": "Nema realne koreny.",
+  "One root:\\n%s": "Jeden koren:\\n%s",
+  "Two roots:\\n%s\\n%s": "Dva koreny:\\n%s\\n%s",
+  "%sAbout": "%sO aplikaci",
+  "OK to solve": "OK: vypocitat",
+  "Back to edit": "Zpet: upravit",
+  "Quadratic Solver": "Kvadraticka rovnice",
+  "Solve ax^2 + bx + c = 0": "Resi ax^2 + bx + c = 0",
+  "Author: @paul-sopin": "Autor: @paul-sopin",
+  "Back to main menu": "Zpet do menu"
+ }
+}

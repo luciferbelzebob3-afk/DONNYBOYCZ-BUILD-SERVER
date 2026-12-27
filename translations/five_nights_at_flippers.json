@@ -1,0 +1,25 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "Something unexpected happened just now": "Stalo se neco necekaneho",
+  "Audio only": "Jen zvuk",
+  "Curtains": "Zavesy",
+  "fully": "uplne",
+  "No one": "Nikdo",
+  "is here": "tu neni",
+  "Customize Night": "Vlastni noc",
+  "New Game": "Nova hra",
+  "Custom night": "Vlastni noc",
+  "1st Night": "1. noc",
+  "2nd Night": "2. noc",
+  "3rd Night": "3. noc",
+  "4th Night": "4. noc",
+  "5th Night": "5. noc",
+  "6th Night": "6. noc",
+  "7th Night": "7. noc",
+  "Game Over": "Konec hry"
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "repository": "flipperdevices/flipperzero-good-faps",
+ "revision": "b1dca2058d92504562c40fca9840bcd95843c698",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "GPIO Pin": "GPIO pin",
+  "Frequency": "Frekvence",
+  "Freq. divider": "Delic frek.",
+  "PWM Generator": "Generator PWM",
+  "Clock Generator": "Generator hodin",
+  "Pulse width": "Sirka pulzu"
+ }
+}

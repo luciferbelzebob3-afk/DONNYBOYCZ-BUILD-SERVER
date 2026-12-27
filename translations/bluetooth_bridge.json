@@ -1,0 +1,21 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "Resources busy, try again": "Zdroje obsazene, zkus znovu",
+  "BLE: FAILED  UART: FAILED": "BLE: CHYBA  UART: CHYBA",
+  "Press BACK to exit": "Zpet = konec",
+  "BLE: waiting...": "BLE: cekam...",
+  "UART: waiting...": "UART: cekam...",
+  "ESP32 -> Phone: %lu B": "ESP32 -> Tel.: %lu B",
+  "Phone -> ESP32: %lu B": "Tel. -> ESP32: %lu B",
+  "Updating: %lu / %lu B": "Aktualizace: %lu / %lu B",
+  "Update complete!": "Aktualizovano!",
+  "Press BACK to exit.": "Zpet = konec.",
+  "Update FAILED": "Aktualizace SELHALA",
+  "Check file & retry.": "Over soubor a opakuj.",
+  "BACK=Exit": "ZPET=Konec"
+ }
+}

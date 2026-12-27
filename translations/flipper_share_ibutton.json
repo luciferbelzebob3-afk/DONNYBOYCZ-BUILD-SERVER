@@ -1,0 +1,30 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "Receiving via ": "Prijem pres ",
+  "Verifying... %lu%%": "Overuji... %lu%%",
+  "Verifying...": "Overuji...",
+  "%u%%  %lu KB  stalled": "%u%%  %lu KB  stoji",
+  "%u%%  %lu KB  ETA %s": "%u%%  %lu KB  zbyva %s",
+  "Touch iButton pads": "Priloz kontakty",
+  "Saved to:\\n%.*s\\n%lu Bps  %s": "Ulozeno:\\n%.*s\\n%lu Bps  %s",
+  "Success!": "Hotovo!",
+  "Hash failed": "Chyba hashe",
+  "Touch iButton pads\\nWaiting for announce...": "Priloz kontakty\\nCekam na oznameni...",
+  "Sending via ": "Odesilam pres ",
+  "Complete! %lu bytes read": "Hotovo! Precteno %lu B",
+  "Calc checksum...%lu%%": "Pocitam soucet...%lu%%",
+  "No file selected": "Soubor nevybran",
+  "File Selected": "Vybrany soubor",
+  "Version: %s\\n": "Verze: %s\\n",
+  "Developed by: %s\\n": "Autor: %s\\n",
+  "Description": "Popis",
+  "See also: Flipper Share (classic) to transfer over distance via Sub-GHz radio.\\n": "Viz take: Flipper Share (classic) pro prenos na dalku pres Sub-GHz radio.\\n",
+  "Send via ": "Poslat pres ",
+  "Receive via ": "Prijmout pres ",
+  "About": "O aplikaci"
+ }
+}

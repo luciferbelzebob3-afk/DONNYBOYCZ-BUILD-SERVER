@@ -1,0 +1,9 @@
+{
+ "repository": "flipperdevices/flipperzero-good-faps",
+ "revision": "b791dea234f855155027bb46215dc60f3ddeb243",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "Touch the reader": "Prilozte"
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "More than one storage thread!\\nPlease report this error to the\\napplication developer.": "Vice vlaken uloziste!\\nNahlas tuto chybu\\nvyvojari aplikace.",
+  "SD Card ready\\nConnect computer": "SD karta pripravena\\nPripoj pocitac",
+  "Unable to connect to computer.\\nPlease try again.": "Nelze se pripojit k PC.\\nZkus to znovu.",
+  "Read: %llu kB\\n": "Cteno: %llu kB\\n",
+  "Written: %llu kB\\n": "Zapsano: %llu kB\\n",
+  "Press Back to eject.": "Zpet pro vysunuti.",
+  "Ejecting card, please wait...": "Vysouvam kartu, cekej...",
+  "Can't unmount SD\\ncard. Please close all\\nopen files.": "Nelze odpojit SD\\nkartu. Zavri vsechny\\notevrene soubory.",
+  "Can't unmount SD\\ncard due to an\\nunknown error": "Nelze odpojit SD\\nkartu kvuli\\nnezname chybe",
+  "Unable to find storage thread!\\nPlease report this error to the\\napplication developer.": "Vlakno uloziste chybi!\\nNahlas tuto chybu\\nvyvojari aplikace.",
+  "Scanning card, please wait...\\nDO NOT REMOVE CARD!": "Skenuji kartu, cekej...\\nNEVYNDAVEJ KARTU!",
+  "Error getting SD card\\ninformation!": "Chyba cteni info\\no SD karte!",
+  "Insert an SD card or\\npress Back to exit.": "Vloz SD kartu nebo\\nZpet pro konec.",
+  "Failed to get card info!\\nRemove card and try again.": "Info o karte nelze cist!\\nVyndej ji a zkus znovu.",
+  "SD Card ejected,\\nplease remove it.\\nPress Back to exit.": "SD karta vysunuta,\\nvyndej ji.\\nZpet pro konec.",
+  "Please reinsert the\\nFlipper's original SD\\ncard to exit this app.": "Pro ukonceni vrat\\npuvodni SD kartu\\nFlipperu.",
+  "Wrong SD card. Reinsert\\nthe Flipper's original SD\\ncard to exit this app.": "Spatna SD karta. Vrat\\npuvodni SD kartu\\nFlipperu pro konec.",
+  "Flipper card detected.\\nGoodbye!": "Karta Flipperu nalezena.\\nNashledanou!"
+ }
+}

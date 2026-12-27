@@ -1,0 +1,12 @@
+{
+ "repository": "EstebanFuentealba/MALVEKE-Flipper-Zero",
+ "revision": "fb7dba8c813a659c81fc37e5e7150c0b939fd4a7",
+ "license": "MIT",
+ "reviewed": true,
+ "strings": {
+  "Password": "Heslo",
+  "Connect": "Pripojit",
+  "into Flipper": "do Flipperu",
+  "None": "Zadne"
+ }
+}

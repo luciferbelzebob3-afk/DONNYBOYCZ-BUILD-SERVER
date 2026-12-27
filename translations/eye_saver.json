@@ -1,0 +1,19 @@
+{
+ "repository": "paul-sopin/flipper-eye-saver",
+ "revision": "f67ad0ae9a173ec0683ac1a570b7d1d4dc8bc689",
+ "license": "MIT",
+ "reviewed": true,
+ "strings": {
+  "Next break in: %02lu:%02lu": "Pauza za: %02lu:%02lu",
+  "OK for About, Back to exit": "OK: info, Zpet: konec",
+  "Take a break!": "Dej si pauzu!",
+  "Look outside 20 sec": "20 s koukej ven",
+  "Back to exit": "Zpet: konec",
+  "Eye Saver App": "Aplikace Eye Saver",
+  "Reminds you to take": "Pripomina ti, abys",
+  "a 20 sec break every": "si kazdych 20 minut",
+  "20 minutes.": "dal 20 s pauzu.",
+  "Author: @paul-sopin": "Autor: @paul-sopin",
+  "Back to timer": "Zpet na odpocet"
+ }
+}

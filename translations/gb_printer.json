@@ -1,0 +1,20 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "Receive from GB": "Prijem z GB",
+  "Select Pinout": "Vyber zapojeni",
+  "Save bin:": "Ulozit bin:",
+  "Save hdr+bin:": "Ulozit hdr+bin:",
+  "Save PNG:": "Ulozit PNG:",
+  "PNG Palette:": "PNG paleta:",
+  "Receive!": "Prijmout!",
+  "No": "Ne",
+  "Yes": "Ano",
+  "Recv:": "Prij:",
+  "Conv:": "Prev:",
+  "Err:": "Chyb:"
+ }
+}

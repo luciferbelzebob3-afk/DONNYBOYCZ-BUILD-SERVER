@@ -1,0 +1,25 @@
+{
+ "repository": "sukvojte/wch_swio_flasher",
+ "revision": "75266a7da1ceb3283321827cea8666421bf3a075",
+ "license": "MIT",
+ "reviewed": true,
+ "strings": {
+  "with support by": "s podporou od",
+  "Get chip info": "Info o cipu",
+  "Erase chip": "Smazat cip",
+  "Write chip": "Zapsat cip",
+  "not connected": "nepripojeno",
+  "unable to open file": "nelze otevrit soubor",
+  "Unable to get\\nchip info!": "Nelze nacist\\ninfo o cipu!",
+  "Unable erase\\nchip!": "Nelze smazat\\ncip!",
+  "Unable write\\nchip!": "Nelze zapsat\\ncip!",
+  "Flash size: %lu kB\\nESIG0: ": "Vel. flash: %lu kB\\nESIG0: ",
+  "Chip erased": "Cip smazan",
+  "Chip programmed": "Cip naprogramovan",
+  "Start debugger": "Spustit debugger",
+  "Wiring": "Zapojeni",
+  "About": "O aplikaci",
+  "1k resistor": "1k rezistor",
+  "Press back to exit": "Zpet = konec"
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "repository": "armixz/Flipper-Zero-Programmer-Calculator",
+ "revision": "4f42d7ad99f46a14e372040c0a310fb3ccbd62d9",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "INVALID Binary": "NEPLATNE binarni",
+  "         -> [M]ODE -------- v0.9.2": "         -> [M]OD  -------- v0.9.2",
+  " waiting ...": "  cekam ..."
+ }
+}

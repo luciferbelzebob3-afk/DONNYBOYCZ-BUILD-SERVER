@@ -1,0 +1,18 @@
+{
+ "repository": "evillero/vin_decoder",
+ "revision": "d0dbc90176e053185d89fab771e5ca754e4db12a",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "Enter VIN": "Zadat VIN",
+  "About": "O aplikaci",
+  "Enter your 17-character VIN": "Zadej 17mistny VIN",
+  "Your VIN is:\\n%s\\nManufacturer:\\n%s\\nYear: %d": "Tvuj VIN:\\n%s\\nVyrobce:\\n%s\\nRok: %d",
+  "VIN Decoder App\\nVersion 0.2\\nAuthor:evillero\\n\\nwww.github.com/evillero": "VIN Decoder App\\nVerze 0.2\\nAutor:evillero\\n\\nwww.github.com/evillero",
+  "Privately Imported": "Soukromy dovoz",
+  "truck trailer": "naves/prives",
+  "VIN assigned": "VIN prideleny",
+  "VIN restamped": "VIN prerazeny",
+  "Unknown": "Neznamy"
+ }
+}

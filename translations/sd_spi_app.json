@@ -1,0 +1,19 @@
+{
+ "repository": "Gl1tchub/Flipperzero-SD-SPI",
+ "revision": "afed9816e5c1fae868e7267c9ad5c665d2372ab8",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "SD Status": "SD Stav",
+  "SD Lock": "SD Zamknout",
+  "SD Unlock": "SD Odemknout",
+  "SD Force Erase": "SD Vynutit smazani",
+  "Password": "Heslo",
+  "About": "O aplikaci",
+  "the pwd\\nmust have\\nfrom 1 to\\n16 chars": "heslo\\nmusi mit\\nod 1 do\\n16 znaku",
+  "Enter password": "Zadej heslo",
+  "Version: %s\\n": "Verze: %s\\n",
+  "Developed by: %s\\n": "Vytvoril: %s\\n",
+  "Sd Status:": "Stav SD:"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "need stronger": "chce silnejsi",
+  "Before, %": "Pred, %",
+  "After, %": "Po, %",
+  "Volume": "Objem",
+  "Add water": "Pridej vodu",
+  "Total vol": "Celk. objem",
+  "Volume 1": "Objem 1",
+  "Strength 1": "Sila 1",
+  "Volume 2": "Objem 2",
+  "Strength 2": "Sila 2",
+  "Total %": "Celkem %",
+  "Need volume": "Cil. objem",
+  "Need %": "Cilova %",
+  "Spirit %": "Lih %",
+  "Take spirit": "Vezmi lih",
+  "Take water": "Vezmi vodu",
+  "Spirit dilution & mixing calculator for Flipper Zero.\\n\\n": "Kalkulacka redeni a michani lihu pro Flipper Zero.\\n\\n",
+  "Dilute spirit": "Redit lih",
+  "Mix two spirits": "Smichat dva lihy",
+  "Target volume": "Cilovy objem",
+  "About": "O aplikaci"
+ }
+}

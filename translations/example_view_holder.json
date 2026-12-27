@@ -1,0 +1,11 @@
+{
+ "repository": "Next-Flip/Momentum-Firmware",
+ "revision": "d3f89dfe2ef6b01839201598e9be1590cba80322",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "ViewHolder is being used\\n": "Pouziva se ViewHolder\\n",
+  "to show this TextBox view.\\n\\n": "k zobrazeni TextBoxu.\\n\\n",
+  "Scroll down to see more.\\n\\n\\n": "Dalsi text je nize.\\n\\n\\n"
+ }
+}

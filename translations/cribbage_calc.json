@@ -1,0 +1,32 @@
+{
+ "repository": "dchristiansen/cribCalc",
+ "revision": "cd497192f2ac6c77a55d7dd3f420b37cdf7f9857",
+ "license": "MIT",
+ "reviewed": true,
+ "strings": {
+  "Hand": "Ruka",
+  "%s card %u/4": "%s karta %u/4",
+  "Starter  5/5": "Startovni  5/5",
+  "UP: H   RIGHT: D": "NAHORU: H VPRAVO: D",
+  "DOWN: C  LEFT: S": "DOLU: C  VLEVO: S",
+  "Cribbage Calc": "Cribbage kalk.",
+  "Count one hand or crib": "Spocti ruku nebo crib",
+  "OK: choose count": "OK: vyber pocitani",
+  "BACK: exit": "ZPET: konec",
+  "What are you counting?": "Co pocitas?",
+  "UP/DOWN: choose": "NAHORU/DOLU: vyber",
+  "OK: enter cards  BACK: home": "OK: karty  ZPET: domu",
+  "Rank: %s": "Hodnota: %s",
+  "UP/DOWN: change rank": "NAHORU/DOLU: hodnota",
+  "OK: suit   BACK: previous": "OK: barva  ZPET: predchozi",
+  "OK: save   BACK: rank": "OK: ulozit  ZPET: hodnota",
+  "Duplicate card": "Duplicitni karta",
+  "Already used in:": "Uz pouzita v:",
+  "%s card %u": "%s karta %u",
+  "Starter": "Startovni",
+  "OK: suit   BACK: rank": "OK: barva  ZPET: hodnota",
+  "15s %u  Pairs %u  Runs %u": "15 %u  Pary %u  Rady %u",
+  "OK: new count": "OK: nove pocitani",
+  "BACK: edit cards": "ZPET: upravit karty"
+ }
+}

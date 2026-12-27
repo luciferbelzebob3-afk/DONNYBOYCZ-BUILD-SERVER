@@ -1,0 +1,21 @@
+{
+ "repository": "lumen-rot/flipper-ham",
+ "revision": "041be3d1dd4edd310d5165b5515ef8ef368884ba",
+ "license": "MIT",
+ "reviewed": true,
+ "strings": {
+  "Finished": "Hotovo",
+  "Typing": "Pisu",
+  "Reading": "Ctu",
+  "Moving": "Hybu",
+  "Editing": "Upravuji",
+  "USB busy": "USB obsazeno",
+  "No USB": "Chybi USB",
+  "% activity": "% aktivita",
+  "Time": "Cas",
+  "OK  New session": "OK  Nova relace",
+  "OK  Pause": "OK  Pozastavit",
+  "OK  Start": "OK  Spustit",
+  "Back  Exit": "Zpet  Konec"
+ }
+}

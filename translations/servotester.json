@@ -1,0 +1,11 @@
+{
+ "repository": "ThunderFly-aerospace/flipper-servotester",
+ "revision": "0b89aa97899be7a5592493a68c8a5c19bc6d05d6",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "Center": "Stred",
+  "Manual": "Rucne",
+  "Pin A7 pulse width": "Sirka pulzu pin A7"
+ }
+}

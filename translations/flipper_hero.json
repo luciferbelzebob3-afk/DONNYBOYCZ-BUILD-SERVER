@@ -1,0 +1,33 @@
+{
+ "repository": "mentoster/flipper-hero",
+ "revision": "397580153d091cade8cc82c0c587d71400c2c3e9",
+ "license": "MIT",
+ "reviewed": true,
+ "strings": {
+  "Round Bonus": "Bonus za kolo",
+  "Time Bonus": "Bonus za cas",
+  "Perfect Bonus": "Bonus za presnost",
+  "Total Score": "Celkove skore",
+  "BACK-PACKING A PUNCH": "BATOHY PLNE SILY",
+  "RAIN DOWN FROM ABOVE": "DEST SHURY",
+  "FLY LIKE AN EAGLE": "LETEJ JAKO OREL",
+  "OVERWHELMING FIREPOWER": "DRTIVA PALEBNA SILA",
+  "Round": "Kolo",
+  "GET READY": "PRIPRAV SE",
+  "Start": "Spustit",
+  "Game Over": "Konec hry",
+  "Score:": "Skore:",
+  "Round:": "Kolo:",
+  "High Score:": "Rekord:",
+  "High Round:": "Max. kolo:",
+  "Restart": "Znovu",
+  "Score": "Skore",
+  "ON ": "ZAP",
+  "OFF": "VYP",
+  "New Strgms:": "Nove strgmy:",
+  "Sound:": "Zvuk:",
+  "Center Queue:": "Fronta na stred:",
+  "Back: Exit": "Zpet: Konec",
+  "OK: Exit & Save": "OK: Ulozit a konec"
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "ALL": "VSE",
+  "Set: BULB %li sec": "Nast: BULB %li s",
+  "Set: infinite, %li sec": "Nast: nekonecne, %li s",
+  "Set: %li frames, %li sec": "Nast: %li sn., %li s",
+  "Left: %li frames, %li sec": "Zbyva: %li sn., %li s",
+  "ON": "ZAP",
+  "OFF": "VYP"
+ }
+}

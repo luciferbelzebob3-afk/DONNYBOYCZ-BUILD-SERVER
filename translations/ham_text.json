@@ -1,0 +1,22 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "Finished": "Hotovo",
+  "No text": "Zadny text",
+  "Typing": "Pisu",
+  "Reading": "Ctu",
+  "Moving": "Posouvam",
+  "Editing": "Upravuji",
+  "USB busy": "USB obsazeno",
+  "No USB": "Bez USB",
+  "% activity": "% aktivita",
+  "Time": "Cas",
+  "OK  New session": "OK  Nova relace",
+  "OK  Pause": "OK  Pauza",
+  "OK  Start": "OK  Spustit",
+  "Back  Files": "Zpet  Soubory"
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "repository": "xMasterX/all-the-plugins",
+ "revision": "1066d17ad1e8fbf75cea5c6612d79ba539ec8a33",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "Press OK to start!": "Start tlacitkem OK!",
+  "Wait...": "Cekej...",
+  "Press OK!": "Stiskni OK!",
+  "Time (ms):": "Cas (ms):",
+  "Press OK to play again": "OK = hrat znovu"
+ }
+}

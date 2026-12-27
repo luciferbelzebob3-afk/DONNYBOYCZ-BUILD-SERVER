@@ -1,0 +1,32 @@
+{
+ "repository": "vazgen3201/flipper-subghz-editor",
+ "revision": "264a61b2e328a817ab6eec73b3b153d5b1539aed",
+ "license": "MIT",
+ "reviewed": true,
+ "strings": {
+  "Error": "Chyba",
+  "Out of Range!": "Mimo rozsah!",
+  "Frequency is not allowed!\\n\\nAllowed bands:\\n300 - 348 MHz\\n387 - 464 MHz\\n779 - 928 MHz": "Frekvence neni povolena!\\n\\nPovolena pasma:\\n300 - 348 MHz\\n387 - 464 MHz\\n779 - 928 MHz",
+  "Freq (Hz or MHz):": "Frekv. (Hz/MHz):",
+  "Edit Key (HEX):": "Uprav klic (HEX):",
+  "Success": "Hotovo",
+  "File updated\\nsuccessfully!": "Soubor uspesne\\nupraven!",
+  "Failed to save file": "Soubor nelze ulozit",
+  "Failed to save copy": "Kopii nelze ulozit",
+  "Help / About": "Napoveda / Info",
+  "File:": "Soubor:",
+  "Freq:": "Frekv.:",
+  "Key:": "Klic:",
+  "Save (Overwrite)": "Ulozit (prepsat)",
+  "Save As Copy": "Ulozit kopii",
+  "Close File": "Zavrit soubor",
+  "Features:\\n": "Funkce:\\n",
+  "- Frequency Presets\\n": "- Predvolby frekvenci\\n",
+  "- Manual CC1101 Input\\n": "- Rucni zadani CC1101\\n",
+  "- Hex Key Code Editor\\n": "- Editor hex klice\\n",
+  "- Save & Save As Copy\\n": "- Ulozit a kopie\\n",
+  "Author:\\n": "Autor:\\n",
+  "License: MIT\\n": "Licence: MIT\\n",
+  "GitHub Project:\\n": "Projekt na GitHubu:\\n"
+ }
+}

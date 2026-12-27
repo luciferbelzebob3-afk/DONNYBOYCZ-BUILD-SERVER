@@ -1,0 +1,27 @@
+{
+ "repository": "Hoasker/flipper-theme-manager",
+ "revision": "3587d19e064f93c691f3ba185f3b3321fd40116a",
+ "license": "MIT",
+ "reviewed": true,
+ "strings": {
+  "Favorite %s: %s": "Oblibene %s: %s",
+  "Applying theme...": "Pouzivam motiv...",
+  "<Back": "<Zpet",
+  "Cannot apply!\\nTheme has missing files.": "Nelze pouzit!\\nMotivu chybi soubory.",
+  "Apply this theme?\\nBackup will be created.": "Pouzit tento motiv?\\nVytvori se zaloha.",
+  "%s\\nThis cannot be undone!": "%s\\nNelze vratit zpet!",
+  "Unknown": "Neznamy",
+  "Type: %s": "Typ: %s",
+  "Status: OK": "Stav: OK",
+  "Status: Invalid!": "Stav: Neplatny!",
+  "Backup Restored!": "Zaloha obnovena!",
+  "Previous theme restored.": "Predchozi motiv obnoven.",
+  "Theme Applied!": "Motiv pouzit!",
+  "Deleted!": "Smazano!",
+  "Theme removed from SD": "Motiv smazan z SD",
+  "Error": "Chyba",
+  "Themes (%lu)": "Motivy (%lu)",
+  "[No SD / No folder]": "[Bez SD / slozky]",
+  "[No themes found]": "[Zadne motivy]"
+ }
+}

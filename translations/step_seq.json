@@ -1,0 +1,30 @@
+{
+ "repository": "rseufert/step_seq",
+ "revision": "c2cf61a9948567e08add890beeb4eb171bfe3c42",
+ "license": "MIT",
+ "reviewed": true,
+ "strings": {
+  "Note": "Nota",
+  "Accent": "Akcent",
+  "Length": "Delka",
+  "Chord": "Akord",
+  "Min pent": "Mol pent",
+  "Maj pent": "Dur pent",
+  "Minor": "Moll",
+  "Major": "Dur",
+  "Chromatic": "Chromat.",
+  "Export failed": "Chyba exportu",
+  "No room to transpose": "Nelze transponovat",
+  "Nothing to undo": "Neni co vratit",
+  "song %d/%d": "skl. %d/%d",
+  "Shift steps": "Posun kroku",
+  "Pattern": "Vzor",
+  "Octave": "Oktava",
+  "Copy to next": "Do dalsiho",
+  "Clear pattern": "Smazat vzor",
+  "%d of %d": "%d z %d",
+  "%d steps": "%d kroku",
+  "Song: patterns in order": "Skladba: vzory po sobe",
+  "Up/Dn: pattern  OK: done": "Nah/Dol: vzor  OK: ok"
+ }
+}

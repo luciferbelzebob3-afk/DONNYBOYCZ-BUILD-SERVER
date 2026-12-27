@@ -1,0 +1,24 @@
+{
+ "repository": "zinongli/T5577_Raw_Writer",
+ "revision": "96fd8e8f3495bfbe2ce7cd65760d1e5eeba80115",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "Direct": "Primy",
+  "Modulation": "Modulace",
+  "Edit Block": "Upravit blok",
+  "Enter name": "Zadej jmeno",
+  "Block %u": "Blok %u",
+  "Block Data": "Data bloku",
+  "Enter Block %u Data": "Zadej data bloku %u",
+  "Writing": "Zapisuji",
+  "Hold card next": "Priloz kartu",
+  "to Flipper's back": "k zadni strane",
+  "Finished!": "Hotovo!",
+  "Write": "Zapsat",
+  "Config": "Nastaveni",
+  "Save": "Ulozit",
+  "Load": "Nacist",
+  "About": "O aplikaci"
+ }
+}

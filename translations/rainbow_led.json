@@ -1,0 +1,23 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "Rainbow": "Duha",
+  "Police": "Policie",
+  "Breathing": "Dychani",
+  "Strobe": "Blikac",
+  "Solid Color": "Jedna barva",
+  "Rainbow LED": "Duhova LED",
+  "Start": "Spustit",
+  "Credits": "Autori",
+  "Version 0.3": "Verze 0.3",
+  "(Made with Google AI)": "(Vyrobeno s Google AI)",
+  "[Back] Return": "[Zpet] Navrat",
+  "Status: ON": "Stav: ZAP",
+  "Status: OFF": "Stav: VYP",
+  "Hue: %u   Bright: %u%%": "Odstin: %u   Jas: %u%%",
+  "Speed: %u   Bright: %u%%": "Rychl.: %u   Jas: %u%%"
+ }
+}

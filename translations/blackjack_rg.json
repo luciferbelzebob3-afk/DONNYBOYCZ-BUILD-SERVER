@@ -1,0 +1,17 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "Controls:": "Ovladani:",
+  "DOWN: Stand": "DOLU: Stat",
+  "OK: Start Game": "OK: Spustit hru",
+  "Player: %d": "Hrac: %d",
+  "Dealer: %d": "Krupier: %d",
+  "You Win!": "Vyhral jsi!",
+  "You Lose!": "Prohral jsi!",
+  "Push!": "Remiza!",
+  "Press OK to continue": "OK = pokracovat"
+ }
+}

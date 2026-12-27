@@ -1,0 +1,24 @@
+{
+ "repository": "Giraut/flipper_zero_hc11_wireless_modem",
+ "revision": "043c1454c69c101162789576cd689a1325f3f970",
+ "license": "MIT",
+ "reviewed": true,
+ "strings": {
+  "Send data to/from a HC-11": "Data z/do modulu HC-11",
+  "wireless RF UART module ": "bezdratovy UART modul ",
+  "WARNING": "VAROVANI",
+  "Currently only transmissions": "Zatim spolehlive funguje",
+  "mode 3 (FU3) works reliably &": "vysilani v rezimu 3 (FU3) a",
+  "mode 1 (FU1) in reception only": "rezim 1 (FU1) jen pro prijem",
+  "Recv %d bytes - %sRSSI %03.1fdbm, LQI %d: ": "Prijato %d B - %sRSSI %03.1fdbm, LQI %d: ",
+  "CRC NOK!, ": "Chyba CRC!, ",
+  "Sent %d bytes: ": "Odeslano %d B: ",
+  "Configuration": "Nastaveni",
+  "USB serial passthrough": "Pruchod USB serial",
+  "HC-11 channel": "Kanal HC-11",
+  "HC-11 address": "Adresa HC-11",
+  "TX power": "Vykon TX",
+  "HC-11 mode": "Rezim HC-11",
+  "USB channel": "Kanal USB"
+ }
+}

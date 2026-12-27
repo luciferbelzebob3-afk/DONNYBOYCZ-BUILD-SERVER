@@ -1,0 +1,21 @@
+{
+ "repository": "kamylwnb/codex-monitor",
+ "revision": "75eb8c8694b4e170919d8378827c5504a7ae2870",
+ "license": "MIT",
+ "reviewed": true,
+ "strings": {
+  "not available": "nedostupne",
+  "sync needed": "nutna sync",
+  "API ERROR": "CHYBA API",
+  "STALE": "STARE",
+  "BT ERROR": "CHYBA BT",
+  "OFFLINE": "ODPOJENO",
+  "LINKED": "SPOJENO",
+  "LIVE": "ZIVE",
+  "Check Codex login": "Over prihlaseni Codex",
+  "Waiting for PC": "Cekam na PC",
+  "Run START-WINDOWS.cmd": "Spust START-WINDOWS.cmd",
+  "<> LEFT": "<> ZBYVA",
+  "<> USED": "<> CERPANO"
+ }
+}

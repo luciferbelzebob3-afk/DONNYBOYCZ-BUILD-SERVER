@@ -1,0 +1,13 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "RUNNING": "BEZI",
+  "Press BACK to stop": "BACK = zastavit",
+  "Press OK to start": "OK = spustit",
+  "Address: 0x%X": "Adresa: 0x%X",
+  "Command: 0x%X": "Prikaz: 0x%X"
+ }
+}

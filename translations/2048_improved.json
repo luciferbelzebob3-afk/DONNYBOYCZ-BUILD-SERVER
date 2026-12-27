@@ -1,0 +1,26 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "Resume": "Pokracovat",
+  "New game": "Nova hra",
+  "Save and exit": "Ulozit a konec",
+  "Exit": "Konec",
+  "New top score: %lu": "Novy rekord: %lu",
+  "Score: %lu": "Skore: %lu",
+  "Game over": "Konec hry",
+  "Score": "Skore",
+  "Moves": "Tahy",
+  "Top Score": "Rekord",
+  "New game?": "Nova hra?",
+  "This game will be lost": "Tato hra bude ztracena",
+  "Cancel": "Zrusit",
+  "Not saved": "Neulozeno",
+  "Check the SD card": "Zkontroluj SD kartu",
+  "Back": "Zpet",
+  "Exit anyway": "Presto konec",
+  "Hold: %s": "Drz: %s"
+ }
+}

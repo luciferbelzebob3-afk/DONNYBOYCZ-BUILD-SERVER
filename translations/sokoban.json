@@ -1,0 +1,21 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "Controls": "Ovladani",
+  "Move": "Pohyb",
+  "Undo": "Zpet",
+  "Exit": "Konec",
+  "Made with": "Vytvoreno",
+  "by Racso": "od Racso",
+  "COMPLETED!": "HOTOVO!",
+  "Pushes: ": "Tlaceni: ",
+  "Best: ": "Nej: ",
+  "World: ": "Svet: ",
+  "Next": "Dalsi",
+  "Collection": "Kolekce",
+  "Level": "Uroven"
+ }
+}

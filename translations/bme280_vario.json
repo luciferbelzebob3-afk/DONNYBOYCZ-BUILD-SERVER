@@ -1,0 +1,18 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "Initializing...": "Spoustim...",
+  "Settings": "Nastaveni",
+  "Sound:": "Zvuk:",
+  "ON": "ZAP",
+  "OFF": "VYP",
+  "Backlight:": "Podsviceni:",
+  "Correct Alt.:": "Korekce vys.:",
+  "^v:+-10m OK <Del >-Alt": "^v:+-10m OK <Smaz >-Vys",
+  "BME280 not found!": "BME280 nenalezen!",
+  "Check I2C wiring:": "Zkontroluj I2C:"
+ }
+}

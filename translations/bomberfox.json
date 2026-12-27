@@ -1,0 +1,24 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "Walls: %d, Extra Bombs: %d, Bomb Power: %d": "Zdi: %d, Bomby navic: %d, Sila: %d",
+  "Fox": "Liska",
+  "Wolf": "Vlk",
+  "Choose your player": "Vyber si hrace",
+  "GAME OVER": "KONEC HRY",
+  "You have": "Vyhodil ses",
+  "blown yourself": "sam do",
+  "You have been": "Vyhodil te",
+  "blown up by": "do vzduchu",
+  "the other player": "druhy hrac",
+  "The other": "Druhy hrac",
+  "player blew": "se vyhodil",
+  "themselves up.": "do vzduchu.",
+  "blown up": "vyhodil",
+  "the other player!": "druheho hrace!",
+  "Waiting for fox...": "Cekam na lisku..."
+ }
+}

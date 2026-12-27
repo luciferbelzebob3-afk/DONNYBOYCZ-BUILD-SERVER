@@ -1,0 +1,30 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "Mon": "Po",
+  "Tue": "Ut",
+  "Wed": "St",
+  "Thu": "Ct",
+  "Fri": "Pa",
+  "Sat": "So",
+  "Sun": "Ne",
+  "Configuration": "Nastaveni",
+  "Back": "Zpet",
+  "%04d Week %02d": "%04d Tyden %02d",
+  "Choose": "Vybrat",
+  "Today": "Dnes",
+  "Hold: exit": "Drz: konec",
+  "Day.": "Den.",
+  "Error parsing file!": "Chyba cteni souboru!",
+  "Check ICS format": "Zkontroluj format ICS",
+  "No events on this day": "Tento den zadne akce",
+  "No file loaded": "Zadny soubor",
+  "Details": "Detaily",
+  "All day": "Cely den",
+  "Location:": "Misto:",
+  "Details:": "Detaily:"
+ }
+}

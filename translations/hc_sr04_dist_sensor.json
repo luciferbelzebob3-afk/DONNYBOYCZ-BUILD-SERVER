@@ -1,0 +1,17 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "HC-SR04 Ultrasonic\\nDistance Sensor": "HC-SR04 ultrazvukovy\\nsnimac vzdalenosti",
+  "5V on GPIO must be\\nenabled, or USB must\\nbe connected.": "Zapni 5V na GPIO,\\nnebo pripoj\\nUSB.",
+  "Press OK button to measure": "OK = zmerit",
+  "Readout:": "Vysledek:",
+  "Echo: %ld us": "Ozvena: %ld us",
+  "Distance: %02f m": "Vzdal.: %02f m",
+  "Distance: %02f cm": "Vzdal.: %02f cm",
+  "Distance: %02f ft": "Vzdal.: %02f ft",
+  "Distance: %02f in": "Vzdal.: %02f in"
+ }
+}

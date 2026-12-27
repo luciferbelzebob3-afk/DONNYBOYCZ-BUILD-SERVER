@@ -1,0 +1,11 @@
+{
+ "repository": "Cupprum/Blinker",
+ "revision": "c88d25be55ee83ffe5309312d0d73dcd90f3ffe6",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "Blinking": "Blikani",
+  "Duration (min)": "Doba (min)",
+  "Duration: %ld min\\nInterval: %ld - %ld bpm": "Doba: %ld min\\nInterval: %ld - %ld bpm"
+ }
+}

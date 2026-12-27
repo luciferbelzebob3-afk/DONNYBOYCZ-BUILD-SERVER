@@ -1,0 +1,16 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "Timer": "Stopky",
+  "Session": "Relace",
+  "Current Session:": "Aktualni relace:",
+  "<empty session>": "<prazdna relace>",
+  "Select": "Vybrat",
+  "Rename": "Prejm.",
+  "New": "Nova",
+  "Delete": "Smaz"
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "5V on GPIO must be\\nenabled, or USB must\\nbe connected.": "Zapni 5V na GPIO\\nnebo pripoj\\nUSB.",
+  "Connect sensor MH-Z19 to pins:\\n5V -> 1\\nGND -> 8\\nPWM -> 3\\nPress ": "Pripoj MH-Z19 na piny:\\n5V -> 1\\nGND -> 8\\nPWM -> 3\\nStiskni ",
+  "center button...": "stred. tlacitko...",
+  "it's OK!": "je to OK!",
+  "Not good!": "Neni dobre!",
+  "It's OK!": "Je to OK!"
+ }
+}

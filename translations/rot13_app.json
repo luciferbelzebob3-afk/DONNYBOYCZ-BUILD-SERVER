@@ -1,0 +1,18 @@
+{
+ "repository": "nothingbutlucas/flipperzero_rot13",
+ "revision": "ec52397333d61d4f35fe53801731e0dd832d5db5",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "ROT13 Cipher": "Sifra ROT13",
+  "Cipher with ROT13": "Sifrovat ROT13",
+  "Readme": "Napoveda",
+  "Enter text to cipher": "Zadej text k sifrovani",
+  "ROT13 is a simple letter substitution cipher that replaces a letter ": "ROT13 je jednoducha substitucni sifra, ktera nahradi pismeno ",
+  "with the 13th ": "13. pismenem ",
+  "letter after it in the Latin alphabet.\\n": "za nim v latinske abecede.\\n",
+  "For example:\\n": "Napriklad:\\n",
+  "Source: Wikipedia\\nThis application was developed by ": "Zdroj: Wikipedia\\nAplikaci vytvoril ",
+  "@nothingbutlucas.\\nSee the repo on github:\\n": "@nothingbutlucas.\\nRepozitar na githubu:\\n"
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "Rescue the princess": "Zachran princeznu",
+  "from the castle!": "z hradu!",
+  "Press OK to start": "Stiskni OK",
+  "GAME OVER": "KONEC HRY",
+  "Press Back to restart": "Zpet = hrat znovu",
+  "YOU WIN!": "VYHRA!",
+  "Score: %ld": "Skore: %ld",
+  "Press Back to replay": "Zpet = hrat znovu",
+  "LEVEL UP!": "NOVA UROVEN!",
+  "> Weapon Upgrade <": "> Lepsi zbran <",
+  "  Weapon Upgrade   ": "  Lepsi zbran   ",
+  "> Health Restore <": "> Obnovit zdravi <",
+  "  Health Restore  ": "  Obnovit zdravi  ",
+  "Select your upgrade!": "Vyber vylepseni!"
+ }
+}

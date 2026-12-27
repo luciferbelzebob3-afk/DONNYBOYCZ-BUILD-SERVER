@@ -1,0 +1,25 @@
+{
+ "repository": "mrc19056/flipper-race-game",
+ "revision": "794197bedd786c35db1801895743f53dfb2c9a39",
+ "license": "MIT",
+ "reviewed": true,
+ "strings": {
+  "EASY": "LEHKA",
+  "HARD": "TEZKA",
+  "RACE": "ZAVODNI",
+  "GAME": "HRA",
+  "Best: %lu": "Rekord: %lu",
+  "SOUND": "ZVUK",
+  "NIGHT": "NOC",
+  "DIFF": "OBTIZ",
+  "%sSOUND:%s%s": "%sZVUK:%s%s",
+  "ON": "ZAP",
+  "OFF": "VYP",
+  "%sNIGHT:%s%s": "%sNOC:%s%s",
+  "OK:Select": "OK:Vybrat",
+  "OVER": "KONEC",
+  "Score: %lu": "Skore: %lu",
+  "NEW BEST!": "NOVY REKORD!",
+  "Combo: x%u": "Kombo: x%u"
+ }
+}

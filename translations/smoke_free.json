@@ -1,0 +1,32 @@
+{
+ "repository": "kamylwnb/smoke_free",
+ "revision": "2a493e251a5d2787f7afb430a656d3e2091277a1",
+ "license": "MIT",
+ "reviewed": true,
+ "strings": {
+  "Next goal: 1 hour": "Dalsi cil: 1 hodina",
+  "Next goal: 12 hours": "Dalsi cil: 12 hodin",
+  "Next goal: 1 day": "Dalsi cil: 1 den",
+  "Next goal: 7 days": "Dalsi cil: 7 dni",
+  "You're doing great! Keep it up": "Jde ti to skvele! Vydrz",
+  "7 days smoke-free! Brilliant!": "7 dni bez koureni! Parada!",
+  "1 day smoke-free! Congrats!": "1 den bez koureni! Gratulace!",
+  "12 hours smoke-free! Awesome!": "12 hodin bez koureni! Super!",
+  "1 hour down! You've got this!": "1 hodina za tebou! Zvladnes to!",
+  "Smoke Free - Menu": "Bez koureni - Menu",
+  "Are you sure?": "Urcite?",
+  "[OK] Yes  |  [Back] No": "[OK] Ano  |  [Zpet] Ne",
+  "Continue smoke-free": "Dal nekourit",
+  "Reset counter (Puff)": "Vynulovat (potah)",
+  "Exit": "Konec",
+  "Smoke Free - Counter": "Bez koureni - Cas",
+  "Time since last smoke:": "Od posledni cigarety:",
+  "Puff - counter reset": "Potah - cas vynulovan",
+  "Puff saved to SD": "Potah ulozen na SD",
+  "Selection cancelled": "Vyber zrusen",
+  "Press OK to select": "OK pro vyber",
+  "NOT WORTH IT !!!": "NESTOJI TO ZA TO !!!",
+  "Loaded previous start from SD": "Predchozi start nacten z SD",
+  "New session saved to SD": "Novy start ulozen na SD"
+ }
+}

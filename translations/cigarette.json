@@ -1,0 +1,17 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "darts smoked: %lu": "vykoureno: %lu",
+  "RIP BOZO": "RIP TRUBKO",
+  "cancer progress:": "postup rakoviny:",
+  "SEEK HELP IMMEDIATELY": "IHNED VYHLEDEJ POMOC",
+  "by maz": "od maz",
+  "special thanks to": "zvlastni diky",
+  "light up": "zapalit",
+  "< switch style >": "< zmenit styl >",
+  "another one": "dalsi"
+ }
+}

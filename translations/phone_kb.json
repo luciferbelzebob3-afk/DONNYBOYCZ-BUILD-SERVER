@@ -1,0 +1,14 @@
+{
+ "repository": "CarlAntaya/phonekb",
+ "revision": "7d7f5e825678fd448e58df86bfa2d9d5b7de6ccb",
+ "license": "MIT",
+ "reviewed": true,
+ "strings": {
+  "Phone Keyboard": "Klavesnice mobilu",
+  "Phone: connected": "Mobil: pripojen",
+  "Phone: waiting...": "Mobil: cekam...",
+  "Keys sent: %lu": "Odeslano: %lu",
+  "Back: exit": "Zpet: konec",
+  "Hold <: unpair": "Drz <: odpar"
+ }
+}

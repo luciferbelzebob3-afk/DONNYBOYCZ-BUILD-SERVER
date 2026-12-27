@@ -1,0 +1,31 @@
+{
+ "repository": "andybeg/AndroidFlipperZeroKBD",
+ "revision": "bda6bb236b50b5877a9d54b0a2ed613cb42427e1",
+ "license": "MIT",
+ "reviewed": true,
+ "strings": {
+  "USB: connected": "USB: pripojeno",
+  "USB: waiting": "USB: cekam",
+  "Phone: connected": "Telefon: pripojen",
+  "Phone: waiting": "Telefon: cekam",
+  "Frames:%lu HID:%lu": "Ramce:%lu HID:%lu",
+  "Up=light* Dn3=shot Back": "Up=svit* Dn3=foto Zpet",
+  "Up=light Dn3=shot Back": "Up=svit Dn3=foto Zpet",
+  "Up=light* Back=exit": "Up=svit* Zpet=konec",
+  "Up=light  Back=exit": "Up=svit  Zpet=konec",
+  "HID down key=%02X": "HID stisk=%02X",
+  "HID up key=%02X": "HID pusteni=%02X",
+  "Mouse %+d,%+d": "Mys %+d,%+d",
+  "Mouse btn %02X": "Tlac. mysi %02X",
+  "Scroll %+d": "Posun %+d",
+  "Starting...": "Spoustim...",
+  "Last RX: %u bytes": "Posledni RX: %u B",
+  "Phone linked — type now": "Telefon spojen, pis",
+  "Waiting for phone...": "Cekam na telefon...",
+  "BLE status: %d": "Stav BLE: %d",
+  "Enable Bluetooth": "Zapni Bluetooth",
+  "BLE profile failed": "Chyba profilu BLE",
+  "Shot saved": "Snimek ulozen",
+  "Shot failed": "Snimek selhal"
+ }
+}

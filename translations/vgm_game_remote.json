@@ -1,0 +1,16 @@
+{
+ "repository": "jblanked/pico-game-engine",
+ "revision": "7b13e1d2724b7c4fcb22ab0a77313fe5bdc1d2e4",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "Press any button": "Stiskni tlacitko",
+  "Error": "Chyba",
+  "Failed to allocate FlipperHTTP\\nUART likely busy.Restart\\nyour Flipper Zero.": "FlipperHTTP selhalo\\nUART je asi obsazen.\\nRestartuj Flipper.",
+  "VGM Game Engine Remote\\n-----\\nCompanion app for the VGM\\nGame Engine.\\n-----\\nwww.github.com/jblanked": "VGM Game Engine Remote\\n-----\\nDoplnkova aplikace pro\\nVGM Game Engine.\\n-----\\nwww.github.com/jblanked",
+  "Frequency": "Frekvence",
+  "Run": "Spustit",
+  "About": "O aplikaci",
+  "Settings": "Nastaveni"
+ }
+}

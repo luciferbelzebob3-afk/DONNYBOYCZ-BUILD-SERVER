@@ -1,0 +1,32 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "LED Studio: GPIO Setup": "LED Studio: GPIO",
+  "Connect your WS2812B / SK6812:": "Pripoj WS2812B / SK6812:",
+  "-> DI (Data)  to  Pin 14 (A7)": "-> DI (Data)  na  Pin 14 (A7)",
+  "-> VCC (+5V)  to  Pin 5  (5V)": "-> VCC (+5V)  na  Pin 5  (5V)",
+  "-> GND       to  Pin 8  (GND)": "-> GND       na  Pin 8  (GND)",
+  "[OK] Connected -> Setup Layout": "[OK] Zapojeno -> Rozlozeni",
+  "Hardware Configuration": "Nastaveni hardwaru",
+  "> Layout: ": "> Tvar: ",
+  "Layout: ": "Tvar: ",
+  "< Circular Ring >": "< Kruhovy ring >",
+  "< Square Matrix >": "< Ctverc. matice >",
+  "> LED Count: ": "> Pocet LED: ",
+  "LED Count: ": "Pocet LED: ",
+  "< %d LEDs >": "< %d LED >",
+  "[^/v] Navigate  |  [<-/->] Change": "[^/v] Posun  |  [<-/->] Zmena",
+  "[OK] Save & Start Animation Engine": "[OK] Ulozit a spustit animace",
+  "LED Studio: Active": "LED Studio: Aktivni",
+  "Mode: Rainbow Spectrum": "Rezim: Duha",
+  "Mode: Color Breath": "Rezim: Dychani barev",
+  "Mode: Knight Rider KITT": "Rezim: Knight Rider KITT",
+  "Mode: Organic Fire": "Rezim: Ohen",
+  "[OK] Next Mode | [^/v] Brightness": "[OK] Dalsi rezim | [^/v] Jas",
+  "[<-/->] Change Animation Speed": "[<-/->] Rychlost animace",
+  "[BACK] Return to Setup Menu": "[BACK] Zpet do nastaveni"
+ }
+}

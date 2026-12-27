@@ -1,0 +1,14 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "Code is invalid.": "Neplatny kod.",
+  "Enter Code": "Zadejte kod",
+  "Saved": "Ulozene",
+  "Add Manually": "Pridat rucne",
+  "Connect to device bus and initiate comms": "Pripojit ke sbernici a zahajit kom.",
+  "Set filename": "Nazev souboru"
+ }
+}

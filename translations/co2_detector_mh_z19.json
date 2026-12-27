@@ -1,0 +1,24 @@
+{
+ "repository": "razerhome/flipper-zero-co2-mh-z19",
+ "revision": "00fd95d7c37099703537e9878629519bc64eba11",
+ "license": "MIT",
+ "reviewed": true,
+ "strings": {
+  "Calibration offset:": "Korekce kalibrace:",
+  "Adjust with <- -> (step 5)": "Uprav <- -> (krok 5)",
+  "Press OK to start measuring": "OK = spustit mereni",
+  "it's OK!": "to je OK!",
+  "Not good!": "Neni dobre!",
+  "Very bad!": "Velmi spatne!",
+  "It's OK!": "Je to OK!",
+  "Debug info:": "Ladici info:",
+  "Readings:  %lu": "Mereni:    %lu",
+  "Offset:    %+ld": "Korekce:   %+ld",
+  "Collecting data...": "Sbiram data...",
+  "Please wait 10 sec": "Pockej 10 s",
+  "now:%ld": "ted:%ld",
+  "5V on GPIO must be\\nenabled, or USB must\\nbe connected.": "Zapni 5V na GPIO\\nnebo musi byt\\npripojene USB.",
+  "Connect sensor MH-Z19 to pins:\\n5V -> 1\\nGND -> 8\\nPWM -> 3\\nPress ": "Pripoj MH-Z19 na piny:\\n5V -> 1\\nGND -> 8\\nPWM -> 3\\nStiskni ",
+  "center button...": "stred. tlacitko..."
+ }
+}

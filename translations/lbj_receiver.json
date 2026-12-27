@@ -1,0 +1,25 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "Off": "Vyp",
+  "On": "Zap",
+  "821 MHz not allowed": "821 MHz zakazano",
+  "Bandwidth": "Sirka pasma",
+  "Freq trim": "Ladeni frek.",
+  "Log to SD": "Log na SD",
+  "Listening...": "Posloucham...",
+  "Time broadcast %02u:%02u": "Casovy signal %02u:%02u",
+  "< Settings": "< Nastaveni",
+  "Dir ?": "Smer ?",
+  "Down": "Dolu",
+  "Loco %s": "Lok. %s",
+  "Loco --": "Lok. --",
+  "No position": "Bez polohy",
+  "%s ago": "pred %s",
+  "Heard %ux over %s": "Slyseno %ux za %s",
+  "Heard once": "Slyseno jednou"
+ }
+}

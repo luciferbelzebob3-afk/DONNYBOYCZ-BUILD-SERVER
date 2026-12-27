@@ -1,0 +1,20 @@
+{
+ "repository": "tbelbek/flipper-ir-pad",
+ "revision": "b9ffeafeadfbf070516193b23f5be1fd0b2e9a9c",
+ "license": "MIT",
+ "reviewed": true,
+ "strings": {
+  "Power": "Napaj.",
+  "Empty remote": "Prazdny ovladac",
+  "OK=done": "OK=hotovo",
+  "IR Pad - remotes": "IR Pad - ovladace",
+  "Remote": "Ovladac",
+  "Button text": "Text tlacitka",
+  "New": "Nove",
+  "Edit button": "Upravit tlac.",
+  "Assign IR": "Priradit IR",
+  "Move (d-pad)": "Presun (sipky)",
+  "Add button": "Pridat tlacitko",
+  "Delete button": "Smazat tlacitko"
+ }
+}

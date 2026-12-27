@@ -1,0 +1,12 @@
+{
+ "repository": "RocketGod-git/Flipper-Zero-Radio-Scanner",
+ "revision": "238513c477789caf43e361424fbf1b8768986637",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "Freq: %.2f MHz": "Frek.: %.2f MHz",
+  "Sens: %.2f": "Citl.: %.2f",
+  "Scanning...": "Vyhledavam...",
+  "Locked": "Zamceno"
+ }
+}

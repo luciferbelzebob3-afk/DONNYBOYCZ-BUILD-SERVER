@@ -1,0 +1,15 @@
+{
+ "repository": "xMasterX/all-the-plugins",
+ "revision": "1066d17ad1e8fbf75cea5c6612d79ba539ec8a33",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "New Game": "Nova hra",
+  "Score": "Skore",
+  "Moves": "Tahy",
+  "Top Score": "Rekord",
+  "Game Over": "Konec hry",
+  "New Top Score!!!": "Novy rekord!!!",
+  "Your Score": "Tve skore"
+ }
+}

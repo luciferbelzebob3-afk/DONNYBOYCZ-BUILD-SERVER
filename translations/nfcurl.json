@@ -1,0 +1,23 @@
+{
+ "repository": "y-dejong/nfcurl",
+ "revision": "1e243e49e6c8f60f7094d52e5ed5914b4323d29a",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "NFC Device Created": "NFC zarizeni hotovo",
+  "Edit": "Upravit",
+  "Use": "Pouzit",
+  "Options": "Volby",
+  "Emulating...": "Emuluji...",
+  "Enter URL (^ for symbols)": "Zadej URL (^ pro znaky)",
+  "Save to URL List": "Ulozit do seznamu URL",
+  "Export to NFC File": "Export do NFC souboru",
+  "URL Prefix:": "Predpona URL:",
+  "Enter Name": "Zadej nazev",
+  "Saved": "Ulozeno",
+  "Save Failed": "Neulozeno",
+  "Saved URLs:": "Ulozene URL:",
+  "New": "Nova",
+  "This name\\nexists!\\nChoose\\nanother one.": "Nazev uz\\nexistuje!\\nZvol\\njiny."
+ }
+}

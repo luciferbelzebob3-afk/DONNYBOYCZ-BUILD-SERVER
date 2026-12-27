@@ -1,0 +1,32 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "Not tested": "Netestovano",
+  "Bad blocks!": "Vadne bloky!",
+  "Errors": "Chyby",
+  "Slow": "Pomala",
+  "Very slow": "Velmi pomala",
+  "Good": "Dobra",
+  "Fair": "Slusna",
+  "SD Card Info: Page %d/%d": "Info o SD: str. %d/%d",
+  "Testing SD card...": "Testuji SD kartu...",
+  "Block: %d/%d  Pass: %d/%d": "Blok: %d/%d  Kolo: %d/%d",
+  "one moment": "okamzik",
+  "Test Results:": "Vysledky testu:",
+  "Status: %s": "Stav: %s",
+  "Errors found: %ld": "Nalezeno chyb: %ld",
+  "Test time: ~15 seconds": "Doba testu: ~15 s",
+  "Press OK to start test": "Stiskni OK pro test",
+  "No SD Card detected": "SD karta nenalezena",
+  "Maker: %s": "Vyrobce: %s",
+  "Name: %s": "Nazev: %s",
+  "Made: %s %d": "Vyroba: %s %d",
+  "Speed: %s": "Rychlost: %s",
+  "Errors: %ld": "Chyby: %ld",
+  "Press OK to test": "OK = test",
+  "Mem:%s/%s": "Pam:%s/%s"
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "repository": "piersroberts/flippercd",
+ "revision": "9efbba8c04c2b7bb6e212e78cc6e0d97282cf560",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "Emulates a USB\\n": "Emuluje USB\\n",
+  "CD/DVD-ROM drive.\\n": "mechaniku CD/DVD.\\n",
+  "The disc is an .iso\\n": "Disk je .iso\\n",
+  "image from the SD\\n": "obraz z SD\\n",
+  "card.\\n\\n": "karty.\\n\\n",
+  "Put images in\\n": "Obrazy dej do\\n",
+  "Not an ISO image": "Neni to ISO obraz",
+  "Image size must be a\\nmultiple of 2048 bytes\\nand no more than 4 GB": "Velikost musi byt\\nnasobek 2048 bajtu\\na nejvyse 4 GB",
+  "Insert disc": "Vlozit disk",
+  "Disc type": "Typ disku",
+  "About": "O aplikaci",
+  "Connection\\nis active!": "Spojeni\\nje aktivni!",
+  "Disconnect from\\nPC or phone to\\nuse this function.": "Odpoj od PC\\nci telefonu pro\\ntuto funkci.",
+  "  Locked": "  Zamceno",
+  "Tray open": "Otevreno",
+  "Eject sent to host": "Vysunuti odeslano",
+  "USB Error": "Chyba USB",
+  "Check your USB cable": "Zkontroluj USB kabel",
+  "and try again": "a zkus to znovu",
+  "Back": "Zpet",
+  "Eject": "Vysunout",
+  "Insert": "Vlozit"
+ }
+}

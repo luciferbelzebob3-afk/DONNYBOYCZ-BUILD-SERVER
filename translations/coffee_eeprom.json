@@ -1,0 +1,17 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "Credit: %.2f EUR": "Kredit: %.2f EUR",
+  "Load": "Nacist",
+  "Save": "Ulozit",
+  "Edit (Hold)": "Upravit (drz)",
+  "EEPROM not connected!": "EEPROM nepripojena!",
+  "Dump saved!": "Dump ulozen!",
+  "Dump write done!": "Dump zapsan!",
+  "Write done!": "Zapsano!",
+  "Editor Mode": "Rezim editoru"
+ }
+}

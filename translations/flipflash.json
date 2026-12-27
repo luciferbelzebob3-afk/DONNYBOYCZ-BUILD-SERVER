@@ -1,0 +1,30 @@
+{
+ "repository": "Mushi0/FlippFlash",
+ "revision": "ed5654f82d3ae3d6c88e5d8a843c4e7edb266b49",
+ "license": "MIT",
+ "reviewed": true,
+ "strings": {
+  "Right: next card": "Vpravo: dalsi karta",
+  "OK: flip front/back": "OK: otocit lic/rub",
+  "Down: remove card": "Dolu: odebrat kartu",
+  "Up: settings": "Nahoru: nastaveni",
+  "Back: return/cancel/exit": "Zpet: navrat/zrusit/konec",
+  "No decks": "Zadne sady",
+  "Random": "Nahodne",
+  "In order": "Poporade",
+  "No cards left": "Zadne dalsi karty",
+  "Open settings for help": "Napoveda je v nastaveni",
+  "Back": "Rub",
+  "Front": "Lic",
+  "Settings": "Nastaveni",
+  "Deck: %s": "Sada: %s",
+  "Order: random": "Poradi: nahodne",
+  "Order: in order": "Poradi: poporade",
+  "Reset current deck": "Obnovit sadu",
+  "Help / controls": "Napoveda / ovladani",
+  "Back to deck": "Zpet k sade",
+  "Remove this card?": "Odebrat tuto kartu?",
+  "OK removes this card.": "OK kartu odebere.",
+  "Back cancels.": "Zpet zrusi."
+ }
+}

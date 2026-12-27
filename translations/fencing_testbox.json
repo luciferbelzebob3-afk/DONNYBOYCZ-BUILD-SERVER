@@ -1,0 +1,12 @@
+{
+ "repository": "aarjaneiro/fencing_testbox",
+ "revision": "58e4fad8796fc295ea9e7a8da72fa62db1d6b8fe",
+ "license": "MIT",
+ "reviewed": true,
+ "strings": {
+  "Fencing Testbox": "Sermirsky tester",
+  "Wiring": "Zapojeni",
+  "Testbox": "Tester",
+  "Press back to exit": "Zpet = konec"
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "repository": "TheSainEyereg/flipper-pc-monitor",
+ "revision": "ff4cf57e627f7924b8ad5da6cef6e681f2ea7669",
+ "license": "MIT",
+ "reviewed": true,
+ "strings": {
+  "Waiting for connection...": "Cekam na pripojeni...",
+  "Download back-end": "Stahni program",
+  "app for your PC from:": "pro tve PC z:",
+  "Checking BLE...": "Kontroluji BLE...",
+  "BLE inactive!": "BLE neaktivni!",
+  "Connection lost!": "Spojeni ztraceno!"
+ }
+}

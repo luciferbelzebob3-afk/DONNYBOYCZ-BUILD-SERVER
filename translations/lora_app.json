@@ -1,0 +1,33 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "Private (0x1424)": "Soukrome (0x1424)",
+  "Public (0x3444)": "Verejne (0x3444)",
+  "Variable Len": "Volna delka",
+  "Fixed Length": "Pevna delka",
+  "Off": "Vyp",
+  "On": "Zap",
+  "Standard": "Standardni",
+  "Inverted": "Obracene",
+  "Bandwidth": "Sirka pasma",
+  "Header Type": "Typ hlavicky",
+  "Enter frequency (MHz)": "Zadej frekv. (MHz)",
+  "Frequency Plan": "Frekv. plan",
+  "Frequency": "Frekvence",
+  "Recording...": "Nahravam...",
+  "Press central": "Stiskni stredni",
+  "button to": "tlacitko pro",
+  "browser": "prohlizec",
+  "Config": "Nastaveni",
+  "Transmitter": "Vysilac",
+  "Send LoRa byte": "Poslat LoRa bajt",
+  "About": "O aplikaci",
+  "Set byte to LoRa TX": "Zadej bajt pro LoRa TX",
+  "Payload length": "Delka dat",
+  "This is a LoRa sniffer app.\\n---\\nBrought to you by\\nElectronicCats!\\n\\nauthor: @pigpen\\nhttps://github.com/ElectronicCats/flipper-SX1262-LoRa": "Toto je LoRa sniffer.\\n---\\nPrinasi ti ho\\nElectronicCats!\\n\\nautor: @pigpen\\nhttps://github.com/ElectronicCats/flipper-SX1262-LoRa",
+  "Error!\\nSubGHz add-on module failed to start\\n\\nCheck that the module is plugged in": "Chyba!\\nModul SubGHz se nepodarilo spustit\\n\\nZkontroluj, zda je modul zapojeny"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "Sound & vibration": "Zvuk a vibrace",
+  "Language": "Jazyk",
+  "Off": "Vyp",
+  "Unknown": "Neznama",
+  "CSV export failed": "Export CSV selhal",
+  "Showing: shops/bus": "Zobr.: obchody/bus",
+  "Back: calendar": "Zpet: kalendar",
+  "This FeliCa card has no\\nJapanese transit history\\n(service 090F).": "Tato karta FeliCa nema\\njaponskou historii jizd\\n(sluzba 090F).",
+  "No Japanese transit\\nhistory in this file.": "V souboru neni japonska\\nhistorie jizd.",
+  "Read a card or import\\na file saved with\\nMetroflip first.": "Nejdriv precti kartu nebo\\nimportuj soubor z\\nMetroflip.",
+  "This card has no history.": "Karta nema historii.",
+  "%.20s\\nand its saved history?\\nCSV files are kept.": "%.20s\\na ulozenou historii?\\nCSV soubory zustanou.",
+  "Import file": "Importovat",
+  "Calendar": "Kalendar",
+  "Collection": "Sbirka"
+ }
+}

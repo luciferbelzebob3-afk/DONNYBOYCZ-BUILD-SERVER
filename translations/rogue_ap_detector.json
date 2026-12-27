@@ -1,0 +1,24 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "[live]": "[bezi]",
+  "[idle]": "[klid]",
+  "CLEAN": "CISTE",
+  "SUSPECT": "PODEZRELE",
+  "APs seen: %lu": "Videno AP: %lu",
+  "See Results for details": "Detaily ve Vysledcich",
+  "No threats detected": "Zadne hrozby",
+  "Monitoring...": "Sleduji...",
+  "Press OK to scan": "Stiskni OK pro sken",
+  "No threats detected.\\n": "Zadne hrozby.\\n",
+  "Total APs: %lu\\n": "Celkem AP: %lu\\n",
+  "[SUSPECT]": "[PODEZRELY]",
+  "No flagged SSIDs.\\n": "Zadne oznacene SSID.\\n",
+  "\\nTotal APs: %lu\\n": "\\nCelkem AP: %lu\\n",
+  "Results": "Vysledky",
+  "Settings": "Nastaveni"
+ }
+}

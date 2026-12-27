@@ -1,0 +1,18 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "Speaker busy": "Repro obsazeno",
+  "Finished": "Dohrano",
+  "Can't read tune": "Melodii nelze cist",
+  "Playing": "Hraje",
+  "No tunes here yet": "Zatim zadne melodie",
+  "Theme Player": "Prehravac znelek",
+  "Loop:%s  Vol:%d%%": "Smycka:%s  Hl:%d%%",
+  "On": "Zap",
+  "Off": "Vyp",
+  "<> tune  ^v vol  OK loop": "<> skl. ^v hlas OK smyc"
+ }
+}

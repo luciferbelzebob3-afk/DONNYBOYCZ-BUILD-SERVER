@@ -1,0 +1,25 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "Wiring: ": "Zapojeni: ",
+  "Only use 3v3 levels": "Jen 3v3 urovne",
+  "Peripherals Found: %d": "Nalezeno zarizeni: %d",
+  "Scan": "Sken",
+  "No peripherals found": "Nic nenalezeno",
+  "Send": "Poslat",
+  "Value: ": "Hodnota: ",
+  "Result: ": "Vysledek: ",
+  "Start": "Spustit",
+  "Stop": "Zastavit",
+  "Nothing Recorded": "Nic nezachyceno",
+  "Frame: ": "Ramec: ",
+  "Saved": "Ulozeno",
+  "Write": "Zapis",
+  "Read": "Cteni",
+  "Save Ok": "Ulozeno",
+  "Save Error": "Chyba ulozeni"
+ }
+}

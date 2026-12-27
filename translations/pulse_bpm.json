@@ -1,0 +1,18 @@
+{
+ "repository": "alaviation/flipper-pulse",
+ "revision": "7beadfb5b562baeead03c0572cff7883b439879f",
+ "license": "MIT",
+ "reviewed": true,
+ "strings": {
+  "OK on each beat": "OK na kazdy tep",
+  "Locks after 20 s": "Zamkne po 20 s",
+  "Exit": "Konec",
+  "Beat": "Tep",
+  "%u beats  %lu s left": "%u tepu  zbyva %lu s",
+  "Cancel": "Zrusit",
+  "Need 2+ beats": "Aspon 2 tepy",
+  "%u beats  20.0 s": "%u tepu  20.0 s",
+  "Locked BPM": "Zamcene BPM",
+  "Again": "Znovu"
+ }
+}

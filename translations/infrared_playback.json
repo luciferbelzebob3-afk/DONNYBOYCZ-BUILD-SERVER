@@ -1,0 +1,15 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "Loading": "Nacitam",
+  "ERROR": "CHYBA",
+  "Failed to open\\nfile": "Nelze otevrit\\nsoubor",
+  "Failed to open %s.": "Nelze otevrit %s.",
+  "Failed to load signal '%d' from file '%s'": "Nelze nacist signal %d ze souboru %s",
+  "Frequency is out of range (%X - %X): %lX": "Frekvence mimo rozsah (%X - %X): %lX",
+  "Timings amount is out of range (0 - %X): %zX": "Pocet casovani mimo (0 - %X): %zX"
+ }
+}

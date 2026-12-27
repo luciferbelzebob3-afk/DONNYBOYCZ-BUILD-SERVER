@@ -1,0 +1,31 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "North up": "Sever nahore",
+  "Day": "Den",
+  "Night": "Noc",
+  "Off": "VYP",
+  "On": "ZAP",
+  "Solar Compass": "Slunecni kompas",
+  "Start": "Spustit",
+  "Settings": "Nastaveni",
+  "How to use": "Navod",
+  "About": "O aplikaci",
+  "City": "Mesto",
+  "Clock": "Hodiny",
+  "Mode": "Rezim",
+  "The Flipper has no magnetic sensor, so this is a SOLAR compass: it ": "Flipper nema magneticke cidlo, proto je tohle SLUNECNI kompas: ",
+  "computes where the sun is from the Flipper clock and the selected ": "pocita polohu slunce z hodin Flipperu a vybraneho ",
+  "Choose Start. The dial shows the sun and North, plus time, ": "Zvol Spustit. Cifernik ukaze slunce a sever, k tomu cas, ",
+  "marker at the top of the dial points at the real sun (never look ": "slunce nahore na cifernik nemiri na skutecne slunce (nikdy se ",
+  "straight at it; use the shadow of a stick instead). The N on the ": "nedivej primo do nej; pouzij stin tycky). Pismeno N na ",
+  "Sun up: the sun marker stays at the top and the N turns around the ": "Slunce nahore: znacka slunce zustava nahore a N obiha po ",
+  "North up: the N stays fixed at the top and the sun marker moves ": "Sever nahore: N zustava nahore a znacka slunce se pohybuje ",
+  "around the dial at its real compass bearing (Az). Use it when you ": "po ciferniku podle skutecneho azimutu (Az). Pouzij, kdyz ",
+  "already know where North is, to see where the sun is now, or to ": "uz vis, kde je sever, a chces videt, kde je ted slunce, nebo ",
+  "All settings are saved automatically.": "Veskere nastaveni se uklada samo."
+ }
+}

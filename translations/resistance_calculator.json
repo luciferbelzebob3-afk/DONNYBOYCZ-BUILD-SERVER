@@ -1,0 +1,12 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "3-Band Resistor": "3pruhovy rezistor",
+  "4-Band Resistor": "4pruhovy rezistor",
+  "5-Band Resistor": "5pruhovy rezistor",
+  "6-Band Resistor": "6pruhovy rezistor"
+ }
+}

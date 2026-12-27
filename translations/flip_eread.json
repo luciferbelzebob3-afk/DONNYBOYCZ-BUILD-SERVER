@@ -1,0 +1,18 @@
+{
+ "repository": "daniebker/flipper_ereader",
+ "revision": "f2eca7a08e7176f1567dd88aa0bb49aae0e657ff",
+ "license": "MIT",
+ "reviewed": true,
+ "strings": {
+  "Bookmarks (%u)": "Zalozky (%u)",
+  "Remove bookmark": "Odebrat zalozku",
+  "Bookmarks full": "Zalozky plne",
+  "Add bookmark": "Pridat zalozku",
+  "Large font": "Velke pismo",
+  "Small font": "Male pismo",
+  "Bookmarks": "Zalozky",
+  "Hold OK: del": "Drz OK: smaz",
+  "No bookmarks yet": "Zatim zadne zalozky",
+  "Hold OK in a book to add": "Pridas drzenim OK v knize"
+ }
+}

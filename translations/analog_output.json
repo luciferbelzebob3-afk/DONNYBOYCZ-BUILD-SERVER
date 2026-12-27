@@ -1,0 +1,30 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "Voltage": "Napeti",
+  "PWM Freq: %u Hz": "PWM frek.: %u Hz",
+  "PWM Duty: %u %%": "PWM strida: %u %%",
+  "ADC Input: %1.3f V": "Vstup ADC: %1.3f V",
+  "About": "O aplikaci",
+  "Analog output and input!\\n---\\n": "Analog. vystup a vstup!\\n---\\n",
+  "MCP4725 on I2C:\\n": "MCP4725 na I2C:\\n",
+  "PWM on A7:\\n": "PWM na A7:\\n",
+  "  A7 to 10K-Ohm Resistor\\n": "  A7 na rezistor 10K\\n",
+  "  to 10uF Capacitor\\n": "  na kondenzator 10uF\\n",
+  "  to GND\\n": "  na GND\\n",
+  "   output on cap/res\\n": "   vystup na kond/rez\\n",
+  "OpAmp (LM324N) for load:\\n": "OZ (LM324N) pro zatez:\\n",
+  "  LM324 3=(Input 1)\\n": "  LM324 3=(Vstup 1)\\n",
+  "  WARN! Input 3.3v max!\\n": "  POZOR! Vstup max 3.3v!\\n",
+  "  LM324 5=(Input 2)\\n": "  LM324 5=(Vstup 2)\\n",
+  "  LM324 10=(Input 3)\\n": "  LM324 10=(Vstup 3)\\n",
+  "  LM324 12=(Input 4)\\n": "  LM324 12=(Vstup 4)\\n",
+  "ADC on C3:\\n": "ADC na C3:\\n",
+  "  WARN! 0 to 2048mV max!\\n": "  POZOR! max 0 az 2048mV!\\n",
+  "  Use a voltage divider!!!\\n": "  Pouzij delic napeti!!!\\n",
+  "---\\nauthor: @codeallnight\\nhttps://discord.com/invite/NsjCvqwPAd\\nhttps://youtube.com/@MrDerekJamison": "---\\nautor: @codeallnight\\nhttps://discord.com/invite/NsjCvqwPAd\\nhttps://youtube.com/@MrDerekJamison"
+ }
+}

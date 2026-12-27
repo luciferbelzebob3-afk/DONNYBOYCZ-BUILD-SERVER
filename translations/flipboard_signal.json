@@ -1,0 +1,32 @@
+{
+ "repository": "jamisonderek/flipboard",
+ "revision": "a2b670ea3b6387f6aab1f33b5b9b57f92e1f13e8",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "ACTION:": "AKCE:",
+  "Keystroke": "Klavesa",
+  "Count": "Pocet",
+  "Enter message 1": "Zadej zpravu 1",
+  "Enter message 2": "Zadej zpravu 2",
+  "Enter message 3": "Zadej zpravu 3",
+  "Enter message 4": "Zadej zpravu 4",
+  "Press color": "Barva stisku",
+  "Release color": "Barva pusteni",
+  "Music note": "Hudebni nota",
+  "Add Keystroke": "Pridat klavesu",
+  "Message 1": "Zprava 1",
+  "Message 2": "Zprava 2",
+  "Message 3": "Zprava 3",
+  "Message 4": "Zprava 4",
+  "Action %d (": "Akce %d (",
+  "Configure Action": "Nastavit akci",
+  "Be sure\\ndevice is\\nconnected\\nto Flipper.": "Over, ze\\nzarizeni je\\npripojeno\\nk Flipperu.",
+  "USB Init Failure...\\n\\nBe sure qFlipper is NOT\\nrunning!": "Chyba startu USB...\\n\\nOver, ze qFlipper NENI\\nspusteny!",
+  "Start application": "Spustit aplikaci",
+  "Configure application": "Nastavit aplikaci",
+  "About": "O aplikaci",
+  "Scan this\\nQR code\\nto access\\nGitHub\\ninstructions.": "Naskenuj\\nQR kod\\npro navod\\nna\\nGitHubu.",
+  "Instructions QR Code": "QR kod s navodem"
+ }
+}

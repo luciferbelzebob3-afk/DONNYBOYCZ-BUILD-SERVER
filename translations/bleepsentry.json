@@ -1,0 +1,16 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "Sampling noise floor": "Merim uroven sumu",
+  "Base: %d  Thr: %d": "Zakl: %d  Prah: %d",
+  "No baseline (press OK)": "Bez zakladu (stiskni OK)",
+  "Calibrating...": "Kalibruji...",
+  "Sweep calib %u/%u": "Kalibrace %u/%u",
+  "ALERT": "POPLACH",
+  "Sweeping  Log:%lu": "Prohledavam Log:%lu",
+  "Logged: %lu": "Zapsano: %lu"
+ }
+}

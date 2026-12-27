@@ -1,0 +1,21 @@
+{
+ "repository": "EstebanFuentealba/MALVEKE-Flipper-Zero",
+ "revision": "9da31fdcfbe5f23255cdc5800b85256ec431630e",
+ "license": "MIT",
+ "reviewed": true,
+ "strings": {
+  "Photo Viewer": "Prohlizec fotek",
+  "Settings": "Nastaveni",
+  "OFF": "VYP",
+  "ON": "ZAP",
+  "Palette:": "Paleta:",
+  "INSTRUCTIONS": "NAVOD",
+  "SCROLL": "POSUN",
+  "LEFT": "VLEVO",
+  "RIGHT": "VPRAVO",
+  "Export All Photos": "Export vsech fotek",
+  "SELECT A '.SAV' FILE ": "VYBER SOUBOR .SAV ",
+  "FROM GB CAMERA TO PROCEED": "Z GB KAMERY",
+  "Start": "Spustit"
+ }
+}

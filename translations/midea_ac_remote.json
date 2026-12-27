@@ -1,0 +1,9 @@
+{
+ "repository": "xakep666/flipperzero-midea-ac-remote",
+ "revision": "b92c426cfe7fb3c78e5d9d4480d50d3a84758932",
+ "license": "MIT",
+ "reviewed": true,
+ "strings": {
+  "AC remote": "Klimatizace"
+ }
+}

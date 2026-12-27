@@ -1,0 +1,13 @@
+{
+ "repository": "Next-Flip/Momentum-Firmware",
+ "revision": "d3f89dfe2ef6b01839201598e9be1590cba80322",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "Thermometer Demo": "Demo teplomeru",
+  "Connect thermometer": "Pripojte teplomer",
+  "to GPIO pin %ld": "na GPIO pin %ld",
+  "Temperature: %+.1f%c": "Teplota: %+.1f%c",
+  "-- No data --": "-- Zadna data --"
+ }
+}

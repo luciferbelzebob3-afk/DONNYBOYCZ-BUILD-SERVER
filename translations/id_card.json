@@ -1,0 +1,20 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "ID Card v2": "Vizitka v2",
+  "ID Card": "Vizitka",
+  "Name:": "Jmeno:",
+  "Addr:": "Adr.:",
+  "Notes:": "Pozn.:",
+  "Enter Name:": "Zadejte jmeno:",
+  "Enter Email:": "Zadejte email:",
+  "Enter Tel:": "Zadejte tel.:",
+  "Enter Address:": "Zadejte adresu:",
+  "Saved!": "Ulozeno!",
+  "Version 3.0": "Verze 3.0",
+  "author:@evillero": "autor:@evillero"
+ }
+}

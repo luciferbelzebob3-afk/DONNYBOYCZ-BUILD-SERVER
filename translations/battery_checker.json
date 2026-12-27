@@ -1,0 +1,11 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "Connect battery": "Pripojte baterii",
+  "to GND (-) and PC3 (+)": "na GND (-) a PC3 (+)",
+  "Current Voltage: %.2f V": "Aktualni napeti: %.2f V"
+ }
+}

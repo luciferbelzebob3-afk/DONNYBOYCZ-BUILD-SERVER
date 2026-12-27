@@ -1,0 +1,21 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "Ext supply: share GND": "Ext zdroj: spoj GND",
+  "5V auto on; max 1.2A": "5V zapne sam; max 1.2A",
+  "OK/Back: return": "OK/Zpet: navrat",
+  "SERVO WIRING": "ZAPOJENI SERVA",
+  "SERVO TESTER": "TESTER SERV",
+  "5V ON": "5V ZAP",
+  "5V CHECK": "5V OVERIT",
+  "Mode (U/D)": "Rezim (N/D)",
+  "Angle L/R": "Uhel L/P",
+  "Manual": "Rucne",
+  "Center": "Stred",
+  "Sweep": "Kyv",
+  "OK: wiring   BACK: exit": "OK: zapojeni ZPET: konec"
+ }
+}

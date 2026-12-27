@@ -1,0 +1,32 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "!! HIGH THREAT !!": "!! VELKA HROZBA !!",
+  "MEDIUM THREAT": "STREDNI HROZBA",
+  "LOW THREAT": "MALA HROZBA",
+  "CLEAN": "CISTO",
+  "Waiting...": "Cekam...",
+  "Waiting for RH bridge...": "Cekam na RH most...",
+  "Status: %s": "Stav: %s",
+  "Status: Connected": "Stav: Pripojeno",
+  "No threats detected": "Zadne hrozby",
+  "Polling...": "Dotazuji...",
+  "Pkts:%lu Warn:%lu": "Pakety:%lu Varov:%lu",
+  "Host": "Hostitel",
+  "Poll every": "Dotaz po",
+  "EFF Ray Hunter detects IMSI catchers\\n": "EFF Ray Hunter hleda IMSI catchery\\n",
+  "Orbic RC400L hotspot.\\n\\n": "hotspotu Orbic RC400L.\\n\\n",
+  "Requires an ESP32 WiFi Dev Board\\n": "Vyzaduje ESP32 WiFi Dev Board\\n",
+  "running the rayhunter_poll sketch\\n": "se sketchem rayhunter_poll\\n",
+  "connected to the Flipper GPIO.\\n\\n": "pripojenou na GPIO Flipperu.\\n\\n",
+  "Source: github.com/EFForg/rayhunter\\n": "Zdroj: github.com/EFForg/rayhunter\\n",
+  "null cipher": "nulova sifra",
+  "Identity requested": "Zadost o identitu",
+  "Cell suggested": "Navrzena bunka",
+  "suspicious manner": "podezrele chovani",
+  "Recording: active": "Nahravani: aktivni"
+ }
+}

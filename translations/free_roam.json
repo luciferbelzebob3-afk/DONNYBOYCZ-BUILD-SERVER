@@ -1,0 +1,9 @@
+{
+ "repository": "jblanked/Free-Roam",
+ "revision": "628593fa346f63f561a23c9c5cf1259ad08b7a46",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "Send AT command to UART": "Poslat AT prikaz na UART"
+ }
+}

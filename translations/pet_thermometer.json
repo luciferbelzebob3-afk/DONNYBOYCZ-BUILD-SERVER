@@ -1,0 +1,33 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "Arm": "Paze",
+  "Chest": "Hrudnik",
+  "Abdomen": "Bricho",
+  "Custom": "Vlastni",
+  "NFC patch (NTAG 5)": "NFC naplast (NTAG 5)",
+  "Patch": "Naplast",
+  "Where is the patch?": "Kde je naplast?",
+  "Hold the patch to the": "Priloz naplast na",
+  "back, upper half": "zada, horni polovinu",
+  "134 kHz chip (FDX-B)": "134 kHz cip (FDX-B)",
+  "Chip": "Cip",
+  "Where is the chip?": "Kde je cip?",
+  "Hold the chip to the": "Priloz cip na",
+  "back, lower half": "zada, dolni polovinu",
+  "no sensor": "bez senzoru",
+  "no power": "bez napajeni",
+  "no value": "bez hodnoty",
+  "Sensor %.*f C": "Senzor %.*f C",
+  "This tag has no": "Tento tag nema",
+  "temperature sensor": "teplotni senzor",
+  "Sensor not powered:": "Senzor bez napajeni:",
+  "energy harvesting is off": "sber energie je vypnut",
+  "The sensor returned": "Senzor nevratil",
+  "no measurement": "zadne mereni",
+  "Which sensor?": "Ktery senzor?"
+ }
+}

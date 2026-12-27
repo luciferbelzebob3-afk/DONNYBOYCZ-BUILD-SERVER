@@ -1,0 +1,23 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "Information": "Informace",
+  "Version: %s\\n\\n": "Verze: %s\\n\\n",
+  "Provide signal to pin 16/PC0, with a voltage ranging from 0V to 2.5V and ground to pin 18/GND.\\n\\n": "Privad signal 0V az 2.5V na pin 16/PC0 a zem na pin 18/GND.\\n\\n",
+  "Developed by: %s\\n": "Autor: %s\\n",
+  "Stop": "Zastavit",
+  "Save": "Ulozit",
+  "Time: %s": "Cas: %s",
+  "Name signal": "Nazev signalu",
+  "Time period": "Perioda",
+  "FFT window": "Okno FFT",
+  "Scale": "Meritko",
+  "Measurement": "Mereni",
+  "Run": "Spustit",
+  "Setup": "Nastaveni",
+  "About": "O aplikaci"
+ }
+}

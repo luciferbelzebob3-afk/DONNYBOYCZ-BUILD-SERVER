@@ -1,0 +1,17 @@
+{
+ "repository": "jblanked/FlipRPI",
+ "revision": "7626374166230db1034f9a00f01c1c53639dd781",
+ "license": "MIT",
+ "reviewed": true,
+ "strings": {
+  "Awaiting data...": "Cekam na data...",
+  "Error": "Chyba",
+  "Enter command": "Zadej prikaz",
+  "FlipRPI v1.0\\n------ ------ ------\\nControl your Raspberry Pi\\nwith your Flipper.": "FlipRPI v1.0\\n------ ------ ------\\nOvladej sve Raspberry Pi\\npomoci Flipperu.",
+  "Commands": "Prikazy",
+  "Failed to start UART.\\nUART is likely busy or an RPI\\nis not connected.": "UART nelze spustit.\\nAsi je obsazeny nebo RPI\\nneni pripojene.",
+  "View": "Zobrazit",
+  "Send": "Odeslat",
+  "About": "O aplikaci"
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "repository": "bergr22/Stack",
+ "revision": "ddf0280eb22a050d7545be6aa1eac0d01b39bd89",
+ "license": "MIT",
+ "reviewed": true,
+ "strings": {
+  "BEST: %d": "NEJ: %d",
+  "SETTINGS": "NASTAVENI",
+  "CREDITS": "AUTORI",
+  "Sound: <%s>": "Zvuk: <%s>",
+  "ON": "ZAP",
+  "OFF": "VYP",
+  "Vibro: <%s>": "Vibrace: <%s>",
+  "[BACK] Return": "[BACK] Zpet",
+  "Developer: bergr22": "Vyvojar: bergr22",
+  "PERFECT!": "SKVELE!",
+  "GAME OVER": "KONEC HRY",
+  "Score: %d  Best: %d": "Skore: %d  Nej: %d",
+  "Press OK to Retry": "OK: hrat znovu"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "Silent": "Ticho",
+  "Blink": "Blikat",
+  "Vibrate": "Vibrace",
+  "RX Detect": "RX detekce",
+  "TX (disabled)": "TX (vypnuto)",
+  "SubGHz Jammer Detect": "SubGHz detekce rusicky",
+  "CC1101 radio error": "Chyba radia CC1101",
+  "Check hardware": "Zkontroluj hardware",
+  "TX / JAM: not enabled": "TX / JAM: vypnuto",
+  "RX detection only.": "Jen detekce prijmu.",
+  "Transmitting/jamming is": "Vysilani/ruseni je",
+  "illegal in most regions.": "vetsinou nezakonne.",
+  "JAMMER": "RUSICKA",
+  "SUSPICIOUS": "PODEZRELE",
+  "SCANNING...": "SKENUJI...",
+  "Suspicious RSSI": "Podezrele RSSI",
+  "Jammer RSSI": "RSSI rusicky",
+  "Alert Mode": "Rezim vystrahy",
+  "Mode": "Rezim"
+ }
+}

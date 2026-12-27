@@ -1,0 +1,24 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "Emulate": "Emulovat",
+  "Unfavourite": "Zrusit oblibene",
+  "Favourite": "Oblibit",
+  "Edit Label": "Upravit popis",
+  "Enter badge label": "Zadejte popis karty",
+  "Emulating": "Emuluji",
+  "%s\\nApply to reader": "%s\\nPrilozte ke ctecce",
+  "Can't emulate this\\ncard type\\n%s": "Nelze emulovat\\ntento typ karty\\n%s",
+  "Unknown": "Nezname",
+  "Protocol:": "Protokol:",
+  "Failed to read file": "Soubor nelze nacist",
+  "Favourites": "Oblibene",
+  "No favourites yet": "Zadne oblibene",
+  "No badges in /ext/nfc": "V /ext/nfc nic neni",
+  "Favourites (%u)": "Oblibene (%u)",
+  "All Badges (%u%s)": "Vsechny (%u%s)"
+ }
+}

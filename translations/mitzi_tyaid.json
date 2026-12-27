@@ -1,0 +1,18 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "WARNING: %d data file(s) missing": "POZOR: chybi %d dat. soubor(u)",
+  "T9+ not initialized": "T9+ neni pripraveno",
+  "[space]": "[mezera]",
+  "Hold > to compl.": "Drz > doplnit",
+  "Try different": "Zkus jine",
+  "keyboards": "klavesnice",
+  "New": "Nova",
+  "Dflt": "Vych",
+  "Exit": "Konec",
+  "Enter your text:": "Zadej text:"
+ }
+}

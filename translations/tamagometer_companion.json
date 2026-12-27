@@ -1,0 +1,9 @@
+{
+ "repository": "zacharesmer/tamagometer-companion-flipper",
+ "revision": "0a0251bb8bf0f7eccc22bd96850f3f56c812a4e7",
+ "license": "MIT",
+ "reviewed": true,
+ "strings": {
+  "Connect to\\n": "Pripojte se na\\n"
+ }
+}

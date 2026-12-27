@@ -147,5 +147,22 @@ class PublishTest(unittest.TestCase):
                 "/releases/download/apps-1.0.7-1/a.fap"))
 
 
+class Translation(unittest.TestCase):
+    def test_only_reviewed_matching_revision(self):
+        item = {"id": "a", "repository": "o/r", "revision": "1" * 40}
+        with tempfile.TemporaryDirectory() as temp:
+            old, d.TRANSLATIONS = d.TRANSLATIONS, Path(temp)
+            try:
+                data = {"repository": "o/r", "revision": "1" * 40, "reviewed": False, "strings": {}}
+                path = Path(temp) / "a.json"
+                path.write_text(json.dumps(data))
+                self.assertIsNone(d.translation_for(item))
+                path.write_text(json.dumps({**data, "reviewed": True}))
+                self.assertIsNotNone(d.translation_for(item))
+                self.assertIsNone(d.translation_for({**item, "revision": "2" * 40}))
+            finally:
+                d.TRANSLATIONS = old
+
+
 if __name__ == "__main__":
     unittest.main()

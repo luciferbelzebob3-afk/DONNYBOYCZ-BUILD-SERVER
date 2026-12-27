@@ -1,0 +1,21 @@
+{
+ "repository": "antsy/Lifecounter",
+ "revision": "a65f9dbc0bff89085d1c9054465ddcaebf836b48",
+ "license": "MIT",
+ "reviewed": true,
+ "strings": {
+  "Zero": "Nula",
+  "Ten": "Deset",
+  "Twenty": "Dvacet",
+  "Forty": "Ctyricet",
+  "Hundred": "Sto",
+  "Off": "Vyp",
+  "On": "Zap",
+  "Return to life view": "Zpet na zivoty",
+  "Configure settings": "Upravit nastaveni",
+  "Starting life": "Vychozi zivoty",
+  "Backlight": "Podsviceni",
+  "Audio feedback": "Zvukova odezva",
+  "Save settings": "Ulozit nastaveni"
+ }
+}

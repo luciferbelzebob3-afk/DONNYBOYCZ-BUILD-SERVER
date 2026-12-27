@@ -1,0 +1,32 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "Credits": "Autori",
+  "Hi-Lo (Classic)": "Hi-Lo (klasika)",
+  "True Count": "Skutecny pocet",
+  "Hi-Lo (Side Count)": "Hi-Lo (vedl. pocet)",
+  "Hi-Opt I (Side Count)": "Hi-Opt I (vedl. pocet)",
+  "Hi-Opt II (Side Count)": "Hi-Opt II (vedl. pocet)",
+  "About": "O aplikaci",
+  "Hi-Lo Classic": "Hi-Lo klasika",
+  "Hi-Lo Side": "Hi-Lo vedlejsi",
+  "Hi-Opt I Side": "Hi-Opt I vedl.",
+  "Decks: %d": "Balicky: %d",
+  "Aces: %d": "Esa: %d",
+  "Up: 2-6 (+1)": "Nahoru: 2-6 (+1)",
+  "Down: 10-K,A (-1)": "Dolu: 10-K,A (-1)",
+  "Left/Right: Decks": "Vlevo/Vpravo: Balicky",
+  "Right: Ace (side)": "Vpravo: Eso (vedl.)",
+  "Up: 3-6 (+1)": "Nahoru: 3-6 (+1)",
+  "Down: 10-K (-1)": "Dolu: 10-K (-1)",
+  "Up: 2,3,6,7 (+1)": "Nahoru: 2,3,6,7 (+1)",
+  "Right: 4,5 (+2)": "Vpravo: 4,5 (+2)",
+  "Down: 10-K (-2)": "Dolu: 10-K (-2)",
+  "Left: Ace (side)": "Vlevo: Eso (vedl.)",
+  "Up: 2,3,7 (+1)": "Nahoru: 2,3,7 (+1)",
+  "Right: 4,5,6 (+2)": "Vpravo: 4,5,6 (+2)"
+ }
+}

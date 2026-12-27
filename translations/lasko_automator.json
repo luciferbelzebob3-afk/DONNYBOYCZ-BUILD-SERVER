@@ -1,0 +1,21 @@
+{
+ "repository": "LN4CY/lasko-2519-timer",
+ "revision": "3c6db647a608383300abb6bcba129964040dc672",
+ "license": "MIT",
+ "reviewed": true,
+ "strings": {
+  "Lasko 2519 Timer": "Casovac Lasko 2519",
+  "Start with Fan OFF!": "Zacni s vypnutym!",
+  "Start Automation": "Spustit automatiku",
+  "On Time: %ld min": "Beh: %ld min",
+  "Off Time: %ld min": "Pauza: %ld min",
+  "Made by LN4CY": "Vytvoril LN4CY",
+  "Back/Left to Exit": "Zpet/Vlevo: konec",
+  "State: FAN ON": "Stav: VENT. ZAP",
+  "Time Left: %02ld:%02ld": "Zbyva: %02ld:%02ld",
+  "State: FAN OFF": "Stav: VENT. VYP",
+  "Next ON in: %02ld:%02ld": "Zapne za: %02ld:%02ld",
+  "Back to Stop": "Zpet: stop",
+  "Right: Screen Off": "Vpravo: zhasnout"
+ }
+}

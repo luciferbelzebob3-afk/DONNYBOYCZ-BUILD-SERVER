@@ -1,0 +1,22 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "Team color": "Barva tymu",
+  "Green": "Zelena",
+  "Blue": "Modra",
+  "Name": "Jmeno",
+  "Enter name": "Zadej jmeno",
+  "score: %d": "skore: %d",
+  "LOST! %d": "PROHRA! %d",
+  "x: %u  OK=play tone": "x: %u  OK=hrat ton",
+  "team: %s (%u)": "tym: %s (%u)",
+  "name: %s": "jmeno: %s",
+  "Config": "Nastaveni",
+  "Play": "Hrat",
+  "About": "O aplikaci",
+  "The classic PacMan game on the flipper!.\\n---\\n\\nauthor: @dan1me": "Klasicka hra PacMan na Flipperu!.\\n---\\n\\nautor: @dan1me"
+ }
+}

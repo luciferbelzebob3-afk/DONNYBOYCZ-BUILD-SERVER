@@ -1,0 +1,9 @@
+{
+ "repository": "MrNull1/flipperpose",
+ "revision": "282bf9247d0b7bbf76d829b846b071e7065892fd",
+ "license": "MIT",
+ "reviewed": true,
+ "strings": {
+  "Invalid screen": "Neplatna obrazovka"
+ }
+}

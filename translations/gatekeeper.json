@@ -1,0 +1,31 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "Set master combo": "Nastav hlavni kombo",
+  "Confirm combo": "Potvrd kombinaci",
+  "Repeat the same combo": "Zopakuj stejne kombo",
+  "Enter combo:": "Zadej kombo:",
+  "Wrong combo!": "Spatne kombo!",
+  "Clear": "Smaz",
+  "+ Add Password": "+ Pridat heslo",
+  "Entry name": "Nazev polozky",
+  "< Delete": "< Smazat",
+  "No HID!": "Neni HID!",
+  "Done!": "Hotovo!",
+  "Deploy": "Odeslat",
+  "Delete password?": "Smazat heslo?",
+  "Enter combo to confirm:": "Potvrd zadanim komba:",
+  "Cancel": "Zrusit",
+  "BadUSB text": "Text pro BadUSB",
+  "Select icon": "Vyber ikonu",
+  "Card": "Karta",
+  "Heart": "Srdce",
+  "Key": "Klic",
+  "Lock": "Zamek",
+  "< Skip": "< Preskoc",
+  "Select": "Vybrat"
+ }
+}

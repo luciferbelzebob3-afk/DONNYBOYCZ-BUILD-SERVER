@@ -1,0 +1,31 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "FM tone": "FM ton",
+  "OOK tone": "OOK ton",
+  "RX start error": "Chyba startu RX",
+  "Waiting for signal...": "Cekam na signal...",
+  "</> chan   ^/v threshold": "</> kanal   ^/v prah",
+  "OK clear   hold OK band": "OK smaz   drz OK pasmo",
+  "Morse message": "Morse zprava",
+  "(empty)": "(prazdne)",
+  "TRANSMITTING...": "VYSILAM...",
+  "TX not allowed (region)": "TX zakazan (region)",
+  "TX start error": "Chyba startu TX",
+  "Press OK to write message": "Stiskni OK a napis zpravu",
+  "Back = stop": "Zpet = stop",
+  "OK write   v SOS   ^ set": "OK psat   v SOS   ^ nast",
+  "OK send   v SOS   ^ set": "OK posli   v SOS   ^ nast",
+  "About": "O aplikaci",
+  "Message (OK)": "Zprava (OK)",
+  "Band": "Pasmo",
+  "Channel": "Kanal",
+  "Speed WPM": "Rychlost WPM",
+  "Mode": "Rezim",
+  "Tone": "Ton",
+  "created by Marcopiiit": "vytvoril Marcopiiit"
+ }
+}

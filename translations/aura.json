@@ -1,0 +1,25 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "CC1101 not ready": "CC1101 neni pripraven",
+  "NRF24 not found.": "NRF24 nenalezen.",
+  "AIO board: set the": "AIO deska: prepni",
+  "switch to NRF24.": "prepinac na NRF24.",
+  "433 MHz: remotes": "433 MHz: ovladace",
+  "868 MHz: sensors/alarms": "868 MHz: cidla/alarmy",
+  "no signal": "bez signalu",
+  "Tone on": "Ton zap",
+  "Tone off": "Ton vyp",
+  "ESP32 not responding.": "ESP32 neodpovida.",
+  "switch to ESP32.": "prepinac na ESP32.",
+  "Marauder firmware on?": "Bezi firmware Marauder?",
+  "Scanning networks ...": "Hledam site ...",
+  "See the radio around you": "Uvidis radio kolem sebe",
+  "Use with permission only": "Pouzivej jen s povolenim",
+  "Locator (Sub-GHz)": "Zamereni (Sub-GHz)",
+  "Language: English": "Jazyk: Cesky"
+ }
+}

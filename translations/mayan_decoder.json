@@ -1,0 +1,15 @@
+{
+ "repository": "RogerF5-Security/Mayan_decoder",
+ "revision": "8b927d6218b21344c958c06978266a104282f856",
+ "license": "MIT",
+ "reviewed": true,
+ "strings": {
+  "Mayan Decoder": "Maysky dekoder",
+  "OK Start   Back Exit": "OK Start   Zpet Konec",
+  "B Exit": "B Konec",
+  "Arrows +/-   OK Input": "Sipky +/-   OK Zadat",
+  "Enter Number": "Zadej cislo",
+  "L/R Digit   U/D +/-": "L/P cifra   N/D +/-",
+  "OK Save   Back Cancel": "OK Ulozit  Zpet Zrusit"
+ }
+}

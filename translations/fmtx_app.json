@@ -1,0 +1,27 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "Europe": "Evropa",
+  "Japan": "Japonsko",
+  "Set frequency & transmit": "Nalad a vysilej",
+  "audio via I2C": "zvuk pres I2C",
+  "[ Configure ]": "[ Nastavit ]",
+  "Select Region": "Vyber region",
+  "Set Frequency": "Nastav frekvenci",
+  "Freq: %.1f MHz": "Frekv: %.1f MHz",
+  "L:Back": "L:Zpet",
+  "U/D:Set": "U/D:Men",
+  "OK:Next": "OK:Dal",
+  "Init Status": "Stav startu",
+  "Initializing...": "Inicializuji...",
+  "[ Start Init ]": "[ Spustit ]",
+  "Ready": "Hotovo",
+  "Press OK to start": "Stiskni OK",
+  "Scanning I2C...": "Hledam na I2C...",
+  "No KT0803 found!Connect module (SCL/SDA)": "KT0803 nenalezen!Pripoj modul (SCL/SDA)",
+  "I2C write failed!Check wiring": "Chyba zapisu I2C!Over kabely"
+ }
+}

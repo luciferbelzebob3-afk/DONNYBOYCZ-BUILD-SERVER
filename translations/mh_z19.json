@@ -1,0 +1,14 @@
+{
+ "repository": "meshchaninov/flipper-zero-mh-z19",
+ "revision": "6120a542290469ab81b1691fad5cbcb709ff0172",
+ "license": "MIT",
+ "reviewed": true,
+ "strings": {
+  "5V on GPIO must be\\nenabled, or USB must\\nbe connected.": "Zapni 5V na GPIO\\nnebo pripoj\\nUSB.",
+  "Connect sensor MH-Z19 to pins:\\n5V -> 1\\nGND -> 8\\nPWM -> 3\\nPress ": "Pripoj MH-Z19 na piny:\\n5V -> 1\\nGND -> 8\\nPWM -> 3\\nStiskni ",
+  "center button...": "stred. tlacitko...",
+  "it's OK!": "je to OK!",
+  "Not good!": "Neni dobre!",
+  "It's OK!": "Je to OK!"
+ }
+}

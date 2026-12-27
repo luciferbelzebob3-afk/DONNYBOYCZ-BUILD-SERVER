@@ -1,0 +1,23 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "Connect Si4703": "Pripoj Si4703",
+  "Connect TEA5767": "Pripoj TEA5767",
+  "Searching for device...": "Hledam zarizeni...",
+  "MUTE": "TICHO",
+  "Seeking >>": "Ladim >>",
+  "<< Seeking": "<< Ladim",
+  "Preset %d": "Predvolba %d",
+  "No station found": "Stanice nenalezena",
+  "Hold OK to save a preset": "Podrz OK pro predvolbu",
+  "Volume %d/%d": "Hlasitost %d/%d",
+  "Preset removed": "Predvolba smazana",
+  "Preset saved": "Predvolba ulozena",
+  "Presets full": "Predvolby plne",
+  "Forced mono": "Vynucene mono",
+  "Stereo allowed": "Stereo povoleno"
+ }
+}

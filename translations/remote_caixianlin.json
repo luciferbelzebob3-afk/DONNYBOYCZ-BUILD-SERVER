@@ -1,0 +1,24 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "Shock": "Vyboj",
+  "Vibrate": "Vibrace",
+  "Beep": "Pipnuti",
+  "Station ID:": "ID stanice:",
+  "Station ID: %d": "ID stanice: %d",
+  "Channel: %d": "Kanal: %d",
+  "Listen for Remote": "Cekat na ovladac",
+  "Done": "Hotovo",
+  "Listening": "Poslouchani",
+  "Queue:": "Fronta:",
+  "OK=Apply Back=Stop V=Rst": "OK=Pouzit Zpet=Stop V=Rst",
+  "Waiting for signal...": "Cekam na signal...",
+  "Back=Stop": "Zpet=Stop",
+  "Strength: %d": "Sila: %d",
+  "[ Transmitting! ]": "[ Vysilani! ]",
+  "[ Hold OK to transmit ]": "[ Drzte OK: vysilat ]"
+ }
+}

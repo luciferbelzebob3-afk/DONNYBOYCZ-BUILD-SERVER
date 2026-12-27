@@ -1,0 +1,20 @@
+{
+ "repository": "2p4g0/flipper-uart-logger",
+ "revision": "80f58139b460ed72958ec2855fb6cb7c9a2ef123",
+ "license": "MIT",
+ "reviewed": true,
+ "strings": {
+  "App data": "Data app",
+  "SD root": "Koren SD",
+  "PAUSE": "PAUZA",
+  "SD ERR": "CHYBA SD",
+  "NO FILE": "BEZ SOUB",
+  "Log folder name": "Nazev slozky logu",
+  "Baudrate": "Rychlost",
+  "Pins TX/RX": "Piny TX/RX",
+  "Mode": "Rezim",
+  "Save in": "Ulozit do",
+  "Folder": "Slozka",
+  "Start": "Spustit"
+ }
+}

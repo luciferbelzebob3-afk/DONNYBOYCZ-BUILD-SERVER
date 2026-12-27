@@ -1,0 +1,20 @@
+{
+ "repository": "pinkpwningclub/flipperTrack",
+ "revision": "66f7692ebf2fb5926846ad16954d3d670e1de25c",
+ "license": "MIT",
+ "reviewed": true,
+ "strings": {
+  "[OK]%s  [>]Type:%s": "[OK]%s  [>]Psani:%s",
+  "ON": "ZAP",
+  "Mouse:%lus  Tab:%lus": "Mys:%lus  Tab:%lus",
+  "Type: ~%lus": "Psani: ~%lus",
+  "Hold Back: exit": "Drz Zpet: konec",
+  "Mouse (%+d,%+d)": "Mys (%+d,%+d)",
+  "%s+Tab sent": "%s+Tab poslan",
+  "Typed %d chars (+BS)": "Napsano %d znaku (+BS)",
+  "Starting...": "Spoustim...",
+  "Running": "Bezi",
+  "Mode: %s": "Rezim: %s",
+  "Typing: %s": "Psani: %s"
+ }
+}

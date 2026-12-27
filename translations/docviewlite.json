@@ -1,0 +1,31 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "Internal error: NULL model": "Vnitrni chyba: NULL model",
+  "Error: NULL model": "Chyba: NULL model",
+  "Loading file...": "Nacitam soubor...",
+  "No content to display": "Neni co zobrazit",
+  "Failed to load file": "Soubor nelze nacist",
+  "Small": "Male",
+  "Medium": "Stredni",
+  "Large": "Velke",
+  "Off": "Vyp",
+  "On": "Zap",
+  "Browse Files": "Prochazet soubory",
+  "Settings": "Nastaveni",
+  "About": "O aplikaci",
+  "Font Size": "Velikost pisma",
+  "Word Wrap": "Zalamovani",
+  "Version 0.1\\n": "Verze 0.1\\n",
+  "--Made by: C0d3-5t3w--\\n": "--Autor: C0d3-5t3w--\\n",
+  "A simple document viewer\\n": "Jednoduchy prohlizec\\n",
+  "for Flipper Zero.\\n\\n": "pro Flipper Zero.\\n\\n",
+  "Controls:\\n": "Ovladani:\\n",
+  "Up/Down: Scroll line by line\\n": "Nahoru/Dolu: po radcich\\n",
+  "Left/Right: Page up/down\\n": "Vlevo/Vpravo: po strankach\\n",
+  "Back: Return to menu": "Zpet: navrat do menu"
+ }
+}

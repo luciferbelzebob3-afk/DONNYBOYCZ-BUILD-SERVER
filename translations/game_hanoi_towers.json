@@ -1,0 +1,20 @@
+{
+ "repository": "AlexTaran/flipperzero",
+ "revision": "016307aaea59ac6776b6dbc3f5557d9b06ef0042",
+ "license": "MIT",
+ "reviewed": true,
+ "strings": {
+  "New Game": "Nova hra",
+  "Exit": "Konec",
+  "Continue": "Pokracovat",
+  "Save & Exit": "Ulozit a konec",
+  "Hanoi Towers game": "Hanojske veze",
+  "Move tower to another stick,": "Presun vez na jiny kolik,",
+  "putting only small disks on big.": "mensi disky jen na vetsi.",
+  "Press any key": "Stiskni klavesu",
+  "Total moves: %d": "Tahu celkem: %d",
+  "Min possible moves: %d": "Nejmene tahu: %d",
+  "Level Passed!": "Uroven hotova!",
+  "You finished the game!": "Hru jsi dokoncil!"
+ }
+}

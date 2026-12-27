@@ -1,0 +1,14 @@
+{
+ "repository": "w84death/morse-master",
+ "revision": "f6028bcfcbe6f14e94e6c4684db45759d11cc1b1",
+ "license": "MIT",
+ "reviewed": true,
+ "strings": {
+  "Learn": "Ucit se",
+  "Practice": "Trenink",
+  "OK or LEFT: dot": "OK/VLEVO: tecka",
+  "Long press: dash": "Podrzeni: carka",
+  "RIGHT: Clear input": "VPRAVO: Vymazat",
+  "UP/DOWN: Volume": "NAHORU/DOLU: Hlas."
+ }
+}

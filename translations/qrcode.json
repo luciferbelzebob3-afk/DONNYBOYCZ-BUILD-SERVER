@@ -1,0 +1,11 @@
+{
+ "repository": "bmatcuk/flipperzero-qrcode",
+ "revision": "64135f4d511be1b4acf633da08f2447758aa00a4",
+ "license": "MIT",
+ "reviewed": true,
+ "strings": {
+  "Loading...": "Nacitam...",
+  "Could not load qrcode.": "Nelze nacist QR kod.",
+  "Message is too long.": "Zprava moc dlouha."
+ }
+}

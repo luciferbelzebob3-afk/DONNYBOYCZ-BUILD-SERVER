@@ -1,0 +1,11 @@
+{
+ "repository": "xMasterX/all-the-plugins",
+ "revision": "1066d17ad1e8fbf75cea5c6612d79ba539ec8a33",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "You win: $%.2f!": "Vyhra: $%.2f!",
+  "You lose ;(": "Prohra ;(",
+  "Spin": "Tocit"
+ }
+}

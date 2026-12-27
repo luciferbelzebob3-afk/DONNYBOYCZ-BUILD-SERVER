@@ -1,0 +1,27 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "Block write failed": "Zapis bloku selhal",
+  "UID write failed": "Zapis UID selhal",
+  "Restore factory UID failed": "Obnova UID selhala",
+  "Card lost after UID restore": "Karta po obnove UID pryc",
+  "Block write failed (special)": "Chyba zapisu bloku (spec)",
+  "Target UID write failed": "Zapis ciloveho UID selhal",
+  "Card inventory failed": "Karta nenalezena",
+  "Save UID failed": "Ulozeni UID selhalo",
+  "Write NFC File": "Zapsat NFC soubor",
+  "Save Special UID": "Ulozit spec. UID",
+  "Write Special": "Zapsat spec.",
+  "Write Special (no UID saved)": "Zapsat spec. (chybi UID)",
+  "About": "O aplikaci",
+  "No special UID saved!\\nUse 'Save Special UID' first.": "Spec. UID neni ulozeno!\\nPouzij 'Ulozit spec. UID'.",
+  "ISO15693 magic card writer\\nSLI / SLIX-L / Special": "Zapis ISO15693 magic karet\\nSLI / SLIX-L / Special",
+  "Approach card\\nto save UID...": "Priloz kartu\\npro ulozeni UID...",
+  "Approach card\\nto Flipper...": "Priloz kartu\\nk Flipperu...",
+  "UID saved:\\n%02X %02X %02X %02X\\n%02X %02X %02X %02X": "UID ulozeno:\\n%02X %02X %02X %02X\\n%02X %02X %02X %02X",
+  "Card written successfully": "Karta uspesne zapsana"
+ }
+}

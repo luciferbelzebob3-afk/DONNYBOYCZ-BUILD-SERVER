@@ -1,0 +1,14 @@
+{
+ "repository": "xMasterX/all-the-plugins",
+ "revision": "1066d17ad1e8fbf75cea5c6612d79ba539ec8a33",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "New script name": "Nazev skriptu",
+  "Edit input buffer": "Uprav vstup",
+  "New": "Novy",
+  "Open": "Otevrit",
+  "FlipperBrainfuck\\n\\nAn F0 brainfuck intepretor\\nBy github.com/Nymda": "FlipperBrainfuck\\n\\nInterpret brainfucku F0\\nOd github.com/Nymda",
+  "SAVED": "ULOZENO"
+ }
+}

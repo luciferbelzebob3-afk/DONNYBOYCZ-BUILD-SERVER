@@ -1,0 +1,26 @@
+{
+ "repository": "flipperdevices/flipperzero-good-faps",
+ "revision": "55328b486971e49078a955a7c086e4463fa6843b",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "Disconnect from\\nPC or phone to\\nuse this function.": "Odpoj od PC\\nnebo telefonu pro\\ntuto funkci.",
+  "Information": "Informace",
+  "Version: %s\\n": "Verze: %s\\n",
+  "Developed by: %s\\n": "Autor: %s\\n",
+  "Description": "Popis",
+  "CMSIS-DAP debugger\\nbased on Free-DAP\\nThanks to Alex Taradov\\n\\n": "CMSIS-DAP debugger\\nna bazi Free-DAP\\nDiky Alex Taradov\\n\\n",
+  "Supported protocols:\\n": "Podporovane protokoly:\\n",
+  "No": "Ne",
+  "Yes": "Ano",
+  "SWC SWD Pins": "Piny SWC SWD",
+  "UART Pins": "Piny UART",
+  "Swap TX RX": "Prohodit TX RX",
+  "Help and Pinout": "Napoveda a piny",
+  "About": "O aplikaci",
+  "Config": "Nastav",
+  "DAP Link V1 Connected": "DAP Link V1 pripojen",
+  "DAP Link V2 Connected": "DAP Link V2 pripojen",
+  "DAP Link Connected": "DAP Link pripojen"
+ }
+}

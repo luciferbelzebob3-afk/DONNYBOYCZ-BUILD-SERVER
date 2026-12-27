@@ -1,0 +1,25 @@
+{
+ "repository": "xMasterX/all-the-plugins",
+ "revision": "1066d17ad1e8fbf75cea5c6612d79ba539ec8a33",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "Royal Flush": "Kral. postupka",
+  "Straight Flush": "Cista postupka",
+  "Four of a Kind": "Ctverice",
+  "Full House": "Full house",
+  "Flush": "Barva",
+  "Straight": "Postupka",
+  "Three of a Kind": "Trojice",
+  "Two Pair": "Dva pary",
+  "Pair": "Par",
+  "Nothing": "Nic",
+  "Bet:%d": "Sazka:%d",
+  "<*> Place Bet": "<*> Vsadit",
+  "Pot:%d": "Bank:%d",
+  "<*> Select Hold": "<*> Vyber drzene",
+  "You have run out of money!": "Dosly ti penize!",
+  "At one point, you had": "V jednu chvili jsi mel",
+  "%d dollars": "%d dolaru"
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "repository": "bmstr-ru/furious-birds",
+ "revision": "79a8506a7b42c0ad96833b82bf65f44b0005b9b4",
+ "license": "MIT",
+ "reviewed": true,
+ "strings": {
+  "No more attempts!": "Dosly pokusy!",
+  "Your score: %ld": "Tve skore: %ld",
+  "score: %ld": "skore: %ld",
+  "level: %ld": "uroven: %ld",
+  "attempts: %d": "pokusy: %d",
+  "New game": "Nova hra",
+  "About": "Info",
+  "Exit": "Konec",
+  "Well-known birds and pigs game. Aim the bird on pigs and catch them all in three attempts\\n\\nauthor: @bmstr-ru\\nhttps://github.com/bmstr-ru/furious-birds": "Znama hra o ptacich a prasatech. Zamir ptaka na prasata a chyt je vsechny na tri pokusy\\n\\nautor: @bmstr-ru\\nhttps://github.com/bmstr-ru/furious-birds"
+ }
+}

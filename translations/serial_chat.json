@@ -1,0 +1,28 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "Version: 1.0\\n": "Verze: 1.0\\n",
+  "Developer:\\n": "Vyvojar:\\n",
+  "UART chat application\\n": "UART chatovaci aplikace\\n",
+  "for Flipper Zero\\n": "pro Flipper Zero\\n",
+  "Press Back to return": "Zpet tlacitkem Back",
+  "Start Chat": "Spustit chat",
+  "Settings": "Nastaveni",
+  "8 bits": "8 bitu",
+  "9 bits": "9 bitu",
+  "None": "Zadna",
+  "Even": "Suda",
+  "Odd": "Licha",
+  "2 bits": "2 bity",
+  "Baudrate": "Rychlost",
+  "Data Width": "Datove bity",
+  "Parity": "Parita",
+  "Stop Bits": "Stop bity",
+  "Enter message:": "Zadej zpravu:",
+  "No messages yet": "Zatim zadne zpravy",
+  "OK:Type Back:Menu": "OK:Psat Zpet:Menu"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "Team color": "Barva tymu",
+  "Green": "Zelena",
+  "Blue": "Modra",
+  "Name": "Jmeno",
+  "Enter name": "Zadej jmeno",
+  "LEFT/RIGHT to change x": "VLEVO/VPRAVO meni x",
+  "x: %u  OK=play tone": "x: %u  OK=ton",
+  "team: %s (%u)": "tym: %s (%u)",
+  "name: %s": "jmeno: %s",
+  "Play": "Hrat",
+  "This is a sample application.\\n---\\nReplace code and message\\nwith your content!\\n\\nauthor: @codeallnight\\nhttps://discord.com/invite/NsjCvqwPAd\\nhttps://youtube.com/@MrDerekJamison": "Toto je ukazkova aplikace.\\n---\\nNahrad kod a zpravu\\nsvym obsahem!\\n\\nautor: @codeallnight\\nhttps://discord.com/invite/NsjCvqwPAd\\nhttps://youtube.com/@MrDerekJamison"
+ }
+}

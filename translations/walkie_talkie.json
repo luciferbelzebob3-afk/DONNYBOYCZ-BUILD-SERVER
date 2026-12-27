@@ -1,0 +1,26 @@
+{
+ "repository": "coolshrimp/flipperzero-walkie-talkie",
+ "revision": "843e8785ffc09bc3d70c57eaac137f62eef8e368",
+ "license": "MIT",
+ "reviewed": true,
+ "strings": {
+  "Menu": "Nabidka",
+  "Listen Now": "Poslouchat",
+  "Settings": "Nastaveni",
+  "FRS List": "Seznam FRS",
+  "About": "O aplikaci",
+  "SCAN DN": "SKEN DOLU",
+  "ACTIVE": "AKTIVNI",
+  "MUTED": "ZTLUMENO",
+  "LISTENING": "POSLECH",
+  "%c Auto-Squelch: %s": "%c Auto-squelch: %s",
+  "ON": "ZAP",
+  "OFF": "VYP",
+  "%c Sensitivity: %.0f dB": "%c Citlivost: %.0f dB",
+  "  [< >] adjust  [OK] reset": "  [< >] zmena  [OK] reset",
+  "FRS Channel Monitor": "Monitor kanalu FRS",
+  "Subchannels are labels": "Subkanaly jsou popisky",
+  "No CTCSS/DCS decode": "Bez dekodu CTCSS/DCS",
+  "by coolshrimp": "od coolshrimp"
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "repository": "evillero/roman_decoder",
+ "revision": "b83e96e71a8db5d5fb5bbb8bb173444d75661ad3",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "Invalid!": "Neplatne!",
+  "Invalid": "Neplatne"
+ }
+}

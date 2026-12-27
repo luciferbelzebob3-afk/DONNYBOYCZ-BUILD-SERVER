@@ -1,0 +1,13 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "Unknown": "Nezname",
+  "-- Battery Utilization": "-- Vyuziti baterie",
+  "%1.1fk Battery Utilization": "%1.1fk vyuziti baterie",
+  "%3.f%% Battery Utilization": "%3.f%% vyuziti baterie",
+  "Connect an iPhone now!": "Ted pripoj iPhone!"
+ }
+}

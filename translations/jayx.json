@@ -1,0 +1,27 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "by ": "od ",
+  "Protocol v%u - scroll specs": "Protokol v%u - posun dolu",
+  "Bluetooth is still": "Bluetooth je stale",
+  "in development": "ve vyvoji",
+  "Check GitHub": "Sleduj GitHub",
+  "for updates": "kvuli novinkam",
+  "OK start  Back exit": "OK start  Zpet konec",
+  "USB - waiting...": "USB - cekam...",
+  "Select a link": "Vyber spojeni",
+  "Desktop": "Plocha",
+  "No FPS signal": "Zadny signal FPS",
+  "RTSS + focus game": "RTSS + hra v popredi",
+  "NETWORK": "SIT",
+  "SYSTEM INFO": "O SYSTEMU",
+  "Collecting": "Sbiram",
+  "Run pc_agent on PC": "Spust pc_agent na PC",
+  "Connection lost": "Spojeni ztraceno",
+  "Waiting for PC...": "Cekam na PC...",
+  "Back to exit": "Zpet = konec"
+ }
+}

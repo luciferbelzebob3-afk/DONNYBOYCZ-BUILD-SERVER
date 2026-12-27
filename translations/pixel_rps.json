@@ -1,0 +1,9 @@
+{
+ "repository": "xantopren/rock-paper-scissors",
+ "revision": "fffa4ea5233e1c56c18952b357ab34f409a9cf7d",
+ "license": "MIT",
+ "reviewed": true,
+ "strings": {
+  "PLAY": "HRAT"
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "PayTo Wallets": "Penezenky PayTo",
+  "Enter wallet": "Zadat penezenku",
+  "Scan NFC": "Nacist NFC",
+  "Manually": "Rucne",
+  "Scanning NFC": "Nacitam NFC",
+  "Streaming NFC:": "Vysilam NFC:",
+  "NFC unavailable": "NFC nedostupne",
+  "Invalid PayTo URI": "Neplatne PayTo URI",
+  "Wallet name (optional)": "Nazev (volitelne)",
+  "Stream NFC": "Vysilat NFC",
+  "Show Wallet": "Ukazat penezenku",
+  "Remove": "Smazat",
+  "URI too long for NFC": "URI je moc dlouhe",
+  "NFC data unavailable": "NFC data nedostupna",
+  "Not enough memory": "Malo pameti",
+  "NFC listener unavailable": "NFC prijem nedostupny",
+  "Enter currency/address": "Zadej menu/adresu",
+  "Save unnamed": "Ulozit bez nazvu",
+  "Add name": "Pridat nazev",
+  "Discard": "Zahodit"
+ }
+}

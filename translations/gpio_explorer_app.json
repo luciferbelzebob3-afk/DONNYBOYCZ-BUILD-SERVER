@@ -1,0 +1,16 @@
+{
+ "repository": "EvgeniGenchev07/gpio_explorer",
+ "revision": "a1e00e3f97e5f3981e86f3e5701164eb4c78fd5c",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "RGB Light": "RGB svetlo",
+  "GPIO Reader": "Ctecka GPIO",
+  "Press < or > to change the color": "< nebo > zmeni barvu",
+  "Press Ok to %s": "OK = %s",
+  "Start": "Spustit",
+  "Pin state: %s": "Stav pinu: %s",
+  "LOW": "NIZKY",
+  "Press < or > to change the pin": "< nebo > zmeni pin"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "repository": "xMasterX/all-the-plugins",
+ "revision": "fec1f9e7ea070bf46264eebae2fe14dad7719e64",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "Settings": "Nastaveni",
+  "UART - Transmit": "UART - Vysilani",
+  "UART - Receive": "UART - Prijem",
+  "GND (Ground)": "GND (Zem)",
+  "INPUT": "VSTUP",
+  "OUTPUT": "VYSTUP",
+  "TRUE": "PRAVDA",
+  "FALSE": "NEPRAVDA",
+  "Mode": "Rezim",
+  "Value": "Hodnota"
+ }
+}

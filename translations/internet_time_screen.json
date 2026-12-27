@@ -1,0 +1,21 @@
+{
+ "repository": "sureserverman/internet-time-screen",
+ "revision": "f31a05f75907dc92e23794a9c16a1e3e5c5b6024",
+ "license": "MIT",
+ "reviewed": true,
+ "strings": {
+  "Back cancel  LongOK demo": "Zpet zrusit  drzOK demo",
+  "OK: Start sync": "OK: Spustit sync",
+  "Up/Dn  L/R  Back save": "Nah/Dol L/P Zpet uloz",
+  "On": "Zap",
+  "Off": "Vyp",
+  "Demo fail": "Demo chyba",
+  "RTC set (fixture)": "RTC nastaven (test)",
+  "bad convert": "vadny prevod",
+  "Listening C0": "Posloucham C0",
+  "bits 0/59": "bity 0/59",
+  "Synced": "Sladeno",
+  "Bad frame": "Vadny ramec",
+  "bits %u/59": "bity %u/59"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "repository": "WolfRorDev/Net-Calculator-for-Flipper-Zero",
+ "revision": "ae8088442a402f0f75700e9a9927fb64023b3c21",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "No subnet requests.\\n": "Zadne podsite.\\n",
+  "Add host counts first.": "Nejdriv zadej hosty.",
+  "Parent: ": "Nadraz.: ",
+  "#%u: invalid host count\\n": "#%u: spatny pocet hostu\\n",
+  "#%u: %lu hosts\\n": "#%u: %lu hostu\\n",
+  "OVERFLOW\\n": "PRETECENI\\n",
+  "#%u  hosts:%lu  /%u\\n": "#%u  hostu:%lu  /%u\\n",
+  "IP octet %u/4": "Oktet IP %u/4",
+  "IP octet 1/4": "Oktet IP 1/4",
+  "Parent prefix /8..30": "Nadraz. prefix /8..30",
+  "Limit reached:\\n": "Dosazen limit:\\n",
+  "16 subnet requests.": "16 podsiti.",
+  "Required usable hosts": "Potrebny pocet hostu",
+  "Requests: OK=delete": "Pozadavky: OK=smazat",
+  "%u: %lu hosts": "%u: %lu hostu",
+  "Net Calculator": "Sitova kalkulacka",
+  "Requests: %u": "Pozadavky: %u",
+  "Add host request": "Pridat podsit",
+  "Calculate": "Spocitat"
+ }
+}

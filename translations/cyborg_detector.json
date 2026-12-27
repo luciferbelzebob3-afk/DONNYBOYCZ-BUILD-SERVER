@@ -1,0 +1,10 @@
+{
+ "repository": "RocketGod-git/Flipper-Zero-Cyborg-Detector",
+ "revision": "62bf86337f15a4d9618af33f8445af6e98851b6d",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "CYBORG DETECTOR": "DETEKTOR KYBORGU",
+  "Scanning...": "Vyhledavam..."
+ }
+}

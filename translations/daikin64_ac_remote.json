@@ -1,0 +1,25 @@
+{
+ "repository": "mrcalifornium/flipperzero-daikin64-ac-remote",
+ "revision": "e5f0d882efdd4d8cc5f5cde26599dd2288158726",
+ "license": "MIT",
+ "reviewed": true,
+ "strings": {
+  "COOL": "CHLAD",
+  "HEAT": "TOPI",
+  "DRY": "SUSI",
+  "FAN": "VENT",
+  "LOW": "MIN",
+  "MED": "STR",
+  "HIGH": "MAX",
+  "QUIET": "TICHO",
+  "SEND": "VYSL",
+  "MODE": "REZIM",
+  "FUNCS": "FUNKCE",
+  "SLEEP": "SPANEK",
+  "SWING": "KYVANI",
+  "ON": "ZAP",
+  "SET": "NAST",
+  "OFF": "VYP",
+  "FAVS": "OBLIB"
+ }
+}

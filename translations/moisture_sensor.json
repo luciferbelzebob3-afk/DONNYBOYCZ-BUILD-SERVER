@@ -1,0 +1,21 @@
+{
+ "repository": "smallwat3r/flipperzero-moisture-sensor",
+ "revision": "492098ba7d229fe52ea011ee6753ae957f0ed805",
+ "license": "MIT",
+ "reviewed": true,
+ "strings": {
+  "Dry (ADC)": "Sucho (ADC)",
+  "Wet (ADC)": "Mokro (ADC)",
+  "Reset Defaults": "Obnovit vychozi",
+  "Save": "Ulozit",
+  "Defaults restored!": "Vychozi obnoveny!",
+  "Save failed!": "Ulozeni selhalo!",
+  "Saved!": "Ulozeno!",
+  "Very Dry": "Velmi sucho",
+  "Moist": "Vlhko",
+  "Very Wet": "Velmi mokro",
+  "No Sensor": "Neni cidlo",
+  "Connect to pin 16": "Pripoj na pin 16",
+  "Moisture Sensor": "Cidlo vlhkosti"
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "repository": "xMasterX/all-the-plugins",
+ "revision": "8de80ce513fcf5a9735b9f3e6713268bf9e4397f",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "Focusing...": "Soustredeni...",
+  "Short Break...": "Kratka pauza...",
+  "Long Break...": "Dlouha pauza...",
+  "Focus": "Prace",
+  "Short Break": "Kratka pauza",
+  "Long Break": "Dlouha pauza",
+  "Settings": "Nastaveni",
+  "What's up?": "Co je?",
+  "Slide": "Posun",
+  "Once": "Jednou",
+  "Naggy": "Otravne",
+  "Flash": "Blik",
+  "Vibrate": "Vibrace",
+  "Beep soft": "Pip tise",
+  "Beep loud": "Pip hlasite",
+  "Focus:": "Prace:",
+  "Short Break:": "Kratka p.:",
+  "Long Break:": "Dlouha p.:",
+  "Buzz Mode:": "Upozorneni:",
+  "Save": "Ulozit",
+  "Back": "Zpet",
+  "Guide": "Navod",
+  "Stats": "Statist.",
+  "Resume": "Dal"
+ }
+}

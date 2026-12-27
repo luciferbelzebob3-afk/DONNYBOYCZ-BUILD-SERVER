@@ -1,0 +1,23 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "Layout: Landscape (small)": "Vzhled: Na sirku (maly)",
+  "Layout: Landscape (big)": "Vzhled: Na sirku (velky)",
+  "Layout: Landscape (full)": "Vzhled: Na sirku (plny)",
+  "Layout: Portrait =>": "Vzhled: Na vysku =>",
+  "Layout: Portrait <=": "Vzhled: Na vysku <=",
+  "Layout: ???": "Vzhled: ???",
+  "Speed: 1x": "Rychlost: 1x",
+  "Speed:  2x": "Rychlost:  2x",
+  "Speed:   4x (max)": "Rychlost: 4x (max)",
+  "Speed ??x": "Rychlost ??x",
+  "Close": "Zavrit",
+  "Save": "Ulozit",
+  "Save & Exit": "Ulozit+ven",
+  "No ROM": "Chybi ROM",
+  "Halted": "Zastaveno"
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "VL6180X Distance Sensor": "VL6180X mereni delky",
+  "No VL6180X Found": "VL6180X nenalezen",
+  "Address: %02X": "Adresa: %02X",
+  "Distance: %d mm": "Vzdalenost: %d mm",
+  "Model = %02X.%02X, Module = %02X.%02X": "Model = %02X.%02X, Modul = %02X.%02X"
+ }
+}

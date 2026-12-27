@@ -1,0 +1,20 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "New Game": "Nova hra",
+  "Exit": "Konec",
+  "Continue": "Pokracovat",
+  "Save & Exit": "Ulozit a konec",
+  "Hanoi Towers game": "Hanojske veze",
+  "Move tower to another stick,": "Presun vez na jiny kolik,",
+  "putting only small disks on big.": "mensi disky jen na vetsi.",
+  "Press any key": "Stiskni klavesu",
+  "Total moves: %d": "Tahu celkem: %d",
+  "Min possible moves: %d": "Nejmene tahu: %d",
+  "Level Passed!": "Uroven hotova!",
+  "You finished the game!": "Hru jsi dokoncil!"
+ }
+}

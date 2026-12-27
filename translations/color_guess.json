@@ -1,0 +1,19 @@
+{
+ "repository": "leedave/flipper-zero-color-guess",
+ "revision": "448aac8416686eb43a4e54e9ee784243c32a0615",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "Play Game": "Hrat",
+  "OFF": "VYP",
+  "Vibro/Haptic:": "Vibrace:",
+  "See your color here": "Ukazat barvu",
+  "You won!!": "Vyhra!!",
+  "New Round": "Nove kolo",
+  "Time spent:": "Cas:",
+  "You are this close:": "Jste takto blizko:",
+  "Guess this color": "Hadat barvu",
+  "Guess the color": "Uhodni barvu",
+  "on Flipper's LED": "na LED Flipperu"
+ }
+}

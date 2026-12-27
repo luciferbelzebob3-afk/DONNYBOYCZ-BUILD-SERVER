@@ -1,0 +1,25 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "Data successfully writen to %s": "Data zapsana do %s",
+  "Failed to write to %s": "Zapis do %s selhal",
+  "Direct to tag": "Primo na tag",
+  "About": "O aplikaci",
+  "Sector %d Key B: %02X %02X %02X %02X %02X %02X": "Sektor %d klic B: %02X %02X %02X %02X %02X %02X",
+  "Reading...": "Ctu...",
+  "Card lost...": "Karta pryc...",
+  "Wrong tag": "Spatny tag",
+  "UID extracted: %02X %02X %02X %02X": "UID nacteno: %02X %02X %02X %02X",
+  "Apply MiZip\\n  tag to the\\n      back": "Priloz MiZip\\n  tag na\\n      zada",
+  "Don't move!": "Nehybej!",
+  "Tag lost...": "Tag ztracen...",
+  "Previous balance:  %d.%02d E\\nCurrent balance: %d.%02d E\\nPress back to write": "Predchozi:  %d.%02d E\\nNyni: %d.%02d E\\nZpet = zapsat",
+  "Original balance:  %d.%02d E\\nNew balance: %d.%02d E\\nPress back to write": "Puvodni:  %d.%02d E\\nNovy: %d.%02d E\\nZpet = zapsat",
+  "No MiZip data found": "Zadna MiZip data",
+  "File isn't MIFARE Classic": "Neni to MIFARE Classic",
+  "Saved": "Ulozeno"
+ }
+}

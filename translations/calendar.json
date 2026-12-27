@@ -1,0 +1,21 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "Su   Mo   Tu   We   Th   Fr   Sa": "Ne   Po   Ut   St   Ct   Pa   So",
+  "Jan": "Led",
+  "Feb": "Uno",
+  "Mar": "Bre",
+  "Apr": "Dub",
+  "May": "Kve",
+  "Jun": "Cvn",
+  "Jul": "Cvc",
+  "Aug": "Srp",
+  "Sep": "Zar",
+  "Oct": "Rij",
+  "Nov": "Lis",
+  "Dec": "Pro"
+ }
+}

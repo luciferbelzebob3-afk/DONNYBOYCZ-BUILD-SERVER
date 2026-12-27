@@ -1,0 +1,15 @@
+{
+ "repository": "kamylwnb/FlipTok_Live_Chat",
+ "revision": "ec66a72c550a8ac12ce296a32794499d395ebfc2",
+ "license": "MIT",
+ "reviewed": true,
+ "strings": {
+  "Live Chat": "Zivy chat",
+  "Waiting for": "Cekam na",
+  "connection...": "pripojeni...",
+  "Connection lost": "Spojeni ztraceno",
+  "Reconnecting...": "Pripojuji znovu...",
+  "FlipTok Live Chat": "FlipTok zivy chat",
+  "No messages yet...": "Zatim zadne zpravy..."
+ }
+}

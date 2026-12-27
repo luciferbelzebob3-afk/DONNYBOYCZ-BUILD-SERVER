@@ -1,0 +1,19 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "Dump...": "Vypis...",
+  "Load...": "Nacist...",
+  "8b regs": "8b reg",
+  "2B regs": "2B reg",
+  "Enter dump filename:": "Nazev souboru vypisu:",
+  "I2C Devices:": "Zarizeni I2C:",
+  "Use 3.3V": "Jen 3.3V",
+  "Addr 0x%02x": "Adr 0x%02x",
+  "Regs:": "Reg:",
+  "Bits:": "Bity:",
+  "More:": "Vice:"
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "repository": "NaejEL/flipperzero-i2ctools",
+ "revision": "51e0d451e25fab4b229ff020747c939e8f27d786",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "Wiring: ": "Piny: ",
+  "Only use 3v3 levels": "Pouze 3v3 urovne",
+  "Peripherals Found: %d": "Nalezeno zarizeni: %d",
+  "Scan": "Sken",
+  "No peripherals found": "Nic nenalezeno",
+  "Send": "Posli",
+  "Value: ": "Data: ",
+  "Result: ": "Odpov.: ",
+  "Start": "Spustit",
+  "Stop": "Zastavit",
+  "Nothing Recorded": "Nic nezachyceno",
+  "Frame: ": "Ramec: ",
+  "Write": "Zapis",
+  "Read": "Cteni"
+ }
+}
