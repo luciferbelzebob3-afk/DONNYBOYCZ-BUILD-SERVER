@@ -1,0 +1,29 @@
+{
+ "repository": "stevenquinn/flipper-8-ball",
+ "revision": "356af387c6889daf245856f314427102ecddb630",
+ "license": "MIT",
+ "device_tested": false,
+ "strings": {
+  "Yes, definitely": "Urcite ano",
+  "Without a doubt": "Bezpochyby",
+  "As I see it, yes": "Podle me ano",
+  "Most likely": "Nejspis ano",
+  "Outlook good": "Vypada to dobre",
+  "Yes": "Ano",
+  "Signs point yes": "Vse rika ano",
+  "Reply hazy": "Je to nejasne",
+  "Ask again later": "Zeptej se pak",
+  "Better not tell": "Radsi nerict",
+  "Can't tell": "Nelze rict",
+  "Don't count on it": "S tim nepocitej",
+  "My reply is no": "Rikam ne",
+  "Sources say no": "Zdroje rikaji ne",
+  "Outlook not good": "Vypada to spatne",
+  "Very doubtful": "Dost pochybne",
+  "No": "Ne",
+  "Absolutely not": "Rozhodne ne",
+  "Certainly not": "Urcite ne",
+  "Press": "Stisk",
+  "Ask a question": "Zeptej se"
+ }
+}

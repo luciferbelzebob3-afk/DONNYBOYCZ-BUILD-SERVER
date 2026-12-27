@@ -1,0 +1,18 @@
+{
+ "repository": "sistemasorp/flipper-countdown",
+ "revision": "4f60ab4c9b973dcdd2adc5dc496fcc7f13ec1371",
+ "license": "MIT",
+ "device_tested": false,
+ "strings": {
+  "Sel:": "Vyb:",
+  "Target:": "Cil:",
+  "Target: %d": "Cil: %d",
+  "Numbers:": "Cisla:",
+  "Solve": "Resit",
+  "Solving...": "Pocitam...",
+  "No solution": "Bez reseni",
+  "%d %c %d = %d (exact)": "%d %c %d = %d (presne)",
+  "%d %c %d = %d (diff %d)": "%d %c %d = %d (rozdil %d)",
+  "Back: previous   OK: restart": "Zpet: menu   OK: znovu"
+ }
+}
