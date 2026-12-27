@@ -2,7 +2,7 @@
  "repository": "paul-sopin/flipper-eye-saver",
  "revision": "f67ad0ae9a173ec0683ac1a570b7d1d4dc8bc689",
  "license": "MIT",
- "device_tested": false,
+ "reviewed": false,
  "strings": {
   "Next break in: %02lu:%02lu": "Pauza za: %02lu:%02lu",
   "OK for About, Back to exit": "OK: info, Zpet: konec",

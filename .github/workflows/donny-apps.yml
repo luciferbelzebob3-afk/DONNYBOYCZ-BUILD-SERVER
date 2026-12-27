@@ -1,7 +1,7 @@
 name: DONNY BOY CZ - katalog aplikaci
-# Kompiluje aplikace z kompatibilnich zdroju BEZE ZMEN proti SDK posledniho
+# Kompiluje aplikace z kompatibilnich zdroju proti SDK posledniho
 # vydani DONNY BOY CZ a zverejnuje je pro Android aplikaci DonnyBoy.
-# Nic se nepreklada ani neupravuje; bere se jen licence povolujici sireni.
+# Meni se jen texty podle schvalenych translations/; jen licence povolujici sireni.
 on:
   workflow_dispatch:
     inputs:
@@ -15,11 +15,15 @@ on:
     branches: [main]
     paths:
       - scripts/donny_apps.py
+      - scripts/apply_translation.py
+      - translations/**
       - .github/workflows/donny-apps.yml
   # Na PR se overi cela cesta na nekolika aplikacich, bez zverejneni.
   pull_request:
     paths:
       - scripts/donny_apps.py
+      - scripts/apply_translation.py
+      - translations/**
       - tests/test_donny_apps.py
       - .github/workflows/donny-apps.yml
 permissions:

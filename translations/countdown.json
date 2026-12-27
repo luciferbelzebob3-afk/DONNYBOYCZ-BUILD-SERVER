@@ -2,7 +2,7 @@
  "repository": "sistemasorp/flipper-countdown",
  "revision": "4f60ab4c9b973dcdd2adc5dc496fcc7f13ec1371",
  "license": "MIT",
- "device_tested": false,
+ "reviewed": false,
  "strings": {
   "Sel:": "Vyb:",
   "Target:": "Cil:",

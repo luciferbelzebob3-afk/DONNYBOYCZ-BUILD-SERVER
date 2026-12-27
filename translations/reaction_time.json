@@ -1,0 +1,18 @@
+{
+ "repository": "luvrltop/ReactionTime",
+ "revision": "fd706fd314fd53942dbb0f81db44a44147e8f01b",
+ "license": "MIT",
+ "reviewed": false,
+ "strings": {
+  "Reaction Time Game": "Test rychlosti",
+  "Test your reaction time!": "Zmer svou reakci!",
+  "Average: %lu ms": "Prumer: %lu ms",
+  "Reset": "Smazat",
+  "Wait...": "Cekej...",
+  "PRESS!!!": "STISKNI!!!",
+  "Failed...": "Chyba...",
+  "You pressed too early": "Stisk prisel brzy",
+  "Your reaction time was:": "Tvoje reakce:",
+  "Again": "Znovu"
+ }
+}

@@ -1,7 +1,7 @@
 """Sestavi katalog aplikaci DONNY BOY: kompatibilni FAP z vice zdroju.
 
-Aplikace se NEPREKLADAJI ani neupravuji. Kazda se jen zkompiluje beze zmeny
-proti SDK posledniho vydani DONNY BOY CZ. Do katalogu se dostane jen aplikace,
+Kazda aplikace se zkompiluje proti SDK posledniho vydani DONNY BOY CZ. Meni se
+jen displejove texty, a to podle schvaleneho translations/<appid>.json. Do katalogu se dostane jen aplikace,
 ktera
   * ma licenci povolujici sireni (config/license-policy.json),
   * je externi FAP (FlipperAppType.EXTERNAL) a
@@ -36,11 +36,14 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
+from apply_translation import apply as apply_translation  # noqa: E402
+
 FIRMWARE_REPO = "luciferbelzebob3-afk/DONNYBOYCZ"
 INVENTORY = ROOT / "distribution/source-catalog.json"
 OUTPUT = ROOT / "distribution/donny-apps.json"
 LICENSE_POLICY = ROOT / "config/license-policy.json"
 TARGET = "f7"
+TRANSLATIONS = ROOT / "translations"
 SCHEMA_VERSION = 2
 
 # GitHub dovoli nejvys 1000 souboru v jednom vydani.
@@ -182,6 +185,37 @@ def repository_license(repository: str, revision: str, fetch=github) -> str | No
     return spdx if spdx and spdx != "NOASSERTION" else None
 
 
+# ----------------------------------------------------------------------- preklad
+
+def translation_for(item: dict) -> dict | None:
+    """Schvaleny preklad presne teto revize, jinak None."""
+    path = TRANSLATIONS / f"{item['id']}.json"
+    if not path.is_file():
+        return None
+    data = json.loads(path.read_text())
+    if data.get("reviewed") is not True:
+        return None
+    if any(data.get(k) != item[k] for k in ("repository", "revision")):
+        return None
+    return {"sha256": hashlib.sha256(path.read_bytes()).hexdigest(), "strings": data["strings"]}
+
+
+def license_files(app: Path, tree: Path) -> list[Path]:
+    names = ("license", "licence", "copying", "notice", "copyright")
+    return [p for d in dict.fromkeys((app, tree)) for p in sorted(d.iterdir())
+            if p.is_file() and not p.is_symlink() and p.name.lower().startswith(names)]
+
+
+def source_bundle(work: Path, app: Path, tree: Path, target: Path) -> None:
+    """Upraveny zdroj a licence, ktere se sireji spolu s prelozenym FAP."""
+    with zipfile.ZipFile(target, "w", zipfile.ZIP_DEFLATED) as z:
+        for p in sorted(work.rglob("*")):
+            if p.is_file() and not p.is_symlink() and ".git" not in p.relative_to(work).parts:
+                z.write(p, "source/" + p.relative_to(work).as_posix())
+        for p in license_files(app, tree):
+            z.write(p, "licenses/" + p.relative_to(tree).as_posix())
+
+
 # ------------------------------------------------------------------------ plan
 
 def candidates(inventory: list[dict]) -> list[dict]:
@@ -241,8 +275,12 @@ def make_plan(inventory, firmware, api, previous, license_of, shards: int,
             skipped.append({**item, "reason": f"licence {spdx or 'nenalezena'}"})
             continue
         item["license"] = spdx
+        translation = translation_for(item)
+        if translation:
+            item["translation"] = translation["sha256"]
         old = keep.get(item["id"])
-        if old and all(old.get(k) == item[k] for k in ("repository", "revision", "subdir")):
+        if (old and all(old.get(k) == item[k] for k in ("repository", "revision", "subdir"))
+                and old.get("translation") == item.get("translation")):
             reused.append(old)
             continue
         build.append(item)
@@ -306,7 +344,8 @@ def checkout(repository: str, revision: str, subdirs: list[str], target: Path) -
     git("remote", "add", "origin", f"https://github.com/{repository}.git")
     git("config", "core.symlinks", "false")
     if "." not in subdirs:
-        git("sparse-checkout", "set", "--no-cone", *[f"/{s}/" for s in subdirs])
+        git("sparse-checkout", "set", "--no-cone", *[f"/{s}/" for s in subdirs],
+            "/LICENSE*", "/LICENCE*", "/COPYING*", "/NOTICE*")
     git("fetch", "-q", "--depth", "1", "--filter=blob:none", "origin", revision)
     git("checkout", "-q", "FETCH_HEAD")
 
@@ -333,6 +372,18 @@ def build_one(item: dict, tree: Path, env: dict, out: Path) -> dict:
     with tempfile.TemporaryDirectory() as temp:
         work = Path(temp) / item["id"]
         shutil.copytree(app, work, symlinks=False, ignore_dangling_symlinks=True)
+        translated = None
+        translation = translation_for(item)
+        if translation:
+            try:
+                if not license_files(app, tree.resolve()):
+                    raise ValueError("chybi soubor s licenci")
+                apply_translation(work, translation["strings"])
+                source_bundle(work, app, tree.resolve(), out / f"{item['id']}-source.zip")
+                translated = translation["sha256"]
+            except ValueError as error:
+                # Radeji original nez zadna aplikace.
+                print("PREKLAD NEPOUZIT", item["id"], error)
         result = subprocess.run(["ufbt"], cwd=work, env=env, stdout=subprocess.PIPE,
                                 stderr=subprocess.STDOUT, text=True, errors="replace",
                                 timeout=900)
@@ -343,6 +394,9 @@ def build_one(item: dict, tree: Path, env: dict, out: Path) -> dict:
             raise RuntimeError("sestaveni nevytvorilo " + fap.name)
         data = fap.read_bytes()
     (out / f"{item['id']}.fap").write_bytes(data)
+    item = {k: v for k, v in item.items() if k != "translation"}
+    if translated:
+        item.update(translation=translated, language="cs")
     return {**item, **meta, "sha256": hashlib.sha256(data).hexdigest(), "size": len(data)}
 
 
@@ -405,6 +459,9 @@ def catalog_entry(item: dict, url: str, updated_at: int) -> dict:
         "sha256": item["sha256"],
         "size": item["size"],
         "updated_at": updated_at,
+        **({"language": "cs", "translation": item["translation"],
+            "source_bundle_url": url.removesuffix(".fap") + "-source.zip"}
+           if item.get("translation") else {}),
     }
 
 
@@ -418,8 +475,8 @@ def compose(plan: dict, built: list[dict], urls: dict[str, str], now: int) -> di
         "api": plan["api"],
         "target": plan["target"],
         "generated_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(now)),
-        "notice": "Aplikace jsou zkompilovane beze zmen z puvodnich zdroju; "
-                  "licence a zdroj kazde aplikace jsou uvedeny u polozky.",
+        "notice": "Aplikace jsou zkompilovane z puvodnich zdroju, s language=cs s "
+                  "prelozenymi texty; licence a zdroj kazde aplikace jsou uvedeny u polozky.",
         "applications": [apps[k] for k in sorted(apps)],
     }
 
@@ -430,7 +487,7 @@ def upload(repo: str, tag: str, files: list[Path]) -> None:
     if not exists:
         subprocess.run(["gh", "release", "create", tag, "--repo", repo, "--title",
                         f"Aplikace pro DONNY BOY ({tag})", "--notes",
-                        "FAP zkompilovane beze zmen proti SDK DONNY BOY CZ. "
+                        "FAP zkompilovane proti SDK DONNY BOY CZ. "
                         "Zdroj a licence kazde aplikace jsou v distribution/donny-apps.json.",
                         "--latest=false"], check=True)
     for start in range(0, len(files), 50):
@@ -451,7 +508,9 @@ def run_publish(plan: dict, built_dirs: list[Path], repo: str, dry_run: bool) ->
             if hashlib.sha256(fap.read_bytes()).hexdigest() != item["sha256"]:
                 raise SystemExit(f"{fap} se po sestaveni zmenil")
             built.append(item)
-            files[item["id"]] = fap
+            files[item["id"]] = [fap]
+            if item.get("translation"):
+                files[item["id"]].append(directory / f"{item['id']}-source.zip")
         failed += json.loads((directory / "failed.json").read_text())
     built.sort(key=lambda i: i["id"])
     firmware = plan["firmware"]["firmware"]
@@ -459,16 +518,16 @@ def run_publish(plan: dict, built_dirs: list[Path], repo: str, dry_run: bool) ->
     taken = {}
     for app in plan["reused"]:
         tag = app["download_url"].split("/releases/download/", 1)[1].split("/", 1)[0]
-        taken[tag] = taken.get(tag, 0) + 1
+        taken[tag] = taken.get(tag, 0) + (2 if app.get("translation") else 1)
     urls, uploads, n = {}, {}, 0
     for item in built:
         while True:
             tag = release_tags(firmware, n + 1)[n]
-            if taken.get(tag, 0) < ASSETS_PER_RELEASE:
+            if taken.get(tag, 0) + len(files[item["id"]]) <= ASSETS_PER_RELEASE:
                 break
             n += 1
-        taken[tag] = taken.get(tag, 0) + 1
-        uploads.setdefault(tag, []).append(files[item["id"]])
+        taken[tag] = taken.get(tag, 0) + len(files[item["id"]])
+        uploads.setdefault(tag, []).extend(files[item["id"]])
         urls[item["id"]] = f"https://github.com/{repo}/releases/download/{tag}/{item['id']}.fap"
     if not dry_run:
         for tag, paths in uploads.items():

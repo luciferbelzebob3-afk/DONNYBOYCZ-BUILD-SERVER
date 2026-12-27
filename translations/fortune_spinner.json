@@ -1,0 +1,14 @@
+{
+ "repository": "xantopren/fortune-spinner",
+ "revision": "136cb3081ae52541f726a53f6f7a875d4f8056b3",
+ "license": "MIT",
+ "reviewed": false,
+ "strings": {
+  "YES": "ANO",
+  "NO": "NE",
+  "MAYBE": "MOZNA",
+  "SPIN...": "TOCI...",
+  "OK AGAIN": "OK ZNOVU",
+  "OK SPIN": "OK TOCIT"
+ }
+}

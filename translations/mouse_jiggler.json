@@ -1,0 +1,15 @@
+{
+ "repository": "DavidBerdik/flipper-mouse-jiggler",
+ "revision": "17d839dae86be76d073dadff5121b7412c175132",
+ "license": "MIT",
+ "reviewed": false,
+ "strings": {
+  "Switching to HID mode...": "Prepinam na HID...",
+  "Please wait": "Cekejte",
+  "Try unplugging your Flipper": "Odpojte Flipper",
+  "and plug it in again": "a znovu ho pripojte",
+  "Switch to HID mode failed": "Prepnuti na HID selhalo",
+  "Retrying...": "Zkousim znovu...",
+  "Hold [back] to exit": "Drz [zpet] pro konec"
+ }
+}

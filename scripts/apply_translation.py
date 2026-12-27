@@ -14,9 +14,10 @@ LITERAL = re.compile(r'(?m)^[ \t]*#[ \t]*include[^\n]*|//[^\n]*|/\*[\s\S]*?\*/|\
 
 def apply(source: Path, strings: dict[str, str]) -> None:
     for old, new in strings.items():
-        if not (new.isascii() and new.isprintable()) or '"' in new or "\\" in new:
+        plain = new.replace("\\n", "")  # jedina povolena escape sekvence je \n
+        if not (new.isascii() and new.isprintable()) or '"' in plain or "\\" in plain:
             raise ValueError(f"neplatny preklad: {new!r}")
-        if FORMAT.findall(old) != FORMAT.findall(new):
+        if FORMAT.findall(old) != FORMAT.findall(new) or old.count("\\n") != new.count("\\n"):
             raise ValueError(f"jine formatovaci parametry: {old!r}")
     found, changed = set(), {}
 

@@ -2,7 +2,7 @@
  "repository": "stevenquinn/flipper-8-ball",
  "revision": "356af387c6889daf245856f314427102ecddb630",
  "license": "MIT",
- "device_tested": false,
+ "reviewed": false,
  "strings": {
   "Yes, definitely": "Urcite ano",
   "Without a doubt": "Bezpochyby",
