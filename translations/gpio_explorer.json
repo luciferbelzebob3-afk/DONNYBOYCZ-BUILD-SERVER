@@ -1,0 +1,16 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "RGB Light": "RGB svetlo",
+  "GPIO Reader": "Ctecka GPIO",
+  "Press < or > to change the color": "< nebo > zmeni barvu",
+  "Press Ok to %s": "OK = %s",
+  "Start": "Spustit",
+  "Pin state: %s": "Stav pinu: %s",
+  "LOW": "NIZKY",
+  "Press < or > to change the pin": "< nebo > zmeni pin"
+ }
+}

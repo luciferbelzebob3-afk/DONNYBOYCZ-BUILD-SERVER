@@ -1,0 +1,21 @@
+{
+ "repository": "sistemasorp/flipper-ld2410_human_detector",
+ "revision": "57cf20e742712946d73f39014c2619a9be6e76e8",
+ "license": "MIT",
+ "reviewed": false,
+ "strings": {
+  "LD2410 Human Detector": "LD2410 detektor osob",
+  "UART INIT ERROR": "CHYBA INIT UART",
+  "Data Stale...": "Stara data...",
+  "Waiting data...": "Cekam na data...",
+  "Unknown": "Nezname",
+  "No Target": "Bez cile",
+  "Moving": "Pohyb",
+  "Static": "Klid",
+  "Mov & Stat": "Pohyb+klid",
+  "State: %s": "Stav: %s",
+  "Det Dist: %d cm": "Vzdal.: %d cm",
+  "Mov: %dcm E:%d": "Poh: %dcm E:%d",
+  "Sta: %dcm E:%d": "Kli: %dcm E:%d"
+ }
+}

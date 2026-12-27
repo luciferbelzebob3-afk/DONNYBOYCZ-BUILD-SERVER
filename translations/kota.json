@@ -1,0 +1,16 @@
+{
+ "repository": "cobanov/kota",
+ "revision": "c8b0fd6bd0188d3d9eb5b5798e5daf7006be37b2",
+ "license": "MIT",
+ "reviewed": false,
+ "strings": {
+  "BT off": "BT vyp",
+  "%s ago": "pred %s",
+  "Turn Bluetooth on": "Zapni Bluetooth",
+  "in Settings, then reopen": "v Nastaveni a znovu otevri",
+  "Waiting for Mac": "Cekam na Mac",
+  "run host/kota.py": "spust host/kota.py",
+  "Session": "Relace",
+  "Weekly": "Tyden"
+ }
+}

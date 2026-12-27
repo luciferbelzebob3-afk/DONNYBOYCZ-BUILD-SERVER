@@ -1,0 +1,18 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "Lvl %u": "Ur. %u",
+  "Moves %u": "Tahy %u",
+  "OK: car": "OK: auto",
+  "hold: rst": "drz: rst",
+  "Solved!": "Vyreseno!",
+  "Level %u in %u moves": "Uroven %u za %u tahu",
+  "OK: next  Back: menu": "OK: dalsi  Zpet: menu",
+  "hold=credits": "drz=autori",
+  "  by endika": "  od endika",
+  "Back: menu": "Zpet: menu"
+ }
+}

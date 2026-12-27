@@ -1,0 +1,15 @@
+{
+ "repository": "qw3rtty/flipperzero-qrcode-generator",
+ "revision": "c1d2591ef69e93eef5dc681ac3b5c1370c70a5d4",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "QRCode Generator": "Generator QR kodu",
+  "Generate": "Vytvorit",
+  "Saved": "Ulozene",
+  "README": "CTI ME",
+  "Enter text": "Zadej text",
+  "Generates and displays QRCodes on the flipper zero.\\n": "Vytvari a zobrazuje QR kody na Flipper Zero.\\n",
+  "You can also open saved QRCodes. More details on the repository.\\n\\n": "Lze otevrit i ulozene QR kody. Vice v repozitari.\\n\\n"
+ }
+}

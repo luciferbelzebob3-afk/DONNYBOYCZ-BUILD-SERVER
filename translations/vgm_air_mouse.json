@@ -1,0 +1,12 @@
+{
+ "repository": "flipperdevices/flipperzero-good-faps",
+ "revision": "55328b486971e49078a955a7c086e4463fa6843b",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "USB Remote": "USB ovladac",
+  "Bluetooth Remote": "Bluetooth ovladac",
+  "Remove Pairing": "Zrusit parovani",
+  "Press Back to exit": "Zpet = konec"
+ }
+}

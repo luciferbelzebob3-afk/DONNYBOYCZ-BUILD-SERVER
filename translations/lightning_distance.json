@@ -1,0 +1,15 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "Set Temp: %.1f C": "Teplota: %.1f C",
+  "< / > to adjust": "< / > upravit",
+  "OK on Lightning": "OK pri blesku",
+  "Counting...": "Pocitam...",
+  "OK on Thunder": "OK pri hromu",
+  "Final Distance:": "Vzdalenost:",
+  "OK to restart": "OK = znovu"
+ }
+}

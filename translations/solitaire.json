@@ -1,0 +1,10 @@
+{
+ "repository": "doofy-dev/flipper_solitaire",
+ "revision": "cbc368eab8f9a147c56f768e11cda389ef55080d",
+ "license": "MIT",
+ "reviewed": false,
+ "strings": {
+  "Congratulations!": "Gratulujeme!",
+  "Solve time:": "Cas reseni:"
+ }
+}

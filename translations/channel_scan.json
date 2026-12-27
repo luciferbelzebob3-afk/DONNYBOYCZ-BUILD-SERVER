@@ -1,0 +1,15 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "Scan": "Sken",
+  "dwell %dms": "prodleva %dms",
+  "NRF24 not found!": "NRF24 nenalezen!",
+  "OK: start/stop scan": "OK: spustit/zastavit",
+  "< >: channel  ^v: dwell": "< >: kanal  ^v: prodleva",
+  "Back: clear, hold: exit": "Zpet: smazat, drz: konec",
+  "ticks: Wi-Fi 1/6/11/13": "znacky: Wi-Fi 1/6/11/13"
+ }
+}

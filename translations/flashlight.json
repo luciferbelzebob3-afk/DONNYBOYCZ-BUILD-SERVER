@@ -1,0 +1,12 @@
+{
+ "repository": "xMasterX/all-the-plugins",
+ "revision": "1066d17ad1e8fbf75cea5c6612d79ba539ec8a33",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "Flashlight": "Svitilna",
+  "Press OK button turn on": "OK = rozsvitit",
+  "Light is on!": "Svitilna sviti!",
+  "Press OK button to off": "OK = zhasnout"
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "repository": "besya/flipperzero-tuning-fork",
+ "revision": "dd789f91c65960f24e35a93d506520cae05fc04f",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "Prev": "Zpet",
+  "Next": "Dalsi",
+  "Play": "Hrat",
+  "Select": "Vybrat"
+ }
+}

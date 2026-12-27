@@ -1,0 +1,13 @@
+{
+ "repository": "sionyx/flipper_radsens",
+ "revision": "23f7b6ea46d6e670195db1bc40a63da4e5be54ef",
+ "license": "MIT",
+ "reviewed": false,
+ "strings": {
+  "Static intensity: %0.1f uR/h": "Intenzita: %0.1f uR/h",
+  "Impulses: %ld": "Impulzy: %ld",
+  "RadSens connected": "RadSens pripojen",
+  "RadSens not detected": "RadSens nenalezen",
+  "RadSens not connected": "RadSens nepripojen"
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "repository": "RocketGod-git/Flipper-Zero-Umpire-Indicator",
+ "revision": "dd5b57a69da969911d8ba4ead96528ccfe616542",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "Umpire Indicator": "Pocitadlo rozhodciho",
+  "Left: Ball   Up: Strike": "Vlevo: Ball  Nah: Strike",
+  "Right: Out   Down: Undo": "Vpravo: Out  Dol: Vratit",
+  "Back: Clear  Hold: Exit": "Zpet: Smaz  Drz: Konec",
+  "Press OK to start": "OK = spustit"
+ }
+}

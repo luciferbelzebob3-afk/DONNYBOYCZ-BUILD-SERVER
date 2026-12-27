@@ -1,0 +1,19 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "Scan for Devices": "Hledat zarizeni",
+  "Clone Selected (%lu found)": "Klonovat (%lu nalezeno)",
+  "Clone Selected (scan first)": "Klonovat (nejdriv sken)",
+  "Stop Clone [ACTIVE]": "Zastavit klon [AKTIVNI]",
+  "Stop Clone": "Zastavit klon",
+  "Select Device": "Vyber zarizeni",
+  "Scanning...": "Hledam...",
+  "Broadcasting as:\\n": "Vysilam jako:\\n",
+  "RSSI was: %d dBm\\n": "RSSI bylo: %d dBm\\n",
+  "Press BACK to stop.": "Zpet = zastavit.",
+  "Clone active.\\n\\nPress BACK to stop.": "Klon aktivni.\\n\\nZpet = zastavit."
+ }
+}

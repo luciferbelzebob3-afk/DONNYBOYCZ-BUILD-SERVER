@@ -1,0 +1,21 @@
+{
+ "repository": "thecoolguy2001/flipper-roulette",
+ "revision": "63f608ad4dc42266ecdbe8a3f459932ed2b01d34",
+ "license": "MIT",
+ "reviewed": false,
+ "strings": {
+  "ROULETTE": "RULETA",
+  "OK: Spin & Start": "OK: Tocit a start",
+  "Hold BACK: Exit": "Drz Zpet: Konec",
+  "Chamber %d/%d": "Komora %d/%d",
+  "Survived: %d": "Prezito: %d",
+  "LEFT: Spin": "VLEVO: Tocit",
+  "*click*": "*cvak*",
+  "You live.": "Zijes.",
+  "BANG!": "PRASK!",
+  "Game Over": "Konec hry",
+  "Score: %d": "Skore: %d",
+  "Spinning...": "Toci se...",
+  "New chamber loaded": "Nova komora nabita"
+ }
+}

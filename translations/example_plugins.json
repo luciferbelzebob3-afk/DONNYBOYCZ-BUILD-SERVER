@@ -1,0 +1,10 @@
+{
+ "repository": "Next-Flip/Momentum-Firmware",
+ "revision": "d3f89dfe2ef6b01839201598e9be1590cba80322",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "Demo App Plugin 1": "Demo plugin 1",
+  "Demo App Plugin 2": "Demo plugin 2"
+ }
+}

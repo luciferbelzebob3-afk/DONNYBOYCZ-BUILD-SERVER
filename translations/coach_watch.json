@@ -1,0 +1,17 @@
+{
+ "repository": "alaviation/flipper-coach-watch",
+ "revision": "e6900dd01750b88dd7544d636e22f47b9081f89e",
+ "license": "MIT",
+ "reviewed": false,
+ "strings": {
+  "RUN": "BEZI",
+  "PAUSE": "PAUZA",
+  "S%u lap %s": "S%u kolo %s",
+  "Exit": "Konec",
+  "Reset": "Nulovat",
+  "Save": "Ulozit",
+  "Sessions": "Mereni",
+  "Back": "Zpet",
+  "Open": "Otevrit"
+ }
+}

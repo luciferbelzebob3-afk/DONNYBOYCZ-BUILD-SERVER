@@ -1,0 +1,19 @@
+{
+ "repository": "Gerijacki/random_decision_maker",
+ "revision": "828eae48324db81fd472594c3f78fee42a5d1ccd",
+ "license": "MIT",
+ "reviewed": false,
+ "strings": {
+  "My Decisions": "Moje volby",
+  "+ Add decision": "+ Pridat volbu",
+  "[<]Delete [>]Spin": "[<]Smazat [>]Toc",
+  "[<]Delete (min.2 decisions)": "[<]Smazat (min.2 volby)",
+  "[OK]Add [>]Spin": "[OK]Pridat [>]Toc",
+  "[OK]Add (min.2 to spin)": "[OK]Pridat (min.2 na toc)",
+  "New decision:": "Nova volba:",
+  "Spinning...": "Tocim...",
+  "Waiting...": "Cekam...",
+  "The decision is:": "Rozhodnuti:",
+  "[OK]Again [BACK]Menu": "[OK]Znovu [ZPET]Menu"
+ }
+}

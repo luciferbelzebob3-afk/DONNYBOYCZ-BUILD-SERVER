@@ -1,0 +1,16 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "Send IFTTT command": "Poslat IFTTT prikaz",
+  "IFTTT Virtual button": "IFTTT virtualni tlacitko",
+  "Version 0.2": "Verze 0.2",
+  "press back": "stiskni Zpet",
+  "SEND MODULE": "MODUL ODESLANI",
+  "Press right to send IFTTT": "Vpravo posle IFTTT",
+  "command or press and hold": "prikaz, nebo podrz",
+  "back to return to the menu": "Zpet pro navrat do menu"
+ }
+}

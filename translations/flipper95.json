@@ -1,0 +1,15 @@
+{
+ "repository": "CookiePLMonster/flipper-bakery",
+ "revision": "08533bfcd5cc676af5b168d72e4a9381308bbf56",
+ "license": "MIT",
+ "reviewed": false,
+ "strings": {
+  "Last prime: M%lu": "Prvocislo: M%lu",
+  "Draw:": "Kresl:",
+  "Battery:": "Baterie:",
+  "Charging": "Nabijeni",
+  "Charged": "Nabito",
+  "A: Chrg": "A: Nab.",
+  "A: Full": "A: Plno"
+ }
+}

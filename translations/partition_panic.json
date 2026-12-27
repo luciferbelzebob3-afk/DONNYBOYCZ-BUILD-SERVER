@@ -1,0 +1,19 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "D-pad: move + choose H/V": "Sipky: pohyb + volba H/V",
+  "OK: build   Back: pause": "OK: stavet  Zpet: pauza",
+  "Press OK to start": "Stiskni OK pro start",
+  "PAUSED": "PAUZA",
+  "OK or Back to resume": "OK/Zpet: pokracovat",
+  "OK: next level": "OK: dalsi uroven",
+  "GAME OVER": "KONEC HRY",
+  "OK: retry": "OK: znovu",
+  "OK: play again": "OK: hrat znovu",
+  "BLOCKED": "BLOKOVANO",
+  "Move to open space": "Presun na volne misto"
+ }
+}

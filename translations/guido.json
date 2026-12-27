@@ -1,0 +1,19 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "No file loaded": "Zadny soubor",
+  "Voices: %d": "Hlasy: %d",
+  "V%d: %d/%d notes": "H%d: %d/%d not",
+  "[Playing]": "[Hraje]",
+  "Press OK to load file": "OK = nacist soubor",
+  "Loaded! Press UP to play": "Nacteno! Nahoru = hrat",
+  "Parse failed. Press OK": "Chyba cteni. Stiskni OK",
+  "Loaded! Press Play": "Nacteno! Stiskni Play",
+  "Parse failed": "Chyba cteni",
+  "Playing...": "Hraje...",
+  "Stopped": "Zastaveno"
+ }
+}

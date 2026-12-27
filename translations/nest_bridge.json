@@ -1,0 +1,27 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "Set Temp": "Teplota",
+  "Mode": "Rezim",
+  "Fan Timer": "Ventilator",
+  "Heat": "Topeni",
+  "Heat-Cool": "Top/chlad",
+  "Off": "Vyp",
+  "15 minutes": "15 minut",
+  "30 minutes": "30 minut",
+  "45 minutes": "45 minut",
+  "1 hour": "1 hodina",
+  "2 hours": "2 hodiny",
+  "4 hours": "4 hodiny",
+  "8 hours": "8 hodin",
+  "12 hours": "12 hodin",
+  "Set Temperature": "Nastav teplotu",
+  "Ok: send   Back: cancel": "Ok: poslat  Zpet: zrusit",
+  "Sending": "Odesilam",
+  "Done!": "Hotovo!",
+  "Ok/Back: return": "Ok/Zpet: navrat"
+ }
+}

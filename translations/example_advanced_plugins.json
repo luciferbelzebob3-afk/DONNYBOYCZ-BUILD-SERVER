@@ -1,0 +1,10 @@
+{
+ "repository": "Next-Flip/Momentum-Firmware",
+ "revision": "d3f89dfe2ef6b01839201598e9be1590cba80322",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "Advanced Plugin 1": "Pokrocily plugin 1",
+  "Advanced Plugin 2": "Pokrocily plugin 2"
+ }
+}

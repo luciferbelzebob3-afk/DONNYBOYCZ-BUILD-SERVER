@@ -1,0 +1,13 @@
+{
+ "repository": "kaklik/ServoTesterApp",
+ "revision": "7f3eb5fe339f30c72b893c39d5de1374dbb44625",
+ "license": "MIT",
+ "reviewed": false,
+ "strings": {
+  "Mode": "Rezim",
+  "Manual": "Rucne",
+  "Center": "Stred",
+  "Sweep": "Kmit",
+  "Angle": "Uhel"
+ }
+}

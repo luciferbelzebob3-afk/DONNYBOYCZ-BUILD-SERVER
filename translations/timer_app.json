@@ -1,0 +1,23 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "Timer Alarm": "Alarm casovace",
+  "Time's Up!": "Cas vyprsel!",
+  "Start Alarm": "Alarm startu",
+  "Time to start?\\nPress UP to confirm.": "Cas zacit?\\nNahoru = potvrdit.",
+  "Rest Alarm": "Alarm pauzy",
+  "Time to rest?\\nPress UP to confirm.": "Cas na pauzu?\\nNahoru = potvrdit.",
+  "Daily Record": "Denni zaznam",
+  "[Left] Exit": "[Vlevo] Konec",
+  "Start in %d:%02d": "Start za %d:%02d",
+  "Rest in %d:%02d": "Pauza za %d:%02d",
+  "[Right]:Test": "[Vpravo]:Test",
+  "Start Alarm (Test)": "Alarm startu (test)",
+  "Simulate Start.\\nPress UP to confirm.": "Simulace startu.\\nNahoru = potvrdit.",
+  "Rest Alarm (Test)": "Alarm pauzy (test)",
+  "Simulate Rest.\\nPress UP to confirm.": "Simulace pauzy.\\nNahoru = potvrdit."
+ }
+}

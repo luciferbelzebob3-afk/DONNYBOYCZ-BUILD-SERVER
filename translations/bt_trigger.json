@@ -1,0 +1,16 @@
+{
+ "repository": "xMasterX/all-the-plugins",
+ "revision": "1066d17ad1e8fbf75cea5c6612d79ba539ec8a33",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "%i shots": "%i snimku",
+  "Press to stop": "Stiskni = stop",
+  "Press to start": "Stiskni = start",
+  "iOS Intervalometer": "iOS casosber",
+  "Delay (in sec)": "Prodleva (s)",
+  "Single shot": "Jeden snimek",
+  "Reset shot count": "Vynulovat pocet",
+  "Awaiting bluetooth": "Cekam na BT"
+ }
+}

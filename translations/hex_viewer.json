@@ -1,0 +1,22 @@
+{
+ "repository": "QtRoS/flipper-zero-hex-viewer",
+ "revision": "868d25451684cc55ff918526df4562fe07e58c66",
+ "license": "MIT",
+ "reviewed": false,
+ "strings": {
+  "File path: %s\\nFile size: %lu (0x%lX)": "Cesta: %s\\nVelikost: %lu (0x%lX)",
+  "Select action": "Vyber akci",
+  "Scroll to ...": "Prejit na ...",
+  "Show info ...": "Zobrazit info ...",
+  "Scroll to percent (0..100)": "Prejit na procenta (0..100)",
+  "OFF": "VYP",
+  "ON": "ZAP",
+  "Vibro/Haptic:": "Vibrace:",
+  "Sound:": "Zvuk:",
+  "LED FX:": "LED efekt:",
+  "Save Settings": "Ulozit nastaveni",
+  "for your Flipper": "pro tvuj Flipper",
+  "Open": "Otevrit",
+  "Addr": "Adr"
+ }
+}

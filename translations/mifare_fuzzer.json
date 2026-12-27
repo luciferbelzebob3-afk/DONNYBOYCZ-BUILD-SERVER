@@ -1,0 +1,16 @@
+{
+ "repository": "xMasterX/all-the-plugins",
+ "revision": "1066d17ad1e8fbf75cea5c6612d79ba539ec8a33",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "Mifare Fuzzer (attack)": "Mifare Fuzzer (utok)",
+  "Random Values": "Nahodne hodnoty",
+  "Load UIDs from file": "UID ze souboru",
+  "Mifare Fuzzer (card)": "Mifare Fuzzer (karta)",
+  "From file": "Ze souboru",
+  "Start": "Spustit",
+  "Random values": "Nahodne hodnoty",
+  "Load Uids From File": "UID ze souboru"
+ }
+}

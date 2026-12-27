@@ -1,0 +1,17 @@
+{
+ "repository": "d7d8/apple-grabber",
+ "revision": "c662ff193ac361ed602670b688f33fa622e9e71a",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "AppleGame": "Jablka",
+  "Press OK": "Stiskni OK",
+  "to start": "pro start",
+  "Use arrows": "Sipkami",
+  "to move": "pohyb",
+  "You Won!!": "Vyhral jsi!!",
+  "You Lost :(": "Prohral jsi :(",
+  "to retry": "znovu",
+  "Press return": "Stiskni Zpet"
+ }
+}

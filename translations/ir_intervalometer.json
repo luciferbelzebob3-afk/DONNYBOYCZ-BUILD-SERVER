@@ -1,0 +1,18 @@
+{
+ "repository": "Nitepone/flipper-intervalometer",
+ "revision": "a80d4f530ff0da18ea91b5183c1131a766e63642",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "Init Time": "Zpozdeni",
+  "Seq Time": "Cas serie",
+  "Seq Count": "Pocet serii",
+  "Brst Time": "Cas davky",
+  "Brst Count": "Pocet davek",
+  "Trig Type": "Spoust",
+  "Shot: %d": "Snimek: %d",
+  "Cfg": "Nast.",
+  "Snap": "Foto",
+  "Start": "Spustit"
+ }
+}

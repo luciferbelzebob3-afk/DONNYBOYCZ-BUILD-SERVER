@@ -1,0 +1,26 @@
+{
+ "repository": "misterwaztaken/fmatrix",
+ "revision": "1a54a13dbd50be98574035ada9616c6327ac297b",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "Max Fall Speed": "Max rychl. padu",
+  "Min Fall Speed": "Min rychl. padu",
+  "Spawn Rate": "Cetnost",
+  "Max Length": "Max delka",
+  "Min Length": "Min delka",
+  "Make it rain!": "At prsi!",
+  "Configure fmatrix": "Nastavit fmatrix",
+  "Exit": "Konec",
+  "UPPERCASE: [%c]": "VELKA: [%c]",
+  "lowercase: [%c]": "mala: [%c]",
+  "Numbers: [%c]": "Cisla: [%c]",
+  "Symbols: [%c]": "Symboly: [%c]",
+  "Inverted mode: [%c]": "Inverzni: [%c]",
+  "Max Speed: < %d >": "Max rychl.: < %d >",
+  "Min Speed: < %d >": "Min rychl.: < %d >",
+  "Spawn Rate: < %d >": "Cetnost: < %d >",
+  "Max Length: < %d >": "Max delka: < %d >",
+  "Min Length: < %d >": "Min delka: < %d >"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "RFID (125 kHz) - OFF": "RFID (125 kHz) - VYP",
+  "RFID (125 kHz) - ON": "RFID (125 kHz) - ZAP",
+  "NFC (13.56 MHz) - OFF": "NFC (13.56 MHz) - VYP",
+  "NFC (13.56 MHz) - ON": "NFC (13.56 MHz) - ZAP",
+  ">>  Tick: %hu": ">>  Takt: %hu",
+  "Tick: %hu": "Takt: %hu",
+  ">>  Pause: %hu": ">>  Pauza: %hu",
+  "Pause: %hu": "Pauza: %hu"
+ }
+}

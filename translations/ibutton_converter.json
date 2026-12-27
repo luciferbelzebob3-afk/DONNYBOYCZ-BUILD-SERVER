@@ -1,0 +1,17 @@
+{
+ "repository": "Leptopt1los/ibutton_converter",
+ "revision": "9d191d71f2811d928625900de36de914071b3d6d",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "Save": "Ulozit",
+  "Protocol is not supported": "Protokol neni podporovan",
+  "Error occured": "Nastala chyba",
+  "Name the key": "Pojmenuj klic",
+  "Error while converted file saving": "Chyba ukladani prevodu",
+  "Saved": "Ulozeno",
+  "Direct": "Primo",
+  "Reversed": "Obracene",
+  "Select file": "Vyber soubor"
+ }
+}

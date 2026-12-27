@@ -1,0 +1,19 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "New Game": "Nova hra",
+  "Exit": "Konec",
+  "Easy (5x5)": "Lehka (5x5)",
+  "Medium (5x10)": "Stredni (5x10)",
+  "Hard (6x12)": "Tezka (6x12)",
+  "Connect Wires game": "Hra Spoj draty",
+  "Turn field cells and connect": "Otacej policka a pripoj",
+  "all lamps to the power source.": "vsechny zarovky ke zdroji.",
+  "Press any key": "Stiskni klavesu",
+  "Congratulations!": "Gratulujeme!",
+  "Moves: %u": "Tahy: %u"
+ }
+}

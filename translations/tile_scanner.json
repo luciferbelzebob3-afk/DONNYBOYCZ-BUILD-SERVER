@@ -1,0 +1,13 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "Ignored MACs:": "Ignorovane MAC:",
+  "Recent MACs:": "Posledni MAC:",
+  "Ignoring %d MACs\\nLeft Arrow = Ignored MACs\\nRight Arrow = Recent MACs": "Ignoruji %d MAC\\nVlevo = ignorovane MAC\\nVpravo = posledni MAC",
+  "Stop Scanning": "Zastavit sken",
+  "Start Scanning": "Spustit sken"
+ }
+}

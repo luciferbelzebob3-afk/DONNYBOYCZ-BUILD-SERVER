@@ -1,0 +1,18 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "Changed %u - Back saves": "Zmeny %u - Zpet ulozi",
+  "Reset failed": "Reset selhal",
+  "Login ok:%u bad:%u": "Login ok:%u chyb:%u",
+  "Emulating figure": "Emuluji figurku",
+  "Not affiliated with or": "Nesouvisi s Nintendo",
+  "endorsed by Nintendo.": "ani ji neschvaluje.",
+  "Characters are (c) their": "Postavy jsou (c) svych",
+  "respective owners.": "prislusnych majitelu.",
+  "Games": "Hry",
+  "(empty / missing folder)": "(prazdna/chybi slozka)"
+ }
+}

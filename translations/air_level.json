@@ -1,0 +1,13 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "OK to center": "OK = vycentr.",
+  "No IMU": "Neni IMU",
+  "Roll: %3.1f": "Naklon: %3.1f",
+  "Pitch: %3.1f": "Sklon: %3.1f",
+  "Yaw: %d": "Otoceni: %d"
+ }
+}

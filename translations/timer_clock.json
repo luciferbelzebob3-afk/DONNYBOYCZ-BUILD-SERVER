@@ -1,0 +1,14 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "Timer (Down)": "Odpocet",
+  "Timer (Up)": "Stopky",
+  "L/R:Field  U/D:Val  OK:Done": "L/P:Pole N/D:Cis OK:Ok",
+  "DONE! OK/Down:Clear Back:Exit": "HOTOVO! OK/Dolu:Smaz Zpet",
+  "OK:Run  Up:Edit  Down:Reset": "OK:Start Nah:Upr Dol:Nul",
+  "OK:Run  Down:Reset  L/R:Mode": "OK:Start Dol:Nul L/P:Mod"
+ }
+}

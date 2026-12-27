@@ -1,0 +1,12 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "Bat: %d%% +CHG": "Bat: %d%% +NAB",
+  "RAM: %luk libre": "RAM: %luk volne",
+  "SD:  %luMB libre": "SD:  %luMB volne",
+  "SD:  no SD": "SD:  neni SD"
+ }
+}

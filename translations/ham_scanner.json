@@ -1,0 +1,17 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "SCAN": "SKEN",
+  "HOLD": "STOJ",
+  "LOCK": "ZAMEK",
+  "Resume Mode": "Obnoveni",
+  "DELAY (%lums)": "PRODLEVA (%lums)",
+  "Profiles": "Profily",
+  "Settings": "Nastaveni",
+  "Scan Speed": "Rychlost skenu",
+  "Speed": "Rychlost"
+ }
+}

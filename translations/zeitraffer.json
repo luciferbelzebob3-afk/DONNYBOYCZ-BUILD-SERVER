@@ -1,0 +1,15 @@
+{
+ "repository": "theageoflove/flipperzero-zeitraffer",
+ "revision": "20dcb663bc23e24dce16b8d68398979a69514ed5",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "ALL": "VSE",
+  "Set: BULB %li sec": "Nast: BULB %li s",
+  "Set: infinite, %li sec": "Nast: nekonecne, %li s",
+  "Set: %li frames, %li sec": "Nast: %li sn., %li s",
+  "Left: %li frames, %li sec": "Zbyva: %li sn., %li s",
+  "ON": "ZAP",
+  "OFF": "VYP"
+ }
+}

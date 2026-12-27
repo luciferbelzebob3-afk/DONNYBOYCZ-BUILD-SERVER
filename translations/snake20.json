@@ -1,0 +1,16 @@
+{
+ "repository": "xMasterX/all-the-plugins",
+ "revision": "1066d17ad1e8fbf75cea5c6612d79ba539ec8a33",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "You WON!": "Vyhral jsi!",
+  "Game Over": "Konec hry",
+  "Pause": "Pauza",
+  "Score: %u": "Skore: %u",
+  "Hold        to Exit App": "Drz        pro konec",
+  "Endless mode   OFF": "Nekonecno   VYP",
+  "Endless mode": "Nekonecno",
+  "ON": "ZAP"
+ }
+}

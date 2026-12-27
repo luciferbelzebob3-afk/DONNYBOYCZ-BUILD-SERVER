@@ -1,0 +1,14 @@
+{
+ "repository": "profelis/fz-sudoku",
+ "revision": "a9c4717826f28df5524811c73bcdf56ae54d256a",
+ "license": "MIT",
+ "reviewed": false,
+ "strings": {
+  "Continue": "Pokracovat",
+  "Easy game": "Lehka hra",
+  "Nornal game": "Normalni hra",
+  "Hard game": "Tezka hra",
+  "Save+Exit": "Ulozit+konec",
+  "VICTORY!": "VITEZSTVI!"
+ }
+}

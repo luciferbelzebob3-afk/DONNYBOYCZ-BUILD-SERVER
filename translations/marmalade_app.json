@@ -1,0 +1,18 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "Bruteforce 0xFF": "Hrubou silou 0xFF",
+  "Sine Wave": "Sinusovka",
+  "Square Wave": "Obdelnik",
+  "Sawtooth Wave": "Pila",
+  "White Noise": "Bily sum",
+  "Triangle Wave": "Trojuhelnik",
+  "Chirp Signal": "Chirp signal",
+  "Gaussian Noise": "Gaussuv sum",
+  "Burst Mode": "Davkovy rezim",
+  "Unknown": "Nezname"
+ }
+}

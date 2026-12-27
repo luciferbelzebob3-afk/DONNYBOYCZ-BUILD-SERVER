@@ -1,0 +1,18 @@
+{
+ "repository": "Zacvr/h10301_writer",
+ "revision": "9807cf071b0fdc4a99d11987518909bc90be251c",
+ "license": "MIT",
+ "reviewed": false,
+ "strings": {
+  "H10301 Writer": "Zapis H10301",
+  "Writing in progress...": "Probiha zapis...",
+  "Press BACK to cancel": "ZPET zrusi",
+  "L/R: Step   U/D: Value": "L/P: Krok   N/D: Hodnota",
+  "OK: Swap    Hold OK: Burn": "OK: Prohod  Drz OK: Zapis",
+  "Card: ": "Karta: ",
+  "Status: %s": "Stav: %s",
+  "Success! (+1)": "Uspech! (+1)",
+  "Cancelled.": "Zruseno.",
+  "Write Timeout!": "Vyprsel cas!"
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "repository": "xMasterX/all-the-plugins",
+ "revision": "a2004a3539c50ced20f6f24e61ba17c1dd86460b",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "Exit": "Konec",
+  "Stay": "Zustat",
+  "Exit to RFID Menu?": "Zpet do RFID menu?",
+  "All unsaved data will be lost!": "Neulozena data se ztrati!",
+  "Write first key": "Zapsat 1. klic",
+  "Write second key": "Zapsat 2. klic",
+  "Write third key": "Zapsat 3. klic",
+  "Writing": "Zapisuji",
+  "Error": "Chyba",
+  "This protocol\\ncannot be written": "Tento protokol\\nnelze zapsat",
+  "Still trying to write...": "Stale zkousim zapis...",
+  "Make sure this\\ncard is writable\\nand not\\nprotected.": "Over, ze karta\\njde zapsat\\na neni\\nchranena.",
+  "Successfully\\nwritten!": "Uspesne\\nzapsano!"
+ }
+}

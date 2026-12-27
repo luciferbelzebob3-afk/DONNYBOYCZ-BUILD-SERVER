@@ -1,0 +1,20 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "Off": "Vyp",
+  "Error": "Chyba",
+  "OFF": "VYP",
+  "ERR": "CHY",
+  "Hold a FreeStyle Libre": "Prilozte FreeStyle Libre",
+  "sensor to back of Flipper": "senzor na zada Flipperu",
+  "Back:exit": "Zpet:konec",
+  "FreeStyle Libre Serial:": "Seriove c. FreeStyle Libre:",
+  "OK: scan again  Back: exit": "OK: znovu  Zpet: konec",
+  "Not a Libre sensor": "Neni senzor Libre",
+  "Tap a FreeStyle Libre CGM": "Prilozte FreeStyle Libre",
+  "OK: try again  Back: exit": "OK: znovu  Zpet: konec"
+ }
+}

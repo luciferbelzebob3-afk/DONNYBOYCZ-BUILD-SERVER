@@ -1,0 +1,21 @@
+{
+ "repository": "gbhobbytech/flipper-servo-tester",
+ "revision": "50b01db47d4fefcfa2fb9a41075847c43c2b1fc7",
+ "license": "MIT",
+ "reviewed": false,
+ "strings": {
+  "Ext supply: share GND": "Ext zdroj: spoj GND",
+  "5V auto on; max 1.2A": "5V zapne sam; max 1.2A",
+  "OK/Back: return": "OK/Zpet: navrat",
+  "SERVO WIRING": "ZAPOJENI SERVA",
+  "SERVO TESTER": "TESTER SERV",
+  "5V ON": "5V ZAP",
+  "5V CHECK": "5V OVERIT",
+  "Mode (U/D)": "Rezim (N/D)",
+  "Angle L/R": "Uhel L/P",
+  "Manual": "Rucne",
+  "Center": "Stred",
+  "Sweep": "Kyv",
+  "OK: wiring   BACK: exit": "OK: zapojeni ZPET: konec"
+ }
+}

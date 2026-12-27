@@ -1,0 +1,13 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "Circuit:": "Obvod:",
+  "SHORTED": "SPOJEN",
+  "Volume: ": "Hlasit.: ",
+  "Probe using pins 9 and 16": "Merte na pinech 9 a 16",
+  "Press back to exit": "Zpet = konec"
+ }
+}

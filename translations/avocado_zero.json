@@ -1,0 +1,17 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "Victory!": "Vitezstvi!",
+  "GAME OVER": "KONEC HRY",
+  "Avocado pit": "Pecka avokada",
+  "Start": "Spustit",
+  "Clean": "Cistit",
+  "Ready to nurture\\n": "Chces pestovat\\n",
+  "your avocado pit\\n": "svoji pecku\\n",
+  "in the glass?\\n\\n": "ve sklenici?\\n\\n",
+  "Press Start": "Stiskni Spustit"
+ }
+}

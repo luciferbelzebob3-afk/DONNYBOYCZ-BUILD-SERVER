@@ -1,0 +1,27 @@
+{
+ "repository": "MrModd/Matagotchi",
+ "revision": "7b5d3d0545cbb90d9b8215b7104b1b94a3854bef",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "in current stage %u (%lu XP already present in current stage)": "v teto fazi %u (%lu XP uz v teto fazi)",
+  "HU: %lu/%d": "HL: %lu/%d",
+  "Omnomnom": "Mnam mnam",
+  "Your pet\\nis eating\\na candy!": "Mazlicek\\nji\\nbonbon!",
+  "Healing": "Leceni",
+  "Your pet\\nis getting\\na pill!": "Mazlicek\\ndostava\\nprasek!",
+  "Reset game": "Reset hry",
+  "All progress will be destroyed\\n": "Vsechen postup bude smazan\\n",
+  "Do you want to continue?": "Chcete pokracovat?",
+  "OFF": "VYP",
+  "ON": "ZAP",
+  "Vibration": "Vibrace",
+  "Sound": "Zvuk",
+  "Stats": "Statist.",
+  "Unable to save settings to storage": "Nelze ulozit nastaveni",
+  "Unable to save state to storage": "Nelze ulozit stav",
+  "Stage: %s\\n": "Faze: %s\\n",
+  "Unexpected game event type": "Neznamy typ udalosti",
+  "Unexpected status in game event queue": "Neznamy stav ve fronte"
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "repository": "flipperdevices/flipperzero-good-faps",
+ "revision": "ace22647f5f466804340821debdc19b723535487",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "PM": "odp.",
+  "AM": "dop."
+ }
+}

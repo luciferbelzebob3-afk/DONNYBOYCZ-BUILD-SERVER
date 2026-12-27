@@ -1,0 +1,17 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "Broadcasting...": "Vysilam...",
+  "Select Location": "Vyber misto",
+  "Beacon Stopped": "Majak zastaven",
+  "Droid Beacon": "Droid majak",
+  "Emulate Galaxy's Edge": "Emuluj majaky parku",
+  "park location beacons": "Galaxy's Edge pro",
+  "for Droid Depot droids": "droidy z Droid Depot",
+  "DBAD: Don't use at Disney": "DBAD: Ne v Disney parku",
+  "Next": "Dalsi"
+ }
+}

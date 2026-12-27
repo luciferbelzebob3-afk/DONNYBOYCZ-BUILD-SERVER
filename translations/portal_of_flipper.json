@@ -1,0 +1,16 @@
+{
+ "repository": "sanjay900/portal_of_flipper",
+ "revision": "cfc775efe510e0a4e8b259c35514f0a584a4c005",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "Couldn't load file": "Soubor nelze nacist",
+  "Not Mifare Classic": "Neni Mifare Classic",
+  "Incomplete data": "Neuplna data",
+  "Wrong key": "Spatny klic",
+  "<Load figure>": "<Nacist figurku>",
+  "Failed to start": "Start selhal",
+  "Emulate Xbox 360": "Emulovat Xbox 360",
+  "Emulate HID": "Emulovat HID"
+ }
+}

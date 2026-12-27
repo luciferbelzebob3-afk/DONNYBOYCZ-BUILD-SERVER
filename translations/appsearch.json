@@ -1,0 +1,14 @@
+{
+ "repository": "tbelbek/flipper-app-search",
+ "revision": "3f2620ef4367f04c3974903c2670927aad5815d7",
+ "license": "MIT",
+ "reviewed": false,
+ "strings": {
+  "Most used first": "Nejpouzivanejsi",
+  "No matches": "Zadna shoda",
+  "Search": "Hledat",
+  "Open": "Otevrit",
+  "Search apps": "Hledat aplikace",
+  "App Search": "Hledani aplikaci"
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "repository": "jsammarco/FlipIRFreq",
+ "revision": "c1e72d3474bee801c49a357aa0586c9228a1946e",
+ "license": "MIT",
+ "reviewed": false,
+ "strings": {
+  "BURST": "DAVKA",
+  "CARR": "NOSNA",
+  "BUSY": "CEKEJ",
+  "LIVE": "ZIVE",
+  "Frequency": "Frekvence",
+  "Duty Cycle": "Strida",
+  "Burst Time": "Delka davky",
+  "Signal Type": "Typ signalu",
+  "Tx Mode": "Rezim TX",
+  "IR Output": "Vystup IR",
+  "Transmit": "Vyslat",
+  "By ConsultingJoe.com": "Od ConsultingJoe.com"
+ }
+}

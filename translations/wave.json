@@ -1,0 +1,12 @@
+{
+ "repository": "Sladkisnovraper/Wave-game-for-Flipper-Zero",
+ "revision": "50bc424cb8c93ae45054b6ff7360578882a46f2a",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "Easy": "Lehke",
+  "Medium": "Stredni",
+  "Hard": "Tezke",
+  "Time: %lu/%d\\nPhase: %d": "Cas: %lu/%d\\nFaze: %d"
+ }
+}

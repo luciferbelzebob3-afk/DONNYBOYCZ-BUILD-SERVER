@@ -1,0 +1,19 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "bottle of beer": "lahev piva",
+  "bottles of beer": "lahvi piva",
+  "No more bottles of beer on\\n": "Uz nejsou zadne lahve piva\\n",
+  "the wall, no more bottles of\\n": "na zdi, zadne dalsi lahve\\n",
+  "beer.\\n": "piva.\\n",
+  "Go to the store and buy some\\n": "Bez do obchodu a kup\\n",
+  "more, 99 bottles of beer on\\n": "dalsi, 99 lahvi piva\\n",
+  "the wall.": "na zdi.",
+  "%d %s on the wall,\\n%d %s of beer.": "%d %s na zdi,\\n%d %s.",
+  "Take one down and pass it\\naround, ": "Jednu sundej a posli\\ndal, ",
+  " %s\\non the wall.": " %s\\nna zdi."
+ }
+}

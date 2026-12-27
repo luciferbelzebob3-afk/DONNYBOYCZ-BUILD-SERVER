@@ -1,0 +1,23 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "Player 1 wins!": "Vyhral hrac 1!",
+  "Player 2 wins!": "Vyhral hrac 2!",
+  "Thinking...": "Premyslim...",
+  "Your move!": "Jsi na tahu!",
+  "Play PvP": "Hrat PvP",
+  "Play PvE": "Hrat PvE",
+  "Tutorial": "Navod",
+  "Easy": "Lehka",
+  "Medium": "Stredni",
+  "Hard": "Tezka",
+  "No Notifications": "Bez upozorneni",
+  "Vibro": "Vibrace",
+  "Both": "Oboji",
+  "How to play:\\n\\n": "Jak hrat:\\n\\n",
+  "Author: @Tyl3rA\\n": "Autor: @Tyl3rA\\n"
+ }
+}

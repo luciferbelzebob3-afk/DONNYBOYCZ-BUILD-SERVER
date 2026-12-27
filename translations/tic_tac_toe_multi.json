@@ -1,0 +1,22 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "Create game": "Vytvorit hru",
+  "Join game": "Pripojit se",
+  "Local game": "Mistni hra",
+  "Tic-Tac-Toe": "Piskvorky",
+  "X win": "X vyhral",
+  "O win": "O vyhral",
+  "Draw": "Remiza",
+  "X turn": "Hraje X",
+  "O turn": "Hraje O",
+  "You win": "Vyhral jsi",
+  "You lose": "Prohral jsi",
+  "Your turn": "Jsi na tahu",
+  "Opponent turn": "Tah soupere",
+  "Press OK\\nto restart": "OK pro\\nrestart"
+ }
+}

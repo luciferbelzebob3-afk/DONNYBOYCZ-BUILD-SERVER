@@ -1,0 +1,14 @@
+{
+ "repository": "xMasterX/all-the-plugins",
+ "revision": "1066d17ad1e8fbf75cea5c6612d79ba539ec8a33",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "  Grow your roots  ": " Zapust sve koreny ",
+  "Press [OK] to start": "[OK] = spustit",
+  "        Game Over        ": "        Konec hry        ",
+  "You've got %d points": "Mas %d bodu",
+  "Press [OK] to restart": "[OK] = hrat znovu",
+  "by @Xorboo": "od @Xorboo"
+ }
+}

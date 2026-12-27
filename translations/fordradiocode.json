@@ -1,0 +1,10 @@
+{
+ "repository": "DavidB445/fz_fordradiocodes",
+ "revision": "c3e3aa7d8282515d5ddd7dc3cd738e68462a0e5e",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "Ford Radio Codes": "Kody radii Ford",
+  "Read error": "Chyba cteni"
+ }
+}

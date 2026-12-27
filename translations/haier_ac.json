@@ -1,0 +1,26 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "Cool": "Chlad",
+  "Heat": "Topit",
+  "Dry": "Susit",
+  "Fan": "Vent",
+  "Low": "Min",
+  "Med": "Str",
+  "High": "Max",
+  "ON": "ZAP",
+  "OFF": "VYP",
+  "Quiet": "Ticho",
+  "Off": "Vyp",
+  "More": "Vice",
+  "Send": "Vyslat",
+  "Back": "Zpet",
+  "FAN": "VENT",
+  "by Marcopiiit": "od Marcopiiit",
+  "%s %s %uC Fan:%s": "%s %s %uC Vent:%s",
+  "%s Fan  speed:%s": "%s Ventilator:%s"
+ }
+}

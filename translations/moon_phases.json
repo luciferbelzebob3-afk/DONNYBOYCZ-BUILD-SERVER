@@ -1,0 +1,20 @@
+{
+ "repository": "w84death/moon-phases",
+ "revision": "5d6380dccf5a7fa56abac6593a6d90c3e6777b95",
+ "license": "MIT",
+ "reviewed": false,
+ "strings": {
+  "New Moon": "Nov",
+  "Waxing Crescent": "Dorustajici srpek",
+  "First Quarter": "Prvni ctvrt",
+  "Waxing Gibbous": "Dorustajici mesic",
+  "Full Moon": "Uplnek",
+  "Waning Gibbous": "Couvajici mesic",
+  "Last Quarter": "Posledni ctvrt",
+  "Waning Crescent": "Couvajici srpek",
+  "Unknown": "Nezname",
+  "+%d days": "+%d dni",
+  "%d days": "%d dni",
+  "Today": "Dnes"
+ }
+}

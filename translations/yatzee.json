@@ -1,0 +1,14 @@
+{
+ "repository": "xMasterX/all-the-plugins",
+ "revision": "1066d17ad1e8fbf75cea5c6612d79ba539ec8a33",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "Up: Roll\\nLeft/Right: Move cursor\\nOK: Hold Die\\nDown: Score": "Nahoru: Hod\\nVlevo/Vpravo: Kurzor\\nOK: Drzet kostku\\nDolu: Zapsat",
+  "Sub\\n%u": "Mezi\\n%u",
+  "Total\\n%ld": "Celk.\\n%ld",
+  "Roll\\n%s": "Hod\\n%s",
+  "Roll\\n%u": "Hod\\n%u",
+  "Game Over": "Konec hry"
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "repository": "dogtopus/flipperzero-hitachi-ac-remote",
+ "revision": "4cbf740e7a1fd7036e93be2a42b7e6fa4a4cc956",
+ "license": "MIT",
+ "reviewed": false,
+ "strings": {
+  "AC remote": "Klimatizace",
+  "All settings will be reset to a\\nsafe default.": "Vse se obnovi na bezpecne\\nvychozi hodnoty.",
+  "No": "Ne",
+  "Yes": "Ano",
+  "Timer step": "Krok casov.",
+  "Allow auto": "Povolit auto",
+  "Reset settings": "Reset nastaveni"
+ }
+}

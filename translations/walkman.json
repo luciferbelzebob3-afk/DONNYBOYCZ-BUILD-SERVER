@@ -1,0 +1,18 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "VOL": "HLAS",
+  "MP3 MODULE NEEDED": "CHYBI MP3 MODUL",
+  "Attach UART MP3 module": "Pripojte UART MP3 modul",
+  "TX/RX/GND/VCC first": "nejdriv TX/RX/GND/VCC",
+  "Press OK to retry": "OK: zkusit znovu",
+  "Long Back to exit": "Drzte Zpet: konec",
+  "UART MP3 Controller": "Ovladac UART MP3",
+  "OK Play  <> Song  ^v Vol  Back": "OK Hraj <> Pisen ^v Hlas Zpet",
+  "UART MP3 Player": "UART MP3 prehravac",
+  "by @rynosec": "od @rynosec"
+ }
+}

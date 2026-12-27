@@ -1,0 +1,15 @@
+{
+ "repository": "SimplyMinimal/FlipperZero-Asteroids",
+ "revision": "c2eb6c8b14f65a97d6b8c09f623b5a122888db03",
+ "license": "BSD-2-Clause",
+ "reviewed": false,
+ "strings": {
+  "Designed and Developed by": "Navrhli a vytvorili",
+  "Press any key to skip": "Klavesou preskocis",
+  "Paused": "Pauza",
+  "New High Score!": "Novy rekord!",
+  "High Score": "Rekord",
+  "GAME   OVER": "KONEC   HRY",
+  "Press OK to restart": "OK = hrat znovu"
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "repository": "evillero/flight_assault",
+ "revision": "fa2c6d4bcfb056cfe76daa3d4e4486ee2211dca9",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "Shield Active": "Stit aktivni",
+  "Score:": "Skore:",
+  "Game Over": "Konec hry"
+ }
+}

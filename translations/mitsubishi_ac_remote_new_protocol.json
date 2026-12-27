@@ -1,0 +1,9 @@
+{
+ "repository": "Str4ch/flipperzero-mitsubishi-ac-remote-new-protocol",
+ "revision": "856d7d4cc526b772b930064c6bf9945e8b2e3d2f",
+ "license": "MIT",
+ "reviewed": false,
+ "strings": {
+  "AC remote": "Klimatizace"
+ }
+}

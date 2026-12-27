@@ -1,0 +1,15 @@
+{
+ "repository": "GEMISIS/tone_gen",
+ "revision": "6dc1a236fe0c395261b9edbfb594d61352355c16",
+ "license": "MIT",
+ "reviewed": false,
+ "strings": {
+  "Sine": "Sinus",
+  "Square": "Obdelnik",
+  "Wave Display": "Zobrazit vlnu",
+  "Frequency": "Frekvence",
+  "Volume": "Hlasitost",
+  "Play Tone": "Prehrat ton",
+  "Adjust Tone": "Upravit ton"
+ }
+}

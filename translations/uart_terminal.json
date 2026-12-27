@@ -1,0 +1,23 @@
+{
+ "repository": "xMasterX/all-the-plugins",
+ "revision": "1066d17ad1e8fbf75cea5c6612d79ba539ec8a33",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "Press BACK to return\\n": "BACK = navrat\\n",
+  "Send HEX packet to UART": "Poslat HEX paket na UART",
+  "UART Pins": "Piny UART",
+  "Baudrate": "Rychlost",
+  "HEX mode": "Rezim HEX",
+  "OFF": "VYP",
+  "ON": "ZAP",
+  "CR mode": "Rezim CR",
+  "Open port": "Otevrit port",
+  "Send packet": "Poslat paket",
+  "Send command": "Poslat prikaz",
+  "Send AT command": "Poslat AT prikaz",
+  "Send AT command to UART": "Poslat AT prikaz na UART",
+  "Send command to UART": "Poslat prikaz na UART",
+  "This name\\nexists!\\nChoose\\nanother one.": "Nazev uz\\nexistuje!\\nZvolte\\njiny."
+ }
+}

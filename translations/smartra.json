@@ -1,0 +1,23 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "Enter VIN": "Zadat VIN",
+  "Enter 17-character VIN": "Zadejte 17 znaku VIN",
+  "Invalid VIN length!\\nMust be 17 characters": "Spatna delka VIN!\\nMusi mit 17 znaku",
+  "Smartra VIN2PIN\\nVersion 2.0\\n\\n": "Smartra VIN2PIN\\nVerze 2.0\\n\\n",
+  "Extremely simple calculator\\nfor SMARTRA2\\nimmobilizer pins.\\n": "Velmi jednoducha kalkulacka\\nPIN imobilizeru\\nSMARTRA2.\\n",
+  "Compatible with all\\n": "Funguje se vsemi\\n",
+  "Hyundai and Kia models\\n": "modely Hyundai a Kia\\n",
+  "with SMARTRA2\\n\\n": "se SMARTRA2\\n\\n",
+  "Instructions:\\n": "Navod:\\n",
+  "1. Enter full 17-digit VIN\\n": "1. Zadejte cely 17mistny VIN\\n",
+  "2. Calculates security PIN\\n": "2. Spocita se PIN\\n",
+  "3. Press OK to save result\\n\\n": "3. OK ulozi vysledek\\n\\n",
+  "Warning:\\n": "Varovani:\\n",
+  "For educational purposes only\\n\\n": "Jen pro vzdelavaci ucely\\n\\n",
+  "Author: evillero\\n": "Autor: evillero\\n"
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "YOU WIN": "VYHRA",
+  "YOU LOSE": "PROHRA",
+  "DRAW": "REMIZA",
+  "Extra turn!": "Tah navic!",
+  "AI extra turn": "AI hraje znovu",
+  "Exit": "Konec",
+  "Pick pit": "Vybrat",
+  "Play again": "Hrat znovu",
+  "Let Flipper calculate": "Nech pocitat"
+ }
+}

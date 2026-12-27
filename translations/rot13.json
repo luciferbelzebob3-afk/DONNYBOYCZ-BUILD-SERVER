@@ -1,0 +1,18 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "ROT13 Cipher": "Sifra ROT13",
+  "Cipher with ROT13": "Sifrovat ROT13",
+  "Readme": "Cti me",
+  "Enter text to cipher": "Text k zasifrovani",
+  "ROT13 is a simple letter substitution cipher that replaces a letter ": "ROT13 je jednoducha sifra, ktera nahradi pismeno ",
+  "with the 13th ": "13. pismenem ",
+  "letter after it in the Latin alphabet.\\n": "za nim v latinske abecede.\\n",
+  "For example:\\n": "Priklad:\\n",
+  "Source: Wikipedia\\nThis application was developed by ": "Zdroj: Wikipedia\\nAplikaci vytvoril ",
+  "@nothingbutlucas.\\nSee the repo on codeberg:\\n": "@nothingbutlucas.\\nRepozitar na codeberg:\\n"
+ }
+}

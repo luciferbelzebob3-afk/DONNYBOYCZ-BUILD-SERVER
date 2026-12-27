@@ -1,0 +1,12 @@
+{
+ "repository": "xMasterX/all-the-plugins",
+ "revision": "bd8ac0d371bf54d3174bc928adb0039571c5231e",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "You flew": "Uletel jsi",
+  "%u m (new best)": "%u m (rekord)",
+  "and collected": "a nasbiral",
+  "Best: %u m, Tot: $%u": "Max: %u m, celk: $%u"
+ }
+}

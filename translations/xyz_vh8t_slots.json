@@ -1,0 +1,10 @@
+{
+ "repository": "vh8t/flipperzero-slots",
+ "revision": "b985279b3954330a5b059f3c787b98f447be8128",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "RTP over 500 spins:": "RTP za 500 toceni:",
+  "CASH": "KREDIT"
+ }
+}

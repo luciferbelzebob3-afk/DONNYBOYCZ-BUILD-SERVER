@@ -1,0 +1,14 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "< Height: Manual >": "< Vyska: Rucne >",
+  "< Height: Auto >": "< Vyska: Auto >",
+  "Up / Down lift or lower": "Nahoru/Dolu: vyska",
+  "Kids mode: Left / Right": "Pro deti: Vlevo/Vpravo",
+  "OK to save and play": "OK = ulozit a hrat",
+  "Streak %u": "Serie %u"
+ }
+}

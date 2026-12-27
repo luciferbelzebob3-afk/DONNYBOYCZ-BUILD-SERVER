@@ -1,0 +1,13 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "MIDI Receiver": "Prijimac MIDI",
+  "Attach MIDI Module": "Pripojte MIDI modul",
+  "TTL232's TX": "TX z TTL232",
+  "Flipper's RX": "RX na Flipperu",
+  "and both GND": "a obe GND"
+ }
+}

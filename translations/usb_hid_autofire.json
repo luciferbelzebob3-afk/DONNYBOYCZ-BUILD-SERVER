@@ -1,0 +1,19 @@
+{
+ "repository": "xMasterX/all-the-plugins",
+ "revision": "dda1d83a53a2c330440a641ac167b64ce4c448ba",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "Mouse Left": "Leve tlac.",
+  "Mouse Right": "Prave tlac.",
+  "Key Space": "Mezernik",
+  "Unknown": "Neznamy",
+  "%s preset: %s CPS\\nApply this rate?": "Volba %s: %s CPS\\nPouzit rychlost?",
+  "start/pause": "start/pauza",
+  "tap+hold: mode": "tuk+drz: rezim",
+  "Status: %s": "Stav: %s",
+  "PAUSED": "PAUZA",
+  "Preset: %s": "Volba: %s",
+  "hold:help": "drz:pomoc"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "No duplicates found.": "Zadne duplikaty.",
+  "Duplicate groups: %u\\n\\n": "Skupiny duplikatu: %u\\n\\n",
+  "\\n(Limit of %d tags reached)": "\\n(Dosazen limit %d tagu)",
+  "Reading RFID...": "Ctu RFID...",
+  "Place the tag on the\\nback of the Flipper": "Prilozte tag na\\nzada Flipperu",
+  "Again": "Znovu",
+  "Read": "Cist",
+  "Check duplicates": "Najit duplikaty"
+ }
+}

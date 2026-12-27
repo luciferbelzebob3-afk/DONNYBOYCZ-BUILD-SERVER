@@ -1,0 +1,15 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "Ring My Phone": "Prozvon mobil",
+  "Phone in range": "Mobil v dosahu",
+  "Sending...": "Odesilam...",
+  "Listen!\\nUp / Down: volume": "Poslouchej!\\nNahoru/Dolu: hlas",
+  "Forget the paired phone?\\nBack: no": "Zapomenout mobil?\\nZpet: ne",
+  "Ring": "Zvonit",
+  "Forget": "Zapomen"
+ }
+}

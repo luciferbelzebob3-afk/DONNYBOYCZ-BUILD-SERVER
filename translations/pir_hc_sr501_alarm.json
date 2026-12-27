@@ -1,0 +1,12 @@
+{
+ "repository": "ku6a-cj/-PIR-HC-SR501-Proximity-alarm-Flipper-zero",
+ "revision": "af64061f09441f16b8bba3b4abb96048492c073f",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "Connect:": "Zapojeni:",
+  "MOTION!": "POHYB!",
+  "ALARM ACTIVE": "ALARM AKTIVNI",
+  "Back to exit": "Zpet = konec"
+ }
+}

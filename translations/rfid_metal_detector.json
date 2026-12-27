@@ -1,0 +1,17 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "05703516b2e016da2fe54d6a164260f4e9a1269d",
+ "license": "GPL-3.0-only",
+ "reviewed": false,
+ "strings": {
+  "Metal Detector Help": "Napoveda detektoru",
+  "L/R: Adjust Sensitivity": "L/P: citlivost",
+  "OK: Cycle Alert Mode": "OK: rezim upozorneni",
+  "Up/Down: Close Help": "Nahoru/Dolu: zavrit",
+  "Detects metal via RFID freq": "Hleda kov pres RFID frekv.",
+  "Metal Detector": "Detektor kovu",
+  "? [Up]": "? [Nah]",
+  "Sens: %u  Mode: %s": "Citl: %u  Rezim: %s",
+  "Metal: %u": "Kov: %u"
+ }
+}
