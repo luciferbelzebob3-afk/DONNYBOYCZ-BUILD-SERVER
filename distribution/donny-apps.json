@@ -1482,11 +1482,11 @@
    "license": "GPL-3.0-only",
    "source": "RogueMaster/flipperzero-firmware-wPlugins",
    "download_url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ-BUILD-SERVER/releases/download/apps-1.0.8-1/ble_scanner.fap",
-   "sha256": "a9af6f14a0916406d1e23f173eaf436af8a84e55c7114aff1c6fad611174d4d4",
+   "sha256": "adeeb9a711faa59b85833f05258003229760d709d05e75292dd00a4ed227154f",
    "size": 15144,
    "updated_at": 1798281477,
    "description_en": "BLE advertisement scanner via ESP32 Dev Board — detects AirTags, skimmers, rogue beacons",
-   "icon": "original"
+   "icon": "default"
   },
   {
    "id": "ble_spam",
@@ -3781,11 +3781,11 @@
    "license": "GPL-3.0-only",
    "source": "RogueMaster/flipperzero-firmware-wPlugins",
    "download_url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ-BUILD-SERVER/releases/download/apps-1.0.8-1/drop_detect_live.fap",
-   "sha256": "7b6221b2ec1eab4bb4fa9f5681fa59ac99bc2f3cccb87f00c467006c38ef1ad0",
-   "size": 18192,
+   "sha256": "0417a41d91d787ca2f794a495b1979a63ff4e87dd80dc888021069aff4842928",
+   "size": 18304,
    "updated_at": 1798281477,
    "description_en": "Live on-device drop detector: runs the trained CNN on the IMU and sounds a siren when it detects a drop.",
-   "icon": "original"
+   "icon": "default"
   },
   {
    "id": "dstar_hotspot",
@@ -3933,11 +3933,11 @@
    "license": "GPL-3.0-only",
    "source": "RogueMaster/flipperzero-firmware-wPlugins",
    "download_url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ-BUILD-SERVER/releases/download/apps-1.0.8-1/egg_catcher.fap",
-   "sha256": "1bcb276e9b141f28d58108aec94a1680259c7586fa0d1dedfb66e052b6f5d3e2",
+   "sha256": "4608d45f9a4456e139fc13a9b2fd556577b9207305dba547a9a1fb83245b8d67",
    "size": 7320,
    "updated_at": 1798281477,
    "description_en": "Catch rolling eggs with a raccoon. Optional manual basket height.",
-   "icon": "original"
+   "icon": "default"
   },
   {
    "id": "eightball",
@@ -4047,11 +4047,11 @@
    "license": "GPL-3.0-only",
    "source": "RogueMaster/flipperzero-firmware-wPlugins",
    "download_url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ-BUILD-SERVER/releases/download/apps-1.0.8-1/emv_reader.fap",
-   "sha256": "b89731d08cdfbb69049721fdfdcaa437ad8ed4fb7e4c1c0cf7beceb372363823",
+   "sha256": "b82a4aa2fc2ad856c30801c616946645eba9596f15dce5346bf7ee35070fcba9",
    "size": 19276,
    "updated_at": 1798281477,
    "description_en": "Read & parse EMV contactless cards (own cards only)",
-   "icon": "original"
+   "icon": "default"
   },
   {
    "id": "enc_reader",
@@ -4237,11 +4237,11 @@
    "license": "GPL-3.0-only",
    "source": "RogueMaster/flipperzero-firmware-wPlugins",
    "download_url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ-BUILD-SERVER/releases/download/apps-1.0.8-1/evil_ble.fap",
-   "sha256": "ba878bce177af72d7b60a97b1a89a9c2e9617806d283f41cea95b570e00f5eef",
+   "sha256": "07b897b1680add950993ba7eb558547db2b40c238345aca5a19e7f75b5d91757",
    "size": 12472,
    "updated_at": 1798281477,
    "description_en": "BLE advertisement cloning — scans with ESP32, re-broadcasts as clone via Flipper BLE",
-   "icon": "original"
+   "icon": "default"
   },
   {
    "id": "evil_bw16",
@@ -4275,11 +4275,11 @@
    "license": "GPL-3.0-only",
    "source": "Next-Flip/Momentum-Firmware",
    "download_url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ-BUILD-SERVER/releases/download/apps-1.0.8-1/example_adc.fap",
-   "sha256": "f86a3e1425c342d84bbb6993649bc3d9abb8dbaa1b095599d89b14c302dcd260",
+   "sha256": "322c37c57c67466c0896f389eed7d6bb883aea64c9dae0fc7e3558ec7aca87ab",
    "size": 6312,
    "updated_at": 1797760377,
    "description_en": "",
-   "icon": "original"
+   "icon": "default"
   },
   {
    "id": "example_advanced_plugins",
@@ -4294,11 +4294,11 @@
    "license": "GPL-3.0-only",
    "source": "Next-Flip/Momentum-Firmware",
    "download_url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ-BUILD-SERVER/releases/download/apps-1.0.8-1/example_advanced_plugins.fap",
-   "sha256": "651c8b70bf1d34947c2cf3672503c30da157f75e4738151fc05a37862e98e322",
+   "sha256": "72fe68be69593cf55eae812b69e6d6a027b841c1cf15dd03381a0408a1451a44",
    "size": 6352,
    "updated_at": 1797760377,
    "description_en": "",
-   "icon": "original"
+   "icon": "default"
   },
   {
    "id": "example_apps_assets",
@@ -4313,11 +4313,11 @@
    "license": "GPL-3.0-only",
    "source": "Next-Flip/Momentum-Firmware",
    "download_url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ-BUILD-SERVER/releases/download/apps-1.0.8-1/example_apps_assets.fap",
-   "sha256": "a328d63cc914d3f2c5f2e1dbc1e6b7d4c355376f607c9e8a8516f44dcc20302d",
+   "sha256": "747db7a153d6fb2f32a7ef43218d57a3ea4f0ae4c794856d13ed8b1e8719f1c7",
    "size": 4420,
    "updated_at": 1797760377,
    "description_en": "",
-   "icon": "original"
+   "icon": "default"
   },
   {
    "id": "example_apps_data",
@@ -4332,11 +4332,11 @@
    "license": "GPL-3.0-only",
    "source": "Next-Flip/Momentum-Firmware",
    "download_url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ-BUILD-SERVER/releases/download/apps-1.0.8-1/example_apps_data.fap",
-   "sha256": "bc8e41ff3b200154d5c1b9b7db6aa9358c60f661bb7b873c3a6dfaee60695ca4",
+   "sha256": "d58a9e23c90b37f95848397c72e28a40a2b4a9db3dbf255ef2fa26141e9f81eb",
    "size": 1524,
    "updated_at": 1797760377,
    "description_en": "",
-   "icon": "original"
+   "icon": "default"
   },
   {
    "id": "example_ble_beacon",
@@ -4370,11 +4370,11 @@
    "license": "GPL-3.0-only",
    "source": "Next-Flip/Momentum-Firmware",
    "download_url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ-BUILD-SERVER/releases/download/apps-1.0.8-1/example_custom_font.fap",
-   "sha256": "2f87b350bd4950818fa45a0b59abdc4baf1a76623ac920d4a36327dc33497195",
+   "sha256": "14a5231b34dfcd1bd42e4e36786bd21b7491164c5683e5dbf0a30a0755784235",
    "size": 3988,
    "updated_at": 1797760377,
    "description_en": "",
-   "icon": "original"
+   "icon": "default"
   },
   {
    "id": "example_date_time_input",
@@ -4389,11 +4389,11 @@
    "license": "GPL-3.0-only",
    "source": "Next-Flip/Momentum-Firmware",
    "download_url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ-BUILD-SERVER/releases/download/apps-1.0.8-1/example_date_time_input.fap",
-   "sha256": "e3d11dbf1e44c8a5203b66920ca76fe4c7a6f1390ec3b3a5a816e02fe525a652",
+   "sha256": "d06d0bec7d43b399b7a27e47f02811602a370195b2dcd94a68c39388ca7d55f7",
    "size": 6056,
    "updated_at": 1797760377,
    "description_en": "",
-   "icon": "original"
+   "icon": "default"
   },
   {
    "id": "example_event_loop_event_flags",
@@ -4408,11 +4408,11 @@
    "license": "GPL-3.0-only",
    "source": "Next-Flip/Momentum-Firmware",
    "download_url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ-BUILD-SERVER/releases/download/apps-1.0.8-1/example_event_loop_event_flags.fap",
-   "sha256": "ec828dd338310b1e50e132753e37155340c48d4e83a7df221081c4d3939f9cde",
+   "sha256": "31fe8beb2aab0f7474a6198d6ff58ceb998f70f6a37d4c8a7ccd75b8f6ac438a",
    "size": 3188,
    "updated_at": 1797760377,
    "description_en": "",
-   "icon": "original"
+   "icon": "default"
   },
   {
    "id": "example_images",
@@ -4465,11 +4465,11 @@
    "license": "GPL-3.0-only",
    "source": "Next-Flip/Momentum-Firmware",
    "download_url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ-BUILD-SERVER/releases/download/apps-1.0.8-1/example_plugins.fap",
-   "sha256": "c4bbfd37a4273cd3539d4b7e02c945b21fae6d4a3ca5b4dd9bf47bfa72213538",
+   "sha256": "c3b6ef4744c19bae8c8d38f7e792b188c6c1fe7e7ca29dbd183aeaecfa727921",
    "size": 2284,
    "updated_at": 1797760377,
    "description_en": "",
-   "icon": "original"
+   "icon": "default"
   },
   {
    "id": "example_thermo",
@@ -4503,11 +4503,11 @@
    "license": "GPL-3.0-only",
    "source": "Next-Flip/Momentum-Firmware",
    "download_url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ-BUILD-SERVER/releases/download/apps-1.0.8-1/example_view_dispatcher.fap",
-   "sha256": "50347fdbc0887739f7f4ece62642efe78f18f561e732bff8cf95df2190846a9f",
+   "sha256": "b2e92db5d1ab400b317397a48e29c4e4dc9745e48904f1ded00c2a51afb76f6c",
    "size": 3304,
    "updated_at": 1797760377,
    "description_en": "",
-   "icon": "original"
+   "icon": "default"
   },
   {
    "id": "example_view_holder",
@@ -4522,11 +4522,11 @@
    "license": "GPL-3.0-only",
    "source": "Next-Flip/Momentum-Firmware",
    "download_url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ-BUILD-SERVER/releases/download/apps-1.0.8-1/example_view_holder.fap",
-   "sha256": "46243fe704adf0be8d6ff4264bea634cb028c3ce551c372d17ea75664efb1e93",
+   "sha256": "59f62a62b6b34e8bfb135d2a2cf24e9c7f08e34dd4bdd5844f1c4c56b3dc0fdb",
    "size": 2068,
    "updated_at": 1797760377,
    "description_en": "",
-   "icon": "original"
+   "icon": "default"
   },
   {
    "id": "executor_keychain",
@@ -4883,11 +4883,11 @@
    "license": "GPL-3.0-only",
    "source": "RogueMaster/flipperzero-firmware-wPlugins",
    "download_url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ-BUILD-SERVER/releases/download/apps-1.0.8-1/flashexec.fap",
-   "sha256": "8151f83353cbc78fbac1093bd2f2c924932eb36fcc8ecbb172c43c5c049a0a29",
+   "sha256": "88fe71183a74d8a4b36483a19f9ef743f45f33b1163bafb9c1e4c202409e014e",
    "size": 5744,
    "updated_at": 1798281477,
    "description_en": "",
-   "icon": "original"
+   "icon": "default"
   },
   {
    "id": "flashlight",
@@ -4921,11 +4921,11 @@
    "license": "GPL-3.0-only",
    "source": "RogueMaster/flipperzero-firmware-wPlugins",
    "download_url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ-BUILD-SERVER/releases/download/apps-1.0.8-1/flashprobe.fap",
-   "sha256": "6ac5d88e48149e263e7a70fc39fa7cd7aa195252734e529abf5f79e58a0a5be2",
+   "sha256": "eb0fedb85feefec8c76c35ff4b4f05dd15172329883938d1c6328520d2660265",
    "size": 2332,
    "updated_at": 1798281477,
    "description_en": "",
-   "icon": "original"
+   "icon": "default"
   },
   {
    "id": "flauncher",
@@ -7220,11 +7220,11 @@
    "license": "GPL-3.0-only",
    "source": "RogueMaster/flipperzero-firmware-wPlugins",
    "download_url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ-BUILD-SERVER/releases/download/apps-1.0.8-1/gpio_freq_counter.fap",
-   "sha256": "e91b5ff55d80758aeb42d456c55a7367f694522ffd16e620c0014a8b69885a7d",
+   "sha256": "a0ad3b345b6710c0863b9dd04665e5188209714d7af21658164985566424c5b8",
    "size": 3792,
    "updated_at": 1798281477,
    "description_en": "Measure the frequency of a digital signal on pin PB3 using TIM2 in hardware external-clock counting mode. Edges are counted in silicon; a ~1s timer reads the count and shows Hz. No per-edge interrupts.",
-   "icon": "original"
+   "icon": "default"
   },
   {
    "id": "gpio_intervalometer",
@@ -7600,11 +7600,11 @@
    "license": "GPL-3.0-only",
    "source": "RogueMaster/flipperzero-firmware-wPlugins",
    "download_url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ-BUILD-SERVER/releases/download/apps-1.0.8-1/haier_ac.fap",
-   "sha256": "ae8cb0c758a785d2e23c1d5dbc35344ed019a70416c88f7dc1b355d5002cc376",
+   "sha256": "35d4e3dce08f695c10f28bd958e178f41f9c5b6aa500e7006fe04e8b0c801db7",
    "size": 9192,
    "updated_at": 1798281477,
    "description_en": "Telecomando grafico per climatizzatore Haier AS35RBAHRA-3 (YR-HE2)",
-   "icon": "original"
+   "icon": "default"
   },
   {
    "id": "haier_ac_remote",
@@ -9348,11 +9348,11 @@
    "license": "GPL-3.0-only",
    "source": "RogueMaster/flipperzero-firmware-wPlugins",
    "download_url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ-BUILD-SERVER/releases/download/apps-1.0.8-1/lcdgray.fap",
-   "sha256": "538a76e80b0b8317fa7733bbae4acc547b08f26f7cece90bc5a33239d184badd",
+   "sha256": "300984661361ca70037381fa4c9cb5673b84b97ed827560edf8fd18f3a1dcb17",
    "size": 4688,
    "updated_at": 1798281477,
    "description_en": "",
-   "icon": "original"
+   "icon": "default"
   },
   {
    "id": "ld2410_human_detector",
@@ -9424,11 +9424,11 @@
    "license": "GPL-3.0-only",
    "source": "RogueMaster/flipperzero-firmware-wPlugins",
    "download_url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ-BUILD-SERVER/releases/download/apps-1.0.8-1/led_ring_matrix_studio.fap",
-   "sha256": "fce1b5b8550d6f7219991e4bfbe5c8a02f38bfc14b1aaf5c192f5ff16668a369",
+   "sha256": "131ac9a02c0eda936320e20a4c92575bd949156ae5dcdc197d8bbebd9121c4b0",
    "size": 5604,
    "updated_at": 1798281477,
    "description_en": "An advanced, low-level hardware tester for WS2812B / SK6812 NeoPixel circular rings and square matrices, built natively for the Flipper Zero.",
-   "icon": "original"
+   "icon": "default"
   },
   {
    "id": "lettercade",
@@ -11362,11 +11362,11 @@
    "license": "GPL-3.0-only",
    "source": "RogueMaster/flipperzero-firmware-wPlugins",
    "download_url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ-BUILD-SERVER/releases/download/apps-1.0.8-1/nfc_compare.fap",
-   "sha256": "01abbcc96d37680b0b727f4c217f55b59a186ef031aa780d26d6e0a1b8ccc5cf",
+   "sha256": "c32d60b95ad0a7b6208d7c51542a7e40535f9d04bbf3f75083a2ada737b12e83",
    "size": 7824,
    "updated_at": 1798281477,
    "description_en": "Pick a saved .nfc file, read a physical card, and check whether their UIDs match. Access-testing helper. Read-only, standard poller lifecycle.",
-   "icon": "original"
+   "icon": "default"
   },
   {
    "id": "nfc_dict_manager",
@@ -13357,11 +13357,11 @@
    "license": "GPL-3.0-only",
    "source": "RogueMaster/flipperzero-firmware-wPlugins",
    "download_url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ-BUILD-SERVER/releases/download/apps-1.0.8-1/rayhunter_client.fap",
-   "sha256": "0357bc87c9abb01e7641f271ee077018195aa93f77cdc9515e3478fb1ff68b77",
+   "sha256": "90e4d8c8be9d00bd01ef27d6a8894965d61611def5aa23a9874f780348b26e51",
    "size": 14528,
    "updated_at": 1798281477,
    "description_en": "IMSI catcher detection — Ray Hunter status display via ESP32 WiFi bridge",
-   "icon": "original"
+   "icon": "default"
   },
   {
    "id": "rc2014_coleco",
@@ -13851,11 +13851,11 @@
    "license": "GPL-3.0-only",
    "source": "RogueMaster/flipperzero-firmware-wPlugins",
    "download_url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ-BUILD-SERVER/releases/download/apps-1.0.8-1/rogue_ap_detector.fap",
-   "sha256": "4f4d8ea893bb6944b61503d15e2d5ea0c9b9f1815f4a6e3d610b7e63f1348910",
+   "sha256": "0284ed80f323b4e8f9246cb3cb639d9c25d14f12a152d01923f9b39bd36958f6",
    "size": 15884,
    "updated_at": 1798281477,
    "description_en": "Detects evil twin / rogue WiFi access points via ESP32 Dev Board",
-   "icon": "original"
+   "icon": "default"
   },
   {
    "id": "roku_app",
@@ -14212,11 +14212,11 @@
    "license": "GPL-3.0-only",
    "source": "RogueMaster/flipperzero-firmware-wPlugins",
    "download_url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ-BUILD-SERVER/releases/download/apps-1.0.8-1/sdbench.fap",
-   "sha256": "31907679a319082ce0c541c155b6d3955ec0b488da47d0c1b48e308d6a3b2982",
+   "sha256": "d7c1a5e57cb3468dac1a750950edd5eb7a51854403ea0a23e0c33e3a3f1c0c60",
    "size": 3572,
    "updated_at": 1798281477,
    "description_en": "",
-   "icon": "original"
+   "icon": "default"
   },
   {
    "id": "segment_clock",
@@ -15409,11 +15409,11 @@
    "license": "GPL-3.0-only",
    "source": "RogueMaster/flipperzero-firmware-wPlugins",
    "download_url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ-BUILD-SERVER/releases/download/apps-1.0.8-1/subghz_jammer_detect.fap",
-   "sha256": "0bfef1814f90653728e0a7563ea7d057dc204df4c8daa537d5f3ca0fa11f5997",
+   "sha256": "d4463a788d46ce5b3bc55ffe24cbe01e2f6145d148feafe05d97457ca51015d7",
    "size": 11048,
    "updated_at": 1798281477,
    "description_en": "Detects sustained RF carrier waves indicating SubGHz jamming attacks",
-   "icon": "original"
+   "icon": "default"
   },
   {
    "id": "subghz_keystore_decryptor",
@@ -15656,11 +15656,11 @@
    "license": "GPL-3.0-only",
    "source": "RogueMaster/flipperzero-firmware-wPlugins",
    "download_url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ-BUILD-SERVER/releases/download/apps-1.0.8-1/switch_controller.fap",
-   "sha256": "d201a411a88fb37ab883a5a9a86713db0b24728553f53ff84265a0e06c5f8580",
+   "sha256": "b0036832b1857ebb8e3dbcc0b8c99063626536e325ed2f99ef18c48f8a87016f",
    "size": 21764,
    "updated_at": 1798281477,
    "description_en": "Nintendo Switch controller emulator with macro recording/playback",
-   "icon": "original"
+   "icon": "default"
   },
   {
    "id": "t5577",
@@ -16777,11 +16777,11 @@
    "license": "GPL-3.0-only",
    "source": "RogueMaster/flipperzero-firmware-wPlugins",
    "download_url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ-BUILD-SERVER/releases/download/apps-1.0.8-2/uart_sniff.fap",
-   "sha256": "d07a8abbd415efa593dfec6d208ce7c28e41646a0b84306be78803a39480a78a",
+   "sha256": "73fcf435e4c3093c2a198d1ffd1565b5ee91cf1b5e94b31c1dd8f4391fbfe3bb",
    "size": 9708,
    "updated_at": 1798281477,
    "description_en": "UART protocol sniffer — captures bytes on GPIO pins 13/14",
-   "icon": "original"
+   "icon": "default"
   },
   {
    "id": "uart_terminal",
