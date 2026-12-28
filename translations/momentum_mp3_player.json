@@ -25,7 +25,7 @@
   "Repeat: %s": "Opak.: %s",
   "Shuffle: ON": "Nahodne: ZAP",
   "Shuffle: OFF": "Nahodne: VYP",
-  "Scanned: %ld MP3": "Nalezeno: %ld MP3",
+  "Scanned: %ld MP3": "Pocet: %ld MP3",
   "Scan failed": "Nenalezeno",
   "Seek +5s": "Posun +5s",
   "Seek -5s": "Posun -5s",
