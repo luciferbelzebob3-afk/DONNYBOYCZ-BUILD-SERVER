@@ -216,16 +216,30 @@ def repository_license(repository: str, revision: str, fetch=github) -> str | No
 # ----------------------------------------------------------------------- preklad
 
 def translation_for(item: dict) -> dict | None:
-    """Schvaleny preklad presne teto revize, jinak None."""
+    """Schvaleny preklad aplikace z tohoto repozitare, jinak None.
+
+    Revize se lisit smi: v kolekcich (RogueMaster) ji meni kazdy commit, i kdyz
+    se aplikace sama nezmenila. Jestli preklad sedi i na novejsi zdroj, overi
+    az sestaveni (check_newer_source a apply_translation).
+    """
     path = TRANSLATIONS / f"{item['id']}.json"
     if not path.is_file():
         return None
     data = json.loads(path.read_text())
     if data.get("reviewed") is not True:
         return None
-    if any(data.get(k) != item[k] for k in ("repository", "revision")):
+    if data.get("repository") != item["repository"]:
         return None
-    return {"sha256": hashlib.sha256(path.read_bytes()).hexdigest(), "strings": data["strings"]}
+    return {"sha256": hashlib.sha256(path.read_bytes()).hexdigest(),
+            "revision": data.get("revision"), "strings": data["strings"]}
+
+
+def check_newer_source(work: Path, strings: dict[str, str]) -> None:
+    """V jine revizi musi byt kazdy prekladany retezec porad jen text na displeji."""
+    from batch_translate import candidates as display_texts
+    changed = set(strings) - set(display_texts(work))
+    if changed:
+        raise ValueError(f"v nove revizi uz nejde o texty displeje: {sorted(changed)}")
 
 
 def license_files(app: Path, tree: Path) -> list[Path]:
@@ -391,7 +405,7 @@ def setup_ufbt(sdk: Path, home: Path, env: dict) -> None:
     print(json.dumps(normalize(str(home))))
 
 
-def build_one(item: dict, tree: Path, env: dict, out: Path) -> dict:
+def build_one(item: dict, tree: Path, env: dict, out: Path, translate: bool = True) -> dict:
     app = (tree / item["subdir"]).resolve()
     if not app.is_relative_to(tree.resolve()) or not app.is_dir():
         raise RuntimeError("adresar aplikace chybi")
@@ -408,11 +422,13 @@ def build_one(item: dict, tree: Path, env: dict, out: Path) -> dict:
         if assign_default_icon(work, fam.read_text(errors="replace")):
             icon = "default"
         translated = None
-        translation = translation_for(item)
+        translation = translation_for(item) if translate else None
         if translation:
             try:
                 if not license_files(app, tree.resolve()):
                     raise ValueError("chybi soubor s licenci")
+                if translation["revision"] != item["revision"]:
+                    check_newer_source(work, translation["strings"])
                 apply_translation(work, translation["strings"])
                 source_bundle(work, app, tree.resolve(), out / f"{item['id']}-source.zip")
                 translated = translation["sha256"]
@@ -422,6 +438,10 @@ def build_one(item: dict, tree: Path, env: dict, out: Path) -> dict:
         result = subprocess.run(["ufbt"], cwd=work, env=env, stdout=subprocess.PIPE,
                                 stderr=subprocess.STDOUT, text=True, errors="replace",
                                 timeout=900)
+        if result.returncode != 0 and translated:
+            print("PREKLAD NEPOUZIT", item["id"], "sestaveni s nim selhalo")
+            (out / f"{item['id']}-source.zip").unlink()
+            return build_one(item, tree, env, out, translate=False)
         if result.returncode != 0:
             raise RuntimeError("sestaveni selhalo: " + result.stdout[-1500:])
         fap = work / "dist" / f"{item['id']}.fap"

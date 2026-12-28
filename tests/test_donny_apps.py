@@ -1,5 +1,6 @@
 import io, json, sys, tempfile, unittest, zipfile
 from pathlib import Path
+from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 import donny_apps as d
@@ -172,7 +173,7 @@ class PublishTest(unittest.TestCase):
 
 
 class Translation(unittest.TestCase):
-    def test_only_reviewed_matching_revision(self):
+    def test_only_reviewed_from_the_same_repository(self):
         item = {"id": "a", "repository": "o/r", "revision": "1" * 40}
         with tempfile.TemporaryDirectory() as temp:
             old, d.TRANSLATIONS = d.TRANSLATIONS, Path(temp)
@@ -183,9 +184,51 @@ class Translation(unittest.TestCase):
                 self.assertIsNone(d.translation_for(item))
                 path.write_text(json.dumps({**data, "reviewed": True}))
                 self.assertIsNotNone(d.translation_for(item))
-                self.assertIsNone(d.translation_for({**item, "revision": "2" * 40}))
+                # Kolekce meni revizi kazdym commitem, preklad kvuli tomu nesmi zmizet.
+                self.assertIsNotNone(d.translation_for({**item, "revision": "2" * 40}))
+                self.assertIsNone(d.translation_for({**item, "repository": "o/jiny"}))
             finally:
                 d.TRANSLATIONS = old
+
+    def test_newer_source_must_still_show_the_texts(self):
+        with tempfile.TemporaryDirectory() as temp:
+            work = Path(temp)
+            (work / "a.c").write_text('void f() { canvas_draw_str(c, 0, 0, "Score"); }')
+            d.check_newer_source(work, {"Score": "Skore"})
+            with self.assertRaises(ValueError):
+                d.check_newer_source(work, {"Score": "Skore", "Paused": "Pauza"})
+            (work / "a.c").write_text('void f() { canvas_draw_str(c, 0, 0, "Score");\n'
+                                      'flipper_format_read_uint32(f, "Score", &s, 1); }')
+            with self.assertRaises(ValueError):
+                d.check_newer_source(work, {"Score": "Skore"})
+
+    def test_failed_build_with_translation_falls_back_to_the_original(self):
+        item = {"id": "a", "repository": "o/r", "revision": "2" * 40, "subdir": "."}
+        with tempfile.TemporaryDirectory() as temp:
+            temp = Path(temp)
+            tree, out, translations = temp / "tree", temp / "out", temp / "translations"
+            for folder in (tree, out, translations):
+                folder.mkdir()
+            (tree / "LICENSE").write_text("MIT")
+            (tree / "application.fam").write_text(
+                'App(\n    appid="a",\n    name="A",\n    apptype=FlipperAppType.EXTERNAL,\n)\n')
+            (tree / "a.c").write_text('void f() { canvas_draw_str(c, 0, 0, "Score"); }')
+            (translations / "a.json").write_text(json.dumps({
+                "repository": "o/r", "revision": "1" * 40, "reviewed": True,
+                "strings": {"Score": "Skore"}}))
+
+            def ufbt(command, cwd, **_):
+                if "Skore" in (cwd / "a.c").read_text():
+                    return mock.Mock(returncode=1, stdout="moc dlouhy text")
+                (cwd / "dist").mkdir()
+                (cwd / "dist/a.fap").write_bytes(b"fap")
+                return mock.Mock(returncode=0, stdout="")
+
+            with mock.patch.object(d, "TRANSLATIONS", translations), \
+                    mock.patch.object(d.subprocess, "run", ufbt):
+                built = d.build_one(item, tree, {}, out)
+            self.assertNotIn("language", built)
+            self.assertEqual([p.name for p in out.iterdir()], ["a.fap"])
 
 
 if __name__ == "__main__":
