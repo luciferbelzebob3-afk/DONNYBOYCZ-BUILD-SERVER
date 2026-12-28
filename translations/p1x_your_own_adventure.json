@@ -1,0 +1,41 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "360ebfb2a0933acbc058acbb5a95f253a31ef09b",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "files": [
+  "scenario.h"
+ ],
+ "strings": {
+  "Welcome to the mysterious": "Vitej v dobrodruzstvi",
+  "tower adventure! You must": "v tajemne vezi! Musis",
+  "find your way to escape...": "najit cestu ven...",
+  "Start adventure": "Zacit",
+  "You wake up in a dark room.": "Probudis se v tmave",
+  "You can't see much, but you": "mistnosti. Sotva vidis, ale",
+  "feel a door and a window.": "nahmatas dvere a okno.",
+  "Try the door": "Zkusit dvere",
+  "Look out the window": "Podivat se z okna",
+  "The door is locked. You hear": "Dvere jsou zamcene.",
+  "something scratching from": "Z druhe strany slysis",
+  "the other side.": "skrabani.",
+  "Try to force the door": "Vyrazit dvere",
+  "Go back and check the window": "Vratit se k oknu",
+  "The window shows you're in a": "Z okna vidis, ze jsi ve",
+  "tall tower. It's a long way": "vysoke vezi. Dolu je to",
+  "down, but you see a ledge": "daleko, ale pobliz vidis",
+  "nearby.": "rimsu.",
+  "Try to reach the ledge": "Zkusit dosahnout rimsy",
+  "Go back to the door": "Vratit se ke dverim",
+  "You break through the door!": "Vyrazil jsi dvere!",
+  "But a monster was waiting.": "Cekala tam ale prisera.",
+  "GAME OVER.": "KONEC HRY.",
+  "Start again": "Zacit znovu",
+  "You climb onto the ledge": "Vylezes na rimsu",
+  "and find a hidden passage.": "a najdes tajnou chodbu.",
+  "You've escaped!": "Unikl jsi!",
+  "YOU WIN!": "VYHRAL JSI!",
+  "Play again": "Hrat znovu",
+  "Tower Escape by P1X": "Unik z veze od P1X"
+ }
+}

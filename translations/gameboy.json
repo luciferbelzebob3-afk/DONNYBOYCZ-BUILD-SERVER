@@ -1,0 +1,42 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "360ebfb2a0933acbc058acbb5a95f253a31ef09b",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "files": [
+  "main.cpp"
+ ],
+ "strings": {
+  "Continue": "Pokracovat",
+  "Press START": "Stisk START",
+  "Press SELECT": "Stisk SELECT",
+  "Frameskip": "Vynech. sn.",
+  "Sound": "Zvuk",
+  "Scale": "Velikost",
+  "Dither": "Rastr",
+  "OK hold": "Drzet OK",
+  "Save state": "Ulozit stav",
+  "Load state": "Nacist stav",
+  "Save SRAM": "Ulozit SRAM",
+  "Exit": "Konec",
+  "off": "vyp",
+  "1:1 crop": "1:1 vyrez",
+  "fit": "cely",
+  "std": "bezny",
+  "temporal": "casovy",
+  "hi-con": "kontrast",
+  "A only": "jen A",
+  "saving...": "ukladam...",
+  "state saved": "stav ulozen",
+  "error": "chyba",
+  "state loaded": "stav nacten",
+  "no state": "stav neni",
+  "no battery": "bez baterie",
+  "no RAM": "bez RAM",
+  "saved!": "ulozeno!",
+  "ROM load failed": "ROM nejde nacist",
+  "Game Boy Color only\\nROM: not supported": "ROM jen pro Game Boy\\nColor: nepodporovana",
+  "Unsupported mapper": "Neznamy mapper",
+  "Not enough RAM": "Malo RAM"
+ }
+}

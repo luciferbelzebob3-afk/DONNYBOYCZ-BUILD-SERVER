@@ -1,0 +1,15 @@
+{
+ "repository": "jblanked/Video-Game-Module-Console",
+ "revision": "b066fa8b80e322f5f07d86773f7eb4975a7480b0",
+ "license": "MIT",
+ "reviewed": true,
+ "files": [
+  "app.cpp",
+  "about/about.cpp"
+ ],
+ "strings": {
+  "Flipper Zero console for the\\nVideo Game Module\\n\\n\\n\\nwww.github.com/jblanked": "Konzole Flipper Zero pro\\nVideo Game Module\\n\\n\\n\\nwww.github.com/jblanked",
+  "Run": "Spustit",
+  "About": "O aplikaci"
+ }
+}

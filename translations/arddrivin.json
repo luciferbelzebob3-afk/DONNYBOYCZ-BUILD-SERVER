@@ -1,0 +1,14 @@
+{
+ "repository": "apfxtech/FlipperDrivin",
+ "revision": "0baada353f4d6b8bcc181a493d8cb52412b6a472",
+ "license": "MIT",
+ "reviewed": true,
+ "files": [
+  "game/main.cpp"
+ ],
+ "strings": {
+  "Sfx": "Zvuk",
+  " > Push A to start < ": " > Start tlacitkem A <",
+  " Game over ": " Konec hry "
+ }
+}

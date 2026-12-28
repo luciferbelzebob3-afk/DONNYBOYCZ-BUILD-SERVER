@@ -1,0 +1,12 @@
+{
+ "repository": "H4W9/AnimationPreviewerFlipperApp",
+ "revision": "f052c08af5a10ae3c60a82a2f2da4fbdbe27bb34",
+ "license": "MIT",
+ "reviewed": true,
+ "files": [
+  "anim_previewer.c"
+ ],
+ "strings": {
+  "No frames": "Zadne snimky"
+ }
+}

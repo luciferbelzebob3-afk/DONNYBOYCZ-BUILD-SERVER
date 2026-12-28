@@ -1,0 +1,14 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "360ebfb2a0933acbc058acbb5a95f253a31ef09b",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "files": [
+  "gpio_freq_counter.c"
+ ],
+ "strings": {
+  "GPIO Freq Counter": "Meric frekvence GPIO",
+  "Hz  (input: pin PB3)": "Hz  (vstup: pin PB3)",
+  "Edges: %lu": "Hrany: %lu"
+ }
+}

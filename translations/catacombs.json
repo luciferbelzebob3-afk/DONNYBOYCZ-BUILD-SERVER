@@ -1,0 +1,34 @@
+{
+ "repository": "apfxtech/FlipperCatacombs",
+ "revision": "4c74fb0e307834d6d8a7b43f48846f9c8dab1989",
+ "license": "MIT",
+ "reviewed": true,
+ "files": [
+  "game/Menu.cpp",
+  "game/Player.cpp"
+ ],
+ "strings": {
+  "CATACOMBS OF THE DAMNED": "  KATAKOMBY PROKLETYCH",
+  "Play": "Hrat",
+  "Sound:": "Zvuk:",
+  "on": "ano",
+  "off": "ne",
+  "Light:": "Svit:",
+  "Score:": "Body:",
+  "High:": "Max:",
+  "Credits": "Autori",
+  "Entering floor": "Vstup do patra",
+  "You have left the game.": "   Opustil jsi hru.",
+  "You escaped the catacombs!": "Unikl jsi z katakomb!",
+  "Killed by a mage on level": "     Zabil te mag v patre",
+  "Killed by a knight on level": "    Zabil te rytir v patre",
+  "Killed by a bat on level": " Zabil te netopyr, patro",
+  "Killed by a spider on level": "    Zabil te pavouk v patre",
+  "Abandon all hope ye who enter!": "Zanech nadeje, kdo vstupujes!",
+  "Drank a potion of healing": "Vypil jsi lecivy lektvar",
+  "Found some gold coins": "Nasel jsi zlataky",
+  "Found a jewel encrusted crown": "Nasel jsi korunu s drahokamy",
+  "Found an ancient scroll": "Nasel jsi stary svitek",
+  "Found a chest full of treasure!": "Nasel jsi truhlu s pokladem!"
+ }
+}

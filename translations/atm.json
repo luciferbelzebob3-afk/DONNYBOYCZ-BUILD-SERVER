@@ -1,0 +1,14 @@
+{
+ "repository": "apfxtech/FlipperATM",
+ "revision": "ef2250c528edeecd3b92643017a3d81ca0fb3403",
+ "license": "MIT",
+ "reviewed": true,
+ "files": [
+  "main.cpp"
+ ],
+ "strings": {
+  "Load error": "Chyba nacteni",
+  "Vol:": "Hlas:",
+  "Choose file": "Vyber soubor"
+ }
+}

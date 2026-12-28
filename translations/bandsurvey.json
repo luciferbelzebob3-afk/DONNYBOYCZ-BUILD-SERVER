@@ -1,0 +1,41 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "360ebfb2a0933acbc058acbb5a95f253a31ef09b",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "files": [
+  "device/bandsurvey.c"
+ ],
+ "strings": {
+  "Usable": "Pouzitelne",
+  "Limited": "Omezene",
+  "Invalid": "Neplatne",
+  "User stop": "Zastaveno",
+  "Low battery": "Slaba baterie",
+  "Space limit": "Malo mista",
+  "Radio fault": "Chyba radia",
+  "Worker stalled": "Mereni uvazlo",
+  "Recording error": "Chyba zaznamu",
+  "Storage failed": "Chyba uloziste",
+  "Write/close failed": "Chyba zapisu",
+  "Save check failed": "Kontrola selhala",
+  "Test interruption": "Preruseni testu",
+  "Log limit unknown": "Limit zaznamu neznamy",
+  "Log limit ~%luh": "Limit zaznamu ~%luh",
+  "Log limit ~%lum": "Limit zaznamu ~%lum",
+  "OK to start": "OK: start",
+  "Saved": "Ulozeno",
+  "Incomplete": "Neuplne",
+  "%lu/%lu full": "%lu/%lu uplnych",
+  "%llu valid samples": "%llu platnych vzorku",
+  "Flat: inspect / Back": "Bez zmen: over / Zpet",
+  "Back to exit": "Zpet: konec",
+  "Recording": "Nahravam",
+  "Closing file": "Zaviram soubor",
+  "on": "zap",
+  "off": "vyp",
+  "%lu sweeps": "%lu pruchodu",
+  "Waiting for worker": "Cekam na mereni",
+  "Hold OK to stop": "Drz OK: stop"
+ }
+}

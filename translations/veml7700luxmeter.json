@@ -1,0 +1,26 @@
+{
+ "repository": "kamylwnb/Flipper-zero-app-VEML7700",
+ "revision": "f6de3e24b0fc9c21f0db008b457b82b3d45b5a59",
+ "license": "MIT",
+ "reviewed": true,
+ "files": [
+  "veml7700_app.cpp"
+ ],
+ "strings": {
+  "VEML7700 LUX Meter": "Luxmetr VEML7700",
+  "WHITE": "BILA",
+  "Connect sensor": "Pripoj cidlo",
+  "Settings": "Nastaveni",
+  "I2C Address:": "Adresa I2C:",
+  "Gain:": "Zisk:",
+  "Channel:": "Kanal:",
+  "Refresh:": "Obnova:",
+  "Dark Mode:": "Tmavy rezim:",
+  "[Ok] Back": "[Ok] Zpet",
+  "About": "O aplikaci",
+  "VEML7700 Application": "Aplikace VEML7700",
+  "Author: Dr Mosfet": "Autor: Dr Mosfet",
+  "Start Measurement?": "Spustit mereni?",
+  "[Ok] Start [Back] Cancel": "[Ok] Start [Zpet] Zrusit"
+ }
+}

@@ -196,11 +196,40 @@ class Translation(unittest.TestCase):
             (work / "a.c").write_text('void f() { canvas_draw_str(c, 0, 0, "Score"); }')
             d.check_newer_source(work, {"Score": "Skore"})
             with self.assertRaises(ValueError):
-                d.check_newer_source(work, {"Score": "Skore", "Paused": "Pauza"})
+                d.apply_translation(work, {"Score": "Skore", "Paused": "Pauza"})
             (work / "a.c").write_text('void f() { canvas_draw_str(c, 0, 0, "Score");\n'
                                       'flipper_format_read_uint32(f, "Score", &s, 1); }')
             with self.assertRaises(ValueError):
                 d.check_newer_source(work, {"Score": "Skore"})
+
+    def test_listed_files_may_be_cpp_and_headers(self):
+        with tempfile.TemporaryDirectory() as temp:
+            work = Path(temp)
+            (work / "a.cpp").write_text('const char* a = "Score\\t→";')
+            (work / "b.h").write_text('const char* b = "Score\\t→";')
+            strings = {"Score\\t→": "Skore\\t→"}
+            with self.assertRaises(ValueError):
+                d.apply_translation(work, strings)
+            d.apply_translation(work, strings, ["a.cpp"])
+            self.assertIn("Skore", (work / "a.cpp").read_text())
+            self.assertIn("Score", (work / "b.h").read_text())
+            for files in (["chybi.h"], ["../a.cpp"]):
+                with self.assertRaises(ValueError):
+                    d.apply_translation(work, strings, files)
+            for bad in ("Skore→", "Skore\\t←", "Skore\\n→"):
+                with self.assertRaises(ValueError):
+                    d.apply_translation(work, {"Score\\t→": bad}, ["b.h"])
+
+    def test_smoke_run_builds_every_changed_translation(self):
+        previous = {"firmware": "old", "api": "1.0", "applications": [
+            {**app("same"), "translation": "1"}, {**app("changed"), "translation": "0"}]}
+        hashes = {"same": "1", "changed": "1", "new": "1"}
+        apps = [app(i) for i in ("a", "changed", "new", "plain", "same")]
+        with mock.patch.object(d, "translation_for", lambda i: (
+                {"sha256": hashes[i["id"]]} if i["id"] in hashes else None)):
+            plan = d.make_plan(apps, FIRMWARE, "88.39", previous,
+                               lambda repo, rev: "MIT", shards=1, limit=1)
+        self.assertEqual({i["id"] for i in plan["shards"][0]}, {"a", "changed", "new"})
 
     def test_failed_build_with_translation_falls_back_to_the_original(self):
         item = {"id": "a", "repository": "o/r", "revision": "2" * 40, "subdir": "."}

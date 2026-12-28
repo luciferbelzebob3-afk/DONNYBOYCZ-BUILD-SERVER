@@ -1,0 +1,15 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "360ebfb2a0933acbc058acbb5a95f253a31ef09b",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "files": [
+  "view.h"
+ ],
+ "strings": {
+  "~~~ Notes ~~~": "~~~ Poznamky ~~~",
+  " Add new note ": " Nova poznamka ",
+  " List your notes ": " Seznam poznamek ",
+  "Write down here your note": "Napis poznamku"
+ }
+}
