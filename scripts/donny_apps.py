@@ -40,6 +40,8 @@ from apply_translation import apply as apply_translation  # noqa: E402
 
 FIRMWARE_REPO = "luciferbelzebob3-afk/DONNYBOYCZ"
 INVENTORY = ROOT / "distribution/source-catalog.json"
+# Vlastni aplikace DONNY BOY; inventar zdroju se kazdy den prepisuje, tohle ne.
+OWN_APPS = ROOT / "config/own-apps.json"
 OUTPUT = ROOT / "distribution/donny-apps.json"
 LICENSE_POLICY = ROOT / "config/license-policy.json"
 TARGET = "f7"
@@ -74,10 +76,11 @@ def assign_default_icon(work: Path, fam_text: str) -> bool:
 # GitHub dovoli nejvys 1000 souboru v jednom vydani.
 ASSETS_PER_RELEASE = 900
 
-# Poradi zdroju pri duplicite stejneho appid: oficialni katalog Flipperu ma
+# Poradi zdroju pri duplicite stejneho appid: vlastni aplikace, oficialni katalog Flipperu ma
 # prednost, potom oficialni sbirka good-faps, all-the-plugins (Unleashed, ze
 # ktereho DONNY BOY vychazi) a nakonec sbirky ostatnich firmwaru.
 SOURCE_PRIORITY = {
+    "donny": -1,
     "official": 0,
     "flipperdevices/flipperzero-good-faps": 1,
     "unleashed": 2,
@@ -268,6 +271,8 @@ def candidates(inventory: list[dict]) -> list[dict]:
             "source": source,
             "category": app.get("category") if app.get("category") in CATEGORY_KEYS else "tools",
         }
+        if source == "donny" and app.get("language") == "cs":
+            item["language"] = "cs"  # Cesky uz v puvodnim zdroji, bez prekladu.
         current = best.get(appid)
         if current is None or SOURCE_PRIORITY[source] < SOURCE_PRIORITY[current["source"]]:
             best[appid] = item
@@ -310,6 +315,8 @@ def make_plan(inventory, firmware, api, previous, license_of, shards: int,
             continue
         build.append(item)
     if limit is not None:
+        # Zkouska na pull requestu ma vzdy zahrnout vlastni aplikace.
+        build.sort(key=lambda i: i["source"] != "donny")
         build = build[:limit]
     # Skupiny podle repozitare, aby kazda uloha stahovala co nejmene zdroju.
     build.sort(key=lambda i: (i["repository"], i["subdir"]))
@@ -490,6 +497,7 @@ def catalog_entry(item: dict, url: str, updated_at: int) -> dict:
         "sha256": item["sha256"],
         "size": item["size"],
         "updated_at": updated_at,
+        **({"language": item["language"]} if item.get("language") else {}),
         **({"language": "cs", "translation": item["translation"],
             "source_bundle_url": url.removesuffix(".fap") + "-source.zip"}
            if item.get("translation") else {}),
@@ -625,7 +633,8 @@ def main(argv=None) -> None:
         firmware = latest_firmware()
         with tempfile.TemporaryDirectory() as temp:
             api = sdk_api(fetch_sdk(firmware, Path(temp)))
-        inventory = json.loads(INVENTORY.read_text())["applications"]
+        inventory = [app for path in (INVENTORY, OWN_APPS)
+                     for app in json.loads(path.read_text())["applications"]]
         previous = None if a.full or not OUTPUT.exists() else json.loads(OUTPUT.read_text())
         plan = make_plan(inventory, firmware, api, previous,
                          lambda r, v: repository_license(r, v), a.shards, a.limit)

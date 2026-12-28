@@ -179,6 +179,7 @@
  "dcf77_clock_sync": "Vysílá časový signál DCF77 přes RFID anténu a pin A4.",
  "debug_mode": "Kapesní poznámkový blok pro zaznamenávání problémů jako případů, testů, výsledků a dalších kroků.",
  "decision_maker": "Roztočí ruletu a náhodně vybere jednu z možností.",
+ "delapp": "Odinstaluje aplikace z SD karty přímo ve Flipperu, na uložená data se zeptá zvlášť.",
  "delfyrtl": "Používá WiFi modul RTL8720DN ve spojení s Flipperem k penetračnímu testování sítí 2,4 GHz a 5 GHz.",
  "delonghi_ac_remote": "Infra dálkový ovladač pro klimatizace s protokolem Delonghi.",
  "device_info": "Zobrazuje informace o zařízení Flipper Zero.",
