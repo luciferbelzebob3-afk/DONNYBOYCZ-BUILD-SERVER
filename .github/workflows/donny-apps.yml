@@ -15,6 +15,7 @@ on:
     branches: [main]
     paths:
       - scripts/donny_apps.py
+      - config/own-apps.json
       - scripts/apply_translation.py
       - translations/**
       - .github/workflows/donny-apps.yml
@@ -22,6 +23,7 @@ on:
   pull_request:
     paths:
       - scripts/donny_apps.py
+      - config/own-apps.json
       - scripts/apply_translation.py
       - translations/**
       - tests/test_donny_apps.py

@@ -1,0 +1,13 @@
+{
+  "applications": [
+    {
+      "id": "delapp",
+      "repository": "luciferbelzebob3-afk/DONNYBOYCZ",
+      "revision": "bc47d1843ad9481b0012d2f37ef5a0ebd019c805",
+      "subdir": "applications/system/delapp",
+      "source": "donny",
+      "category": "tools",
+      "language": "cs"
+    }
+  ]
+}

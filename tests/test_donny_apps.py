@@ -23,6 +23,19 @@ class CandidatesTest(unittest.TestCase):
         self.assertEqual([(a["id"], a["repository"]) for a in picked],
                          [("clock", "owner/repo"), ("snake", "author/snake")])
 
+    def test_own_app_wins_and_keeps_its_language(self):
+        picked = d.candidates([
+            app("delapp", source="official", repo="author/delapp"),
+            {**app("delapp", source="donny", repo="own/fw"), "language": "cs"},
+            {**app("other"), "language": "cs"},
+        ])
+        self.assertEqual([(a["repository"], a.get("language")) for a in picked],
+                         [("own/fw", "cs"), ("owner/repo", None)])
+
+    def test_own_apps_file_is_valid(self):
+        rows = json.loads(d.OWN_APPS.read_text())["applications"]
+        self.assertEqual(len(d.candidates(rows)), len(rows))
+
     def test_unsafe_or_unknown_rows_are_dropped(self):
         rows = [app("ok"), app("bad id"), app("disc", source="discovery"),
                 app("up", subdir="../x"), {**app("rev"), "revision": "main"},
@@ -45,6 +58,11 @@ class PlanTest(unittest.TestCase):
         self.assertEqual(sorted(built), ["a", "c"])
         self.assertEqual([s["id"] for s in plan["skipped"]], ["b"])
         self.assertEqual(len(plan["shards"]), 2)
+
+    def test_own_apps_survive_the_smoke_limit(self):
+        plan = d.make_plan([app("a"), app("z", source="donny")], FIRMWARE, "88.39", None,
+                           self.licenses({"owner/repo": "MIT"}), shards=1, limit=1)
+        self.assertEqual([i["id"] for i in plan["shards"][0]], ["z"])
 
     def test_unchanged_apps_are_reused_for_the_same_sdk(self):
         previous = {"firmware": "1.0.7", "api": "88.39", "applications": [
@@ -104,6 +122,12 @@ class SdkTest(unittest.TestCase):
 
 
 class ComposeTest(unittest.TestCase):
+    def test_czech_original_is_marked_without_a_translation(self):
+        item = {**app("x", source="donny"), "language": "cs", "sha256": "0", "size": 1}
+        entry = d.catalog_entry(item, "https://e/x.fap", 1)
+        self.assertEqual(entry["language"], "cs")
+        self.assertNotIn("source_bundle_url", entry)
+
     def test_catalog_lists_reused_and_new_apps(self):
         plan = {"firmware": FIRMWARE, "api": "88.39", "target": "f7",
                 "reused": [{"id": "old", "download_url": "x"}], "skipped": []}
