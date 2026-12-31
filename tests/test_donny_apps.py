@@ -173,7 +173,7 @@ class PublishTest(unittest.TestCase):
 
 
 class Translation(unittest.TestCase):
-    def test_only_reviewed_from_the_same_repository(self):
+    def test_reviewed_translation_applies_across_a_source_move(self):
         item = {"id": "a", "repository": "o/r", "revision": "1" * 40}
         with tempfile.TemporaryDirectory() as temp:
             old, d.TRANSLATIONS = d.TRANSLATIONS, Path(temp)
@@ -186,7 +186,8 @@ class Translation(unittest.TestCase):
                 self.assertIsNotNone(d.translation_for(item))
                 # Kolekce meni revizi kazdym commitem, preklad kvuli tomu nesmi zmizet.
                 self.assertIsNotNone(d.translation_for({**item, "revision": "2" * 40}))
-                self.assertIsNone(d.translation_for({**item, "repository": "o/jiny"}))
+                # Zdroj se muze presunout do jineho repozitare se stejnym appid.
+                self.assertIsNotNone(d.translation_for({**item, "repository": "o/jiny"}))
             finally:
                 d.TRANSLATIONS = old
 

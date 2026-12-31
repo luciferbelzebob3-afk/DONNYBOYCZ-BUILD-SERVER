@@ -228,8 +228,10 @@ def translation_for(item: dict) -> dict | None:
     data = json.loads(path.read_text())
     if data.get("reviewed") is not True:
         return None
-    if data.get("repository") != item["repository"]:
-        return None
+    # Zdroj aplikace se v inventari obcas presune (sbirka -> samostatny repo), ale
+    # jde o tyz kod. Preklad se proto paruje podle appid, ne podle repozitare; ze
+    # vsechny texty v tom zdroji jeste jsou a porad jde o displej, overi
+    # check_newer_source a apply_translation, jinak se sestavi original.
     return {"sha256": hashlib.sha256(path.read_bytes()).hexdigest(),
             "revision": data.get("revision"), "strings": data["strings"],
             "files": data.get("files")}
