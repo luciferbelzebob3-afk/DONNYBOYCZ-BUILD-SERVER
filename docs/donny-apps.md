@@ -18,7 +18,7 @@ Novou verzi vlastní aplikace zveřejní změna `revision` v `config/own-apps.js
 
 ## Překlady
 
-`translations/<appid>.json` platí pro uvedený repozitář a použije se, až když v něm je `"reviewed": true` (po zkoušce na zařízení). Přeložená položka má `language: "cs"` a `source_bundle_url` s upraveným zdrojem a licencí. V jiné revizi, než pro kterou překlad vznikl, se použije jen tehdy, když jsou v ní všechny překládané texty a pořád jde o texty displeje. Bez pole `files` se překládají soubory `*.c`; `files` vyjmenuje konkrétní soubory, i C++ a hlavičky. Když překlad nejde použít nebo s ním sestavení selže, sestaví se originál.
+`translations/<appid>.json` se spáruje s aplikací podle `appid` (i když se zdroj přesune do jiného repozitáře, jde o týž kód) a použije se, až když v něm je `"reviewed": true` (po zkoušce na zařízení). Přeložená položka má `language: "cs"` a `source_bundle_url` s upraveným zdrojem a licencí. V jiné revizi, než pro kterou překlad vznikl, se použije jen tehdy, když jsou v ní všechny překládané texty a pořád jde o texty displeje. Bez pole `files` se překládají soubory `*.c`; `files` vyjmenuje konkrétní soubory, i C++ a hlavičky. Když překlad nejde použít nebo s ním sestavení selže, sestaví se originál.
 
 Na pull requestu workflow sestaví čtyři aplikace včetně vlastních a k nim všechny aplikace s novým nebo změněným překladem. Nic nezveřejní.
 

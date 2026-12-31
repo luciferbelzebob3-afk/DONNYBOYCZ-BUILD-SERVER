@@ -1,0 +1,18 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "f219beb5a736cc0bcd22f2fde384742162264633",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "strings": {
+  "Bruteforce complete! Key:": "Hotovo! Klic:",
+  "Bruteforcing...": "Zkousim klice...",
+  "Error!": "Chyba!",
+  "Key segment (DOWN): %d": "Segment klice (DOLU): %d",
+  "Keys tested: %lu": "Klicu: %lu",
+  "Press OK to begin bruteforce": "OK spusti zkouseni klicu",
+  "Progress: %.4f%%": "Postup: %.4f%%",
+  "Speed: %.1f keys/sec": "Rychlost: %.1f kl/s",
+  "Speed: -- keys/sec": "Rychlost: -- kl/s",
+  "ULC Brute: Running": "ULC Brute: bezi"
+ }
+}
