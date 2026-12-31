@@ -107,15 +107,25 @@ def github(path: str, *, token: str | None = None, accept: str | None = None):
     if token:
         headers["Authorization"] = "Bearer " + token
     request = urllib.request.Request("https://api.github.com/" + path, headers=headers)
-    for attempt in range(4):
+    for attempt in range(7):
         try:
             with urllib.request.urlopen(request, timeout=30) as response:
                 return json.load(response)
         except urllib.error.HTTPError as error:
             if error.code == 404:
                 return None
-            if error.code in (403, 429, 500, 502, 503) and attempt < 3:
-                time.sleep(5 * (attempt + 1))
+            # Druhotny rate limit GITHUB_TOKENu vraci 403/429 i kdyz hlavni kvota
+            # zbyva; drzi se desitky sekund, proto delsi a vic opakovani. Pokud
+            # hlavicka rika, za jak dlouho se smi zkusit znovu, ridime se ji.
+            if error.code in (403, 429, 500, 502, 503) and attempt < 6:
+                retry_after = error.headers.get("Retry-After")
+                reset = error.headers.get("X-RateLimit-Reset")
+                wait = 10 * (attempt + 1)
+                if retry_after and retry_after.isdigit():
+                    wait = min(int(retry_after), 90)
+                elif reset and reset.isdigit():
+                    wait = min(max(int(reset) - int(time.time()), 0) + 1, 90)
+                time.sleep(wait)
                 continue
             raise
     return None
