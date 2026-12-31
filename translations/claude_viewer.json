@@ -1,0 +1,28 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "360ebfb2a0933acbc058acbb5a95f253a31ef09b",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "files": [
+  "claude_viewer.c"
+ ],
+ "strings": {
+  "not started": "nezacalo",
+  "Get your numbers": "Nacti sva cisla",
+  "On your computer, go to": "Na pocitaci otevri",
+  "Start the helper there and": "Spust tam pomocnika",
+  "plug in the Flipper.": "a pripoj Flipper.",
+  "Made by tommfr38": "Autor: tommfr38",
+  "Unofficial. Not made or": "Neoficialni. Netvori ani",
+  "endorsed by Anthropic.": "neschvaluje Anthropic.",
+  "Spent %s": "Utrata %s",
+  " old": " stare",
+  "Keep holding for update.": "Drz pro aktualizaci.",
+  "Updating...": "Aktualizuji...",
+  "Updated.": "Aktualizovano.",
+  "No answer.": "Bez odpovedi.",
+  "Is the helper running?": "Bezi pomocnik?",
+  "Never dim: on": "Nezhasinat: zap",
+  "Never dim: off": "Nezhasinat: vyp"
+ }
+}

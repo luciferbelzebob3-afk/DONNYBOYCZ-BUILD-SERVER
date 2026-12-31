@@ -1,0 +1,36 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "360ebfb2a0933acbc058acbb5a95f253a31ef09b",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "files": [
+  "mp3_player.c",
+  "playlist.c"
+ ],
+ "strings": {
+  "OFF": "VYP",
+  "ALL": "VSE",
+  "ONE": "1x",
+  "No MP3 Files": "Zadne MP3",
+  "Copy .mp3 to /ext/music": "Nahraj .mp3 do /ext/music",
+  "Hold [>] Browse  Hold [OK] Scan": "Drz [>] Slozky  Drz [OK] Hledat",
+  "%u/%u  OK:Play  >:Now  Hold>:Dir": "%u/%u OK:Hrat >:Ted Drz>:Dir",
+  "Back: Exit": "Zpet: konec",
+  "No Track Selected": "Nic nevybrano",
+  "OPEN/DECODE ERROR": "CHYBA SOUBORU",
+  "PAUSED": "PAUZA",
+  "READY": "HOTOVO",
+  "VOL": "HL",
+  "Volume: %u%%": "Hlas.: %u%%",
+  "Repeat: %s": "Opak.: %s",
+  "Shuffle: ON": "Nahodne: ZAP",
+  "Shuffle: OFF": "Nahodne: VYP",
+  "Scanned: %ld MP3": "Pocet: %ld MP3",
+  "Scan failed": "Nenalezeno",
+  "Seek +5s": "Posun +5s",
+  "Seek -5s": "Posun -5s",
+  "Playlist finished": "Konec seznamu",
+  "Cannot open MP3": "MP3 nejde otevrit",
+  "Decode error": "Vadne MP3"
+ }
+}

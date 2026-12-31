@@ -231,13 +231,18 @@ def translation_for(item: dict) -> dict | None:
     if data.get("repository") != item["repository"]:
         return None
     return {"sha256": hashlib.sha256(path.read_bytes()).hexdigest(),
-            "revision": data.get("revision"), "strings": data["strings"]}
+            "revision": data.get("revision"), "strings": data["strings"],
+            "files": data.get("files")}
 
 
-def check_newer_source(work: Path, strings: dict[str, str]) -> None:
-    """V jine revizi musi byt kazdy prekladany retezec porad jen text na displeji."""
-    from batch_translate import candidates as display_texts
-    changed = set(strings) - set(display_texts(work))
+def check_newer_source(work: Path, strings: dict[str, str],
+                       files: list[str] | None = None) -> None:
+    """V jine revizi nesmi byt prekladany retezec zaroven klic, cesta nebo log.
+
+    Ze tam vsechny retezce jeste jsou, hlida apply_translation.
+    """
+    from batch_translate import technical_texts
+    changed = set(strings) & technical_texts(work, files)
     if changed:
         raise ValueError(f"v nove revizi uz nejde o texty displeje: {sorted(changed)}")
 
@@ -329,9 +334,13 @@ def make_plan(inventory, firmware, api, previous, license_of, shards: int,
             continue
         build.append(item)
     if limit is not None:
-        # Zkouska na pull requestu ma vzdy zahrnout vlastni aplikace.
+        # Zkouska na pull requestu ma vzdy zahrnout vlastni aplikace a navic vsechny
+        # nove a zmenene preklady, jinak by se preklad poprve stavel az pri vydani.
+        published = {a["id"]: a.get("translation") for a in (previous or {}).get("applications", [])}
         build.sort(key=lambda i: i["source"] != "donny")
-        build = build[:limit]
+        build = build[:limit] + [
+            i for i in build[limit:]
+            if i.get("translation") and i["translation"] != published.get(i["id"])]
     # Skupiny podle repozitare, aby kazda uloha stahovala co nejmene zdroju.
     build.sort(key=lambda i: (i["repository"], i["subdir"]))
     shards = max(1, min(shards, len(build) or 1))
@@ -428,8 +437,8 @@ def build_one(item: dict, tree: Path, env: dict, out: Path, translate: bool = Tr
                 if not license_files(app, tree.resolve()):
                     raise ValueError("chybi soubor s licenci")
                 if translation["revision"] != item["revision"]:
-                    check_newer_source(work, translation["strings"])
-                apply_translation(work, translation["strings"])
+                    check_newer_source(work, translation["strings"], translation["files"])
+                apply_translation(work, translation["strings"], translation["files"])
                 source_bundle(work, app, tree.resolve(), out / f"{item['id']}-source.zip")
                 translated = translation["sha256"]
             except ValueError as error:

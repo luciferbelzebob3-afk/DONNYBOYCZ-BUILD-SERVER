@@ -1,0 +1,42 @@
+{
+ "repository": "michaelbaisch/uv_meter",
+ "revision": "4c32e20ca842201191fb77ded98b1c0b8dbc81f0",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "files": [
+  "scenes/uv_meter_scene_about.cpp",
+  "scenes/uv_meter_scene_help.cpp",
+  "scenes/uv_meter_scene_settings.cpp",
+  "views/uv_meter_data.cpp"
+ ],
+ "strings": {
+  "\\e#Information\\n": "\\e#Informace\\n",
+  "Version: %s\\n": "Verze: %s\\n",
+  "Developed by: %s\\n": "Autor: %s\\n",
+  "\\e#Description\\n": "\\e#Popis\\n",
+  "Measure UV radiation using\\n": "Mereni UV zareni cidlem\\n",
+  "the AS7331 sensor.\\n": "AS7331.\\n",
+  "\\e#Wiring:\\n": "\\e#Zapojeni:\\n",
+  "  GND: 11 or 18 [GND]\\n": "  GND: 11 nebo 18 [GND]\\n",
+  "\\e#Usage:\\n": "\\e#Pouziti:\\n",
+  "Main UV values shown with\\n": "Hlavni hodnoty UV, vedle\\n",
+  "raw value meters beside.\\n": "ukazatele surovych hodnot.\\n",
+  "Avoid low/high warnings by\\n": "Pri varovani uprav\\n",
+  "adjusting Gain/Exposure.\\n": "zisk nebo dobu mereni.\\n",
+  "Right side: Max daily safe\\n": "Vpravo: bezpecna denni\\n",
+  "UV exposure (minutes per\\n": "davka UV (minuty na\\n",
+  "8h day).\\n": "8h den).\\n",
+  "Percentages indicates each\\n": "Procenta ukazuji podil\\n",
+  "UV type's contribution.\\n": "kazdeho typu UV.\\n",
+  "\\e#Disclaimer\\n": "\\e#Upozorneni\\n",
+  "Info provided as-is;\\n": "Udaje jsou bez zaruky;\\n",
+  "not liable for usage.\\n": "pouziti na vlastni riziko.\\n",
+  "I2C Address": "Adresa I2C",
+  "Unit": "Jednotka",
+  "Help": "Napoveda",
+  "About": "O aplikaci",
+  "Gain": "Zisk",
+  "Exposure Time (s)": "Doba mereni (s)",
+  "Eyes Protected": "Chranene oci"
+ }
+}

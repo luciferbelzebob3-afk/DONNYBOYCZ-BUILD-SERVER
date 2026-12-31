@@ -1,0 +1,15 @@
+{
+ "repository": "xMasterX/all-the-plugins",
+ "revision": "1066d17ad1e8fbf75cea5c6612d79ba539ec8a33",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "files": [
+  "scenes/text_viewer_scene_show.c"
+ ],
+ "strings": {
+  "\\e#Error:\\nStorage file open error\\e#": "\\e#Chyba:\\nSoubor nejde otevrit\\e#",
+  "\\e#Error:\\nFile is too small\\e#": "\\e#Chyba:\\nSoubor je moc maly\\e#",
+  "\\e#Error:\\nFile is too large to show\\e#": "\\e#Chyba:\\nSoubor je moc velky\\e#",
+  "\\e#Error:\\nFile system error\\e#": "\\e#Chyba:\\nChyba uloziste\\e#"
+ }
+}

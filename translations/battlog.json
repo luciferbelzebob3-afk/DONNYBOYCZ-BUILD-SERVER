@@ -1,0 +1,12 @@
+{
+ "repository": "RogueMaster/flipperzero-firmware-wPlugins",
+ "revision": "360ebfb2a0933acbc058acbb5a95f253a31ef09b",
+ "license": "GPL-3.0-only",
+ "reviewed": true,
+ "files": [
+  "battery_log.c"
+ ],
+ "strings": {
+  "Battery Log": "Zaznam baterie"
+ }
+}

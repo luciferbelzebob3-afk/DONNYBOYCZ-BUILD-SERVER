@@ -11,7 +11,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from apply_translation import FORMAT, LITERAL  # noqa: E402
+from apply_translation import FORMAT, LITERAL, source_files  # noqa: E402
 import donny_apps  # noqa: E402
 
 ROOT = donny_apps.ROOT
@@ -48,6 +48,20 @@ def fetch(work: Path) -> None:
         failed = [r for r in pool.map(one, catalog()) if r]
     (work / "fetch-failed.json").write_text(json.dumps(failed, indent=1))
     print("stazeno", len(catalog()) - len(failed), "selhalo", len(failed))
+
+
+def technical_texts(folder: Path, files: list[str] | None = None) -> set[str]:
+    """Literaly na technickych radcich (klic, cesta, log); prelozit se nesmi."""
+    found = set()
+    for path in source_files(folder, files):
+        code = path.read_text(errors="replace")
+        for match in LITERAL.finditer(code):
+            start = code.rfind("\n", 0, match.start()) + 1
+            end = code.find("\n", match.end())
+            if match.group(1) is not None and TECHNICAL.search(
+                    code[start:end if end >= 0 else len(code)]):
+                found.add(match.group(1))
+    return found
 
 
 def candidates(folder: Path) -> dict[str, str]:
