@@ -560,16 +560,21 @@ def upload(repo: str, tag: str, files: list[Path]) -> None:
                         "FAP zkompilovane proti SDK DONNY BOY CZ. "
                         "Zdroj a licence kazde aplikace jsou v distribution/donny-apps.json.",
                         "--latest=false"], check=True)
+    # GitHub nahravani priloh obcas selze uprostred davky (prechodna 5xx, druhotny
+    # rate limit). Davka ma --clobber, takze jeji opakovani je bezpecne: uz nahrane
+    # prilohy se jen prepisou. Opakuje se proto kazda chyba, s rostouci prodlevou.
     for start in range(0, len(files), 50):
         batch = ["gh", "release", "upload", tag, "--repo", repo, "--clobber",
                  *map(str, files[start:start + 50])]
-        for attempt in range(5):
+        for attempt in range(6):
             r = subprocess.run(batch, capture_output=True, text=True)
             if r.returncode == 0:
                 break
-            if "rate limit" not in r.stderr.lower() or attempt == 4:
+            if attempt == 5:
                 raise subprocess.CalledProcessError(r.returncode, batch, r.stdout, r.stderr)
-            time.sleep(30 * (attempt + 1))
+            print(f"upload {tag} selhal (pokus {attempt + 1}), opakuji: "
+                  f"{r.stderr.strip()[:200]}", file=sys.stderr)
+            time.sleep(20 * (attempt + 1))
         time.sleep(2)
 
 
