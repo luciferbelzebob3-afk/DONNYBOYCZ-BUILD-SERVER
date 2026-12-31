@@ -107,15 +107,25 @@ def github(path: str, *, token: str | None = None, accept: str | None = None):
     if token:
         headers["Authorization"] = "Bearer " + token
     request = urllib.request.Request("https://api.github.com/" + path, headers=headers)
-    for attempt in range(4):
+    for attempt in range(7):
         try:
             with urllib.request.urlopen(request, timeout=30) as response:
                 return json.load(response)
         except urllib.error.HTTPError as error:
             if error.code == 404:
                 return None
-            if error.code in (403, 429, 500, 502, 503) and attempt < 3:
-                time.sleep(5 * (attempt + 1))
+            # Druhotny rate limit GITHUB_TOKENu vraci 403/429 i kdyz hlavni kvota
+            # zbyva; drzi se desitky sekund, proto delsi a vic opakovani. Pokud
+            # hlavicka rika, za jak dlouho se smi zkusit znovu, ridime se ji.
+            if error.code in (403, 429, 500, 502, 503) and attempt < 6:
+                retry_after = error.headers.get("Retry-After")
+                reset = error.headers.get("X-RateLimit-Reset")
+                wait = 10 * (attempt + 1)
+                if retry_after and retry_after.isdigit():
+                    wait = min(int(retry_after), 90)
+                elif reset and reset.isdigit():
+                    wait = min(max(int(reset) - int(time.time()), 0) + 1, 90)
+                time.sleep(wait)
                 continue
             raise
     return None
@@ -560,16 +570,21 @@ def upload(repo: str, tag: str, files: list[Path]) -> None:
                         "FAP zkompilovane proti SDK DONNY BOY CZ. "
                         "Zdroj a licence kazde aplikace jsou v distribution/donny-apps.json.",
                         "--latest=false"], check=True)
+    # GitHub nahravani priloh obcas selze uprostred davky (prechodna 5xx, druhotny
+    # rate limit). Davka ma --clobber, takze jeji opakovani je bezpecne: uz nahrane
+    # prilohy se jen prepisou. Opakuje se proto kazda chyba, s rostouci prodlevou.
     for start in range(0, len(files), 50):
         batch = ["gh", "release", "upload", tag, "--repo", repo, "--clobber",
                  *map(str, files[start:start + 50])]
-        for attempt in range(5):
+        for attempt in range(6):
             r = subprocess.run(batch, capture_output=True, text=True)
             if r.returncode == 0:
                 break
-            if "rate limit" not in r.stderr.lower() or attempt == 4:
+            if attempt == 5:
                 raise subprocess.CalledProcessError(r.returncode, batch, r.stdout, r.stderr)
-            time.sleep(30 * (attempt + 1))
+            print(f"upload {tag} selhal (pokus {attempt + 1}), opakuji: "
+                  f"{r.stderr.strip()[:200]}", file=sys.stderr)
+            time.sleep(20 * (attempt + 1))
         time.sleep(2)
 
 
