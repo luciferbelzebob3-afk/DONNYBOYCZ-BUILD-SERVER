@@ -14221,9 +14221,15 @@
         "status": "pending_license_and_validation",
         "subdir": "."
       },
-      "attempts": 0,
+      "attempts": 1,
       "policy": "404b08b153aff30198a4abe65cc3be05d445ae54a5d11f3d1713fd80e57e3cc6",
-      "status": "pending"
+      "publication_allowed": false,
+      "receipt": {
+        "conclusion": "success",
+        "job_id": 164715762971,
+        "run_id": 53190221255
+      },
+      "status": "trial_job_passed"
     },
     "032f41f677f11bcff3352603dcff2c2301bf75166452247a988fa2ab6174f118": {
       "app": {
@@ -14405,9 +14411,15 @@
         "status": "pending_license_and_validation",
         "subdir": "applications/external/rfid_metal_detector"
       },
-      "attempts": 0,
+      "attempts": 1,
       "policy": "404b08b153aff30198a4abe65cc3be05d445ae54a5d11f3d1713fd80e57e3cc6",
-      "status": "pending"
+      "publication_allowed": false,
+      "receipt": {
+        "conclusion": "success",
+        "job_id": 164715763206,
+        "run_id": 53190221255
+      },
+      "status": "trial_job_passed"
     },
     "033ad92f488577b546aec419f1f00c2b386c4b6c77d8c75e720d4838a7633c9d": {
       "app": {
@@ -14485,9 +14497,15 @@
         "status": "pending_license_and_validation",
         "subdir": "."
       },
-      "attempts": 0,
+      "attempts": 1,
       "policy": "404b08b153aff30198a4abe65cc3be05d445ae54a5d11f3d1713fd80e57e3cc6",
-      "status": "pending"
+      "publication_allowed": false,
+      "receipt": {
+        "conclusion": "success",
+        "job_id": 164715763073,
+        "run_id": 53190221255
+      },
+      "status": "trial_job_passed"
     },
     "034137fc402b4675db6c8567a718bced5f75f8e93f88b5f58d7d012c78a75b88": {
       "app": {
@@ -16119,9 +16137,15 @@
         "status": "pending_license_and_validation",
         "subdir": "."
       },
-      "attempts": 0,
+      "attempts": 1,
       "policy": "404b08b153aff30198a4abe65cc3be05d445ae54a5d11f3d1713fd80e57e3cc6",
-      "status": "pending"
+      "publication_allowed": false,
+      "receipt": {
+        "conclusion": "success",
+        "job_id": 164715762916,
+        "run_id": 53190221255
+      },
+      "status": "trial_job_passed"
     },
     "03caca4f4dbdc34eb564d683585cd3c9b980514bd86894b1c68e32d69d3bb12c": {
       "app": {
@@ -16205,9 +16229,15 @@
         "status": "pending_license_and_validation",
         "subdir": "."
       },
-      "attempts": 0,
+      "attempts": 1,
       "policy": "404b08b153aff30198a4abe65cc3be05d445ae54a5d11f3d1713fd80e57e3cc6",
-      "status": "pending"
+      "publication_allowed": false,
+      "receipt": {
+        "conclusion": "success",
+        "job_id": 164715762936,
+        "run_id": 53190221255
+      },
+      "status": "trial_job_passed"
     },
     "03cfa5140e534ced4dcd79acb7cefe53ba42f6000fa4c79f8030cf7cc500a953": {
       "app": {
@@ -16465,9 +16495,15 @@
         "status": "pending_license_and_validation",
         "subdir": "."
       },
-      "attempts": 0,
+      "attempts": 1,
       "policy": "404b08b153aff30198a4abe65cc3be05d445ae54a5d11f3d1713fd80e57e3cc6",
-      "status": "pending"
+      "publication_allowed": false,
+      "receipt": {
+        "conclusion": "success",
+        "job_id": 164715762949,
+        "run_id": 53190221255
+      },
+      "status": "trial_job_passed"
     },
     "03e61070e04a051a0d16f1db764d414a770ec942c65def866c4045d54e2652d5": {
       "app": {
@@ -16808,9 +16844,15 @@
         "status": "pending_license_and_validation",
         "subdir": "applications/external/aprs_tx"
       },
-      "attempts": 0,
+      "attempts": 1,
       "policy": "404b08b153aff30198a4abe65cc3be05d445ae54a5d11f3d1713fd80e57e3cc6",
-      "status": "pending"
+      "publication_allowed": false,
+      "receipt": {
+        "conclusion": "success",
+        "job_id": 164715763029,
+        "run_id": 53190221255
+      },
+      "status": "trial_job_passed"
     },
     "03f10b83298f534c7708fb9beb28f7686e20b32f0bfc2b89f60336594cf2b2a7": {
       "app": {
@@ -17210,9 +17252,15 @@
         "status": "pending_license_and_validation",
         "subdir": "applications/external/noptel_lrf_sampler"
       },
-      "attempts": 0,
+      "attempts": 1,
       "policy": "404b08b153aff30198a4abe65cc3be05d445ae54a5d11f3d1713fd80e57e3cc6",
-      "status": "pending"
+      "publication_allowed": false,
+      "receipt": {
+        "conclusion": "success",
+        "job_id": 164715762922,
+        "run_id": 53190221255
+      },
+      "status": "trial_job_passed"
     },
     "04106e2157a02e17d655bd32bda90f0bd74c15b91bed70545efde4e7a876da7e": {
       "app": {
@@ -17545,9 +17593,15 @@
         "status": "pending_license_and_validation",
         "subdir": "base_pack/uart_terminal"
       },
-      "attempts": 0,
+      "attempts": 1,
       "policy": "404b08b153aff30198a4abe65cc3be05d445ae54a5d11f3d1713fd80e57e3cc6",
-      "status": "pending"
+      "publication_allowed": false,
+      "receipt": {
+        "conclusion": "success",
+        "job_id": 164715763000,
+        "run_id": 53190221255
+      },
+      "status": "trial_job_passed"
     },
     "043071dc683425b247a1df42aeed5ca9431ab7dbdacf4a0031e0cf217219f1c3": {
       "app": {
@@ -17868,9 +17922,15 @@
         "status": "pending_license_and_validation",
         "subdir": "apps_source_code/gpio_pins_reader"
       },
-      "attempts": 0,
+      "attempts": 1,
       "policy": "404b08b153aff30198a4abe65cc3be05d445ae54a5d11f3d1713fd80e57e3cc6",
-      "status": "pending"
+      "publication_allowed": false,
+      "receipt": {
+        "conclusion": "success",
+        "job_id": 164715762904,
+        "run_id": 53190221255
+      },
+      "status": "trial_job_passed"
     },
     "044e0a311e2e0f855337dba2fc50f70e7efba2b163bd95bf68cc4bca27287493": {
       "app": {
@@ -18168,9 +18228,15 @@
         "status": "pending_license_and_validation",
         "subdir": "applications/external/goodweather_ac_remote"
       },
-      "attempts": 0,
+      "attempts": 1,
       "policy": "404b08b153aff30198a4abe65cc3be05d445ae54a5d11f3d1713fd80e57e3cc6",
-      "status": "pending"
+      "publication_allowed": false,
+      "receipt": {
+        "conclusion": "success",
+        "job_id": 164715762964,
+        "run_id": 53190221255
+      },
+      "status": "trial_job_passed"
     },
     "04651b6fac2f89e284bd0be4c8910275884741f4d86ff61ebcd1ad93193ec9b7": {
       "app": {
@@ -19542,9 +19608,15 @@
         "status": "pending_license_and_validation",
         "subdir": "base_pack/heap_defence_game"
       },
-      "attempts": 0,
+      "attempts": 1,
       "policy": "404b08b153aff30198a4abe65cc3be05d445ae54a5d11f3d1713fd80e57e3cc6",
-      "status": "pending"
+      "publication_allowed": false,
+      "receipt": {
+        "conclusion": "success",
+        "job_id": 164715763033,
+        "run_id": 53190221255
+      },
+      "status": "trial_job_passed"
     },
     "04c0950cf841fa2ea1181cff3c8e1ec9fc60399055a4c7fd9215ab1a521a7583": {
       "app": {
