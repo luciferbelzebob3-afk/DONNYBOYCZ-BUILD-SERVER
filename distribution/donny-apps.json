@@ -3,7 +3,7 @@
  "firmware": "1.0.8",
  "api": "88.39",
  "target": "f7",
- "generated_at": "2026-12-31T23:22:27Z",
+ "generated_at": "2027-01-01T11:46:22Z",
  "notice": "Aplikace jsou zkompilovane z puvodnich zdroju, s language=cs s prelozenymi texty; licence a zdroj kazde aplikace jsou uvedeny u polozky.",
  "applications": [
   {
@@ -1193,10 +1193,10 @@
    "subdir": ".",
    "license": "GPL-3.0-only",
    "source": "official",
-   "download_url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ-BUILD-SERVER/releases/download/apps-1.0.8-6/badusb_msc.fap",
-   "sha256": "80b691adf3a100e7d257ff0e59c47a23a0285321c6fef696d954655ce8b0f68a",
-   "size": 102164,
-   "updated_at": 1798759347
+   "download_url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ-BUILD-SERVER/releases/download/apps-1.0.8-3/badusb_msc.fap",
+   "sha256": "a5a10ce5f595b3dd44008cd979465d045bb79b56c0b3c54903aacf1ee7cf5344",
+   "size": 102160,
+   "updated_at": 1798803982
   },
   {
    "id": "badusb_ph",
@@ -1762,10 +1762,10 @@
    "subdir": "applications/external/ble_page_turner",
    "license": "GPL-3.0-only",
    "source": "RogueMaster/flipperzero-firmware-wPlugins",
-   "download_url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ-BUILD-SERVER/releases/download/apps-1.0.8-7/ble_page_turner.fap",
-   "sha256": "0c6d735589c119021804e2fc986389781c499ce78927b0c75940ef8318ebe734",
+   "download_url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ-BUILD-SERVER/releases/download/apps-1.0.8-3/ble_page_turner.fap",
+   "sha256": "375155871c7076562b2e00564489d6239700446d3dbf32e1698cf572b1e24df3",
    "size": 16920,
-   "updated_at": 1798759347
+   "updated_at": 1798803982
   },
   {
    "id": "ble_scanner",
@@ -2756,10 +2756,10 @@
    "subdir": ".",
    "license": "GPL-3.0-only",
    "source": "official",
-   "download_url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ-BUILD-SERVER/releases/download/apps-1.0.8-8/cepas_reader.fap",
-   "sha256": "3d07ab8ca5530a893f7d57f053adbc82b063ec895307a94d8ea30e1004d8b424",
+   "download_url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ-BUILD-SERVER/releases/download/apps-1.0.8-3/cepas_reader.fap",
+   "sha256": "eb65fa71b6d11ac8b73509fdc01491a664672b341df1fd0a270e191793966951",
    "size": 48104,
-   "updated_at": 1798759347
+   "updated_at": 1798803982
   },
   {
    "id": "cept_guide",
@@ -3077,10 +3077,10 @@
    "subdir": ".",
    "license": "MIT",
    "source": "official",
-   "download_url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ-BUILD-SERVER/releases/download/apps-1.0.8-8/ck42x_passvault.fap",
-   "sha256": "3cd1c98a296941703d639bff69cac30eb2f07feabe9a08be953a849adc02ab10",
+   "download_url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ-BUILD-SERVER/releases/download/apps-1.0.8-3/ck42x_passvault.fap",
+   "sha256": "82064ed2a154fa752efa59096355d9ec4c93fb06738fda1a7adc38990d1e54f8",
    "size": 67732,
-   "updated_at": 1798759347
+   "updated_at": 1798803982
   },
   {
    "id": "ck42x_wakeup",
@@ -5450,10 +5450,10 @@
    "subdir": ".",
    "license": "GPL-3.0-only",
    "source": "official",
-   "download_url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ-BUILD-SERVER/releases/download/apps-1.0.8-9/f0_claude_remote.fap",
-   "sha256": "979de59c7a548bf81e915e52447294d338f6854d90e9dfdb0239d394e0798572",
+   "download_url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ-BUILD-SERVER/releases/download/apps-1.0.8-3/f0_claude_remote.fap",
+   "sha256": "6233414949a4f58166e706c5899e027f45797d67eab03ee88ecc4818da334c86",
    "size": 62680,
-   "updated_at": 1798759347
+   "updated_at": 1798803982
   },
   {
    "id": "fake_chip_detector",
@@ -10909,10 +10909,10 @@
    "subdir": ".",
    "license": "MIT",
    "source": "official",
-   "download_url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ-BUILD-SERVER/releases/download/apps-1.0.8-9/lanternfall.fap",
-   "sha256": "209dbf7db0216fd7c157fe929a2d94e3a64b476e69dcb6c22d9a6de85390ac88",
+   "download_url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ-BUILD-SERVER/releases/download/apps-1.0.8-3/lanternfall.fap",
+   "sha256": "bacf5e3a29b6c6e9d527952bd2a32bc959d2658d4a71ec43ac83026de2d89ff5",
    "size": 136032,
-   "updated_at": 1798759347
+   "updated_at": 1798803982
   },
   {
    "id": "laser_tag",
@@ -15771,10 +15771,10 @@
    "subdir": "applications/external/rainbow_led",
    "license": "GPL-3.0-only",
    "source": "RogueMaster/flipperzero-firmware-wPlugins",
-   "download_url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ-BUILD-SERVER/releases/download/apps-1.0.8-9/rainbow_led.fap",
-   "sha256": "3e5a25625c7f4dc49285f0ba099a441e4db0f51a103419739bc5b62946222efd",
+   "download_url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ-BUILD-SERVER/releases/download/apps-1.0.8-3/rainbow_led.fap",
+   "sha256": "e6f937b0c6976de86c748cef0b1801816bb8726db689f9453fbd787b32bc0a04",
    "size": 11068,
-   "updated_at": 1798759347
+   "updated_at": 1798803982
   },
   {
    "id": "random_decision_maker",
@@ -15963,10 +15963,10 @@
    "subdir": ".",
    "license": "GPL-2.0-only",
    "source": "official",
-   "download_url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ-BUILD-SERVER/releases/download/apps-1.0.8-9/real_doom.fap",
-   "sha256": "014c77e46f4d2df72e30bc8d8675ce0df7c3dad6dba76dc0bdafc7e66ff96dbb",
+   "download_url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ-BUILD-SERVER/releases/download/apps-1.0.8-3/real_doom.fap",
+   "sha256": "75453b7bfb357de9410ddab7bef7ad25c9ee46019839ef7556baca97e79b5991",
    "size": 166056,
-   "updated_at": 1798759347
+   "updated_at": 1798803982
   },
   {
    "id": "reality_clock",
@@ -17620,10 +17620,10 @@
    "subdir": ".",
    "license": "MIT",
    "source": "official",
-   "download_url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ-BUILD-SERVER/releases/download/apps-1.0.8-9/solar_compass.fap",
-   "sha256": "f5a87d68377ba7c2c4b55735fb686215dccbd07541103c40a787c9e23b88d118",
+   "download_url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ-BUILD-SERVER/releases/download/apps-1.0.8-3/solar_compass.fap",
+   "sha256": "79db0f3b79e4f117431059f9315d87f21c914777abd01228decd264b66f02f20",
    "size": 48256,
-   "updated_at": 1798759347
+   "updated_at": 1798803982
   },
   {
    "id": "solar_compass2",
@@ -19239,10 +19239,10 @@
    "subdir": "applications/external/timer_clock",
    "license": "GPL-3.0-only",
    "source": "RogueMaster/flipperzero-firmware-wPlugins",
-   "download_url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ-BUILD-SERVER/releases/download/apps-1.0.8-10/timer_clock.fap",
-   "sha256": "a8c453f9d113cbc04d2b55a7f5c647522cbc2332e11c9dbc1d2e43cf55a7f62b",
+   "download_url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ-BUILD-SERVER/releases/download/apps-1.0.8-3/timer_clock.fap",
+   "sha256": "acf7888cd9fd5f70551689713e52f75c17d958d7216afac07185925ebc8d49b7",
    "size": 6020,
-   "updated_at": 1798759347
+   "updated_at": 1798803982
   },
   {
    "id": "tommybox_capture",
@@ -19434,10 +19434,10 @@
    "subdir": "applications/external/tpms_editor",
    "license": "GPL-3.0-only",
    "source": "RogueMaster/flipperzero-firmware-wPlugins",
-   "download_url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ-BUILD-SERVER/releases/download/apps-1.0.8-10/tpmse.fap",
-   "sha256": "627fdc7d1c2a62b134940411797178a7e9b684900985d4f50b4434eeffd8bb46",
+   "download_url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ-BUILD-SERVER/releases/download/apps-1.0.8-3/tpmse.fap",
+   "sha256": "af85d3c172a6191e2914e41b4c435591b23825107281827e36ed198cecfaeb65",
    "size": 188808,
-   "updated_at": 1798759347
+   "updated_at": 1798803982
   },
   {
    "id": "trackerflipx",
@@ -21132,10 +21132,10 @@
    "subdir": ".",
    "license": "MIT",
    "source": "official",
-   "download_url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ-BUILD-SERVER/releases/download/apps-1.0.8-10/wildboar_lab.fap",
-   "sha256": "f18dd0bd0342ed35d773a99d9a672bde66eb960ce1bcf7def34f1eb07985219c",
+   "download_url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ-BUILD-SERVER/releases/download/apps-1.0.8-3/wildboar_lab.fap",
+   "sha256": "8333e5bce55fb3fc6d4cfb9a090064c29c472d89c77e2765624abfbbc3ed6cd7",
    "size": 36420,
-   "updated_at": 1798759347
+   "updated_at": 1798803982
   },
   {
    "id": "wildboar_link",
@@ -21214,10 +21214,10 @@
    "subdir": "applications/external/wmbuster",
    "license": "GPL-3.0-only",
    "source": "RogueMaster/flipperzero-firmware-wPlugins",
-   "download_url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ-BUILD-SERVER/releases/download/apps-1.0.8-10/wmbuster.fap",
-   "sha256": "94cd9d10c9d9ffc077d360b50a6f0ff6221a9e8650a1d20f452c33b26a900e2d",
+   "download_url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ-BUILD-SERVER/releases/download/apps-1.0.8-3/wmbuster.fap",
+   "sha256": "1171cc919e87657df430eb15f0e71e2ece69bb657258bacc3216b274d87f34e3",
    "size": 347388,
-   "updated_at": 1798759347
+   "updated_at": 1798803982
   },
   {
    "id": "wol_flipper",
